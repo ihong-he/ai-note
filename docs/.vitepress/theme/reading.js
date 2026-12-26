@@ -14,7 +14,7 @@ export const useReading = ()=>inject(key)
 export function setupReading(){
   const {page}=useData()
   const item=computed(()=>bySlug.get(page.value.relativePath.match(/^lectures\/(.+)\.md$/)?.[1]))
-  const saved=ref([]), recent=ref([]), focus=ref(false), size=ref(17), dialog=ref(), tab=ref('history')
+  const saved=ref([]), recent=ref([]), focus=ref(false), size=ref(17)
   const latest=computed(()=>recent.value[0])
   const message=ref('')
   function read(name,fallback){
@@ -24,24 +24,40 @@ export function setupReading(){
     try{localStorage.setItem('ai-note.'+name,JSON.stringify(value))}catch{message.value='当前浏览器无法保存记录'}
   }
   let noticeTimer
+  function notify(text){
+    message.value=text
+    clearTimeout(noticeTimer)
+    noticeTimer=setTimeout(()=>message.value='',1800)
+  }
   function toggle(slug){
     const exists=saved.value.includes(slug)
     saved.value=exists?saved.value.filter(s=>s!==slug):[slug,...saved.value]
-    message.value=exists?'已取消收藏':'已加入我的收藏'
+    notify(exists?'已取消收藏':'已加入我的收藏')
     store('bookmarks',saved.value)
-    clearTimeout(noticeTimer)
-    noticeTimer=setTimeout(()=>message.value='',1600)
   }
-  function show(which='history'){
-    tab.value=which
-    dialog.value?.showModal()
+  function persistHistory(){
+    store('history',recent.value)
+    try{
+      if(latest.value)localStorage.setItem('ai-note.last',latest.value.slug)
+      else localStorage.removeItem('ai-note.last')
+    }catch{}
+  }
+  function removeRecord(slug){
+    recent.value=recent.value.filter(r=>r.slug!==slug)
+    persistHistory()
+    notify('已移除这条阅读记录')
+  }
+  function clearHistory(){
+    recent.value=[]
+    persistHistory()
+    notify('阅读历史已清空')
   }
   const progress=ref(0)
   let active, headings=[], frame, timer, mounted=false
   function saveProgress(){
     if(!active)return
-    const record=recent.value[0]
-    if(record?.slug!==active.slug)return
+    const record=recent.value.find(r=>r.slug===active.slug)
+    if(!record)return
     record.percent=progress.value
     record.id=scrollY>12 ? headings.find(h=>h.getBoundingClientRect().top<=(focus.value?46:138))?.id||'' : ''
     store('history',recent.value)
@@ -61,13 +77,15 @@ export function setupReading(){
     clearTimeout(timer)
     cancelAnimationFrame(frame)
     frame=0
-    dialog.value?.close()
     active=item.value
     if(!active){focus.value=false;return}
     const slug=active.slug
-    recent.value=[{slug,percent:0,id:''},...recent.value.filter(r=>r.slug!==slug)].slice(0,20)
-    store('history',recent.value)
-    try{localStorage.setItem('ai-note.last',slug)}catch{}
+    const previous=recent.value.find(r=>r.slug===slug)
+    recent.value=[
+      {slug,percent:0,id:'',...previous,visitedAt:Date.now()},
+      ...recent.value.filter(r=>r.slug!==slug)
+    ]
+    persistHistory()
     headings=Array.from(document.querySelectorAll('.vp-doc :is(h2,h3,h4,h5,h6)[id]')).reverse()
     progress.value=0
     track()
@@ -75,15 +93,22 @@ export function setupReading(){
   function escape(e){
     if(e.key==='Escape'&&!document.querySelector('dialog[open],.DocSearch-Modal,.VPLocalSearchBox'))focus.value=false
   }
-  onMounted(()=>{
-    mounted=true
+  function restore(){
     const marks=read('bookmarks',[]), history=read('history',[])
     if(Array.isArray(marks))saved.value=marks.filter(s=>bySlug.has(s))
     if(Array.isArray(history))recent.value=history.filter(r=>bySlug.has(r?.slug)&&typeof r.id==='string')
-    if(!recent.value.length)try{
+    if(!recent.value.length && read('history',null)===null)try{
       const slug=localStorage.getItem('ai-note.last')
       if(bySlug.has(slug))recent.value=[{slug,id:'',percent:0}]
     }catch{}
+  }
+  function sync(e){
+    if(!e.key||e.key==='ai-note.bookmarks'||e.key==='ai-note.history')restore()
+  }
+  onMounted(()=>{
+    mounted=true
+    restore()
+    window.addEventListener('storage',sync)
     size.value=Math.max(15,Math.min(21,Number(read('font',17))||17))
     enter()
     window.addEventListener('scroll',track,{passive:true})
@@ -91,10 +116,15 @@ export function setupReading(){
     window.addEventListener('pagehide',saveProgress)
     window.addEventListener('keydown',escape)
   })
+  // Flush a pending scroll before VitePress replaces the article DOM.
+  watch(()=>page.value.relativePath,()=>{
+    if(mounted && active && (timer||frame))saveProgress()
+  },{flush:'pre'})
   watch(()=>page.value.relativePath,enter,{flush:'post'})
   watch(size,v=>{store('font',v);track()})
   watch(focus,v=>{document.documentElement.classList.toggle('is-reading',v);track()})
   onBeforeUnmount(()=>{
+    window.removeEventListener('storage',sync)
     window.removeEventListener('scroll',track)
     window.removeEventListener('resize',track)
     window.removeEventListener('pagehide',saveProgress)
@@ -104,5 +134,5 @@ export function setupReading(){
     clearTimeout(noticeTimer)
     document.documentElement.classList.remove('is-reading')
   })
-  provide(key,{item,size,saved,recent,latest,focus,progress,dialog,tab,message,toggle,show})
+  provide(key,{item,size,saved,recent,latest,focus,progress,message,toggle,removeRecord,clearHistory})
 }

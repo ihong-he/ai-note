@@ -8,7 +8,7 @@ import { useReading, href, bySlug, contextLabel } from './reading'
 import Contents from './Contents.vue'
 import Icon from './Icon.vue'
 
-const { latest, show }=useReading()
+const { latest }=useReading()
 const icons=['code','layers','nodes','box','server']
 const topics=[
   '提示词工程、Agent 开发与工作流编排',
@@ -66,14 +66,14 @@ onBeforeUnmount(()=>window.removeEventListener('hashchange',fromHash))
         <p>从第一个 AI 应用，到能检索知识、调用工具的微服务智能体</p>
         <div class="hero-actions">
           <a class="start" :href="lastPage?href(lastPage,latest.id):href(pages[0])" :title="lastPage?contextLabel(lastPage):label(pages[0])">{{ lastPage?'继续阅读':'开始学习' }}<Icon name="arrow"/></a>
-          <button @click="show('saved')"><Icon name="save" :size="17"/>我的收藏</button>
+          <a class="saved-link" :href="withBase('/history.html#saved')"><Icon name="save" :size="17"/>我的收藏</a>
         </div>
       </div>
     </section>
     <div v-if="lastPage" class="recent-line">
       <Icon name="history" :size="16"/><span>上次阅读</span>
       <a :href="href(lastPage,latest.id)">{{contextLabel(lastPage)}}</a>
-      <button @click="show()">全部记录 <Icon name="right" :size="15"/></button>
+      <a class="all-records" :href="withBase('/history.html')">全部记录 <Icon name="right" :size="15"/></a>
     </div>
     <section id="catalog">
       <span v-for="s in stages" :key="s.id" :id="'stage-'+s.id" style="position:absolute;scroll-margin-top:96px"></span>

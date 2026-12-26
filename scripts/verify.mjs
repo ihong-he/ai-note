@@ -5,13 +5,24 @@ const catalog=JSON.parse(readFileSync('content/index.json'))
 const home=readFileSync(dist+'index.html','utf8')
 const course=JSON.parse(readFileSync('course/catalog.json'))
 const directories=new Map()
+const records=readFileSync(dist+'history.html','utf8')
+assert(home.includes('<a href="'+course.url+'"'), 'Missing source directory in homepage footer')
+assert(home.includes('href="/ai-note/history.html#saved"'))
+assert(records.includes('class="record-tabs"'))
+function checkNavigation(html){
+  const nav=html.match(/<nav [^>]*class="[^"]*VPNavBarMenu[^"]*"[^>]*>[\s\S]*?<\/nav>/)?.[0]
+  assert(nav?.includes('href="/ai-note/history.html"') && !nav.includes(course.url), 'Invalid reading history navigation')
+}
+checkNavigation(home)
+checkNavigation(records)
 assert.equal(new Set(catalog.map(i=>i.slug)).size,catalog.length)
 for(const stage of course.stages){
   const path='stages/'+stage.id+'.html'
   assert(home.includes('/ai-note/'+path),path+' missing from homepage')
   assert(catalog.some(i=>i.stage===stage.id && !i.parent),stage.title+' empty')
   const html=readFileSync(dist+path,'utf8')
-  assert(html.includes(course.url) && html.includes('/wiki/'+stage.token))
+  checkNavigation(html)
+  assert(html.includes('href="/ai-note/#catalog"') && html.includes('/wiki/'+stage.token))
   directories.set(stage.id,html)
 }
 const media=new Set()
@@ -20,6 +31,7 @@ let count=0
 for(const item of catalog){
   const path='lectures/'+item.slug+'.html'
   const html=readFileSync(dist+path,'utf8')
+  checkNavigation(html)
   const {blocks}=JSON.parse(readFileSync('content/'+item.slug+'.json'))
   assert(home.includes('/ai-note/'+path),path+' missing from homepage')
   assert(directories.get(item.stage).includes('/ai-note/'+path),path+' missing from stage')

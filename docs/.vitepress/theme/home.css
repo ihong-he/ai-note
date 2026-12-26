@@ -6,7 +6,7 @@
 .dark .landscape::before{filter:brightness(.76) saturate(.85)}
 .dark .landscape::after{background:linear-gradient(90deg,#123533 20%,#123533ed 39%,transparent 76%)}
 .hero-copy{padding:40px 4.4% 42px}
-.eyebrow,.hero-actions,.hero-actions>*,.recent-line,.recent-line button,#catalog h2,.stage-choice,.badge,.outline-header,.title-filter,.lesson,.panel-intro,.panel-intro a,.notebook footer,.notebook footer a{display:flex;align-items:center}
+.eyebrow,.hero-actions,.hero-actions>*,.recent-line,.recent-line .all-records,#catalog h2,.stage-choice,.badge,.outline-header,.title-filter,.lesson,.panel-intro,.panel-intro a,.notebook footer,.notebook footer a{display:flex;align-items:center}
 .eyebrow{color:var(--vp-c-brand-1);font-size:14px;gap:9px;font-weight:600;letter-spacing:.045em}
 .eyebrow span{width:3px;height:3px;border-radius:50%;background:currentColor}
 .hero-copy h1{font-weight:755;font-size:clamp(34px,4vw,48px);letter-spacing:-.035em;line-height:1.27;margin:14px 0 10px;color:#113736}
@@ -20,10 +20,10 @@
 .hero-actions>*:hover{transform:translateY(-2px);background:white}
 .hero-actions .start:hover{background:#065c51}
 .recent-line{gap:9px;margin:16px 0 -8px;color:var(--vp-c-text-2);font-size:14px}
-.recent-line a{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--vp-c-brand-1)}
-.recent-line button,.recent-line span{flex:none}
-.recent-line button{gap:3px;margin-left:auto}
-.recent-line button:hover,.notebook footer a:hover,.panel-intro a:hover,.recent-line a:hover{text-decoration:underline}
+.recent-line a:first-of-type{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--vp-c-brand-1)}
+.recent-line .all-records,.recent-line span{flex:none}
+.recent-line .all-records{gap:3px;margin-left:auto}
+.recent-line .all-records:hover,.notebook footer a:hover,.panel-intro a:hover,.recent-line a:hover{text-decoration:underline}
 #catalog{display:grid;grid-template-columns:clamp(278px,26vw,306px) minmax(0,1fr);gap:clamp(24px,3.2vw,44px);padding:32px 0 46px;scroll-margin-top:64px;align-items:start}
 .stage-side{position:sticky;top:84px;min-width:0}
 #catalog h2{gap:10px;min-height:36px;font-size:21px;font-weight:680;line-height:1.4}

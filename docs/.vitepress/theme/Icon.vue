@@ -19,6 +19,7 @@ const paths={
   plus:'M5 12h14M12 5v14', minus:'M5 12h14',
   link:'M7 6H4v14h14v-3m-6-13h8v8m0-8L10 14',
   folder:'M3 7V5h7l2 2h9v12H3z', file:'M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5',
+  trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7',
   cap:'m2 9 10-5 10 5-10 5zM6 11v6q6 4 12 0v-6M22 9v7'
 }
 </script>

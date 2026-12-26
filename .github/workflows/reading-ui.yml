@@ -6,6 +6,8 @@ on:
     paths:
       - 'docs/.vitepress/theme/**'
       - 'docs/index.md'
+      - 'docs/history.md'
+      - 'docs/.vitepress/config.mjs'
       - '.github/workflows/reading-ui.yml'
       - '.github/reading-ui.mjs'
 permissions:
