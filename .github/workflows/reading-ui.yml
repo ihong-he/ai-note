@@ -1,0 +1,50 @@
+name: Check reading interface
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/.vitepress/theme/**'
+      - 'docs/index.md'
+      - '.github/workflows/reading-ui.yml'
+      - '.github/reading-ui.mjs'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+          ALGOLIA_APP_ID: ${{ secrets.ALGOLIA_APP_ID }}
+          ALGOLIA_SEARCH_API_KEY: ${{ secrets.ALGOLIA_SEARCH_API_KEY }}
+          ALGOLIA_INDEX_NAME: ${{ vars.ALGOLIA_INDEX_NAME }}
+      - name: Prepare Chrome and Chinese fonts
+        run: |
+          npm install --no-save --ignore-scripts --prefix "$RUNNER_TEMP/reader" playwright-core@1.58.2
+          if ! fc-list :lang=zh | grep -q .; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq fonts-noto-cjk
+          fi
+      - name: Test navigation, reading, and images
+        run: |
+          cp .github/reading-ui.mjs "$RUNNER_TEMP/reader"
+          npm run preview -- --host 127.0.0.1 --port 4173 &
+          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:4173/ai-note/ -o /dev/null
+          node "$RUNNER_TEMP/reader/reading-ui.mjs"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reading-screens
+          path: screens/
+          retention-days: 5

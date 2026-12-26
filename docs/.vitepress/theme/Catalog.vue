@@ -1,15 +1,15 @@
 <script setup>
+import { ref,computed,onMounted,onBeforeUnmount,watch,nextTick } from 'vue'
 import { withBase } from 'vitepress'
-import items from '../../../content/index.json'
-import { ref, onMounted } from 'vue'
 import course from '../../../course/catalog.json'
+import pages from '../../../content/index.json'
+import { label,tree,stagePath } from '../../../course/navigation.mjs'
+import { useReading, href, bySlug, contextLabel } from './reading'
 import Contents from './Contents.vue'
-import { tree, stagePath, lecturePath } from '../../../course/navigation.mjs'
-const stages=course.stages.map(stage=>({
-  ...stage,
-  items:tree(items,stage.id),
-  count:items.filter(i=>(i.stage??1)===stage.id).length
-}))
+import Icon from './Icon.vue'
+
+const { latest, show }=useReading()
+const icons=['code','layers','nodes','box','server']
 const topics=[
   '提示词工程、Agent 开发与工作流编排',
   'Python 语法、面向对象与数据库实战',
@@ -17,57 +17,93 @@ const topics=[
   'Java、Spring Boot、MyBatis-Plus 与项目实战',
   '服务治理、消息队列、分布式搜索与 Redis'
 ]
-const recent = ref()
-const url = i => withBase(lecturePath(i)+'.html')
-onMounted(()=>{
-  try { recent.value=items.find(i=>i.slug===localStorage.getItem('ai-note.last')) } catch {}
+const stages=course.stages.map((s,i)=>({
+  ...s, name:s.title.slice(3).replace(/^[_ ]/,'').replace(/讲义$/,''),
+  icon:icons[i],topic:topics[i],nodes:tree(pages,s.id),
+  count:pages.filter(p=>p.stage===s.id).length
+}))
+const active=ref(1), filter=ref('')
+const lastPage=computed(()=>bySlug.get(latest.value?.slug))
+const query=computed(()=>filter.value.trim().toLowerCase())
+function matches(nodes){
+  return nodes.flatMap(p=>{
+    if(!query.value||label(p).toLowerCase().includes(query.value))return [p]
+    const children=matches(p.children)
+    return children.length?[{...p,children}]:[]
+  })
+}
+const groups=computed(()=>stages.map(s=>({...s,visible:matches(s.nodes)})))
+function select(id){
+  active.value=id
+  filter.value=''
+  history.replaceState(history.state,'','#stage-'+id)
+  const el=document.querySelector('#catalog')
+  if(el?.getBoundingClientRect().top<64)el.scrollIntoView({block:'start'})
+}
+function fromHash(){
+  const id=Number(location.hash.match(/^#stage-([1-5])$/)?.[1])
+  if(id) active.value=id
+}
+watch(active,async()=>{
+  await nextTick()
+  const selected=document.querySelector('.stage-choice[aria-pressed="true"]')
+  const nav=selected?.parentNode
+  if(nav?.scrollWidth>nav?.clientWidth)nav.scrollLeft=selected.offsetLeft-(nav.clientWidth-selected.offsetWidth)/2
 })
+onMounted(()=>{
+  active.value=lastPage.value?.stage||1
+  fromHash()
+  window.addEventListener('hashchange',fromHash)
+})
+onBeforeUnmount(()=>window.removeEventListener('hashchange',fromHash))
 </script>
 <template>
   <main class="notebook">
-    <section class="cover">
-      <div class="intro">
-        <div class="kicker"><span></span> 博学谷 &nbsp; / &nbsp; 五阶段课程讲义</div>
-        <h1>AI 应用与<br>智能体开发</h1>
+    <section class="landscape" aria-labelledby="course-name">
+      <div class="hero-copy">
+        <div class="eyebrow"><Icon name="cap" :size="20"/>博学谷<span/>五阶段课程讲义</div>
+        <h1 id="course-name"><b>AI</b> 应用与智能体开发</h1>
         <p>从第一个 AI 应用，到能检索知识、调用工具的微服务智能体</p>
-        <div class="cta">
-          <a :href="url(recent||items[0])">{{ recent?'继续阅读':'从阶段一开始' }} &nbsp; →</a>
-          <a href="#catalog">浏览目录 ↓</a>
+        <div class="hero-actions">
+          <a class="start" :href="lastPage?href(lastPage,latest.id):href(pages[0])" :title="lastPage?contextLabel(lastPage):label(pages[0])">{{ lastPage?'继续阅读':'开始学习' }}<Icon name="arrow"/></a>
+          <button @click="show('saved')"><Icon name="save" :size="17"/>我的收藏</button>
         </div>
       </div>
-      <svg class="graph" viewBox="0 0 440 340" fill="none" aria-hidden="true">
-        <defs>
-          <pattern id="lattice" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#71caba" opacity=".43"/></pattern>
-          <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bbffb1"/><stop offset="1" stop-color="#36c9ad"/></linearGradient>
-          <path id="chip" d="M100 130 220 66 340 130 220 194Z" stroke-linejoin="round" stroke-width="5"/>
-        </defs>
-        <rect width="440" height="340" fill="url(#lattice)"/>
-        <g stroke="#68dfbf" stroke-width="1.6">
-          <path d="M35 65h39l147 80L365 66h40M31 262h35l154-83 149 83h38M51 165h340" stroke-dasharray="5 5"/>
-          <g v-for="([x,y],i) in [[35,65],[405,66],[31,262],[407,262],[51,165],[391,165]]" :key="i"><rect :x="x-14" :y="y-14" width="28" height="28" rx="7" fill="#104f48"/><circle :cx="x" :cy="y" r="4" fill="#b8fb89"/></g>
-          <use href="#chip" transform="translate(0 81)" fill="#103939" stroke="#2c9b87"/>
-          <use href="#chip" transform="translate(0 41)" fill="#0e695d" stroke="#4cd8aa"/>
-          <use href="#chip" fill="url(#plate)" stroke="#b6ffd2"/>
-          <g stroke="#135449" stroke-width="7" stroke-linecap="round"><path d="m193 118-23 12 23 12m54-24 23 12-23 12m-14-37-26 50"/></g>
-        </g>
-      </svg>
     </section>
+    <div v-if="lastPage" class="recent-line">
+      <Icon name="history" :size="16"/><span>上次阅读</span>
+      <a :href="href(lastPage,latest.id)">{{contextLabel(lastPage)}}</a>
+      <button @click="show()">全部记录 <Icon name="right" :size="15"/></button>
+    </div>
     <section id="catalog">
-      <header><h2>课程目录</h2><span>{{stages.length}} 个阶段 · {{items.length}} 个页面</span></header>
-      <article v-for="(stage,i) in stages" :key="stage.id" class="unit" :id="'stage-'+stage.id">
-        <div class="unit-head">
-          <a :href="withBase(stagePath(stage)+'.html')" class="unit-link">
-            <span class="number">{{String(stage.id).padStart(2,'0')}}</span>
-            <span><strong>{{stage.title}}</strong><small>{{topics[i]}}</small></span>
-          </a>
-          <a class="enter" :href="withBase(stagePath(stage)+'.html')">{{stage.count}} 页 &nbsp; →</a>
+      <span v-for="s in stages" :key="s.id" :id="'stage-'+s.id" style="position:absolute;scroll-margin-top:96px"></span>
+      <div class="stage-side">
+        <h2><Icon name="layers" :size="21"/>课程阶段</h2>
+        <div class="stage-nav" role="group" aria-label="选择课程阶段">
+          <button v-for="s in stages" :key="s.id" class="stage-choice"
+             :aria-pressed="s.id===active" :aria-controls="'panel-'+s.id" @click="select(s.id)">
+            <span class="badge" :class="'badge-'+s.id"><Icon :name="s.icon" :size="22"/></span>
+            <span><small>{{s.title.slice(0,3)}}</small><strong>{{s.name}}</strong></span>
+            <Icon name="right" :size="16"/>
+          </button>
         </div>
-        <details>
-          <summary><span>展开目录<span class="sr-only">{{ stage.title }}</span></span><span>收起目录<span class="sr-only">{{ stage.title }}</span></span></summary>
-          <Contents :nodes="stage.items" class="chapters" />
-        </details>
-      </article>
+      </div>
+      <div class="outline-pane">
+        <header class="outline-header">
+          <h2><Icon name="book" :size="21"/>讲义目录<small>{{stages[active-1].count}} 页</small></h2>
+          <label class="title-filter">
+            <Icon name="search" :size="16"/>
+            <input v-model="filter" placeholder="筛选本阶段标题" aria-label="筛选本阶段标题" @keydown.esc="filter=''">
+            <button v-if="filter" @click="filter=''" aria-label="清空筛选"><Icon name="close" :size="15"/></button>
+          </label>
+        </header>
+        <article v-for="s in groups" :key="s.id" :id="'panel-'+s.id" class="stage-panel" :class="{current:s.id===active}" :aria-label="s.title">
+          <div class="panel-intro"><span>{{s.topic}}</span><a :href="withBase(stagePath(s)+'.html')">阶段概览 <Icon name="arrow" :size="15"/></a></div>
+          <Contents v-if="s.visible.length" :nodes="s.visible" :filtering="!!query"/>
+          <div v-else class="nothing" role="status">本阶段没有匹配的标题<button @click="filter=''">清空筛选</button></div>
+        </article>
+      </div>
     </section>
-    <footer>博学谷 · {{course.title}} <a :href="course.url" target="_blank" rel="noopener">飞书总目录 ↗</a></footer>
+    <footer><span>博学谷 · {{course.title}}</span><a :href="course.url" target="_blank" rel="noopener">飞书总目录 <Icon name="link" :size="14"/></a></footer>
   </main>
 </template>
