@@ -1,0 +1,14 @@
+{
+  "name": "ai-note",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/verify.mjs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "1.5.0",
+    "vue": "3.5.44"
+  }
+}
