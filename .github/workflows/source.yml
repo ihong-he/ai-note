@@ -1,0 +1,24 @@
+name: Inspect public lecture index
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/source.yml']
+permissions: {}
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check public chapter links
+        run: |
+          python3 - <<'PY'
+          import re,urllib.request,html
+          url = 'https://ncnras7pzxy3.feishu.cn/wiki/Xr79wuytmiTfPGkUSVNcTxwMnid?renamingWikiNode=true'
+          with urllib.request.urlopen(url,timeout=45) as response:
+              page = html.unescape(response.read().decode())
+              print(response.status, len(page))
+          print('Chapters',re.findall(r'chap0[1-7]_[^"<\\]{1,70}',page)[:14])
+          print('Wiki links', sorted(set(re.findall(r'/wiki/([A-Za-z0-9]{27})',page)))[:15])
+          print('Space',re.findall(r'["\x27]space_id["\x27]\s*:\s*["\x27]?(\d+)',page)[:1])
+          print('Document data', sorted(set(re.findall(r'window\.([\w]+)\s*=',page)))[:100])
+          PY
