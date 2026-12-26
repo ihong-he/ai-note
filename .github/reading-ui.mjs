@@ -24,16 +24,28 @@ async function test(width, height, dark=false) {
     const overflow = await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)
     assert(overflow<=1,name+' overflow '+overflow)
   }
-  const name = dark?'dark':mobile?'mobile':'homepage'
+  const compact = ![390,1440].includes(width)
+  const name = dark?'dark':compact?'width-'+width:mobile?'mobile':'homepage'
   try {
     await page.goto(home)
     await page.waitForSelector('.stage-panel.current .lesson')
     await page.evaluate(()=>document.fonts.ready)
     await capture(name)
-    if(dark)return
+    if(compact){
+      await click('.start')
+      await page.waitForSelector('.reading-tools')
+      await capture(name+'-reader')
+      return
+    }
     for(const id of [2,3,4,5,1]){
       await page.locator('.stage-choice').nth(id-1).click()
       await page.waitForSelector('#panel-'+id+'.current .lesson')
+      if(id===4){
+        await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight/2))
+        await page.waitForTimeout(250)
+        const top = (await find('.stage-nav').boundingBox()).y
+        assert(top>=60 && top<150, 'stage controls not reachable '+top)
+      }
     }
     await page.fill('.title-filter input','作业')
     assert.equal(await page.locator('.current .lesson:visible').count(),2)
@@ -87,6 +99,9 @@ try{
   await test(1440,1080)
   await test(390,844)
   await test(1024,860,true)
+  await test(320,680)
+  await test(768,980)
+  await test(960,880)
 }finally{
   await browser.close()
 }

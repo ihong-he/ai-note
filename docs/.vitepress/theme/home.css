@@ -122,3 +122,18 @@
   .landscape::after{background:linear-gradient(#e4f6f0 calc(100% - 142px),transparent calc(100% - 86px))}
   .dark .landscape::after{background:linear-gradient(#123533 calc(100% - 142px),transparent calc(100% - 54px))}
 }
+
+/* Keep the stage switcher reachable in the longer course directories. */
+@media(min-width:761px) and (min-height:560px){
+  .outline-header{position:sticky;top:var(--vp-nav-height);z-index:2;background:var(--vp-c-bg);padding:12px 0;margin:-12px 0 4px}
+  .lesson a{scroll-margin-top:132px}
+}
+@media(max-width:760px) and (min-height:540px){
+  .stage-side{position:sticky;top:calc(var(--vp-nav-height) - 41px);z-index:2;background:var(--vp-c-bg)}
+  .stage-nav{background:var(--vp-c-bg);padding-block:6px;margin-bottom:12px}
+  .lesson a{scroll-margin-top:142px}
+}
+@media(max-width:360px){
+  .hero-copy{padding-bottom:122px}
+  .outline-header h2 small{display:none}
+}

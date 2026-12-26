@@ -43,7 +43,7 @@ export function setupReading(){
     const record=recent.value[0]
     if(record?.slug!==active.slug)return
     record.percent=progress.value
-    record.id=progress.value>0 ? headings.find(h=>h.getBoundingClientRect().top<155)?.id||'' : ''
+    record.id=scrollY>12 ? headings.find(h=>h.getBoundingClientRect().top<=(focus.value?46:138))?.id||'' : ''
     store('history',recent.value)
   }
   function track(){
