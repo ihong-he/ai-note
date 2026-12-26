@@ -34,6 +34,20 @@ python3 scripts/verify-text.py
 npm run preview
 ```
 
+## Algolia 全文搜索
+
+发布任务从 VitePress 构建结果中提取阶段、页面标题、分节标题、正文和示例代码，搜索结果可以直接跳转到相应小节。索引默认为 `ai-note`。如需改名，在 GitHub Actions 的 Variables 中设置 `ALGOLIA_INDEX_NAME`。请使用空的专用索引，以免影响已有数据。
+
+在 [Actions Secrets](https://github.com/ihong-he/ai-note/settings/secrets/actions) 分别保存以下配置。
+
+| 名称 | 用途 |
+| --- | --- |
+| `ALGOLIA_APP_ID` | Algolia Application ID |
+| `ALGOLIA_SEARCH_API_KEY` | 前端可见，仅允许搜索本站索引。请勿填入管理或写入密钥 |
+| `ALGOLIA_WRITE_API_KEY` | 仅在同步步骤使用，限制到本站索引，允许 search、browse、addObject、deleteObject、settings 和 editSettings |
+
+首次配置或更换密钥后，运行 [Publish VitePress](https://github.com/ihong-he/ai-note/actions/workflows/pages.yml)。后续构建只写入新增或变化的记录，验证五个阶段的示例查询后再移除失效记录。若配置不完整或验证失败，发布会停止，线上保留上一版。未设置任何凭据时使用本地搜索。
+
 ## 内容与维护
 
 - course/catalog.json 定义课程总入口、五个阶段及各自的飞书目录。course/navigation.mjs 为首页、侧边栏和阶段页提供统一的目录结构。

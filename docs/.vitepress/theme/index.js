@@ -8,7 +8,8 @@ export default {
   extends: DefaultTheme,
   setup() {
     const { theme } = useData()
-    theme.value.search.options.miniSearch.options.tokenize = tokenize
+    const search = theme.value.search
+    if (search?.provider === 'local') search.options.miniSearch.options.tokenize = tokenize
   },
   Layout: () => h(DefaultTheme.Layout, null, { 'layout-bottom': () => h(Viewer) })
 }
