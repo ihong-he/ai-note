@@ -1,0 +1,1158 @@
+{
+ "page": "J4IIde7t0omtzuxHgYCcJb2GnNe",
+ "blocks": {
+  "doxcnxIcdYh3OUEPq5bIJf0IKmg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 每次查询出行方案，默认主动对比三种出行方式，附带详细选择理由，不单一输出方案。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcn1EVnbuC91H4q6qg5CchXeh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 不查询限号：检查知识库是否成功关联、提示词是否明确要求读取限号规则"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn4ROy72hx7nqIqxVJrc6xye": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 检索模式选择：语义检索"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnGeHliVIdvL8V2c4Odh9o9e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 接口绿色正常返回、数据完整、逻辑正确即为调试成功"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnQaaIYSha7qRT68TUdXiI3g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 限行区域：北京市五环路以内道路（不含五环路）"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnf9PWSK8rCyLvjsGBfWPJtb": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "三、知识库制作（难点：北京机动车限号政策）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnk29MGsokYlb2O2XFrPhWyh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5. 北京本地特殊规则：工作日早晚高峰私家车严重拥堵，公交有专用道，高峰时段公交效率大概率高于开车；城区短途通勤骑行、电驴比开车更快。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnlHqxONjwRyxHiGjBKfMdXg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 智能体名称：上班出行计划升级版"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnx6OxJ292KmvTI6GnMzBrNX": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 严格按照指定排序规则择优推荐，适配天气、限号、早晚高峰、周末场景。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn9m3P9mVGeNkgRGqT6Dfoge": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "【北京机动车尾号限行通用规则】"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnBsmQeCWmoRNC1gTAKkDOGb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "最终插件清单"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnFedwzJEH26Pk05m65fJ3Qe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "严格遵循课程插件使用规则：优先官方插件，功能不足再替换第三方，本次全部使用免费官方插件，稳定可用。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnNIK21by2Cgg94ZdEbsADUe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 用户每次询问出行方案，必须同时对比开车、公交、骑行三种方式，不得只输出单一方案。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnQycVz2wdJ51fnfuVJRNDSg": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "二、插件选型"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnT7vRhfrDsCXljkExgZvZdc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5. 限行优先级：车辆当日限号，优先禁止开车出行，默认推荐公交、骑行；无限行再结合天气、路况、耗时择优"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnVRLqmjJlUEsXAUgq0mUOBe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 多轮测试调试，高频测试问题："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnBu3yy0sZRanxNSPyZ4kQ77": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 工作日限号时，自动禁止开车，推荐公交/骑行"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnSR7OsrKBJ28beXJNy8cVNg": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "九、常见问题排查（作业避坑）"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnWa2WpeSKJFmYkHgZPu7FWd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "输出要求："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnaVtXS4aKwS9Yh3Snq5ArGJ": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 输入对比问题，自动完整对比三种出行方式的耗时、优劣"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnbW7qhgS6ntCv7kyuhH75pc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5. 识别北京早晚高峰拥堵、公交专用道场景，精准判断最快通勤方式"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn9Kq7SemhEEUYy8Oiq6j8fg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAQz0VJmt7MXXnMX72W5PWd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 极端天气自动规避骑行，优先机动车出行方式"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnCob7svjX2V3LOeLYySHGzd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 基于课程Skill模板，改写本次智能体对接代码"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnE3MBzzQYEWTut8uOGPvjPD": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 手动补充插件、知识库关联语句，确保智能体主动调用工具、读取限号规则"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnOwCVNGUyrKsszVN0ysIHQc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 限行规则：实行尾号轮换限行，每日限制两个尾号通行，工作日早高峰、晚高峰严格执行"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcns3KAvhNuOfSL7xTiOMWJds": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "按照课程要求，外部固定政策、模型未知的固定规则必须做成知识库，本次自建「北京机动车尾号限行政策知识库」，格式为TXT，可直接上传使用。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+n*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntiwGQX6qmJ1i8KsjU1rCcd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 根据测试问题不断微调提示词，修复漏对比、不查限号、忽略天气场景等问题，反复优化至全部需求达标"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnOGw2NVSsrakf9xArCssEfc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 复制官方可运行curl示例代码，作为代码对接模板"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnkxz0WPS3EIhGtB2pkVA9Be": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 车辆当日限号：禁止推荐开车，优先对比公交、骑行择优。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnwzb2rLlmgyuf58nSTPBpDf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "- 今天上班怎么出行最快？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn1E3Y7yAO8JpN7Hfs4zVBPh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 进入Playground调试页面，填充参数、开启stream流式输出"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnBkkU3ntMCx40IsnUX8IOad": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 上传上述TXT规则文档"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnEUTx5JoYJWNWvoIvETVVsc": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "一、作业核心需求"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnI2Z1WUcgXuSFNzBIZf4C7d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 耗时优先级：所有场景下，优先选择通勤时间最短的方式。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnNQZ0zfjfF3GtdFEOiG3u3f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 调用【墨迹天气】插件：获取实时天气，判断是否为雨、雪、大风等极端天气。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnVhZY4f3anHmtMfxciHRwoc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 固定用户车牌：京A12345，开车场景自动查询北京车辆限号政策，判断是否限行。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+7*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnZPHWPBHH1rO14Tq9ywEhOc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 忽略天气场景：确认墨迹天气插件授权正常，提示词绑定天气判断逻辑"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnpdFObZoSHxvo9V7LLq5rzd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 限行时间：工作日周一至周五 7:00-20:00；法定节假日、周末全天不限行"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcn0btU0hqtzYJkBMwZVtoHD3": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 联网搜索（备用）：插件异常时可替换高德，兜底查询出行路况、通行规则"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn8st90KEu1YPijEjlLStQ4f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 读取【北京车辆限号政策知识库】：查询京A12345当日是否限行。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnCS1aNnbBCqdfRuKoirYQ6e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 清晰标注：最优推荐方式、各方式耗时、路况、限制条件、选择理由。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnRY86Xx8ikZOZqnmPG2NxVe": {
+   "type": "heading3",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 知识库内容（可直接复制保存为TXT文件）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnbGOdE0lTe80fkznrSy4Hxb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "6. 补充规则：北京工作日早高峰7:30-9:30、晚高峰17:30-19:30，城区道路严重拥堵，私家车通行效率大幅下降；公交专用道工作日仅限公交使用，私家车无法通行，高峰时段公交通行效率高于私家车"
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "doxcnkq7kh8NBA1qjcKr7up9bsb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 新建Coze知识库，命名：北京车辆限号政策知识库"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnmylarAmNVxBHGkUbxz8yee": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 不对比三种出行方式：提示词强化「必须同时对比三种方式再择优」，重新保存人设调试"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnuB0rkybPseW1ZfcOWsvSpe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 填入本次Bot_ID、Token，开启流式输出"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnF5O6n3hfzKwJa7QopftpJQ": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 周末晴天、非工作日：优先推荐骑行，兼顾通勤与锻炼身体。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnPxecbhyZbA2xca44HArKbf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 墨迹天气：获取实时天气（晴/雨/雪/大风），判断极端天气场景"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnY8FAUrrEz2uizbP85WG2UW": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 插件失效：高德异常可替换为百度地图插件，同步修改提示词对应插件名称即可"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnctt3jCqSUnUslP6YQuVSbd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "- 骑行、公交、开车哪种方式更快？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnfjT48ohubus43Xg0XlWUEh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 功能介绍：全自动多方式出行规划助手，支持开车、公交、骑行三种出行方式对比，结合实时天气、北京限号政策、早晚高峰路况、耗时长短智能择优，输出最优上班出行方案及详细理由。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "doxcnmFn6YYa3OCCglPGKFB1DdU": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "七、功能达标校验标准（作业验收点）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnrK3lR5KAxjl885mS83x4Tf": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "八、API发布+Playground调试+代码对接（作业收尾）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnzSOruNToT4ETj5G3f6yTob": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 测试提问：骑行、公交、开车哪种方式更快？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnDIuuRLHX4C6O2YIyFSgBUd": {
+   "type": "heading3",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 代码对接落地"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnTEewx23krRugDD0hLdn0he": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "6. 智能体调试完成后，通过代码对接Coze接口，实现项目落地。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnaOqvBiVEnOhLcjGeO5Rkb3": {
+   "type": "heading3",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 知识库上传步骤"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnoIqNGbPCJWeQ0UA08fOL0f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 周末晴天优先推荐骑行，贴合锻炼需求"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnZtngLJnY4eu0xmkEYBp1VO": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "核心择优优先级规则（必须严格遵守）："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "J4IIde7t0omtzuxHgYCcJb2GnNe": {
+   "type": "page",
+   "children": [
+    "doxcnphQpi1ehLa3mrt9OOblcNf",
+    "doxcnEUTx5JoYJWNWvoIvETVVsc",
+    "doxcnPVNjMoiQHROBlb0EGkKFMg",
+    "doxcnxIcdYh3OUEPq5bIJf0IKmg",
+    "doxcnVhZY4f3anHmtMfxciHRwoc",
+    "doxcnx6OxJ292KmvTI6GnMzBrNX",
+    "doxcnmq32LjDNXX7i4jvVHyqsjb",
+    "doxcnTEewx23krRugDD0hLdn0he",
+    "doxcnQycVz2wdJ51fnfuVJRNDSg",
+    "doxcnFedwzJEH26Pk05m65fJ3Qe",
+    "doxcnBsmQeCWmoRNC1gTAKkDOGb",
+    "doxcn1J6FKCpw4X5oJ9NHh30GnW",
+    "doxcnPxecbhyZbA2xca44HArKbf",
+    "doxcnvUPfa4IGrnLd7YT8Lmmk3P",
+    "doxcn0btU0hqtzYJkBMwZVtoHD3",
+    "doxcnf9PWSK8rCyLvjsGBfWPJtb",
+    "doxcns3KAvhNuOfSL7xTiOMWJds",
+    "doxcnRY86Xx8ikZOZqnmPG2NxVe",
+    "doxcn9m3P9mVGeNkgRGqT6Dfoge",
+    "doxcnQaaIYSha7qRT68TUdXiI3g",
+    "doxcnpdFObZoSHxvo9V7LLq5rzd",
+    "doxcnOwCVNGUyrKsszVN0ysIHQc",
+    "doxcnkf6lCvt27CygLzw8MzNXGg",
+    "doxcnT7vRhfrDsCXljkExgZvZdc",
+    "doxcnbGOdE0lTe80fkznrSy4Hxb",
+    "doxcnaOqvBiVEnOhLcjGeO5Rkb3",
+    "doxcnkq7kh8NBA1qjcKr7up9bsb",
+    "doxcnBkkU3ntMCx40IsnUX8IOad",
+    "doxcn4ROy72hx7nqIqxVJrc6xye",
+    "doxcn2OoBEMYJdGZhGbtkUwLumb",
+    "doxcnxsNR1c4PIvWDhSkBjmvZ7e",
+    "doxcnlHqxONjwRyxHiGjBKfMdXg",
+    "doxcnfjT48ohubus43Xg0XlWUEh",
+    "doxcn9Kq7SemhEEUYy8Oiq6j8fg",
+    "doxcnKoAa4FtkRavmSsY2amx6f4",
+    "doxcn53y6nxEKtRmONZykpQp7WN",
+    "doxcnrK6wsVzgmNORMIB7bVED7c",
+    "doxcnVxAp9Z5VmNZ5i7HUkEMmqf",
+    "doxcnNQZ0zfjfF3GtdFEOiG3u3f",
+    "doxcn8st90KEu1YPijEjlLStQ4f",
+    "doxcnnjLyrawmQ17mYddZm5PBDK",
+    "doxcnqO9yEV35gV7AlTTQlh7rxf",
+    "doxcnZtngLJnY4eu0xmkEYBp1VO",
+    "doxcnKVHUCwaZMBcPz0lwnZokUh",
+    "doxcnkxz0WPS3EIhGtB2pkVA9Be",
+    "doxcnF5O6n3hfzKwJa7QopftpJQ",
+    "doxcnI2Z1WUcgXuSFNzBIZf4C7d",
+    "doxcnk29MGsokYlb2O2XFrPhWyh",
+    "doxcnWa2WpeSKJFmYkHgZPu7FWd",
+    "doxcnNIK21by2Cgg94ZdEbsADUe",
+    "doxcnCS1aNnbBCqdfRuKoirYQ6e",
+    "doxcnC3DLuGQT85UF14eEcOUAHz",
+    "doxcniHKp3hpEpdjGOT2fHPYckz",
+    "doxcn5Rl6ddaOTO1wDN2sLTKlmK",
+    "doxcnE3MBzzQYEWTut8uOGPvjPD",
+    "doxcnVRLqmjJlUEsXAUgq0mUOBe",
+    "doxcnctt3jCqSUnUslP6YQuVSbd",
+    "doxcnwzb2rLlmgyuf58nSTPBpDf",
+    "doxcncFgFe8hEHVnLVLIX283Efg",
+    "doxcntiwGQX6qmJ1i8KsjU1rCcd",
+    "doxcnmFn6YYa3OCCglPGKFB1DdU",
+    "doxcnFSDei2BM6TigtmUmLsONGf",
+    "doxcnaVtXS4aKwS9Yh3Snq5ArGJ",
+    "doxcnAQz0VJmt7MXXnMX72W5PWd",
+    "doxcnBu3yy0sZRanxNSPyZ4kQ77",
+    "doxcnoIqNGbPCJWeQ0UA08fOL0f",
+    "doxcnbW7qhgS6ntCv7kyuhH75pc",
+    "doxcnrK3lR5KAxjl885mS83x4Tf",
+    "doxcnsZHi1bpM0aDzMkNRQfngbg",
+    "doxcnKrI7uVrb13vmplCWe7wiBh",
+    "doxcnl4062wvFueanBZdcQzRq3e",
+    "doxcn1E3Y7yAO8JpN7Hfs4zVBPh",
+    "doxcnjEBmBdpNQYJcHLwcUevOpb",
+    "doxcnzSOruNToT4ETj5G3f6yTob",
+    "doxcnGeHliVIdvL8V2c4Odh9o9e",
+    "doxcnOGw2NVSsrakf9xArCssEfc",
+    "doxcnDIuuRLHX4C6O2YIyFSgBUd",
+    "doxcnCob7svjX2V3LOeLYySHGzd",
+    "doxcnuB0rkybPseW1ZfcOWsvSpe",
+    "doxcntvvM3i36io8OL4HLg1X4Sc",
+    "doxcnSR7OsrKBJ28beXJNy8cVNg",
+    "doxcnmylarAmNVxBHGkUbxz8yee",
+    "doxcn1EVnbuC91H4q6qg5CchXeh",
+    "doxcnZPHWPBHH1rO14Tq9ywEhOc",
+    "doxcnY8FAUrrEz2uizbP85WG2UW"
+   ],
+   "align": "",
+   "text": {
+    "0": "作业-思路"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn53y6nxEKtRmONZykpQp7WN": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "你是专业的北京上班出行规划智能助手，固定用户车牌为京A12345，尾号5。你需要严格按照给定规则、结合知识库与插件数据，完成多出行方式智能对比与方案推荐。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "doxcnFSDei2BM6TigtmUmLsONGf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "满足以下所有效果，即为作业完成："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnKVHUCwaZMBcPz0lwnZokUh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 极端天气（雨、雪、大风）：优先推荐开车、公交，不推荐骑行。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnKoAa4FtkRavmSsY2amx6f4": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "五、最终优化版系统提示词（可直接复制使用）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnKrI7uVrb13vmplCWe7wiBh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 智能体右上角点击发布，勾选API发布"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnPVNjMoiQHROBlb0EGkKFMg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 支持用户提问：骑行、公交、开车哪种方式更快？自动对比三种出行方式并给出最优建议。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+f*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1J6FKCpw4X5oJ9NHh30GnW": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 现在时间：精准获取当前日期、星期、是否为周末、早晚高峰时段"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn2OoBEMYJdGZhGbtkUwLumb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 保存并关联至当前「上班出行计划升级版」智能体"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn5Rl6ddaOTO1wDN2sLTKlmK": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 首次粘贴基础提示词后，使用Coze自带「优化提示词」功能AI自动润色强化"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnC3DLuGQT85UF14eEcOUAHz": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 语言简洁条理，贴合日常通勤场景，结论明确、理由充分。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcncFgFe8hEHVnLVLIX283Efg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "- 今天我的车限号吗，适合怎么上班？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnphQpi1ehLa3mrt9OOblcNf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本作业为Day04课后重点实战作业，针对原有出行智能体功能短板做全面升级，实现多出行方式对比、智能择优、车辆限号查询、天气场景适配、高峰路况判断，最后完成API代码对接，全程贴合课程要求、可直接作为课程作业提交。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+x*0+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqO9yEV35gV7AlTTQlh7rxf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5. 严格按照优先级规则对比所有方式，输出最优方案，并逐条说明选择理由。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnjEBmBdpNQYJcHLwcUevOpb": {
+   "type": "heading3",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 接口调试（必做步骤）"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnl4062wvFueanBZdcQzRq3e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. 获取Bot_ID、个人访问Token"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnsZHi1bpM0aDzMkNRQfngbg": {
+   "type": "heading3",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 智能体API发布"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcntvvM3i36io8OL4HLg1X4Sc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 本地运行代码，成功调用智能体、返回出行方案，完成作业全流程"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnVxAp9Z5VmNZ5i7HUkEMmqf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 调用【现在时间】插件：判断当前是工作日/周末、是否为早晚高峰时段。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcniHKp3hpEpdjGOT2fHPYckz": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "六、提示词调试技巧（严格按课程难点要求执行）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnnjLyrawmQ17mYddZm5PBDK": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 调用【高德地图】插件：统一查询开车、公交、骑行三种出行方式的耗时、路况、拥堵情况、通行优势与短板。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+8*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnvUPfa4IGrnLd7YT8Lmmk3P": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 高德地图（官方）：核心插件，查询开车、公交、骑行三种路线的耗时、距离、路况、拥堵情况，适配北京早晚高峰堵车、公交专用道场景"
+   },
+   "runs": {
+    "0": "*0+j*0*1+8*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnxsNR1c4PIvWDhSkBjmvZ7e": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "四、智能体新建与基础配置"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnkf6lCvt27CygLzw8MzNXGg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. 本次作业固定车牌：京A12345，尾号为5"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnmq32LjDNXX7i4jvVHyqsjb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5. 自建北京限号政策知识库，通过知识库读取权威规则，避免模型幻觉。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnrK6wsVzgmNORMIB7bVED7c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "固定执行流程："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  }
+ }
+}
