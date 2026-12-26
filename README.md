@@ -2,6 +2,8 @@
 
 [阅读站点](https://ihong-he.github.io/ai-note/) · [飞书原始目录](https://ncnras7pzxy3.feishu.cn/wiki/Xr79wuytmiTfPGkUSVNcTxwMnid) · [构建记录](https://github.com/ihong-he/ai-note/actions/workflows/pages.yml)
 
+[![AI 应用与智能体开发讲义首页，展示导航和七章课程目录](./assets/homepage.png)](https://ihong-he.github.io/ai-note/)
+
 博学谷「阶段一 · VibeCoding 讲义」的 VitePress 阅读站。7 章与第 4 章的《作业-思路》共 8 篇。正文、代码、普通表格、插图、PDF、视频保存在仓库内。第 4、5 章中的两张电子表格和第 5 章中的两个画板保留飞书原文定位链接。第 3 章示例中的疑似密钥已遮盖。原讲义与素材的权利归原作者所有。
 
 ## 本地开发
