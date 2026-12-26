@@ -33,6 +33,10 @@ async function test(width, height, dark=false) {
     await capture(name)
     const historyLink = mobile ? '.history-button' : '.VPNavBarMenu a[href$="history.html"]'
     assert.equal(await page.locator('.VPNavBar a:has-text("飞书总目录")').count(),0)
+    const activityLink = mobile ? '.VPNavBar a[aria-label="打卡与统计"]' : '.VPNavBarMenu a[href$="activity.html"]'
+    await click(activityLink)
+    await page.waitForSelector('.goal-dial')
+    await capture(name+'-activity')
     await click(historyLink)
     await page.waitForSelector('.records-empty')
     await page.waitForSelector('.record-tabs a[aria-current]')
@@ -146,7 +150,73 @@ async function test(width, height, dark=false) {
     await page.close()
   }
 }
+async function checkActivity() {
+  const page = await browser.newPage({timezoneId:'Asia/Shanghai',viewport:{width:1440,height:1080}})
+  page.setDefaultTimeout(9000)
+  page.on('pageerror', error=>errors.push(error.message))
+  const read = ()=>page.evaluate(()=>JSON.parse(localStorage.getItem('ai-note.activity.v1')))
+  const clock = page.clock
+  const link = '.VPNavBarMenu a[href$="activity.html"]'
+  try {
+    await clock.install({time:new Date('2026-12-25T23:52:00+08:00')})
+    await page.goto(home+'activity.html')
+    await page.waitForSelector('.goal-dial')
+    await page.selectOption('.goal-setting select','5')
+    await page.click('.activity-start')
+    await page.waitForSelector('.daily-link')
+    await clock.runFor(20000)
+    const first = '2026-12-25'
+    assert.equal((await read()).days[first].articles.chap01.reads,0)
+    await clock.runFor(130000)
+    const paused = (await read()).days[first].articles.chap01
+    assert.equal(paused.reads,1)
+    assert(paused.ms>=120000 && paused.ms<125000)
+    await clock.runFor(15000)
+    assert.equal((await read()).days[first].articles.chap01.ms,paused.ms)
+    for(let i=0; i<3; i++){
+      await page.keyboard.press('Shift')
+      await clock.runFor(65000)
+    }
+    assert.equal((await read()).days[first].goal,5)
+    await page.click(link)
+    await page.waitForSelector('.goal-dial svg')
+    await page.selectOption('.goal-setting select','10')
+    assert.equal((await read()).days[first].goal,5)
+    await page.selectOption('.goal-setting select','5')
+    await page.click('.activity-start')
+    await page.waitForSelector('.daily-link')
+    for(let i=0; i<8; i++){
+      await page.keyboard.press('Shift')
+      await clock.runFor(65000)
+    }
+    await page.click(link)
+    await page.waitForSelector('.goal-dial svg')
+    const stats = await read()
+    assert.equal(stats.days[first].articles.chap01.reads,2)
+    assert.equal(stats.days['2026-12-26'].goal,5)
+    assert.equal(await page.locator('.activity-grid .done').count(),2)
+    assert.match(await page.locator('.activity-summary dd').first().innerText(),/2/)
+    await page.screenshot({path:'screens/activity-populated.png'})
+    await page.locator('.trend-switch button').last().click()
+    assert.equal(await page.locator('.trend-plot button').count(),30)
+    await page.locator('.activity-grid .done').first().click()
+    assert.match(await page.locator('.activity-table tbody').innerText(),/2 次/)
+    await page.locator('.month-controls button').first().click()
+    assert.equal(await page.locator('.activity-grid .done').count(),0)
+    await page.reload()
+    await page.waitForSelector('.goal-dial svg')
+    assert.equal(await page.locator('.activity-grid .done').count(),2)
+    console.log('Passed reading timer, inactivity, repeat reads, goal changes, midnight, streaks and daily totals')
+  } catch(error) {
+    await page.screenshot({path:'screens/activity-error.png'})
+    errors.push(error.stack)
+  } finally {
+    await page.close()
+  }
+}
+
 try{
+  await checkActivity()
   await test(1440,1080)
   await test(390,844)
   await test(1024,860,true)

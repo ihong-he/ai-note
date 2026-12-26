@@ -1,0 +1,201 @@
+.activity {
+  --muted: var(--vp-c-text-2);
+  --accent: var(--vp-c-brand-1);
+  --line: var(--vp-c-divider);
+  width: min(1056px, 100% - 64px);
+  margin: 0 auto;
+  padding: 36px 0 76px;
+  font-variant-numeric: tabular-nums;
+}
+.activity header, .goal-setting, .activity-start, .goal-cover, .month-controls,
+.calendar-key, .calendar-key span, .trend-switch, .stats-more {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.activity header { justify-content: space-between }
+.activity-head { margin-bottom: 21px }
+.activity h1 { font-size: 31px; line-height: 1.4; letter-spacing: -.03em; font-weight: 720 }
+.activity h2 { font-weight: 650; font-size: 18px; line-height: 1.45 }
+.goal-setting { position: relative; color: var(--muted); font-size: 14px }
+.activity select {
+  cursor: pointer;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: 14px;
+  padding: 6px 12px;
+  min-height: 36px;
+}
+.goal-setting select { padding-right: 32px; appearance: none }
+.goal-setting svg { position: absolute; right: 10px; pointer-events: none }
+.goal-cover {
+  --sky: #e4f6f0;
+  background: linear-gradient(90deg,var(--sky) 42%,transparent 74%),
+    url('./coast.svg') right center / auto 100% no-repeat,var(--sky);
+  gap: 30px;
+  padding: 30px 4%;
+  min-height: 192px;
+  border-radius: 20px;
+}
+.dark .goal-cover {
+  --sky: #123533;
+  background-blend-mode: normal,soft-light;
+}
+.goal-dial {
+  width: 126px;
+  height: 126px;
+  flex: none;
+  border-radius: 50%;
+  background: conic-gradient(var(--accent) var(--fill),#609b8e30 0);
+  padding: 10px;
+}
+.goal-dial span {
+  border-radius: 50%;
+  background: var(--sky);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: var(--muted);
+  font-size: 13px;
+}
+.goal-dial strong,.goal-dial svg { font-size: 29px; font-weight: 720; color: var(--accent); line-height: 1.3 }
+.goal-text h2 { font-size: 26px; letter-spacing: -.025em }
+.goal-text p { color: var(--muted); font-size: 14px; margin-top: 3px }
+.activity-start {
+  width: fit-content;
+  margin-top: 16px;
+  padding: 8px 18px;
+  border-radius: 10px;
+  background: #087565;
+  color: white;
+  font-weight: 550;
+  font-size: 14px;
+}
+.activity-start:hover { background: #065c51 }
+.activity-summary {
+  display: grid;
+  grid-template-columns: repeat(3,1fr) 1.5fr;
+  margin: 27px 0;
+}
+.activity-summary div { padding-left: 16% }
+.activity-summary div+div { border-left: 1px solid var(--line) }
+.activity-summary dt,.activity-trend p { font-size: 14px; color: var(--muted) }
+.activity-summary dd { font-size: 25px; font-weight: 680; line-height: 1.5 }
+.activity-summary small { font-size: 15px; font-weight: 500 }
+.activity-panels { display: grid; grid-template-columns: 43fr 57fr; gap: 20px }
+.activity-panel { border-radius: 16px; padding: 20px 24px; border: 1px solid var(--line); min-width: 0 }
+.activity-panel header { min-height: 36px }
+.month-controls { gap: 2px; font-size: 14px }
+.month-controls button { min-width: 30px; height: 32px; display: grid; place-items: center; border-radius: 8px }
+.month-controls button:hover:enabled, .activity-grid button:hover:enabled { outline: 1px solid var(--accent) }
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  margin: 14px 0;
+  gap: 5px;
+  justify-items: center;
+  font-size: 14px;
+}
+.activity-grid span { font-size: 12px; color: var(--muted) }
+.activity-grid button {
+  width: min(100%,36px);
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+.activity-grid .today { border-color: var(--accent); font-weight: 650 }
+.activity-grid .partial,.calendar-key span:nth-child(2)::before { background: var(--vp-c-brand-soft); color: var(--accent) }
+.activity-grid .done,.calendar-key span:first-child::before { background: #087565; color: white }
+.activity-grid button[aria-pressed=true] { outline: 2px solid var(--accent); outline-offset: 1px }
+.calendar-key { justify-content: center; gap: 20px; font-size: 12px; color: var(--muted) }
+.calendar-key span::before { content: ''; width: 11px; height: 11px; border-radius: 3px }
+.calendar-key span:last-child::before { border: 1px solid var(--accent) }
+.activity-trend { display: flex; flex-direction: column }
+.trend-switch { background: var(--vp-c-bg-soft); border-radius: 9px; gap: 0; padding: 3px }
+.trend-switch button { padding: 3px 11px; font-size: 13px; color: var(--muted); border-radius: 7px }
+.trend-switch button[aria-pressed=true] { background: var(--vp-c-bg); color: var(--accent); font-weight: 600; box-shadow: 0 1px 5px #102f3715 }
+.activity-trend p { margin: 16px 0 10px }
+.trend-plot {
+  display: flex;
+  flex: 1;
+  min-height: 140px;
+  margin-bottom: 32px;
+  background: linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 25%;
+  border-bottom: 1px solid var(--line);
+}
+.trend-plot button { flex: 1; position: relative; display: flex; align-items: flex-end; justify-content: center }
+.trend-plot i { width: 46%; max-width: 32px; background: var(--active-border); border-radius: 6px 6px 0 0 }
+.dense i { width: 68% }
+.trend-plot .done { background: var(--accent) }
+.trend-plot .empty { background: var(--quiet); opacity: .5 }
+.trend-plot button:hover,.trend-plot button[aria-pressed=true] { background: #6fc4b221 }
+.trend-plot small { position: absolute; top: calc(100% + 5px); white-space: nowrap; color: var(--muted); font-size: 12px }
+.dense button:first-child small { left: 0 }
+.dense button:last-child small { right: 0 }
+.activity-trend .trend-hint { font-size: 12px; margin: 12px 0 0 }
+.activity-table { margin-top: 20px }
+.activity-table select { margin-left: auto; font-size: 13px }
+.activity-table table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 14px }
+.activity-table th,.activity-table td { text-align: right; padding: 12px 4px; white-space: nowrap }
+.activity-table tr { border-top: 1px solid var(--line) }
+.activity-table tr>:first-child { white-space: normal; text-align: left; overflow-wrap: anywhere; width: 60% }
+.activity-table th,.activity-table small { font-weight: normal; font-size: 13px; color: var(--muted) }
+.activity-table a { font-size: 15px; font-weight: 560 }
+.activity-table small { display: block; margin-top: 3px }
+.activity-table a:hover,.stats-more,.all-dates { color: var(--accent) }
+.stats-more,.all-dates { font-size: 13px }
+.stats-more { margin: 12px auto 0 }
+.stats-empty { padding: 34px 0; text-align: center; font-size: 14px; color: var(--muted) }
+.activity-rules { font-size: 13px; color: var(--muted); margin: 20px 0 }
+.activity-rules summary { cursor: pointer }
+.activity-rules p { margin-top: 8px }
+@media(max-width: 940px) {
+  .activity { width: calc(100% - 40px) }
+  .activity-panels { grid-template-columns: 1fr 1fr; gap: 14px }
+  .activity-panel { padding: 16px }
+  .goal-cover { background-position: center,right -80px center; gap: 22px }
+  .activity-summary div { padding-left: 10% }
+}
+@media(max-width: 760px) {
+  .activity { padding: 21px 0 48px; width: calc(100% - 32px) }
+  .activity h1 { font-size: 24px }
+  .activity h2 { font-size: 16px }
+  .activity-head { margin-bottom: 15px }
+  .goal-setting { font-size: 12px; gap: 5px }
+  .goal-cover {
+    min-height: 0;
+    padding: 20px 16px 70px;
+    gap: 15px;
+    background: linear-gradient(var(--sky) calc(100% - 108px),transparent calc(100% - 56px)),
+      url('./coast.svg') right -34px bottom / auto 107px no-repeat,var(--sky);
+  }
+  .goal-dial { width: 87px; height: 87px; padding: 7px }
+  .goal-dial strong { font-size: 21px }
+  .goal-dial span { font-size: 11px }
+  .goal-text h2 { font-size: 19px }
+  .goal-text p { font-size: 12px }
+  .activity-start { margin-top: 9px; font-size: 13px; padding: 6px 14px }
+  .activity-summary { grid-template-columns: 1fr 1.3fr; gap: 12px 0; margin: 19px 0 }
+  .activity-summary div:nth-child(odd) { border: 0 }
+  .activity-summary dt { font-size: 13px }
+  .activity-summary dd { font-size: 20px }
+  .activity-panels { grid-template-columns: 1fr }
+  .activity-table { margin-top: 14px }
+  .activity-table header { flex-wrap: wrap }
+  .activity-table table,.activity-table a { font-size: 13px }
+  .activity-table small,.activity-table th { font-size: 11px }
+  .trend-plot small { font-size: 10px }
+  .activity-grid button { height: 37px }
+}
+@media(max-width: 370px) {
+  .activity h1 { font-size: 20px }
+  .activity-panel { padding: 12px }
+  .goal-cover { padding-inline: 9px; gap: 9px }
+  .goal-dial { width: 74px; height: 74px }
+  .goal-text h2 { font-size: 16px }
+  .activity-summary dd { font-size: 17px }
+}

@@ -135,4 +135,5 @@ export function setupReading(){
     document.documentElement.classList.remove('is-reading')
   })
   provide(key,{item,size,saved,recent,latest,focus,progress,message,toggle,removeRecord,clearHistory})
+  return {item,notify}
 }

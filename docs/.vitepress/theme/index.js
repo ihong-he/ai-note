@@ -6,6 +6,7 @@ import Viewer from './Viewer.vue'
 import Reader from './Reader.vue'
 import Icon from './Icon.vue'
 import { setupReading, useReading } from './reading'
+import { setupActivity } from './activity'
 import './style.css'
 import './home.css'
 import './reader.css'
@@ -28,7 +29,8 @@ export default {
     const { theme } = useData()
     const search = theme.value.search
     if (search?.provider === 'local') search.options.miniSearch.options.tokenize = tokenize
-    setupReading()
+    const reading = setupReading()
+    setupActivity(reading)
     onMounted(()=>markReady?.())
   },
   Layout: defineComponent({
@@ -36,9 +38,10 @@ export default {
       const {size,message}=useReading()
       return ()=>h('div',{class:'note-root',style:{'--reading-size':size.value+'px'}},[
         h(DefaultTheme.Layout, null, {
-          'nav-bar-content-after':()=>h('a',{
-            class:'history-button',href:withBase('/history.html'),'aria-label':'阅读记录'
-          },h(Icon,{name:'history',size:20})),
+          'nav-bar-content-after':()=>[
+            h('a',{class:'history-button',href:withBase('/history.html'),'aria-label':'阅读记录'},h(Icon,{name:'history',size:20})),
+            h('a',{class:'history-button',href:withBase('/activity.html'),'aria-label':'打卡与统计'},h(Icon,{name:'activity',size:20}))
+          ],
           'doc-before':()=>h(Reader),
           'sidebar-nav-before':()=>h('div',{class:'sidebar-label'},[h(Icon,{name:'layers',size:17}),'课程目录']),
           'layout-bottom':()=>[h(Viewer),message.value && h('div',{class:'note-status',role:'status'},message.value)]

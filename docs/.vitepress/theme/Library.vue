@@ -127,7 +127,7 @@ onBeforeUnmount(()=>{
     </div>
     <dialog ref="confirm" class="clear-dialog" aria-labelledby="clear-title">
       <h2 id="clear-title">清空全部阅读历史？</h2>
-      <p>将移除本浏览器中 {{recent.length}} 篇讲义的阅读记录和进度。收藏会保留，此操作无法撤销。</p>
+      <p>将移除本浏览器中 {{recent.length}} 篇讲义的阅读记录和进度。收藏和打卡统计会保留，此操作无法撤销。</p>
       <form method="dialog">
         <button autofocus>取消</button>
         <button class="danger" @click="clearHistory">确认清空</button>

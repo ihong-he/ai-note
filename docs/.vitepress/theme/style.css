@@ -16,7 +16,7 @@
 .note-root button:disabled{cursor:default;opacity:.45}
 .note-root .VPNavBarTitle a.title{font-size:19px;font-weight:730;letter-spacing:-.5px}
 .note-root .VPNavBarTitle .logo{width:31px;height:31px;margin-right:10px}
-:is(.course-home,.records-page) .VPNavBar .container{max-width:var(--page)}
+:is(.course-home,.records-page,.activity-page) .VPNavBar .container{max-width:var(--page)}
 .note-root .VPNavBar .divider-line{background:var(--vp-c-divider)}
 .history-button,.bookmark,.fold,.tools button,.title-filter button{
   display:inline-flex;align-items:center;justify-content:center;color:var(--vp-c-text-2);
@@ -35,10 +35,29 @@
   .note-root .VPNavBar.has-sidebar .DocSearch-Button{width:auto}
   .note-root .VPNavBar.has-sidebar .DocSearch-Button-Keys{display:none}
 }
-@media(max-width:767px){.history-button{margin:0 6px 0 0}}
+@media(max-width:767px){.history-button{margin:0}}
+@media(max-width:420px){.note-root .VPNavBar .content-body{column-gap:2px}}
 html:has(.viewer[open],.clear-dialog[open]){overflow:hidden}
 .viewer{border:none;padding:0;color:var(--vp-c-text-1);background:var(--vp-c-bg)}
 .nothing button{color:var(--vp-c-brand-1)}
 .note-status{position:fixed;bottom:10vh;left:50%;transform:translateX(-50%);background:var(--vp-c-text-1);color:var(--vp-c-bg);padding:9px 20px;border-radius:10px;z-index:60;font-size:14px;pointer-events:none}
 .nothing{display:grid;justify-items:center;gap:10px;text-align:center;padding:56px 18px;color:var(--vp-c-text-2);font-size:14px}
 .nothing strong{color:var(--vp-c-text-1);font-size:16px}
+
+.daily-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 auto 0 6px;
+  color: var(--vp-c-brand-1);
+  font-size: 13px;
+}
+.daily-link:hover { text-decoration: underline }
+@media(max-width: 520px) {
+  .reading-tools { flex-wrap: wrap }
+  .daily-link { order: 1; width: 100%; margin: 0 }
+}
+@media(min-width: 960px) and (max-width: 1179px) {
+  .note-root .VPNavBar.has-sidebar .DocSearch-Button { width: auto }
+  .note-root .VPNavBar.has-sidebar .DocSearch-Button-Keys { display: none }
+}

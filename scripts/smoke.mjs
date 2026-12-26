@@ -42,6 +42,7 @@ const home=await check('./','text/html',/id="catalog"/,html=>{
   assert(html.includes('href="/ai-note/history.html#saved"'),'Missing favorites link')
   if(process.env.EXPECTED_SEARCH)assert.equal(searchConfig(html).provider,process.env.EXPECTED_SEARCH,'Stale search provider')
 })
+await check('activity.html','text/html',/class="activity-head"/)
 await check('history.html','text/html',/class="record-tabs"/)
 const {provider,options}=searchConfig(home)
 console.log('Published search provider:',provider)

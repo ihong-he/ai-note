@@ -28,7 +28,8 @@ export default defineConfig({
     nav:[
       {text:'首页',link:'/'},
       {text:'阶段导航',items:menu,activeMatch:'^/(stages|lectures)/'},
-      {text:'阅读记录',link:'/history'}
+      {text:'阅读记录',link:'/history'},
+      {text:'打卡与统计',link:'/activity'}
     ],
     sidebar,
     socialLinks:[{icon:'github',link:'https://github.com/ihong-he/ai-note'}],
