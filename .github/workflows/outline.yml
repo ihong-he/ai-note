@@ -1,0 +1,52 @@
+name: Check public course structure
+on:
+  push:
+    paths: ['.github/workflows/outline.yml']
+permissions: {}
+jobs:
+  outline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          python3 -u - <<'PY'
+          """Read public Feishu lectures. No user login, private cookies or app keys."""
+          import re, json, http.cookiejar, urllib.request as req, urllib.parse as parse, time
+          root = 'Xr79wuytmiTfPGkUSVNcTxwMnid'
+          sid = '7682627759461371087'
+          base = 'https://ncnras7pzxy3.feishu.cn'
+          session=req.build_opener(req.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+          session.addheaders=[('User-Agent','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'),('Accept-Language','zh-CN,zh;q=0.9'),('Referer',base+'/wiki/'+root)]
+          def get(path, **params):
+              for n in range(5):
+                  try: return fetch(path, **params)
+                  except Exception:
+                      if n == 4: raise
+                      time.sleep(2**n)
+          def fetch(path, **params):
+              url=base+path+('?'+parse.urlencode(params) if params else '')
+              with session.open(url,timeout=50) as r: return r.read()
+          def children(w):
+              data=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=w,space_id=sid))['data'][w]
+              return data
+          
+          from concurrent.futures import ThreadPoolExecutor
+          import html
+          def inspect(w):
+              page=get('/wiki/'+w).decode()
+              ids=re.findall(r'["\x27](?:space_id|spaceId)["\x27]\s*:\s*["\x27]?(\d+)',html.unescape(page))
+              space=ids[0] if ids else sid
+              info=json.loads(get('/space/api/wiki/v2/tree/get_info/',wiki_token=w,space_id=space,with_space='true'))
+              print('ROOT',w,space,info.get('code'),re.findall(r'"(?:title|obj_token|obj_type|parent_wiki_token)":\s*("[^"]*"|\d+)',json.dumps(info.get('data'),ensure_ascii=False))[:14])
+              def show(t,prefix):
+                  j=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=t,space_id=space))
+                  if j.get('code'): print('ERROR',t,j.get('code'));return
+                  data=j['data'].get(t,[])
+                  for child in data:
+                      print(prefix, child['title'],child['wiki_token'],child['obj_type'],child.get('has_child'))
+                      if child.get('has_child') and len(prefix)<10 and w!='ApOTwD6ObinVhBkOyY3cvjj3nJe':show(child['wiki_token'],prefix+'--')
+              show(w,w[:4]+'-')
+          get('/wiki/'+root)
+          with ThreadPoolExecutor(3) as pool:
+              list(pool.map(inspect,["ApOTwD6ObinVhBkOyY3cvjj3nJe","OtJvwyC2iiZaCukCqBYcKRPanHc","TsW2wHZfCiaqePkCBlncRWbSnjf","WinXwYroPihDAzkLlkJcMAl3nkc","ONeaw8tU2i7RLCkgC1Qcb1Jmnih"]))
+          PY
