@@ -34,7 +34,10 @@ function inline(b){
           let url=val
           if(!safe(url))try{url=decodeURIComponent(val)}catch{}
           if(safe(url)){
-            s='<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
+            // The virtual machine manual displays a different URL from its link target.
+            const distinct=/^https?:\/\/[^\s<>"{}]+$/.test(value) && url!==value
+            s='<a href="'+safe(distinct?value:url)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
+            if(distinct)s+=' <a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">（原文另附链接 ↗）</a>'
           }
         }
       }
@@ -44,7 +47,7 @@ function inline(b){
     return html+autolink(part.slice(start))
   }).join('')
 }
-const languages={'C++':'cpp','Plain Text':'text',Apache:'text',JSON:'json',Java:'java',Bash:'bash',Python:'python',Markdown:'markdown',SQL:'sql',XML:'xml',HTML:'html',CSS:'css',JavaScript:'js',TypeScript:'ts',YAML:'yaml',Shell:'bash',Dockerfile:'docker'}
+const languages={'C++':'cpp','Plain Text':'text',Apache:'text',JSON:'json',Java:'java',Bash:'bash',Python:'python',Markdown:'markdown',SQL:'sql',XML:'xml',HTML:'html',CSS:'css',JavaScript:'js',TypeScript:'ts',YAML:'yaml',Shell:'bash',Dockerfile:'docker',PowerShell:'powershell',Properties:'properties',LaTeX:'latex',TOML:'toml',HTTP:'http',Verilog:'verilog',Nginx:'nginx'}
 const pair = (tag,content,attrs='') => '<'+tag+attrs+'>\n\n'+content+'\n\n</'+tag+'>'
 mkdirSync('docs/stages',{recursive:true})
 const stageLink=s=>'<a href="/ai-note/stages/'+s.id+'.html">'+esc(s.title)+'</a>'
@@ -105,7 +108,7 @@ for(const item of index){
       case 'code':{
         const code=raw(b.text)
         const fence='~'.repeat(Math.max(3,...Array.from(code.matchAll(/~+/g),m=>m[0].length+1)))
-        return fence+(languages[b.language]||'text')+'\n'+code+'\n'+fence+(raw(b.caption).trim()?'\n\n<p>'+text(raw(b.caption))+'</p>':'')
+        return fence+(languages[b.language]||languages[b.language?.toUpperCase()]||({python:'python',markdown:'markdown',bash:'bash'})[b.language]||'text')+'\n'+code+'\n'+fence+(raw(b.caption).trim()?'\n\n<p>'+text(raw(b.caption))+'</p>':'')
       }
       case 'image':{
         imageNo++
