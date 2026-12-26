@@ -24,7 +24,7 @@
 .recent-line button,.recent-line span{flex:none}
 .recent-line button{gap:3px;margin-left:auto}
 .recent-line button:hover,.notebook footer a:hover,.panel-intro a:hover,.recent-line a:hover{text-decoration:underline}
-#catalog{display:grid;grid-template-columns:clamp(270px,26vw,306px) minmax(0,1fr);gap:clamp(24px,3.2vw,44px);padding:32px 0 46px;scroll-margin-top:64px;align-items:start}
+#catalog{display:grid;grid-template-columns:clamp(278px,26vw,306px) minmax(0,1fr);gap:clamp(24px,3.2vw,44px);padding:32px 0 46px;scroll-margin-top:64px;align-items:start}
 .stage-side{position:sticky;top:84px;min-width:0}
 #catalog h2{gap:10px;min-height:36px;font-size:21px;font-weight:680;line-height:1.4}
 #catalog h2 svg{color:var(--vp-c-brand-1)}
@@ -77,7 +77,9 @@
   .hero-copy p{max-width:21em}
   .landscape::before{background-position:right -76px center}
   .notebook{width:calc(100% - 48px)}
-  .stage-choice{padding:10px;gap:10px}
+  .stage-choice{padding:10px;gap:9px}
+  .stage-choice strong{font-size:14px}
+  .stage-choice .badge{width:35px;height:35px;border-radius:10px}
   #catalog{grid-template-columns:252px minmax(0,1fr);gap:20px}
   .title-filter{width:170px}
 }
