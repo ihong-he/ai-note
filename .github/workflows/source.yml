@@ -12,38 +12,59 @@ jobs:
       - name: Check public chapter links
         run: |
           python3 - <<'PY'
-          import re,urllib.request as req, html, json, http.cookiejar
-          from urllib.parse import urlsplit
+          import re, json, http.cookiejar, urllib.request as req, urllib.parse as parse, time
           root = 'Xr79wuytmiTfPGkUSVNcTxwMnid'
+          sid = '7682627759461371087'
           base = 'https://ncnras7pzxy3.feishu.cn'
-          api = base + '/space/api/wiki/v2/tree/'
-          url = base+'/wiki/'+root
           session=req.build_opener(req.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-          session.addheaders=[('User-Agent','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'),('Accept-Language','zh-CN,zh;q=0.9'),('Referer',url)]
-          def get(link):
-              try:
-                  with session.open(link,timeout=30) as response:
-                      page = html.unescape(response.read().decode())
-                      print(response.status, urlsplit(response.geturl()).hostname, len(page))
-                      return page
-              except Exception as e:
-                  print(type(e).__name__,getattr(e,'code',''),urlsplit(getattr(e,'url','')).hostname)
-                  return ''
-          page=get(url)
-          print('Chapters',re.findall(r'chap0[1-7]_[^"<\\]{1,70}',page)[:14])
-          print('Wiki links', sorted(set(re.findall(r'/wiki/([A-Za-z0-9]{27})',page)))[:15])
-          print('Document data', sorted(set(re.findall(r'window\.([\w]+)\s*=',page)))[:100])
-          def space(page):
-              return re.findall(r'["\x27](?:space_id|spaceId)["\x27]\s*:\s*["\x27]?(\d+)',page)[:1]
-          info=get(api+'get_info/?with_space=true&wiki_token='+root)
-          def show(s):
-              try:
-                  j=json.loads(s)
-                  print(j.get('code'),list((j.get('data') or {}).keys())[:20])
-                  print(re.findall(r'"(?:title|wiki_token|obj_token|space_id|has_child)":\s*("[^"]*"|true|false)',s)[:65])
-              except Exception: print('No JSON')
-          show(info)
-          sid=space(info) or space(page)
-          print('Space',sid)
-          show(get(api+'get_node_child/?wiki_token='+root+('&space_id='+sid[0] if sid else '')))
+          session.addheaders=[('User-Agent','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'),('Accept-Language','zh-CN,zh;q=0.9'),('Referer',base+'/wiki/'+root)]
+          def get(path, **params):
+              url=base+path+('?'+parse.urlencode(params) if params else '')
+              with session.open(url,timeout=50) as r: return r.read()
+          def children(w):
+              data=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=w,space_id=sid))['data'][w]
+              return data
+          get('/wiki/'+root)
+          nodes=children(root)
+          print(type(nodes),list(nodes)[:4] if isinstance(nodes,dict) else list(nodes[0]))
+          def walk(o):
+              if isinstance(o,list):
+                  for v in o: yield from walk(v)
+              if isinstance(o,dict):
+                  if 'wiki_token' in o: yield o
+                  else:
+                      for v in o.values(): yield from walk(v)
+          for x in walk(nodes):
+              print(x['title'],x['wiki_token'],x['obj_token'],x['obj_type'])
+              if x.get('has_child'):
+                  for y in walk(children(x['wiki_token'])): print('sub',y['title'],y['wiki_token'],y['obj_token'],y['obj_type'],y.get('has_child'))
+          x=next(walk(nodes))
+          w=x['wiki_token']
+          doc=x['obj_token']
+          page=get('/wiki/'+w).decode()
+          print('html',len(page),page.count('block_map'),page.count('client_vars'))
+          for mode in (7,1):
+              j=json.loads(get('/space/api/docx/pages/client_vars',id=doc,mode=mode,limit=239,wiki_space_id=sid,container_type='wiki2.0',container_id=w))
+              print('doc',j.get('code'),j.get('msg'))
+              d=j.get('data') or {}
+              print(list(d)[:60])
+              print([(k,str(v)[:90]) for k,v in d.items() if 'cursor' in k or 'more' in k])
+              m=d.get('block_map',{})
+              print('blocks',len(m))
+              seen=set()
+              for b in m.values():
+                  a=b['data']
+                  t=a.get('type')
+                  if t not in seen:
+                      seen.add(t)
+                      print(t,list(a),str(a.get('text',''))[:340] if t in ('text','heading1','code') else '')
+                      if t=='image':
+                          im=a['image']
+                          print('image',list(im))
+                          for prefix in ['/space/api/box/stream/download/asynccode/','/space/api/box/stream/download/all/','/space/api/box/stream/preview/']:
+                              try:
+                                  data=get(prefix+im['token']+'/',mount_point='docx_image',mount_node_token=doc)
+                                  print('img',prefix,len(data),data[:15])
+                              except Exception as e: print(type(e).__name__)
+              if m: break
           PY
