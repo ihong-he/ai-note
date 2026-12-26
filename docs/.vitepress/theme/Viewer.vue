@@ -7,7 +7,7 @@ let photos=[], last
 const selector='.vp-doc img.lecture-image'
 function update(){
   modal.value?.close()
-  const slug=route.path.match(/\/(chap[\d-]+)/)?.[1]
+  const slug=route.path.match(/\/lectures\/((?:chap|s\d+-)[\d-]+)(?:\.html)?$/)?.[1]
   if(slug) try { localStorage.setItem('ai-note.last',slug) } catch {}
 }
 function show(i) {

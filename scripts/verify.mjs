@@ -3,6 +3,17 @@ import assert from 'node:assert/strict'
 const dist='docs/.vitepress/dist/'
 const catalog=JSON.parse(readFileSync('content/index.json'))
 const home=readFileSync(dist+'index.html','utf8')
+const course=JSON.parse(readFileSync('course/catalog.json'))
+const directories=new Map()
+assert.equal(new Set(catalog.map(i=>i.slug)).size,catalog.length)
+for(const stage of course.stages){
+  const path='stages/'+stage.id+'.html'
+  assert(home.includes('/ai-note/'+path),path+' missing from homepage')
+  assert(catalog.some(i=>i.stage===stage.id && !i.parent),stage.title+' empty')
+  const html=readFileSync(dist+path,'utf8')
+  assert(html.includes(course.url) && html.includes('/wiki/'+stage.token))
+  directories.set(stage.id,html)
+}
 const media=new Set()
 const videos=JSON.parse(readFileSync('content/attachments.json','utf8'))
 let count=0
@@ -11,6 +22,10 @@ for(const item of catalog){
   const html=readFileSync(dist+path,'utf8')
   const {blocks}=JSON.parse(readFileSync('content/'+item.slug+'.json'))
   assert(home.includes('/ai-note/'+path),path+' missing from homepage')
+  assert(directories.get(item.stage).includes('/ai-note/'+path),path+' missing from stage')
+  assert(html.includes('/ai-note/stages/'+item.stage+'.html'),path+' missing breadcrumb')
+  assert(html.includes(item.url),path+' missing source')
+  if(item.parent)assert(catalog.some(i=>i.stage===item.stage && i.slug===item.parent))
   const all=Object.values(blocks)
   const expected=t=>all.filter(b=>b.type===t).length
   assert.equal(all.length,item.blocks)

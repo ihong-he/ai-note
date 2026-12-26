@@ -30,7 +30,14 @@ async function check(path, type, pattern) {
   }
 }
 const home=await check('./','text/html',/id="catalog"/)
-for(const {slug,images} of index){
+const course=JSON.parse(readFileSync('course/catalog.json','utf8'))
+for(const stage of course.stages){
+  const path='stages/'+stage.id+'.html'
+  assert(home.includes(site.pathname+path))
+  const html=await check(path,'text/html',/class="origin"/)
+  for(const item of index.filter(i=>i.stage===stage.id))assert(html.includes(site.pathname+'lectures/'+item.slug+'.html'))
+}
+async function lecture({slug,images}){
   const path='lectures/'+slug+'.html'
   assert(home.includes(site.pathname+path))
   const html=await check(path,'text/html',/class="origin"/)
@@ -38,3 +45,7 @@ for(const {slug,images} of index){
   assert.equal(urls.length,images)
   if(images)await check(urls[0],'image/')
 }
+let next=0
+await Promise.all(Array.from({length:4},async()=>{
+  while(next<index.length) await lecture(index[next++])
+}))

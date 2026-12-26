@@ -2,9 +2,23 @@
 import { withBase } from 'vitepress'
 import items from '../../../content/index.json'
 import { ref, onMounted } from 'vue'
-const chapters = items.filter(i=>!i.parent)
+import course from '../../../course/catalog.json'
+import Contents from './Contents.vue'
+import { tree, stagePath, lecturePath } from '../../../course/navigation.mjs'
+const stages=course.stages.map(stage=>({
+  ...stage,
+  items:tree(items,stage.id),
+  count:items.filter(i=>(i.stage??1)===stage.id).length
+}))
+const topics=[
+  '提示词工程、Agent 开发与工作流编排',
+  'Python 语法、面向对象与数据库实战',
+  '从 Linux、Docker 到知识库检索与 LangGraph',
+  'Java、Spring Boot、MyBatis-Plus 与项目实战',
+  '服务治理、消息队列、分布式搜索与 Redis'
+]
 const recent = ref()
-const url = i => withBase('/lectures/'+i.slug+'.html')
+const url = i => withBase(lecturePath(i)+'.html')
 onMounted(()=>{
   try { recent.value=items.find(i=>i.slug===localStorage.getItem('ai-note.last')) } catch {}
 })
@@ -13,11 +27,11 @@ onMounted(()=>{
   <main class="notebook">
     <section class="cover">
       <div class="intro">
-        <div class="kicker"><span></span> 阶段一 &nbsp; / &nbsp; VibeCoding 讲义</div>
+        <div class="kicker"><span></span> 博学谷 &nbsp; / &nbsp; 五阶段课程讲义</div>
         <h1>AI 应用与<br>智能体开发</h1>
-        <p>从提示词工程、Agent 开发到工作流编排与项目实战</p>
+        <p>从第一个 AI 应用，到能检索知识、调用工具的微服务智能体</p>
         <div class="cta">
-          <a :href="url(recent||chapters[0])">{{ recent?'继续阅读':'从第一章开始' }} &nbsp; →</a>
+          <a :href="url(recent||items[0])">{{ recent?'继续阅读':'从阶段一开始' }} &nbsp; →</a>
           <a href="#catalog">浏览目录 ↓</a>
         </div>
       </div>
@@ -39,14 +53,21 @@ onMounted(()=>{
       </svg>
     </section>
     <section id="catalog">
-      <header><h2>课程目录</h2><span>{{ chapters.length }} 章 · {{ items.length }} 篇讲义</span></header>
-      <div class="chapters">
-        <article v-for="(item,i) in chapters" :key="item.slug">
-          <a :href="url(item)" class="chapter"><span class="number">{{String(i+1).padStart(2,'0')}}</span><strong>{{item.title.replace(/^chap\d+_/,'')}}</strong><span class="arr">↗</span></a>
-          <a class="sub" v-for="sub in items.filter(x=>x.parent===item.slug)" :href="url(sub)" :key="sub.slug">↳ &nbsp; {{sub.title}}</a>
-        </article>
-      </div>
+      <header><h2>课程目录</h2><span>{{stages.length}} 个阶段 · {{items.length}} 个页面</span></header>
+      <article v-for="(stage,i) in stages" :key="stage.id" class="unit" :id="'stage-'+stage.id">
+        <div class="unit-head">
+          <a :href="withBase(stagePath(stage)+'.html')" class="unit-link">
+            <span class="number">{{String(stage.id).padStart(2,'0')}}</span>
+            <span><strong>{{stage.title}}</strong><small>{{topics[i]}}</small></span>
+          </a>
+          <a class="enter" :href="withBase(stagePath(stage)+'.html')">{{stage.count}} 页 &nbsp; →</a>
+        </div>
+        <details>
+          <summary><span>展开目录<span class="sr-only">{{ stage.title }}</span></span><span>收起目录<span class="sr-only">{{ stage.title }}</span></span></summary>
+          <Contents :nodes="stage.items" class="chapters" />
+        </details>
+      </article>
     </section>
-    <footer>博学谷 · AI 应用与智能体开发 <a href="https://ncnras7pzxy3.feishu.cn/wiki/Xr79wuytmiTfPGkUSVNcTxwMnid" target="_blank" rel="noopener">飞书原始目录 ↗</a></footer>
+    <footer>博学谷 · {{course.title}} <a :href="course.url" target="_blank" rel="noopener">飞书总目录 ↗</a></footer>
   </main>
 </template>

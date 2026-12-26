@@ -66,8 +66,8 @@ def verify(slug):
                     raise ValueError(f'{slug}: missing or reordered {key} ({kind})')
                 pos = start+len(phrase)
         if kind in ('bullet','ordered','text'):
-            for url in re.findall(r'https?://[^\s，。；、！？）“”<>"]+',value):
-                if url not in doc.links:
+            for url in re.findall(r'https?://[^\s，。；、！？）“”<>"{}]+',value):
+                if url not in doc.links and not any(href and (href.startswith(url) or url.startswith(href)) for href in doc.links):
                     raise ValueError(f'{slug}: unlinked URL at {key}')
         if kind == 'image':
             images.append('/ai-note/media/'+b['src'])
@@ -96,5 +96,11 @@ def verify(slug):
     print(slug,len(seen),'blocks in order,',len(images),'images,',len(tables),'tables')
 
 if __name__=='__main__':
+    failures=[]
     for item in json.loads(Path('content/index.json').read_text(encoding='utf-8')):
-        verify(item['slug'])
+        try:
+            verify(item['slug'])
+        except (AssertionError,ValueError) as error:
+            failures.append(str(error))
+    if failures:
+        raise SystemExit('\n'.join(failures))

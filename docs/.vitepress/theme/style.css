@@ -50,3 +50,39 @@ html:has(.viewer[open]){overflow:hidden}
   .chapters{grid-template-columns:1fr}.chapters article{padding:12px 0}.cta{gap:16px;font-size:14px}.cta a:first-child{padding:11px 14px}
   .vp-doc .columns{display:block}
 }
+:root{--vp-sidebar-width:305px}
+.VPSidebarItem.level-0 .text{overflow-wrap:anywhere}
+.notebook .cover{padding:34px 5%}
+.notebook .intro h1{font-size:clamp(40px,4.3vw,62px);margin:16px 0}
+.notebook .intro p{max-width:28em;line-height:1.7}
+.notebook .graph{width:41%}
+.notebook #catalog{padding:32px 0 18px}
+#catalog header{padding-bottom:14px}
+.unit{position:relative;border-top:1px solid var(--vp-c-divider);scroll-margin-top:80px}
+.unit-head,.unit-link{display:flex;align-items:center;gap:16px}
+.unit-head{padding:20px 0;justify-content:space-between}
+.unit-link{flex:1;min-width:0}
+.unit-link strong{display:block;line-height:1.5;font-size:18px}
+.unit-link small{display:block;color:var(--vp-c-text-2);font-size:14px;margin-top:3px;line-height:1.6}
+.unit a:hover,.unit details summary:hover{color:var(--vp-c-brand-1)}
+.unit .enter{margin-left:92px;color:var(--vp-c-brand-1);font-weight:600;font-size:14px;white-space:nowrap}
+.unit summary{position:absolute;top:32px;right:88px;color:var(--vp-c-text-2);cursor:pointer;font-size:14px;user-select:none}
+.unit summary .sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.unit details:not([open]) summary>span+span,.unit details[open] summary>span:first-child{display:none}
+.unit .chapters{display:block;background:var(--vp-c-bg-soft);padding:12px 22px;border-radius:12px;margin:0 0 20px}
+.unit .chapter{font-weight:550;padding:6px 0;min-height:0;line-height:1.75}
+.unit .sub{margin:0;padding:4px 0}
+.unit ul ul{padding-left:22px}
+@media (max-width:1150px){
+  .unit-link strong{font-size:16px}
+  .unit-link small{font-size:13px}
+}
+@media (max-width:760px),(min-width:960px) and (max-width:1080px){
+  .unit-head{padding:16px 0 8px;align-items:flex-start;gap:8px}
+  .unit .enter{margin-left:0;font-size:13px;line-height:24px}
+  .unit-link{align-items:flex-start;gap:10px}
+  .unit .number{padding:3px 7px;font-size:12px}
+  .unit summary{position:static;width:fit-content;margin:0 0 12px 38px;font-size:13px}
+  .unit .chapters{padding:10px 16px}
+  .unit ul ul{padding-left:14px}
+}

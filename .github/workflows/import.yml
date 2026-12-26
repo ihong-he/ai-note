@@ -1,8 +1,6 @@
 name: Import public lectures
 on:
   workflow_dispatch:
-  push:
-    paths: ['.github/workflows/import.yml']
 permissions:
   contents: write
 concurrency:
@@ -19,7 +17,7 @@ jobs:
       - name: Fetch the public chapter tree, lessons and illustrations
         run: |
           python3 -m pip install --quiet Pillow requests
-          STAGES=2,3,4,5 python3 -u course/importer.py
+          python3 -u scripts/import.py
       - name: Save the complete snapshot
         run: |
           git config user.name 'github-actions[bot]'

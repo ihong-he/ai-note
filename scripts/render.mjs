@@ -1,7 +1,10 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 
+import {tree,label} from '../course/navigation.mjs'
+
 const load = name => JSON.parse(readFileSync('content/'+name+'.json','utf8'))
 const index = load('index')
+const course=JSON.parse(readFileSync('course/catalog.json','utf8'))
 let videos={}
 try { videos=load('attachments') } catch(e){ if(e.code!=='ENOENT')throw e }
 const output='docs/lectures/'
@@ -10,15 +13,18 @@ const esc = (s='') => String(s).replace(/[&<>"{}]/g, c=>'&#'+c.charCodeAt(0)+';'
 const raw = m => Object.values(m||{}).join('')
 const safe = s => /^https?:\/\//i.test(s||'') ? esc(s) : ''
 const text = s => esc(s).replace(/\r?\n/g,'<br>')
+const titleText=s=>s.replace(/[&<>"{}\x60*_~[\]$!#|\\:]/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\s*\n\s*/g,' ')
+const autolink=value=>value.split(/(https?:\/\/[^\s，。；、！？）“”<>"{}]+)/gi)
+  .map((v,i)=>i%2?'<a href="'+safe(v)+'" target="_blank" rel="noopener noreferrer">'+text(v)+'</a>':text(v)).join('')
 function inline(b){
   return Object.entries(b.text||{}).map(([key,part])=>{
     let start=0, html=''
     for(const [,attrs,len] of (b.runs?.[key]||'').matchAll(/((?:\*[a-z0-9]+)*)(?:\|[a-z0-9]+)?\+([a-z0-9]+)/g)){
       const end=start+parseInt(len,36)
       const value=part.slice(start,end)
-      let s=text(value), linked=false
-      for(const id of attrs.split('*').slice(1)){
-        const [name,val]=b.styles?.[parseInt(id,36)]||[]
+      const styles=attrs.split('*').slice(1).map(id=>b.styles?.[parseInt(id,36)]||[])
+      let s=styles.some(([name,val])=>name==='link' && val && val!=='false') ? text(value) : autolink(value)
+      for(const [name,val] of styles){
         if(!val||val==='false') continue
         if(name==='bold')s='<strong>'+s+'</strong>'
         if(name==='italic')s='<em>'+s+'</em>'
@@ -29,24 +35,32 @@ function inline(b){
           if(!safe(url))try{url=decodeURIComponent(val)}catch{}
           if(safe(url)){
             s='<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
-            linked=true
           }
         }
-      }
-      // Feishu often supplies only a link-id when the visible run is the URL.
-      if(!linked && /^https?:\/\/[^\s<>"{}]+$/i.test(value)){
-        s='<a href="'+safe(value)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
       }
       html+=s
       start=end
     }
-    return html+text(part.slice(start))
+    return html+autolink(part.slice(start))
   }).join('')
 }
-const languages={'C++':'cpp','Plain Text':'text',Apache:'text',JSON:'json',Java:'java',Bash:'bash',Python:'python',Markdown:'markdown'}
+const languages={'C++':'cpp','Plain Text':'text',Apache:'text',JSON:'json',Java:'java',Bash:'bash',Python:'python',Markdown:'markdown',SQL:'sql',XML:'xml',HTML:'html',CSS:'css',JavaScript:'js',TypeScript:'ts',YAML:'yaml',Shell:'bash',Dockerfile:'docker'}
 const pair = (tag,content,attrs='') => '<'+tag+attrs+'>\n\n'+content+'\n\n</'+tag+'>'
+mkdirSync('docs/stages',{recursive:true})
+const stageLink=s=>'<a href="/ai-note/stages/'+s.id+'.html">'+esc(s.title)+'</a>'
+const lectureLink=i=>'<a href="/ai-note/lectures/'+i.slug+'.html">'+esc(label(i))+'</a>'
+const parentLink='<a href="/ai-note/#catalog">'+esc(course.title)+'</a>'
+function contents(nodes) {
+  return '<ul>'+nodes.map(i=>'<li>'+lectureLink(i)+(i.children.length?contents(i.children):'')+'</li>').join('')+'</ul>'
+}
+for(const stage of course.stages){
+  const nodes=tree(index,stage.id)
+  const page=['# '+titleText(stage.title),'<div class="origin">'+parentLink+' / <a href="https://ncnras7pzxy3.feishu.cn/wiki/'+stage.token+'" target="_blank" rel="noopener">飞书原文 ↗</a></div>',contents(nodes)]
+  writeFileSync('docs/stages/'+stage.id+'.md',page.join('\n\n')+'\n')
+}
 for(const item of index){
   const {blocks,page}=load(item.slug)
+  const offset=Object.values(blocks).some(n=>n.type==='heading1')?1:0
   const seen=new Set()
   let imageNo=0, videoNo=0, heading=''
   function group(keys=[]){
@@ -72,11 +86,13 @@ for(const item of index){
     if(/^heading\d$/.test(t)){
       heading=raw(b.text).trim()
       if(!heading) return body()
-      const offset=Object.values(blocks).some(n=>n.type==='heading1')?1:0
-      const title=heading.replace(/[&<>"{}\x60*_~[\]$!#|\\:]/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\s*\n\s*/g,' ')
+      const title=titleText(heading)
       return '#'.repeat(Math.min(6,+t.slice(-1)+offset))+' '+title+'\n\n'+body()
     }
     switch(t){
+      case 'reference': return '<a class="embed" href="'+safe(item.url)+'" target="_blank" rel="noopener">打开飞书原件 · '+esc(item.title)+' ↗</a>'
+      case 'todo': return '<p>'+(b.done?'☑ ':'☐ ')+inline(b)+'</p>\n\n'+body()
+      case 'folder_manager':return body()
       case 'page':case 'view':case 'table_cell': return body()
       case 'synced_source': return pair('section','<p>'+inline(b)+'</p>\n\n'+body())
       case 'text': return (raw(b.text)?'<p>'+inline(b)+'</p>\n\n':'')+body()
@@ -107,6 +123,7 @@ for(const item of index){
         if(b.name?.endsWith('.mp4'))return original('查看视频示例 · '+b.name)
         return b.file?'<a class="embed" href="/ai-note/media/'+b.file+'">'+esc(b.name)+' ↓</a>':original(b.name)
       case 'sheet':return original('在飞书查看嵌入表格')
+      case 'iframe':return original('在飞书查看嵌入网页')
       case 'whiteboard':return original('在飞书查看画板')
       case 'bookmark':{
         const link=safe(b.bookmark.url||b.bookmark.link)
@@ -135,14 +152,22 @@ for(const item of index){
         })
         return pair('table',pair('tbody',rows.join('\n\n')))
       }
-      default: throw Error('Unexpected block: '+t)
+      default: throw Error(item.slug+' unexpected block '+t)
     }
   }
   const result=render(page)
   const missing=Object.keys(blocks).filter(k=>!seen.has(k))
   if(missing.length || imageNo!==item.images)throw Error(item.slug+' missing '+missing.length+' '+missing.slice(0,4).map(k=>blocks[k].type))
-  const links=index.filter(i=>i.parent===item.slug).map(i=>'[↳ '+i.title+'](./'+i.slug+'.md)').join('\n\n')
-  const header='# '+item.title.replace(/^chap(\d+)_/,'$1 · ')+'\n\n<div class="origin">博学谷 · 阶段一 &nbsp; / &nbsp; <a href="'+item.url+'" target="_blank" rel="noopener">飞书原文 ↗</a></div>'
+  const children=tree(index,item.stage??1,item.slug)
+  const links=children.length?contents(children):''
+  const stage=course.stages.find(s=>s.id===(item.stage??1))
+  const parents=[]
+  for(let child=item;child.parent;){
+    child=index.find(i=>i.slug===child.parent)
+    parents.unshift(lectureLink(child))
+  }
+  const crumbs=[parentLink,stageLink(stage),...parents,'<a href="'+safe(item.url)+'" target="_blank" rel="noopener">飞书原文 ↗</a>']
+  const header='# '+titleText(label(item))+'\n\n<div class="origin">'+crumbs.join(' / ')+'</div>'
   writeFileSync(output+item.slug+'.md',header+'\n\n'+links+'\n\n'+result+'\n')
   console.log(item.slug,seen.size,'blocks,',imageNo,'images')
 }

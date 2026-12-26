@@ -2,24 +2,35 @@ import { tokenize } from './tokenize.js'
 import { defineConfig } from 'vitepress'
 import { readFileSync } from 'node:fs'
 const catalog = JSON.parse(readFileSync(new URL('../../content/index.json', import.meta.url)))
-const link = item => '/lectures/' + item.slug
-const group = (prefix = '') => catalog.filter(i => i.parent === prefix).map(i => {
-  const items = group(i.slug)
-  const text = i.title.replace(/^chap(\d+)_/, '$1  ')
-  return { text, link: link(i), ...(items.length ? { items, collapsed:false } : {}) }
-})
+import { tree, label, stagePath, lecturePath } from '../../course/navigation.mjs'
+const course = JSON.parse(readFileSync(new URL('../../course/catalog.json', import.meta.url)))
+const escapeTitle = title => title.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+const group = nodes => nodes.map(item => ({
+  text:escapeTitle(label(item)), link:lecturePath(item),
+  ...(item.children.length ? {items:group(item.children), collapsed:true} : {})
+}))
+const menu = course.stages.map(stage=>({text:stage.title,link:stagePath(stage)}))
+const sidebar = course.stages.map((stage,i)=>({
+  ...menu[i], collapsed:true, items:group(tree(catalog, stage.id))
+}))
 
 export default defineConfig({
-  title: 'AI 应用与智能体开发',
+  title: course.title,
   lang: 'zh-CN',
   base: '/ai-note/',
-  description: '阶段一 · VibeCoding 讲义｜从 AI 应用开发到 Agent 与工作流项目实战',
+  description: '博学谷 AI 应用与智能体开发 · VibeCoding、Python 全栈、RAG、Java 工程化与微服务讲义',
+  buildConcurrency: 3,
+  vite: { build:{ reportCompressedSize:false } },
   head: [['link',{rel:'icon',href:'/ai-note/mark.svg'}]],
   markdown: { image:{lazyLoading:true}, lineNumbers:true },
   themeConfig:{
     siteTitle:'AI Note', logo:'/mark.svg',
-    nav:[{text:'首页',link:'/'},{text:'课程目录',link:'/#catalog'},{text:'阅读讲义',link:link(catalog[0]),activeMatch:'/lectures/'}],
-    sidebar:[{text:'阶段一 · VibeCoding',items:group()}],
+    nav:[
+      {text:'首页',link:'/'},
+      {text:'阶段导航',items:menu,activeMatch:'^/(stages|lectures)/'},
+      {text:'飞书总目录',link:course.url}
+    ],
+    sidebar,
     socialLinks:[{icon:'github',link:'https://github.com/ihong-he/ai-note'}],
     outline:{level:[2,4],label:'本页目录'},
     docFooter:{prev:'上一篇',next:'下一篇'},
