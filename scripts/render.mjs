@@ -15,7 +15,8 @@ function inline(b){
     let start=0, html=''
     for(const [,attrs,len] of (b.runs?.[key]||'').matchAll(/((?:\*[a-z0-9]+)*)(?:\|[a-z0-9]+)?\+([a-z0-9]+)/g)){
       const end=start+parseInt(len,36)
-      let s=text(part.slice(start,end))
+      const value=part.slice(start,end)
+      let s=text(value), linked=false
       for(const id of attrs.split('*').slice(1)){
         const [name,val]=b.styles?.[parseInt(id,36)]||[]
         if(!val||val==='false') continue
@@ -26,8 +27,15 @@ function inline(b){
         if(name==='link'){
           let url=val
           if(!safe(url))try{url=decodeURIComponent(val)}catch{}
-          if(safe(url))s='<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
+          if(safe(url)){
+            s='<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
+            linked=true
+          }
         }
+      }
+      // Feishu often supplies only a link-id when the visible run is the URL.
+      if(!linked && /^https?:\/\/[^\s<>"{}]+$/i.test(value)){
+        s='<a href="'+safe(value)+'" target="_blank" rel="noopener noreferrer">'+s+'</a>'
       }
       html+=s
       start=end
@@ -40,7 +48,7 @@ const pair = (tag,content,attrs='') => '<'+tag+attrs+'>\n\n'+content+'\n\n</'+ta
 for(const item of index){
   const {blocks,page}=load(item.slug)
   const seen=new Set()
-  let imageNo=0, heading=''
+  let imageNo=0, videoNo=0, heading=''
   function group(keys=[]){
     const result=[]
     for(let i=0;i<keys.length;){
@@ -91,7 +99,11 @@ for(const item of index){
         return '<figure><img class="lecture-image" loading="lazy" decoding="async" tabindex="0" role="button" :src="&quot;/ai-note/media/'+b.src+'&quot;" alt="'+esc(name)+'"'+size+'>'+(cap?'<figcaption>'+text(cap)+'</figcaption>':'')+'</figure>'
       }
       case 'file':
-        if(videos[id] && /^[0-9a-f]{24}\.mp4$/.test(videos[id])) return '<video controls playsinline preload="metadata" style="width:100%" :src="&quot;/ai-note/media/'+videos[id]+'&quot;"></video>'
+        if(videos[id] && /^[0-9a-f]{24}\.mp4$/.test(videos[id])) {
+          const src='/ai-note/media/'+videos[id]
+          const title='视频示例 '+(++videoNo)
+          return '<figure><video controls playsinline preload="none" aria-label="'+title+'" style="width:100%;aspect-ratio:auto 16/9;background:#111" :src="&quot;'+src+'&quot;"></video><figcaption>'+title+' · <a href="'+src+'" download>下载原视频</a> · <a href="'+item.url+'#'+id+'" target="_blank" rel="noopener">在飞书中查看 ↗</a></figcaption></figure>'
+        }
         if(b.name?.endsWith('.mp4'))return original('查看视频示例 · '+b.name)
         return b.file?'<a class="embed" href="/ai-note/media/'+b.file+'">'+esc(b.name)+' ↓</a>':original(b.name)
       case 'sheet':return original('在飞书查看嵌入表格')
@@ -101,14 +113,23 @@ for(const item of index){
         return link?'<a class="embed" href="'+link+'" target="_blank" rel="noopener">'+esc(b.bookmark.title||b.bookmark.url)+' ↗</a>':original(b.bookmark.title||'原文链接')
       }
       case 'table':{
+        const covered=new Set()
         const rows=b.rows_id.map((r,i)=>{
           const tag=i===0&&b.header_row?'th':'td'
-          return pair('tr',b.columns_id.map(c=>{
+          return pair('tr',b.columns_id.map((c,j)=>{
             const cell=b.cell_set[r+c]
             if(!cell)return ''
             const key=cell.block_id||cell.id||cell
             if(!blocks[key])throw Error('Cell mapping '+JSON.stringify(cell))
+            // The grid includes empty placeholders below a rowspan and after a colspan.
+            if(covered.has(r+c)){
+              if(!seen.has(key) && render(key).trim()) throw Error('Nonempty merged cell '+key)
+              return ''
+            }
             const {row_span=1,col_span=1}=cell.merge_info||{}
+            for(let y=i;y<i+row_span;y++)for(let x=j;x<j+col_span;x++){
+              if(y!==i||x!==j)covered.add(b.rows_id[y]+b.columns_id[x])
+            }
             return pair(tag,render(key),' rowspan="'+row_span+'" colspan="'+col_span+'"')
           }).join('\n\n'))
         })
