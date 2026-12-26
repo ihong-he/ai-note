@@ -29,7 +29,7 @@ with TemporaryDirectory() as folder:
         if not ref.exists() or f.read_bytes()!=ref.read_bytes(): differences.append(f.name)
         images+=1
     print('Compared files:',images,'changed:',differences)
-    for (slug,node),(blocks,page) in zip(state['lectures'],state['docs']):
+    for (slug,parent,stage,node),(blocks,page) in zip(state['lectures'],state['docs']):
         attrs=Counter()
         for v in blocks.values():
             pool=((v.get('text') or {}).get('apool') or {}).get('numToAttrib') or {}

@@ -49,7 +49,17 @@ verify=runpy.run_path('scripts/verify-text.py')['verify']
 out=Path('docs/.vitepress/dist/lectures')
 out.mkdir(exist_ok=True,parents=True)
 revision='?audit='+os.getenv('GITHUB_SHA','manual')
-home=get(base+revision).text
+home=get(base+revision).content.decode('utf-8')
+catalog=json.loads(Path("course/catalog.json").read_text("utf-8"))
+for stage in catalog['stages']:
+    path='stages/'+str(stage['id'])+'.html'
+    assert '/ai-note/'+path in home
+    directory=get(base+path+revision).content.decode('utf-8')
+    assert stage['token'] in directory
+    for entry in load('index'):
+        if entry['stage']==stage['id']:
+            assert '/ai-note/lectures/'+entry['slug']+'.html' in directory
+print('Verified stage directories',len(catalog['stages']))
 files=set()
 expected=set(load('attachments').values())
 refs=0
