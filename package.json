@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs && node scripts/verify.mjs",
-    "preview": "vitepress preview docs"
+    "preview": "vitepress preview docs",
+    "prepare:docs": "node scripts/render.mjs",
+    "prebuild": "npm run prepare:docs",
+    "predev": "npm run prepare:docs"
   },
   "devDependencies": {
     "vitepress": "1.5.0",
