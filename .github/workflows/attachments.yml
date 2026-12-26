@@ -71,16 +71,16 @@ jobs:
           from pathlib import Path
           from hashlib import sha256
           refs={}
-          for x in nodes[3:6]:
+          for x in reversed(nodes[3:6]):
               m,_=read_doc(x)
               for k,b in m.items():
                   if b['type']=='file' and b['file']['name'].endswith('.mp4'):
                       f=b['file']
                       print('Video size', f['size'])
-                      if f['size']<95*1024**2:
+                      if int(f['size'])<95*1024**2:
                           try:
                               buf=get('/space/api/box/stream/download/all/'+f['token']+'/',mount_point='docx_file',mount_node_token=x['obj_token'])
-                              if buf[4:8]==b'ftyp' and len(buf)==f['size']:
+                              if buf[4:8]==b'ftyp' and len(buf)==int(f['size']):
                                   name=sha256(buf).hexdigest()[:24]+'.mp4'
                                   Path('docs/public/media',name).write_bytes(buf)
                                   refs[k]=name
@@ -94,7 +94,10 @@ jobs:
                       for hit in re.finditer(token,page):
                           print('Context tags',re.findall(r'[a-zA-Z_]+(?=[=:"])',page[max(0,hit.start()-130):hit.start()])[-8:])
                       if b['type']=='sheet':
-                          html=get('/sheets/'+token,sheet=b['token'].split('_')[1]).decode()
+                          try: html=fetch('/sheets/'+token,sheet=b['token'].split('_')[1]).decode()
+                          except Exception as e:
+                              print('In-document sheet',str(e))
+                              continue
                           print('Public sheet response',len(html),html.count('snapshot'),html.count('blockInfos'),html.count('sheetId'),html.count('client_vars'),html.count('<td'))
                           print('Sheet metadata fields', [s for s in set(re.findall(r'window\.([\w]+)\s*=',html)) if 'sheet' in s.lower() or 'data' in s.lower()])
                       else:
