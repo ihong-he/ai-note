@@ -1,3 +1,4 @@
+import { tokenize } from './tokenize.js'
 import { defineConfig } from 'vitepress'
 import { readFileSync } from 'node:fs'
 const catalog = JSON.parse(readFileSync(new URL('../../content/index.json', import.meta.url)))
@@ -25,6 +26,7 @@ export default defineConfig({
     sidebarMenuLabel:'章节',returnToTopLabel:'回到顶部',
     darkModeSwitchLabel:'切换外观',lightModeSwitchTitle:'切换至浅色',darkModeSwitchTitle:'切换至深色',
     search:{provider:'local',options:{
+      miniSearch:{options:{tokenize},searchOptions:{combineWith:'AND',prefix:true}},
       translations:{button:{buttonText:'搜索讲义',buttonAriaLabel:'搜索讲义'},modal:{noResultsText:'未找到结果',resetButtonTitle:'清空',footer:{selectText:'打开',navigateText:'选择',closeText:'关闭'}}}
     }}
   }

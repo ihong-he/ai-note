@@ -130,11 +130,22 @@ def write(name,value):
     (content/(name+'.json')).write_text(s+'\n',encoding='utf-8')
 
 index=[]
+videos={}
 for (slug,x),(m,page) in zip(lectures,docs):
     print('Export',slug,Counter(b['type'] for b in m.values()))
     blocks={k:convert(b,x['obj_token']) for k,b in m.items()}
+    for key,b in m.items():
+        if b['type']=='file' and b['file']['name'].lower().endswith('.mp4'):
+            f=b['file']
+            if int(f['size'])>=95*1024**2: raise ValueError('Video exceeds single-file budget')
+            data=get('/space/api/box/stream/download/all/'+f['token']+'/',mount_point='docx_file',mount_node_token=x['obj_token'])
+            if data[4:8]!=b'ftyp' or len(data)!=int(f['size']): raise ValueError('Invalid MP4')
+            name=sha256(data).hexdigest()[:24]+'.mp4'
+            (media/name).write_bytes(data)
+            videos[key]=name
     write(slug,dict(page=page,blocks=blocks))
     index.append(dict(slug=slug,title=x['title'],parent=slug.rpartition('-')[0],url=base+'/wiki/'+x['wiki_token'],
                       blocks=len(blocks),images=sum(b['type']=='image' for b in m.values())))
+write('attachments',videos)
 write('index',index)
 

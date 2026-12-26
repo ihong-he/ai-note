@@ -2,6 +2,8 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 
 const load = name => JSON.parse(readFileSync('content/'+name+'.json','utf8'))
 const index = load('index')
+let videos={}
+try { videos=load('attachments') } catch(e){ if(e.code!=='ENOENT')throw e }
 const output='docs/lectures/'
 mkdirSync(output,{recursive:true})
 const esc = (s='') => String(s).replace(/[&<>"{}]/g, c=>'&#'+c.charCodeAt(0)+';')
@@ -63,13 +65,14 @@ for(const item of index){
       heading=raw(b.text).trim()
       if(!heading) return body()
       const offset=Object.values(blocks).some(n=>n.type==='heading1')?1:0
-      const title=esc(heading).replace(/[\x60*_~[\]$!#|\\:]/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\s*\n\s*/g,' ')
+      const title=heading.replace(/[&<>"{}\x60*_~[\]$!#|\\:]/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\s*\n\s*/g,' ')
       return '#'.repeat(Math.min(6,+t.slice(-1)+offset))+' '+title+'\n\n'+body()
     }
     switch(t){
-      case 'page':case 'synced_source':case 'view':case 'table_cell': return body()
+      case 'page':case 'view':case 'table_cell': return body()
+      case 'synced_source': return pair('section','<p>'+inline(b)+'</p>\n\n'+body())
       case 'text': return (raw(b.text)?'<p>'+inline(b)+'</p>\n\n':'')+body()
-      case 'ordered':case 'bullet': return pair('li','<span>'+inline(b)+'</span>\n\n'+body())
+      case 'ordered':case 'bullet': return pair('li','<p>'+inline(b)+'</p>\n\n'+body())
       case 'quote_container':return pair('blockquote',body())
       case 'grid':return pair('div',body(),' class="columns"')
       case 'grid_column':return pair('div',body())
@@ -87,7 +90,10 @@ for(const item of index){
         const size=+b.width && +b.height?' width="'+Number(b.width)+'" height="'+Number(b.height)+'"':''
         return '<figure><img class="lecture-image" loading="lazy" decoding="async" tabindex="0" role="button" :src="&quot;/ai-note/media/'+b.src+'&quot;" alt="'+esc(name)+'"'+size+'>'+(cap?'<figcaption>'+text(cap)+'</figcaption>':'')+'</figure>'
       }
-      case 'file':return b.file?'<a class="embed" href="/ai-note/media/'+b.file+'">'+esc(b.name)+' ↓</a>':original(b.name)
+      case 'file':
+        if(videos[id] && /^[0-9a-f]{24}\.mp4$/.test(videos[id])) return '<video controls playsinline preload="metadata" style="width:100%" :src="&quot;/ai-note/media/'+videos[id]+'&quot;"></video>'
+        if(b.name?.endsWith('.mp4'))return original('查看视频示例 · '+b.name)
+        return b.file?'<a class="embed" href="/ai-note/media/'+b.file+'">'+esc(b.name)+' ↓</a>':original(b.name)
       case 'sheet':return original('在飞书查看嵌入表格')
       case 'whiteboard':return original('在飞书查看画板')
       case 'bookmark':{

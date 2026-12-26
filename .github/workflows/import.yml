@@ -1,9 +1,6 @@
 name: Import public lectures
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/import.py', '.github/workflows/import.yml']
 permissions:
   contents: write
 concurrency:
