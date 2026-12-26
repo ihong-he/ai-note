@@ -19,6 +19,12 @@ jobs:
           session=req.build_opener(req.HTTPCookieProcessor(http.cookiejar.CookieJar()))
           session.addheaders=[('User-Agent','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'),('Accept-Language','zh-CN,zh;q=0.9'),('Referer',base+'/wiki/'+root)]
           def get(path, **params):
+              for n in range(5):
+                  try: return fetch(path, **params)
+                  except Exception:
+                      if n == 4: raise
+                      time.sleep(2**n)
+          def fetch(path, **params):
               url=base+path+('?'+parse.urlencode(params) if params else '')
               with session.open(url,timeout=50) as r: return r.read()
           def children(w):
@@ -26,45 +32,50 @@ jobs:
               return data
           get('/wiki/'+root)
           nodes=children(root)
-          print(type(nodes),list(nodes)[:4] if isinstance(nodes,dict) else list(nodes[0]))
-          def walk(o):
-              if isinstance(o,list):
-                  for v in o: yield from walk(v)
-              if isinstance(o,dict):
-                  if 'wiki_token' in o: yield o
-                  else:
-                      for v in o.values(): yield from walk(v)
-          for x in walk(nodes):
-              print(x['title'],x['wiki_token'],x['obj_token'],x['obj_type'])
-              if x.get('has_child'):
-                  for y in walk(children(x['wiki_token'])): print('sub',y['title'],y['wiki_token'],y['obj_token'],y['obj_type'],y.get('has_child'))
-          x=next(walk(nodes))
-          w=x['wiki_token']
-          doc=x['obj_token']
-          page=get('/wiki/'+w).decode()
-          print('html',len(page),page.count('block_map'),page.count('client_vars'))
-          for mode in (7,1):
-              j=json.loads(get('/space/api/docx/pages/client_vars',id=doc,mode=mode,limit=239,wiki_space_id=sid,container_type='wiki2.0',container_id=w))
-              print('doc',j.get('code'),j.get('msg'))
-              d=j.get('data') or {}
-              print(list(d)[:60])
-              print([(k,str(v)[:90]) for k,v in d.items() if 'cursor' in k or 'more' in k])
-              m=d.get('block_map',{})
-              print('blocks',len(m))
+          from collections import Counter
+          def read_doc(x):
+              w=x['wiki_token']
+              doc=x['obj_token']
+              m={}
+              cursor=''
+              for i in range(100):
+                  params=dict(id=doc,mode=7,limit=239,wiki_space_id=sid,container_type='wiki2.0',container_id=w)
+                  if cursor: params['cursor']=cursor
+                  j=json.loads(get('/space/api/docx/pages/client_vars',**params))
+                  if j['code']: raise ValueError(j['code'])
+                  d=j['data']
+                  before=len(m)
+                  m.update({k:v['data'] for k,v in d['block_map'].items()})
+                  if not d.get('has_more'): break
+                  if len(m)==before or not d.get('cursor'): raise ValueError('cursor stalled')
+                  cursor=d['cursor']
+              else: raise ValueError('pagination')
+              page=next(k for k,b in m.items() if b['type']=='page')
               seen=set()
-              for b in m.values():
-                  a=b['data']
-                  t=a.get('type')
-                  if t not in seen:
-                      seen.add(t)
-                      print(t,list(a),str(a.get('text',''))[:340] if t in ('text','heading1','code') else '')
-                      if t=='image':
-                          im=a['image']
-                          print('image',list(im))
-                          for prefix in ['/space/api/box/stream/download/asynccode/','/space/api/box/stream/download/all/','/space/api/box/stream/preview/']:
-                              try:
-                                  data=get(prefix+im['token']+'/',mount_point='docx_image',mount_node_token=doc)
-                                  print('img',prefix,len(data),data[:15])
-                              except Exception as e: print(type(e).__name__)
-              if m: break
+              def visit(k):
+                  if k in seen: return
+                  seen.add(k)
+                  for child in m[k].get('children',[]): visit(child)
+              visit(page)
+              blocks={k:v for k,v in m.items() if k in seen}
+              print(x['title'],i+1,len(m),len(blocks),Counter(b['type'] for b in blocks.values()),sum(b.get('image',{}).get('size',0) or 0 for b in blocks.values()),flush=True)
+              return blocks,page
+          def outline(nodes,p='chap'):
+              for i,x in enumerate(nodes,1):
+                  slug=p+str(i).zfill(2)
+                  yield slug,x
+                  if x.get('has_child'): yield from outline(children(x['wiki_token']),slug+'-')
+          from concurrent.futures import ThreadPoolExecutor
+          attrs=Counter()
+          kinds=set()
+          with ThreadPoolExecutor(3) as ex:
+              for blocks,key in ex.map(read_doc,[x for _,x in outline(nodes)]):
+                  for a in blocks.values():
+                      t=a['type']
+                      attrs.update(v[0] for v in (a.get('text') or {}).get('apool',{}).get('numToAttrib',{}).values())
+                      if t not in kinds:
+                          kinds.add(t)
+                          print(t,[(k,str(v)[:85]) for k,v in a.items() if k not in ('author','parent_id','children','text','revisions','comments','locked','hidden','folded','image','cover','doc_info','area_comments')][:14])
+                  print('langs',Counter(str(a.get('language')) for a in blocks.values() if a['type']=='code'))
+          print(attrs)
           PY
