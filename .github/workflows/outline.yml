@@ -32,21 +32,27 @@ jobs:
           
           from concurrent.futures import ThreadPoolExecutor
           import html
-          def inspect(w):
-              page=get('/wiki/'+w).decode()
-              ids=re.findall(r'["\x27](?:space_id|spaceId)["\x27]\s*:\s*["\x27]?(\d+)',html.unescape(page))
-              space=ids[0] if ids else sid
-              info=json.loads(get('/space/api/wiki/v2/tree/get_info/',wiki_token=w,space_id=space,with_space='true'))
-              print('ROOT',w,space,info.get('code'),re.findall(r'"(?:title|obj_token|obj_type|parent_wiki_token)":\s*("[^"]*"|\d+)',json.dumps(info.get('data'),ensure_ascii=False))[:14])
-              def show(t,prefix):
-                  j=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=t,space_id=space))
-                  if j.get('code'): print('ERROR',t,j.get('code'));return
-                  data=j['data'].get(t,[])
-                  for child in data:
-                      print(prefix, child['title'],child['wiki_token'],child['obj_type'],child.get('has_child'))
-                      if child.get('has_child') and len(prefix)<10 and w!='ApOTwD6ObinVhBkOyY3cvjj3nJe':show(child['wiki_token'],prefix+'--')
-              show(w,w[:4]+'-')
+          def inspect(s):
+              w=s['token']
+              space=s['space']
+              page=html.unescape(get('/wiki/'+w).decode())
+              print('TITLE',s['id'],re.findall(r'<title.*?>(.*?)</title>',page)[:1],page.count("block_map"))
+              print('meta',w,[(k,re.findall('"'+k+r'"\s*:\s*("[^"]{0,70}"|\d+)',page)[:6]) for k in ('wiki_token','obj_token','obj_type','parent_wiki_token','wikiToken','objToken','parentWikiToken','space_id','wiki_title')])
+              for p in (dict(space_id=space,with_space='true',with_perm='true',expand_shortcut='true',need_shared='true',exclude_fields=5,with_deleted='true',wiki_token=w),dict(space_id=space,wiki_token=w)):
+                  j=json.loads(get('/space/api/wiki/v2/tree/get_info/',**p))
+                  print('info',w,j.get('code'),j.get('msg'),list((j.get('data') or {}).keys())[:8])
+                  if j.get('code')==0:
+                      print('detail',w,re.findall(r'"(?:title|obj_token|obj_type|parent_wiki_token|wiki_token)":\s*("[^"]*"|\d+)',json.dumps(j['data'],ensure_ascii=False))[:25])
+                      break
+              if s['id'] in (3,4):
+                  j=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=w,space_id=space))
+                  print('children',w,j.get('code'),list(j['data']),str(j['data'].get(w,''))[:90])
+                  for pat in ['"parent_wiki_token"', '"wiki_token"', '"obj_token"', '"wikiToken"', '"space_id"', '"spaceId"','"wiki_node"','"page_meta"']:
+                      start=page.find(pat)
+                      if start>=0:print('keys',w,pat,re.findall(r'"([a-zA-Z_]+)"\s*:',page[start-600:start+900])[:40])
+                  print('related titles',w,re.findall(r'"title"\s*:\s*"([^"]{1,65})"',page)[:20])
+                  print('page links',w,re.findall(r'<a [^>]*href="[^"]*/wiki/(\w{27})',page)[:16])
           get('/wiki/'+root)
           with ThreadPoolExecutor(3) as pool:
-              list(pool.map(inspect,["ApOTwD6ObinVhBkOyY3cvjj3nJe","OtJvwyC2iiZaCukCqBYcKRPanHc","TsW2wHZfCiaqePkCBlncRWbSnjf","WinXwYroPihDAzkLlkJcMAl3nkc","ONeaw8tU2i7RLCkgC1Qcb1Jmnih"]))
+              list(pool.map(inspect,[{"id":2,"title":"阶段二AI应用全栈开发基础讲义","token":"OtJvwyC2iiZaCukCqBYcKRPanHc","space":"7675284490071051553"},{"id":3,"title":"阶段三RAG智能体开发讲义","token":"TsW2wHZfCiaqePkCBlncRWbSnjf","space":"7675291870938811597"},{"id":4,"title":"阶段四_AI工程化-基础讲义","token":"WinXwYroPihDAzkLlkJcMAl3nkc","space":"7676307948536073395"},{"id":5,"title":"阶段五AI工程化-微服务智能体","token":"ONeaw8tU2i7RLCkgC1Qcb1Jmnih","space":"7677862570681846990"}]))
           PY
