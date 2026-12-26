@@ -1,0 +1,315 @@
+{
+ "page": "XDd1dA5Lzo0zCKxmAbKcIyUYnVe",
+ "blocks": {
+  "doxcnSrQrRzGYIjkvAjAXZrWUfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：关于Customer客户管理的Mapper接口、Service接口、Service实现、Controller的基本架构代码，自己准备，注意规范。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "doxcnYNRjgDFUdsMxnRsvUyg07J": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CustomerService"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcne3aDoP6XYbpmGPUq0xaEDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3ay9M4eBd4M7oC8jPCbdSd": {
+   "type": "callout",
+   "children": [
+    "doxcnROkSM6j9jBP7clTgtCcBLg"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "doxcnAKGtzP7lhKwRM6VkgWLfYc": {
+   "type": "callout",
+   "children": [
+    "doxcnIuC6ofOv6eE3YlwHwVIKBf"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnHe8qJUPPmYH8YRLupDg0ed": {
+   "type": "callout",
+   "children": [
+    "doxcnSrQrRzGYIjkvAjAXZrWUfg",
+    "doxcn3Y838hb6TTgVSzoc9yat2g",
+    "doxcnYNRjgDFUdsMxnRsvUyg07J",
+    "doxcnIPWNaSps8vid1s7YeH9VwG",
+    "doxcns500PL2opBpejubgarxjmc"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "doxcnHhn1VFHsutdRSUlR1uwQIp": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "完成商机管理中 客户管理-列表查询 的功能实现。 【选做】"
+   },
+   "runs": {
+    "0": "*0+8*0*1+9*0+8*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnLb9IImcWuTCqnxi17opXWg": {
+   "type": "callout",
+   "children": [
+    "doxcnrKvolFdsyJSPVjsma2hYAb"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnuryWP6UK74N8AbU0x9SE7e": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create table customer (\n  id int unsigned primary key auto_increment comment 'id, 主键',\n  phone varchar(11) not null unique comment '手机号',\n  name varchar(20) not null comment '客户姓名',\n  channel tinyint unsigned comment '渠道来源，1:线上活动, 2:推广介绍',\n  gender tinyint unsigned comment '性别，1:男, 2:女',\n  age tinyint unsigned comment '年龄',\n  wechat varchar(50) comment '微信号',\n  qq varchar(20) comment 'qq号',\n  degree tinyint unsigned comment '学历, 1:高中、2:中专、3:大专、4:本科、5:硕士、6:博士、7:其他',\n  job_status tinyint unsigned comment '在职情况, 1: 在职, 0: 离职',\n  subject tinyint unsigned comment '意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维',\n  course_id int unsigned comment '课程id',\n  business_id int unsigned comment '商机id',\n  create_time datetime comment '创建时间',\n  update_time datetime comment '修改时间'\n) comment '客户表';\n\n\ninsert into customer (id, phone, name, channel, gender, age, wechat, qq, degree, job_status, subject, course_id, business_id, create_time, update_time)\n  values (1,'13688889991','钱四',1,1,21,'wxdjjd92922','2345643236',4,2,2,9,7,'2025-06-21 18:16:35','2025-06-21 18:16:35'),\n  (2,'13800138002','李四',2,2,22,'lisi456','987654321',3,0,2,2,11,'2025-06-21 20:19:59','2025-06-21 20:19:59'),\n  (3,'13800138005','钱七',2,1,26,'qianqi777','321654987',3,1,2,2,14,'2025-06-21 21:27:25','2025-06-21 21:27:25'),\n  (4,'13800138010','王芳',1,2,25,'wangfang12','789123456',4,1,1,1,19,'2025-06-21 18:06:45','2025-06-21 18:31:20'),\n  (5,'15501101213','邓光明',1,1,22,'wx28392483','4532456',4,2,1,17,null,'2025-06-21 18:17:50','2025-06-21 18:31:25'),\n  (6,'13567210012','库明',1,1,22,'kujiaming1122','3353439142',4,2,1,1,null,'2025-06-21 21:55:50','2025-06-21 22:01:21'),\n  (7,'13800138012','张伟',2,1,26,'zhangwei456','654321987',4,1,1,4,21,'2025-06-22 15:18:04','2025-06-22 15:18:04');"
+   },
+   "runs": {
+    "0": "*0|q+1ae*0+35"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAXb5btipxsM2EzJ8ULwBor": {
+   "type": "image",
+   "align": "center",
+   "src": "0118400c5408a37534f23c8f.webp",
+   "width": 2555,
+   "height": 1391,
+   "caption": {}
+  },
+  "doxcnI0rFNqaid1BL2AQepsMJnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIuC6ofOv6eE3YlwHwVIKBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示1：既要查询客户基本信息，还要查询关联的课程名称，所以需要联查两个表：customer、course 。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnmkPpmxntu5iVWG43pC4n3f": {
+   "type": "heading1",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "独立完成日志列表查询业务"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcntVyGimOkPXl6FIusLWH3Vd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcns500PL2opBpejubgarxjmc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CustomerController"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "XDd1dA5Lzo0zCKxmAbKcIyUYnVe": {
+   "type": "page",
+   "children": [
+    "doxcnmkPpmxntu5iVWG43pC4n3f",
+    "doxcnHhn1VFHsutdRSUlR1uwQIp",
+    "doxcnQvtNxyT28Y55rf3byAgupd",
+    "doxcnqiGgHDJi8pLPlUx1Attime",
+    "doxcnuryWP6UK74N8AbU0x9SE7e",
+    "doxcntVyGimOkPXl6FIusLWH3Vd",
+    "doxcnGYVUZqdqLLKqv7JLj8mIjd",
+    "doxcnI0rFNqaid1BL2AQepsMJnf",
+    "doxcnHe8qJUPPmYH8YRLupDg0ed",
+    "doxcne3aDoP6XYbpmGPUq0xaEDf",
+    "doxcnAXb5btipxsM2EzJ8ULwBor",
+    "doxcnAKGtzP7lhKwRM6VkgWLfYc",
+    "doxcnLb9IImcWuTCqnxi17opXWg",
+    "doxcn3ay9M4eBd4M7oC8jPCbdSd",
+    "doxcn3ZjP4KyWaoWTPvffYxPUod"
+   ],
+   "align": "",
+   "text": {
+    "0": "作业"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn3ZjP4KyWaoWTPvffYxPUod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnROkSM6j9jBP7clTgtCcBLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示3：可以参照线索列表的查询形式。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnqiGgHDJi8pLPlUx1Attime": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户表的表结构及实体类如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnrKvolFdsyJSPVjsma2hYAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示2：前端传递的多个查询参数，可以封装到一个对象中，比如CustomerDto。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcn3Y838hb6TTgVSzoc9yat2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CustomerMapper"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnGYVUZqdqLLKqv7JLj8mIjd": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.qk.entity;\n\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n@Data\npublic class Customer {\n    private Integer id; // 客户ID, 主键\n    private String phone; // 手机号\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private String name; // 客户姓名\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // QQ号\n    private Integer degree; // 学历, 1:高中、2:中专、3:大专、4:本科、5:硕士、6:博士、7:其他\n    private Integer jobStatus; // 在职情况, 1: 在职, 0: 离职\n    private Integer subject; // 意向学科，1:AI智能应用开发(java), 2:AI大模型开发(python)，3:AI鸿蒙开发，4:AI大数据，5:AI嵌入式，6:AI测试，7:AI运维\n    private Integer courseId; // 课程ID\n    private Integer businessId; // 商机ID\n    private LocalDateTime createTime; // 创建时间\n    private LocalDateTime updateTime; // 修改时间\n}"
+   },
+   "runs": {
+    "0": "*0|7+2z*0+o*0*1+b*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+o*0*1+15*0|1+1*0*1+4*0+r*0*1+l*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+q*0*1+7*0|1+1*0*1+4*0+s*0*1+7*0|1+1*0*1+4*0+y*0*1+7*0|1+1*0*1+4*0+y*0*1+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIPWNaSps8vid1s7YeH9VwG": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CustomerServiceImpl"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnQvtNxyT28Y55rf3byAgupd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

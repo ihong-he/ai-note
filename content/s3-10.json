@@ -1,0 +1,7108 @@
+{
+ "page": "S6zwdcyRnoxOr4xV9h0cgqADn9o",
+ "blocks": {
+  "doxcn0TL1SscmgmRER3Gqt26kyd": {
+   "type": "image",
+   "align": "center",
+   "src": "ce6917febd4226b6f9bafd85.webp",
+   "width": 1089,
+   "height": 997,
+   "caption": {}
+  },
+  "doxcn0rwBrs6J1LuDI7Tvi1BXEe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档结构切分"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcntHLRIQ57cwJlMk4JUhX0zg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 子块 chunk 转 Document\nDocument(\n    id=str(chunk.id),\n    page_content=chunk.content,\n    metadata={\n        \"parent_id\": str(chunk.parent_id),\n        \"product_id\": chunk.product_id,\n    },\n)"
+   },
+   "runs": {
+    "0": "*0|8+5b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxJPH9d3K5M9FgTq5bNhTWf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZQ8FU3RFgUiKXFbaMttqs3"
+   ]
+  },
+  "doxcneSBUZWUcI6djBvdMWMYlrh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnth0Gg1fECwJ1hqDKKGxC1g"
+   ]
+  },
+  "doxcnw1Ocfr1RlrCp1E5bNn2Eae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据问题向量检索知识片段"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnExbL7ZhuPWSXAGS0VfmqFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于保险条款的标题本身就是条款的条例，属于专业词汇，而且具备重要意义，而标题下的内容通常就是条款内容。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnJpkIzd4kTKyXpnDgBKtMwc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "执行速度快、成本低，处理结果稳定"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnLl9T2bCjbBpnrdG0tkglde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，最终子块的结构为："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnMRkur3bAhY68RR2RcbQcrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn7usvaNxi6bWV0jpPCelW0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnV5r2UwhpcLlg324HgIEIQe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "使用正则表达式或程序规则识别标题编号、删除噪声并修正格式"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnXptqAoXiP4f4vyTUUb2mFm": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from uuid import UUID\n\nfrom sqlalchemy import ARRAY, BigInteger, String, Text\nfrom sqlalchemy.dialects.postgresql import UUID as PG_UUID\nfrom sqlalchemy.orm import Mapped, mapped_column\n\nfrom app.common.models import Base, CreateAtMixin\n\n\nclass ParentChunk(Base, CreateAtMixin):\n    \"\"\"父知识块\"\"\"\n\n    __tablename__ = \"parent_chunks\"\n\n    id: Mapped[UUID] = mapped_column(\n        PG_UUID(as_uuid=True),\n        primary_key=True,\n    )\n    product_id: Mapped[int] = mapped_column(BigInteger)\n    clause_name: Mapped[str] = mapped_column(String(300))\n    section_path: Mapped[list[str]] = mapped_column(\n        ARRAY(Text),\n        default=list,\n    )\n    content: Mapped[str] = mapped_column(Text)"
+   },
+   "runs": {
+    "0": "*0|a+7r*0+4*0*1+a*0|2+2*0*1+4*0|c+9q*0+1a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcneoBwRnwvhCNvUIlJq5Ie4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，需要注意的是，我们的保险商城包含的保险产品很多，每个产品都会有条款："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnmDgQ4m79xuwwB0VIi6Taih": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父块：存数据库，作用是保存完整的条款内容，用来返回给模型作为生成回答的上下文"
+   },
+   "runs": {
+    "0": "*0*1+2*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnVTabsFkBwbzzjzOX0JwdQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWMbQyAurDc2JgPSUci7qsf": {
+   "type": "image",
+   "align": "center",
+   "src": "ce6917febd4226b6f9bafd85.webp",
+   "width": 1089,
+   "height": 997,
+   "caption": {}
+  },
+  "doxcnJxhKpoHjZ9tfELLwqTFqXe": {
+   "type": "grid_column",
+   "children": [
+    "doxcntHLRIQ57cwJlMk4JUhX0zg"
+   ]
+  },
+  "doxcnRW3msJJc50U79kauTdFkJA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRhOHpMGzSdFODNBEGP5Xwj": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "需要注意的是，这里的目标不是让模型重新编写保险条款，而是只修正 Markdown 的标题层级、编号和段落结构。因此，提示词中必须明确要求模型保留原始条款内容。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "doxcnvSxepDJOguwBCsVMRhmLQg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户问题向量化"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnP1QmkazUPuAg74E9dPn5Bh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切分文档，得到条款片段"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnT50WvpDiG7MxyfjWPuG6xf": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5Sx1DFgTFN6X7YoOW1yPFb"
+   ]
+  },
+  "doxcnZJfJmu3uVAqzi6O2Uoqmyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在课前资料中的【资料\\08.保险条款】有一个data目录，其中就是所有的保险条款文件："
+   },
+   "runs": {
+    "0": "*0+8*0*1*2+a*0*1+1*0+3*0*3+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqbTobDaKWLIkcDotvI1eue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyJcOpkilTk52OFzbTWYjac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建知识库，也就是离线阶段，主要分成四步："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnB8fyLi9r39uN2i32QB33cg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCZx9CK2EBH5ZbqoDnCSWth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后续代码中我们就这个目录加载保险条款文件，不过，需要在clause_name前面拼接上路径，得到【./data/raw/kb/{clause_name}】这样的路径。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+b*0+b*0*2+r*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnMWeS1vjec187hAjekXEvGb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "原始PDF"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnYSy4gFDKQdxeArKrJ2QQ0b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 一、查询产品及条款\nfrom app.infra.database import AsyncSessionFactory\nfrom app.modules.product.service import ProductService\n\nasync with AsyncSessionFactory() as session:\n    service = ProductService(session)\n    # 查询\n    products= await service.list_products()\n\n# 取一个测试\nproduct = products[0]\nprint(product)"
+   },
+   "runs": {
+    "0": "*0+b*0*1|1+1*0+1e*0*1|1+1*0+1i*0*1|2+2*0+18*0*1|1+1*0+11*0*1|1+1*0+8*0*1|1+1*0+17*0*1|2+2*0+7*0*1|1+1*0+l*0*1|1+1*0+e"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcnn9PNJ8JMnO51RuKH0aGOic": {
+   "type": "table_cell",
+   "children": [
+    "doxcnWe0s724xBQBqbMat546cjf"
+   ]
+  },
+  "doxcnDcoggnRgouA6P66LdVPxIg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnbzucHTaryOKoNQyHQIVZVf",
+    "doxcn0N2CzpR7utQG8EGtmNcZQc"
+   ]
+  },
+  "doxcnI8DTZBz25DcqSKn08iPEwb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档加载和解析"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnUia9d1mY1319M4Nx44Dpme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7oYH4XuTjOlQ9TeJmWXAJh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档优化"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnB2hJc7RBxBSYBgDy7YYlhg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "解析的Markdown"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnBqHwEaSDi6LtPn8IPXbVSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切块到底该切多大呢？这可不能随意，因为我们要考虑两点："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnH0nPrJ0tBrmEwQTWYGJdoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子块：小片段，存入向量库，保证检索精度"
+   },
+   "runs": {
+    "0": "*0*1+2*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnM2t0KLadCOL8yUxnrxOTSc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "问题"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcngj6VR3zkA5mn6PeaZWWz54": {
+   "type": "image",
+   "align": "center",
+   "src": "b4144827669bb6419b386e84.webp",
+   "width": 1280,
+   "height": 940,
+   "caption": {}
+  },
+  "doxcnt6cZLmuGlQiFwrGSh06lAe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "耗时较长；条款增加或更新后需要重新处理"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnth0Gg1fECwJ1hqDKKGxC1g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "针对不同保险公司或条款模板分别编写转换逻辑"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn4nkontUPyMHxEtzNxOahL1": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档解析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnnmb83kroga0c2vsMWKIJQc": {
+   "type": "table_cell",
+   "children": [
+    "doxcngnDjS8dxZf2FFVoWHPbVnb"
+   ]
+  },
+  "doxcnpvsiYX9fqbAPlkzHxJQ0Jh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "product_id：条款片段所属的产品id"
+   },
+   "runs": {
+    "0": "*0*1+a*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnrWYldiLJ1qU970xo5FTzMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当从向量库检索出子块后，根据子块的parent_id去数据库查询其父块即可"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnthHpUAFSR3zc2rfG8dr3Kb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解析保险条款PDF文档，转为Markdown"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn2IucvLJNwuOGQpGqrOYJGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就先在Notebook中模拟这一过程，看看效果以及是否需要优化。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnEUn9eGiNCdSntBTtk0irKH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在【 】这一章，我们讲过文档切分的矛盾性："
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+1*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnvrapFo7eP7LM4UkWF84Bi3": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "向量库中只保存子块数据，用于相似度检索，确保检索精度。但同时要记录子块的parent_id"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnH9sHJrfM88RLuvFmEH6RZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结一下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnLywtUu85xi3XpvPZyx1hvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据片段生成答案"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn72VWGxgFmue82cO3ppoHNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id：父块的唯一标识"
+   },
+   "runs": {
+    "0": "*0*1+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVInCbS7NCT2ECWijXf3iJh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "结果最可控，适合少量文档"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnrHcAkCWxa4ujXhSrG1jI7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Notebook的第一个Cell中，编写查询逻辑："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnxqeW952HNLDtYfqHhTZw3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0N2CzpR7utQG8EGtmNcZQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnF1t2iGCIvJZilqjhqDyabg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解析结果如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnFKu3EgEbWuMnjYUf1ycJBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOaR7PB5LXlQ8goec6rVrLJ": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "构建知识库"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnf6U2I1n1MJEpoRQy31iEbh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 三、文档优化\nfrom langchain.chat_models import init_chat_model\n\nMARKDOWN_OPTIMIZATION_PROMPT = \"\"\"\n下面这份Markdown文档是从保险条款PDF解析得来，由于PDF中的各个小节是以表格形式存在，所以解析时出现错乱。你分析内容，帮我转为格式正确的Markdown，特别是标题编号要正确。\n- 标题等级要从1级标题开始，逐层增加，目录和文档名不计入标题等级。\n- 输出结果中不要包含正文开始之前的部分。\n- 输出结果只包含Markdown正文，不要解释或代码围栏。\n- 不要修改保险条款。\n\"\"\".strip()\n\nllm = init_chat_model(\n    \"deepseek-v4-flash\",\n    api_key=settings.llm.api_key,\n    extra_body={'thinking': {'type': 'disabled'}},\n    max_tokens=10000\n)\n\nresponse = llm.invoke([\n    {\"role\": \"system\", \"content\": MARKDOWN_OPTIMIZATION_PROMPT},\n    {\"role\": \"user\", \"content\": result.markdown},\n])\nmarkdown = response.content"
+   },
+   "runs": {
+    "0": "*0*1+8*0|m+gh*0+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhw6d6qiWGUFPB8piaFSR3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容格式多以复杂表格形式出现："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnkZAZN19A0E83o9iHPp2Zvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父块：大片段，存入数据库，保证知识完整度"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbzucHTaryOKoNQyHQIVZVf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "模型优化"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnxQgLuuzyG6Fi88iEx7oChg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "父块结构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnz3CR8BhSQcLsGfZ2qrUyvb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "规则清洗"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoeIhHuWCeDhcVNTPdu99Ct": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "处理方式"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnDsOYLbkSQfLyMOC7RbLgGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在notebooks/day09目录新建一个01.rag_pipeline.ipynb文件："
+   },
+   "runs": {
+    "0": "*0+1*0*1+f*0+6*0*1+l*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncUvDKtWU5CMfwppuswi4rg": {
+   "type": "quote_container",
+   "children": [
+    "doxcnLeUpJbzAi79uWj1jJG5RJg"
+   ]
+  },
+  "doxcnf3TnsBA2HOhK9DJtghMZOb": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcn2PGXwoWmGxGeVHwCfKvUfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnN3pLbCZ1yfUFzRM0bXnzPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVxtxHHCAI7nDShlJqDuvCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而这两点是矛盾的，RAG是根据整个chunk的语义生成一个向量，"
+   },
+   "runs": {
+    "0": "*0+f*0*1*2+g*0*2+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnomQSV3dq1WgOOaKS7m0Oqf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "section_path：章节路径"
+   },
+   "runs": {
+    "0": "*0*1+c*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnDgy32MflvDqFKRebgad1Kd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，由于保险条款本身的特殊性，实际上知识库的构建和检索会复杂很多。我们一步步来分析。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnFFHsr7yJhv0nB1MfZGMD3g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "逐份检查并手动调整标题、编号和表格"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnO0As6lIeRuX8ewuXD5MMcg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnP9zbw3U80hJiGElffYxIub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中的clause_name属性就是保险条款的名称。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUMJU0ePI96syQU0bCQboLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险条款都是复杂的PDF格式，在课前资料中的【资料\\08.保险条款\\data\\raw\\kb】中能看到这些条款："
+   },
+   "runs": {
+    "0": "*0+n*0*1*2+m*0+a"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnuVVfYmiNmOT6RehqUN0Knb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会增加调用时间和成本，还要防止模型改写原始条款内容"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn1c5A7c47dYGO6hK1zJqlwE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1cuZQsjiHg15L4XARQnA5d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一方面是把文档片段内容给LLM，让它生成答案。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn2uX93arKqoeNPPcHegdKAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQOCbc5wLr84J6faLccmkHK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们直接把这个model创建出来。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnXnGfiJuT1L4JPtZKSnsrcg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "product_id：条款片段所属的产品id"
+   },
+   "runs": {
+    "0": "*0*1+a*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnDZwvnSxwa9L8tfkRK54Rf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，原本的完整条款大块，我们称为父块；切分得来的小块，我们称为子块。为了确保检索精度，避免块过大，真正存入向量库的是子块。"
+   },
+   "runs": {
+    "0": "*0+h*0*1*2+2*0+d*0*1*2+2*0+g*0*3+9*0*1*3+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   }
+  },
+  "doxcnuXoSHY2HkUNcmafcGxdrQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6EHcWdiVipQQyEAyZjQGre": {
+   "type": "image",
+   "align": "center",
+   "src": "7f0b58ca7ace111fdcf1dcaa.webp",
+   "width": 785,
+   "height": 951,
+   "caption": {}
+  },
+  "doxcnWqOS5Wh7CEIgDWk8ClGemb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如：用户询问产品A的等待期条款，实际检索出了多个不同产品的等待期条款，那回答就不可能准确。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnl4ehFsTBuA9fEdbGzJ52ke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "另一方面是保留文档片段所属的保险条款信息，用于展示RAG的检索来源，让结果更可信。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnCCmHfJScilojTsL38Tiomh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnV5r2UwhpcLlg324HgIEIQe"
+   ]
+  },
+  "doxcnRloyIIWiiTqD2gThxjBsff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要解析保险条款，必须先拿到保险条款文件。我们必须查询products，拿到每个保险产品，以及对应的条款。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnUoPeHS1tRor4wVaPpsXA7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniUkcPU1mB4r7qOkn2wG0bh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnmeEHgv1bMwuW52kI9oxwhf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnyi7USyYCVXN9ixQZb6lCIf"
+   ]
+  },
+  "doxcnjlwyijTwyNWeY8KxCbO8Jf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而同类型产品，其保险条款会有很多相似内容。比如，重疾险都有等待期条款、免责条款等。全都存在一个向量库中。很可能存在用户询问A产品但检索出B产品条款的情况。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+g*0+h*0*2+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnv2NvO1ksLkPdEMqSBleQRg": {
+   "type": "image",
+   "align": "center",
+   "src": "895f9a04d909f639d92bea2d.webp",
+   "width": 981,
+   "height": 571,
+   "caption": {}
+  },
+  "doxcnyi7USyYCVXN9ixQZb6lCIf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "人工修正"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnzPjAJRsxsAAaB82hr0dTDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将其复制到你的项目根目录中："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnE1TXdhfYRIo8XTtL2RdZHg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "能够适应不同版式，对复杂和不规则结构的兼容性更好"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnb3dDmAe3HfrRfUPTnrRMrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们需要理清父块和子块的作用："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnmboZgCt7kUB5SBnnoe3Xch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQbebLyWbJrPc0SPJKAIbhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnegQXBXEhOb6PoXEa5toXMh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnEiFhHQvEN7gnKhexXo477g"
+   ]
+  },
+  "doxcn8QrW8Ir6PV2IRzTev8V6lg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOyvU1597R1esQGTSNWLkmd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将条款片段向量化"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn5Sjx5g9ZuL3hPi4NrQJPWu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id：子块的唯一标识"
+   },
+   "runs": {
+    "0": "*0*1+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhhnIlNseApC6tpY0ZSJqrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据前面的分析，保险知识库的完整的RAG流程是这样的："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn0YEMsLgOf4mcYmk4eoDdzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有的rag代码我们统一放到app.rag包，我们新建这个包，然后新建一个models.py文件："
+   },
+   "runs": {
+    "0": "*0+e*0*1+7*0+g*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3WB86bpPUNdC2QBnfqEtv6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险条款结构复杂，切分策略也很特殊。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnBw0VYuVFpIl6jogNJBZWHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEancINiuFBKDyFb9HmhVYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据前面的分析，我们需要把父块、子块分别入库，所以必须先弄清楚父块与子块的数据结构是怎样的。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnEiFhHQvEN7gnKhexXo477g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "每出现一种新模板都要重新开发和维护，通用性较差"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnnng5u3lYtnknNW4lLzItHc": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcn6mM7KKwAc91okkI8ueSe9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先说子块，用于向量检索，所以字段非常简单："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn9X6P8c5ObpMJ6lNLrJ3gwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnD0jJnJ0ksHbauXz4gMm4Wf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE \"parent_chunks\" (\n        \"id\" UUID NOT NULL,\n        \"product_id\" BIGINT NOT NULL,\n        \"section_path\" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],\n        \"content\" TEXT NOT NULL,\n        \"created_at\" TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,\n        \"clause_name\" VARCHAR(300) NOT NULL,\n        PRIMARY KEY (\"id\")\n)"
+   },
+   "runs": {
+    "0": "*0|8+9b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNapYACkeKmdbofqz7STuJw": {
+   "type": "table_cell",
+   "children": [
+    "doxcnM2t0KLadCOL8yUxnrxOTSc"
+   ]
+  },
+  "doxcn1efls5wxEuQdeBK3AsTxsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们在 Notebook 中写一个测试。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnDdaDBaDCX3x2ccHNVFr4Yd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrRnfLueXIUK2QZHobeX2Rd": {
+   "type": "grid_column",
+   "children": [
+    "doxcn8YjUifsbGeJnjCIZY4Qhog"
+   ]
+  },
+  "doxcnQIsfhmTXfmqwZ68dCSlHPd": {
+   "type": "image",
+   "align": "center",
+   "src": "0c499fc55fbc20dbf0edd4bf.webp",
+   "width": 1484,
+   "height": 892,
+   "caption": {}
+  },
+  "doxcnZQ8FU3RFgUiKXFbaMttqs3": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "优点"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnpks02q9COnbDrqknI4nMTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存入向量库"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnxuarZqqw5ECdMhQBpQIyGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父块不存入向量库，而是存入普通数据库，比如PostgreSql"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcn5y0aPrkRDwXeRLnrITov0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnb9S2vYjwEdQYOhVFfVMXJc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 二、文档解析\nfrom mineru import MinerU\nfrom app.core.config import settings\n\n# 创建客户端，Precision 模式，需要Token\nclient = MinerU(settings.rag.mineru_token)\n# 解析文件\nresult = client.extract(f\"../../data/raw/kb/{product.clause_name}\")"
+   },
+   "runs": {
+    "0": "*0+8*0*1|1+1*0+p*0*1|1+1*0+10*0*1|2+2*0+s*0*1|1+1*0+16*0*1|1+1*0+6*0*1|1+1*0+1v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbXcyuXlCfT4i1z8x9xeg5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2o4mNBtbCFHthYH9V5gfjd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chunk越大，噪音越多，语义越不精准，检索精度就低；但同时语义完整度就越高"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnjAFThrqw3NISNWfdxdXgxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "检索回答，也就是在线阶段，分为三步："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcn6X2y1Bz2M2Ue0Tqw3CsEhd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"id\": 1,\n  \"name\": \"达尔文宝贝计划12号\",\n  \"clause_name\": \"信美相互星辰守护B款少儿重疾险条款.pdf\",\n  \"category\": \"critical_illness\",\n  \"insurer\": \"信美人寿相互保险社\",\n  \"image_url\": \"https://files.huizecdn.com/file3/M00/91/12/rBYA3Gi1gZ2AXaFJxRhbPg411.png\",\n  \"description\": \"117种重疾+28种中症+45种轻症，少儿重疾保障灵活。\",\n  \"min_premium\": \"285.30\",\n  \"max_premium\": \"2501.83\",\n  \"target_group\": \"0-17周岁\",\n  \"highlights\": [\n    \"117种重疾\",\n    \"少儿保障\",\n    \"可选投保人豁免\"\n  ],\n  \"status\": \"active\"\n}"
+   },
+   "runs": {
+    "0": "*0|h+ce*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUP68j1pHGSRarJBPDiqJwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngnDjS8dxZf2FFVoWHPbVnb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "模板化处理"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoYakrsWMFJ9RVsgi7i1Lqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBQnYVlniUIns9nxirnVCKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJ62zqn3aj26sKnxY2LsZuZ": {
+   "type": "table_cell",
+   "children": [
+    "doxcnE1TXdhfYRIo8XTtL2RdZHg"
+   ]
+  },
+  "doxcnXFXEz2trsgZcxkSaIAF0Oe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJpkIzd4kTKyXpnDgBKtMwc"
+   ]
+  },
+  "doxcn8ojnhTlcnNHHMPjeUOVk4g": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnBSsPSBlTiX7A0gDV8KyDKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实解决思路并不复杂："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnK77gKKUtc1GOpW1v9be2df": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhr9MhAYaNAZ5I1fpVRcqad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "PDF文档解析依然使用前面学习过的mineru，我们先在Notebook中试试看："
+   },
+   "runs": {
+    "0": "*0+h*0*1+6*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnigZ6jwGbSSt0QkaHtlFEhf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "方案"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnqLDvymXei0vB5G2KDvE20c": {
+   "type": "grid_column",
+   "children": [
+    "doxcnhY2qfi0vwEjUdII2ZfEZrd",
+    "doxcnB2hJc7RBxBSYBgDy7YYlhg"
+   ]
+  },
+  "doxcnLZN8iRTJS7y7JQ6NusS1Ac": {
+   "type": "grid_column",
+   "children": [
+    "doxcnejeMFGeC3mOk1VdLLqgHad",
+    "doxcnMWeS1vjec187hAjekXEvGb"
+   ]
+  },
+  "doxcntbbOQsRPa1WSqQstw4abQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnw7vodVIzPLJ3lZQi7GmEmh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnz3CR8BhSQcLsGfZ2qrUyvb"
+   ]
+  },
+  "doxcn9o9o2fgIWd4ptNwVt2jODb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们最好按照标题结构来切分。这样的话每一块就是一个条款，语义完整性能够得到保证。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWb4oLThLuB2OEOth420aod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，这样就可能会出现检索条款时只检索到部分片段的情况，条款的语义不完整，就可能使最终答案产生巨大偏差。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnWugYRBLKkZCFBE7LsIjt7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwdwlcRPIVnh3PXwAtTgHGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMTLHMEHIP3ftYC9Jyuhy9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRDSa3YJDoGv9YkG1Ff5x2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们将来使用LangChain的Document来保存子块信息，像这样："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnX0MbymcLzkPIQjjuhgOrWe": {
+   "type": "quote_container",
+   "children": [
+    "doxcnBqHwEaSDi6LtPn8IPXbVSc",
+    "doxcn0Qzt9PAP0IFJfSAJsUtPgd",
+    "doxcnDOFUEQf7X9nkpu2D3I7uhh",
+    "doxcnBQnYVlniUIns9nxirnVCKb",
+    "doxcnVxtxHHCAI7nDShlJqDuvCb",
+    "doxcn2o4mNBtbCFHthYH9V5gfjd",
+    "doxcnp8ASmWP6VrlhNamn4AdOJc"
+   ]
+  },
+  "doxcn42FEfNPsYL4C5aK2xVNtbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8TCs6uBp3t0Vj90bMAcLqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当然，由于我们使用了langchain-milvus提供的VectorStore，上述过程可以被简化为："
+   },
+   "runs": {
+    "0": "*0+a*0*1+g*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRA3yflDZZl89Y3q8u7xJih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYYHmNcOatEkSN5MVNO4GQc": {
+   "type": "table",
+   "columns_id": [
+    "coldab0e6a7-58b6-4210-8ff5-48443598980f",
+    "col37396ecf-9d7f-44fe-a4b5-021ae180f046",
+    "cola23841e4-5fb7-4eb0-bb47-ae28ce77732f",
+    "col0779a714-378f-42ca-9417-4e2e43de8c2f"
+   ],
+   "rows_id": [
+    "row37055b78-6c02-4c47-9eeb-8f96d867dab7",
+    "rowb0b6af45-3b93-4849-a182-4863fb86ab51",
+    "rowca140b25-cf71-4e42-86a2-349bcf3bc9ee",
+    "row3e4f56ff-96b2-4016-ac29-146a2233b81e",
+    "row60585a2d-3993-4383-9bc4-64e57571bd07"
+   ],
+   "cell_set": {
+    "row3e4f56ff-96b2-4016-ac29-146a2233b81ecola23841e4-5fb7-4eb0-bb47-ae28ce77732f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLWO4zC19a2x0JdFDVL1wXr"
+    },
+    "row60585a2d-3993-4383-9bc4-64e57571bd07col37396ecf-9d7f-44fe-a4b5-021ae180f046": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnT50WvpDiG7MxyfjWPuG6xf"
+    },
+    "row60585a2d-3993-4383-9bc4-64e57571bd07coldab0e6a7-58b6-4210-8ff5-48443598980f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDcoggnRgouA6P66LdVPxIg"
+    },
+    "rowb0b6af45-3b93-4849-a182-4863fb86ab51col0779a714-378f-42ca-9417-4e2e43de8c2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFAzTVeLSdsgLRBGti4LeIe"
+    },
+    "rowca140b25-cf71-4e42-86a2-349bcf3bc9eecoldab0e6a7-58b6-4210-8ff5-48443598980f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnw7vodVIzPLJ3lZQi7GmEmh"
+    },
+    "row37055b78-6c02-4c47-9eeb-8f96d867dab7col37396ecf-9d7f-44fe-a4b5-021ae180f046": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIbH1Xp7vhEFk3khMgXjBEb"
+    },
+    "row37055b78-6c02-4c47-9eeb-8f96d867dab7coldab0e6a7-58b6-4210-8ff5-48443598980f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcncu4hrpYpOtgi9h7Szf0Gzf"
+    },
+    "row3e4f56ff-96b2-4016-ac29-146a2233b81ecoldab0e6a7-58b6-4210-8ff5-48443598980f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnnmb83kroga0c2vsMWKIJQc"
+    },
+    "row60585a2d-3993-4383-9bc4-64e57571bd07col0779a714-378f-42ca-9417-4e2e43de8c2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnE961CyeAk4hPjJEDjOsoZb"
+    },
+    "row60585a2d-3993-4383-9bc4-64e57571bd07cola23841e4-5fb7-4eb0-bb47-ae28ce77732f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnJ62zqn3aj26sKnxY2LsZuZ"
+    },
+    "rowca140b25-cf71-4e42-86a2-349bcf3bc9eecol0779a714-378f-42ca-9417-4e2e43de8c2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnn9PNJ8JMnO51RuKH0aGOic"
+    },
+    "row37055b78-6c02-4c47-9eeb-8f96d867dab7col0779a714-378f-42ca-9417-4e2e43de8c2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnNapYACkeKmdbofqz7STuJw"
+    },
+    "row3e4f56ff-96b2-4016-ac29-146a2233b81ecol37396ecf-9d7f-44fe-a4b5-021ae180f046": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcneSBUZWUcI6djBvdMWMYlrh"
+    },
+    "rowca140b25-cf71-4e42-86a2-349bcf3bc9eecol37396ecf-9d7f-44fe-a4b5-021ae180f046": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCCmHfJScilojTsL38Tiomh"
+    },
+    "row37055b78-6c02-4c47-9eeb-8f96d867dab7cola23841e4-5fb7-4eb0-bb47-ae28ce77732f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnxJPH9d3K5M9FgTq5bNhTWf"
+    },
+    "row3e4f56ff-96b2-4016-ac29-146a2233b81ecol0779a714-378f-42ca-9417-4e2e43de8c2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnegQXBXEhOb6PoXEa5toXMh"
+    },
+    "rowb0b6af45-3b93-4849-a182-4863fb86ab51col37396ecf-9d7f-44fe-a4b5-021ae180f046": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnPfNu1rKnozeYbvrOpln0Eg"
+    },
+    "rowb0b6af45-3b93-4849-a182-4863fb86ab51cola23841e4-5fb7-4eb0-bb47-ae28ce77732f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsKJm47GHhe8LeSn63SA5af"
+    },
+    "rowb0b6af45-3b93-4849-a182-4863fb86ab51coldab0e6a7-58b6-4210-8ff5-48443598980f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmeEHgv1bMwuW52kI9oxwhf"
+    },
+    "rowca140b25-cf71-4e42-86a2-349bcf3bc9eecola23841e4-5fb7-4eb0-bb47-ae28ce77732f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnXFXEz2trsgZcxkSaIAF0Oe"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnieFjUuPgaJUs5LAmtdDnXd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "子块结构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyS4J7xrpm4panohH9Rsy5u": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8Tt05TD7KmwBYG46MyWovg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnESOgcCDhDug6WKnGRbBUPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险条款结构复杂，解析起来并不是简单的用MinerU处理就行了。我们一起分析下。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcncu4hrpYpOtgi9h7Szf0Gzf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnigZ6jwGbSSt0QkaHtlFEhf"
+   ]
+  },
+  "doxcnh1cj5GVyMJno6eY8xerSSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7I4zORLkJJp7vDoAG22rpd": {
+   "type": "grid",
+   "children": [
+    "doxcnJxhKpoHjZ9tfELLwqTFqXe",
+    "doxcnrRnfLueXIUK2QZHobeX2Rd"
+   ]
+  },
+  "doxcnLWO4zC19a2x0JdFDVL1wXr": {
+   "type": "table_cell",
+   "children": [
+    "doxcnEqytUu9fLt88S5ucr46pZg"
+   ]
+  },
+  "doxcnWrEUd6hqtdjTbHJUcaUnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnb1ZH2CCtij8QALr2Ltnerc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识库构建的流程是固定的，就像是一条流水线，也就是Pipeline，如图："
+   },
+   "runs": {
+    "0": "*0+i*0*1+3*0+4*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnejeMFGeC3mOk1VdLLqgHad": {
+   "type": "image",
+   "align": "center",
+   "src": "c4dad3e453105e8f5dc89658.webp",
+   "width": 1024,
+   "height": 1110,
+   "caption": {}
+  },
+  "doxcnibwKZMYssDice2BpS36urb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先来回顾下RAG实现的整体流程，如图："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnxVms6xvNhH27fF2tZ0kCRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S6zwdcyRnoxOr4xV9h0cgqADn9o": {
+   "type": "page",
+   "children": [
+    "doxcnexds4clAwEjaZlUp0Ry2Ff",
+    "doxcnuXoSHY2HkUNcmafcGxdrQh",
+    "doxcnj6jzVnkQUQOAs45FrTuhed",
+    "doxcnibwKZMYssDice2BpS36urb",
+    "doxcnJDXSI5XaEhhUIWgjbAujic",
+    "doxcnDdaDBaDCX3x2ccHNVFr4Yd",
+    "doxcnyJcOpkilTk52OFzbTWYjac",
+    "doxcnthHpUAFSR3zc2rfG8dr3Kb",
+    "doxcnP1QmkazUPuAg74E9dPn5Bh",
+    "doxcnOyvU1597R1esQGTSNWLkmd",
+    "doxcnpks02q9COnbDrqknI4nMTh",
+    "doxcnjAFThrqw3NISNWfdxdXgxb",
+    "doxcnvSxepDJOguwBCsVMRhmLQg",
+    "doxcnw1Ocfr1RlrCp1E5bNn2Eae",
+    "doxcnLywtUu85xi3XpvPZyx1hvc",
+    "doxcnzc9I5PpQ2KlixjECy0vNlb",
+    "doxcnDgy32MflvDqFKRebgad1Kd",
+    "doxcnyS4J7xrpm4panohH9Rsy5u",
+    "doxcnm9jIrRnedfavzLkkLDpwCd",
+    "doxcnUMJU0ePI96syQU0bCQboLe",
+    "doxcnpP1bgYRM4SWG3pByrukXwh",
+    "doxcnhw6d6qiWGUFPB8piaFSR3d",
+    "doxcnWMbQyAurDc2JgPSUci7qsf",
+    "doxcnKHsRL467rpew2j1tlXO7rd",
+    "doxcnL3w2FNguHCHmiZ02WXItRe",
+    "doxcn7usvaNxi6bWV0jpPCelW0g",
+    "doxcnkHRmysqMoTtvTPmVih6rCb",
+    "doxcn3WB86bpPUNdC2QBnfqEtv6",
+    "doxcn0rwBrs6J1LuDI7Tvi1BXEe",
+    "doxcnExbL7ZhuPWSXAGS0VfmqFd",
+    "doxcn0TL1SscmgmRER3Gqt26kyd",
+    "doxcn9o9o2fgIWd4ptNwVt2jODb",
+    "doxcnK77gKKUtc1GOpW1v9be2df",
+    "doxcnuoFDs7HBkz8HJ8mJHec1ab",
+    "doxcnEUn9eGiNCdSntBTtk0irKH",
+    "doxcnX0MbymcLzkPIQjjuhgOrWe",
+    "doxcnO0As6lIeRuX8ewuXD5MMcg",
+    "doxcn9X6P8c5ObpMJ6lNLrJ3gwg",
+    "doxcnhGX8gUFZF0iLk9uoZe9zWc",
+    "doxcn6EHcWdiVipQQyEAyZjQGre",
+    "doxcnrAl1JF7KVpFLwljZXNq6ke",
+    "doxcnN3pLbCZ1yfUFzRM0bXnzPb",
+    "doxcnQ5Pye362eTnYsczy0IV54b",
+    "doxcnQIsfhmTXfmqwZ68dCSlHPd",
+    "doxcnnDZwvnSxwa9L8tfkRK54Rf",
+    "doxcnFKu3EgEbWuMnjYUf1ycJBb",
+    "doxcnWb4oLThLuB2OEOth420aod",
+    "doxcn2PGXwoWmGxGeVHwCfKvUfc",
+    "doxcncUvDKtWU5CMfwppuswi4rg",
+    "doxcnodTUybg6FmcoPAHcYYd0Md",
+    "doxcnyhwhMDHftQbXUmKqTD26nd",
+    "doxcnBSsPSBlTiX7A0gDV8KyDKb",
+    "doxcnxuarZqqw5ECdMhQBpQIyGh",
+    "doxcnvrapFo7eP7LM4UkWF84Bi3",
+    "doxcnrWYldiLJ1qU970xo5FTzMf",
+    "doxcn4uPHY5VbDGaccTRUGUyqPc",
+    "doxcn0Y1phjzaQxGyJ5AAgOZ1ef",
+    "doxcnlEAesZtcD7Z2dgYeb4hD8b",
+    "doxcn7iD1atYsl1irkZLrqZAwLd",
+    "doxcn8QrW8Ir6PV2IRzTev8V6lg",
+    "doxcnH9sHJrfM88RLuvFmEH6RZe",
+    "doxcnE3muunZ3hayMdcnyswPeIA",
+    "doxcnH0nPrJ0tBrmEwQTWYGJdoe",
+    "doxcnkZAZN19A0E83o9iHPp2Zvh",
+    "doxcnh1cj5GVyMJno6eY8xerSSd",
+    "doxcnxqeW952HNLDtYfqHhTZw3c",
+    "doxcn6zNG1VfhmZsWHogn89D0Tf",
+    "doxcnEancINiuFBKDyFb9HmhVYb",
+    "doxcnWugYRBLKkZCFBE7LsIjt7b",
+    "doxcnb3dDmAe3HfrRfUPTnrRMrf",
+    "doxcnmDgQ4m79xuwwB0VIi6Taih",
+    "doxcn45pLuygPAazPaD9cdKSvdc",
+    "doxcnbXcyuXlCfT4i1z8x9xeg5c",
+    "doxcnieFjUuPgaJUs5LAmtdDnXd",
+    "doxcn6mM7KKwAc91okkI8ueSe9c",
+    "doxcn5Sjx5g9ZuL3hPi4NrQJPWu",
+    "doxcnygz9M8v48bX46Cc7L4uj6c",
+    "doxcnPeuQNgx56SJIvlpvQkt9Dg",
+    "doxcn5y0aPrkRDwXeRLnrITov0d",
+    "doxcneoBwRnwvhCNvUIlJq5Ie4c",
+    "doxcnIyPkOIN1WYdn9E7X1Oo1nc",
+    "doxcnjlwyijTwyNWeY8KxCbO8Jf",
+    "doxcnWrEUd6hqtdjTbHJUcaUnGe",
+    "doxcnWqOS5Wh7CEIgDWk8ClGemb",
+    "doxcnB9IcAOzClOQ8EIzVisfN2g",
+    "doxcnoBdy1oSaeXdNw7CGb27cyc",
+    "doxcnf3TnsBA2HOhK9DJtghMZOb",
+    "doxcnLl9T2bCjbBpnrdG0tkglde",
+    "doxcnHRORn69zmS93wPWkk59sMc",
+    "doxcntAJLMav7o7An0oUGsgeKsz",
+    "doxcn0NIsfROqRz2UWj3MQMnsJe",
+    "doxcnpvsiYX9fqbAPlkzHxJQ0Jh",
+    "doxcniUkcPU1mB4r7qOkn2wG0bh",
+    "doxcnRDSa3YJDoGv9YkG1Ff5x2b",
+    "doxcn7I4zORLkJJp7vDoAG22rpd",
+    "doxcnMTLHMEHIP3ftYC9Jyuhy9c",
+    "doxcneE4xRyG7eTMmOMVrbuI8jg",
+    "doxcnBw0VYuVFpIl6jogNJBZWHd",
+    "doxcn2uX93arKqoeNPPcHegdKAh",
+    "doxcnxQgLuuzyG6Fi88iEx7oChg",
+    "doxcnCw4eNvlec0h97nE2DdLbLb",
+    "doxcn1cuZQsjiHg15L4XARQnA5d",
+    "doxcnl4ehFsTBuA9fEdbGzJ52ke",
+    "doxcn80GIwDYWwfqdsoL79FdvYf",
+    "doxcngj6VR3zkA5mn6PeaZWWz54",
+    "doxcn72VWGxgFmue82cO3ppoHNe",
+    "doxcnGnrJ3ZcRUu4rOIHWCdvKge",
+    "doxcnXnGfiJuT1L4JPtZKSnsrcg",
+    "doxcn2iRe0nbOLeBExuCru8DoGQ",
+    "doxcnomQSV3dq1WgOOaKS7m0Oqf",
+    "doxcnVTabsFkBwbzzjzOX0JwdQf",
+    "doxcneoyJq5iEYRlHnGYeWwwOGg",
+    "doxcnD0jJnJ0ksHbauXz4gMm4Wf",
+    "doxcnaAa5zvqMCQRmbNN0sAWWPd",
+    "doxcnQOCbc5wLr84J6faLccmkHK",
+    "doxcnRA3yflDZZl89Y3q8u7xJih",
+    "doxcn0YEMsLgOf4mcYmk4eoDdzh",
+    "doxcnZqq32QusIEkxbJVMRWHKSG",
+    "doxcnjk4oNJhMM3Djc48j3Z2hae",
+    "doxcnXptqAoXiP4f4vyTUUb2mFm",
+    "doxcnmboZgCt7kUB5SBnnoe3Xch",
+    "doxcnxmmSfUmnAJIRtxCxBuL65d",
+    "doxcnhhnIlNseApC6tpY0ZSJqrd",
+    "doxcnRoHh3uthQiG8ycEiAAzghK",
+    "doxcnUoPeHS1tRor4wVaPpsXA7d",
+    "doxcnmG1HMRtMnOxSAiQWZ2m3Hf",
+    "doxcnUia9d1mY1319M4Nx44Dpme",
+    "doxcnjQrAykEtCDYIpsvvzrAi8g",
+    "doxcnoYakrsWMFJ9RVsgi7i1Lqf",
+    "doxcnOaR7PB5LXlQ8goec6rVrLJ",
+    "doxcnb1ZH2CCtij8QALr2Ltnerc",
+    "doxcn8ojnhTlcnNHHMPjeUOVk4g",
+    "doxcnoE0M44tJZigtbDMp1tV7Bg",
+    "doxcn8TCs6uBp3t0Vj90bMAcLqd",
+    "doxcnnng5u3lYtnknNW4lLzItHc",
+    "doxcn8Tt05TD7KmwBYG46MyWovg",
+    "doxcn2IucvLJNwuOGQpGqrOYJGb",
+    "doxcnxVms6xvNhH27fF2tZ0kCRd",
+    "doxcnDsOYLbkSQfLyMOC7RbLgGf",
+    "doxcn38CZNOOonY4roxfmhQPSIc",
+    "doxcnVRiMQeij6u5vjofyuk5ZZc",
+    "doxcntbbOQsRPa1WSqQstw4abQb",
+    "doxcnJNzSy8UCInCKPFPm0GENY2",
+    "doxcnRloyIIWiiTqD2gThxjBsff",
+    "doxcnrHcAkCWxa4ujXhSrG1jI7c",
+    "doxcnYSy4gFDKQdxeArKrJ2QQ0b",
+    "doxcnMRkur3bAhY68RR2RcbQcrh",
+    "doxcn6X2y1Bz2M2Ue0Tqw3CsEhd",
+    "doxcn1c5A7c47dYGO6hK1zJqlwE",
+    "doxcnP9zbw3U80hJiGElffYxIub",
+    "doxcnFDhaypqRMArUXYYcJIOB5g",
+    "doxcnZJfJmu3uVAqzi6O2Uoqmyb",
+    "doxcn3j33vCZ4mpLhDHYVxYh63g",
+    "doxcnzPjAJRsxsAAaB82hr0dTDd",
+    "doxcnv2NvO1ksLkPdEMqSBleQRg",
+    "doxcnCZx9CK2EBH5ZbqoDnCSWth",
+    "doxcnQbebLyWbJrPc0SPJKAIbhb",
+    "doxcnI8DTZBz25DcqSKn08iPEwb",
+    "doxcnESOgcCDhDug6WKnGRbBUPc",
+    "doxcn42FEfNPsYL4C5aK2xVNtbh",
+    "doxcn4nkontUPyMHxEtzNxOahL1",
+    "doxcnhr9MhAYaNAZ5I1fpVRcqad",
+    "doxcnb9S2vYjwEdQYOhVFfVMXJc",
+    "doxcnwdwlcRPIVnh3PXwAtTgHGf",
+    "doxcnF1t2iGCIvJZilqjhqDyabg",
+    "doxcnqC3oey0U6OttzVC14yRMkd",
+    "doxcn03vIBbKqBgEjF2mYoilRpc",
+    "doxcnB8fyLi9r39uN2i32QB33cg",
+    "doxcnFjq4akDP2ccTDWV2dokhkb",
+    "doxcnUP68j1pHGSRarJBPDiqJwc",
+    "doxcn7oYH4XuTjOlQ9TeJmWXAJh",
+    "doxcnuXfSqGG0wqsMez1hlPJgHh",
+    "doxcnYYHmNcOatEkSN5MVNO4GQc",
+    "doxcnXLMcqcE7bkPcFEx3HGDmqg",
+    "doxcnqbTobDaKWLIkcDotvI1eue",
+    "doxcnRhOHpMGzSdFODNBEGP5Xwj",
+    "doxcn1efls5wxEuQdeBK3AsTxsd",
+    "doxcnf6U2I1n1MJEpoRQy31iEbh",
+    "doxcnRW3msJJc50U79kauTdFkJA",
+    "doxcnr8GS69mHjvpM5iW3jVsIig",
+    "doxcnXBhkBowRSDrWWOZgBnWaHh",
+    "doxcnqGPyW2ckhByCXSc2CoE3ah",
+    "doxcnu5vkekFX016UvCdJ2Puuzg",
+    "doxcnUzJIbKCmw3cd4EdH6GR7Sb",
+    "doxcnvxMVVfsynmHcEdFbErhc1c",
+    "doxcnA3yu5AdYkvNDtM0RjHaLCd",
+    "doxcntZ2z5uCPT4FKCMzQQfehlh",
+    "doxcnUquWSNKG10hkb8wJMQWFbe",
+    "doxcnB1IeyDmli5TFEaGcwXDu0e",
+    "doxcnsuoIMiNAdHAsWI6j9pvcmh",
+    "doxcnrRJ8d5ZDWNXHJWepL2HgIf",
+    "doxcn8k9wCRXLxd5xNR26oO9BAd",
+    "doxcnmWC8Y2MHWIM7kuKdnMxNhb",
+    "doxcnemM4LwAip3WEez6Tji3OQb",
+    "doxcnA5TCA3w0ItSPi7RZ271yjd",
+    "doxcnqPx5uRJJkPMWoyovUY8ahq",
+    "doxcnwWoxUm95zkrS5GuHPEhW9c",
+    "doxcntoQQXR0bCLVcwydFGN8C6e",
+    "doxcnH7P4kIqPxvnTcsxi9pWRYc",
+    "doxcnQv12v7zBVV8T1k9LtaA8Oe",
+    "doxcn2FC0RZyixDixz8EveADevg",
+    "doxcnOUSQDR8jUKKNbO6xSwKNCg",
+    "doxcnUO7ZI5vETmvbBgfvHo6u5e",
+    "doxcnv88eVqWn1pBx5uh5Vk4TQh",
+    "doxcnZmdM7gVeqfeBGCJytIQ9qb",
+    "doxcnzUxAo894KA18875C58Tbth",
+    "doxcnnmPX3RApBnpQUzpf9vN3rc",
+    "doxcnuxFFjUBvBfKEDAW1wn8NJd",
+    "doxcnZTXD0YVJtvIgxbQzRUmBFc",
+    "doxcnwmgOKiSX8nZG1U4Wpm2XTb",
+    "doxcnEHrSoA8pTr7eD5DeHJFz74",
+    "doxcnzxNWYoQ0HhjtYIIgov2Iyg",
+    "doxcnJfOqVAkFrB6WvlDkix0Nog",
+    "doxcn4UpRuazLcmVRglZN24004c",
+    "doxcn2WEPHhApxygBxANORwESMd",
+    "doxcnegKORvwuIiwOy4YrWAdb5e",
+    "doxcnEeGUyk2vslvwbAYSvauCVg",
+    "doxcnJdKMaCSVwLAj7R4ptvJSzc",
+    "doxcnF6g8mRbOH6zrCj399ZCqZf",
+    "doxcnS20EkiahGi5LrS4Sy0nb0e",
+    "doxcnG8S8ljeVqoif7QXtwpmAre",
+    "doxcnfJSJ35mippnGcQwGmc0SI8",
+    "doxcncb8EUNas08YjGuZnmvxtyc",
+    "doxcnWbmBBWy5k85BTFrMteV7th",
+    "doxcnSIR3lHMoj2BhoP3jekPpIc",
+    "doxcn3dog8aSkatRkgVZWd53ldf",
+    "doxcn5vIY6ffWKjt7a4OBTbVJKb",
+    "doxcnSbLcbhi1kQcIfMYYfQflBe",
+    "doxcne7GwWOvXnJJ4Lx64nXbAae",
+    "doxcnfcMHKcpYUarS3Y7f9eKMpd",
+    "doxcnZfaakmAvi3baQ6skByoW5g",
+    "doxcnikATLwwrqjnFYvDVKtOdUd",
+    "doxcnezYrljjg4kL58QYj55uKTg",
+    "doxcnRYtxhutcgDArAzbfbtsumf",
+    "doxcnpn4iqeUyjVZcqwIhRR44bf",
+    "doxcnD2BKLf4iZWDDlE8bkHOQFh",
+    "doxcnkrU0nF01dMsQd4hvH66VQh",
+    "doxcn9Com4xoOT3IDI6iPI0xDvf",
+    "doxcnAXVK78QSPmjYkW2Lyw5kAf",
+    "doxcnVRLdJUSppeqDVqq1bJjY2g",
+    "doxcnY6IhskPAsSTJSljwOlBuYc",
+    "doxcnMozqIFdUcUkKPpd2GknhXb",
+    "doxcnaSgEWHMQKEh7BSFZgrmrqc",
+    "doxcndkRq02Z97vOjhoeh9ydpub",
+    "doxcnBeDl0T2yPOZO7U4KNS4iNe",
+    "doxcnf1W4BagKSlvkKaWRjrCyCL",
+    "doxcn7rqBNNd7mRpsB4yoB4Gaoc",
+    "doxcnunXDGtlX2kcgqAl29XGSud",
+    "doxcn7825Gs3BGO8OkaBrKaxWWe",
+    "doxcnp38aphVwvbtv9KBtv4Ccgh",
+    "doxcnhDbSE8VZL05x7z0VkV7HLb",
+    "doxcnsTzDI9pKn491yISM0bbWdh",
+    "doxcnHPfgYOxoMoltugbH6TFXPg",
+    "doxcnpvbadxGGqTAmu2iyH5p42d",
+    "doxcnUicA4SrZV0ElnN9JTUlDTh",
+    "doxcnZPEpJZ7Kowko9vxua84urg",
+    "doxcnSGUcTVZTDxZLLL85WMcFTS",
+    "doxcnhb47MgXgayAYsd5bM1Lhcg",
+    "doxcn3hKNxOE3D7VZJyh3Lwmx0e",
+    "doxcnBxZyvP5k4lLaIuWbI5tm0b",
+    "doxcn3oWWyRRbG8kyOACTCicmpg",
+    "doxcnWF8HVnSw4KIgURqpIonwZ8",
+    "doxcnOmRT09UDubevnMofG7BDIc",
+    "doxcnjEZadCY0ZLX5gelSdBbvRq",
+    "doxcnXqrIzfFLIMXQ0dClNRHx3f",
+    "doxcnPCtYnCl8v0JgGmD2dKDMGg",
+    "doxcnx6u1vzajarRc9F52POtqMc",
+    "doxcnIeijHtLJwllhbvWGiObmnb",
+    "doxcnmk7dCU3ZYKJbWWMDXr3nHc",
+    "doxcn2naoW69q4KtReWWK5VLbbc",
+    "doxcnBNxINaedUTsJSFMrXrxOCb",
+    "doxcnrSnwboDVJPoWKY7boTnaJb",
+    "doxcnFsIIMKF0BTGTzeBvlhELNc",
+    "doxcnuXf0K9dfnRwN1y0p3X91Zr",
+    "doxcnRkpqaUieEI1hAUgaqStohd",
+    "doxcnNmMdMOWxYytTlmANMGnC3f",
+    "doxcnHa8TI23m1cfMZMB6xoswHh",
+    "doxcnYWq2GXFUsAyGKcrdMLbZPg",
+    "doxcniTRsGcVPEj4RjNRZTTvYRf",
+    "doxcnDsC3zdp7yRbojtbQzZrtke",
+    "doxcnW7U37nQjVHDLTT0zuimHRg",
+    "doxcn1qGeL46loSzek6C7VLjfJU",
+    "doxcnxH3GLzxTuUHHMq4UAE37Wc",
+    "doxcnpOZ6BoSQl0dbBNjnUlnUDB",
+    "doxcnRbO2heQzu3sV92xZsBaR3g",
+    "doxcnm5Bp1ZL9fLYdg164wTtXgh",
+    "doxcnQVdLuAcmT1iSgZLd5FIOhh",
+    "doxcnMMNjFzRfRdwEcPC4zKDWQc",
+    "doxcn0lIg2l9VLn30uKzCpWeoxb",
+    "doxcnXXy2hQQUjANMJktwWUjPGK",
+    "doxcn4Qb2l1elOoyyWZyBgJUOXc",
+    "doxcnx9GhUo5G4PWkg6CdvpDdJd",
+    "doxcn3X07HFfwUz8T17zT6b39zc",
+    "doxcnJ5Wk5YdpJyMWQOyzbz2ijb",
+    "doxcnbiFRzo023NrArjF19nqZhd",
+    "doxcnAYA05myVSq193EvafuLVLg",
+    "doxcnbuDrr1HqDhjCs164fM8mqh",
+    "doxcnc78f2zAz5YD0FFqArQD02g",
+    "doxcn6xlkvkzYNGQdDWYmyDLHUL",
+    "doxcnTGdjte1V75sLGnG3HuaMAf",
+    "doxcnvYSBUVSy8o2YesoLGcpBCf",
+    "doxcntobbe0CCaRvgkJyNTf1r8g",
+    "doxcnlm5D3LARE1TSFk0Idarp9u",
+    "doxcnIlMXbuWWmgm28dPCWexqSh",
+    "doxcnF8hAaCDi8zV4nxpvQgVwug",
+    "doxcnbf6wEZ5RBUTKSc62NywKbe",
+    "doxcn8QRTJADCGK85OqtXgMnxD2",
+    "doxcn5aAA1tdXGv4nihteTKbecf",
+    "doxcn4piVuq3FMZgn3gSeFjBdcg",
+    "doxcnE8qisV2qynBiLc7JO4bl6c",
+    "doxcn2bbg3CVYKnOxfupFzGD8If",
+    "doxcn0GsFVgradZ6FkA11C9hTFd",
+    "doxcnzGWWNroCDDKfKiHpYGB41d",
+    "doxcnAazJbLzG1dNf7LIuuqBFSg",
+    "doxcnJDPRb4s2GGI8gx67bipQHd",
+    "doxcnIZlrDWO4HNQWiycHJ8zyCg",
+    "doxcnQxV8ImSgErmwyWUz7sVHOc",
+    "doxcnSgzskVuicaahWclXWFrLCf",
+    "doxcnHUjBzFPRHLjuQ5Y9EhqTJg",
+    "doxcnoAyZdNALhXV2TwcOYVaj0b",
+    "doxcnDNBIaGi1YyGvuu9QJvsrje",
+    "doxcnumZXWXozNPNGVF83vrZ8qe",
+    "doxcnDjuACP8em7ZTdtmZHd3A0f",
+    "doxcngoJbgy1RivSFcPUOfrcIwg",
+    "doxcnJnltbfsmkbBNjCHJGej5Gc",
+    "doxcnZKSFle52hIVqfkzqMcVtxh",
+    "doxcnSFXKmOMUBpAzTQDY2Kh10q",
+    "doxcnZD3Ep8OtepZ3OCily2NS8c",
+    "doxcnaUWJ8N3Fbj1vYUlweXxnSb",
+    "doxcnGMlbglpcY5nBRL4MkPTm8b",
+    "doxcnk4wzmyZXqAj8J15j71Z8wc",
+    "doxcnwoEwN1jXCQ1DY0OaxFX9Wb",
+    "doxcnF8UkLu6n5SrjxUJJkHRHgg",
+    "doxcnu3Tja362lOk1xcMGjZPTSh",
+    "doxcnLdX2wFZEsZrRO2SPn0SgSd",
+    "doxcnrWleoy3kE4esuw496fnMib",
+    "doxcnYRb37szGwUF2HFL0nRIlPb",
+    "doxcnKpFWUVt2magne5xmjcRXRH",
+    "doxcnYFas2nwMd7I8qQZpC86K0d",
+    "doxcnmmI77nXzeIcgsKFflq2Kyb",
+    "doxcnzLDvktWRJyDkFINmYBOk2b",
+    "doxcnCSWz1bPH0A56AwfmeivqKd",
+    "doxcnWHvqKOqNBXb970hlP2Nd0b",
+    "doxcnUXie0iTa2rhTkKpfMi5jog",
+    "doxcn9DelrvG6uDQn3fLTi0C7Gf",
+    "doxcniq3VH2m7eHwqpnklcfaZfe",
+    "doxcn1j7JnSiVlIUWdX97ouWtDe",
+    "doxcnPSpgBC22qVCJ0X2GkBIjab",
+    "doxcnpes74GKi8uR9c8HGZWAmkb",
+    "doxcn5LK9C0O5dlP4TPAePO37Be",
+    "doxcnMBtzgthkwc2qMLHD8ca5Qh",
+    "doxcnXWRfXyv4lgOCevISu1l1Mc",
+    "doxcneaUT48jLsZdcpu8feB159d",
+    "doxcn7GEaAKTC3yW1I3TxJl3D4z",
+    "doxcn79z4sqHCBcywdA3AfqluQd",
+    "doxcngrGzrt4YMhzRBvmCQmpIlg",
+    "doxcnVtNWSqsO8kZRBUGU0PhIyg",
+    "doxcn8Vt0pqzzhGQFbL1bmGFebf",
+    "doxcn7Fzpql3k67KW73iZRQiRJb",
+    "doxcnv9qgF1IQvXlkW2QZd14qGf",
+    "doxcneUjDJ8Xzvll1PWHKCipfoR",
+    "doxcntEsVJf4BPWquJMJnMtafDd",
+    "doxcnrQwsPrM5evQ6EHyV8Al3Yb",
+    "doxcnw9mrjTQ6A3Xv7awC9Xhxbb",
+    "doxcnEt4UHn0R75mfktEuXKe5If",
+    "doxcnpgLzYtCzbcS6l3wVPCl54c",
+    "doxcnH69c8KSOopC4qo7Icqwo0o",
+    "doxcnUKlwkH3liuibnwrZSoJsng",
+    "doxcnOWiShAUWZscj8fXAh58lSb",
+    "doxcn3OxW4mcAPlHBu2vBdeEHvf",
+    "doxcnuVzCGAWFvkDehXztRZpYfg",
+    "doxcnmAdOdnDWBA0muURABzFetv",
+    "doxcn6XUEjecYCPm9nkeSqeL9kd",
+    "doxcnyewVMrfPWhOak3CWcBlyVb",
+    "doxcnF9CIRv6M3hosjXL6YwtXKg",
+    "doxcnZFUswbcSZSOls4OPyHNZTd",
+    "doxcnNBxaADGVPiZSKa35MAlAFd",
+    "doxcn6GJ6ouy8O6XXGZP8OwN7Ad",
+    "doxcnxjbsW9WV5k2SnKbdRYpS9c",
+    "doxcn1MKTMUFtZhuApIui0HXHkb",
+    "doxcnm8Gr5nCyliC99EpiLXLN9g",
+    "doxcnACaGQPgNuiTSXBCjyhbjie",
+    "doxcnNTADlEeQ75yAzz5iLy9JHb",
+    "doxcnS1lHQljS2fRVuYuI3ddCHe",
+    "doxcnOZTQczQdF5v1MrdN235yad",
+    "doxcn7LWra1k3khs5Yo9R9rlJ5g",
+    "doxcnmoUwQCOQbzHHIPMsnzLPC1",
+    "doxcn7Fde8qpjDTBx17fAzkW8wd",
+    "doxcnXYGjc8130eQusGphRKMdGe",
+    "doxcnBNzEznrjg7hOw69eQis9Bb",
+    "doxcnRuQbmgYySmIE0d4q0OXBEf",
+    "doxcnWekcfVtO3RZeNwyVp2MiIb",
+    "doxcn6yUQse3gN6ic3asZYQYZke",
+    "doxcn8EfOqQSOPdJfqPM0RNCtvc",
+    "doxcnsS0gydquZZ89ctD5RcRJ6b",
+    "doxcnc723xWuoxTRf5zH4My6fOf",
+    "doxcnQpVuP75yCtklXwBR6bwaPd",
+    "doxcncSnzgplu91HllDjPHiHKiz",
+    "doxcnnIeqVruKfFxhUpbYxqJrsh",
+    "doxcn8bfCu84Xm4JMB5BjFWjMbg",
+    "doxcn0AujwxnEo97aFgmWk8qk1g",
+    "doxcnKhkhRjomuUbNmmDZ2ynFNg",
+    "doxcnY4uiemf0EHSyFXun5yMyvc",
+    "doxcnIIzmwCzvv6fIOUUbDibVNb",
+    "doxcnYRJAZqRtXo4NpbAvtogDWc",
+    "doxcnWi5lryRi3fVeRATseqYAgW",
+    "doxcnzCXhg3scEtGxyfSWgYwhxd",
+    "doxcn746HOS2mkVDdGCuj5w0LI6",
+    "doxcnxtFFoex7aBUWUg8fykJ7Qf",
+    "doxcn88N7SRW9R9IQif6XgBXIkx",
+    "doxcnSHT1iOvuZ7PNSDLrIQoa8e",
+    "doxcnrnlyvSQT5xF6XH8Klfzl7b",
+    "doxcnIVmyCWaVkxmNNllUexbMwd",
+    "doxcnYkAwWvnzmvgNN8brO0b9Kc",
+    "doxcnlU6zQZLMoPFex6RDCLpTzu",
+    "doxcnqhoQzJZ9h72mk1aL2JLVmh",
+    "doxcn36ovNO55mr1zno4gC7HxUh",
+    "doxcn0AVzTBasxOH0QKIQNNQcqd",
+    "doxcn8pjZCIZtHUf3meYWk19D4g",
+    "doxcnbBXNPvAlebtEBmhlFaUTRb",
+    "doxcnx1keRiWdvYCLVu1tTsVgBb",
+    "doxcnQ2r38savKBxnKNYqPyw2FE",
+    "doxcnDp7SlLfe4KLiTXW6Sq38o3",
+    "doxcnt4Drn1J1wpXf3dlRxQvGtb",
+    "doxcnnbwQPMKEIpzXZBM1lzHLCb",
+    "doxcnD9ZuIHSxbcm6wMQ3zeDlAc",
+    "doxcnbkU3uNKG7mmCPy3aFbCUib",
+    "doxcnJ1wNxcc5knqrogyqAb6ScZ",
+    "doxcnk0pw7shk8ErHWMxyDngWeh",
+    "doxcny8pwuxfJazAvtnVY3zzIf0",
+    "doxcnlc3Vr2gaTbAyEILhD8WP0b",
+    "doxcn5DUyQbJngGuQAR0Ak2GtND"
+   ],
+   "align": "",
+   "text": {
+    "0": "Day09.保险顾问RAG"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnE3muunZ3hayMdcnyswPeIA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了保证保险条款检索的精准度和完整性，我们把条款按节切，作为父块，存入数据库。再把父块切成更小的子块，存入向量库。检索时去向量库检索出子块，再根据子块去数据库查询出父块："
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "doxcnFAzTVeLSdsgLRBGti4LeIe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnt6cZLmuGlQiFwrGSh06lAe"
+   ]
+  },
+  "doxcnaAa5zvqMCQRmbNN0sAWWPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneE4xRyG7eTMmOMVrbuI8jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "稠密和稀疏向量由LangChain自动生成，无需我们操心。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnjk4oNJhMM3Djc48j3Z2hae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmG1HMRtMnOxSAiQWZ2m3Hf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当然，知识检索的流程还有进一步优化的空间，我们暂时先这样，后续继续优化。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnB9IcAOzClOQ8EIzVisfN2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhY2qfi0vwEjUdII2ZfEZrd": {
+   "type": "image",
+   "align": "center",
+   "src": "3875e3dc4d7604be4a73b6b4.webp",
+   "width": 1555,
+   "height": 1357,
+   "caption": {}
+  },
+  "doxcnlEAesZtcD7Z2dgYeb4hD8b": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnoE0M44tJZigtbDMp1tV7Bg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsKJm47GHhe8LeSn63SA5af": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVInCbS7NCT2ECWijXf3iJh"
+   ]
+  },
+  "doxcnFDhaypqRMArUXYYcJIOB5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDOFUEQf7X9nkpu2D3I7uhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语义完整度：检索到的chunk必须能覆盖回答用户问题的所有信息"
+   },
+   "runs": {
+    "0": "*0*1+5*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnRoHh3uthQiG8ycEiAAzghK": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnexds4clAwEjaZlUp0Ry2Ff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能保险顾问要回答用户与保险条款有关的问题，就必须有专业的保险条款作为支持，这就需要用到RAG技术了。本章我们就学习如何构建复杂的保险条款知识库，实现基于RAG的检索问答。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "doxcnrAl1JF7KVpFLwljZXNq6ke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果把整个小节作为一个chunk，语义完整度够高，但噪音太大，会导致检索精度下降。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnyhwhMDHftQbXUmKqTD26nd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2iRe0nbOLeBExuCru8DoGQ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "clause_name：条款名称"
+   },
+   "runs": {
+    "0": "*0*1+b*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn45pLuygPAazPaD9cdKSvdc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子块：存向量库，作用是向量检索，找出与问题相关的片段、父块id"
+   },
+   "runs": {
+    "0": "*0*1+2*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnLeUpJbzAi79uWj1jJG5RJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "怎么办呢？要不要把父块也存入向量库呢？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnm9jIrRnedfavzLkkLDpwCd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档加载"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnL3w2FNguHCHmiZ02WXItRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzc9I5PpQ2KlixjECy0vNlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4uPHY5VbDGaccTRUGUyqPc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后，把查询到的父块作为检索到的文档片段，交给LLM，生成最终答案"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnFjq4akDP2ccTDWV2dokhkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了解决这个问题，我们必须对MinerU生成的文档做进一步优化。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnHRORn69zmS93wPWkk59sMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id：子块的唯一标识"
+   },
+   "runs": {
+    "0": "*0*1+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVRiMQeij6u5vjofyuk5ZZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjQrAykEtCDYIpsvvzrAi8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就分别完成知识库构建、检索增强回答两个流程。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnqC3oey0U6OttzVC14yRMkd": {
+   "type": "grid",
+   "children": [
+    "doxcnLZN8iRTJS7y7JQ6NusS1Ac",
+    "doxcnqLDvymXei0vB5G2KDvE20c"
+   ]
+  },
+  "doxcnEqytUu9fLt88S5ucr46pZg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "同一模板下效果稳定，也便于精确控制"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnZqq32QusIEkxbJVMRWHKSG": {
+   "type": "image",
+   "align": "center",
+   "src": "8680eb14b574b34a78718cc3.webp",
+   "width": 973,
+   "height": 513,
+   "caption": {}
+  },
+  "doxcnp8ASmWP6VrlhNamn4AdOJc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chunk越小，噪音越少，语义越精准，检索精度就高；但同时语义完整度就越低"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnuXfSqGG0wqsMez1hlPJgHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于每个公司的保险条款都不一样，格式差异较大，因此解析出来的文档差异非常大，处理起来很困难。常见的解决方案有："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnIbH1Xp7vhEFk3khMgXjBEb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnoeIhHuWCeDhcVNTPdu99Ct"
+   ]
+  },
+  "doxcnKHsRL467rpew2j1tlXO7rd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对这些内容，我们必须使用像MinerU这样的高级PDF处理工具。把PDF处理为纯文本格式的Markdown，然后再做进一步切分。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+6*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnodTUybg6FmcoPAHcYYd0Md": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "显然不行，这样会导致向量库出现大量重复数据，影响检索精度，同时也增加了向量库的存储压力。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcn0Qzt9PAP0IFJfSAJsUtPgd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "检索精准度：能精准找到与问题最相关的chunk"
+   },
+   "runs": {
+    "0": "*0*1+5*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn80GIwDYWwfqdsoL79FdvYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "就像这样："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnE961CyeAk4hPjJEDjOsoZb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuVVfYmiNmOT6RehqUN0Knb"
+   ]
+  },
+  "doxcnGnrJ3ZcRUu4rOIHWCdvKge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "content：父块内容，是完整的条款章节信息"
+   },
+   "runs": {
+    "0": "*0*1+7*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJDXSI5XaEhhUIWgjbAujic": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcneoyJq5iEYRlHnGYeWwwOGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对应的数据库表已经创建好："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnkHRmysqMoTtvTPmVih6rCb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "切分策略"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnxmmSfUmnAJIRtxCxBuL65d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "完整RAG流程"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnIyPkOIN1WYdn9E7X1Oo1nc": {
+   "type": "image",
+   "align": "center",
+   "src": "0c04bb32cf898cae4efbe5c4.png",
+   "width": 1226,
+   "height": 500,
+   "caption": {}
+  },
+  "doxcnPfNu1rKnozeYbvrOpln0Eg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFFHsr7yJhv0nB1MfZGMD3g"
+   ]
+  },
+  "doxcnj6jzVnkQUQOAs45FrTuhed": {
+   "type": "heading1",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "思路分析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnoBdy1oSaeXdNw7CGb27cyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们必须保证用户询问产品A，那检索的范围就必须是产品A的条款，这就要靠过滤查询实现（filter）。因此，我们必须给子块添加一个字段：product_id，当用户询问某个产品时，以产品的product_id作为过滤条件，避免检索到其它条款。"
+   },
+   "runs": {
+    "0": "*0+1y*0*1+a*0+g*0*1+a*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpP1bgYRM4SWG3pByrukXwh": {
+   "type": "image",
+   "align": "center",
+   "src": "02b16cc2cce6310e63af4276.png",
+   "width": 896,
+   "height": 472,
+   "caption": {}
+  },
+  "doxcn3j33vCZ4mpLhDHYVxYh63g": {
+   "type": "image",
+   "align": "center",
+   "src": "1725231a908a7fbbfd1b8fac.png",
+   "width": 972,
+   "height": 623,
+   "caption": {}
+  },
+  "doxcn5Sx1DFgTFN6X7YoOW1yPFb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "让大模型理解文档语义，重新整理标题层级、编号和段落结构"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnCw4eNvlec0h97nE2DdLbLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父块保存在数据库，需要有完整的内容，作用有两个："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnJNzSy8UCInCKPFPm0GENY2": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "条款查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnhGX8gUFZF0iLk9uoZe9zWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但需要注意的是，部分条款内容会很长："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcn03vIBbKqBgEjF2mYoilRpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然解析成功了，但可以看出由于保险条款的结构是一个超大表格，跨越了数十页文档，而且所有标题隐藏在表格中第二列，导致解析过程中丢失了标题结构。这样将来做文档结构切分肯定会出问题。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "doxcn0Y1phjzaQxGyJ5AAgOZ1ef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn38CZNOOonY4roxfmhQPSIc": {
+   "type": "image",
+   "align": "center",
+   "src": "6efffe4817d45ba78aebfc40.webp",
+   "width": 1121,
+   "height": 559,
+   "caption": {}
+  },
+  "doxcn8YjUifsbGeJnjCIZY4Qhog": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"pk\": \"id\",\n    \"text\": \"page_content\",\n    \"parent_id\": \"\",\n    \"product_id\": \"\",\n    \"dense\": [],\n    \"sparse\": []\n}"
+   },
+   "runs": {
+    "0": "*0|7+3f*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnPeuQNgx56SJIvlpvQkt9Dg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "content：子块内容，用来生成稀疏和稠密向量的"
+   },
+   "runs": {
+    "0": "*0*1+7*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQ5Pye362eTnYsczy0IV54b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对这种情况，我们还需要进一步利用递归切分策略来处理，把大块切成小块，不过这些块之间还要共享同一个标题，确保子块不丢失自己所属的条款信息。像这样："
+   },
+   "runs": {
+    "0": "*0+h*0*1+4*0+n*0*2+7*0+3*0*2+e*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnygz9M8v48bX46Cc7L4uj6c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "parent_id：子块所属的父块id"
+   },
+   "runs": {
+    "0": "*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6zNG1VfhmZsWHogn89D0Tf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "数据结构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWe0s724xBQBqbMat546cjf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "只能处理预先考虑到的格式；规则容易随着特殊情况不断增加"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnuoFDs7HBkz8HJ8mJHec1ab": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "父子块切分"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn0NIsfROqRz2UWj3MQMnsJe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "content：子块内容，用来生成稀疏和稠密向量的"
+   },
+   "runs": {
+    "0": "*0*1+7*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7iD1atYsl1irkZLrqZAwLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXLMcqcE7bkPcFEx3HGDmqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "综合比较后，我们选择使用大模型优化文档。保险条款的来源和版式并不统一，很多问题无法只根据固定字符判断，还需要结合上下文理解某一行究竟是标题、正文还是表格内容。相比持续增加清洗规则，让模型根据语义整理文档结构，代码更少，对不同条款的适应能力也更强。"
+   },
+   "runs": {
+    "0": "*0+3f"
+   },
+   "styles": {}
+  },
+  "doxcntAJLMav7o7An0oUGsgeKsz": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "parent_id：子块所属的父块id"
+   },
+   "runs": {
+    "0": "*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVtNWSqsO8kZRBUGU0PhIyg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "给召回文档编号"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnhDbSE8VZL05x7z0VkV7HLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnF6qCzCbgKUTy6dZGujtvLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "检索时必须通过expr在Milvus中限定product_id，让Top K结果只来自当前产品。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+4*0+a*0*1+a*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnH7P4kIqPxvnTcsxi9pWRYc": {
+   "type": "image",
+   "align": "center",
+   "src": "fef703aa93f5b7c0aa7c9558.webp",
+   "width": 2191,
+   "height": 1253,
+   "caption": {}
+  },
+  "doxcnYRb37szGwUF2HFL0nRIlPb": {
+   "type": "image",
+   "align": "center",
+   "src": "e07dd7eea3d7a1b94128fdbe.webp",
+   "width": 1718,
+   "height": 1274,
+   "caption": {}
+  },
+  "doxcnc78f2zAz5YD0FFqArQD02g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "回到 Notebook，创建 Retriever 并测试检索："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnhb47MgXgayAYsd5bM1Lhcg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import asyncio\nimport sys\nfrom pathlib import Path\n\n\nPROJECT_ROOT = Path(__file__).resolve().parents[1]\nsys.path.insert(0, str(PROJECT_ROOT))\n\nfrom langchain_milvus import BM25BuiltInFunction, Milvus\nfrom langchain_ollama import OllamaEmbeddings\n\nfrom app.core.config import settings\nfrom app.core.logging import get_logger\nfrom app.infra.database import close_database, AsyncSessionFactory\nfrom app.modules.product.models import Product\nfrom app.modules.product.repository import ProductRepository\nfrom app.rag.pipeline import RAGPipeline\n\n\nlogger = get_logger(__name__)\n\n\ndef create_vector_store() -> Milvus:\n    embeddings = OllamaEmbeddings(\n        model=\"qwen3-embedding:0.6b\",\n        dimensions=1024,\n    )\n    return Milvus(\n        embedding_function=embeddings,\n        collection_name=\"insurance_collection\",\n        builtin_function=BM25BuiltInFunction(\n            analyzer_params={\"type\": \"chinese\"}\n        ),\n        vector_field=[\"dense\", \"sparse\"],\n        connection_args={\"uri\": settings.rag.milvus_url},\n        auto_id=True,\n    )\n\n\nasync def find_all_products() -> list[Product]:\n    async with AsyncSessionFactory() as session:\n        repository = ProductRepository(session)\n        return await repository.query_by_category()\n\n\nasync def main() -> None:\n    vector_store = create_vector_store()\n    pipeline = RAGPipeline(vector_store)\n\n    try:\n        products = await find_all_products()\n        logger.info(\"开始构建RAG知识库\", product_count=len(products))\n\n        for index, product in enumerate(products, start=1):\n            logger.info(\n                \"开始处理保险产品\",\n                progress=f\"{index}/{len(products)}\",\n                product_id=product.id,\n                product_name=product.name,\n            )\n            await pipeline.ingest(product)\n\n        logger.info(\"RAG知识库构建完成\", product_count=len(products))\n    finally:\n        pipeline.close()\n        vector_store.client.close()\n        await close_database()\n\n\nif __name__ == \"__main__\":\n    asyncio.run(main())\n"
+   },
+   "runs": {
+    "0": "*0|1z+1jt"
+   },
+   "styles": {},
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcnNTADlEeQ75yAzz5iLy9JHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端才能根据source_id找到引用的完整信息，渲染出来。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+9*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnW7U37nQjVHDLTT0zuimHRg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "根据id查询父块"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcneaUT48jLsZdcpu8feB159d": {
+   "type": "bullet",
+   "children": [
+    "doxcnwqOKfi1tTgrgACyCQYpH9c",
+    "doxcn5pkHl2UXAMNLfqWLK9zgvg"
+   ],
+   "align": "",
+   "text": {
+    "0": "前端："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn3dog8aSkatRkgVZWd53ldf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刚才我们已经测试了流水线的每一个环节，接下来我们就将这些环节组装，形成一个Pipeline："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcn5pkHl2UXAMNLfqWLK9zgvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "给引用编号设置高亮和点击事件，点击时展示文档"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnBNzEznrjg7hOw69eQis9Bb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "怎么办？"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnIZlrDWO4HNQWiycHJ8zyCg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoAyZdNALhXV2TwcOYVaj0b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuxFFjUBvBfKEDAW1wn8NJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2FC0RZyixDixz8EveADevg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台也可以做搜索，比如我们用稀疏检索（全文检索）："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn8k9wCRXLxd5xNR26oO9BAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们直接使用langchain-milvus创建VectorStore，然后用VectorStore自动创建Collection，自动导入数据。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+g*0+2*0*1+b*0+4*0*1+b*0+4*0*1+a*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntZ2z5uCPT4FKCMzQQfehlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxjbsW9WV5k2SnKbdRYpS9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但最终我们需要把这些引用[ref-001]在前端转成可点击的超链接，点击后还要弹窗展示完整信息。然而现在前端根本不知道[ref-001]代表什么。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+9*0+12*0*1+9*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3X07HFfwUz8T17zT6b39zc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnS20EkiahGi5LrS4Sy0nb0e": {
+   "type": "image",
+   "align": "center",
+   "src": "b11cea030420d7b593f952db.png",
+   "width": 1696,
+   "height": 570,
+   "caption": {}
+  },
+  "doxcnZmdM7gVeqfeBGCJytIQ9qb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "子块已经存入 Milvus，用来进行向量检索。而且每个子块的 metadata 中都记录了 parent_id。后续检索到子块后，就可以根据 parent_id 查询对应的父块，将上下文更完整的条款内容交给大模型。但前提是我们要存储父块到数据库。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+8*0+7*0*1+9*0+g*0*1+9*0+17"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnv9qgF1IQvXlkW2QZd14qGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn0AujwxnEo97aFgmWk8qk1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2naoW69q4KtReWWK5VLbbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agentic模式：把RAG检索封装为工具，交给模型去判断是否需要检索，如何检索"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnTGdjte1V75sLGnG3HuaMAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvxMVVfsynmHcEdFbErhc1c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先采用Markdown结构感知切分，得到父块（parent_chunk）"
+   },
+   "runs": {
+    "0": "*0+c*0*1+6*0+3*0*2+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngoJbgy1RivSFcPUOfrcIwg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents.tools.py文件中添加一个工具："
+   },
+   "runs": {
+    "0": "*0+1*0*1+j*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEeGUyk2vslvwbAYSvauCVg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 六、父块入数据库\nfrom app.infra.database import AsyncSessionFactory\nfrom app.rag.repository import ParentChunkRepository\n\nasync with AsyncSessionFactory() as session:\n    async with session.begin():\n        repository = ParentChunkRepository(session)\n        # 先删除旧数据\n        await repository.delete_by_product_id(product.id)\n        # 再添加新数据\n        repository.add_all(parent_chunks)"
+   },
+   "runs": {
+    "0": "*0*1+a*0|7+6j*0+8*0*1+8*0|1+1*0*1+8*0|1+1e*0+8*0*1+8*0|1+1*0*1+8*0+x"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcnUzJIbKCmw3cd4EdH6GR7Sb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有了格式正确的Markdown文档，接下来就是切分文档了。按照之前的分析，我们需要做几件事："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnegKORvwuIiwOy4YrWAdb5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们还是在Notebook中测试一下："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnwU9m24xqI0IrIv15Z9HDgg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建知识库时，同一个产品可能会被重复处理。如果直接新增父块，数据库中就会出现重复数据。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnv88eVqWn1pBx5uh5Vk4TQh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "父块入数据库"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn7Fzpql3k67KW73iZRQiRJb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"ref-001\": {\n        \"section_path\": \"\",\n        \"content\": \"\"\n    },\n    \"ref-002\": {\n        \"section_path\": \"\",\n        \"content\": \"\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|9+45*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrQwsPrM5evQ6EHyV8Al3Yb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnY6IhskPAsSTJSljwOlBuYc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量更新：以后新增保险产品、更新保险产品时，再次调用Pipeline，更新知识库。（不定期任务）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnfJSJ35mippnGcQwGmc0SI8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwWoxUm95zkrS5GuHPEhW9c": {
+   "type": "image",
+   "align": "center",
+   "src": "2afc1511fde2e749248330d2.webp",
+   "width": 1601,
+   "height": 960,
+   "caption": {}
+  },
+  "doxcnzGWWNroCDDKfKiHpYGB41d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先修改app.rag.__init__.py文件，在其中封装初始化的函数："
+   },
+   "runs": {
+    "0": "*0+5*0*1+j*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJfOqVAkFrB6WvlDkix0Nog": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy import delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.rag.models import ParentChunk\n\n\nclass ParentChunkRepository:\n\n    def __init__(self, session: AsyncSession):\n        self.session = session\n\n    async def delete_by_product_id(self, product_id: int) -> None:\n        await self.session.execute(\n            delete(ParentChunk).where(\n                ParentChunk.product_id == product_id\n            )\n        )\n\n    def add_all(self, parent_chunks: list[ParentChunk]) -> None:\n        self.session.add_all(parent_chunks)"
+   },
+   "runs": {
+    "0": "*0|j+ea*0+17"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSIR3lHMoj2BhoP3jekPpIc": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnGh3ZwqyS15hKm746FVIVPe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent除了返回AI的回复，还应该把每个引用编号以及对应的文档片段一起返回"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnQVdLuAcmT1iSgZLd5FIOhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后再Notebook中测试一下："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnRYtxhutcgDArAzbfbtsumf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniTRsGcVPEj4RjNRZTTvYRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用repository查询数据库，根据子块查询父块"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnwoEwN1jXCQ1DY0OaxFX9Wb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3oWWyRRbG8kyOACTCicmpg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": " 01:30:53 [info] 开始构建RAG知识库   product_count=12\n 01:30:53 [info] 开始处理保险产品    product_id=1 product_name=达尔文宝贝计划12号 progress=1/12\n 01:31:57 [info] 开始处理保险产品    product_id=2 product_name=达尔文12号重大疾病保险 progress=2/12\n 01:33:27 [info] 开始处理保险产品    product_id=3 product_name=复星联合医联有盟重疾险 progress=3/12\n 01:35:29 [info] 开始处理保险产品    product_id=4 product_name=复星联合星相守2号长期医疗险（个人版） progress=4/12\n 01:37:00 [info] 开始处理保险产品    product_id=5 product_name=复星联合星相守2号长期医疗险（转保版） progress=5/12\n 01:38:01 [info] 开始处理保险产品    product_id=6 product_name=众安尊享e生百万医疗险2026版 progress=6/12\n 01:39:34 [info] 开始处理保险产品    product_id=7 product_name=中英人寿福满佳C款（悦享版） progress=7/12\n 01:40:41 [info] 开始处理保险产品    product_id=8 product_name=太保福有余2025 progress=8/12\n 01:41:52 [info] 开始处理保险产品    product_id=9 product_name=新华人寿E增福优享版 progress=9/12\n 01:42:38 [info] 开始处理保险产品    product_id=10 product_name=太平洋小蜜蜂6号综合意外险 progress=10/12\n 01:43:17 [info] 开始处理保险产品    product_id=11 product_name=太平洋小蜜蜂6号玫瑰版综合意外险 progress=11/12\n 01:43:43 [info] 开始处理保险产品    product_id=12 product_name=人保小学童2号Pro学平险 progress=12/12\n 01:44:40 [info] RAG知识库构建完成   product_count=12\n 01:44:40 [info] 数据库连接池已关闭~"
+   },
+   "runs": {
+    "0": "*0|e+um*0+r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcnBxZyvP5k4lLaIuWbI5tm0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "脚本包含main，所以可以直接运行，执行效果如图："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnuVzCGAWFvkDehXztRZpYfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启测试，可以看到前端确实能看到这些引用标记："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnQxV8ImSgErmwyWUz7sVHOc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "生命周期钩子"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnm5Bp1ZL9fLYdg164wTtXgh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy import select\n\n\nasync def list_by_ids(self, ids: list[str]) -> list[ParentChunk]:\n    result = await self.session.scalars(\n        select(ParentChunk).where(ParentChunk.id.in_(ids))\n    )\n    return result.all()"
+   },
+   "runs": {
+    "0": "*0|7+5o*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpes74GKi8uR9c8HGZWAmkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqE8MzPfa0gE5KekxHuq0De": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "代码说明："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqGPyW2ckhByCXSc2CoE3ah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOUSQDR8jUKKNbO6xSwKNCg": {
+   "type": "image",
+   "align": "center",
+   "src": "7918dbfe01d110ef9ecb9fc9.webp",
+   "width": 1747,
+   "height": 1245,
+   "caption": {}
+  },
+  "doxcnnIeqVruKfFxhUpbYxqJrsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们修改app.agents.tools.py文件，修改query_product_clause工具："
+   },
+   "runs": {
+    "0": "*0+4*0*1+j*0+5*0*1+k*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5aAA1tdXGv4nihteTKbecf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9DelrvG6uDQn3fLTi0C7Gf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1qGeL46loSzek6C7VLjfJU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先在repository定义一个查询父块的方法。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcn3hKNxOE3D7VZJyh3Lwmx0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqPx5uRJJkPMWoyovUY8ahq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行代码后，访问 http://192.168.150.101:3000，应该能看到新创建的Collection："
+   },
+   "runs": {
+    "0": "*0+9*0*1+r*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn0lIg2l9VLn30uKzCpWeoxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpn4iqeUyjVZcqwIhRR44bf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Pipeline 直接组织文档解析和切分逻辑，但不再负责创建 VectorStore，而是通过构造函数接收外部传入的 Milvus 实例。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+b*0+h*0*1+6*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnp38aphVwvbtv9KBtv4Ccgh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用Pipeline，生成RAG知识库"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnLdX2wFZEsZrRO2SPn0SgSd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试RAG Agent"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnbiFRzo023NrArjF19nqZhd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnmk7dCU3ZYKJbWWMDXr3nHc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2-Step模式：不管问什么都去检索知识库"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnNBxaADGVPiZSKa35MAlAFd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "关于**达尔文12号（复星联合优选K重大疾病保险）** 的等待期，条款明确如下：\n\n**⏳ 等待期为180天**[ref-001]\n\n详细说明：\n- **180天内**，因非意外原因确诊重疾 → 退还已交保费，合同终止[ref-001]\n- **180天内**，因非意外原因确诊中症/轻症 → 不再承担该项中/轻症责任，但**合同继续有效**[ref-001]\n- **因意外导致**的保险事故 → **无等待期**[ref-001]\n\n简单理解就是：投保后前180天，非意外导致的疾病不赔，但意外导致的直接赔，没有等待期限制。这个等待期在重疾险中属于**正常水平**，大部分重疾险都是90~180天。\n\n您还想了解其他产品的细节吗？比如保障责任、免责条款等？😊"
+   },
+   "runs": {
+    "0": "*0|b+8f*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnaSgEWHMQKEh7BSFZgrmrqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量更新属于保险产品新增、修改时触发的不定期任务，目前我们没有实现相关业务，所以暂时跳过。目前阶段我们先定义初始化脚本，完成知识库的构建。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1e*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnQv12v7zBVV8T1k9LtaA8Oe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSFXKmOMUBpAzTQDY2Kh10q": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "实现RAG Agent并测试"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnemM4LwAip3WEez6Tji3OQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依然是先用Notebook测试："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnACaGQPgNuiTSXBCjyhbjie": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"ref-001\": {\"content\": \"xxx\", \"section_path\": [\"2.2.xx\", \"2.2.1.xx\"]},\n    \"ref-002\": {\"content\": \"xxx\", \"section_path\": [\"2.2.xx\", \"2.2.1.xx\"]},\n}"
+   },
+   "runs": {
+    "0": "*0|3+48*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnG8S8ljeVqoif7QXtwpmAre": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "至此，子块和父块已经分别保存完成：子块存入 Milvus，负责检索；父块存入 PostgreSQL，负责补充完整上下文。二者通过 parent_id 建立关联。"
+   },
+   "runs": {
+    "0": "*0+1t*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnAXVK78QSPmjYkW2Lyw5kAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Pipeline已经写好，其作用有两个："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnNmMdMOWxYytTlmANMGnC3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRuQbmgYySmIE0d4q0OXBEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuXf0K9dfnRwN1y0p3X91Zr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以接下来我们就把注意力集中在RAG检索工具的封装。RAG流程如图："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcn4UpRuazLcmVRglZN24004c": {
+   "type": "callout",
+   "children": [
+    "doxcnqE8MzPfa0gE5KekxHuq0De",
+    "doxcnwU9m24xqI0IrIv15Z9HDgg",
+    "doxcngLegIyNLSkIrjO5ATuwLVe"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcn7825Gs3BGO8OkaBrKaxWWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询保险条款信息"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnIlMXbuWWmgm28dPCWexqSh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Pipeline在每次新增或更新产品条款时都需要调用"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnf1W4BagKSlvkKaWRjrCyCL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化EmbeddingModel"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn1MKTMUFtZhuApIui0HXHkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnH69c8KSOopC4qo7Icqwo0o": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.agents.insurance_advisor.py中的系统提示词，要求模型在使用条款事实时标注对应编号："
+   },
+   "runs": {
+    "0": "*0+2*0*1+v*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntobbe0CCaRvgkJyNTf1r8g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "生命周期管理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnF9CIRv6M3hosjXL6YwtXKg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "引用片段传递"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnVRLdJUSppeqDVqq1bJjY2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化脚本：项目上线前，把所有保险条款经过Pipeline处理，初始化知识库。（一次性任务）"
+   },
+   "runs": {
+    "0": "*0*1+5*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnYFas2nwMd7I8qQZpC86K0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从日志中应该能看到Agent调用query_product_clause，并根据召回的条款内容生成回答。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+k*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvYSBUVSy8o2YesoLGcpBCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8bfCu84Xm4JMB5BjFWjMbg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langgraph.config import get_stream_writer\n\n@tool\nasync def query_product_clause(\n    query: str,\n    product_id: int,\n) -> str:\n    \"\"\"查询指定保险产品的条款内容。\n\n    Args:\n        query: 需要从保险条款中查询的问题。\n        product_id: 保险产品ID。\n    \"\"\"\n    from app.rag import retriever\n\n    chunks = await retriever.retrieve(query,5, product_id)\n    if not chunks:\n        return \"没有查询到相关保险条款。\"\n\n    # 把model转换字典数据\n    sources = {\n        # 给文档编号，最终格式 {\"ref-001\": {\"content\": \"\"}}\n        f\"ref-{i:03d}\": {\n            \"product_id\": chunk.product_id,\n            \"clause_name\": chunk.clause_name,\n            \"section_path\": chunk.section_path,\n            \"content\": chunk.content,\n        }\n        for i, chunk in enumerate(chunks, start=1)\n    }\n\n    # 把sources写到自定义事件中\n    writer = get_stream_writer()\n    writer({\"type\": \"additional_info\", \"data\": sources})\n\n    # 以JSON格式返回\n    return json.dumps(sources, ensure_ascii=False)"
+   },
+   "runs": {
+    "0": "*0*1+1a*0|7+2f*0+4*0*2+h*0|2+2*0*2+9*0|1+1*0*2+t*0|1+1*0*2+r*0|1+1*0*2+7*0|1+1*0*2+4*0|6+3w*0+4*0*2+e*0|1+1*0*2+4*0|1+c*0+8*0*2+15*0|1+1*0*2+8*0|9+7a*0+4*0*2+i*0|1+1*0*2*1+4*0*1+s*0|1+1*0*1+1k*0|2+2*0+4*0*2+b*0|1+1*0*2+4*0+1a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJnltbfsmkbBNjCHJGej5Gc": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "@tool\nasync def query_product_clause(\n    query: str,\n    product_id: int,\n) -> str:\n    \"\"\"查询指定保险产品的条款内容。\n\n    Args:\n        query: 需要从保险条款中查询的问题。\n        product_id: 保险产品ID。\n    \"\"\"\n    from app.rag import retriever\n    \n    chunks = await retriever.retrieve(query, 5, product_id)\n    if not chunks:\n        return \"没有查询到相关保险条款。\"\n\n    return \"\\n\\n\".join(\n        f\"章节：{' > '.join(chunk.section_path)}\\n\"\n        f\"内容：{chunk.content}\"\n        for chunk in chunks\n    )"
+   },
+   "runs": {
+    "0": "*0|l+cw*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrSnwboDVJPoWKY7boTnaJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们肯定选择第二种模式，Agentic模式，把RAG检索封装为工具，简单而且智能。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnyewVMrfPWhOak3CWcBlyVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6GJ6ouy8O6XXGZP8OwN7Ad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUquWSNKG10hkb8wJMQWFbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们还是在Notebook中，基于上一节得到的markdown来测试："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnGMlbglpcY5nBRL4MkPTm8b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改app.agents.insurance_advisor.py文件："
+   },
+   "runs": {
+    "0": "*0+2*0*1+v*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKpFWUVt2magne5xmjcRXRH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUld0CI9D8z1Z9isRVqxNvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这段信息如何返回给前端呢？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnWekcfVtO3RZeNwyVp2MiIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangChain的Agent支持自定义stream事件，把数据写到事件流中，这样我们就能在处理event_stream时，拿到信息，返回给前端。"
+   },
+   "runs": {
+    "0": "*0+1c*0*1+c*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndkRq02Z97vOjhoeh9ydpub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnsu88liJkoO3CLJYoUzTDh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识检索时，给每一个召回的文档片段设置一个唯一编号"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn1j7JnSiVlIUWdX97ouWtDe": {
+   "type": "image",
+   "align": "center",
+   "src": "f9cafa971d64903581e94e65.webp",
+   "width": 1714,
+   "height": 1260,
+   "caption": {}
+  },
+  "doxcn7rqBNNd7mRpsB4yoB4Gaoc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化VectorStore"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnu3Tja362lOk1xcMGjZPTSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQpVuP75yCtklXwBR6bwaPd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在Tool中，通过调用get_stream_writer()获取一个writer，然后就可以写数据到event_stream，生成一个custom事件。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+j*0+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpOZ6BoSQl0dbBNjnUlnUDB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子块的parent_id就是父块的id，所以根据子块的parent_id查询父块，就是根据id批量查询父块，逻辑很简单。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+5*0*1+2*0+8*0*1+9*0+9*0*1+2*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwqOKfi1tTgrgACyCQYpH9c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接收到Agent消息、引用编号以及引用文档"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnw9mrjTQ6A3Xv7awC9Xhxbb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "答案引用编号"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnnmPX3RApBnpQUzpf9vN3rc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父块保存了更完整的条款内容，不需要参与向量检索，因此我们将它存入 PostgreSQL。与之前业务类型，我们同样封装一个数据库操作的repository。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "doxcnsS0gydquZZ89ctD5RcRJ6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsuoIMiNAdHAsWI6j9pvcmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6XUEjecYCPm9nkeSqeL9kd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnA3yu5AdYkvNDtM0RjHaLCd": {
+   "type": "bullet",
+   "children": [
+    "doxcn5gEzGTYw3QHLDo5QH3M1wc",
+    "doxcniBUlMR6lNyyIPCBgrTjqag"
+   ],
+   "align": "",
+   "text": {
+    "0": "接下来使用递归切分，处理父块，得到子块，每个父块至少要有1个子块（因为向量库只需要子块）"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnZD3Ep8OtepZ3OCily2NS8c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "RAG Tool已经准备完成，接下来把它注册到保险顾问Agent中。Agent拿到Tool后，遇到保障责任、等待期、免责条款等问题，就可以先查询条款再组织答案。"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "doxcntoQQXR0bCLVcwydFGN8C6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并且已经有数据了："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn7GEaAKTC3yW1I3TxJl3D4z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAazJbLzG1dNf7LIuuqBFSg": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "from langchain_milvus import BM25BuiltInFunction, Milvus\nfrom langchain_ollama import OllamaEmbeddings\n\nfrom app.core.config import settings\nfrom app.rag.pipeline import RAGPipeline\nfrom app.rag.retriever import ParentChunkRetriever\n\n\n# 1.初始化向量模型\n_embeddings = OllamaEmbeddings(\n    model=\"qwen3-embedding:0.6b\",\n    dimensions=1024,\n)\n\n# 2.初始化VectorStore\n_vector_store = Milvus(\n    embedding_function=_embeddings,\n    collection_name=\"insurance_collection\",\n    builtin_function=BM25BuiltInFunction(\n        analyzer_params={\"type\": \"chinese\"}\n    ),\n    vector_field=[\"dense\", \"sparse\"],\n    connection_args={\"uri\": settings.rag.milvus_url},\n    auto_id=True,\n)\n\n# 3.创建模块级Pipeline和Retriever\npipeline = RAGPipeline(_vector_store)\nretriever = ParentChunkRetriever(_vector_store)\n\n\ndef close_rag() -> None:\n    \"\"\"关闭RAG组件\"\"\"\n    pipeline.close()\n    _vector_store.client.close()\n\n__all__ = ['pipeline', 'retriever', 'close_rag']"
+   },
+   "runs": {
+    "0": "*0|8+6j*0*1+b*0|6+2j*0*1+i*0|c+8n*0*1+r*0|6+36*0+4*0*1+d*0|1+1*0*1+4*0|3+1f*0+1c"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnr8GS69mHjvpM5iW3jVsIig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "试过后可以发现文档结构比之前好了很多："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnx6u1vzajarRc9F52POtqMc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "思路分析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnSbLcbhi1kQcIfMYYfQflBe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义Pipeline"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcngLegIyNLSkIrjO5ATuwLVe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，保存之前先根据 product_id 删除旧父块，再批量新增本次切分得到的父块。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+a*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMozqIFdUcUkKPpd2GknhXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDMdZtHPl43Z1XThk7uY5eh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "随后从子块中提取parent_id并去重，再到PostgreSQL中批量查询父块。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+9*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEt4UHn0R75mfktEuXKe5If": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Tool已经给召回片段添加了编号，但Agent生成的回答也必须引用编号才行，这个就需要靠提示词来约束了。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnB1IeyDmli5TFEaGcwXDu0e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 四、文档切分\nfrom uuid import uuid4\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter\nfrom app.rag.models import ParentChunk\n\n# 1.准备TextSpliter\n# 1.1.markdown切分器，切父块\nmarkdown_splitter = MarkdownHeaderTextSplitter(\n            headers_to_split_on=[\n                (\"#\", \"h1\"),\n                (\"##\", \"h2\"),\n                (\"###\", \"h3\"),\n                (\"####\", \"h4\"),\n            ],\n            strip_headers=True,\n        )\n# 1.2.递归切分器，切子块\nchild_splitter = RecursiveCharacterTextSplitter(\n            chunk_size=500,\n            chunk_overlap=50,\n            separators=[\"\\n\\n\", \"\\n\", \"。\", \"；\", \";\", \"，\", \",\"],\n            keep_separator=\"end\",\n        )\n\n# 2.先用markdown切分，得到父块小节信息\nsections = markdown_splitter.split_text(markdown)\n# 3.处理父子块\nparent_chunks: list[ParentChunk] = []\nchild_chunks: list[Document] = []\n\n# 3.1.遍历父块小节\nfor section in sections:\n    # 3.1.生成章节路径，section.metadata就是每一级标题的字典，values刚好得到标题列表\n    section_path = list(section.metadata.values())\n    # 3.2.组织 parent_chunk\n    parent = ParentChunk(\n        id=uuid4(),\n        product_id=product.id,\n        content=section.page_content,\n        section_path=section_path,\n        clause_name=product.clause_name\n    )\n    parent_chunks.append(parent)\n\n    # 3.3.重新组织section的metadata，会作为所有子块的metadata\n    section.metadata = {\n        \"product_id\": product.id,\n        \"parent_id\": str(parent.id)\n    }\n    # 3.4.切分section，生成child的Document列表，并且沿用section的metadata\n    children = child_splitter.split_documents([section])\n    # 3.5.把父的section_path拼接到子content中，使信息完整\n    section_path_header = \"\\n\".join(section_path) + \"\\n\"\n    for c in children:\n        c.page_content = section_path_header + c.page_content\n    child_chunks.extend(children)"
+   },
+   "runs": {
+    "0": "*0|1k+1cy*0+x"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFsIIMKF0BTGTzeBvlhELNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXYGjc8130eQusGphRKMdGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpvbadxGGqTAmu2iyH5p42d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0GsFVgradZ6FkA11C9hTFd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "__init__.py"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn5gEzGTYw3QHLDo5QH3M1wc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果发现父块太大（超过chunk_size），会被递归切分，得到子块（child_chunk）"
+   },
+   "runs": {
+    "0": "*0+w*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnm8Gr5nCyliC99EpiLXLN9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就需要我们把工具生成的引用片段作为sse事件发给前端，结构像这样："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnoQSJipfHd7942DVCXci69e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库查询结果不保证顺序，因此最后需要按照parent_ids重新排列，保留向量检索与重排后的相关性顺序。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+a*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnx9GhUo5G4PWkg6CdvpDdJd": {
+   "type": "image",
+   "align": "center",
+   "src": "498f93b121ee18058c26fc5a.webp",
+   "width": 1139,
+   "height": 666,
+   "caption": {}
+  },
+  "doxcnAYA05myVSq193EvafuLVLg": {
+   "type": "callout",
+   "children": [
+    "doxcnnQC4mWFQ35Eav9pCrXFijh",
+    "doxcnF6qCzCbgKUTy6dZGujtvLh",
+    "doxcnDMdZtHPl43Z1XThk7uY5eh",
+    "doxcnoQSJipfHd7942DVCXci69e"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnlm5D3LARE1TSFk0Idarp9u": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "RAG组件已经开发完成，核心要对外提供的就是Pipeline和Retriever："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnUO7ZI5vETmvbBgfvHo6u5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXWRfXyv4lgOCevISu1l1Mc": {
+   "type": "bullet",
+   "children": [
+    "doxcnnsu88liJkoO3CLJYoUzTDh",
+    "doxcn5HLJczCuvkN1LADXPhxjjc",
+    "doxcnGh3ZwqyS15hKm746FVIVPe"
+   ],
+   "align": "",
+   "text": {
+    "0": "后端："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnZKSFle52hIVqfkzqMcVtxh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnaUWJ8N3Fbj1vYUlweXxnSb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "注册RAG Tool"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnHPfgYOxoMoltugbH6TFXPg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "我已经在app.rag包写好了rag的pipeline了，你在scripts下写一个脚本ingest_rag.py，参考notebooks/day09/01.rag_pipeline.ipynb，初始化EmbeddingModel、Milvus VectorStore，然后初始化Pipeline，接着调用app.modules.product包下的service.py中的list_products方法，查询所有products，然后调用Pipeline，实现rag知识库构建。"
+   },
+   "runs": {
+    "0": "*0+6o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUKlwkH3liuibnwrZSoJsng": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "SYSTEM_PROMPT = \"\"\"\n你是“安心保”的智能保险顾问。\n- 你需要使用专业、准确、容易理解的语言回答用户的保险问题。\n- 当信息不足时，应先向用户追问，形成用户画像。\n- 给用户推荐保险方案时，必须先查询候选产品，根据用户画像，推荐合适的保险组合，再调用工具保存方案。\n- 回答保险产品的条款问题时，必须先调用query_product_clause查询对应产品的保险条款，再根据检索结果回答。\n- 你的回答必须是基于检索到的保险条款，不要编造保险条款中没有的信息。如果没有相关条款，如实告知用户。\n- 回答中的每个事实陈述必须紧跟[source_id]的引用标记。例如：这款产品的等待期为180天。[ref-001]\n- 回答要简短、精确，不要长篇大论。\n\"\"\""
+   },
+   "runs": {
+    "0": "*0|7+76*0*1+1n*0|2+k*0+3"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHUjBzFPRHLjuQ5Y9EhqTJg": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "# 生命周期管理（预留）\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    logger.info(f\"【{settings.app.name}】应用启动中...\")\n    from app.infra.database import check_database, close_database\n    from app.rag import close_rag  # 导入模块就会初始化\n    try:\n        # 1.检查业务数据库连接\n        await check_database()\n        # 2.初始化Checkpointer\n        checkpointer = await init_checkpointer()\n        # 3.初始化保险顾问Agent\n        app.state.agent = init_insurance_agent(checkpointer)\n        yield\n    finally:\n        logger.info(\"应用关闭中... \")\n        # 3.关闭Checkpointer连接池\n        await close_checkpointer()\n        # 4.关闭SQLAlchemy连接池\n        await close_database()\n        # 5.关闭RAG资源\n        close_rag()"
+   },
+   "runs": {
+    "0": "*0+c*0*1|1+1*0+k*0*1|1+1*0+x*0*1|1+1*0+1d*0*1|1+1*0+1t*0*1|1+1*0+4*0*2+16*0*1|1+1*0+8*0*1|1+1*0+l*0*1|1+1*0+u*0*1|1+1*0+r*0*1|1+1*0+1c*0*1|1+1*0+o*0*1|1+1*0+1o*0*1|1+1*0+d*0*1|1+1*0+c*0*1|1+1*0+w*0*1|1+1*0+t*0*1|1+1*0+y*0*1|1+1*0+r*0*1|1+1*0+u*0*1|1+1*0+8*0*2+b*0*1|1+1*0+8*0*2+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncb8EUNas08YjGuZnmvxtyc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Pipeline"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn5vIY6ffWKjt7a4OBTbVJKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7LWra1k3khs5Yo9R9rlJ5g": {
+   "type": "quote_container",
+   "children": [
+    "doxcnUld0CI9D8z1Z9isRVqxNvg"
+   ]
+  },
+  "doxcnu5vkekFX016UvCdJ2Puuzg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文档切分"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOWiShAUWZscj8fXAh58lSb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "例如模型使用了ref-001中的等待期规定，就应该在相关答案后标注[ref-001]。将来前端可以根据这个编号找到对应来源。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+7*0+j*0*1+9*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOZTQczQdF5v1MrdN235yad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但问题来了："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkrU0nF01dMsQd4hvH66VQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxH3GLzxTuUHHMq4UAE37Wc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBeDl0T2yPOZO7U4KNS4iNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化脚本要做的事情包括："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnDNBIaGi1YyGvuu9QJvsrje": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "RAG Tool"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnPCtYnCl8v0JgGmD2dKDMGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZTXD0YVJtvIgxbQzRUmBFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在 app.rag 包下新建 repository.py，专门负责父块的数据库操作。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+7*0+6*0*1+d*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmAdOdnDWBA0muURABzFetv": {
+   "type": "image",
+   "align": "center",
+   "src": "5872a24aa37d9f77b8955f12.webp",
+   "width": 1014,
+   "height": 523,
+   "caption": {}
+  },
+  "doxcnD2BKLf4iZWDDlE8bkHOQFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样 Pipeline 只关注知识库构建流程，VectorStore 的初始化和生命周期由调用方管理。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+c*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKhkhRjomuUbNmmDZ2ynFNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnA5TCA3w0ItSPi7RZ271yjd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 五、存入向量库\nfrom langchain_ollama import OllamaEmbeddings\nfrom langchain_milvus import Milvus, BM25BuiltInFunction\nfrom app.core.config import settings\n\n# 1.初始化向量模型\nembeddings = OllamaEmbeddings(\n    model=\"qwen3-embedding:0.6b\",  # 性价比高的模型\n    dimensions=1024  # 可选：减少维度以节省存储\n)\n\n# 2、初始化 VectorStore，会自动创建Collection\nvector_store = Milvus(\n    embedding_function=embeddings,\n    collection_name=\"insurance_collection\",\n    builtin_function=BM25BuiltInFunction(analyzer_params={\"type\": \"chinese\"}),\n    vector_field=[\"dense\", \"sparse\"],\n    connection_args={\"uri\": settings.rag.milvus_url},\n    auto_id=True,\n)\n\n# 3.删除旧文档\nvector_store.delete(expr=f\"product_id=={product.id}\")\n# 4.添加新文档\nvector_store.add_documents(child_chunks)"
+   },
+   "runs": {
+    "0": "*0+9*0*1|1+1*0+19*0*1|1+1*0+1k*0*1|1+1*0+10*0*1|2+2*0+b*0*1|1+1*0+u*0*1|1+1*0+18*0*1|1+1*0+z*0*1|1+1*0+1*0*1|2+2*0+z*0*1|1+1*0+m*0*1|1+1*0+y*0*1|1+1*0+17*0*1|1+1*0+26*0*1|1+1*0+11*0*1|1+1*0+1h*0*1|1+1*0+h*0*1|1+1*0+1*0*1|1+1*0|2+b*0+1h*0*1|1+1*0+9*0*1|1+1*0+14"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJdKMaCSVwLAj7R4ptvJSzc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "删除和新增操作使用同一个 Session，最后统一提交事务。这样既能清理旧数据，也能保证当前产品的父块被完整替换。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnsTzDI9pKn491yISM0bbWdh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个可以让AI帮我们写，打开claude控制台，这样说："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnumZXWXozNPNGVF83vrZ8qe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "有了Retriever，下一步就是把它封装成工具，交给保险顾问Agent使用了。我们把Retriever封装成Tool，让模型可以根据用户问题自主决定是否检索。"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "doxcn4Qb2l1elOoyyWZyBgJUOXc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "我们在 app.rag 包新建一个 retriever.py 文件："
+   },
+   "runs": {
+    "0": "*0+4*0*1+7*0+7*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn8Vt0pqzzhGQFbL1bmGFebf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "回到app.agents.tools.py，改造query_product_clause。这一次给每个父块生成source_id，形成一个字典格式："
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+3*0*1+k*0+b*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUXie0iTa2rhTkKpfMi5jog": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "现在Agent已经可以根据保险条款回答问题，仅仅生成答案，没有具体的条款原文，可信度不够。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnXBhkBowRSDrWWOZgBnWaHh": {
+   "type": "image",
+   "align": "center",
+   "src": "e608252f6cf097d2321690a6.webp",
+   "width": 1816,
+   "height": 1311,
+   "caption": {}
+  },
+  "doxcnwmgOKiSX8nZG1U4Wpm2XTb": {
+   "type": "image",
+   "align": "center",
+   "src": "1fde7781ce8c2281bbed4a6f.webp",
+   "width": 1156,
+   "height": 586,
+   "caption": {}
+  },
+  "doxcnzUxAo894KA18875C58Tbth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6xlkvkzYNGQdDWYmyDLHUL": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "# 八、检索\nfrom app.rag.retriever import ParentChunkRetriever\n\nretriever = ParentChunkRetriever(vector_store)\n\nparent_chunks = await retriever.retrieve(\n    query=\"保险合同的等待期是多久？\",\n    k=5,\n    product_id=product.id,\n)\n\nfor parent_chunk in parent_chunks:\n    print(\"=\"*80)\n    print(\"product_id =\", parent_chunk.product_id)\n    print(\"clause_name =\", parent_chunk.clause_name)\n    print(\"section_path =\", parent_chunk.section_path)\n    print(\"content =\", parent_chunk.content)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|g+bo*0+18"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMBtzgthkwc2qMLHD8ca5Qh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要实现这个功能，需要前后端配合才行。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnikATLwwrqjnFYvDVKtOdUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnnQC4mWFQ35Eav9pCrXFijh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnDsC3zdp7yRbojtbQzZrtke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnezYrljjg4kL58QYj55uKTg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from pathlib import Path\nfrom uuid import uuid4\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain_core.documents import Document\nfrom langchain_milvus import Milvus\nfrom langchain_text_splitters import (\n    MarkdownHeaderTextSplitter,\n    RecursiveCharacterTextSplitter,\n)\nfrom mineru import MinerU\n\nfrom app.core.config import APP_ROOT, settings\nfrom app.infra.database import AsyncSessionFactory\nfrom app.modules.product.models import Product\nfrom app.rag.models import ParentChunk\nfrom app.rag.repository import ParentChunkRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\n\nMARKDOWN_OPTIMIZATION_PROMPT = \"\"\"\n下面这份 Markdown 文档是从保险条款 PDF 解析得来，由于 PDF 中的各个小节是以表格形式存在，所以解析时出现错乱。你分析内容，帮我转为格式正确的 Markdown，特别是标题编号要正确。\n- 标题等级要从 1 级标题开始，逐层增加，目录和文档名不计入标题等级。\n- 输出结果中不要包含正文开始之前的部分。\n- 输出结果只包含 Markdown 正文，不要解释或代码围栏。\n- 不要修改保险条款。\n\"\"\".strip()\n\n\nclass RAGPipeline:\n\n    def __init__(self, vector_store: Milvus) -> None:\n        self._vector_store = vector_store\n\n        # 1.初始化文档解析工具\n        self._mineru = MinerU(settings.rag.mineru_token)\n\n        self._model = init_chat_model(\n            settings.llm.chat_model,\n            api_key=settings.llm.api_key,\n            extra_body={\"thinking\": {\"type\": \"disabled\"}},\n            max_tokens=10000,\n        )\n\n        # 2.初始化文档切分工具\n        self._markdown_splitter = MarkdownHeaderTextSplitter(\n            headers_to_split_on=[\n                (\"#\", \"h1\"),\n                (\"##\", \"h2\"),\n                (\"###\", \"h3\"),\n                (\"####\", \"h4\"),\n            ],\n            strip_headers=True,\n        )\n        self._child_splitter = RecursiveCharacterTextSplitter(\n            chunk_size=500,\n            chunk_overlap=50,\n            separators=[\"\\n\\n\", \"\\n\", \"。\", \"；\", \";\", \"，\", \",\"],\n            keep_separator=\"end\",\n        )\n        logger.info(\"RAG Pipeline 初始化完成✅️\")\n\n    async def ingest(self, product: Product) -> None:\n        # 1.解析并优化保险条款\n        markdown = self._parse_and_optimize(product.clause_name)\n\n        # 2.切分父块和子块\n        parent_chunks, child_chunks = self._chunk(markdown, product)\n\n        # 3.子块存入Milvus\n        self._save_child_chunks(product.id, child_chunks)\n\n        # 4.父块存入PostgreSQL\n        await self._save_parent_chunks(product.id, parent_chunks)\n\n    def _parse_and_optimize(self, clause_name: str) -> str:\n        # 1.使用MinerU解析PDF\n        file_path = Path(APP_ROOT / \"data\" / \"raw\" / \"kb\" / clause_name)\n        result = self._mineru.extract(str(file_path))\n\n        # 2.使用大模型优化Markdown\n        response = self._model.invoke(\n            [\n                {\"role\": \"system\", \"content\": MARKDOWN_OPTIMIZATION_PROMPT},\n                {\"role\": \"user\", \"content\": result.markdown},\n            ]\n        )\n        return response.content\n\n    def _chunk(\n        self,\n        markdown: str,\n        product: Product,\n    ) -> tuple[list[ParentChunk], list[Document]]:\n        # 1.按照Markdown标题切分父块\n        sections = self._markdown_splitter.split_text(markdown)\n        parent_chunks: list[ParentChunk] = []\n        child_chunks: list[Document] = []\n\n        # 2.遍历父块，继续切分子块\n        for section in sections:\n            section_path = list(section.metadata.values())\n            parent = ParentChunk(\n                id=uuid4(),\n                product_id=product.id,\n                clause_name=product.clause_name,\n                section_path=section_path,\n                content=section.page_content,\n            )\n            parent_chunks.append(parent)\n\n            # 子块通过parent_id关联父块\n            section.metadata = {\n                \"product_id\": product.id,\n                \"parent_id\": str(parent.id),\n            }\n            children = self._child_splitter.split_documents([section])\n\n            # 把章节路径拼接到子块正文中，补充语义上下文\n            section_header = \"\\n\".join(section_path) + \"\\n\"\n            for child in children:\n                child.page_content = section_header + child.page_content\n            child_chunks.extend(children)\n\n        return parent_chunks, child_chunks\n\n    def _save_child_chunks(\n        self,\n        product_id: int,\n        child_chunks: list[Document],\n    ) -> None:\n        # Collection存在时，先删除该产品的旧子块\n        if self._vector_store.client.has_collection(\n            self._vector_store.collection_name\n        ):\n            self._vector_store.delete(expr=f\"product_id == {product_id}\")\n        # 再新增子块\n        self._vector_store.add_documents(child_chunks)\n\n    async def _save_parent_chunks(\n        self,\n        product_id: int,\n        parent_chunks: list[ParentChunk],\n    ) -> None:\n        async with AsyncSessionFactory() as session:\n            async with session.begin():\n                repository = ParentChunkRepository(session)\n                # 删除旧父块\n                await repository.delete_by_product_id(product_id)\n                # 添加新父块\n                repository.add_all(parent_chunks)\n\n    def close(self):\n        \"\"\"关闭mineru连接\"\"\"\n\n        self._mineru.close()"
+   },
+   "runs": {
+    "0": "*0|w+p0*0+1h*0*1|1+1*0|2+17*0+8*0*2+d*0|1+1*0*2+8*0|9+7g*0+8*0*2+d*0|1+1*0*2+8*0|i+gj*0+8*0*2+d*0|1+1*0*2+8*0|2+1m*0+8*0*2+b*0|1+1*0*2+8*0|2+1q*0+8*0*2+e*0|1+1*0*2+8*0|2+1f*0+8*0*2+i*0|1+1*0*2+8*0|3+3b*0+8*0*2+h*0|1+1*0*2+8*0|3+3c*0+8*0*2+j*0|1+1*0*2+8*0|d+ab*0+8*0*2+k*0|1+1*0*2+8*0|4+41*0+8*0*2+f*0|1+1*0*2+8*0|b+aj*0+c*0*2+j*0|1+1*0*2+c*0|6+5e*0+c*0*2+n*0|1+1*0*2+c*0|c+a3*0+8*0*2+q*0|1+1*0*2+8*0|4+4x*0+8*0*2+7*0|1+1*0*2+8*0|a+98*0+g*0*2+7*0|1+1*0*2+g*0|1+1e*0+g*0*2+7*0|1+1*0*2+g*0|3+1k*0+8*0*2+g*0|2+2*0*2+8*0+k"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcn3OxW4mcAPlHBu2vBdeEHvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6yUQse3gN6ic3asZYQYZke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnunXDGtlX2kcgqAl29XGSud": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化Pipeline"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnF8hAaCDi8zV4nxpvQgVwug": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Retriever则在Agent回答用户问题时可能要调用"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnZPEpJZ7Kowko9vxua84urg": {
+   "type": "image",
+   "align": "center",
+   "src": "04dbea05b655ed09dcc2214c.webp",
+   "width": 1044,
+   "height": 461,
+   "caption": {}
+  },
+  "doxcnRkpqaUieEI1hAUgaqStohd": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnXqrIzfFLIMXQ0dClNRHx3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好了，知识库构建完成，接下来就是知识检索了。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnYWq2GXFUsAyGKcrdMLbZPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用VectorStore的混合检索，获得子块"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnmoUwQCOQbzHHIPMsnzLPC1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntEsVJf4BPWquJMJnMtafDd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnF6g8mRbOH6zrCj399ZCqZf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "运行代码后，查询 parent_chunks 表，可以看到父块已经保存到数据库中："
+   },
+   "runs": {
+    "0": "*0+9*0*1+d*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOmRT09UDubevnMofG7BDIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfcMHKcpYUarS3Y7f9eKMpd": {
+   "type": "image",
+   "align": "center",
+   "src": "299b8578b5f1895733cc9685.webp",
+   "width": 1182,
+   "height": 632,
+   "caption": {}
+  },
+  "doxcnUicA4SrZV0ElnN9JTUlDTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终我得到的脚本在项目的scripts文件夹（注意，不是包）:"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcngrGzrt4YMhzRBvmCQmpIlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniq3VH2m7eHwqpnklcfaZfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回答保险条款问题时，如果能带上详细的条款来源信息，会让客服的回答更有说服力。如图："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnS1lHQljS2fRVuYuI3ddCHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWHvqKOqNBXb970hlP2Nd0b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "RAG的引用溯源（了解）"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnk4wzmyZXqAj8J15j71Z8wc": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "from langchain.agents import create_agent\nfrom langchain.chat_models import init_chat_model\nfrom langgraph.checkpoint.postgres.aio import AsyncPostgresSaver\n\nfrom app.agents.schemas import InsuranceAgentContext\nfrom app.agents.tools import query_candidate_products,query_product_clause\nfrom app.core.config import settings\nfrom app.core.logging import get_logger\n\n\nlogger = get_logger(__name__)\n\n\nSYSTEM_PROMPT = \"\"\"\n你是“安心保”的智能保险顾问。\n- 你需要使用专业、准确、容易理解的语言回答用户的保险问题。\n- 当信息不足时，应先向用户追问，形成用户画像。\n- 给用户推荐保险方案时，必须先查询候选产品，根据用户画像，推荐合适的保险组合，再调用工具保存方案。\n- 回答保险产品的条款问题时，必须先调用query_product_clause查询对应产品的保险条款，再根据检索结果回答。\n- 你的回答必须是基于检索到的保险条款，不要编造保险条款中没有的信息。如果没有相关条款，如实告知用户。\n- 回答要简短、精确，不要长篇大论。\n\"\"\"\n\n\ndef init_insurance_agent(checkpointer: AsyncPostgresSaver):\n    \"\"\"初始化保险顾问Agent\"\"\"\n    # 1.初始化模型\n    model = init_chat_model(\n        model=settings.llm.chat_model,\n        model_provider=\"deepseek\",\n        api_key=settings.llm.api_key,\n        extra_body={\"thinking\": {\"type\": \"disabled\"}},\n    )\n\n    # 2.创建Agent\n    agent = create_agent(\n        model=model,\n        tools=[\n            query_candidate_products,\n            query_product_clause,\n        ],\n        system_prompt=SYSTEM_PROMPT,\n        checkpointer=checkpointer,\n    )\n    logger.info(\"保险顾问Agent初始化成功~✅️\")\n    return agent"
+   },
+   "runs": {
+    "0": "*0|5+5v*0+1i*0*1+k*0|8+34*0*1+j*0|1+1*0*1+f*0|1+1*0*1+u*0|1+1*0*1+o*0|1+1*0*1+1e*0|1+1*0*1+1q*0|1+1*0*1+1f*0|1+1*0*1+i*0|1+1*0*1+3*0|i+bo*0+c*0*1+k*0|6+3k*0+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzxNWYoQ0HhjtYIIgov2Iyg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在 app.rag.repository.py 中定义 ParentChunkRepository："
+   },
+   "runs": {
+    "0": "*0+2*0*1+l*0+5*0*1+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2bbg3CVYKnOxfupFzGD8If": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7Fde8qpjDTBx17fAzkW8wd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要知道Tool返回的信息是给LLM的，而LLM已经生成自然语言回复结果给前端了，不会把引用原文发过去。而且这些信息也不适合放到历史消息中，会影响记忆。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "doxcnHa8TI23m1cfMZMB6xoswHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在RAG检索流程中，milvus已经帮我们实现了，混合检索、重排的部分，我们需要完成："
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn79z4sqHCBcywdA3AfqluQd": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnE8qisV2qynBiLc7JO4bl6c": {
+   "type": "image",
+   "align": "center",
+   "src": "11962be3e93fb08036968b4f.webp",
+   "width": 1133,
+   "height": 587,
+   "caption": {}
+  },
+  "doxcneUjDJ8Xzvll1PWHKCipfoR": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "import json\n\n@tool\nasync def query_product_clause(\n    query: str,\n    product_id: int,\n) -> str:\n    \"\"\"查询指定保险产品的条款内容。\n\n    Args:\n        query: 需要从保险条款中查询的问题。\n        product_id: 保险产品ID。\n    \"\"\"\n    from app.rag import retriever\n\n    chunks = await retriever.retrieve(query,5, product_id)\n    if not chunks:\n        return \"没有查询到相关保险条款。\"\n\n    # 把model转换字典数据\n    sources = {\n        # 给文档编号，最终格式 {\"ref-001\": {\"content\": \"\"}}\n        f\"ref-{i:03d}\": {\n            \"product_id\": chunk.product_id,\n            \"clause_name\": chunk.clause_name,\n            \"section_path\": chunk.section_path,\n            \"content\": chunk.content,\n        }\n        for i, chunk in enumerate(chunks, start=1)\n    }\n    # 以JSON格式返回\n    return json.dumps(sources, ensure_ascii=False)"
+   },
+   "runs": {
+    "0": "*0|7+2q*0+4*0*1+h*0|2+2*0*1+9*0|1+1*0*1+t*0|1+1*0*1+r*0|1+1*0*1+7*0|1+1*0*1+4*0|6+3w*0+4*0*1+e*0|1+1*0*1+4*0|1+c*0+8*0*1+15*0|1+1*0*1+8*0|8+79*0+4*0*1+b*0|1+1*0*1+4*0+1a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrWleoy3kE4esuw496fnMib": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "重新启动服务后，访问http://127.0.0.1:5173，与客服对话时针对某个保险产品的条款提问，例如："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnPSpgBC22qVCJ0X2GkBIjab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWF8HVnSw4KIgURqpIonwZ8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnmWC8Y2MHWIM7kuKdnMxNhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbf6wEZ5RBUTKSc62NywKbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8EfOqQSOPdJfqPM0RNCtvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体可参考文档：https://docs.langchain.com/oss/python/langchain/streaming#custom-updates"
+   },
+   "runs": {
+    "0": "*0+8*0*1+20"
+   },
+   "styles": {}
+  },
+  "doxcnJ5Wk5YdpJyMWQOyzbz2ijb": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "from langchain_milvus import Milvus\nfrom pymilvus import Function, FunctionType\n\nfrom app.infra.database import AsyncSessionFactory\nfrom app.rag.models import ParentChunk\nfrom app.rag.repository import ParentChunkRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\n\ndef create_reranker(query: str) -> Function:\n    \"\"\"milvus的reranker function，这里采用ali的重排模型\"\"\"\n    return Function(\n        name=\"dashscope_semantic_ranker\",\n        input_field_names=[\"text\"],\n        function_type=FunctionType.RERANK,\n        params={\n            \"reranker\": \"model\",\n            \"provider\": \"ali\",\n            \"model_name\": \"gte-rerank-v2\",\n            \"queries\": [query],\n            \"max_client_batch_size\": 5,\n        },\n    )\n\n\nclass ParentChunkRetriever:\n\n    def __init__(self, vector_store: Milvus):\n        self.vector_store = vector_store\n        logger.info(\"RAG Retriever 初始化完成✅️\")\n\n    async def retrieve(self, query: str, k: int, product_id: int) -> list[ParentChunk]:\n        # 1.在指定产品内混合检索并重排，得到子块\n        child_chunks = await self.vector_store.asimilarity_search(\n            query=query,\n            k=k,\n            fetch_k=10,\n            expr=f\"product_id == {product_id}\",\n            reranker=create_reranker(query),\n        )\n\n        # 2.提取parent_id，并按照召回顺序去重\n        parent_ids = list(\n            dict.fromkeys(  # 用dict.fromkeys对parent_id滤重\n                child.metadata[\"parent_id\"] for child in child_chunks\n            )\n        )\n        if not parent_ids:\n            return []\n\n        # 3.根据parent_id批量查询父块\n        async with AsyncSessionFactory() as session:\n            repository = ParentChunkRepository(session)\n            parent_chunks = await repository.list_by_ids(parent_ids)\n\n        # 4.按照子块召回顺序组装父文档\n\n        # 4.1.先组装dict[parent_id, parent_chunk]\n        parent_chunk_map = {\n            str(parent.id): parent\n            for parent in parent_chunks\n        }\n        # 4.2.按照召回的parent_ids顺序遍历，再到dict中拿到parent\n        return [\n            parent_chunk_map[parent_id]  # 推导式的结果\n            for parent_id in parent_ids  # 推导式数据来源\n        ]"
+   },
+   "runs": {
+    "0": "*0|b+9h*0+4*0*1+17*0|1+1*0*1+4*0|l+gr*0+8*0*1+m*0|1+1*0*1+8*0|8+6d*0+8*0*1+p*0|1+1*0*1+8*0|1+j*0+s*0*1+s*0|1+1*0*1+g*0|6+3k*0+8*0*1+l*0|1+1*0*1+8*0|4+4r*0+8*0*1+h*0|2+2*0*1+1a*0|1+1*0*1+8*0|4+2y*0+8*0*1+15*0|1+1*0*1+8*0|1+9*0+15*0*1+8*0|1+1*0*1+c*0+t*0*1+9*0|1+1*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcn5LK9C0O5dlP4TPAePO37Be": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "思路分析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnRbO2heQzu3sV92xZsBaR3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接修改app.rag.repository.py文件，添加一个根据id批量查询ParentChunk的方法："
+   },
+   "runs": {
+    "0": "*0+4*0*1+l*0+f*0*1+b*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnZfaakmAvi3baQ6skByoW5g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBNxINaedUTsJSFMrXrxOCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4piVuq3FMZgn3gSeFjBdcg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于Pipeline和Retriever有共享资源：embedding、VectorStore，而且两者都属于RAG模块，我们可以把初始化代码放到app.rag.__init__.py中创建模块级Pipeline和Retriever，其他模块按需导入使用；将来在FastAPI生命周期结束时关闭用到的资源即可。"
+   },
+   "runs": {
+    "0": "*0+21*0*1+j*0+1r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5HLJczCuvkN1LADXPhxjjc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM回答时，需要给文档事实添加引用编号"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnCSWz1bPH0A56AwfmeivqKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJDPRb4s2GGI8gx67bipQHd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "app.rag模块第一次被导入时，Embedding、VectorStore、Pipeline和Retriever就会创建一次。Python会缓存已经加载的模块，所以后续无论导入多少次，拿到的都是同一个Retriever。应用关闭时，只需要调用close_rag()释放连接。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+a*0*1+9*0+1*0*1+b*0+1*0*1+8*0+1*0*1+9*0+18*0*1+9*0+c*0*1+b*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnSGUcTVZTDxZLLL85WMcFTS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmmI77nXzeIcgsKFflq2Kyb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8QRTJADCGK85OqtXgMnxD2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这两个工具依赖很多连接资源，比如MinerU、VectorStore，它不能在每次请求到来时重复创建。而是应该随项目启动创建一次，并在项目关闭时销毁，需要由FastAPI管理其生命周期。"
+   },
+   "runs": {
+    "0": "*0+2l"
+   },
+   "styles": {}
+  },
+  "doxcn9Com4xoOT3IDI6iPI0xDvf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义脚本"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnSgzskVuicaahWclXWFrLCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.main.py文件的lifespan函数，管理rag组件的生命周期："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnzLDvktWRJyDkFINmYBOk2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2WEPHhApxygBxANORwESMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIeijHtLJwllhbvWGiObmnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识检索（RAG）的模式我们之前讨论过，有两种："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnZFUswbcSZSOls4OPyHNZTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，AI生成的回答中已经包含了引用信息，像这样："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnrRJ8d5ZDWNXHJWepL2HgIf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "子块入向量库"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnbuDrr1HqDhjCs164fM8mqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpgLzYtCzbcS6l3wVPCl54c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMMNjFzRfRdwEcPC4zKDWQc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.infra.database import AsyncSessionFactory\nfrom app.rag.repository import ParentChunkRepository\n\nasync with AsyncSessionFactory() as session:\n    async with session.begin():\n        repository = ParentChunkRepository(session)\n        chunks = await repository.list_by_ids([\"deb1e7d6-7ed0-4a7d-a549-bfd50fffc5ad\"])\n        \nfor c in chunks:\n    print(c)"
+   },
+   "runs": {
+    "0": "*0|9+9o*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "代码块\n"
+   }
+  },
+  "doxcnWbmBBWy5k85BTFrMteV7th": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识库构建的流程是固定的，就像是一条流水线，也就是Pipeline，如图："
+   },
+   "runs": {
+    "0": "*0+i*0*1+3*0+4*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnc723xWuoxTRf5zH4My6fOf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "发送custom事件"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn9nRvnCmOdYkB7vJR6a7dUf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "注意：系统提示词需要明确哪些问题必须查询保险条款，避免模型凭自身知识直接回答。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnEHrSoA8pTr7eD5DeHJFz74": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXXy2hQQUjANMJktwWUjPGK": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义Retriever"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcne7GwWOvXnJJ4Lx64nXbAae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在app.rag包新建一个pipeline.py文件："
+   },
+   "runs": {
+    "0": "*0+3*0*1+7*0+5*0*1+b*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncSnzgplu91HllDjPHiHKiz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniBUlMR6lNyyIPCBgrTjqag": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果发现父块大小合适，则直接冗余一份父块，作为子块（child_chunk）"
+   },
+   "runs": {
+    "0": "*0+n*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjEZadCY0ZLX5gelSdBbvRq": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "检索"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnDjuACP8em7ZTdtmZHd3A0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnF8UkLu6n5SrjxUJJkHRHgg": {
+   "type": "callout",
+   "children": [
+    "doxcn9nRvnCmOdYkB7vJR6a7dUf"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "doxcnYRJAZqRtXo4NpbAvtogDWc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "messages事件继续返回回答文本"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnlU6zQZLMoPFex6RDCLpTzu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxtFFoex7aBUWUg8fykJ7Qf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们需要用一个库来合并异步事件流："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnzCXhg3scEtGxyfSWgYwhxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0AVzTBasxOH0QKIQNNQcqd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "这样，前端既能收到模型的流式回答，也能收到引用编号与条款来源的映射，从而把答案中的引用编号渲染成可点击的引用标记。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcn88N7SRW9R9IQif6XgBXIkx": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "uv add aiostream"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDp7SlLfe4KLiTXW6Sq38o3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而且，前端也能正确渲染引用条款了："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn36ovNO55mr1zno4gC7HxUh": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "from langchain_core.messages import HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom fastapi.sse import ServerSentEvent\nfrom app.agents.schemas import InsuranceAgentContext\nfrom app.modules.chat.schemas import ChatRequest\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom app.modules.chat_thread.repository import ChatThreadRepository\nfrom aiostream import stream as astream\nfrom langgraph.stream import CustomTransformer\n\n\nclass ChatService:\n    def __init__(self, session: AsyncSession, agent: CompiledStateGraph):\n        self.repository = ChatThreadRepository(session)\n        self.agent = agent\n\n    async def stream_chat(\n        self,\n        user_id: int,\n        request: ChatRequest,\n    ) -> AsyncIterator[ServerSentEvent]:\n        # 1.校验会话是否属于当前用户\n        thread = await self.repository.find_owned(\n            request.thread_id,\n            user_id,\n        )\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.校验通过后，调用Agent\n\n        # 2.1.准备Agent输入\n        _input = {\"messages\": [HumanMessage(content=request.message)]}\n        config = {\"configurable\": {\"thread_id\": str(request.thread_id)}}\n        context = InsuranceAgentContext(user_id=user_id)\n\n        # 2.2.使用v3协议获取异步事件流\n        stream = await self.agent.astream_events(\n            _input,\n            config,\n            context=context,\n            version=\"v3\",\n            transformers=[CustomTransformer],\n        )\n\n        # 2.3.只读取消息中的文本增量\n        async def stream_messages():\n            async for message in stream.messages:\n                async for text in message.text:\n                    yield ServerSentEvent(data=text, event=\"message\")\n\n        # 2.4.判断是否有custom事件\n        async def stream_custom():\n            async for event in stream.extensions['custom']:\n                if event.get('type') == 'additional_info':\n                    yield ServerSentEvent(data=event.get('data'), event=\"additional_info\")\n\n        # 2.5.合并Message处理和custom事件处理\n        merged = astream.merge(stream_messages(), stream_custom())\n        async with merged.stream() as streamer:\n            async for event in streamer:\n                yield event\n\n        # 2.6.返回结束标识\n        yield ServerSentEvent(data=\"[DONE]\", event=\"done\")"
+   },
+   "runs": {
+    "0": "*0|8+bz*0*1+13*0|1+1*0*1+1a*0|d+8q*0+8*0*2+g*0|1+1*0*2+8*0|7+4v*0+8*0*2+h*0|2+2*0*2+n*0|1+1*0*2+8*0|4+5e*0+8*0*2+j*0|1+1*0*2+8*0|4+33*0+o*0*1+1*0|1+1*0*1+19*0|3+c*0*1+8*0*2*1+h*0|1+1*0*2*1+8*0*1+s*0|1+1*0*1+1d*0|1+1*0*1+1b*0|1+1*0*1+1x*0|2+2*0*1+8*0*2*1+j*0|1+1*0*2*1+8*0*1+q*0|1+1*0*1+1n*0|1+1*0*1+1m*0|1+1*0*1+2i*0|2+2*0*1+8*0*2*1+s*0|1+1*0*2*1+8*0*1+1m*0|1+1*0*1+1b*0|1+1*0*1+14*0|1+1*0*1+r*0|2+2*0+8*0*2+c*0|1+1*0*2+8*0+1e"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIVmyCWaVkxmNNllUexbMwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlc3Vr2gaTbAyEILhD8WP0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnbwQPMKEIpzXZBM1lzHLCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击任意引用索引，会弹出详细条款："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnx1keRiWdvYCLVu1tTsVgBb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "重新发起一次条款问答。SSE中则应该收到对应的additional_info事件："
+   },
+   "runs": {
+    "0": "*0+n*0*1+f*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnSHT1iOvuZ7PNSDLrIQoa8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后分别定义message和custom处理函数，再用aiostream合并为一个stream，示例："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnQ2r38savKBxnKNYqPyw2FE": {
+   "type": "image",
+   "align": "center",
+   "src": "ea1797d6fa1f1260a8b91e52.png",
+   "width": 1177,
+   "height": 479,
+   "caption": {}
+  },
+  "doxcnY4uiemf0EHSyFXun5yMyvc": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "捕获custom事件"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnqhoQzJZ9h72mk1aL2JLVmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.modules.chat.service.py："
+   },
+   "runs": {
+    "0": "*0+2*0*1+r*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn746HOS2mkVDdGCuj5w0LI6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，需要注意的是，在异步的astream_events事件处理不能分开写两个async for，必须在一个事件循环中处理。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+9*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnWi5lryRi3fVeRATseqYAgW": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "custom事件则转换为additional_info事件返回前端"
+   },
+   "runs": {
+    "0": "*0+c*0*1+f*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnt4Drn1J1wpXf3dlRxQvGtb": {
+   "type": "image",
+   "align": "center",
+   "src": "6df9bca33d2b7ff731290a3e.webp",
+   "width": 1224,
+   "height": 834,
+   "caption": {}
+  },
+  "doxcnrnlyvSQT5xF6XH8Klfzl7b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 2.3.只读取消息中的文本增量\nasync def stream_messages():\n    async for message in stream.messages:\n        ...\n\n# 2.4.判断是否有custom事件\nasync def stream_custom():\n    async for event in stream.extensions['custom']:\n        ...\n            \n# 2.5.合并Message处理和custom事件处理\nmerged = astream.merge(stream_messages(), stream_custom())\nasync with merged.stream() as streamer:\n    async for event in streamer:\n        ..."
+   },
+   "runs": {
+    "0": "*0*1+h*0|5+2d*0*1+j*0|5+2x*0*1+s*0|4+3p*0+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn5DUyQbJngGuQAR0Ak2GtND": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "等后面学习LangGraph后，我们再通过自定义State把引用信息与AI消息关联起来，解决历史引用恢复问题。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnD9ZuIHSxbcm6wMQ3zeDlAc": {
+   "type": "image",
+   "align": "center",
+   "src": "350aa53e38f9705af12e9b02.webp",
+   "width": 1361,
+   "height": 1266,
+   "caption": {}
+  },
+  "doxcnIIzmwCzvv6fIOUUbDibVNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来就是在调用agent时捕获custom事件流了，然后遍历v3事件流，按事件类型分别处理："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnYkAwWvnzmvgNN8brO0b9Kc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整代码如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnbkU3uNKG7mmCPy3aFbCUib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnk0pw7shk8ErHWMxyDngWeh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8pjZCIZtHUf3meYWk19D4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJ1wNxcc5knqrogyqAb6ScZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbBXNPvAlebtEBmhlFaUTRb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试引用溯源"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcny8pwuxfJazAvtnVY3zzIf0": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "此时如果刷新页面，通过会话历史接口重新加载消息，引用信息会消失。原因是custom事件只负责实时传输，并没有进入Agent的会话状态。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  }
+ }
+}

@@ -1,0 +1,3394 @@
+{
+ "page": "Z08BdSSvMoKM3rxaeo0csjl2nUf",
+ "blocks": {
+  "BfpPdSZBSoBQnLx2DMLcmmSMnTc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "系统会根据订单生成【取件任务】，快递员上门取件成功后生成【运单】"
+   },
+   "runs": {
+    "0": "*0+9*0*1+6*0+d*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IhR5dzHaEoPi9Rx5ZuNc1xF7nje": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.1. CourierFeatureTools"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "OibsdN3PJobFq8xpQ4dcQwEvnQe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "一个快递员能不能按时送达？\n\n问题1：他的任务数 > 10 个吗？\n  ├── 是 → 大概率不能按时（压力大）\n  └── 否 → 继续看问题2\n\n问题2：他的距离 > 8 公里吗？\n  ├── 是 → 可能不能按时\n  └── 否 → 继续看问题3\n\n问题3：他的空闲时间 > 60 分钟吗？\n  ├── 是 → 大概率能按时\n  └── 否 → 继续看问题4\n\n... 综合所有问题的答案，给出最终判断"
+   },
+   "runs": {
+    "0": "*0|e+54*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Oy0XdA6dpoMGkmxHKdEcOIjGnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "详细业务流程如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CQ3MdgS1goPVKYxVXJAciIpHnZb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.3. XGBoost + LLM 混合架构"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "IY6kd4a4zorOLWxB0kgcmeeLnsc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认识 XGBoost 在结构化数据分类问题上的优势，以及与 BERT（文本分类）的适用场景差异"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "PPGwdurWPozEDexTyKocqD8hnMb": {
+   "type": "sheet",
+   "sheet": "Px6WsKkYlhCX9ZtZXImcib4Cnrc_wL2T3X"
+  },
+  "KFMEdvMpgoe3T3xfhficGrBNnyf": {
+   "type": "image",
+   "align": "",
+   "src": "672d54cf8bc3958780c083ba.png",
+   "width": 1272,
+   "height": 606,
+   "caption": {}
+  },
+  "SwWUdi59mo3xpKxFXBDchLTfnSh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "你是一个物流调度AI系统。\n\n你的任务是：\n1. 获取所有候选快递员的特征\n2. 调用预测工具计算每个快递员的成功概率\n3. 选择成功概率最高的快递员\n4. 给出清晰的选择理由\n\n要求：\n- 必须基于工具结果做决策\n- 不允许凭空猜测\n- 输出必须是JSON格式数据，不能有其他内容，格式如下：\n\n{\n  \"courierId\": xxx,\n  \"reason\": \"详细解释原因\"\n}"
+   },
+   "runs": {
+    "0": "*0|g+5c*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VE0PdaEg2oy707x0cn6ckL7qnCe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分配快递员时，不仅要考虑取件，同时也要考虑派件任务的分配情况"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "XFArdsEjMoohGZxnfrycqsxNn53": {
+   "type": "image",
+   "align": "",
+   "src": "9475f85ff7210bb55d683e11.webp",
+   "width": 718,
+   "height": 312,
+   "caption": {}
+  },
+  "CVexduaZEoD7IpxquyKcXisGntc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到达终点网点后，系统会生成【派件任务】，快递员进行派件作业"
+   },
+   "runs": {
+    "0": "*0+d*0*1+6*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EsYadctmyoqHKFxWezgcLMYVnxc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n快递员调度预测器\n\n该类负责加载、管理和使用XGBoost模型进行快递员配送预测。\n主要功能包括：\n1. 自动加载已训练的模型或触发训练流程\n2. 提供模型预测接口\n3. 支持批量和单个样本预测\n\"\"\"\n\nimport os\nimport joblib\nimport pandas as pd\nfrom typing import List, Union, Dict, Any\nfrom xgboost import XGBClassifier\nfrom config import logger\n\n\nclass CourierDispatchPredictor:\n    \"\"\"快递员调度预测器\n\n    该类负责加载、管理和使用XGBoost模型进行快递员配送预测。\n    主要功能包括：\n    1. 自动加载已训练的模型或触发训练流程\n    2. 提供模型预测接口\n    3. 支持批量和单个样本预测\n    \"\"\"\n\n    def __init__(self, model_path: str = \"xgb_model.pkl\", data_path: str = \"../data/courier_data.csv\"):\n        \"\"\"\n        初始化快递员调度预测器\n\n        Args:\n            model_path: 模型文件路径，相对于当前文件位置\n            data_path: 训练数据路径，相对于当前文件位置\n        \"\"\"\n        # 获取当前文件所在目录的绝对路径\n        current_dir = os.path.dirname(os.path.abspath(__file__))\n\n        # 构建模型和数据的绝对路径\n        self.model_path = os.path.join(current_dir, model_path)\n        self.data_path = os.path.join(current_dir, data_path)\n\n        # 模型实例\n        self.model: XGBClassifier = None\n\n        # 自动加载模型\n        self._load_or_train_model()\n\n    def _load_or_train_model(self) -> None:\n        \"\"\"\n        内部方法：加载模型或触发训练\n\n        如果模型文件存在，则直接加载\n        如果模型文件不存在，则调用训练脚本生成模型\n        \"\"\"\n        if os.path.exists(self.model_path):\n            logger.info(f\"发现已训练的模型文件: {self.model_path}\")\n            try:\n                self.model = joblib.load(self.model_path)\n                logger.info(\"模型加载成功\")\n            except Exception as e:\n                logger.error(f\"模型加载失败: {e}\")\n                logger.info(\"将重新训练模型...\")\n                self._train_model()\n        else:\n            logger.warning(f\"未找到模型文件: {self.model_path}\")\n            logger.info(\"将开始训练新模型...\")\n            self._train_model()\n\n    def _train_model(self) -> None:\n        \"\"\"\n        内部方法：训练新模型\n\n        调用train.py中的训练逻辑来生成新的模型\n        \"\"\"\n        try:\n            # 直接执行训练脚本\n            # 注意：这里会执行train.py中的所有代码，包括模型训练和保存\n            exec(open(\"train.py\").read())\n\n            # 训练完成后重新加载模型\n            if os.path.exists(self.model_path):\n                self.model = joblib.load(self.model_path)\n                logger.info(\"新模型训练并加载成功\")\n            else:\n                raise FileNotFoundError(\"训练完成后未找到模型文件\")\n\n        except Exception as e:\n            logger.error(f\"模型训练失败: {e}\")\n            raise RuntimeError(f\"无法训练模型: {e}\")\n\n    def predict(self, features: Union[List[float], Dict[str, float], pd.DataFrame]) -> Union[int, List[int]]:\n        \"\"\"\n        预测快递员是否能够按时完成配送\n\n        Args:\n            features: 输入特征，支持以下格式：\n                - List[float]: [task_count, distance, idle_time, hour]\n                - Dict[str, float]: {'task_count': x, 'distance': x, 'idle_time': x, 'hour': x}\n                - pd.DataFrame: 包含特征列的数据框\n\n        Returns:\n            预测结果：\n                - 单个样本返回 int (0=未按时, 1=按时)\n                - 多个样本返回 List[int]\n\n        Raises:\n            ValueError: 输入特征格式错误\n            RuntimeError: 模型未加载\n        \"\"\"\n        if self.model is None:\n            raise RuntimeError(\"模型未加载，请先调用_load_or_train_model()\")\n\n        # 处理不同的输入格式\n        if isinstance(features, list) and len(features) == 4:\n            # 单个样本的列表格式\n            X = pd.DataFrame([features], columns=[\"task_count\", \"distance\", \"idle_time\", \"hour\"])\n            prediction = self.model.predict(X)[0]\n            return int(prediction)\n\n        elif isinstance(features, dict):\n            # 单个样本的字典格式\n            required_keys = [\"task_count\", \"distance\", \"idle_time\", \"hour\"]\n            if not all(key in features for key in required_keys):\n                raise ValueError(f\"字典必须包含所有必需的特征: {required_keys}\")\n\n            X = pd.DataFrame([list(features.values())], columns=required_keys)\n            prediction = self.model.predict(X)[0]\n            return int(prediction)\n\n        elif isinstance(features, pd.DataFrame):\n            # DataFrame格式（支持批量预测）\n            required_columns = [\"task_count\", \"distance\", \"idle_time\", \"hour\"]\n            if not all(col in features.columns for col in required_columns):\n                raise ValueError(f\"DataFrame必须包含所有必需的特征列: {required_columns}\")\n\n            X = features[required_columns]\n            predictions = self.model.predict(X)\n            return [int(pred) for pred in predictions]\n\n        else:\n            raise ValueError(\n                \"不支持的特征格式。请使用: \"\n                \"1) List[float]: [task_count, distance, idle_time, hour] \"\n                \"2) Dict[str, float]: {'task_count': x, 'distance': x, 'idle_time': x, 'hour': x} \"\n                \"3) pd.DataFrame: 包含必需特征列的数据框\"\n            )\n\n    def predict_proba(self, features: Union[List[float], Dict[str, float], pd.DataFrame]) -> Union[List[float], List[List[float]]]:\n        \"\"\"\n        预测快递员按时完成配送的概率\n\n        Args:\n            features: 输入特征（格式同predict方法）\n\n        Returns:\n            概率预测结果：\n                - 单个样本返回 [prob_class_0, prob_class_1]\n                - 多个样本返回 [[prob_class_0, prob_class_1], ...]\n        \"\"\"\n        if self.model is None:\n            raise RuntimeError(\"模型未加载，请先调用_load_or_train_model()\")\n\n        # 处理不同的输入格式（与predict方法类似）\n        if isinstance(features, list) and len(features) == 4:\n            X = pd.DataFrame([features], columns=[\"task_count\", \"distance\", \"idle_time\", \"hour\"])\n            proba = self.model.predict_proba(X)[0]\n            return proba.tolist()\n\n        elif isinstance(features, dict):\n            required_keys = [\"task_count\", \"distance\", \"idle_time\", \"hour\"]\n            if not all(key in features for key in required_keys):\n                raise ValueError(f\"字典必须包含所有必需的特征: {required_keys}\")\n\n            X = pd.DataFrame([list(features.values())], columns=required_keys)\n            proba = self.model.predict_proba(X)[0]\n            return proba.tolist()\n\n        elif isinstance(features, pd.DataFrame):\n            required_columns = [\"task_count\", \"distance\", \"idle_time\", \"hour\"]\n            if not all(col in features.columns for col in required_columns):\n                raise ValueError(f\"DataFrame必须包含所有必需的特征列: {required_columns}\")\n\n            X = features[required_columns]\n            probabilities = self.model.predict_proba(X)\n            return probabilities.tolist()\n\n        else:\n            raise ValueError(\n                \"不支持的特征格式。请使用: \"\n                \"1) List[float]: [task_count, distance, idle_time, hour] \"\n                \"2) Dict[str, float]: {'task_count': x, 'distance': x, 'idle_time': x, 'hour': x} \"\n                \"3) pd.DataFrame: 包含必需特征列的数据框\"\n            )\n\n    def get_model_info(self) -> Dict[str, Any]:\n        \"\"\"\n        获取模型信息和状态\n\n        Returns:\n            包含模型信息的字典\n        \"\"\"\n        if self.model is None:\n            return {\n                \"status\": \"未加载\",\n                \"model_path\": self.model_path,\n                \"data_path\": self.data_path\n            }\n\n        return {\n            \"status\": \"已加载\",\n            \"model_path\": self.model_path,\n            \"data_path\": self.data_path,\n            \"model_type\": type(self.model).__name__,\n            \"n_estimators\": getattr(self.model, \"n_estimators\", None),\n            \"max_depth\": getattr(self.model, \"max_depth\", None),\n            \"learning_rate\": getattr(self.model, \"learning_rate\", None)\n        }\n\n\ndef test():\n    \"\"\"\n    演示CourierDispatchPredictor的使用\n\n    该函数展示了如何：\n    1. 初始化快递员调度预测器\n    2. 进行单个样本预测\n    3. 进行批量样本预测\n    4. 获取模型信息\n    \"\"\"\n    logger.info(\"=== 快递员调度预测模型测试 ===\")\n\n    try:\n        # 1. 初始化快递员调度预测器\n        logger.info(\"\\n1. 初始化快递员调度预测器...\")\n        predictor = CourierDispatchPredictor()\n\n        # 2. 获取模型信息\n        logger.info(\"\\n2. 模型信息:\")\n        model_info = predictor.get_model_info()\n        for key, value in model_info.items():\n            logger.info(f\"   {key}: {value}\")\n\n        # 3. 单个样本预测（列表格式）\n        logger.info(\"\\n3. 单个样本预测（列表格式）:\")\n        sample_list = [3, 15.5, 30, 14]  # 3个任务，15.5km距离，30分钟空闲，下午2点\n        prediction = predictor.predict(sample_list)\n        probability = predictor.predict_proba(sample_list)\n        logger.info(f\"   输入特征: {sample_list}\")\n        logger.info(f\"   预测结果: {prediction} ({'按时完成' if prediction == 1 else '未按时完成'})\")\n        logger.info(f\"   概率分布: 未按时={probability[0]:.3f}, 按时={probability[1]:.3f}\")\n\n        # 4. 单个样本预测（字典格式）\n        logger.info(\"\\n4. 单个样本预测（字典格式）:\")\n        sample_dict = {\n            \"task_count\": 2,\n            \"distance\": 8.3,\n            \"idle_time\": 45,\n            \"hour\": 10\n        }\n        prediction = predictor.predict(sample_dict)\n        probability = predictor.predict_proba(sample_dict)\n        logger.info(f\"   输入特征: {sample_dict}\")\n        logger.info(f\"   预测结果: {prediction} ({'按时完成' if prediction == 1 else '未按时完成'})\")\n        logger.info(f\"   概率分布: 未按时={probability[0]:.3f}, 按时={probability[1]:.3f}\")\n\n        # 5. 批量样本预测（DataFrame格式）\n        logger.info(\"\\n5. 批量样本预测（DataFrame格式）:\")\n        samples_df = pd.DataFrame({\n            \"task_count\": [1, 4, 2, 5],\n            \"distance\": [5.2, 20.1, 12.3, 25.8],\n            \"idle_time\": [60, 15, 30, 10],\n            \"hour\": [9, 16, 11, 18]\n        })\n        predictions = predictor.predict(samples_df)\n        probabilities = predictor.predict_proba(samples_df)\n\n        logger.info(\"   批量预测结果:\")\n        for i, (pred, prob) in enumerate(zip(predictions, probabilities)):\n            status = \"按时完成\" if pred == 1 else \"未按时完成\"\n            logger.info(f\"     样本{i+1}: {status} (概率: 按时={prob[1]:.3f})\")\n\n        logger.info(\"\\n=== 测试完成 ===\")\n\n    except Exception as e:\n        logger.error(f\"测试过程中发生错误: {e}\")\n        import traceback\n        logger.error(f\"错误详情: {traceback.format_exc()}\")\n\n\n# 设置全局的预测对象\ncourier_dispatch_predictor = CourierDispatchPredictor()\n\nif __name__ == \"__main__\":\n    test()"
+   },
+   "runs": {
+    "0": "*0|87+7et*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KI7ddU84Eo2yRjxGwQMcuMBAnse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "封装了模型加载、预测和概率输出接口，预测器在初始化时自动检测模型文件，如果不存在则自动触发训练，确保服务启动即可用。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "YUavdZiiYo8hARxAoaoc7Loinve": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心分配快递员任务"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BEbcdT1TqosKm8xKbDNcCJlandU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 实现的关键点："
+   },
+   "runs": {
+    "0": "*0+3*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HSLzd6Mdxozs7Ax5hl2cQMZGnBb": {
+   "type": "image",
+   "align": "center",
+   "src": "59dcde04499321976f803ac4.webp",
+   "width": 1465,
+   "height": 1157,
+   "caption": {}
+  },
+  "RjE6dRIVvoPXK2xEaX2cwUXXn2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，我们需要重点关注第一个流程，就是用户下单，生成订单的流程。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ACkNdOIEco11y9xfxN7cwBZqnVc": {
+   "type": "bullet",
+   "children": [
+    "I0mNdz453oYvw1xIk6JcR3wen9d",
+    "VVH9djNIXoDofVxNsnOcUbpHnxU",
+    "BQZ2da9DYobsRexU8jGcCbS6nBc"
+   ],
+   "align": "",
+   "text": {
+    "0": "用户下单后，应该哪个网点的快递员上门呢？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "PKyKdKGecomkxRx0snOcP43anjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于真实业务数据需要时间积累，我们先用模拟数据训练初始模型。数据生成脚本基于业务逻辑构造评分模型："
+   },
+   "runs": {
+    "0": "*0+j*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z0TAdvimoosXThxwOhNcAHozn3S": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般物流公司会有很多的车辆、路线、司机，而每个路线都会设置不同的车次，如何能够将快件合理的分配到车辆上，分配时需要参考车辆的载重、司机的排班，车辆的状态以及车次等信息"
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "ArIYdcniSoa7LZxiIOSc2tGEn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应结果"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "I0mNdz453oYvw1xIk6JcR3wen9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样就需要通过用户的发件人地址信息定位到所属服务范围内的网点进行服务"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "JWtGd2YahoLqmkxT207ciXQ2nih": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后，用户将进行签收或拒收操作"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "M8kedKcS5oahjuxrrOMcBLWTnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择快递员时，需要考虑以下关键因素："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Ryqrded7yozJ6RxXz6HcVeaKnyf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果只查询到一个快递员，直接分配即可"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "YNGBdbxMToC7YDxmx8KcqgMXnkc": {
+   "type": "image",
+   "align": "",
+   "src": "a235c7e8e89d2b4dc942a16b.png",
+   "width": 397,
+   "height": 386,
+   "caption": {}
+  },
+  "YNlGdtL9ho1fntxTiBxcITXJnad": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. AI智能选择快递员"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Z4fTdYa9jotoy0xkXjEcRRU9n5c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service.impl;\n\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.ms.aigc.feign.AgentServerClient;\nimport com.itheima.ms.aigc.feign.dto.ChatRequestDTO;\nimport com.itheima.ms.aigc.service.CourierDispatchService;\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchRequest;\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchResponse;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class CourierDispatchServiceImpl implements CourierDispatchService {\n\n    private final AgentServerClient agentServerClient;\n\n    @Value(\"${agent.courier.dispatch:1008}\")\n    private Long courierDispatchAgentId;\n\n    @Override\n    public CourierDispatchResponse courierDispatch(CourierDispatchRequest request) {\n        // 使用 Hutool 将请求对象序列化为 JSON 字符串\n        var questionJson = JSONUtil.toJsonStr(request);\n        log.info(\"【快递员调度服务】开始进行快递员调度：{}\", questionJson);\n\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(questionJson)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.courierDispatchAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        var response = JSONUtil.toBean(result, CourierDispatchResponse.class);\n\n        log.info(\"【快递员调度服务】调度完成，选中快递员：{}，原因：{}\",\n                response.getCourierId(), response.getReason());\n\n        return response;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|18+1ak*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Bxe3dgcqbooPYGxnByocPvLYneE": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是多个快递员，就需要选择快递员了，如何选择？这里我们采用AI的方式，智能选择"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "EUIIdB6O6oez07xp4WTcVObin5f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2. 调度决策因素"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "F5fhdbciAowyvBx7ZxLclJ0vn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于上述的功能分析，可以看出分配快递员任务并不是一个简单的分配，而是需要一定的业务处理和计算，在后续的运单处理、司机运输任务的处理，都是需要计算的，所以在整个微服务架构中就需要一个调度系统，这个系统主要是用于各种核心业务的处理和计算，把这个系统称之为dispatch调度微服务。"
+   },
+   "runs": {
+    "0": "*0+3h*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FpUNdte17oCO41xbCgQczKy6nlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依然通过测试用例来测试："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JysJd4WumoZiUnxa71hcAmm5nch": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MQrIdpnMBo8gbjx1YVxcLL6PnKc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.controller;\n\nimport com.itheima.ms.aigc.service.CourierDispatchService;\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchRequest;\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchResponse;\nimport io.swagger.annotations.Api;\nimport io.swagger.annotations.ApiOperation;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@Api(tags = \"AI 快递员调度接口\")\n@RequestMapping(\"/aigc/courier-dispatch\")\n@RequiredArgsConstructor\npublic class CourierDispatchController {\n\n    private final CourierDispatchService courierDispatchService;\n\n    /**\n     * 快递员智能调度\n     *\n     * @param request 调度请求信息（包含快递员ID列表、位置信息等）\n     * @return 调度结果\n     */\n    @PostMapping(\"/dispatch\")\n    @ApiOperation(\"快递员智能调度 - 根据快递员信息和位置进行智能调度\")\n    public CourierDispatchResponse courierDispatch(@RequestBody CourierDispatchRequest request) {\n        return courierDispatchService.courierDispatch(request);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|y+xw*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UAhgd6uHCo907dxvga2cJSxEnie": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.dispatch import courier_dispatch_agent\n\nAGENTS: dict[int, BaseAgent] = {\n    # ... 其他智能体\n    courier_dispatch_agent.id(): courier_dispatch_agent,  # 1008\n}"
+   },
+   "runs": {
+    "0": "*0|5+4l*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "J4pBdSuvJo01mHxyLjxcmD7nnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CourierFeatureTools是快递员特征查询工具，优先通过chain-cloud-ms-courier微服务（Nacos服务发现）获取快递员真实数据，失败时降级为模拟数据："
+   },
+   "runs": {
+    "0": "*0*1+j*0+f*0*1+m*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NRfldgYtlo3gwaxLMq5cf5PQnke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户可以指定上门取件时间"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Qd0Nd9Pcnoy8vnxfIxLc98BYnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于，下单业务代码，我们只需要能够读懂即可，在后续的业务中，主要是针对新订单消息展开的。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "HyiTdDmwHoKc39xyJ1mcdqt5nVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TQlGdOgiDoO09Bx7npjcubbgnWb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 下单请求"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UwFJdRRZ8oTjKexEuEPcGQPDnzb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n快递员调度数据生成器\n\n该模块用于生成模拟的快递员配送数据，用于训练和测试调度算法。\n生成的数据包含快递员的各种特征以及是否按时完成配送的标签。\n\n主要功能：\n- 生成包含快递员ID、任务数量、配送距离、空闲时间、时间段等特征的模拟数据\n- 基于预设的权重模型计算配送成功率\n- 将生成的数据保存为CSV文件供后续分析使用\n\n\"\"\"\n\nimport pandas as pd\nimport numpy as np\n\n# 设置随机种子以确保结果可重现\nnp.random.seed(42)\n\n# 定义要生成的数据样本数量\ndata_size = 10000\n\n# 初始化数据存储列表\ndata = []\n\n# 生成模拟数据\nfor _ in range(data_size):\n    # 生成快递员ID (1-49之间的随机整数)\n    courier_id = np.random.randint(1, 50)\n\n    # 生成当前任务数量 (0-19之间的随机整数)\n    task_count = np.random.randint(0, 20)\n\n    # 生成配送距离 (0.5-10公里之间的随机浮点数)\n    distance = np.random.uniform(0.5, 10)  # 单位：km\n\n    # 生成空闲时间 (0-120分钟之间的随机整数)\n    idle_time = np.random.randint(0, 120)  # 单位：分钟\n\n    # 生成当前小时 (0-23之间的随机整数)\n    hour = np.random.randint(0, 24)\n\n    # 基于业务逻辑构造评分模型\n    # 各项特征的权重：\n    # - 任务数量权重：0.4 (任务越多，配送压力越大)\n    # - 配送距离权重：0.3 (距离越远，配送难度越大)\n    # - 空闲时间权重：-0.2 (空闲时间越长，配送效率越高)\n    # - 时间段权重：0.1 (11-13点为午餐高峰期，配送难度增加)\n    score = (\n        0.4 * task_count +\n        0.3 * distance -\n        0.2 * idle_time +\n        0.1 * (1 if 11 <= hour <= 13 else 0)\n    )\n\n    # 使用sigmoid函数将评分转换为概率值\n    # 减去5是为了调整概率分布的中心点\n    prob = 1 / (1 + np.exp(score - 5))\n\n    # 根据计算出的概率决定是否按时完成配送\n    # 1表示按时完成，0表示未按时完成\n    on_time = 1 if np.random.rand() < prob else 0\n\n    # 将生成的样本数据添加到列表中\n    data.append([\n        courier_id, task_count, distance, idle_time, hour, on_time\n    ])\n\n# 将数据列表转换为Pandas DataFrame\n# 定义各列的名称\ncolumns = [\"courier_id\", \"task_count\", \"distance\", \"idle_time\", \"hour\", \"on_time\"]\ndf = pd.DataFrame(data, columns=columns)\n\n# 将生成的数据保存到CSV文件中\n# index=False表示不保存行索引\noutput_file = \"courier_data.csv\"\ndf.to_csv(output_file, index=False)\n\n# 输出生成完成信息\nprint(f\"数据生成完成，共生成 {data_size} 条记录，已保存到 {output_file}\")\nprint(f\"数据包含以下字段：{', '.join(columns)}\")\nprint(\"\\n字段说明：\")\nprint(\"- courier_id: 快递员ID\")\nprint(\"- task_count: 当前任务数量\")\nprint(\"- distance: 配送距离（公里）\")\nprint(\"- idle_time: 空闲时间（分钟）\")\nprint(\"- hour: 当前小时（0-23）\")\nprint(\"- on_time: 是否按时完成（1=是，0=否）\")"
+   },
+   "runs": {
+    "0": "*0|2f+1ga*0+z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YfF2dq89QorWUPxPmyNcR0jZnId": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.2. 训练数据生成"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CnVQdaW1morD3cxQYigcefDFnhh": {
+   "type": "bullet",
+   "children": [
+    "B74bdK890oeipWxmp2oc7XHXnph",
+    "WkHsdi8ZOo8Uu3xiashcztKnnQb",
+    "Z0TAdvimoosXThxwOhNcAHozn3S"
+   ],
+   "align": "",
+   "text": {
+    "0": "快递员把快件拿回到网点后，假设这个快件是从上海寄往北京的，是网点直接开车送到北京吗？"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Pteld2IwgoC5XgxgOVGc8C6Xn5e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "// 输入\n{\n    \"question\": \"{\\\"courierIds\\\":[1024985481462545409,1024985344870841121],\\\"longitude\\\":121.612519,\\\"latitude\\\":31.034925}\",\n    \"sessionId\": \"1\",\n    \"userToken\": \"1\",\n    \"agentId\": 1008\n}\n\n// 输出\n{\n    \"courierId\": \"1024985344870841121\",\n    \"reason\": \"快递员1024985344870841121的按时完成概率为0.9999，略高于快递员1024985481462545409的0.9998。虽然两者都预测能按时完成，但1024985344870841121的成功概率稍高，且其任务数量更少（1 vs 3），距离更短（9.64公里 vs 10.37公里），空闲时间相近（90分钟 vs 91分钟），综合表现更优。\"\n}"
+   },
+   "runs": {
+    "0": "*0|c+ce*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KkIEdtPYyoRnUdxXcoacLBoJnbR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够使用 XGBoost 训练快递员配送准时率预测模型，并理解核心参数含义"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "VQ8zdLodJoJC9CxP7WocgHyin9e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户在【用户端】下单后，生成订单"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XXvKdffSTofLvqxdgZxcxbhEnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在用户端设置了发件人、收件人、物品信息等内容就可以进行下单操作了。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "IGqzdfOFeohZb4xIuokcdiF9nxf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2. tools"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "N6byduPgEoudX2xqPKPcIIU6nPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户对订单进行支付，会产生【交易单】"
+   },
+   "runs": {
+    "0": "*0+d*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TKbmdNT5pobLBhxheJ1c8Gxindf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 执行流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZKGKdZC8uoklq1xuvTickQ0snoe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 为什么需要调度？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Zcoadrc5JofCRjxKyULcGbxlnzg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.4. 注册Agent"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "AIVIdzMito91oNxIaiScrXTrnSf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握基于 LangChain 的 Agent 开发：工具绑定、调用循环、响应解析"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "C3oKdCievo7AL0xWLnMc7ZdCnWc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. 用户端web微服务"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "JnrNdAnNvotkuAxObQdchqeGntd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 整体核心业务流程"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KpDBdg3fbo2475xWidCc6VIdnUy": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.3. Agent 核心代码"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Qr88dvwCjoXo3YxgK5oc2UnrnTd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "prompt:\n  courier-dispatch: courier-dispatch-agent-system-message.txt"
+   },
+   "runs": {
+    "0": "*0|1+8*0+1p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Wq5RdLYVLoShcHxsYiTctk2QnJf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @ApiOperation(value = \"下单\")\n    @PostMapping\n    public OrderDTO mailingSave(@RequestBody MailingSaveDTO mailingSaveDTO) throws Exception {\n        log.info(\"保存订单信息:{}\", JSONUtil.toJsonStr(mailingSaveDTO));\n        return orderService.mailingSave(mailingSaveDTO);\n    }"
+   },
+   "runs": {
+    "0": "*0|5+7g*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ImmHdDYeAoVWNyxgXUccDlS8nMh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.3.2. Service"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "QKG8d0PRlowc28xJDIPcCPo6npc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★★☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QLredSztZoHYTWxOpzWc5lcXnae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为快递员分配任务时，需要考虑到快递员的排班情况，不能给未上班的快递员分配取件任务"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "UrufdlhWBoa5HZxTtnacgDaNnEf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"orderId\": 123,\n    \"agencyId\": 8001,\n    \"taskType\": 1,\n    \"mark\": \"带包装\",\n    \"longitude\": 116.111,\n    \"latitude\": 39.00,\n    \"created\": 1654224658728,\n    \"estimatedEndTime\": 1654224658728\n}"
+   },
+   "runs": {
+    "0": "*0|9+5j*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YSvkd0wqiolAX1xi4u0cRNB9nPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够在 Java 业务系统中通过 Feign 客户端集成 Python AI 服务"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "FkfQdmsUtobW7gxQHm8cnVr5nPH": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.3. 导出工具"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Vr16dvRwvojqk4xHVmgcYfhgn9X": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n快递员调度预测模型训练\n\n该模块用于训练一个XGBoost分类器，预测快递员是否能够按时完成配送任务。\n模型基于快递员的任务数量、配送距离、空闲时间和当前时间段等特征进行预测。\n\n主要功能：\n- 加载预处理后的快递员数据\n- 准备训练特征和标签\n- 使用XGBoost算法训练分类模型\n- 评估模型性能\n- 保存训练好的模型供后续使用\n\"\"\"\n\nimport pandas as pd\nfrom xgboost import XGBClassifier\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import accuracy_score\nimport joblib\n\n# 1. 数据加载和预处理\n# 读取之前生成的快递员数据CSV文件\n# 数据路径：../data/courier_data.csv (相对路径)\ndf = pd.read_csv(\"../data/courier_data.csv\")\n\n# 准备特征矩阵X和标签向量y\n# 特征包括：任务数量、配送距离、空闲时间、当前小时\nX = df[[\"task_count\", \"distance\", \"idle_time\", \"hour\"]]\n# 标签：是否按时完成配送 (1=按时完成，0=未按时完成)\ny = df[\"on_time\"]\n\n# 2. 数据分割\n# 将数据集分割为训练集和测试集\n# test_size=0.2 表示20%的数据用于测试，80%用于训练\n# random_state=42 确保每次运行结果一致，便于调试和复现\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42\n)\n\nprint(f\"训练集样本数: {len(X_train)}\")\nprint(f\"测试集样本数: {len(X_test)}\")\nprint(f\"特征维度: {X_train.shape[1]}\")\n\n# 3. 模型训练\n# 使用XGBoost分类器进行训练\n# 参数说明：\n# - n_estimators=100: 使用100棵决策树\n# - max_depth=5: 每棵树的最大深度为5\n# - learning_rate=0.1: 学习率为0.1，控制每棵树的贡献权重\nmodel = XGBClassifier(\n    n_estimators=100,\n    max_depth=5,\n    learning_rate=0.1\n)\n\n# 在训练集上训练模型\nprint(\"开始训练模型...\")\nmodel.fit(X_train, y_train)\nprint(\"模型训练完成\")\n\n# 4. 模型评估\n# 在测试集上进行预测\ny_pred = model.predict(X_test)\n\n# 计算准确率\naccuracy = accuracy_score(y_test, y_pred)\nprint(f\"模型准确率: {accuracy:.4f}\")\n\n# 5. 模型保存\n# 使用joblib保存训练好的模型\n# 保存路径：当前目录下的xgb_model.pkl文件\nmodel_filename = \"xgb_model.pkl\"\njoblib.dump(model, model_filename)\n\nprint(f\"模型已保存到: {model_filename}\")\nprint(\"\\n模型训练流程完成！\")\nprint(\"\\n使用说明：\")\nprint(\"- 该模型可用于预测快递员配送的准时率\")\nprint(\"- 输入特征：[task_count, distance, idle_time, hour]\")\nprint(\"- 输出：0（未按时完成）或 1（按时完成）\")\nprint(\"- 模型文件可通过 joblib.load() 加载使用\")"
+   },
+   "runs": {
+    "0": "*0|28+1a9*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FkC4dcnEloMBGNx1pvvcgyLCnpe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.  Java 端集成 AI 调度服务"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "FvQxdzCTboOKnfxB6JlcTyuxn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但快递员调度是结构化数据分类问题，输入是 4 个数值（任务数、距离、空闲时间、小时），输出是\"能不能按时完成\"。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+7*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MnRudonl8ozvuXxjYOUcgZKVnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以运行CourierDispatchPredictor.py进行测试。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+r*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q6bqdCvcvoaZbUxwq0fcBcv4ngg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你简历中写的调度中心是什么意思？它有什么用？为什么要设计调度中心？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "TiBadsqkPonDPpxvurEcYGGEnWU": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private final AIGCFeign aigcFeign;\n\n    private Long selectCourierByAI(List<Long> courierIds, Integer taskType, Double longitude, Double latitude) {\n        if (courierIds.size() == 1) {\n            // 只有一个快递员，直接返回\n            return courierIds.get(0);\n        }\n\n        // 构建请求参数\n        var request = CourierDispatchRequest.builder()\n                .courierIds(courierIds)\n                .latitude(latitude)\n                .longitude(longitude)\n                .build();\n\n        // 调用AI服务，选择快递员\n        var response = aigcFeign.courierDispatch(request);\n        return Convert.toLong(response.getCourierId());\n    }"
+   },
+   "runs": {
+    "0": "*0|i+h9*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WkHsdi8ZOo8Uu3xiashcztKnnQb": {
+   "type": "image",
+   "align": "",
+   "src": "4fe0d8a0fcb9068938ee7f68.png",
+   "width": 667,
+   "height": 220,
+   "caption": {}
+  },
+  "Pibkdk8fLohVpNxGvqnciiPJn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 像一个博览群书的文科生，擅长理解语言和语义；"
+   },
+   "runs": {
+    "0": "*0*1+g*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y8ZDdlsGgoGiTwx2Dk5cxuQVngc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "FrXOdf19YomT7Ix0GOvcba9fnwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：在 CourierFeatureTools 中新增一个特征（如快递员历史准时率），修改数据生成、模型训练和预测工具，完成端到端的特征扩展。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+2*0*2+j*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HmwZdKBzBoKPgDxh6Thc8LzPnMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快件开始运输，会经历起始营业部、分拣中心、转运中心、分拣中心、终点营业部之间的转运运输，在此期间会有多个【运输任务】"
+   },
+   "runs": {
+    "0": "*0+1g*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TqLMdLJ9BoZiTUx9EdGcLqQwnse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标签：on_time（1=按时完成，0=未按时完成）"
+   },
+   "runs": {
+    "0": "*0*1+3*0*2+7*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Z08BdSSvMoKM3rxaeo0csjl2nUf": {
+   "type": "page",
+   "children": [
+    "Y8ZDdlsGgoGiTwx2Dk5cxuQVngc",
+    "TSXbddGonoTWk3xyQ7HciTxrnM8",
+    "I6I4dj4gzoSKGsxk1JPcYVGYnkh",
+    "YUavdZiiYo8hARxAoaoc7Loinve",
+    "VYhud0xx1otObbxoltbcpo3BnVd",
+    "RTz6dzYUBokis5xq4AHcvU01nXe",
+    "VBy9diAOGoVDVwxeruDcYRUTn3e",
+    "C7mRdQ0QWoEAV6xYo4BctSV9nub",
+    "Bhl8dDxRBoNWnJxI5uccs1dPn6b",
+    "QbrIds1o4oat3fxSjmxcNK7Ln2f",
+    "BjG4duM2PoTsHaxwj8acOIXLnMg",
+    "Qs7Td8tGqoowlyxxvzJc9UG0npf",
+    "HyiTdDmwHoKc39xyJ1mcdqt5nVd",
+    "B9KVdgbByonTdIxq3W8chXEpnrf",
+    "IY6kd4a4zorOLWxB0kgcmeeLnsc",
+    "LGekddceKoaLwQxHHoScagJ6nlf",
+    "S2eqdzJc3oJJZ9xTbo8c3sEfnxg",
+    "EIm2dSMCioBahyxl3GmcAgapnPb",
+    "KkIEdtPYyoRnUdxXcoacLBoJnbR",
+    "E6Axd5JYVoQeKUxmA1Hclk5Sngf",
+    "UYffdJAeXoz8UtxJkoac7SJ4nhg",
+    "WnCddlzGgoq5t1xq2yZcoM25nkd",
+    "AIVIdzMito91oNxIaiScrXTrnSf",
+    "Z7XPdExiaoLRo9xouyqc0whSnPe",
+    "GmMxdFOl1opL6axDvwwc1yotnl4",
+    "YSvkd0wqiolAX1xi4u0cRNB9nPb",
+    "EuyvdTDPUozRfVxHWe3cP2asnLb",
+    "PsHVds0vwoAkDuxs0TFcuvP3n7e",
+    "FXKBdZMHBo9XZexm7mscg5l6nBg",
+    "KW8wdwuynonLuwxqUvlccc4wnwg",
+    "Aqg0dXu7aozm1NxSZFocErd4nhd",
+    "Web1d5fs8orN7TxiJ0OcwFrZnFh",
+    "ZKGKdZC8uoklq1xuvTickQ0snoe",
+    "ODV6dPhEso61vrxUcN9caaS2nde",
+    "VpjpdbWn3oIMvHxp41tcg41QnP1",
+    "ACkNdOIEco11y9xfxN7cwBZqnVc",
+    "CnVQdaW1morD3cxQYigcefDFnhh",
+    "CsaGd5Mq6oamDzxuJO7cQO0unBd",
+    "W0Xhd7jhpoWuyhxLg0eczbY7n8r",
+    "VSNSdZjKSoIxa5xzUeScvbywn7f",
+    "JnrNdAnNvotkuAxObQdchqeGntd",
+    "PXLRdrbbeoZJ5fxfFFYchFGUnJf",
+    "JWOUdV5EDoisIJxWGG9crxpjnrg",
+    "NRfBdFK82ood28xjQUJcOUyAn6e",
+    "VgTCdThsQox3uUxicPAccydfnRc",
+    "GP6pdLjwUo8h0txGweicWqrDnee",
+    "JO0adZiKHoj5ZKxDGRbcDw0Zn4c",
+    "ZLZ1dBGEGoNu6mxakdScXeoDnkg",
+    "TmIJdOK7poHZLNxmBnMcxQoLnfd",
+    "QEuDdeO9GoylzQxJ1xKcxm55nqf",
+    "GHs1d1SF4oiHt7x3GCacuBXEn8b",
+    "VQ8zdLodJoJC9CxP7WocgHyin9e",
+    "BfpPdSZBSoBQnLx2DMLcmmSMnTc",
+    "N6byduPgEoudX2xqPKPcIIU6nPg",
+    "HmwZdKBzBoKPgDxh6Thc8LzPnMg",
+    "CVexduaZEoD7IpxquyKcXisGntc",
+    "JWtGd2YahoLqmkxT207ciXQ2nih",
+    "RjE6dRIVvoPXK2xEaX2cwUXXn2b",
+    "OXntdVap4olM4SxoH0ncPgNXnve",
+    "TQlGdOgiDoO09Bx7npjcubbgnWb",
+    "XXvKdffSTofLvqxdgZxcxbhEnqg",
+    "RVP9dnyVBoKPIPxjd5OcVSvpnAg",
+    "U9whdkw81oBMPYx4ppXcI6Wonjh",
+    "MkuAdnpsuoyjaWxzRkVcoL7onag",
+    "PUZedhVk8oyvBzxRxdycnpL0nsg",
+    "Ls6zdIhH8oNopcxwOlMcVms1nhs",
+    "V4tZdmZI2o0Mk9xwWiIcR8kFnah",
+    "BF0WdUMa7oewVOxZxV5chzARnTg",
+    "C3oKdCievo7AL0xWLnMc7ZdCnWc",
+    "LqLKdGvQgoJLw0xBOYrcqTUQnue",
+    "UxModiBmLo2YVPxINIJcUjagnRd",
+    "I43VdmPDnoOjfdxfD0qc4tZBnOc",
+    "YxhPdWQRnoNWtNxmJg8csm2onlh",
+    "Wq5RdLYVLoShcHxsYiTctk2QnJf",
+    "ImmHdDYeAoVWNyxgXUccDlS8nMh",
+    "ENXpdyS5BosbKFx6ex9cpf8fnRU",
+    "GfIBdVvpMorQkgxTWzocVXq1nre",
+    "U1oBdHl5NoKHHhxBzcGcDdaYnjd",
+    "X4M0d6HfWoNbQfxYdkecT6Qbnpf",
+    "NLgkdf8VToJ0JKxx2qscSCXSnrc",
+    "XzpZdcafYohGBjxK3UZcGLDPngd",
+    "KpN8dMYjGogQ5BxK2Dvcii6Gnlh",
+    "DVkId4zOnoz6CIxU73HcKGNUnJd",
+    "VKJNdCrJEou0bfxXCg4cXjOZnig",
+    "ArIYdcniSoa7LZxiIOSc2tGEn9d",
+    "AkdDdmPW0oXExexB5zuc5oG7n6c",
+    "Qd0Nd9Pcnoy8vnxfIxLc98BYnxd",
+    "E3zmdtvHeoN5lMxK3Pdc8GHJnjj",
+    "TvrbdleyBoqXUbxN0V9cbeyJn4b",
+    "BMgcdyRVmoyJNwxFJ2OcCWTLn3b",
+    "QLredSztZoHYTWxOpzWc5lcXnae",
+    "TijydjqHqoxd2wxijyfc8D4Zntd",
+    "VE0PdaEg2oy707x0cn6ckL7qnCe",
+    "NRfldgYtlo3gwaxLMq5cf5PQnke",
+    "MC4Wd4GIZoL9YDxzbmycHOrQnmg",
+    "F5fhdbciAowyvBx7ZxLclJ0vn3e",
+    "MP0GdG1gWoL1iPxmtOccD2WKnld",
+    "GWaDdwxSmoGwPgxYIzGc7zIfn7b",
+    "Oy0XdA6dpoMGkmxHKdEcOIjGnbe",
+    "CowVdK2lEoob9SxYvClcnkcSncg",
+    "M57XdEuckor9x5xj2vhcFEPYnAc",
+    "JJjUdt12vovczLxiUPkcNoANnjc",
+    "BQHtdVfkuoszERx2VQPcGTvDnhf",
+    "UrufdlhWBoa5HZxTtnacgDaNnEf",
+    "BEbcdT1TqosKm8xKbDNcCJlandU",
+    "Ryqrded7yozJ6RxXz6HcVeaKnyf",
+    "Bxe3dgcqbooPYGxnByocPvLYneE",
+    "ADRfdcImpoXxT9x6YFpcIdpSntc",
+    "HEJEd28KcoMXFVxlXWEcGZ7wnaf",
+    "NnaDdrnUAoVed0xynzMcpQ07ncd",
+    "A9GWdHgRHo8fPzxTdLdcXPzNnJb",
+    "RDDFdOdlco3UUDxgsqmcJGyNnbd",
+    "B7ZwdN2WSof8fMx9lGPcQyNwnSh",
+    "T0LRdsGhnolSSTxIbVKcBIvhndf",
+    "TfQVdVppNocf44xz5Poc9R3onGc",
+    "VRNWdOIMNonUhuxbBUPcH3wyn6e",
+    "DpiOdEuOgoccgYxak1ecfvCvnCg",
+    "YNGBdbxMToC7YDxmx8KcqgMXnkc",
+    "TKbmdNT5pobLBhxheJ1c8Gxindf",
+    "I9kEdcHzzo2pY1xAslvcqPmsnAh",
+    "CnFRdJ56so5smPxevBScnStEn2e",
+    "GJEKd2UbIo9YqMxCglMcRY5en6b",
+    "OMcAd3f2torhNqxdLlpcOq8gnSc",
+    "WGT4dTWzMoatb8xsg8BcpYMmnif",
+    "JCqFds6oro8h6DxTpDoc4DS3n4f",
+    "NoRxdXnZaoKXWkx85xocK5MZnLg",
+    "FpUNdte17oCO41xbCgQczKy6nlc",
+    "JaF6duwsMowSbax40ILc0xddnuu",
+    "XFArdsEjMoohGZxnfrycqsxNn53",
+    "YNlGdtL9ho1fntxTiBxcITXJnad",
+    "Mss7d956RoY4iJx5i4Icfj5Vn8Y",
+    "BSipdAlCaoZ8EHxE5aRcw0vZnL1",
+    "WiFfdoZ2ZoD8anx5zj7c5NO0nWh",
+    "YofkdfXffojZWfxw75ZcWh03nOg",
+    "EUIIdB6O6oez07xp4WTcVObin5f",
+    "M8kedKcS5oahjuxrrOMcBLWTnve",
+    "JAiRdUbGqoWV8cxeYtKcwYHfnJg",
+    "A0HddwBhco13qnxK9GucdUtwnst",
+    "GdL6dBE0NowiC4xaIZmcHJYknTe",
+    "QzXddqeL1otmSLxlOl0cx36tnVg",
+    "EHuQdL3gMoDvD8xSyZbcT7JYn1b",
+    "OibsdN3PJobFq8xpQ4dcQwEvnQe",
+    "KkUgdqHhbosYuzxkNifctwHonsh",
+    "KPGfdvaamomwOexEODYcgJnKngb",
+    "TYXCddJjkoB11pxos1VcstAbnQh",
+    "ZtRzdQgaso6NjCxPtjicYpjXndh",
+    "XqUMdcU9jogzWnx7hROcskKfnQg",
+    "Q7rJdgFhXoEr8HxxOXWcEVSbnJg",
+    "Pibkdk8fLohVpNxGvqnciiPJn9e",
+    "XRM3d4a7GoKmIEx7E8jct8QYnKe",
+    "HpUXdc3ykoKwDMxucv8ca3OcnC0",
+    "VzTddQBLLoGLavxVXsIc46ZgnAd",
+    "DSJgdtfhNoEiJDxd72Dc5BQNnoe",
+    "FvQxdzCTboOKnfxB6JlcTyuxn2g",
+    "AMj9dS0ftoQEuax5bBxcHaZ7nAc",
+    "UUVgdGVV4ouZyqxWBSbcJkkEncd",
+    "KPuQdyqZroNI3sx5djpcT6bbnxd",
+    "PPGwdurWPozEDexTyKocqD8hnMb",
+    "CQ3MdgS1goPVKYxVXJAciIpHnZb",
+    "HSLzd6Mdxozs7Ax5hl2cQMZGnBb",
+    "AsgcdmTJho5eiYxkLJjcBVhRnqd",
+    "KBHjdHXOUoSzcMx2ti1cX1Xcn2g",
+    "PyxPdVdrLoDIPIx200jcHnlZnAc",
+    "FMTedu75HorFkPxo2aRcG54znWd",
+    "TqLMdLJ9BoZiTUx9EdGcLqQwnse",
+    "YfF2dq89QorWUPxPmyNcR0jZnId",
+    "PKyKdKGecomkxRx0snOcP43anjh",
+    "UwFJdRRZ8oTjKexEuEPcGQPDnzb",
+    "Hm4sd37EQouwd4xXEYKcWzkTnOe",
+    "VGF2d94dWo4OApxXUf0c0gXinwf",
+    "SuH8dB2LVoVff3xK7BNcYYMTnkd",
+    "KFMEdvMpgoe3T3xfhficGrBNnyf",
+    "HyOpdbvI3oPHi0xok9EcKHeRnWc",
+    "Vr16dvRwvojqk4xHVmgcYfhgn9X",
+    "RQMrdNiDzo6LcjxZPdFcaTN4nkg",
+    "NxgydWuE8o30Orx4PERcVnnCn9g",
+    "UKu8dTtc4oHXecxRMfScfmmjnXI",
+    "BrH6dUAtGoh7eVxVOX5cQ2lBnxc",
+    "KI7ddU84Eo2yRjxGwQMcuMBAnse",
+    "EsYadctmyoqHKFxWezgcLMYVnxc",
+    "M7p3d6zHgon9lDxyI4tc6HIznBe",
+    "MnRudonl8ozvuXxjYOUcgZKVnmg",
+    "MpLYdfPHYo97guxp4A1ceK8mnVc",
+    "KaNCd9exRoWd9gxoZghcHvHcn3g",
+    "N2iyd1A2EoIW09xyjDHcfJb6nhd",
+    "Zs6pd6ilTowiHsxLZpucdjhUnVf",
+    "YNhsdjei7otFDfxhQgec68XinAc",
+    "DKqHd5pnjonOTHxQjIecFt3Qnhh",
+    "HvUcdHGFVodhH2xkAijcsXkhn6g",
+    "IGqzdfOFeohZb4xIuokcdiF9nxf",
+    "IhR5dzHaEoPi9Rx5ZuNc1xF7nje",
+    "J4pBdSuvJo01mHxyLjxcmD7nnJf",
+    "CdHSdlLIQo3yRpx7k5Ic7vednW6",
+    "F1wLd7FmaoOTmcx5jylchGKlnkf",
+    "ODR2deECSozBHGxjGxBcz4TUnhc",
+    "R3X3dRycAoFBDIxt2seczQImnee",
+    "FkfQdmsUtobW7gxQHm8cnVr5nPH",
+    "HoMQdvXuCocu3AxlcmecZ3OSnae",
+    "KpDBdg3fbo2475xWidCc6VIdnUy",
+    "Hj6fdZExNoaZPvxrbAxc6RWznMf",
+    "BLRad7ZYToYu5Nx01OIcJfvDnRf",
+    "Zcoadrc5JofCRjxKyULcGbxlnzg",
+    "VbZcdOO7MoJW63xiTsscy2Hxnwc",
+    "UAhgd6uHCo907dxvga2cJSxEnie",
+    "Rf0Vdb3ddoTYJlxWAaocYx1inYE",
+    "Qr88dvwCjoXo3YxgK5oc2UnrnTd",
+    "HjfBdduiVokj7AxPWNVcyYaknWd",
+    "SwWUdi59mo3xpKxFXBDchLTfnSh",
+    "SAzodHBdeoXe7AxIWYhcO8G9niE",
+    "Pteld2IwgoC5XgxgOVGc8C6Xn5e",
+    "TQX9dPG93oyFSDxHA7ecIiAjn2b",
+    "FkC4dcnEloMBGNx1pvvcgyLCnpe",
+    "XLpvdkOkCob1Xoxsi9CcbWTnn3e",
+    "XIu6d7zrIoBHLAxUMQ8c6E4hnvf",
+    "FyRLdlDWIoIRYcx8EeMc5VNWnBf",
+    "Z4fTdYa9jotoy0xkXjEcRRU9n5c",
+    "MQrIdpnMBo8gbjx1YVxcLL6PnKc",
+    "RRWMdRXF5opfIHx1G2hcVrDInge",
+    "JR50dip2LorjkkxxtckcdKbtn1g",
+    "K6cAd2xmaoh2NjxpuzRcwb9Dnyd",
+    "ARofdMtAXoVj0PxQSmRc314an9b",
+    "TiBadsqkPonDPpxvurEcYGGEnWU",
+    "UmsedPrBZoOlVpxPFKEchfS5neg",
+    "Iz7udYzpeoKGe3xXT6CcUs6cnMe",
+    "JysJd4WumoZiUnxa71hcAmm5nch",
+    "QKG8d0PRlowc28xJDIPcCPo6npc",
+    "FrXOdf19YomT7Ix0GOvcba9fnwc",
+    "SzXfdd8MLomdiNx9dVEcH39jn2g",
+    "TA49d2l9LojSxVxw616c1UHRnNU",
+    "Q6bqdCvcvoaZbUxwq0fcBcv4ngg",
+    "St88dqSfjo5JE0xb3E5cKPz7nDg",
+    "VGZ3d4wl0or2L0xRQOEcmsY3nBc",
+    "OKuZdsNntoFUcpxnlx4c1cqknwd",
+    "WCb0dXFXXo5FV8xx8EXc7FsonZb",
+    "O0ixdWTfno6oqWx6HJVcs5BInDh",
+    "AEMddTT4oohe1DxT77lcYqY0nPV"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap09-智能调度(一)：快递员分配"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GdL6dBE0NowiC4xaIZmcHJYknTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们学习了 BERT——一种基于 Transformer 的深度学习模型，擅长处理文本分类问题（如判断包裹里装的是什么物品）。本章我们要接触另一类机器学习模型：XGBoost，它擅长处理结构化数据的分类/回归问题。"
+   },
+   "runs": {
+    "0": "*0+17*0*1+4*0+z*0*1+7*0+6*0*1+b*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YofkdfXffojZWfxw75ZcWh03nOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就是智能调度要解决的核心问题。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "GP6pdLjwUo8h0txGweicWqrDnee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心同样也会对派件任务进行调度，用于生成快递员的派件任务"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "RVP9dnyVBoKPIPxjd5OcVSvpnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🚨注意：需要启动相应的服务以及确保下单地址有服务范围内的网点。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "W0Xhd7jhpoWuyhxLg0eczbY7n8r": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还有一些其他的情况，比如：快件拒收应该怎么处理？车辆故障不能使用怎么处理？一车多个司机，运输任务是如何划分？等等"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "AkdDdmPW0oXExexB5zuc5oG7n6c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 下单\n     *\n     * @param mailingSaveDTO 下单信息\n     * @return 下单成功信息\n     * @throws SLException\n     */\n    @Override\n    public OrderDTO mailingSave(MailingSaveDTO mailingSaveDTO) throws Exception {\n        // 获取地址详细信息\n        HashMap<Long, AddressBookDTO> orderAddress = getOrderAddress(mailingSaveDTO.getSendAddress(), mailingSaveDTO.getReceiptAddress());\n        AddressBookDTO sendAddress = orderAddress.get(mailingSaveDTO.getSendAddress());\n        AddressBookDTO receiptAddress = orderAddress.get(mailingSaveDTO.getReceiptAddress());\n        // 构建实体\n        OrderEntity order = buildOrder(mailingSaveDTO, sendAddress, receiptAddress);\n        log.info(\"订单信息入库:{}\", order);\n\n        // 订单位置\n        OrderLocationEntity orderLocation = buildOrderLocation(order);\n        log.info(\"订单位置为：{}\", orderLocation);\n\n        // 计算运费\n        CarriageDTO carriageDTO = computeCarriage(mailingSaveDTO, sendAddress.getCityId(), receiptAddress.getCityId());\n        order.setAmount(BigDecimal.valueOf(carriageDTO.getExpense()));\n        log.info(\"订单运费为：{}\", carriageDTO);\n\n        // 货物\n        OrderCargoEntity orderCargo = buildOrderCargo(mailingSaveDTO);\n\n        // 距离 设置当前机构ID\n        appendOtherInfo(order, orderLocation);\n\n        // 执行保存\n        crudOrderService.saveOrder(order, orderCargo, orderLocation);\n\n        // 生成订单mq 调度服务用来调度 之后快递员服务处理\n        noticeOrderStatusChange(order, orderLocation);\n\n        // 返回下单成功页\n        OrderDTO orderDTO = BeanUtil.toBean(order, OrderDTO.class);\n\n        // 首重价格\n        orderDTO.setFirstWeight(carriageDTO.getFirstWeight());\n        // 续重价格\n        orderDTO.setContinuousWeight(carriageDTO.getContinuousWeight());\n        return orderDTO;\n    }\n\n    private void noticeOrderStatusChange(OrderEntity orderEntity, OrderLocationEntity orderLocation) {\n        //{\"order\":{\"orderId\":123, \"agencyId\": 8001, \"taskType\":1, \"mark\":\"带包装\", \"longitude\":116.111, \"latitude\":39.00, \"created\":1654224658728, \"estimatedStartTime\": 1654224658728}, \"created\":123456}\n        String[] split = orderLocation.getSendLocation().split(\",\");\n        double lnt = Double.parseDouble(split[0]);\n        double lat = Double.parseDouble(split[1]);\n        OrderMsg orderMsg = OrderMsg.builder()\n                .created(LocalDateTimeUtil.toEpochMilli(orderEntity.getCreateTime()))\n                .estimatedEndTime(orderEntity.getEstimatedStartTime())\n                .mark(orderEntity.getMark())\n                .taskType(PickupDispatchTaskTypeEnum.PICKUP.getCode())\n                .latitude(lat)\n                .longitude(lnt)\n                .agencyId(orderEntity.getCurrentAgencyId())\n                .orderId(orderEntity.getId())\n                .build();\n        //发送消息\n        this.mqFeign.sendMsg(Constants.MQ.Exchanges.ORDER_DELAYED, Constants.MQ.RoutingKeys.ORDER_CREATE, orderMsg.toJson(), Constants.MQ.LOW_DELAY);\n    }"
+   },
+   "runs": {
+    "0": "*0|1t+27d*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BLRad7ZYToYu5Nx01OIcJfvDnRf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .CourierDispatchAgent import courier_dispatch_agent"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CdHSdlLIQo3yRpx7k5Ic7vednW6": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport random\nfrom typing import Dict, Any, List\nfrom datetime import datetime\n\nfrom langchain.tools import tool\nfrom config import logger, config_manager\nfrom util import HttpClientUtil\nfrom util.NacosServiceSelector import NacosServiceSelector\n\n\nclass CourierFeatureTools:\n    \"\"\"快递员特征信息查询工具类\n\n    该类提供快递员信息查询功能，包括任务数、距离、空闲时间和当前小时等信息。\n    目前为模拟实现，后续可对接真实的服务端API。\n    \"\"\"\n\n    @staticmethod\n    def _generate_mock_courier_data(courier_id: str, user_longitude: float, user_latitude: float) -> Dict[str, Any]:\n        \"\"\"\n        通过微服务获取快递员数据\n\n        Args:\n            courier_id: 快递员ID\n            user_longitude: 用户经度\n            user_latitude: 用户纬度\n\n        Returns:\n            包含快递员信息的字典\n        \"\"\"\n        try:\n            # 通过微服务获取快递员状态信息\n            url = f\"/couriers/status/{courier_id}\"\n            full_url = NacosServiceSelector.get_url(config_manager.get(\"cc.services.courier\"), url)\n\n            if not full_url:\n                logger.warning(f\"无法获取微服务地址，使用模拟数据: courier_id={courier_id}\")\n                return CourierFeatureTools._generate_fallback_data(courier_id, user_longitude, user_latitude)\n\n            # 发起HTTP GET请求获取快递员数据\n            courier_data = HttpClientUtil.get(full_url, \"\")\n\n            if not courier_data:\n                logger.warning(f\"微服务返回空数据，使用模拟数据: courier_id={courier_id}\")\n                return CourierFeatureTools._generate_fallback_data(courier_id, user_longitude, user_latitude)\n\n            logger.debug(f\"【CourierFeatureTools】微服务返回数据: courier_id={courier_id}, data={courier_data}\")\n\n            # 从微服务响应中提取所需字段\n            task_count = courier_data.get(\"tasks\", {}).get(\"totalToday\", random.randint(1, 8))\n            idle_time = courier_data.get(\"availability\", {}).get(\"idleDurationMin\", random.randint(0, 120))\n\n            # 如果微服务提供了位置信息，则使用真实位置计算距离\n            location = courier_data.get(\"location\", {})\n            courier_lng = location.get(\"lng\")\n            courier_lat = location.get(\"lat\")\n\n            if courier_lng is not None and courier_lat is not None:\n                # 使用真实位置计算距离\n                distance = ((courier_lng - user_longitude) ** 2 + (courier_lat - user_latitude) ** 2) ** 0.5 * 111\n            else:\n                # 模拟快递员位置（在用户位置附近随机生成）\n                courier_longitude = user_longitude + random.uniform(-0.1, 0.1)\n                courier_latitude = user_latitude + random.uniform(-0.1, 0.1)\n                distance = ((courier_longitude - user_longitude) ** 2 + (courier_latitude - user_latitude) ** 2) ** 0.5 * 111\n\n            current_hour = datetime.now().hour\n\n            return {\n                \"courier_id\": courier_id,\n                \"task_count\": task_count,\n                \"distance\": round(distance, 2),\n                \"idle_time\": idle_time,\n                \"hour\": current_hour\n            }\n\n        except Exception as e:\n            logger.error(f\"通过微服务获取快递员数据失败，使用模拟数据: courier_id={courier_id}, error={e}\")\n            return CourierFeatureTools._generate_fallback_data(courier_id, user_longitude, user_latitude)\n\n    @staticmethod\n    def _generate_fallback_data(courier_id: str, user_longitude: float, user_latitude: float) -> Dict[str, Any]:\n        \"\"\"\n        生成模拟的快递员数据（降级方案）\n\n        Args:\n            courier_id: 快递员ID\n            user_longitude: 用户经度\n            user_latitude: 用户纬度\n\n        Returns:\n            包含快递员信息的字典\n        \"\"\"\n        # 模拟快递员位置（在用户位置附近随机生成）\n        courier_longitude = user_longitude + random.uniform(-0.1, 0.1)\n        courier_latitude = user_latitude + random.uniform(-0.1, 0.1)\n\n        # 计算距离（简化计算，实际应用中应使用更精确的算法）\n        distance = ((courier_longitude - user_longitude) ** 2 + (courier_latitude - user_latitude) ** 2) ** 0.5 * 111  # 粗略转换为公里\n\n        # 生成模拟数据\n        current_hour = datetime.now().hour\n        task_count = random.randint(1, 8)  # 任务数1-8个\n        idle_time = random.randint(0, 120)  # 空闲时间0-120分钟\n\n        return {\n            \"courier_id\": courier_id,\n            \"task_count\": task_count,\n            \"distance\": round(distance, 2),\n            \"idle_time\": idle_time,\n            \"hour\": current_hour\n        }\n\n    @staticmethod\n    def query_single_courier(courier_id: str, user_longitude: float, user_latitude: float) -> Dict[str, Any]:\n        \"\"\"\n        查询单个快递员的信息\n\n        Args:\n            courier_id: 快递员ID\n            user_longitude: 用户经度\n            user_latitude: 用户纬度\n\n        Returns:\n            包含快递员信息的字典\n        \"\"\"\n        try:\n            logger.info(f\"查询快递员 {courier_id} 的信息，用户位置: ({user_longitude}, {user_latitude})\")\n\n            # 生成模拟数据\n            courier_data = CourierFeatureTools._generate_mock_courier_data(courier_id, user_longitude, user_latitude)\n\n            logger.info(f\"快递员 {courier_id} 信息查询完成\")\n            return courier_data\n\n        except Exception as e:\n            logger.error(f\"查询快递员 {courier_id} 信息时发生错误: {e}\")\n            raise\n\n    @staticmethod\n    def query_batch_couriers(courier_ids: List[str], user_longitude: float, user_latitude: float) -> Dict[str, Dict[str, Any]]:\n        \"\"\"\n        批量查询多个快递员的信息\n\n        Args:\n            courier_ids: 快递员ID列表\n            user_longitude: 用户经度\n            user_latitude: 用户纬度\n\n        Returns:\n            字典，key为快递员ID，value为快递员信息\n        \"\"\"\n        results = {}\n\n        for courier_id in courier_ids:\n            try:\n                courier_data = CourierFeatureTools.query_single_courier(courier_id, user_longitude, user_latitude)\n                results[courier_id] = courier_data\n            except Exception as e:\n                logger.error(f\"查询快递员 {courier_id} 信息失败: {e}\")\n                # 继续处理其他快递员\n                continue\n\n        return results\n\n\n@tool\ndef query_courier_info_single(courier_id: str, user_longitude: float, user_latitude: float) -> str:\n    \"\"\"\n    查询单个快递员的信息\n\n    Args:\n        courier_id: 快递员ID (必填)\n        user_longitude: 用户经度 (必填)\n        user_latitude: 用户纬度 (必填)\n\n    Returns:\n        JSON字符串，包含快递员信息：\n        {\n            \"courier_id\": \"快递员ID\",\n            \"task_count\": 任务数量,\n            \"distance\": 与用户位置的距离（公里）,\n            \"idle_time\": 空闲时间（分钟）,\n            \"hour\": 当前小时（24小时制）\n        }\n\n    Example:\n        query_courier_info_single(\"C001\", 121.612519, 31.034925)\n    \"\"\"\n    logger.info(f\"开始查询快递员 {courier_id} 的信息\")\n\n    try:\n        result = CourierFeatureTools.query_single_courier(courier_id, user_longitude, user_latitude)\n        formatted_result = json.dumps(result, ensure_ascii=False, indent=2)\n\n        logger.info(f\"快递员 {courier_id} 信息查询完成\")\n        return formatted_result\n\n    except Exception as e:\n        error_msg = f\"查询快递员 {courier_id} 信息时发生错误: {str(e)}\"\n        logger.error(error_msg)\n        return json.dumps({\"error\": error_msg}, ensure_ascii=False)\n\n\n@tool\ndef query_courier_info_batch(courier_ids: str, user_longitude: float, user_latitude: float) -> str:\n    \"\"\"\n    批量查询多个快递员的信息\n\n    Args:\n        courier_ids: 快递员ID列表，用逗号分隔的字符串 (必填)\n                     例如: \"C001,C002,C003\"\n        user_longitude: 用户经度 (必填)\n        user_latitude: 用户纬度 (必填)\n\n    Returns:\n        JSON字符串，包含所有快递员的查询结果：\n        {\n            \"courier_id1\": {\n                \"task_count\": 任务数量,\n                \"distance\": 与用户位置的距离（公里）,\n                \"idle_time\": 空闲时间（分钟）,\n                \"hour\": 当前小时（24小时制）\n            },\n            \"courier_id2\": {\n                ...\n            },\n            ...\n        }\n\n    Example:\n        query_courier_info_batch(\"C001,C002,C003\", 121.612519, 31.034925)\n    \"\"\"\n    logger.info(f\"开始批量查询快递员信息，快递员IDs: {courier_ids}\")\n\n    try:\n        # 解析快递员ID列表\n        courier_id_list = [cid.strip() for cid in courier_ids.split(\",\") if cid.strip()]\n\n        if not courier_id_list:\n            raise ValueError(\"快递员ID列表不能为空\")\n\n        # 进行批量查询\n        results = CourierFeatureTools.query_batch_couriers(courier_id_list, user_longitude, user_latitude)\n\n        if not results:\n            return json.dumps({\"error\": \"没有有效的查询结果\"}, ensure_ascii=False)\n\n        # 格式化结果\n        formatted_results = json.dumps(results, ensure_ascii=False, indent=2)\n\n        logger.info(f\"批量查询完成，共处理 {len(results)} 个快递员\")\n        return formatted_results\n\n    except Exception as e:\n        error_msg = f\"批量查询快递员信息时发生错误: {str(e)}\"\n        logger.error(error_msg)\n        return json.dumps({\"error\": error_msg}, ensure_ascii=False)"
+   },
+   "runs": {
+    "0": "*0|76+6bp*0+1v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GJEKd2UbIo9YqMxCglMcRY5en6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后台系统中，可以对快递员、司机进行排班，具体排班的代码我们无需实现，作为黑盒使用，具体是在base微服务中完成的："
+   },
+   "runs": {
+    "0": "*0+1a*0*1+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JR50dip2LorjkkxxtckcdKbtn1g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 快递员智能调度 - 根据快递员信息和位置进行智能调度\n     *\n     * @param request 调度请求信息，包含快递员ID列表、位置信息等，示例：\n     *                <pre>\n     *                {\n     *                  \"courierIds\": [1, 2, 3],\n     *                  \"longitude\": 116.111,\n     *                  \"latitude\": 39.0\n     *                }\n     *                </pre>\n     * @return 调度结果，包含选中的快递员ID和选择原因\n     */\n    @PostMapping(\"/courier-dispatch/dispatch\")\n    CourierDispatchResponse courierDispatch(@RequestBody CourierDispatchRequest request);"
+   },
+   "runs": {
+    "0": "*0|e+by*0+2h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U9whdkw81oBMPYx4ppXcI6Wonjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "VpjpdbWn3oIMvHxp41tcg41QnP1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没错，看起来是简单的流程，实际上通过仔细的分析就会发现这个过程并不简单，甚至会非常的复杂，比如："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "EuyvdTDPUozRfVxHWe3cP2asnLb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解 AI 服务调用的降级策略设计（超时降级、异常兜底）"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "FMTedu75HorFkPxo2aRcG54znWd": {
+   "type": "sheet",
+   "sheet": "Px6WsKkYlhCX9ZtZXImcib4Cnrc_bV7rgh"
+  },
+  "JWOUdV5EDoisIJxWGG9crxpjnrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 关键流程说明："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "JAiRdUbGqoWV8cxeYtKcwYHfnJg": {
+   "type": "sheet",
+   "sheet": "Px6WsKkYlhCX9ZtZXImcib4Cnrc_CZhR4L"
+  },
+  "JaF6duwsMowSbax40ILc0xddnuu": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.sl.ms.dispatch.mq;\n\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@SpringBootTest\nclass OrderMQListenerTest {\n\n    @Resource\n    private OrderMQListener orderMQListener;\n\n    @Test\n    void listenOrderMsg() {\n                // 传入真实存在的机构进行测试\n        String msg = \"{\\\"orderId\\\":123, \\\"agencyId\\\": 1024981239465110017, \\\"taskType\\\":1, \\\"mark\\\":\\\"带包装\\\", \\\"longitude\\\":121.612519, \" +\n                \"\\\"latitude\\\":31.034925, \\\"created\\\":1780452414000, \\\"estimatedEndTime\\\": 1780488000000}\";\n        this.orderMQListener.listenOrderMsg(msg);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|k+hu*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MC4Wd4GIZoL9YDxzbmycHOrQnmg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 实现分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "NxgydWuE8o30Orx4PERcVnnCn9g": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "训练集样本数: 8000\n测试集样本数: 2000\n特征维度: 4\n开始训练模型...\n模型训练完成\n模型准确率: 0.9645\n模型已保存到: xgb_model.pkl\n\n模型训练流程完成！\n\n使用说明：\n- 该模型可用于预测快递员配送的准时率\n- 输入特征：[task_count, distance, idle_time, hour]\n- 输出：0（未按时完成）或 1（按时完成）\n- 模型文件可通过 joblib.load() 加载使用"
+   },
+   "runs": {
+    "0": "*0|e+5f*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UKu8dTtc4oHXecxRMfScfmmjnXI": {
+   "type": "image",
+   "align": "",
+   "src": "402662c8030efb009073be98.png",
+   "width": 376,
+   "height": 390,
+   "caption": {}
+  },
+  "KaNCd9exRoWd9gxoZghcHvHcn3g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.1. 架构设计"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ls6zdIhH8oNopcxwOlMcVms1nhs": {
+   "type": "image",
+   "align": "",
+   "src": "62b51cee1c134fa003e893ba.webp",
+   "width": 1017,
+   "height": 681,
+   "caption": {}
+  },
+  "MP0GdG1gWoL1iPxmtOccD2WKnld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在调度微服务中的处理模式是，接收消息 -> 业务处理计算  -> 发出结果消息，可见，在调度微服务中只是做计算处理，并不持久化数据，具体的快递员取派件任务数据存储到哪里呢？"
+   },
+   "runs": {
+    "0": "*0+e*0*1+5*0*2*1+2*0*1+9*0*2*1+2*0*1+7*0+1b"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YNhsdjei7otFDfxhQgec68XinAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤔思考：为什么不是直接调用预测器进行预测，得到结果，而是先走LLM，由LLM来决定调用预测器？"
+   },
+   "runs": {
+    "0": "*0*1+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QbrIds1o4oat3fxSjmxcNK7Ln2f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ZLZ1dBGEGoNu6mxakdScXeoDnkg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 用户下单"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Aqg0dXu7aozm1NxSZFocErd4nhd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 智能调度"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Iz7udYzpeoKGe3xXT6CcUs6cnMe": {
+   "type": "image",
+   "align": "",
+   "src": "8d9f2338a6e10863ba161c07.webp",
+   "width": 1024,
+   "height": 1536,
+   "caption": {}
+  },
+  "ZtRzdQgaso6NjCxPtjicYpjXndh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.2. XGBoost vs 神经网络（BERT）"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "AsgcdmTJho5eiYxkLJjcBVhRnqd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. XGBoost 模型训练"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "EIm2dSMCioBahyxl3GmcAgapnPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握使用业务逻辑生成模拟训练数据的方法（评分模型 + Sigmoid 概率转换）"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "I6I4dj4gzoSKGsxk1JPcYVGYnkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阅读用户下单业务相关代码"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ODV6dPhEso61vrxUcN9caaS2nde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能你会有这样的疑问，用户下单了，快递员上门取件，取件后送回网点，网点有车辆运走，再经过车辆的一系列的运输，最后进行派件，对方就能收到快件，不就是这么简单的流程吗？为什么需要调度？"
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "TijydjqHqoxd2wxijyfc8D4Zntd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询到相同服务范围的快递员可能不止一个，这时就需要基于AI进行智能选择"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "KPuQdyqZroNI3sx5djpcT6bbnxd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.2. 纯规则 vs 纯 LLM vs XGBoost + LLM 对比："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "RQMrdNiDzo6LcjxZPdFcaTN4nkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行 train.py 文件，开始训练模型："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "SAzodHBdeoXe7AxIWYhcO8G9niE": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.5. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XLpvdkOkCob1Xoxsi9CcbWTnn3e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.1. 业务流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BrH6dUAtGoh7eVxVOX5cQ2lBnxc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.4. 封装预测器"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EHuQdL3gMoDvD8xSyZbcT7JYn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost（eXtreme Gradient Boosting）是一种基于决策树集成的机器学习算法。它的核心思想非常直观："
+   },
+   "runs": {
+    "0": "*0+13*0*1+5*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KpN8dMYjGogQ5BxK2Dvcii6Gnlh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "补充数据，如：距离、时间等"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CnFRdJ56so5smPxevBScnStEn2e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 人员排班"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "NoRxdXnZaoKXWkx85xocK5MZnLg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "V4tZdmZI2o0Mk9xwWiIcR8kFnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单成功："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ENXpdyS5BosbKFx6ex9cpf8fnRU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Service的实现中，主要逻辑有："
+   },
+   "runs": {
+    "0": "*0+1*0*1+7*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NLgkdf8VToJ0JKxx2qscSCXSnrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用运费微服务计算运费"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ODR2deECSozBHGxjGxBcz4TUnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "PredictTools是预测工具，调用封装好的预测器进行预测。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TQX9dPG93oyFSDxHA7ecIiAjn2b": {
+   "type": "image",
+   "align": "",
+   "src": "bf235badb9a0410fca17a71b.webp",
+   "width": 1003,
+   "height": 623,
+   "caption": {}
+  },
+  "VBy9diAOGoVDVwxeruDcYRUTn3e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 快速入门与模型训练"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "VbZcdOO7MoJW63xiTsscy2Hxnwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 Agents.py 中注册："
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Zs6pd6ilTowiHsxLZpucdjhUnVf": {
+   "type": "image",
+   "align": "",
+   "src": "4bdaf0632798544920d0efa0.webp",
+   "width": 1122,
+   "height": 1402,
+   "caption": {}
+  },
+  "BMgcdyRVmoyJNwxFJ2OcCWTLn3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选取在服务范围内的快递员"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HEJEd28KcoMXFVxlXWEcGZ7wnaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于取件任务而言，需要考虑用户选择的【期望上门时间】，与当前时间相比，大于2小时发送延时消息，否则发送实时消息"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "Q7rJdgFhXoEr8HxxOXWcEVSbnJg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.3. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "S2eqdzJc3oJJZ9xTbo8c3sEfnxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【模型训练】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VYhud0xx1otObbxoltbcpo3BnVd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解快递员排班业务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "A0HddwBhco13qnxK9GucdUtwnst": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. XGBoost 快速入门"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "CowVdK2lEoob9SxYvClcnkcSncg": {
+   "type": "image",
+   "align": "center",
+   "src": "3560b1fa9ad41cbc57a7c559.webp",
+   "width": 842,
+   "height": 911,
+   "caption": {}
+  },
+  "DSJgdtfhNoEiJDxd72Dc5BQNnoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们用 BERT 来判断包裹物品类别——那是文本分类问题，输入是物品名称（文字），BERT 天然适合。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M57XdEuckor9x5xj2vhcFEPYnAc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 分配任务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "M7p3d6zHgon9lDxyI4tc6HIznBe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .CourierDispatchPredictor import courier_dispatch_predictor"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PUZedhVk8oyvBzxRxdycnpL0nsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Qs7Td8tGqoowlyxxvzJc9UG0npf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "GmMxdFOl1opL6axDvwwc1yotnl4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【Java集成】"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OMcAd3f2torhNqxdLlpcOq8gnSc": {
+   "type": "image",
+   "align": "",
+   "src": "d1f913a524531ab2c948406f.webp",
+   "width": 1886,
+   "height": 955,
+   "caption": {}
+  },
+  "VzTddQBLLoGLavxVXsIc46ZgnAd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 技术选型：为什么是 XGBoost + LLM？"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "WiFfdoZ2ZoD8anx5zj7c5NO0nWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面，我们通过位置等信息查询到了快递员列表，一个订单可能同时匹配到多个快递员，如何从中选择最优快递员？"
+   },
+   "runs": {
+    "0": "*0+17*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BjG4duM2PoTsHaxwj8acOIXLnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天课程将带领学生进入智能调度核心模块的开发，从快递员取派件任务的业务背景入手，逐步掌握 XGBoost 模型的训练与封装，并基于 LLM + XGBoost 混合架构实现 CourierDispatchAgent 智能体，最终在 Java 业务系统中完成 AI 调度服务的集成。课程覆盖了从传统机器学习模型训练到 AI 智能体开发，再到 Java 端工程落地的全栈流程。"
+   },
+   "runs": {
+    "0": "*0+19*0*1+7*0+e*0*1+d*0+8*0*1+k*0+27"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DpiOdEuOgoccgYxak1ecfvCvnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上述的代码实现中，根据根据位置查询快递员的方法是快递员微服务中提供，主要是：根据机构、经纬度和预计结束时间，查询符合条件的快递员 ID 列表。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SzXfdd8MLomdiNx9dVEcH39jn2g": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "VgTCdThsQox3uUxicPAccydfnRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "订单转运单后，会发送消息到调度中心，在调度中心中对相同节点的运单进行合并（这里是指最小转运单元）"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "B7ZwdN2WSof8fMx9lGPcQyNwnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写测试用例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LqLKdGvQgoJLw0xBOYrcqTUQnue": {
+   "type": "image",
+   "align": "",
+   "src": "972f59effb53b189200c230d.webp",
+   "width": 1856,
+   "height": 1239,
+   "caption": {}
+  },
+  "PyxPdVdrLoDIPIx200jcHnlZnAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "模型使用4个特征进行预测："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UmsedPrBZoOlVpxPFKEchfS5neg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.7. 小结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Web1d5fs8orN7TxiJ0OcwFrZnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在智链云途项目中，采用智能调度的方式对车辆任务、快递员的取派件任务进行调度管理，这样更加有效的进行管理，降低企业运营成本。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "ARofdMtAXoVj0PxQSmRc314an9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在调度微服务中调用AI服务来选择快递员："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GHs1d1SF4oiHt7x3GCacuBXEn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 流程说明："
+   },
+   "runs": {
+    "0": "*0+3*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GWaDdwxSmoGwPgxYIzGc7zIfn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目中，快递员取派件任务、司机的运输任务，这些数据都是通过chain-cloud-ms-work微服务进行存储的。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+j*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I9kEdcHzzo2pY1xAslvcqPmsnAh": {
+   "type": "image",
+   "align": "",
+   "src": "84ef61791669498ca257acd9.webp",
+   "width": 1024,
+   "height": 1536,
+   "caption": {}
+  },
+  "RRWMdRXF5opfIHx1G2hcVrDInge": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.3. 增加Feign接口"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "E6Axd5JYVoQeKUxmA1Hclk5Sngf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握预测器的封装技巧：自动加载/训练、多格式输入、概率输出"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "F1wLd7FmaoOTmcx5jylchGKlnkf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.2. PredictTools"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "K6cAd2xmaoh2NjxpuzRcwb9Dnyd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.4. 应用AI服务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "MpLYdfPHYo97guxp4A1ceK8mnVc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5. 实现 CourierDispatchAgent 智能体"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "WGT4dTWzMoatb8xsg8BcpYMmnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以自定义排班模式："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "XzpZdcafYohGBjxK3UZcGLDPngd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建OrderCargoEntity实体对象，保存物品信息，如：货物类型、数量、体积等"
+   },
+   "runs": {
+    "0": "*0+2*0*1+g*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BQHtdVfkuoszERx2VQPcGTvDnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "订单微服务中发出新订单的消息，在调度中心中对消息进行处理，消息内容类似这样："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "C7mRdQ0QWoEAV6xYo4BctSV9nub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI智能选择快递员（LLM + XGBoost 混合架构）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "JJjUdt12vovczLxiUPkcNoANnjc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 消息分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OXntdVap4olM4SxoH0ncPgNXnve": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 阅读代码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RDDFdOdlco3UUDxgsqmcJGyNnbd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3. 测试用例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "WnCddlzGgoq5t1xq2yZcoM25nkd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解将预测器封装为 LLM 工具的设计思想（概率 vs 决策）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DKqHd5pnjonOTHxQjIecFt3Qnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是因为，预测器给的是\"概率\"，不是\"决策\"。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "GfIBdVvpMorQkgxTWzocVXq1nre": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据地址簿id查询地址信息，拼接出完整的详细地址，格式：省市区街道xx号"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "KBHjdHXOUoSzcMx2ti1cX1Xcn2g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.1. 特征工程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KkUgdqHhbosYuzxkNifctwHonsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就是决策树——像人类做判断一样，通过一系列\"是/否\"问题逐步得出结论。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+3*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MkuAdnpsuoyjaWxzRkVcoL7onag": {
+   "type": "image",
+   "align": "",
+   "src": "741b8715abd578a6451da6e2.webp",
+   "width": 476,
+   "height": 735,
+   "caption": {}
+  },
+  "RTz6dzYUBokis5xq4AHcvU01nXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据位置查询快递员"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VGZ3d4wl0or2L0xRQOEcmsY3nBc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户下单后，是如何确认上门取件的快递员的？如果有多个快递员怎么处理？怎么做到均衡分配任务的？"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Mss7d956RoY4iJx5i4Icfj5Vn8Y": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 业务需求分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XqUMdcU9jogzWnx7hROcskKfnQg": {
+   "type": "sheet",
+   "sheet": "Px6WsKkYlhCX9ZtZXImcib4Cnrc_l6QWve"
+  },
+  "B74bdK890oeipWxmp2oc7XHXnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "显然不是的，直接送的话成本太高了，怎么样成本最低呢？显然是车辆尽可能的满载，集中化运输（这个车上装的都是从A点→B点的快件，这里的A和B可能代表的是网点或转运中心，而非全路线）"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "BF0WdUMa7oewVOxZxV5chzARnTg": {
+   "type": "image",
+   "align": "left",
+   "src": "58ba102e670d2735bcde56fe.webp",
+   "width": 482,
+   "height": 761,
+   "caption": {}
+  },
+  "St88dqSfjo5JE0xb3E5cKPz7nDg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们物流项目核心的业务逻辑你了解吗？能画一下吗？这个是你设计的吗？你都参与哪些业务模块的开发？"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "BSipdAlCaoZ8EHxE5aRcw0vZnL1": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.1. 场景描述"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PsHVds0vwoAkDuxs0TFcuvP3n7e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现完整 AI 调度实现的工程落地流程"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "QzXddqeL1otmSLxlOl0cx36tnVg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.1. 什么是 XGBoost？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UxModiBmLo2YVPxINIJcUjagnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过阅读代码，可以看到请求进入OrderController后，调用OmsService中的mailingSave()方法，最后再调用订单微服务中的下单服务完成下单业务。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+f*0+4*0*1+a*0+2*0*1+d*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Z7XPdExiaoLRo9xouyqc0whSnPe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握系统提示词的 Nacos 热更新配置方法"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "ADRfdcImpoXxT9x6YFpcIdpSntc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果没有快递员，设置快递员id为空，可以在后台系统中，人为的进行调配快递员"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Bhl8dDxRBoNWnJxI5uccs1dPn6b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java端集成AI调度服务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "N2iyd1A2EoIW09xyjDHcfJb6nhd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们希望的执行流程是这样的："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VKJNdCrJEou0bfxXCg4cXjOZnig": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送新订单的消息，以便开始后续的业务"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "XRM3d4a7GoKmIEx7E8jct8QYnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 像一个经验丰富的老调度员，擅长根据几个关键数字快速做出判断。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rf0Vdb3ddoTYJlxWAaocYx1inYE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置提示词："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "UYffdJAeXoz8UtxJkoac7SJ4nhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI开发】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UUVgdGVV4ouZyqxWBSbcJkkEncd": {
+   "type": "sheet",
+   "sheet": "Px6WsKkYlhCX9ZtZXImcib4Cnrc_k8zXcN"
+  },
+  "FyRLdlDWIoIRYcx8EeMc5VNWnBf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service;\n\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchRequest;\nimport com.itheima.chaincloud.domain.aigc.domain.CourierDispatchResponse;\n\npublic interface CourierDispatchService {\n\n    /**\n     * 快递员智能调度\n     *\n     * @param request 调度请求信息（包含快递员ID列表、位置信息等）\n     * @return 调度结果\n     */\n    CourierDispatchResponse courierDispatch(CourierDispatchRequest request);\n}"
+   },
+   "runs": {
+    "0": "*0|e+be*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Hm4sd37EQouwd4xXEYKcWzkTnOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行generate_data.py文件，生成 10000 条训练数据，保存为 courier_data.csv。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+g*0+m*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HpUXdc3ykoKwDMxucv8ca3OcnC0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员调度需要的是\"看几个数字快速决策\"，所以选 XGBoost。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "LGekddceKoaLwQxHHoScagJ6nlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解\"LLM 驱动 + 模型辅助\"与\"模型优先 + LLM 兜底\"两种架构模式的设计思想与适用场景"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "R3X3dRycAoFBDIxt2seczQImnee": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nfrom dataclasses import dataclass\nfrom typing import List, Dict, Any\n\nfrom langchain.tools import tool\n\nfrom agent.dispatch.courier.model import courier_dispatch_predictor\nfrom config import logger\n\n\n@dataclass\nclass CourierPredictionResult:\n    \"\"\"快递员预测结果数据类\"\"\"\n    courier_id: str\n    prediction: int  # 0=未按时完成, 1=按时完成\n    probability: float  # 按时完成的概率\n    status: str  # 状态描述\n\n\nclass CourierDispatchPredictTool:\n    \"\"\"快递员调度预测工具类\n\n    该类封装了快递员调度预测功能，提供批量预测接口，\n    用于预测快递员是否能按时完成配送任务。\n    \"\"\"\n\n    @staticmethod\n    def _prepare_features_for_prediction(courier_data: Dict[str, Any]) -> Dict[str, float]:\n        \"\"\"\n        准备预测所需的特征数据\n\n        Args:\n            courier_data: 快递员数据字典，包含task_count, distance, idle_time, hour字段\n\n        Returns:\n            标准化后的特征字典\n        \"\"\"\n        required_fields = [\"task_count\", \"distance\", \"idle_time\", \"hour\"]\n\n        # 验证必需字段\n        for field in required_fields:\n            if field not in courier_data:\n                raise ValueError(f\"缺少必需字段: {field}\")\n\n        return {\n            \"task_count\": float(courier_data[\"task_count\"]),\n            \"distance\": float(courier_data[\"distance\"]),\n            \"idle_time\": float(courier_data[\"idle_time\"]),\n            \"hour\": float(courier_data[\"hour\"])\n        }\n\n    @staticmethod\n    def predict_single_courier(courier_id: str, courier_data: Dict[str, Any]) -> CourierPredictionResult:\n        \"\"\"\n        预测单个快递员是否能按时完成任务\n\n        Args:\n            courier_id: 快递员ID\n            courier_data: 快递员特征数据，包含task_count, distance, idle_time, hour字段\n\n        Returns:\n            CourierPredictionResult对象，包含预测结果\n        \"\"\"\n        try:\n            # 准备特征数据\n            features = CourierDispatchPredictTool._prepare_features_for_prediction(courier_data)\n\n            # 进行预测\n            prediction = courier_dispatch_predictor.predict(features)\n            probabilities = courier_dispatch_predictor.predict_proba(features)\n\n            # 按时完成的概率是第二个元素（索引1）\n            on_time_probability = probabilities[1]\n\n            # 转换为状态描述\n            status = \"按时完成\" if prediction == 1 else \"未按时完成\"\n\n            return CourierPredictionResult(\n                courier_id=courier_id,\n                prediction=prediction,\n                probability=on_time_probability,\n                status=status\n            )\n\n        except Exception as e:\n            logger.error(f\"预测快递员 {courier_id} 时发生错误: {e}\")\n            raise\n\n    @staticmethod\n    def predict_batch_couriers(couriers_data: Dict[str, Dict[str, Any]]) -> List[CourierPredictionResult]:\n        \"\"\"\n        批量预测多个快递员是否能按时完成任务\n\n        Args:\n            couriers_data: 字典格式，key为快递员ID，value为快递员特征数据\n\n        Returns:\n            CourierPredictionResult对象列表\n        \"\"\"\n        results = []\n\n        for courier_id, courier_data in couriers_data.items():\n            try:\n                result = CourierDispatchPredictTool.predict_single_courier(courier_id, courier_data)\n                results.append(result)\n                logger.debug(f\"快递员 {courier_id} 预测完成: {result.status}\")\n            except Exception as e:\n                logger.error(f\"预测快递员 {courier_id} 失败: {e}\")\n                # 继续处理其他快递员\n                continue\n\n        return results\n\n\ndef format_prediction_results(results: List[CourierPredictionResult]) -> str:\n    \"\"\"\n    格式化预测结果为JSON字符串\n\n    Args:\n        results: CourierPredictionResult对象列表\n\n    Returns:\n        JSON格式的预测结果字符串\n    \"\"\"\n    formatted_results = []\n\n    for result in results:\n        formatted_results.append({\n            \"courier_id\": result.courier_id,\n            \"prediction\": result.prediction,\n            \"probability\": round(result.probability, 4),  # 保留4位小数\n            \"status\": result.status\n        })\n\n    return json.dumps(formatted_results, ensure_ascii=False, indent=2)\n\n\n@tool\ndef predict_courier_dispatch_single(courier_id: str, task_count: float, distance: float, idle_time: float,\n                                    hour: float) -> str:\n    \"\"\"\n    预测单个快递员是否能按时完成配送任务\n\n    Args:\n        courier_id: 快递员ID (必填)\n        task_count: 任务数量 (必填)\n        distance: 配送距离（公里）(必填)\n        idle_time: 空闲时间（分钟）(必填)\n        hour: 当前小时（24小时制，0-23）(必填)\n\n    Returns:\n        JSON字符串，包含预测结果：\n        - courier_id: 快递员ID\n        - prediction: 预测结果 (0=未按时完成, 1=按时完成)\n        - probability: 按时完成的概率 (0-1之间的小数)\n        - status: 状态描述 (\"按时完成\" 或 \"未按时完成\")\n\n    Example:\n        predict_courier_dispatch_single(\"C001\", 3, 15.5, 30, 14)\n    \"\"\"\n    logger.info(f\"开始预测快递员 {courier_id} 的配送任务完成情况\")\n\n    courier_data = {\n        \"task_count\": task_count,\n        \"distance\": distance,\n        \"idle_time\": idle_time,\n        \"hour\": hour\n    }\n\n    try:\n        result = CourierDispatchPredictTool.predict_single_courier(courier_id, courier_data)\n        formatted_result = format_prediction_results([result])\n\n        logger.info(f\"快递员 {courier_id} 预测完成: {result.status}\")\n        return formatted_result\n\n    except Exception as e:\n        error_msg = f\"预测快递员 {courier_id} 时发生错误: {str(e)}\"\n        logger.error(error_msg)\n        return json.dumps({\"error\": error_msg}, ensure_ascii=False)\n\n\n@tool\ndef predict_courier_dispatch_batch(couriers_json: str) -> str:\n    \"\"\"\n    批量预测多个快递员是否能按时完成配送任务\n\n    Args:\n        couriers_json: JSON字符串，包含多个快递员的特征数据\n                       格式: {\"courier_id1\": {\"task_count\": x, \"distance\": x, \"idle_time\": x, \"hour\": x}, ...}\n\n    Returns:\n        JSON字符串数组，包含所有快递员的预测结果：\n        [\n          {\n            \"courier_id\": \"快递员ID\",\n            \"prediction\": 预测结果 (0=未按时完成, 1=按时完成),\n            \"probability\": 按时完成的概率,\n            \"status\": \"状态描述\"\n          },\n          ...\n        ]\n\n    Example:\n        predict_courier_dispatch_batch('{\"C001\": {\"task_count\": 3, \"distance\": 15.5, \"idle_time\": 30, \"hour\": 14}, \"C002\": {\"task_count\": 2, \"distance\": 8.3, \"idle_time\": 45, \"hour\": 10}}')\n    \"\"\"\n    logger.info(\"开始批量预测快递员配送任务完成情况\")\n\n    try:\n        # 解析JSON输入\n        couriers_data = json.loads(couriers_json)\n\n        if not isinstance(couriers_data, dict):\n            raise ValueError(\"输入必须是JSON对象格式\")\n\n        # 进行批量预测\n        results = CourierDispatchPredictTool.predict_batch_couriers(couriers_data)\n\n        if not results:\n            return json.dumps({\"error\": \"没有有效的预测结果\"}, ensure_ascii=False)\n\n        # 格式化结果\n        formatted_results = format_prediction_results(results)\n\n        logger.info(f\"批量预测完成，共处理 {len(results)} 个快递员\")\n        return formatted_results\n\n    except json.JSONDecodeError as e:\n        error_msg = f\"JSON解析错误: {str(e)}\"\n        logger.error(error_msg)\n        return json.dumps({\"error\": error_msg}, ensure_ascii=False)\n\n    except Exception as e:\n        error_msg = f\"批量预测时发生错误: {str(e)}\"\n        logger.error(error_msg)\n        return json.dumps({\"error\": error_msg}, ensure_ascii=False)"
+   },
+   "runs": {
+    "0": "*0|6j+55s*0+1v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TA49d2l9LojSxVxw616c1UHRnNU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TSXbddGonoTWk3xyQ7HciTxrnM8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解快递员取派件任务需求"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "VGF2d94dWo4OApxXUf0c0gXinwf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "数据生成完成，共生成 10000 条记录，已保存到 courier_data.csv\n数据包含以下字段：courier_id, task_count, distance, idle_time, hour, on_time\n\n字段说明：\n- courier_id: 快递员ID\n- task_count: 当前任务数量\n- distance: 配送距离（公里）\n- idle_time: 空闲时间（分钟）\n- hour: 当前小时（0-23）\n- on_time: 是否按时完成（1=是，0=否）"
+   },
+   "runs": {
+    "0": "*0|9+65*0+q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KW8wdwuynonLuwxqUvlccc4wnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的学习，已经掌握了路线规划的核心实现以及作业范围，接下来就需要进行智能调度的开发了，这将是物流项目最为核心的内容，一个好的调度系统可以高效的管理运单、运输任务、司机作业单、快递员取派件任务等，接下来你将参与智能调度的开发中，其中一部分业务功能已经实现，但核心的业务逻辑是需要你来实现的。"
+   },
+   "runs": {
+    "0": "*0+43"
+   },
+   "styles": {}
+  },
+  "PXLRdrbbeoZJ5fxfFFYchFGUnJf": {
+   "type": "image",
+   "align": "",
+   "src": "5bcff4c4ebbcffa57af1e6a5.webp",
+   "width": 2030,
+   "height": 1803,
+   "caption": {}
+  },
+  "QEuDdeO9GoylzQxJ1xKcxm55nqf": {
+   "type": "image",
+   "align": "",
+   "src": "f073befcc7cec8dc1ef0257e.webp",
+   "width": 1741,
+   "height": 680,
+   "caption": {}
+  },
+  "T0LRdsGhnolSSTxIbVKcBIvhndf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.sl.ms.dispatch.mq;\n\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@SpringBootTest\nclass OrderMQListenerTest {\n\n    @Resource\n    private OrderMQListener orderMQListener;\n\n    @Test\n    void listenOrderMsg() {\n        String msg = \"{\\\"orderId\\\":123, \\\"agencyId\\\": 8001, \\\"taskType\\\":1, \\\"mark\\\":\\\"带包装\\\", \\\"longitude\\\":116.111, \" +\n                \"\\\"latitude\\\":39.00, \\\"created\\\":1683856870000, \\\"estimatedEndTime\\\": 1683860400000}\";\n        this.orderMQListener.listenOrderMsg(msg);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|j+gb*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XIu6d7zrIoBHLAxUMQ8c6E4hnvf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.2. AIGC服务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "HyOpdbvI3oPHi0xok9EcKHeRnWc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.3. 模型训练"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TmIJdOK7poHZLNxmBnMcxQoLnfd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 业务地图"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YxhPdWQRnoNWtNxmJg8csm2onlh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.3.1. Controller"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "E3zmdtvHeoN5lMxK3Pdc8GHJnjj": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 分配快递员任务"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "JO0adZiKHoj5ZKxDGRbcDw0Zn4c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机的出库和入库操作也是流程中的核心动作，尤其是入库操作，是推动运单流转的关键"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "SuH8dB2LVoVff3xK7BNcYYMTnkd": {
+   "type": "image",
+   "align": "",
+   "src": "85aa2b8c79c6dd5ece9c356e.png",
+   "width": 303,
+   "height": 355,
+   "caption": {}
+  },
+  "X4M0d6HfWoNbQfxYdkecT6Qbnpf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建OrderLocationEntity实体对象，在此需要通过作业范围微服务查找到起点、网点机构id，如果没有查询到作业范围的机构，会抛出异常，中断下单业务"
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+1m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A9GWdHgRHo8fPzxTdLdcXPzNnJb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.dispatch.mq;\n\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.date.LocalDateTimeUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.base.common.MQFeign;\nimport com.itheima.chaincloud.api.courier.CourierFeign;\nimport com.itheima.chaincloud.api.transport.DispatchConfigurationFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.util.BeanUtil;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.common.vo.CourierTaskMsg;\nimport com.itheima.chaincloud.common.vo.OrderMsg;\nimport com.itheima.chaincloud.domain.work.enums.PickupDispatchTaskTypeEnum;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\n\nimport java.time.LocalDateTime;\nimport java.time.temporal.ChronoUnit;\nimport java.util.List;\n\n/**\n * 订单业务消息，接收到新订单后，根据快递员的负载情况，分配快递员\n */\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class OrderMQListener {\n\n    private final CourierFeign courierFeign;\n    private final DispatchConfigurationFeign dispatchConfigurationFeign;\n    private final MQFeign mqFeign;\n\n    /**\n     * 如果有多个快递员，需要通过AI智能选择快递员\n     * <p>\n     * 发送生成取件任务时需要计算时间差，如果小于2小时，实时发送；大于2小时，延时发送\n     * 举例：\n     * 1、现在10:30分，用户期望：11:00 ~ 12:00上门，实时发送\n     * 2、现在10:30分，用户期望：13:00 ~ 14:00上门，延时发送，12点发送消息，延时1.5小时发送\n     *\n     * @param msg 消息内容\n     */\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.DISPATCH_ORDER_TO_PICKUP_DISPATCH_TASK),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.ORDER_DELAYED, type = ExchangeTypes.TOPIC, delayed = Constants.MQ.DELAYED),\n            key = Constants.MQ.RoutingKeys.ORDER_CREATE\n    ))\n    public void listenOrderMsg(String msg) {\n        //{\"orderId\":123, \"agencyId\": 8001, \"taskType\":1, \"mark\":\"带包装\", \"longitude\":116.111, \"latitude\":39.00, \"created\":1654224658728, \"estimatedEndTime\": 1654224658728}\n        log.info(\"接收到订单的消息 >>> msg = {}\", msg);\n        //1. 解析消息\n        var orderMsg = JSONUtil.toBean(msg, OrderMsg.class);\n        var agencyId = orderMsg.getAgencyId();\n        var longitude = orderMsg.getLongitude();\n        var latitude = orderMsg.getLatitude();\n        var epochMilli = LocalDateTimeUtil.toEpochMilli(orderMsg.getEstimatedEndTime());\n\n        //2. 查询有排班、符合条件的快递员，并且选择快递员\n        var courierIds = this.courierFeign.queryCourierIdListByCondition(agencyId, longitude, latitude, epochMilli);\n        Long selectedCourierId = null;\n        if (CollUtil.isNotEmpty(courierIds)) {\n            //选择快递员\n            selectedCourierId = this.selectCourierByAI(courierIds, orderMsg.getTaskType(), longitude, latitude);\n        }\n\n        //3. 如果是取件任务，需要计算时间差，来决定是发送实时消息还是延时消息\n        // 假设现在的时间是：10:30，用户期望上门时间是13:00 ~ 14:00\n        var diffMinutes = LocalDateTimeUtil.between(LocalDateTimeUtil.now(), orderMsg.getEstimatedEndTime(), ChronoUnit.MINUTES);\n        var dispatchConfiguration = this.dispatchConfigurationFeign.findConfiguration();\n        var dispatchTime = dispatchConfiguration.getDispatchTime() * 60;\n        var delay = Constants.MQ.DEFAULT_DELAY;\n        if (ObjectUtil.equals(orderMsg.getTaskType(), PickupDispatchTaskTypeEnum.PICKUP.getCode()) && diffMinutes > dispatchTime) {\n            //延迟消息 13:00 向前推 2小时，得到11:00\n            var date = LocalDateTimeUtil.offset(orderMsg.getEstimatedEndTime(), dispatchTime * -1L, ChronoUnit.MINUTES);\n            //延迟的时间，单位：毫秒 计算： 0.5小时 * 60分钟 * 60秒 *  1000\n            delay = Convert.toInt(LocalDateTimeUtil.between(LocalDateTimeUtil.now(), date, ChronoUnit.MILLIS));\n        }\n\n        //4. 发送消息，通知work微服务，用于创建快递员取派件任务\n        //4.1 构建消息\n        var courierTaskMsg = BeanUtil.toBeanIgnoreError(orderMsg, CourierTaskMsg.class);\n        courierTaskMsg.setCourierId(selectedCourierId);\n        courierTaskMsg.setCreated(System.currentTimeMillis());\n\n        //4.2 发送消息\n        this.mqFeign.sendMsg(Constants.MQ.Exchanges.PICKUP_DISPATCH_TASK_DELAYED,\n                Constants.MQ.RoutingKeys.PICKUP_DISPATCH_TASK_CREATE, courierTaskMsg.toJson(), delay);\n\n    }\n\n    private Long selectCourierByAI(List<Long> courierIds, Integer taskType, Double longitude, Double latitude) {\n        if (courierIds.size() == 1) {\n            return courierIds.get(0);\n        }\n        // TODO AI智能选择快递员\n        return courierIds.get(1);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|2y+3n7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "B9KVdgbByonTdIxq3W8chXEpnrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解快递员取派件任务中\"多快递员择优分配\"的业务场景与核心决策因素"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "HvUcdHGFVodhH2xkAijcsXkhn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 预测快递员时，输出是“快递员 C001 按时完成概率 0.65，C002 概率 0.89，C003 概率 0.42”——这只是一组概率值，谁是最优选择？这个决策需要结合业务规则（概率相近时选任务数少的、所有概率都低时要标注风险提示等），而这个决策过程恰恰是 LLM 擅长的。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+1b*0+b*0*1+7*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I43VdmPDnoOjfdxfD0qc4tZBnOc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.3. 订单微服务"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JCqFds6oro8h6DxTpDoc4DS3n4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://cdn.nlark.com/yuque/0/2023/png/27683667/1681897537556-bb417f53-0628-4fbf-ba5b-8cfd2876c199.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_45%2Ctext_6buR6ams56iL5bqP5ZGY%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10"
+   },
+   "runs": {
+    "0": "*0*1+6z"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fcdn.nlark.com%2Fyuque%2F0%2F2023%2Fpng%2F27683667%2F1681897537556-bb417f53-0628-4fbf-ba5b-8cfd2876c199.png%3Fx-oss-process%3Dimage%252Fwatermark%252Ctype_d3F5LW1pY3JvaGVp%252Csize_45%252Ctext_6buR6ams56iL5bqP5ZGY%252Ccolor_FFFFFF%252Cshadow_50%252Ct_80%252Cg_se%252Cx_10%252Cy_10"
+    ]
+   }
+  },
+  "NRfBdFK82ood28xjQUJcOUyAn6e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户下单后，会产生取件任务，该任务也是由调度中心进行调度的"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "VSNSdZjKSoIxa5xzUeScvbywn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于以上的问题分析，这就需要系统进行计算处理，这就是我们所说的【智能调度系统】，就是让整个物流流程中的参与者都通过系统的计算，可以井然有序的工作。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "BQZ2da9DYobsRexU8jGcCbS6nBc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里就需要对快递员的工作情况以及排班情况进行分析，才能确定哪个快递员进行服务。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "HjfBdduiVokj7AxPWNVcyYaknWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos中的提示词内容："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "NnaDdrnUAoVed0xynzMcpQ07ncd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 代码实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TvrbdleyBoqXUbxN0V9cbeyJn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户下单后，需要分配快递员上门，如何分配快递员，这个就需要系统进行计算了，主要是需要考虑这几方面的问题："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "VVH9djNIXoDofVxNsnOcUbpHnxU": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "紧接着又会有一个问题，确定了网点后，这个网点有多个快递员，这个取件任务应该是指派谁呢？"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "VRNWdOIMNonUhuxbBUPcH3wyn6e": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 查询快递员"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "AMj9dS0ftoQEuax5bBxcHaZ7nAc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.1. 为什么不继续用 BERT？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "CsaGd5Mq6oamDzxuJO7cQO0unBd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快件到收件人地址所在服务范围内的网点了，系统该如何分配快递员？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DVkId4zOnoz6CIxU73HcKGNUnJd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保存数据到数据库"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "TfQVdVppNocf44xz5Poc9R3onGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试时，是查询不到快递员的，这个也属于正常情况，因为测试数据给的机构id是不存在的数据。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "U1oBdHl5NoKHHhxBzcGcDdaYnjd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建OrderEntity实体对象"
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HoMQdvXuCocu3AxlcmecZ3OSnae": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .PredictTools import (\n    predict_courier_dispatch_single,\n    predict_courier_dispatch_batch\n)\nfrom .CourierFeatureTools import (\n    query_courier_info_single,\n    query_courier_info_batch\n)"
+   },
+   "runs": {
+    "0": "*0|7+5h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KPGfdvaamomwOexEODYcgJnKngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而 XGBoost 的\"Boosting\"思想是：不只用一棵树，而是用很多棵树，每棵树学习前面树的错误，最终综合所有树的结果。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+11*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TYXCddJjkoB11pxos1VcstAbnQh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "第1棵树：预测结果 → 有些样本预测错了\n第2棵树：重点学习第1棵树的错误 → 又有一些错了\n第3棵树：重点学习前两棵树的错误 → 错误更少\n...\n第100棵树：综合所有树的预测 → 最终结果\n\n就像团队会诊：一个医生可能误诊，但100个医生投票，结果就靠谱了"
+   },
+   "runs": {
+    "0": "*0|6+2r*0+w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FXKBdZMHBo9XZexm7mscg5l6nBg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 背景说明"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Hj6fdZExNoaZPvxrbAxc6RWznMf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom typing import Optional\n\nfrom langchain.agents import create_agent\nfrom langchain_core.language_models import BaseChatModel\nfrom langchain_core.messages import SystemMessage, HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\n\nfrom agent.BaseAgent import *\nfrom agent.prompts import system_prompt_config\nfrom agent.dispatch.courier.tools import query_courier_info_single, query_courier_info_batch, predict_courier_dispatch_single, predict_courier_dispatch_batch\n\n@dataclass\nclass CourierDispatchResponse:\n    \"\"\"快递员调度响应结构\"\"\"\n    courierId: str\n    reason: str\n\n\nclass CourierDispatchAgent(BaseAgent):\n\n    def __init__(self, provider: str = \"openai\"):\n        self.provider = provider\n        self.llm: Optional[BaseChatModel] = None  # LLM 实例\n        self.agent: Optional[CompiledStateGraph] = None  # LangChain agent 实例\n\n    async def init(self):\n        \"\"\"\n        初始化 CourierDispatchAgent：\n        1. 创建 LLM 实例\n        2. 创建 LangChain Agent\n        \"\"\"\n        # 初始化 LLM（统一走 openai-compatible 接口）\n        self.llm = super().init_llm(self.provider)\n\n        # 创建一个智能体，包含快递员特征查询和预测工具\n        self.agent = create_agent(\n            model=self.llm,\n            tools=[query_courier_info_single, query_courier_info_batch,\n                  predict_courier_dispatch_single, predict_courier_dispatch_batch]\n        )\n\n    async def execute(self, question: str, session_id: str, user_token: str) -> AsyncIterable[str]:\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def execute_one_shot(self, question: str, session_id: str, user_token: str):\n        \"\"\"\n        执行快递员调度决策（一次性输出）\n        \"\"\"\n        prompts = [\n            SystemMessage(system_prompt_config.chat_courier_dispatch_message),\n            HumanMessage(question)\n        ]\n\n        result = await self.agent.ainvoke({\"messages\": prompts})\n        return parse_agent_response(result, CourierDispatchResponse)\n\n    def is_streaming(self) -> bool:\n        return False\n\n    def id(self) -> int:\n        \"\"\"CourierDispatchAgent 的唯一 ID，用于系统标识\"\"\"\n        return 1008\n\n    # --- 以下两个方法 CourierDispatchAgent 不支持，会话不需要状态保存 ---\n\n    async def session_detail(self, user_id: int, session_id: str) -> list:\n        \"\"\"CourierDispatchAgent 不进行会话持久化，因此无需实现 session_detail\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def delete_session(self, session_id: str):\n        \"\"\"CourierDispatchAgent 不具备持久化能力，因此无需删除会话\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n\n# 全局智能体实例\ncourier_dispatch_agent = CourierDispatchAgent()"
+   },
+   "runs": {
+    "0": "*0|24+1x7*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AEMddTT4oohe1DxT77lcYqY0nPV": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么现在LLM + XGBoost？而不是纯LLM或XGBoost？"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "O0ixdWTfno6oqWx6HJVcs5BInDh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么选择 XGBoost 而不是深度学习模型？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OKuZdsNntoFUcpxnlx4c1cqknwd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成取件任务，为什么会用到延时队列？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WCb0dXFXXo5FV8xx8EXc7FsonZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成取派件任务为什么不在work中直接生成，而是发消息到调度中心，再发消息到work中？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  }
+ }
+}

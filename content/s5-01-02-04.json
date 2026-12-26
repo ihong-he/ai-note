@@ -1,0 +1,2282 @@
+{
+ "page": "B0WDdvLAEobUetxBfZbc8aFZnbe",
+ "blocks": {
+  "Eni4dBzLEoK9w8xTUeDc9Cannhb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.web;\n\nimport cn.itcast.hotel.pojo.PageResult;\nimport cn.itcast.hotel.pojo.RequestParams;\nimport cn.itcast.hotel.service.IHotelService;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\nimport javax.annotation.Resource;\n\n@RestController\n@RequestMapping(\"/hotel\")\npublic class HotelController {\n\n    @Resource\n    private IHotelService hotelService;\n\n    // 搜索酒店数据\n    @PostMapping(\"/list\")\n    public PageResult search(@RequestBody RequestParams params) {\n        return hotelService.search(params);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|o+k6*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NJT1d5iBkogs7Px49I9cFMYenxh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 我周边的酒店"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "V4DBdCRylorjusx0EOhcXn8Bnbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XTSBdTDOCowSEkxuXndccpOonnf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 酒店竞价排名"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZlUddqjIdowbdJx64tAciTQInMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我周边的酒店"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "DgyddjaoaoQTtWxdtKkcAYa8n2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们在cn.itcast.hotel.pojo包下定义一个实体类："
+   },
+   "runs": {
+    "0": "*0+6*0*1+k*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F43VdNLAioP600xHCaUcQCppnAb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.3. 定义controller"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "JVl4dp4N1oTT5xxstkdc7pwCnIc": {
+   "type": "image",
+   "align": "",
+   "src": "daf2197c6f78e62558fcb6cc.webp",
+   "width": 1369,
+   "height": 611,
+   "caption": {}
+  },
+  "SDYfd021ooThaQx6Fq7c0yIun5e": {
+   "type": "image",
+   "align": "left",
+   "src": "57ddac3180a584b8b5bf091a.webp",
+   "width": 641,
+   "height": 220,
+   "caption": {}
+  },
+  "EYlddPKCAoKiPsx1FOcc4xCtnKd": {
+   "type": "image",
+   "align": "left",
+   "src": "e94394a6ef4d24adea85178d.webp",
+   "width": 346,
+   "height": 175,
+   "caption": {}
+  },
+  "HUamdt3dfoSOeUxc5OncGGTanTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在之前的业务中，只有match查询，根据关键字搜索，现在要添加条件过滤，包括："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "RRdFdFTf9oH2xZxgg2Oc2KvKnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "酒店结果过滤"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "IKhsdjGAboZWBcxLTvZcHUFKnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现确实可以实现对我附近酒店的排序，不过并没有看到酒店到底距离我多远，这该怎么办？"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "QYNmdmCgZoLjhUx3zuTcDgzunkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：Post"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TeeGdkOgzoCIfwxT4i1cJYGwnpc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Yld3da9DHoQ6jzxw4a3cdkDRnDf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加权方式：可以用默认的相乘，大大提高算分"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "AyGcdsGoRoXm1gxdQ3UcZr5Vn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "city：城市"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CvG9dvoPvoalDOxKUdccIw9anOc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改search方法业务逻辑，如果location有值，添加根据geo_distance排序的功能"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "GrRddPDgyoQaprxQXnpcBPcUn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动我们提供的hotel-demo项目，其默认端口是8089，访问http://localhost:8089/，就能看到项目页面了："
+   },
+   "runs": {
+    "0": "*0+x*0*2*1+m*0+b"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A8089%2F"
+    ]
+   }
+  },
+  "Lv8cdLVLloXpjJxVBHxcy7rwnOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个查询条件组合，肯定是boolean查询来组合："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Pedvd4afvoKZLyxvRmucpbJVnaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "brand：品牌值"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QDjxdMbHVo4uqmxDr9kcgLmLnff": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "starName：星级"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "B0WDdvLAEobUetxBfZbc8aFZnbe": {
+   "type": "page",
+   "children": [
+    "LKrodKccwoQN1gxkHIWciDFJn5K",
+    "Wg3NdCGXtobKOvxgFBYcXXvVnie",
+    "YWkgdc8Wjo8fivxgaH2citbdnef",
+    "RRdFdFTf9oH2xZxgg2Oc2KvKnah",
+    "ZlUddqjIdowbdJx64tAciTQInMh",
+    "WnxvdDa72oRPkYx8AUDcMX1vnbf",
+    "GrRddPDgyoQaprxQXnpcBPcUn8g",
+    "Dg5cdPjtuocXBsxejtTcTgFPnyf",
+    "SuQ4dDMqPoBJ14xrYimcKfaMnHM",
+    "Ge9Xd7yXeo6TXoxFFgOcj5Tpnof",
+    "YLaYdcDoVoX2lLxob2cclqyWnKb",
+    "LOeJdcjihoX9nxxklYTcShWjn5g",
+    "CAOJdnqxEocozJx78fNcR8Pgnhf",
+    "NnE0dC3NGo79F9xQzoRci9X3nSf",
+    "FobCdV1FOojh76xsP9GcigFqnhh",
+    "SDYfd021ooThaQx6Fq7c0yIun5e",
+    "SiRqdcbpZoTSuUxhQmacNhden2b",
+    "BjHHdWBC4oE27rx0oQMc6U05nme",
+    "BfPsdcHjtoXr7AxBkylcswrgntb",
+    "PryodDsGpoerkHxNIjJcgsmMntF",
+    "NiWedZ4NooR5amxBKYFcRpcBn7b",
+    "DXbWdy9jDovoKcxwNYjcYjeBnKH",
+    "SUO1dbrn5oG3ezxiShWcgTjPn6c",
+    "QbH1dKNTboGm1gxlAJacahYEncp",
+    "IGaFdHAHyo1M6mxRGVAcLrAynhe",
+    "ZAMHd3BQToWy5pxcR7Tcd8tenDg",
+    "M3Pbd5hZboYYL3x131zc10QsnMd",
+    "HCvpdeV5zoCcTmxufBNcv2WWn7g",
+    "CQ9rdqLCWoD10Qxzdy5cGJ7Qn2d",
+    "JEppdExGloL5ytx9kV2coepPnSg",
+    "NvY3dfuGFojQomxEYorc3HBBnrf",
+    "VR0rdryhIouIA4x7qFmcj4Eenib",
+    "DgyddjaoaoQTtWxdtKkcAYa8n2g",
+    "IoLpdOCmrodUA9x820TcNVKOn4g",
+    "U2NGd8OJcoRv7exumOqcwcsEnIh",
+    "QuTbdxZ5Vo7M0fxEgDncLP2Xnfb",
+    "YiWZdxsodo5pZKxu8S4cW9tnnGe",
+    "B7bddyf8loaCHnxYMKjcAhGnncc",
+    "FJQJdd1qnoXri2xJzxhcfBHnnWd",
+    "DMsrdTfPxo6Q1bxTsDBcnG6inxb",
+    "F43VdNLAioP600xHCaUcQCppnAb",
+    "VBJNdHLtPouWiWxwWU1colvLncg",
+    "QYNmdmCgZoLjhUx3zuTcDgzunkg",
+    "LC5AdSbZvop8L2xnzy1cDoGynFf",
+    "FZ8mdhVyooDmxDxXYNtcc1N4nPb",
+    "Sv7ZdfGrUooIFuxLZ4rc7CxEnNg",
+    "DpZzd7ohVoq8ujxYAtpc6UWpnId",
+    "Eni4dBzLEoK9w8xTUeDc9Cannhb",
+    "RpPBdEk8VoHrkWxuivRcRIgjnjg",
+    "Xv1tdRPFeohfyLxsZ5scNx3TnFd",
+    "Dbj0dWYlgoS2FkxhKAWcbaKNnEd",
+    "OTbbdBLsXo9h59xtiWdcyx0MnJb",
+    "K0c7dPhrwo1XduxcdHocGIw0nvd",
+    "VZ7xdF5q4o2vjmx5bc0cMH45nUd",
+    "W0FNdaGHVoY2N8xlmuZcZQuznRe",
+    "KJomdZxCCoIVz7xhXpZcFjwMnvd",
+    "JOTQdlMiYosRddxIA0ScBygmnmd",
+    "M32OdvzYUoyzjZxNG20cYPXmnPh",
+    "FkKEdXd9Vo26I4xa1GhcrJfLnRc",
+    "CMakdZFdfo9aSzxdT6ZcuZrVnuh",
+    "Lipvd8C8gosTtcxfeGEcmWJfnJg",
+    "GjnKdRfP2omwzAxRhf1cA20Vncg",
+    "BB5zdk4bColEMqxCPI3crEL0nIh",
+    "D3RjdUZuWoggLEx58IQcjgoUnzb",
+    "Pedvd4afvoKZLyxvRmucpbJVnaf",
+    "AyGcdsGoRoXm1gxdQ3UcZr5Vn7f",
+    "HSY1dcveComXrUxvlzxcoEMZnqe",
+    "QDjxdMbHVo4uqmxDr9kcgLmLnff",
+    "YmLwddTmEo3lyuxOOvEc3P4nnBg",
+    "IrZmdTww2ovjthxZhkhcDNJrnvX",
+    "Ohf0dZBXKogKlKx3eKzcaAy2n4P",
+    "Yfg9dJ4o3ooB50xhDjHc3Anlndd",
+    "YIbKdhkAIowQtMxgeNvc7j8onJh",
+    "JGm5dY08WoYYUWxuG7BcwwStnCe",
+    "EAWTdQwPSoZLQuxF5DqcOII0nOe",
+    "Z6B4dcrJ2owGw0xBdIec1VG9n44",
+    "HUamdt3dfoSOeUxc5OncGGTanTc",
+    "Aespd2x2co8gjRxawp8cOycWnEg",
+    "OW5jdZiRWoNHEoxcLhmcU8LunoU",
+    "S12Jd6ItqoluTKxs0LZcwhBZn9f",
+    "P56EdM1yzouz4MxOZVncsIfknAe",
+    "Lv8cdLVLloXpjJxVBHxcy7rwnOd",
+    "KtCrdenCxoSOkCxVzOScfMd7nIf",
+    "HhX8dhX9XoaI7sx9Vd0c5aQ7nub",
+    "F2u9db48ioXldmxbJrTcAJA8nIb",
+    "EBKbdcoUdouhzJx2GvMcBdPynKc",
+    "UCbXdtY7joB8qsxY5iSc9UevnTf",
+    "If9qdJkZVogv8SxtnTLcSKrdnkh",
+    "BEFWdRX81oIcKqxnr8Oc2TgLn4d",
+    "NJT1d5iBkogs7Px49I9cFMYenxh",
+    "GXdJdaLNdo29MPxjYAmcH6W7n4B",
+    "TeeGdkOgzoCIfwxT4i1cJYGwnpc",
+    "QMirdwfJco9Y6IxS28Vckle2nmc",
+    "GydZds6q8oryMBxY2lAcsknrn7d",
+    "Cqx8dIEKxo8WIwxccLmcxJTsnER",
+    "EYlddPKCAoKiPsx1FOcc4xCtnKd",
+    "S8MMdxzlIoj91nxsyhcc2F5onFd",
+    "SLagdWT0YoLLLOxvpSRcXrAZnJg",
+    "CvG9dvoPvoalDOxKUdccIw9anOc",
+    "V8cDdmGikoHTEmxa5TWcOEsOn1d",
+    "LKo4dc1E4osCwdxu2Ltcc6MBnqc",
+    "B8PFdNZTmoGKFfxFxvXcOZYTnqg",
+    "KWxsdVn7mowOXTx1rkUcYCpJnob",
+    "LGIvdOvinoVtyDxDMrzctM3AnEq",
+    "EIxddfOwUoZjk9xvP1KchXGJnCd",
+    "CJyOdKnuzoNDZRx3igicsfIFnmc",
+    "UqSsdMZSjoOaQExMyhYcvQJZnBe",
+    "Q1rjdTLsNoBDl3xEQjscajwMnaf",
+    "LVM4dneWToTuPCxZCTUcReRYnZf",
+    "IKhsdjGAboZWBcxLTvZcHUFKnrf",
+    "GQHGdcTWSohWGJxpDmIchcuRnXe",
+    "Qj3xdjQxBohqZhxjjEkc83PWnjc",
+    "AU9ad3zUto15m2x2wm6ck7vDnVf",
+    "KwOld0SYPoCxMMx31GkcDn24nib",
+    "KRlGdCcqko65ZzxEBnVcpEmAnag",
+    "Qsx6dQh0koeRX8xRglBc6cMOnkA",
+    "CzYjdxauto74Zvxz7fYcCgrZnqe",
+    "Ns01dldbVosX6IxPOpucQknbnuf",
+    "Jdu4dCQ24oxws5xZjl5cicHyn9d",
+    "AMSIdgLonoheXixZ5j7cWC4Fn9f",
+    "YrUGdI16voba7HxsnkPceYfEn4e",
+    "Gl6bdqhyWo2hMgxjO3ycCLQcnaf",
+    "JVl4dp4N1oTT5xxstkdc7pwCnIc",
+    "XTSBdTDOCowSEkxuXndccpOonnf",
+    "AxHjdXbuxomFw6xt64Nc2WhPnxd",
+    "V4DBdCRylorjusx0EOhcXn8Bnbc",
+    "GhFnd85XYoEdNTx0JTQcVGsKnne",
+    "LOTed6LLtoxVLzxblJtcKuhbnNc",
+    "DOBpdU60HogdnaxwkRDcfWhxnYe",
+    "IeV7dXaAnoO7xXxMNgUcBgLjnBf",
+    "OKcPdnx5SooBDCxBhh6c1C85nEd",
+    "SHOMdlVbiovRndxthW4c32VHnCh",
+    "FSItd7dypoSE06x8XwhcC46Qnoc",
+    "IWhVdoSQ3oV7zgxGx1vcho6fnAg",
+    "CNhId2qn9oJsCIxgTTecbW7Onwd",
+    "Q79tdCTp0oOex8xMAJXczlexnce",
+    "IRL3dvGD2o1Sd2xhhp2c7OGdnVg",
+    "V0VydqnIsoQ4jGxlmR9cf9K1nZd",
+    "LazndCTB4ovcAQxH8eTcy2PFn3e",
+    "C7gLd5jo8odMUixsAKbc2KMVnfb",
+    "BrJ0d0s7IoRjlnxlbVycG5vbn8g",
+    "Yld3da9DHoQ6jzxw4a3cdkDRnDf",
+    "Fl6kdp65gocZXRxqFYRcI72Jncb",
+    "VEc9dqYR8o1vbIxWzoXc0yHWnrd",
+    "FPCkd9Yl6oXvdTxE41PcUqGmn7f",
+    "JObTdzdNjoeBWOxBql9cGf1knXd",
+    "IZFWdDzVGoSsFxxOH8xccVWwndd",
+    "WlzndiCDSoY5tFxkW0ac584PnMf",
+    "B2d1dfYK9oFImBxfo4QcE93MnKd",
+    "OJ0wdZrZ4oQENsxGJ2JcgYx9nph",
+    "IW4RdNzJboig9wxU5IKcCN7EnWe",
+    "GGcOdjYhDoe1aixl8ixcj2Kxnse",
+    "EYZgd5gPEoDHPlxV0nycXN2inkh",
+    "AnusdUTOcoWVC3xoUMwcY34sn1b",
+    "I8WjdxUW8o7tj7x2CSPc4Wkknlf",
+    "KTYadJD0Co6r6hxXNUyco2hVnwe",
+    "Yxe8d63sEoUJkrxBctIcfrgjnob",
+    "HlZAdg69no0xn6xpwqAcRGPynH3"
+   ],
+   "align": "",
+   "text": {
+    "0": "黑马旅游案例-实现指南"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "I8WjdxUW8o7tj7x2CSPc4Wkknlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function_score查询结构如下："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "NnE0dC3NGo79F9xQzoRci9X3nSf": {
+   "type": "image",
+   "align": "",
+   "src": "4b4bc20844483f9efc731b5e.webp",
+   "width": 861,
+   "height": 245,
+   "caption": {}
+  },
+  "PT8rddcr4oNHIexYzB5cIbBMnDb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List<HotelDoc> hotels：酒店数据"
+   },
+   "runs": {
+    "0": "*0*1+l*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q1rjdTLsNoBDl3xEQjscajwMnaf": {
+   "type": "image",
+   "align": "left",
+   "src": "a62d4fcbf29e31b7373a7703.webp",
+   "width": 1343,
+   "height": 587,
+   "caption": {}
+  },
+  "C7gLd5jo8odMUixsAKbc2KMVnfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：判断isAD 是否为true"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "CJyOdKnuzoNDZRx3igicsfIFnmc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.4. 排序距离显示"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EIxddfOwUoZjk9xvP1KchXGJnCd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public PageResult search(RequestParams params) {\n        //1. 构造搜索对象\n        Query query = this.buildBasicQuery(params);\n\n        //2. 计算分页参数\n        int size = params.getSize();\n        int from = PageUtil.getStart(params.getPage() - 1, size);\n\n        //模拟位置\n        params.setLocation(\"31.03, 121.61\");\n        try {\n            //构造搜索对象\n            SearchRequest.Builder searchBuilder = new SearchRequest.Builder();\n            searchBuilder.index(INDEX_NAME) //指定索引库\n                    .query(query) //指定查询条件\n                    .from(from) //设置分页查询参数\n                            .trackScores(true) //返回得分值\n                    .size(size);\n\n            String location = params.getLocation();\n            if (ObjectUtil.isNotEmpty(location)) {\n                searchBuilder.sort(s -> s.geoDistance(d -> d.field(\"location\")\n                        .location(GeoLocation.of(geo -> geo.text(location)))\n                        .order(SortOrder.Asc)\n                        .unit(DistanceUnit.Kilometers)));\n            }\n\n            //3. 执行搜索\n            SearchResponse<HotelDoc> response = this.elasticsearchClient.search(searchBuilder.build(), HotelDoc.class);\n\n            //处理查询结果\n            HitsMetadata<HotelDoc> hits = response.hits();\n            //数据列表\n            List<HotelDoc> hotelDocList = CollStreamUtil.toList(hits.hits(), Hit::source);\n            return new PageResult(hits.total().value(), hotelDocList);\n        } catch (Exception e) {\n            //搜索出现异常\n            log.error(\"搜索出现异常！params = {}\", params, e);\n            return new PageResult();\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|15+18j*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LKo4dc1E4osCwdxu2Ltcc6MBnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改在cn.itcast.hotel.pojo包下的实体类RequestParams："
+   },
+   "runs": {
+    "0": "*0+3*0*1+k*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VR0rdryhIouIA4x7qFmcj4Eenib": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"key\": \"搜索关键字\",\n    \"page\": 1,\n    \"size\": 3,\n    \"sortBy\": \"default\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+24*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HhX8dhX9XoaI7sx9Vd0c5aQ7nub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其它过滤条件放到filter中，不参与算分"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HlZAdg69no0xn6xpwqAcRGPynH3": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private Query buildBasicQuery(RequestParams params) {\n        // 1.构建BooleanQuery\n        BoolQuery.Builder boolQueryBuilder = new BoolQuery.Builder();\n\n        // 2.关键字搜索\n        if (ObjectUtil.isEmpty(params.getKey())) {\n            //没有搜索关键词\n            boolQueryBuilder.must(builder -> builder.matchAll(m -> m));\n        } else {\n            boolQueryBuilder.must(builder -> builder.match(m -> m.field(\"all\").query(params.getKey())));\n        }\n\n        // 3.城市条件\n        if (ObjectUtil.isNotEmpty(params.getCity())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"city\").value(params.getCity())));\n        }\n        // 4.品牌条件\n        if (ObjectUtil.isNotEmpty(params.getBrand())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"brand\").value(params.getBrand())));\n        }\n        // 5.星级条件\n        if (ObjectUtil.isNotEmpty(params.getStarName())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"starName\").value(params.getStarName())));\n        }\n        // 6.价格\n        if (ObjectUtil.isAllNotEmpty(params.getMinPrice(), params.getMaxPrice())) {\n            boolQueryBuilder.filter(builder -> builder.range(r -> r.field(\"price\")\n                    .gte(JsonData.of(params.getMinPrice())).lte(JsonData.of(params.getMaxPrice()))));\n        }\n        // 7.构造Query对象\n        Query.Builder builder = new Query.Builder();\n\n        // 如果是广告数据，设置权重值为10分，采用相乘算法\n        builder.functionScore(f -> f.query(q -> q.bool(boolQueryBuilder.build()))\n                .boostMode(FunctionBoostMode.Multiply) //相乘算法\n                .functions(fun -> fun\n                        .filter(q -> q.term(t -> t.field(\"isAD\").value(true)))\n                        .weight(10d)) //权重值\n        );\n        return builder.build();\n    }"
+   },
+   "runs": {
+    "0": "*0|14+1dy*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LVM4dneWToTuPCxZCTUcReRYnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QuTbdxZ5Vo7M0fxEgDncLP2Xnfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分页查询，需要返回分页结果PageResult，包含两个属性："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "YWkgdc8Wjo8fivxgaH2citbdnef": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "酒店搜索和分页"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Yfg9dJ4o3ooB50xhDjHc3Anlndd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.2. 修改实体类"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Aespd2x2co8gjRxawp8cOycWnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "品牌过滤：是keyword类型，用term查询"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "If9qdJkZVogv8SxtnTLcSKrdnkh": {
+   "type": "image",
+   "align": "left",
+   "src": "7bd07f3a4b4548c7c009441e.webp",
+   "width": 971,
+   "height": 254,
+   "caption": {}
+  },
+  "SUO1dbrn5oG3ezxiShWcgTjPn6c": {
+   "type": "bullet",
+   "children": [
+    "J3sNd03hoo67CdxHyZ7ckBVXnhb",
+    "AA87dscTuoJa88xZXq4cmuBSn5e"
+   ],
+   "align": "",
+   "text": {
+    "0": "返回值：分页查询，需要返回分页结果PageResult，包含两个属性： "
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "V0VydqnIsoQ4jGxlmR9cf9K1nZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "false：不是广告"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "RpPBdEk8VoHrkWxuivRcRIgjnjg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.4. 实现搜索业务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "S8MMdxzlIoj91nxsyhcc2F5onFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们要做的事情就是基于这个location坐标，然后按照距离对周围酒店排序。实现思路如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "SiRqdcbpZoTSuUxhQmacNhden2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JGm5dY08WoYYUWxuG7BcwwStnCe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Data\npublic class RequestParams {\n    private String key;\n    private Integer page;\n    private Integer size;\n    private String sortBy;\n    // 下面是新增的过滤条件参数\n    private String city;\n    private String brand;\n    private String starName;\n    private Integer minPrice;\n    private Integer maxPrice;\n}"
+   },
+   "runs": {
+    "0": "*0|c+8a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NvY3dfuGFojQomxEYorc3HBBnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端请求的json结构如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "U2NGd8OJcoRv7exumOqcwcsEnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）返回值"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "AxHjdXbuxomFw6xt64Nc2WhPnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：让指定的酒店在搜索结果中排名置顶"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ChizdEbS9o4Z4UxzDvvcAKypnwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Long total：总条数"
+   },
+   "runs": {
+    "0": "*0*1+a*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GXdJdaLNdo29MPxjYAmcH6W7n4B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：我附近的酒店"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GydZds6q8oryMBxY2lAcsknrn7d": {
+   "type": "image",
+   "align": "left",
+   "src": "e2285aa567766103c602e80a.webp",
+   "width": 366,
+   "height": 401,
+   "caption": {}
+  },
+  "JOTQdlMiYosRddxIA0ScBygmnmd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 酒店结果过滤"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KtCrdenCxoSOkCxVzOScfMd7nIf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键字搜索放到must中，参与算分"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Ns01dldbVosX6IxPOpucQknbnuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）修改HotelDoc类，添加距离字段"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "QMirdwfJco9Y6IxS28Vckle2nmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在酒店列表页的右侧，有一个小地图，点击地图的定位按钮，地图会找到你所在的位置："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "B7bddyf8loaCHnxYMKjcAhGnncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List<HotelDoc>：当前页的数据"
+   },
+   "runs": {
+    "0": "*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CNhId2qn9oJsCIxgTTecbW7Onwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里的需求是：让指定酒店排名靠前。因此我们需要给这些酒店添加一个标记，这样在过滤条件中就可以根据这个标记来判断，是否要提高算分。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+y*0*1+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F71GdIYiLoACGHxekaGcjsWVnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "page：页码"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "IeV7dXaAnoO7xXxMNgUcBgLjnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那怎样才能让指定的酒店排名置顶呢？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "SHOMdlVbiovRndxthW4c32VHnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：哪些文档要加分"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "SLagdWT0YoLLLOxvpSRcXrAZnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改RequestParams参数，接收location字段"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Wg3NdCGXtobKOvxgFBYcXXvVnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们实现四部分功能："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "YiWZdxsodo5pZKxu8S4cW9tnnGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "total：总条数"
+   },
+   "runs": {
+    "0": "*0*1+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OKcPdnx5SooBDCxBhh6c1C85nEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们之前学习过的function_score查询可以影响算分，算分高了，自然排名也就高了。而function_score包含3个要素："
+   },
+   "runs": {
+    "0": "*0+8*0*1+e*0+o*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FPCkd9Yl6oXvdTxE41PcUqGmn7f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": " 挑选几个你喜欢的酒店，给它的文档数据添加isAD字段，值为true "
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "K0c7dPhrwo1XduxcdHocGIw0nvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）实现搜索业务："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KJomdZxCCoIVz7xhXpZcFjwMnvd": {
+   "type": "image",
+   "align": "",
+   "src": "7dafdf5b7eb30386da456a66.webp",
+   "width": 1376,
+   "height": 875,
+   "caption": {}
+  },
+  "NiWedZ4NooR5amxBKYFcRpcBn7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/hotel/list"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "JfEfdGnEgohGXpxcJfGcAzNCnbH": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "size：每页大小"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LOeJdcjihoX9nxxklYTcShWjn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目的首页，有一个大大的搜索框，还有分页按钮："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OJ0wdZrZ4oQENsxGJ2JcgYx9nph": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.3. 添加广告标记"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Qsx6dQh0koeRX8xRglBc6cMOnkA": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改HotelDoc，添加排序距离字段，用于页面显示"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "WlzndiCDSoY5tFxkW0ac584PnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "给cn.itcast.hotel.pojo包下的HotelDoc类添加isAD字段："
+   },
+   "runs": {
+    "0": "*0+1*0*1+k*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YLaYdcDoVoX2lLxob2cclqyWnKb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BjHHdWBC4oE27rx0oQMc6U05nme": {
+   "type": "image",
+   "align": "left",
+   "src": "31c2404b57e9fdad8733ac9c.webp",
+   "width": 695,
+   "height": 204,
+   "caption": {}
+  },
+  "FZ8mdhVyooDmxDxXYNtcc1N4nPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数：对象，类型为RequestParam"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "UCbXdtY7joB8qsxY5iSc9UevnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造搜索代码："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "V8cDdmGikoHTEmxa5TWcOEsOn1d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2. 修改实体类"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JObTdzdNjoeBWOxBql9cGf1knXd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": " 修改search方法，添加function score功能，给isAD值为true的酒店增加权重 "
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "KTYadJD0Co6r6hxXNUyco2hVnwe": {
+   "type": "image",
+   "align": "",
+   "src": "7682291d6cfe85e2840da4ad.webp",
+   "width": 1409,
+   "height": 556,
+   "caption": {}
+  },
+  "M32OdvzYUoyzjZxNG20cYPXmnPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：添加品牌、城市、星级、价格等过滤功能"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "VBJNdHLtPouWiWxwWU1colvLncg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义一个HotelController，声明查询接口，满足下列要求："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "BEFWdRX81oIcKqxnr8Oc2TgLn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DpZzd7ohVoq8ujxYAtpc6UWpnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们在cn.itcast.hotel.web中定义HotelController："
+   },
+   "runs": {
+    "0": "*0+6*0*1+j*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Fl6kdp65gocZXRxqFYRcI72Jncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，业务的实现步骤包括："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GQHGdcTWSohWGJxpDmIchcuRnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "排序完成后，页面还要获取我附近每个酒店的具体距离值，这个值在响应结果中是独立的："
+   },
+   "runs": {
+    "0": "*0+m*0*1+2*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YrUGdI16voba7HxsnkPceYfEn4e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public PageResult search(RequestParams params) {\n        //1. 构造搜索对象\n        Query query = this.buildBasicQuery(params);\n\n        //2. 计算分页参数\n        int size = params.getSize();\n        int from = PageUtil.getStart(params.getPage() - 1, size);\n\n        //模拟位置\n        // params.setLocation(\"31.03, 121.61\");\n        try {\n            //构造搜索对象\n            SearchRequest.Builder searchBuilder = new SearchRequest.Builder();\n            searchBuilder.index(INDEX_NAME) //指定索引库\n                    .query(query) //指定查询条件\n                    .from(from) //设置分页查询参数\n                    .trackScores(true) //返回得分值\n                    .size(size);\n\n            //设置排序，排序一：按照得分倒序排序，排序二：按照位置由近到远排序\n            List<SortOptions> sortOptionsList = new ArrayList<>();\n            sortOptionsList.add(new SortOptions.Builder().score(s -> s.order(SortOrder.Desc)).build());\n\n            String location = params.getLocation();\n            if (ObjectUtil.isNotEmpty(location)) {\n                sortOptionsList.add(new SortOptions.Builder().geoDistance(d -> d.field(\"location\")\n                        .location(GeoLocation.of(geo -> geo.text(location)))\n                        .order(SortOrder.Asc)\n                        .unit(DistanceUnit.Kilometers)).build());\n            }\n            searchBuilder.sort(sortOptionsList); //设置排序列表\n\n            //3. 执行搜索\n            SearchResponse<HotelDoc> response = this.elasticsearchClient.search(searchBuilder.build(), HotelDoc.class);\n\n            //处理查询结果\n            HitsMetadata<HotelDoc> hits = response.hits();\n            //数据列表\n            List<HotelDoc> hotelDocList = CollStreamUtil.toList(hits.hits(), hotelDocHit -> {\n                HotelDoc hotelDoc = hotelDocHit.source();\n                String locationSort = CollUtil.getLast(hotelDocHit.sort());\n                //设置距离值\n                hotelDoc.setDistance(Convert.toDouble(locationSort));\n                return hotelDoc;\n            });\n\n            return new PageResult(hits.total().value(), hotelDocList);\n        } catch (Exception e) {\n            //搜索出现异常\n            log.error(\"搜索出现异常！params = {}\", params, e);\n            return new PageResult();\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|1h+1oo*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CzYjdxauto74Zvxz7fYcCgrZnqe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改HotelService类中的handleResponse方法，添加对sort值的获取"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "LKrodKccwoQN1gxkHIWciDFJn5K": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 黑马旅游案例"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Sv7ZdfGrUooIFuxLZ4rc7CxEnNg": {
+   "type": "bullet",
+   "children": [
+    "ChizdEbS9o4Z4UxzDvvcAKypnwg",
+    "PT8rddcr4oNHIexYzB5cIbBMnDb"
+   ],
+   "align": "",
+   "text": {
+    "0": "返回值：PageResult，包含两个属性 "
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "OTbbdBLsXo9h59xtiWdcyx0MnJb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据关键字搜索酒店信息\n * @param params 请求参数对象，包含用户输入的关键字 \n * @return 酒店文档列表\n */\nPageResult search(RequestParams params);"
+   },
+   "runs": {
+    "0": "*0|5+25*0+14"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PryodDsGpoerkHxNIjJcgsmMntF": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Q79tdCTp0oOex8xMAJXczlexnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如，我们给酒店添加一个字段：isAD，Boolean类型："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "UngHdsA8Ko5fAJxjMy5cUw33nCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sortBy：排序，目前暂不实现"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "AMSIdgLonoheXixZ5j7cWC4Fn9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）修改HotelService中的search方法，将距离值设置回对象中"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "D3RjdUZuWoggLEx58IQcjgoUnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "包含的过滤条件有："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GhFnd85XYoEdNTx0JTQcVGsKnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要让指定酒店在搜索结果中排名置顶，效果如图："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IWhVdoSQ3oV7zgxGx1vcho6fnAg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加权方式：function score 与 query score如何运算"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Jdu4dCQ24oxws5xZjl5cicHyn9d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\n\n\n@Data\n@NoArgsConstructor\npublic class HotelDoc {\n    private Long id;\n    private String name;\n    private String address;\n    private Integer price;\n    private Integer score;\n    private String brand;\n    private String city;\n    private String starName;\n    private String business;\n    private String location;\n    private String pic;\n    // 排序时的 距离值\n    private Double distance;\n\n    public HotelDoc(Hotel hotel) {\n        this.id = hotel.getId();\n        this.name = hotel.getName();\n        this.address = hotel.getAddress();\n        this.price = hotel.getPrice();\n        this.score = hotel.getScore();\n        this.brand = hotel.getBrand();\n        this.city = hotel.getCity();\n        this.starName = hotel.getStarName();\n        this.business = hotel.getBusiness();\n        this.location = hotel.getLatitude() + \", \" + hotel.getLongitude();\n        this.pic = hotel.getPic();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|10+r7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Lipvd8C8gosTtcxfeGEcmWJfnJg": {
+   "type": "image",
+   "align": "",
+   "src": "7f821396c1d35c60348c8927.webp",
+   "width": 913,
+   "height": 230,
+   "caption": {}
+  },
+  "Ohf0dZBXKogKlKx3eKzcaAy2n4P": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改业务逻辑，在搜索条件之外，添加一些过滤条件"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "VZ7xdF5q4o2vjmx5bc0cMH45nUd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.service.impl;\n\nimport cn.hutool.core.collection.CollStreamUtil;\nimport cn.hutool.core.util.ObjectUtil;\nimport cn.hutool.core.util.PageUtil;\nimport cn.itcast.hotel.mapper.HotelMapper;\nimport cn.itcast.hotel.pojo.Hotel;\nimport cn.itcast.hotel.pojo.HotelDoc;\nimport cn.itcast.hotel.pojo.PageResult;\nimport cn.itcast.hotel.pojo.RequestParams;\nimport cn.itcast.hotel.service.IHotelService;\nimport co.elastic.clients.elasticsearch.ElasticsearchClient;\nimport co.elastic.clients.elasticsearch._types.query_dsl.Query;\nimport co.elastic.clients.elasticsearch.core.SearchResponse;\nimport co.elastic.clients.elasticsearch.core.search.Hit;\nimport co.elastic.clients.elasticsearch.core.search.HitsMetadata;\nimport com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.stereotype.Service;\n\nimport javax.annotation.Resource;\nimport java.util.List;\n\n@Slf4j\n@Service\npublic class HotelService extends ServiceImpl<HotelMapper, Hotel> implements IHotelService {\n\n    @Resource\n    private ElasticsearchClient elasticsearchClient;\n\n    private static final String INDEX_NAME = \"hotel\";\n\n    @Override\n    public PageResult search(RequestParams params) {\n        //1. 构造搜索对象\n        Query.Builder queryBuilder = new Query.Builder();\n        if (ObjectUtil.isEmpty(params.getKey())) {\n            //没有搜索关键词\n            queryBuilder.matchAll(m -> m);\n        } else {\n            queryBuilder.match(m -> m.field(\"all\").query(params.getKey()));\n        }\n        Query query = queryBuilder.build();\n\n        //2. 计算分页参数\n        int size = params.getSize();\n        int from = PageUtil.getStart(params.getPage() - 1, size);\n\n        try {\n            //3. 执行搜索\n            SearchResponse<HotelDoc> response = this.elasticsearchClient.search(builder -> builder\n                            .index(INDEX_NAME) //指定索引库\n                            .query(query) //指定查询条件\n                            .from(from) //设置分页查询参数\n                            .trackScores(true) //返回得分值\n                            .size(size),\n                    HotelDoc.class);\n\n            //处理查询结果\n            HitsMetadata<HotelDoc> hits = response.hits();\n            //数据列表\n            List<HotelDoc> hotelDocList = CollStreamUtil.toList(hits.hits(), Hit::source);\n            return new PageResult(hits.total().value(), hotelDocList);\n        } catch (Exception e) {\n            //搜索出现异常\n            log.error(\"搜索出现异常！params = {}\", params, e);\n            return new PageResult();\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1x+1yl*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ge9Xd7yXeo6TXoxFFgOcj5Tpnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例需求：实现黑马旅游的酒店搜索功能，完成关键字搜索和分页"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "GjnKdRfP2omwzAxRhf1cA20Vncg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "传递的参数如图："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "IoLpdOCmrodUA9x820TcNVKOn4g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\n\n@Data\npublic class RequestParams {\n    private String key;\n    private Integer page;\n    private Integer size;\n    private String sortBy;\n}"
+   },
+   "runs": {
+    "0": "*0|a+5a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JEppdExGloL5ytx9kV2coepPnSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）请求参数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Dbj0dWYlgoS2FkxhKAWcbaKNnEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）在cn.itcast.hotel.service中的IHotelService接口中定义一个方法："
+   },
+   "runs": {
+    "0": "*0+3*0*1+n*0+2*0*1+d*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EBKbdcoUdouhzJx2GvMcBdPynKc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private Query buildBasicQuery(RequestParams params) {\n        // 1.构建BooleanQuery\n        BoolQuery.Builder boolQueryBuilder = new BoolQuery.Builder();\n\n        // 2.关键字搜索\n        if (ObjectUtil.isEmpty(params.getKey())) {\n            //没有搜索关键词\n            boolQueryBuilder.must(builder -> builder.matchAll(m -> m));\n        } else {\n            boolQueryBuilder.must(builder -> builder.match(m -> m.field(\"all\").query(params.getKey())));\n        }\n\n        // 3.城市条件\n        if (ObjectUtil.isNotEmpty(params.getCity())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"city\").value(params.getCity())));\n        }\n        // 4.品牌条件\n        if (ObjectUtil.isNotEmpty(params.getBrand())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"brand\").value(params.getBrand())));\n        }\n        // 5.星级条件\n        if (ObjectUtil.isNotEmpty(params.getStarName())) {\n            boolQueryBuilder.filter(builder -> builder.term(t -> t.field(\"starName\").value(params.getStarName())));\n        }\n        // 6.价格\n        if (ObjectUtil.isAllNotEmpty(params.getMinPrice(), params.getMaxPrice())) {\n            boolQueryBuilder.filter(builder -> builder.range(r -> r.field(\"price\")\n                    .gte(JsonData.of(params.getMinPrice())).lte(JsonData.of(params.getMaxPrice()))));\n        }\n        // 7.构造Query对象\n        return new Query.Builder()\n                .bool(boolQueryBuilder.build())\n                .build();\n    }"
+   },
+   "runs": {
+    "0": "*0|x+14t*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FkKEdXd9Vo26I4xa1GhcrJfLnRc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Z6B4dcrJ2owGw0xBdIec1VG9n44": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在HotelService的search方法中，只有一个地方需要修改，就是需要构造过滤条件。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "QbH1dKNTboGm1gxlAJacahYEncp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们实现业务的流程如下："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "VEc9dqYR8o1vbIxWzoXc0yHWnrd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": " 给HotelDoc类添加isAD字段，Boolean类型 "
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "WnxvdDa72oRPkYx8AUDcMX1vnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "酒店竞价排名"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "CAOJdnqxEocozJx78fNcR8Pgnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GGcOdjYhDoe1aixl8ixcj2Kxnse": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /hotel/_update/1902197537\n{\n    \"doc\": {\n        \"isAD\": true\n    }\n}\nPOST /hotel/_update/2056126831\n{\n    \"doc\": {\n        \"isAD\": true\n    }\n}\nPOST /hotel/_update/1989806195\n{\n    \"doc\": {\n        \"isAD\": true\n    }\n}\nPOST /hotel/_update/2056105938\n{\n    \"doc\": {\n        \"isAD\": true\n    }\n}\n\n#测试查询\nGET /hotel/_doc/1902197537\nGET /hotel/_doc/2056126831\nGET /hotel/_doc/1989806195\nGET /hotel/_doc/2056105938"
+   },
+   "runs": {
+    "0": "*0|t+as*0+q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IW4RdNzJboig9wxU5IKcCN7EnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们挑几个酒店，添加isAD字段，设置为true："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "IZFWdDzVGoSsFxxOH8xccVWwndd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.2. 修改HotelDoc实体"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "LOTed6LLtoxVLzxblJtcKuhbnNc": {
+   "type": "image",
+   "align": "left",
+   "src": "3a44fb786a28166c3cdea679.webp",
+   "width": 502,
+   "height": 461,
+   "caption": {}
+  },
+  "B2d1dfYK9oFImBxfo4QcE93MnKd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\n\n@Data\n@NoArgsConstructor\npublic class HotelDoc {\n    private Long id;\n    private String name;\n    private String address;\n    private Integer price;\n    private Integer score;\n    private String brand;\n    private String city;\n    private String starName;\n    private String business;\n    private String location;\n    private String pic;\n    // 排序时的 距离值\n    private Double distance;\n    // 标记是否为广告\n    private Boolean isAD;\n\n    public HotelDoc(Hotel hotel) {\n        this.id = hotel.getId();\n        this.name = hotel.getName();\n        this.address = hotel.getAddress();\n        this.price = hotel.getPrice();\n        this.score = hotel.getScore();\n        this.brand = hotel.getBrand();\n        this.city = hotel.getCity();\n        this.starName = hotel.getStarName();\n        this.business = hotel.getBusiness();\n        this.location = hotel.getLatitude() + \", \" + hotel.getLongitude();\n        this.pic = hotel.getPic();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|11+sb*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BB5zdk4bColEMqxCPI3crEL0nIh": {
+   "type": "image",
+   "align": "left",
+   "src": "e6dc219a8820efad79082d26.webp",
+   "width": 354,
+   "height": 383,
+   "caption": {}
+  },
+  "DMsrdTfPxo6Q1bxTsDBcnG6inxb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\n\nimport java.util.Collections;\nimport java.util.List;\n\n@Data\npublic class PageResult {\n    private Long total;\n    private List<HotelDoc> hotels;\n\n    public PageResult() {\n        this.total = 0L;\n        this.hotels = Collections.emptyList();\n    }\n\n    public PageResult(Long total, List<HotelDoc> hotels) {\n        this.total = total;\n        this.hotels = hotels;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|l+bu*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KRlGdCcqko65ZzxEBnVcpEmAnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们要做两件事："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "IRL3dvGD2o1Sd2xhhp2c7OGdnVg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "true：是广告"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Qj3xdjQxBohqZhxjjEkc83PWnjc": {
+   "type": "image",
+   "align": "left",
+   "src": "dc157ea51e3c577be27743e5.webp",
+   "width": 640,
+   "height": 401,
+   "caption": {}
+  },
+  "P56EdM1yzouz4MxOZVncsIfknAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "城市过滤：是keyword类型，用term查询"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Dg5cdPjtuocXBsxejtTcTgFPnyf": {
+   "type": "image",
+   "align": "left",
+   "src": "1ede72b04618b37bdb32982f.webp",
+   "width": 1477,
+   "height": 692,
+   "caption": {}
+  },
+  "EAWTdQwPSoZLQuxF5DqcOII0nOe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.3. 修改搜索业务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KwOld0SYPoCxMMx31GkcDn24nib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们在结果解析阶段，除了解析source部分以外，还要得到sort部分，也就是排序的距离，然后放到响应结果中。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "LC5AdSbZvop8L2xnzy1cDoGynFf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/hotel/list"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "YmLwddTmEo3lyuxOOvEc3P4nnBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们需要做两件事情："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AnusdUTOcoWVC3xoUMwcY34sn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们就要修改查询条件了。之前是用的boolean 查询，现在要改成function_socre查询。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "F2u9db48ioXldmxbJrTcAJA8nIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为条件构建的逻辑比较复杂，这里先封装为一个方法用于构造查询对象："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Gl6bdqhyWo2hMgxjO3ycCLQcnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启后测试，发现页面能成功显示距离了："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "M3Pbd5hZboYYL3x131zc10QsnMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤三：编写业务实现，利用RestHighLevelClient实现搜索、分页"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "W0FNdaGHVoY2N8xlmuZcZQuznRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）测试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Yxe8d63sEoUJkrxBctIcfrgjnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改cn.itcast.hotel.service.impl包下的HotelService类中的buildBasicQuery方法，添加算分函数查询："
+   },
+   "runs": {
+    "0": "*0+2*0*1+s*0+3*0*1+c*0+3*0*1+f*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B8PFdNZTmoGKFfxFxvXcOZYTnqg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\n\n@Data\npublic class RequestParams {\n    private String key;\n    private Integer page;\n    private Integer size;\n    private String sortBy;\n    private String city;\n    private String brand;\n    private String starName;\n    private Integer minPrice;\n    private Integer maxPrice;\n    // 我当前的地理坐标\n    private String location;\n}"
+   },
+   "runs": {
+    "0": "*0|h+af*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FobCdV1FOojh76xsP9GcigFqnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击搜索按钮，可以看到浏览器控制台发出了请求："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "IrZmdTww2ovjthxZhkhcDNJrnvX": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改请求参数的对象RequestParams，接收上述参数"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "J3sNd03hoo67CdxHyZ7ckBVXnhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "total：总条数"
+   },
+   "runs": {
+    "0": "*0*1+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DOBpdU60HogdnaxwkRDcfWhxnYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "页面会给指定的酒店添加广告标记。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LGIvdOvinoVtyDxDMrzctM3AnEq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在cn.itcast.hotel.service.impl的HotelService的search方法中，添加排序功能："
+   },
+   "runs": {
+    "0": "*0+1*0*1+s*0+1*0*1+c*0+1*0*1+6*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xv1tdRPFeohfyLxsZ5scNx3TnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在controller调用了IHotelService，并没有实现该方法，因此下面我们就在IHotelService中定义方法，并且去实现业务逻辑。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "ZAMHd3BQToWy5pxcR7Tcd8tenDg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤二：编写controller，接收页面的请求"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "BfPsdcHjtoXr7AxBkylcswrgntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由此可以知道，我们这个请求的信息如下："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "DXbWdy9jDovoKcxwNYjcYjeBnKH": {
+   "type": "bullet",
+   "children": [
+    "XmRTdM3jrod9TexbtLKctqgPnNe",
+    "F71GdIYiLoACGHxekaGcjsWVnQc",
+    "JfEfdGnEgohGXpxcJfGcAzNCnbH",
+    "UngHdsA8Ko5fAJxjMy5cUw33nCd"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数：JSON对象，包含4个字段： "
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LazndCTB4ovcAQxH8eTcy2PFn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样function_score包含3个要素就很好确定了："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "S12Jd6ItqoluTKxs0LZcwhBZn9f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "价格过滤：是数值类型，用range查询"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "FSItd7dypoSE06x8XwhcC46Qnoc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "算分函数：如何计算function score"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "HCvpdeV5zoCcTmxufBNcv2WWn7g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.2. 定义实体类"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HSY1dcveComXrUxvlzxcoEMZnqe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "minPrice~maxPrice：价格范围"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "SuQ4dDMqPoBJ14xrYimcKfaMnHM": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 酒店搜索和分页"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "AA87dscTuoJa88xZXq4cmuBSn5e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List<HotelDoc>：当前页的数据"
+   },
+   "runs": {
+    "0": "*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AU9ad3zUto15m2x2wm6ck7vDnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EYZgd5gPEoDHPlxV0nycXN2inkh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.4. 添加算分函数查询"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "FJQJdd1qnoXri2xJzxhcfBHnnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们在cn.itcast.hotel.pojo中定义返回结果："
+   },
+   "runs": {
+    "0": "*0+6*0*1+k*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UqSsdMZSjoOaQExMyhYcvQJZnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启服务后，测试我的酒店功能："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "OW5jdZiRWoNHEoxcLhmcU8LunoU": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "星级过滤：是keyword类型，用term查询"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YIbKdhkAIowQtMxgeNvc7j8onJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改在cn.itcast.hotel.pojo包下的实体类RequestParams："
+   },
+   "runs": {
+    "0": "*0+3*0*1+k*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BrJ0d0s7IoRjlnxlbVycG5vbn8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "算分函数：我们可以用最简单暴力的weight，固定加权值"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "CMakdZFdfo9aSzxdT6ZcuZrVnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在页面搜索框下面，会有一些过滤项："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IGaFdHAHyo1M6mxRGVAcLrAynhe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤一：定义实体类，接收请求参数的JSON对象"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "KWxsdVn7mowOXTx1rkUcYCpJnob": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.3. 添加距离排序"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CQ9rdqLCWoD10Qxzdy5cGJ7Qn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实体类有两个，一个是前端的请求参数实体，一个是服务端应该返回的响应结果实体。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Cqx8dIEKxo8WIwxccLmcxJTsnER": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并且，在前端会发起查询请求，将你的坐标发送到服务端："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "XmRTdM3jrod9TexbtLKctqgPnNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "key：搜索关键字"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  }
+ }
+}

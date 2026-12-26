@@ -1,0 +1,2579 @@
+{
+ "page": "A1W9dCk7nowVAyx5ajQcKAuMn8b",
+ "blocks": {
+  "doxcnGL1t6P77c9VekSfIA9hfef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnZrVNbGOUnfqsVeHUhRn6bb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcneLQxLsXdZT7s64avLfTsNb": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_dWMT2d"
+  },
+  "doxcngYnzMIjPVrGctAZWwutcSf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqcBKbtqsADu0kWbT9TWBId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2E4fwATGDBwliFJ7VCYCjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3WWMwhe0NUAzSS93hhMQ4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9V9DnPxsfsf0nexIvePEJE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxLFyPDmlMeW6goZK7whO1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnxrbS3wnGFuEv6izd4fGbbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnIuJYTGW3Xe5HXf6jZDy3nb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTKvI4NlnUVSSvxoMODC98f": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_K1p1pp"
+  },
+  "doxcnfJZdY26rsicRqOe6eifrZd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 29,\n        \"rows\": [\n            {\n                \"id\": 11,\n                \"phone\": \"13800138011\",\n                \"channel\": 1,\n                \"activityId\": 106,\n                \"name\": \"李十三\",\n                \"gender\": 1,\n                \"age\": 31,\n                \"wechat\": \"li13\",\n                \"qq\": \"963852741\",\n                \"userId\": 10,\n                \"status\": 2,\n                \"subject\": 2,\n                \"level\": 1,\n                \"nextTime\": \"2025-04-21 12:00:00\",\n                \"createTime\": \"2025-03-20 16:50:00\",\n                \"updateTime\": \"2025-04-19 11:23:50\",\n                \"assignName\": \"李十二\"\n            },\n            {\n                \"id\": 16,\n                \"phone\": \"13800138016\",\n                \"channel\": 2,\n                \"activityId\": null,\n                \"name\": \"周十八\",\n                \"gender\": 2,\n                \"age\": 22,\n                \"wechat\": \"zhou18\",\n                \"qq\": \"486357159\",\n                \"userId\": 12,\n                \"status\": 2,\n                \"subject\": 7,\n                \"level\": 1,\n                \"nextTime\": null,\n                \"createTime\": \"2025-03-25 17:10:00\",\n                \"updateTime\": \"2025-03-23 13:40:00\",\n                \"assignName\": \"孙十四\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1a+11d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnleBNMFmHkthhI6O8drn11f": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_UL7bUl"
+  },
+  "doxcnoQYmhwUnhOOhY9lxDqmE7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7D8SCqQGlywQl4xOWoexnd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "根据ID查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnMtGvPySfaM54tZoCy33dBf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnZzPk8YOqzFSZqBdC4fIjhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPiZFczuFmDR4VEhTeXeWpc": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_4GY4qF"
+  },
+  "doxcnPnH6SoPBMxhtFzketBOweg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "添加线索"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnYm4pQvVEhivzN19Xa3ITfc": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnpdzVZkYasOWL1urKXEzxoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqG1TZu0d3bTsMMQU7SvPWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn2RnZaaCsU123V9KF5Iq4GU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6JRtOHwDAsrUioIqFSwrvb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJsAppatwcwcuVRn68f0unb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnrR2JicfgZqjJa0X2aSliJW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnxItCn3gMrI51ixnSJrFzSg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn2ZjyA3SfBH7sn51ak2WCed": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnF2AR0U5hsXfrRd0YDGbOmh": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_88pGkX"
+  },
+  "doxcn2JweQjcAlo0rnMRZdrJWXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明: "
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnPTo3J6LO3RDWMUAgPzi2Og": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnjZDUnz2H46VEWnYYjtjbif": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOYPnexwlC5EaaDJ7AjafRf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnUIQdc6Rn3IejZtvwbQoU5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/3"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVrd9zV322YplkrKhD1UkKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于为指定用户分配线索"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnwHj8FRLYrPLiQmnLQnrbae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn2jcaEXKgZ3r5GrxIwLWvpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnEZuOWIlRtA7hm7s63rpv2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?clueId=55&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnGe1VbSpq72vsjd97fxtMvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnZ2OgkCtKBHjsgfEtm4MCWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于将指定线索标记为伪线索"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnbspVHCTpLnU7iYs6aSzzLf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnG7KUGiCSFKFX0FHWaZU9Nf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues/pool"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnR0rXrB4QkQhyBj1XsYdDjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnXwazqM0wctBUIXLsghFtQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnnh9YNs2V1tiprCPEKxxL4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于跟进线索信息"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnobztqyJj3eyHojuVEDCJWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxKk1t2gQLIzhs7lCTWccgd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn2P7AiQoGpuPYfIklIob91f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJrBgpVwvT0ccXDrTvPtO1d": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnXI96fRbaada6hq6Qlcrbqf": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_oGaVAJ"
+  },
+  "doxcnGNioFc3fzKqYYh1rWtiEbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4NCPWzdyku44UM5mbDHvNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?clueId=55&phone=13309091233&status=1&channel=1&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+1z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEKnFz5sPGL2JINaOByagEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?clueId=55&phone=13309091233&status=1&channel=1&assignName=张三&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+2d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnF2LtkIec4luodCfg66526e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于根据ID查询线索数据"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnTjrlMavBgr10WqoyrZPb9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncPwhi6Jm3UWaP1xyjIzZBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngKSgNE2ZSyRJICpeoRlYdb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnscSx8yzeHTvyFH6sEfBqNd": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnv3cZU0dpGfG0p3EucRd0B6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9KlsISfbahcNArsFBYlJHb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCyQAdQGnGvXaJwShQanRHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?clueId=55&phone=13309091233&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+1g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOf50n1bIgiN2yheKNTnfog": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnoNZNP8YQB1TVtgXBbgB1yb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntgmgcvyuSBczs3coyAFK7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于线索池列表数据查询"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnPOlh4D4VOruqkrG3ay0Fme": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnbGiEiUXUQPrgGPxR6uYmod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例：/clues/false/36"
+   },
+   "runs": {
+    "0": "*0+7*0*1+1*0*1*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlgRi2ujdJJ3OOJICxVft0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYYJ1y03zJjM3VDTms89Xze": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "转商机处理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnjsIsCQqw5r0kwYoOAfNsic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/pool?clueId=36&phone=15809090000&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1+1l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlvhus5ModHUvtWbbcO3UpX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnssntA3zKFZoFBYqxzjs6Ne": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn01SrPHIccTBXIvDmzHeLcb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnGWDH1VY3egkqmat8ZRJpWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRJelYTQx577kkwXRFJMnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：queryString"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmp1f5EZuoaBuvwAcY84h7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpohtI8kfbuHWcfUnK7wnNw": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnsKIjNKt8JWfZJxUTSiWW0X": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "线索池列表查询"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnDj4bW5UbUeLhmOQOf2FsOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQ6rmp07cgyshIA9ZSekXXv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：queryString"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnh5hPs8QiIN4k2V3Zb2lkfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7GSx7VH97NvlxrIfxp3kod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnToIOcgx4WwUlD1SBEJYKqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmtx5pEd3U11FYhktNeKv0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTYQj1X9P18OfsWucmXA3yd": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnfsQZ1SxhY1PjLgh2D0UuQf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnmkuAWM4JEkkQIj9fOZM9Tc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2uR6mruDrNDBtZrxPpCwvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJ2NFtKkgQdmgNQ2DQSKoUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/pool?clueId=36&phone=15809090000&channel=1&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1+1v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVSKNXPobxFjtjp3dIhf0Eb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncu742KY854izuMuJeSFyrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcngTFEJRwlxn030uvpbByBWk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/assign/36/13"
+   },
+   "runs": {
+    "0": "*0*1+1*0*1*2+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkp4SgM7BcS5BG3zkCBy1tf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlBMKWIgeq95gUukNdfgXkh": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_tYuWBG"
+  },
+  "doxcn3BBLfHAcgh5bgh0qgmgLJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnV5C3juTcLLoGy7Gfn16wDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcncfJqBMBSmtKYwXBSqD8Zmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnaZ4jIChqNBmcvhCEZhWGMe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "跟进线索"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5XHyeufeKtSHwIqzAeoPMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEnGkdXwyTWayX0oSe8MwQe": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_EUDOGC"
+  },
+  "doxcnFYWvbPyToNAwqf19TWmtdb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"id\": 37,\n    \"phone\": \"15508761231\",\n    \"channel\": 1,\n    \"activityId\": 1,\n    \"name\": \"卫丹\",\n    \"gender\": 2,\n    \"age\": 24,\n    \"wechat\": \"wxweidan1212\",\n    \"qq\": \"8450313640\",\n    \"userId\": 12,\n    \"status\": 2,\n    \"subject\": 1,\n    \"level\": 2,\n    \"nextTime\": \"2025-05-22 12:00:00\",\n    \"record\": \"了解了一下IT行业的就业前景\"\n}"
+   },
+   "runs": {
+    "0": "*0|g+92*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnR9Io0EE4ZVr9c00oLJrvm3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSySZDexLLepCjjVkpF3RXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/pool?clueId=36&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncYHM6d2atrTQUJHEKEDxxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1mb0aJUstOZCJymnITjse0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJJDCvnFY3I4skTfve5Y7ag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJeCPvzW95k1tsmPbrDbQ8y": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnJgWFuBKdSBb4SOrgAmSVJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式: application/json"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnLhfrHiK8LNdftR1KgGDa9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhugfhOKLlM1B6ppMnavMMc": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "A1W9dCk7nowVAyx5ajQcKAuMn8b": {
+   "type": "page",
+   "children": [
+    "doxcnFyoLT3MgRugxX8q2Sw3Rkh",
+    "doxcnVSKNXPobxFjtjp3dIhf0Eb",
+    "doxcnO9wFSGDsVHeYfHwxE7tgDc",
+    "doxcnEyO4nZKatgZCYG6BMmD5Pd",
+    "doxcn7TSzx4pPoBZ0tIKEMA2CFh",
+    "doxcnfsQZ1SxhY1PjLgh2D0UuQf",
+    "doxcnQ6rmp07cgyshIA9ZSekXXv",
+    "doxcnDj4bW5UbUeLhmOQOf2FsOg",
+    "doxcnEnGkdXwyTWayX0oSe8MwQe",
+    "doxcnnTpMYvzPPSfphdbTlQO7Le",
+    "doxcnpdzVZkYasOWL1urKXEzxoc",
+    "doxcnEZuOWIlRtA7hm7s63rpv2g",
+    "doxcnCyQAdQGnGvXaJwShQanRHh",
+    "doxcn5hDgHm2Tfo7noNNj3qeGab",
+    "doxcn4NCPWzdyku44UM5mbDHvNh",
+    "doxcnEKnFz5sPGL2JINaOByagEd",
+    "doxcnFQrvuX15wo2kVSER93We7g",
+    "doxcnpLltNgviZE17TO0tSffoLf",
+    "doxcnmtx5pEd3U11FYhktNeKv0f",
+    "doxcnFHNLSzfgH1XIBGLQJ3kynf",
+    "doxcnywRCsDhOiEyT7rLvYWprbc",
+    "doxcnGNioFc3fzKqYYh1rWtiEbh",
+    "doxcnZrVNbGOUnfqsVeHUhRn6bb",
+    "doxcnfJZdY26rsicRqOe6eifrZd",
+    "doxcnoLRaCOpWq7GmNswjVa01ch",
+    "doxcnlgRi2ujdJJ3OOJICxVft0f",
+    "doxcnR9Io0EE4ZVr9c00oLJrvm3",
+    "doxcnPnH6SoPBMxhtFzketBOweg",
+    "doxcnscSx8yzeHTvyFH6sEfBqNd",
+    "doxcnPTo3J6LO3RDWMUAgPzi2Og",
+    "doxcnTjrlMavBgr10WqoyrZPb9g",
+    "doxcntNlwfKWknGKIYv0R1NNhvR",
+    "doxcnpMaEbvc87HYXqEmaFM4mzf",
+    "doxcn1k9W5zfMO2aw5cRuekWUPf",
+    "doxcnAWeKZpm9eUqr6c6RaAZh4g",
+    "doxcna6lzfGccd0bMcIjqyEJCzh",
+    "doxcn6sOooMsTJf9s8XUM2MHf3c",
+    "doxcnWIJJOysMyloJFpRU8X3Uqc",
+    "doxcnHx40Jidu8Yn5pw1YuZvsLe",
+    "doxcncPwhi6Jm3UWaP1xyjIzZBf",
+    "doxcnJrBgpVwvT0ccXDrTvPtO1d",
+    "doxcn5XHyeufeKtSHwIqzAeoPMh",
+    "doxcncoI8L0LWxpgFzlSQWldTgd",
+    "doxcneLQxLsXdZT7s64avLfTsNb",
+    "doxcn6TruT3E3YnIg4NXjM77b2d",
+    "doxcngYnzMIjPVrGctAZWwutcSf",
+    "doxcnoNZNP8YQB1TVtgXBbgB1yb",
+    "doxcnkp4SgM7BcS5BG3zkCBy1tf",
+    "doxcn3WWMwhe0NUAzSS93hhMQ4f",
+    "doxcn6KcCNG6z0Mr75jI1AI2Tpd",
+    "doxcnLGs4KB5jup2hrfIjHDKkue",
+    "doxcnTYQj1X9P18OfsWucmXA3yd",
+    "doxcnnFwLbrJj0LAQczgabgignh",
+    "doxcnIuJYTGW3Xe5HXf6jZDy3nb",
+    "doxcnVrd9zV322YplkrKhD1UkKh",
+    "doxcne63uk9Nnvw14OaRvjvuCUd",
+    "doxcnssntA3zKFZoFBYqxzjs6Ne",
+    "doxcn8ETHDILmkdHv9PxAtA40ib",
+    "doxcn7NIPLLYakKmrVkH7qS6pLf",
+    "doxcnlBMKWIgeq95gUukNdfgXkh",
+    "doxcnGe1VbSpq72vsjd97fxtMvc",
+    "doxcngTFEJRwlxn030uvpbByBWk",
+    "doxcnJJDCvnFY3I4skTfve5Y7ag",
+    "doxcnoJQ8XLWuRpG3tQTsRxrgTb",
+    "doxcnDZ66Gmz4T5aZhV9nF5tWRh",
+    "doxcnJsAppatwcwcuVRn68f0unb",
+    "doxcnPiZFczuFmDR4VEhTeXeWpc",
+    "doxcnqG1TZu0d3bTsMMQU7SvPWd",
+    "doxcn9JGeS0Rh1KI0ADM6injOKg",
+    "doxcn2P7AiQoGpuPYfIklIob91f",
+    "doxcn0w2UJQkJFvXxeVTIKY8LBe",
+    "doxcn1mb0aJUstOZCJymnITjse0",
+    "doxcn7D8SCqQGlywQl4xOWoexnd",
+    "doxcnPOlh4D4VOruqkrG3ay0Fme",
+    "doxcncfJqBMBSmtKYwXBSqD8Zmc",
+    "doxcnZhKR5YiBxk01xOpKa2926g",
+    "doxcnF2LtkIec4luodCfg66526e",
+    "doxcn9V9DnPxsfsf0nexIvePEJE",
+    "doxcn6BGFBAIaDud9D3DhOjKJzc",
+    "doxcnR0rXrB4QkQhyBj1XsYdDjb",
+    "doxcnmp1f5EZuoaBuvwAcY84h7c",
+    "doxcnF2AR0U5hsXfrRd0YDGbOmh",
+    "doxcn6Cf5Za9oWEcCsHWfZw0Gpf",
+    "doxcna0hYfI53HEpLDUdTDW0F4c",
+    "doxcnUIQdc6Rn3IejZtvwbQoU5f",
+    "doxcnCHXdF0wOhtzNvEqBLyRNwe",
+    "doxcnOf50n1bIgiN2yheKNTnfog",
+    "doxcnPfwZ3MjnAdjH7JLMdFSRYf",
+    "doxcnXwazqM0wctBUIXLsghFtQc",
+    "doxcnTKvI4NlnUVSSvxoMODC98f",
+    "doxcncMZNNi9my6jQtMGG24BLGb",
+    "doxcnTqLPDqujqhcmFswkfiy81h",
+    "doxcnlvhus5ModHUvtWbbcO3UpX",
+    "doxcnobztqyJj3eyHojuVEDCJWe",
+    "doxcnaZ4jIChqNBmcvhCEZhWGMe",
+    "doxcnMtGvPySfaM54tZoCy33dBf",
+    "doxcncYHM6d2atrTQUJHEKEDxxg",
+    "doxcnToIOcgx4WwUlD1SBEJYKqf",
+    "doxcnnh9YNs2V1tiprCPEKxxL4b",
+    "doxcnOiu2XEDdpkKJSU3Pq6Dtym",
+    "doxcnYm4pQvVEhivzN19Xa3ITfc",
+    "doxcnqcBKbtqsADu0kWbT9TWBId",
+    "doxcnwHj8FRLYrPLiQmnLQnrbae",
+    "doxcnbWNjAxXJa7QHxzIUlQ1fjc",
+    "doxcnxKk1t2gQLIzhs7lCTWccgd",
+    "doxcnFYWvbPyToNAwqf19TWmtdb",
+    "doxcnh5hPs8QiIN4k2V3Zb2lkfg",
+    "doxcnxnr1Hn38EPEJJ12gQZhCGf",
+    "doxcn2E4fwATGDBwliFJ7VCYCjf",
+    "doxcn3BBLfHAcgh5bgh0qgmgLJf",
+    "doxcnq9ZTbBeZytUVtGDXXODBYf",
+    "doxcn2jcaEXKgZ3r5GrxIwLWvpd",
+    "doxcn6JRtOHwDAsrUioIqFSwrvb",
+    "doxcn8wcySprBqVlzPg5HVpLJJb",
+    "doxcnxItCn3gMrI51ixnSJrFzSg",
+    "doxcn3ZSSjqIl6WdMaHKqN4vIKd",
+    "doxcnGL1t6P77c9VekSfIA9hfef",
+    "doxcnZ2OgkCtKBHjsgfEtm4MCWb",
+    "doxcnGWDH1VY3egkqmat8ZRJpWe",
+    "doxcnOYPnexwlC5EaaDJ7AjafRf",
+    "doxcnDPVFHMS9mMq2zMpcrGNmrf",
+    "doxcnKkkLosET8uAniPo0TokXCg",
+    "doxcnxIjZIojqUgbdrpsZNFWdSd",
+    "doxcnJgWFuBKdSBb4SOrgAmSVJd",
+    "doxcn2JweQjcAlo0rnMRZdrJWXb",
+    "doxcnFNpBXJpzs8ciAjvd6wCkrc",
+    "doxcn2uR6mruDrNDBtZrxPpCwvg",
+    "doxcnbGiEiUXUQPrgGPxR6uYmod",
+    "doxcnwyeeGkVcRYq4BFvjqSHsqc",
+    "doxcn2RnZaaCsU123V9KF5Iq4GU",
+    "doxcnb2RNxJ6fDvpXIct6cbKlTe",
+    "doxcnEXv0eW6OpvllsBsjwangNd",
+    "doxcnv8Y1ttQAh8jysvOeR1GZqf",
+    "doxcnheZc0lRW3IXfQyH4h3XCxb",
+    "doxcnoCNf7sAsgdfZYIT8FeRPgf",
+    "doxcn9KlsISfbahcNArsFBYlJHb",
+    "doxcn7GSx7VH97NvlxrIfxp3kod",
+    "doxcnV5C3juTcLLoGy7Gfn16wDg",
+    "doxcnjcDpZERv8FGM7hAGgoI1wg",
+    "doxcnYYJ1y03zJjM3VDTms89Xze",
+    "doxcnhugfhOKLlM1B6ppMnavMMc",
+    "doxcnWBHENVcmQn5HGYteh7lytf",
+    "doxcnh1SjX4Cl58FDLiPPVRBR1b",
+    "doxcnldNAoZbZqseATjWC9osTDd",
+    "doxcns3EmaFGW0wCGiIPKuH2dWb",
+    "doxcnpohtI8kfbuHWcfUnK7wnNw",
+    "doxcngKSgNE2ZSyRJICpeoRlYdb",
+    "doxcnxrbS3wnGFuEv6izd4fGbbc",
+    "doxcnXI96fRbaada6hq6Qlcrbqf",
+    "doxcnv3cZU0dpGfG0p3EucRd0B6",
+    "doxcnu8gw6uWdkSgUr2f2d9r3vg",
+    "doxcnf51LtqYfl99JOCv97tpZ9f",
+    "doxcncu742KY854izuMuJeSFyrc",
+    "doxcnUisXBf2C59xDXe79yssvNg",
+    "doxcn3oLTDhnYUlDNSUMukg8eXg",
+    "doxcnaiNrGstJ9NYAHp7r0DwMob",
+    "doxcnZzPk8YOqzFSZqBdC4fIjhg",
+    "doxcnyd2gY6CoHIcaCcEUhH6Vjg",
+    "doxcnwEkJVOriFEZFnAzW3IGjKh",
+    "doxcnsKIjNKt8JWfZJxUTSiWW0X",
+    "doxcnjZDUnz2H46VEWnYYjtjbif",
+    "doxcnG7KUGiCSFKFX0FHWaZU9Nf",
+    "doxcnw85bFGT7ckOATXyWyxEooe",
+    "doxcntgmgcvyuSBczs3coyAFK7e",
+    "doxcnmkuAWM4JEkkQIj9fOZM9Tc",
+    "doxcnbspVHCTpLnU7iYs6aSzzLf",
+    "doxcnRJelYTQx577kkwXRFJMnIe",
+    "doxcnJeCPvzW95k1tsmPbrDbQ8y",
+    "doxcnqHgoNhR7J7kNSpEoedluqf",
+    "doxcn01SrPHIccTBXIvDmzHeLcb",
+    "doxcnyc4rCMIox4d9AOE1gne5Ff",
+    "doxcnSySZDexLLepCjjVkpF3RXg",
+    "doxcnjsIsCQqw5r0kwYoOAfNsic",
+    "doxcnJ2NFtKkgQdmgNQ2DQSKoUh",
+    "doxcnoQYmhwUnhOOhY9lxDqmE7c",
+    "doxcntE7xE1z5TSrmQgNtmjGN6f",
+    "doxcnrR2JicfgZqjJa0X2aSliJW",
+    "doxcn9b3ie5vduTVIVGRdC7Iatf",
+    "doxcnleBNMFmHkthhI6O8drn11f",
+    "doxcn2ZjyA3SfBH7sn51ak2WCed",
+    "doxcnxLFyPDmlMeW6goZK7whO1d",
+    "doxcnywH76Wy8xBZ4wCcvBSJAog",
+    "doxcnLhfrHiK8LNdftR1KgGDa9g"
+   ],
+   "align": "",
+   "text": {
+    "0": "6. 接口文档-线索管理"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn6Cf5Za9oWEcCsHWfZw0Gpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnDZ66Gmz4T5aZhV9nF5tWRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnDPVFHMS9mMq2zMpcrGNmrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnEXv0eW6OpvllsBsjwangNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnPfwZ3MjnAdjH7JLMdFSRYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqHgoNhR7J7kNSpEoedluqf": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_LIlcHx"
+  },
+  "doxcnv8Y1ttQAh8jysvOeR1GZqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn3oLTDhnYUlDNSUMukg8eXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn6TruT3E3YnIg4NXjM77b2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn7NIPLLYakKmrVkH7qS6pLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnywH76Wy8xBZ4wCcvBSJAog": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 5,\n        \"rows\": [\n            {\n                \"id\": 36,\n                \"phone\": \"15809090000\",\n                \"channel\": 1,\n                \"activityId\": 1,\n                \"name\": \"莉莉\",\n                \"gender\": 2,\n                \"age\": 22,\n                \"wechat\": \"wx2738493\",\n                \"qq\": \"24354678654\",\n                \"userId\": 13,\n                \"status\": 3,\n                \"subject\": 1,\n                \"level\": 1,\n                \"nextTime\": \"2025-06-10 20:00:00\",\n                \"createTime\": \"2025-04-19 20:49:41\",\n                \"updateTime\": \"2025-05-20 16:50:16\",\n                \"activityName\": \"Java课程折扣活动\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|r+kp*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoCNf7sAsgdfZYIT8FeRPgf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnu8gw6uWdkSgUr2f2d9r3vg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnywRCsDhOiEyT7rLvYWprbc": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_LGQl95"
+  },
+  "doxcnwEkJVOriFEZFnAzW3IGjKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9b3ie5vduTVIVGRdC7Iatf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnaiNrGstJ9NYAHp7r0DwMob": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbWNjAxXJa7QHxzIUlQ1fjc": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_kgCY5N"
+  },
+  "doxcnZhKR5YiBxk01xOpKa2926g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcna6lzfGccd0bMcIjqyEJCzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpLltNgviZE17TO0tSffoLf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn8ETHDILmkdHv9PxAtA40ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnFNpBXJpzs8ciAjvd6wCkrc": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_vWkGok"
+  },
+  "doxcnFQrvuX15wo2kVSER93We7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFHNLSzfgH1XIBGLQJ3kynf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnHx40Jidu8Yn5pw1YuZvsLe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"phone\": \"15508761231\",\n    \"channel\": 1,\n    \"activityId\": 1,\n    \"name\": \"卫丹\",\n    \"gender\": 2,\n    \"age\": 24,\n    \"wechat\": \"wxweidan1212\",\n    \"qq\": \"8450313640\"\n}"
+   },
+   "runs": {
+    "0": "*0|9+4s*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnb2RNxJ6fDvpXIct6cbKlTe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncMZNNi9my6jQtMGG24BLGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcne63uk9Nnvw14OaRvjvuCUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3ZSSjqIl6WdMaHKqN4vIKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues/false/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnCHXdF0wOhtzNvEqBLyRNwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEyO4nZKatgZCYG6BMmD5Pd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnyd2gY6CoHIcaCcEUhH6Vjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjcDpZERv8FGM7hAGgoI1wg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpMaEbvc87HYXqEmaFM4mzf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnq9ZTbBeZytUVtGDXXODBYf": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_d3pMR4"
+  },
+  "doxcnnTpMYvzPPSfphdbTlQO7Le": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn6KcCNG6z0Mr75jI1AI2Tpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnh1SjX4Cl58FDLiPPVRBR1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnFwLbrJj0LAQczgabgignh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues/assign/{clueId}/{userId}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnWBHENVcmQn5HGYteh7lytf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues/toBusiness/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoLRaCOpWq7GmNswjVa01ch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntE7xE1z5TSrmQgNtmjGN6f": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyc4rCMIox4d9AOE1gne5Ff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/pool?page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0w2UJQkJFvXxeVTIKY8LBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLGs4KB5jup2hrfIjHDKkue": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分配线索"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnO9wFSGDsVHeYfHwxE7tgDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/clues"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnf51LtqYfl99JOCv97tpZ9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn9JGeS0Rh1KI0ADM6injOKg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFyoLT3MgRugxX8q2Sw3Rkh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "线索列表查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnTqLPDqujqhcmFswkfiy81h": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"id\": 37,\n        \"phone\": \"15508761231\",\n        \"channel\": 1,\n        \"activityId\": 1,\n        \"name\": \"卫丹\",\n        \"gender\": 2,\n        \"age\": 24,\n        \"wechat\": \"wxweidan1212\",\n        \"qq\": \"8450313640\",\n        \"userId\": null,\n        \"status\": 1,\n        \"subject\": 1,\n        \"level\": 2,\n        \"nextTime\": \"2025-05-22 12:00:00\",\n        \"createTime\": \"2025-05-20 16:25:58\",\n        \"updateTime\": \"2025-05-20 17:11:22\",\n        \"trackRecords\": [\n            {\n                \"id\": 38,\n                \"clueId\": 37,\n                \"userId\": 3,\n                \"subject\": 1,\n                \"level\": 3,\n                \"record\": \"了解一下目前java方向的就业前景\",\n                \"nextTime\": \"2025-05-20 12:00:00\",\n                \"type\": 1,\n                \"falseReason\": null,\n                \"createTime\": \"2025-05-20 17:10:04\",\n                \"assignName\": \"张三丰\"\n            },\n            {\n                \"id\": 39,\n                \"clueId\": 37,\n                \"userId\": 3,\n                \"subject\": 1,\n                \"level\": 2,\n                \"record\": \"了解一下java目前的学习路线\",\n                \"nextTime\": \"2025-05-22 12:00:00\",\n                \"type\": 1,\n                \"falseReason\": null,\n                \"createTime\": \"2025-05-20 17:11:22\",\n                \"assignName\": \"张三丰\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1d+12b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoJQ8XLWuRpG3tQTsRxrgTb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnw85bFGT7ckOATXyWyxEooe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnWIJJOysMyloJFpRU8X3Uqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcna0hYfI53HEpLDUdTDW0F4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues/1"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnldNAoZbZqseATjWC9osTDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于将指定线索转为商机"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcn8wcySprBqVlzPg5HVpLJJb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "伪线索处理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnAWeKZpm9eUqr6c6RaAZh4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKkkLosET8uAniPo0TokXCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnUisXBf2C59xDXe79yssvNg": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_epJLYM"
+  },
+  "doxcnheZc0lRW3IXfQyH4h3XCxb": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_hoFbOs"
+  },
+  "doxcn6BGFBAIaDud9D3DhOjKJzc": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn6sOooMsTJf9s8XUM2MHf3c": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_sclVM4"
+  },
+  "doxcn7TSzx4pPoBZ0tIKEMA2CFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于线索列表数据查询"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnxnr1Hn38EPEJJ12gQZhCGf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcntNlwfKWknGKIYv0R1NNhvR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于添加线索数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnwyeeGkVcRYq4BFvjqSHsqc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"reason\": 2,\n    \"remark\": \"电话停机了\"\n}"
+   },
+   "runs": {
+    "0": "*0|3+15*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxIjZIojqUgbdrpsZNFWdSd": {
+   "type": "sheet",
+   "sheet": "XjFbsHaZthjxjNtYAyTcTINon9f_faqCc5"
+  },
+  "doxcncoI8L0LWxpgFzlSQWldTgd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcns3EmaFGW0wCGiIPKuH2dWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1k9W5zfMO2aw5cRuekWUPf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5hDgHm2Tfo7noNNj3qeGab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/clues?clueId=55&phone=13309091233&status=1&page=1&pageSize=5"
+   },
+   "runs": {
+    "0": "*0*1*2+1p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOiu2XEDdpkKJSU3Pq6Dtym": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

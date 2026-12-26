@@ -1,0 +1,1277 @@
+{
+ "page": "WNKVdrR6yofcM6xATVrcla4LnPb",
+ "blocks": {
+  "doxcnxdcoyTXzJpx8wDYBIKVsoh": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_IU6GVx"
+  },
+  "doxcn0Uz6I9hgJsfa60iK81wUxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers?phone=13309091111&name=赵&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+1i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnB3VFyVQdf9w88h3sD5utSe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "根据ID查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnNTQI0NOcaZ0gkvOnMHd81c": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"id\": 21,\n    \"phone\": \"13567210012\",\n    \"channel\": 1,\n    \"name\": \"库明\",\n    \"gender\": 1,\n    \"age\": 22,\n    \"wechat\": \"kujiaming1121\",\n    \"qq\": \"3353439142\",\n    \"degree\": 4,\n    \"jobStatus\": 2,\n    \"subject\": 1,\n    \"courseId\": 1,\n    \"businessId\": null,\n    \"createTime\": \"2025-06-01T21:55:50\",\n    \"updateTime\": \"2025-06-09T16:11:24\"\n}"
+   },
+   "runs": {
+    "0": "*0|g+9m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnuRwnltaXGHQXcbMM5ObMdf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnq75N7Bt3DmOCtiokyrx4Ul": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers?phone=13309091111&name=赵&channel=1&subject=1&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+22"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqmtFO9isFSvEU7Agf85Kvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn6MZ7r51D8umPdDgnPlnFZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于根据ID查询客户数据"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnCjpE67PX7CUXzKgxbVdOOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMJaV28tuXJ1nsRc3Gm6w9U": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnl04Z2TFuowvIhv5IWCkXNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnhNEI3uaIbHjSxvsN0HTX4g": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_tGDtbI"
+  },
+  "doxcnYkreKOeICyWdFCBy39uQ6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于客户列表数据查询"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnbSxPaDpj4QLz2qZuA5WSUb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnc20xkFEhol9NhhccHo1N4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnfMCDkJKrvftR0AVVcr2JFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn2oXdXckHPQXqFOlNScBmLC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn3xtpxXwt9pTwMzvovJ3job": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcncecYCG73MkucWWX2tbWsbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCeOx4ht0nk7oBU2ylQRRcb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers?page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnDhoIunxRXlLLrCA13lVWAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/customers/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRBDcMaDodp5MdzVFtIG2re": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnS7nusfq9g5ER2n9dUK45yc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnjzD0gAnwJzcdfc6jQTGRih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers?phone=13309091111&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuCmac3g8SdVs6mYIC4Nucg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4X9sQiwo4DSyfDa45Lbh0W": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKrM2iGAec8u7JG8Udgrdqg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnP73JO9EQnW2MnKDTb9974c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXR475dqYsueGywjjaECx1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于添加客户数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnRvjfYuYS84pcj5abDJBfWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnWCDI8M8fmZERHOPShlA6Xd": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnnuV6IQjObzy7SMN2xRL0cf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnstDjcKPKwan9DBtIfJfprg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnF6CbjB5Qs6D3KBntBdckjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFzGQcGelhUO9VSWTRFXpge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJ6acdasvGUHenwqFJRqUQg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnREtRyGYCdFTsiJW47qVLbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnxiPYepgMUB0XJdY0xfcR0g": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcndXHUbpmATIf7WJ4HCkYZlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntvbuKsi6TImckao86JBJec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：queryString"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0bgrE3xxG8VmqCgZVGBwMf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"id\": 21,\n        \"phone\": \"13567210011\",\n        \"channel\": 1,\n        \"name\": \"库家明\",\n        \"gender\": 1,\n        \"age\": 22,\n        \"wechat\": \"kujiaming1121\",\n        \"qq\": \"3353439142\",\n        \"degree\": 4,\n        \"jobStatus\": 2,\n        \"subject\": 1,\n        \"courseId\": 1,\n        \"businessId\": null,\n        \"createTime\": \"2025-06-21T21:55:50\",\n        \"updateTime\": \"2025-06-21T21:55:50\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|k+cw*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn3ZqXeAjx2EpoYNfSFgPDXb": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_7lYYii"
+  },
+  "doxcn744S23U8kJVZU11YJdWuEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPDaBA2avkGRDahFg1I9gGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/customers"
+   },
+   "runs": {
+    "0": "*0+5*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLpuHJBchVtJHTcu8BAa8nf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnUOd5FlrJTNKg9wDqVl8gWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcns9bqXiLWF6j4mRpg2267Xe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnvLfrtykb1eysUONlRd1xbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpKICCQLH1TU9juURn7La2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnqKSDnEpClMHlHTALYmZb6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers?phone=13309091111&name=赵&channel=1&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+1s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0BtFsulqFQqHCl6P5ADHeh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnApkVTpDLAETKXCpuEzqnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnBHCRJ37krv6unNALW6bzZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers/1"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnGMl2L39nWr1ELFu55Bce0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/customers"
+   },
+   "runs": {
+    "0": "*0+5*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlfr5N9nRJYUPtqJwJOYMme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnhKq15BnQ5FbGS46kWvaZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvrwYzu2iFmcbKQvpq6tyHR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnvz1pCdEUpRX6CbtZSv91wi": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnAI4OQ2vGEnlGQ4q8f1YC3c": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnFOgziXmmZIModW9VLJyeLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnH8r3gEZRwPicRfffUE65Sd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/customers"
+   },
+   "runs": {
+    "0": "*0+5*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRQMFTdnTIf0E4TNYV5Z3Lc": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnDXqVT3xTeeaYjPU2pxgnhU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnVfnll0x1ZhazdptFYJYqdg": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_XFT2jJ"
+  },
+  "doxcnHOnKmAwMN9lo7TbOAboaLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneHH3xsoVegRTvheiGggGOX": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "添加客户"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcntoK4zfBPfV6pizYmRatJxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnv0RKWtJCF4MpzVOfYBYf5b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "客户列表查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "WNKVdrR6yofcM6xATVrcla4LnPb": {
+   "type": "page",
+   "children": [
+    "doxcnv0RKWtJCF4MpzVOfYBYf5b",
+    "doxcnPL3c6c800jP6icpA6jUbFg",
+    "doxcnPDaBA2avkGRDahFg1I9gGd",
+    "doxcn5jlnhHBezibLu6AtM21yZb",
+    "doxcnYkreKOeICyWdFCBy39uQ6b",
+    "doxcnHOnKmAwMN9lo7TbOAboaLg",
+    "doxcnLpuHJBchVtJHTcu8BAa8nf",
+    "doxcntvbuKsi6TImckao86JBJec",
+    "doxcnRBDcMaDodp5MdzVFtIG2re",
+    "doxcne8IczXQuc1d03GdBbz60Zc",
+    "doxcnqmtFO9isFSvEU7Agf85Kvd",
+    "doxcnCeOx4ht0nk7oBU2ylQRRcb",
+    "doxcnjzD0gAnwJzcdfc6jQTGRih",
+    "doxcn0Uz6I9hgJsfa60iK81wUxf",
+    "doxcnqKSDnEpClMHlHTALYmZb6b",
+    "doxcnq75N7Bt3DmOCtiokyrx4Ul",
+    "doxcnUOd5FlrJTNKg9wDqVl8gWc",
+    "doxcnJ6acdasvGUHenwqFJRqUQg",
+    "doxcntoK4zfBPfV6pizYmRatJxg",
+    "doxcnyqdjclunNnVmMKTkuJDUgh",
+    "doxcnH2qZhotdxBJQUu25xp7T6e",
+    "doxcnFOgziXmmZIModW9VLJyeLh",
+    "doxcnc20xkFEhol9NhhccHo1N4g",
+    "doxcng4vAHf61BNQs6xKH76IYRh",
+    "doxcnPsGnJxuImkkYfjtSQDYkFe",
+    "doxcnh38sx3BEMaFUxBHJIm9ZVd",
+    "doxcneHH3xsoVegRTvheiGggGOX",
+    "doxcnstDjcKPKwan9DBtIfJfprg",
+    "doxcnGMl2L39nWr1ELFu55Bce0f",
+    "doxcnRvjfYuYS84pcj5abDJBfWd",
+    "doxcnXR475dqYsueGywjjaECx1c",
+    "doxcnCjpE67PX7CUXzKgxbVdOOc",
+    "doxcn7zLgeVCxt0tbRydDqQsG4e",
+    "doxcnvLfrtykb1eysUONlRd1xbh",
+    "doxcnApkVTpDLAETKXCpuEzqnsd",
+    "doxcnxdcoyTXzJpx8wDYBIKVsoh",
+    "doxcnREtRyGYCdFTsiJW47qVLbh",
+    "doxcnA0nNcWiTb0vSJvYTiUt2Nd",
+    "doxcnOYMt6mXZWm2jPdnG0qP2Vf",
+    "doxcnKrM2iGAec8u7JG8Udgrdqg",
+    "doxcnFzGQcGelhUO9VSWTRFXpge",
+    "doxcn2oXdXckHPQXqFOlNScBmLC",
+    "doxcnVfnll0x1ZhazdptFYJYqdg",
+    "doxcnDXqVT3xTeeaYjPU2pxgnhU",
+    "doxcnMJaV28tuXJ1nsRc3Gm6w9U",
+    "doxcnF6CbjB5Qs6D3KBntBdckjh",
+    "doxcnlfr5N9nRJYUPtqJwJOYMme",
+    "doxcnB3VFyVQdf9w88h3sD5utSe",
+    "doxcnvz1pCdEUpRX6CbtZSv91wi",
+    "doxcnDhoIunxRXlLLrCA13lVWAf",
+    "doxcnm93WY5C0OjwJt4fuJFFLUe",
+    "doxcn6MZ7r51D8umPdDgnPlnFZc",
+    "doxcncecYCG73MkucWWX2tbWsbf",
+    "doxcnbSxPaDpj4QLz2qZuA5WSUb",
+    "doxcnfMCDkJKrvftR0AVVcr2JFh",
+    "doxcn0BtFsulqFQqHCl6P5ADHeh",
+    "doxcn3ZqXeAjx2EpoYNfSFgPDXb",
+    "doxcnBAansZ2mY5u8tlK2A340ve",
+    "doxcnBHCRJ37krv6unNALW6bzZb",
+    "doxcn3MZTdT0LXqrpGTC7XnZmRh",
+    "doxcnP73JO9EQnW2MnKDTb9974c",
+    "doxcnxiPYepgMUB0XJdY0xfcR0g",
+    "doxcnnuV6IQjObzy7SMN2xRL0cf",
+    "doxcns9bqXiLWF6j4mRpg2267Xe",
+    "doxcn9elsUnglLeoMc2zm4BdOSf",
+    "doxcnS7nusfq9g5ER2n9dUK45yc",
+    "doxcn0bgrE3xxG8VmqCgZVGBwMf",
+    "doxcn4X9sQiwo4DSyfDa45Lbh0W",
+    "doxcndXHUbpmATIf7WJ4HCkYZlh",
+    "doxcnG8LATa5eDZb4dwpAZ1mZUd",
+    "doxcnWCDI8M8fmZERHOPShlA6Xd",
+    "doxcnH8r3gEZRwPicRfffUE65Sd",
+    "doxcnuRwnltaXGHQXcbMM5ObMdf",
+    "doxcnkD3hzubKGRhtpDUIdpZUFE",
+    "doxcn744S23U8kJVZU11YJdWuEb",
+    "doxcnAI4OQ2vGEnlGQ4q8f1YC3c",
+    "doxcnU8WmqbfDgdcaIH6wm3dxud",
+    "doxcnYHrraoIg6wiJnRJhx0H468",
+    "doxcnhNEI3uaIbHjSxvsN0HTX4g",
+    "doxcnl04Z2TFuowvIhv5IWCkXNh",
+    "doxcnNTQI0NOcaZ0gkvOnMHd81c",
+    "doxcnuCmac3g8SdVs6mYIC4Nucg",
+    "doxcnRQMFTdnTIf0E4TNYV5Z3Lc",
+    "doxcnnhKq15BnQ5FbGS46kWvaZb",
+    "doxcnvrwYzu2iFmcbKQvpq6tyHR",
+    "doxcnDwBTZQFGZhQQ0Ogw3ThQde",
+    "doxcnpKICCQLH1TU9juURn7La2f",
+    "doxcnkN9aNjfpsw98NEyCpAoujh",
+    "doxcn3xtpxXwt9pTwMzvovJ3job"
+   ],
+   "align": "",
+   "text": {
+    "0": "8. 接口文档-客户管理"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn7zLgeVCxt0tbRydDqQsG4e": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn9elsUnglLeoMc2zm4BdOSf": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_mSXIbF"
+  },
+  "doxcnA0nNcWiTb0vSJvYTiUt2Nd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"phone\": \"13567210011\",\n    \"channel\": 1,\n    \"name\": \"库家明\",\n    \"gender\": 1,\n    \"age\": 22,\n    \"wechat\": \"kujiaming1121\",\n    \"qq\": \"3353439142\",\n    \"degree\": 4,\n    \"jobStatus\": 2,\n    \"subject\": 1,\n    \"courseId\": 1\n}"
+   },
+   "runs": {
+    "0": "*0|c+6b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyqdjclunNnVmMKTkuJDUgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcne8IczXQuc1d03GdBbz60Zc": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_Kjg2NG"
+  },
+  "doxcnh38sx3BEMaFUxBHJIm9ZVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5jlnhHBezibLu6AtM21yZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnG8LATa5eDZb4dwpAZ1mZUd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "修改客户"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOYMt6mXZWm2jPdnG0qP2Vf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPsGnJxuImkkYfjtSQDYkFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkN9aNjfpsw98NEyCpAoujh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDwBTZQFGZhQQ0Ogw3ThQde": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_ozSJk6"
+  },
+  "doxcnH2qZhotdxBJQUu25xp7T6e": {
+   "type": "sheet",
+   "sheet": "Ot3Ds62JwhmrXxthTRbcBqd5n1d_UtoOb2"
+  },
+  "doxcnU8WmqbfDgdcaIH6wm3dxud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcng4vAHf61BNQs6xKH76IYRh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 2,\n        \"rows\": [\n            {\n                \"id\": 20,\n                \"phone\": \"15501101213\",\n                \"channel\": 1,\n                \"name\": \"邓光明\",\n                \"gender\": 1,\n                \"age\": 22,\n                \"wechat\": \"wx28392483\",\n                \"qq\": \"4532456\",\n                \"degree\": 4,\n                \"jobStatus\": 2,\n                \"subject\": 1,\n                \"courseId\": 17,\n                \"businessId\": null,\n                \"createTime\": \"2025-06-21T18:17:50\",\n                \"updateTime\": \"2025-06-21T18:31:25\",\n                \"courseName\": \"RAG增强检索\"\n            },\n            {\n                \"id\": 19,\n                \"phone\": \"13800138010\",\n                \"channel\": 1,\n                \"name\": \"王芳\",\n                \"gender\": 2,\n                \"age\": 25,\n                \"wechat\": \"wangfang12\",\n                \"qq\": \"789123456\",\n                \"degree\": 4,\n                \"jobStatus\": 1,\n                \"subject\": 1,\n                \"courseId\": 1,\n                \"businessId\": 19,\n                \"createTime\": \"2025-06-21T18:06:45\",\n                \"updateTime\": \"2025-06-21T18:31:20\",\n                \"courseName\": \"Java核心与AI开发基础\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|18+zu*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkD3hzubKGRhtpDUIdpZUFE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于修改客户数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnm93WY5C0OjwJt4fuJFFLUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3MZTdT0LXqrpGTC7XnZmRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customers/3"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBAansZ2mY5u8tlK2A340ve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnPL3c6c800jP6icpA6jUbFg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnYHrraoIg6wiJnRJhx0H468": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  }
+ }
+}

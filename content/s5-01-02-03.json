@@ -1,0 +1,2371 @@
+{
+ "page": "ZtJIdJ45BovODuxeYs6cm3axn5d",
+ "blocks": {
+  "DSGLdFFvMotc3bxRdBKctVJxnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回到首页，即可查看索引库分片效果："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "FovgdoyQgoCnafxkBxNceLgNnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进入对应的bin目录："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HrundEzQjo04lMxXjOncZCiBnfv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）重启elasticsearch"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "W3c0dYbDqojqslxymA1cBFWbnBg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker restart es\n\n# 查看 日志\ndocker logs -f elasticsearch"
+   },
+   "runs": {
+    "0": "*0|3+r*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BR5TdY83to2w1lxE990cvXv0nCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压即可使用，非常方便。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EdVUd4XzToN528xTFrCcV1i2nid": {
+   "type": "image",
+   "align": "",
+   "src": "40eb10c1ed07d62c73c2b921.webp",
+   "width": 1030,
+   "height": 805,
+   "caption": {}
+  },
+  "FG0gdzkN4os69HxOt9CcTQhTnLh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 创建索引库"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Fzx5ddjBlox8sLxbO0WcJvbjn5d": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"ik_max_word\",\n  \"text\": \"传智播客Java就业超过90%,奥力给！\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+26*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PC11dX1AooMrywxDbaucuKnInpg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /itcast\n{\n  \"settings\": {\n    \"number_of_shards\": 3, // 分片数量\n    \"number_of_replicas\": 1 // 副本数量\n  },\n  \"mappings\": {\n    \"properties\": {\n      // mapping映射定义 ...\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|b+4x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EfS6dH3tvoUltnxM2nIcdi6fnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装插件需要知道elasticsearch的plugins目录位置，而我们用了数据卷挂载，因此需要查看elasticsearch的数据卷目录，通过下面命令查看:"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "GJXndHRn7oYlsGxs2fyckaLyngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "随着互联网的发展，“造词运动”也越发的频繁。出现了很多新的词语，在原有的词汇列表中并不存在。比如：“奥力给”，“传智播客” 等。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "HYyZdxJjdoeDRxxgeqNctMjTnOg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-p 9200:9200：端口映射配置"
+   },
+   "runs": {
+    "0": "*0*1+c*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LkYYdOjsOoGPNMxi4Gbc1VpvnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SebadZfCxoDzcQxH7U2csspdnjg": {
+   "type": "image",
+   "align": "",
+   "src": "e753790be90186bed1be24df.webp",
+   "width": 3368,
+   "height": 768,
+   "caption": {}
+  },
+  "UHVVdGVV7o3JbcxOcg4c3EL2nde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）IKAnalyzer.cfg.xml配置文件内容添加："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DP2vdtWNIoYuIZxKRAlc3DVSnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "discovery.seed_hosts=esxx,esxx：指定用于发现其他集群节点的主机名或IP地址列表。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OznAd74PmoQU0OxtXnXc0sCrnLb": {
+   "type": "image",
+   "align": "left",
+   "src": "df7601bf3184ffbd5ce2791a.webp",
+   "width": 1504,
+   "height": 360,
+   "caption": {}
+  },
+  "WblndDZhLoJNaixIxd4ce93bnDd": {
+   "type": "image",
+   "align": "",
+   "src": "5ae2528fb276d546bc7eb093.webp",
+   "width": 1304,
+   "height": 410,
+   "caption": {}
+  },
+  "A29RdROwWoGEyexj2IOcyqUfn90": {
+   "type": "image",
+   "align": "",
+   "src": "d4c0f4cdbc46fbe0b0abaeac.webp",
+   "width": 1562,
+   "height": 262,
+   "caption": {}
+  },
+  "CLt9dSTXmoL8ZXxcsqNcukpxnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们会在单机上利用docker容器运行多个es实例来模拟es集群。不过生产环境推荐大家每一台服务节点仅部署一个es的实例。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "LxHidRTC4oXgwexOVY2csOrfn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）测试效果："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "N7PJdZ5HzohYQHxwf1HcJ8fwnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "显示结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Oq97dhBlToZMePxq8MYcIllwnrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行docker命令，部署单点es："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Pxl0dsQfjorWdixZwsdcs5KDnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）在 stopword.dic 添加停用词"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IBdEd0ENzoHrKNxvXZ3chQsQnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看运行日志，当查看到下面的日志，说明成功："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Qcb0dXS7hobAoExGfJOckdsUnQd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）测试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Qc3RdJjhYo5FIzxhgRvcs7s6nEh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3.1. 利用kibana的DevTools创建索引库"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "CvbMdjrbtoBK3qx8NEbc20e6nUg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "--network es-net ：加入一个名为es-net的网络中，与elasticsearch在同一个网络中"
+   },
+   "runs": {
+    "0": "*0*1+g*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KQWwdFkstoUo8vx9s51cqmGdn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）新建一个 ext.dic，可以参考config目录下复制一个配置文件进行修改"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "LtiKdcJhWo89boxRKpCcE0WlnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Mg3xd6SZ5oMmK8xWHhdcXsQGn6g": {
+   "type": "image",
+   "align": "left",
+   "src": "1464c8a8f81893c286531f77.webp",
+   "width": 459,
+   "height": 362,
+   "caption": {}
+  },
+  "NqvUdrAteoH4ygxlGIgcVLKcngg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker-compose up -d"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PUGrdetYiooBT8xFEcZcMSLznsh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 创建es集群"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PgtwdAulCoLxDUxAuZtcKwAHnlh": {
+   "type": "callout",
+   "children": [
+    "RAnadfPDYo02MExx0nvcQjehn9e",
+    "Qdrvdq51Io61RIxBhZXcUU9QnXb",
+    "Fz9qd8l7fowVdexuKBRcUP44nKd",
+    "DP2vdtWNIoYuIZxKRAlc3DVSnBh",
+    "OrNqdeGuborWLfxE2ZgcZVDpn1b",
+    "HwxddnGy9o5qbbxH32mcax2ynIh",
+    "YXXgdvX4loiq42xeJ6gcA7JInSe"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "UQxidixTuoiwmKxTiM1c0yT7nsf": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker logs -f kibana"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L80gdgKawokdk4x9HyIcHu4Cnfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ik_max_word：最细切分 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+b*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MhtadcN3xoHqaQx4ObTco1tsnJh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#设置最大虚拟内存\nsysctl -w vm.max_map_count=262144"
+   },
+   "runs": {
+    "0": "*0|1+a*0+x"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RRnxdaJFyogeLex4WRtcA0OHnCd": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE properties SYSTEM \"http://java.sun.com/dtd/properties.dtd\">\n<properties>\n        <comment>IK Analyzer 扩展配置</comment>\n        <!--用户可以在这里配置自己的扩展字典-->\n        <entry key=\"ext_dict\">ext.dic</entry>\n         <!--用户可以在这里配置自己的扩展停止词字典  *** 添加停用词词典-->\n        <entry key=\"ext_stopwords\">stopword.dic</entry>\n</properties>"
+   },
+   "runs": {
+    "0": "*0|8+9p*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UPytd8gojoUj0wxpnCZcF1pyn3e": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 重启服务\ndocker restart es\ndocker restart kibana\n\n# 查看 日志\ndocker logs -f es"
+   },
+   "runs": {
+    "0": "*0|5+1k*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UVfedGO2UoCoaXx9cMqcn7NrnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果ES启动出现如下错误，说明Linux设置的虚拟内存太小了，需要调大一些："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "EIgMd47KGoxJEkx4IoWcR5avn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是/var/lib/docker/volumes/es-plugins/_data："
+   },
+   "runs": {
+    "0": "*0+3*0*1+14*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ImeldluVXowsksxlJTgci9BLnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）在IKAnalyzer.cfg.xml配置文件内容添加："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "KLcnduPNzoHeSPx9REfcXypDn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，在浏览器输入地址访问：http://192.168.200.102:5601，即可看到结果"
+   },
+   "runs": {
+    "0": "*0+e*0*1+r*0+7"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.200.102%3A5601"
+    ]
+   }
+  },
+  "P1yod2t9yo4VQ8xQgCAco44Bnsc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ik_smart：最少切分 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QCkwdvNSXosVKJxfXsNcxOZ4nvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们的词汇也需要不断的更新，IK分词器提供了扩展词汇的功能。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "XaPxd8QW7oAhl1xdDfCcZqh8n4e": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"tokens\" : [\n    {\n      \"token\" : \"黑马\",\n      \"start_offset\" : 0,\n      \"end_offset\" : 2,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 0\n    },\n    {\n      \"token\" : \"程序员\",\n      \"start_offset\" : 2,\n      \"end_offset\" : 5,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 1\n    },\n    {\n      \"token\" : \"程序\",\n      \"start_offset\" : 2,\n      \"end_offset\" : 4,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 2\n    },\n    {\n      \"token\" : \"员\",\n      \"start_offset\" : 4,\n      \"end_offset\" : 5,\n      \"type\" : \"CN_CHAR\",\n      \"position\" : 3\n    },\n    {\n      \"token\" : \"学习\",\n      \"start_offset\" : 5,\n      \"end_offset\" : 7,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 4\n    },\n    {\n      \"token\" : \"java\",\n      \"start_offset\" : 7,\n      \"end_offset\" : 11,\n      \"type\" : \"ENGLISH\",\n      \"position\" : 5\n    },\n    {\n      \"token\" : \"太棒了\",\n      \"start_offset\" : 11,\n      \"end_offset\" : 14,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 6\n    },\n    {\n      \"token\" : \"太棒\",\n      \"start_offset\" : 11,\n      \"end_offset\" : 13,\n      \"type\" : \"CN_WORD\",\n      \"position\" : 7\n    },\n    {\n      \"token\" : \"了\",\n      \"start_offset\" : 13,\n      \"end_offset\" : 14,\n      \"type\" : \"CN_CHAR\",\n      \"position\" : 8\n    }\n  ]\n}"
+   },
+   "runs": {
+    "0": "*0|1u+xt*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "H2acd8NzzoRCtsx7uGKce6XJnNh": {
+   "type": "image",
+   "align": "",
+   "src": "1a295e74223ef61b5f689a49.webp",
+   "width": 1085,
+   "height": 391,
+   "caption": {}
+  },
+  "IljqdJ6BToKy6GxccoucIgJDnAg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"standard\",\n  \"text\": \"黑马程序员\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+1o*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LPyKdwtgsoRyD8xtYmxc4turnOg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n--name kibana \\\n-e ELASTICSEARCH_HOSTS=http://es:9200 \\\n--network=es-net \\\n-p 5601:5601  \\\ndocker.elastic.co/kibana/kibana:7.17.5"
+   },
+   "runs": {
+    "0": "*0|2+w*0+n*0*1+e*0|3+12*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NIQ2dk0Q7oMn0SxhY0icatDMnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ure9dqkicoK06pxxJVKcqOTrnQg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE properties SYSTEM \"http://java.sun.com/dtd/properties.dtd\">\n<properties>\n        <comment>IK Analyzer 扩展配置</comment>\n        <!--用户可以在这里配置自己的扩展字典 *** 添加扩展词典-->\n        <entry key=\"ext_dict\">ext.dic</entry>\n</properties>"
+   },
+   "runs": {
+    "0": "*0|6+73*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XJ98dAqo9oK143xOxkBcaCDxntM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XVrsdfdyIoq1njxgLPicLFSZnVg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 运行"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ALnSdeEyYoOCaRxRBoqcamECnff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器包含两种模式："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EZG9dY2OXoHBstx8L7uctJwBnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：当前文件的编码必须是 UTF-8 格式，严禁使用Windows记事本编辑"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "SIgAdpeUQoliGsxu3BBcGrghnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-e \"discovery.type=single-node\"：非集群模式"
+   },
+   "runs": {
+    "0": "*0*1+v*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WPaAdRkwGo6Z65x6g0kcM1fnnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先编写一个docker-compose文件，内容如下："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "ZBD2duPw0oxqT3xsZTHculA9nlg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 扩展词词典"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Zov3dx5zzohL8pxwBMJcvyrFnUd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 安装IK分词器"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "SqOgdTKu3owTppxeGjncYyb3nAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问 http://localhost:9000 即可进入管理界面："
+   },
+   "runs": {
+    "0": "*0+3*0*1+l*0+a"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A9000"
+    ]
+   }
+  },
+  "CHzMdHXngoEKzrxch6dc8dxRnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana可以给我们提供一个elasticsearch的可视化界面，便于我们学习。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "GIhkdcxxyoAzGTxE1UjctrG8npd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在浏览器中输入：http://192.168.200.102:9200 即可看到elasticsearch的响应结果："
+   },
+   "runs": {
+    "0": "*0+8*0*2*1+r*0+o"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "http%3A%2F%2F192.168.200.102%3A9200"
+    ]
+   }
+  },
+  "HjXjdsP6eo59nTxzOaGceK2Rn6d": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 部署es集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KLnrdbn8Bor1ypxm0FDcvt0pn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Pbn4ddnXzobMGLxZGyXcH4dtnXk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击右下角的create按钮："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Qh12dbbTvoSTPVx4eUNcdwlMnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "set JAVACMD=C:\\jdks\\jdk-11.0.15.1\\bin\\java.exe && cerebro.bat （jdk路径换成你自己的）"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "RAnadfPDYo02MExx0nvcQjehn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述环境变量中的参数说明："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CoZhddS8NoLUEDxMZyoc9FYQnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命令解释："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "FOzxdVaCLoJtsBx1CRZcfPFUn8f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-e \"cluster.name=es-docker-cluster\"：设置集群名称"
+   },
+   "runs": {
+    "0": "*0*1+z*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JPocdH0QnofQUVxovttc7osNnGc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "--privileged：授予逻辑卷访问权"
+   },
+   "runs": {
+    "0": "*0*1+c*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JnjLdiGsPogMUsxLZWAc26AdnQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在DevTools中输入指令："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "MLAAdLdbTohzdnxerkGcvtCpnph": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 加载镜像"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VBwmdqZzHoQc1Xx1jF9c6pALnvh": {
+   "type": "image",
+   "align": "left",
+   "src": "7355365d9691a1426f39e77d.png",
+   "width": 637,
+   "height": 494,
+   "caption": {}
+  },
+  "XvEzdm3I3omkT6xVfD7cC1xZnGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-v es-data:/usr/share/elasticsearch/data：挂载逻辑卷，绑定es的数据目录"
+   },
+   "runs": {
+    "0": "*0*1+14*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DVoJdsxesoPbN5xg2M9cwQnonmc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 查看分片效果"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FFMSdGwhloJSc3xm9hUcsoaAnib": {
+   "type": "image",
+   "align": "left",
+   "src": "92d9a977ea4a43fd9c24e51a.webp",
+   "width": 594,
+   "height": 189,
+   "caption": {}
+  },
+  "IHK5dENW6oW5tBx4l7mc1ksEnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为我们还需要部署kibana容器，因此需要让es和kibana容器互联。这里先创建一个网络："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "KPNidi5eZo1MNpxcQFOcqrIUn6b": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 4、重启容器\ndocker restart es\n\n# 查看es日志\ndocker logs -f es"
+   },
+   "runs": {
+    "0": "*0|4+11*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XkcsdVL8GodfK6xpyTpcpK5knye": {
+   "type": "image",
+   "align": "left",
+   "src": "a12bc0d306470a198776c1e0.webp",
+   "width": 459,
+   "height": 328,
+   "caption": {}
+  },
+  "DYCEdysY7oUs41xMO50cEb2AnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana中提供了一个DevTools界面："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "J9G5dO15korqYox9snAcZfDWn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课前资料提供了镜像的tar包："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "MvvqdmNfHoHYEvxZxiJcaWaHnVd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n        --name es \\\n    -e \"ES_JAVA_OPTS=-Xms512m -Xmx512m\" \\\n    -e \"discovery.type=single-node\" \\\n    -v es-data:/usr/share/elasticsearch/data \\\n    -v es-plugins:/usr/share/elasticsearch/plugins \\\n    --privileged \\\n    --network es-net \\\n    -p 9200:9200 \\\n    -p 9300:9300 \\\ndocker.elastic.co/elasticsearch/elasticsearch:7.17.5"
+   },
+   "runs": {
+    "0": "*0|a+88*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Uo5edgAJKoM8s7xUVWxcZmoYnKy": {
+   "type": "image",
+   "align": "left",
+   "src": "e427ffda9c554eb780daad3d.webp",
+   "width": 459,
+   "height": 392,
+   "caption": {}
+  },
+  "WHqHdapL1oSnYOxjvW6ct164nV2": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[请求方式] /[请求路径]\n{\n    [请求参数key1]: [请求参数value1]，\n    [请求参数key2]: [请求参数value2]\n}"
+   },
+   "runs": {
+    "0": "*0|4+24*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Z00cdVpPNo7clpxrhesc9PTtnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）测试效果："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "A7ICd4Vsho2wJTx5JYPcsOlOnpb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-p 5601:5601：端口映射配置"
+   },
+   "runs": {
+    "0": "*0*1+c*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H2FRdw9RxoeomCx1xvjcZKSenmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KRDNdo9hUoY0TdxxNdZcI31BnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双击其中的cerebro.bat文件即可启动服务。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KxRkd6XBuowhuFxl3sLc2qkqnCh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）上传到es容器的插件数据卷中"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "MCVRdryGvo6xnPxgERVcPCIEnZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-v es-plugins:/usr/share/elasticsearch/plugins：挂载逻辑卷，绑定es的插件目录"
+   },
+   "runs": {
+    "0": "*0*1+1a*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PW3JddK1eovDggxZIC3cjS0Pn1e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "--network es-net ：加入一个名为es-net的网络中"
+   },
+   "runs": {
+    "0": "*0*1+g*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xvscdntq6onZypxS5bLc9kc2nac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家将其上传到虚拟机中，然后运行命令加载即可："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "GY3wdhhEOo5h0JxQFrPcbp04nQh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 停用词词典"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HEJ0dZe9koi926xyvf0cw4NJnng": {
+   "type": "callout",
+   "children": [
+    "EZG9dY2OXoHBstx8L7uctJwBnog"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "PgK1dkp5WoW9NjxmHfZc369zngg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 离线安装ik插件（推荐）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "RIFzdZIhBo4jBdx5j7acb4llnZ6": {
+   "type": "image",
+   "align": "left",
+   "src": "df38d49b264a73f4bf9ac0d3.png",
+   "width": 384,
+   "height": 170,
+   "caption": {}
+  },
+  "UGxUdaIPko5M0zxm6Drcs8A2nac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）重启elasticsearch"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ZtJIdJ45BovODuxeYs6cm3axn5d": {
+   "type": "page",
+   "children": [
+    "Ae0YdIyUFopx2pxiiJbcABlcnGb",
+    "ZY1DdhOKPoTLbWxV3shcXY2rnsh",
+    "IHK5dENW6oW5tBx4l7mc1ksEnBf",
+    "IYiWdwIPUoIo4Ex655ocPOdLnDc",
+    "MLAAdLdbTohzdnxerkGcvtCpnph",
+    "TQ6Ed6gTfosFlQxrcEFcyo2TnKe",
+    "J9G5dO15korqYox9snAcZfDWn2e",
+    "Mg3xd6SZ5oMmK8xWHhdcXsQGn6g",
+    "Xvscdntq6onZypxS5bLc9kc2nac",
+    "QInuduNShoWXr7xaJb6cYkeBnth",
+    "HEIhdNThEooIe4xzSVocWNNYnud",
+    "XVrsdfdyIoq1njxgLPicLFSZnVg",
+    "Oq97dhBlToZMePxq8MYcIllwnrb",
+    "MvvqdmNfHoHYEvxZxiJcaWaHnVd",
+    "QNrmd4kovo2dErxQg4Tcfb7vnlg",
+    "CoZhddS8NoLUEDxMZyoc9FYQnwg",
+    "FOzxdVaCLoJtsBx1CRZcfPFUn8f",
+    "DpiZdAXj9ogT8fxENvZc5jf9n1g",
+    "Vf6CdlyLnowkqixRkQKc40pKnFg",
+    "SIgAdpeUQoliGsxu3BBcGrghnKf",
+    "XvEzdm3I3omkT6xVfD7cC1xZnGh",
+    "ZDuHdyYsAoV3Ybx2SUkcm5J3n0b",
+    "MCVRdryGvo6xnPxgERVcPCIEnZd",
+    "JPocdH0QnofQUVxovttc7osNnGc",
+    "PW3JddK1eovDggxZIC3cjS0Pn1e",
+    "HYyZdxJjdoeDRxxgeqNctMjTnOg",
+    "GIhkdcxxyoAzGTxE1UjctrG8npd",
+    "EdVUd4XzToN528xTFrCcV1i2nid",
+    "UdlIdQU9XogRNfxipDucvIK1nea",
+    "CHzMdHXngoEKzrxch6dc8dxRnId",
+    "KTxIdxs91oFFBLxIM4bcp61in6f",
+    "YspedHC7DoX3S4xOJxacqBDxnwn",
+    "LPyKdwtgsoRyD8xtYmxc4turnOg",
+    "CvbMdjrbtoBK3qx8NEbc20e6nUg",
+    "GZc6dQxpHoGMVbxxMWuczuxFnHd",
+    "A7ICd4Vsho2wJTx5JYPcsOlOnpb",
+    "F0TSdRjPwox5PyxUZ5dcMtVLn4d",
+    "UQxidixTuoiwmKxTiM1c0yT7nsf",
+    "IBdEd0ENzoHrKNxvXZ3chQsQnSd",
+    "OznAd74PmoQU0OxtXnXc0sCrnLb",
+    "KKvudDMf2oZFd8xtdR8cwp7xnwd",
+    "KLcnduPNzoHeSPx9REfcXypDn2e",
+    "Y2kDdOD2aoYeHxxUWftcoOxfnLg",
+    "DYCEdysY7oUs41xMO50cEb2AnTb",
+    "DfXFd7XFlomyAkxC0cocI94Wnug",
+    "X0XodH9CeotTZZxezYUcsMH5nYb",
+    "JwFcdMg0xofqkmxuCuEcRct1nCg",
+    "WHqHdapL1oSnYOxjvW6ct164nV2",
+    "RqaodF3NpoJvQCxlEmJc2rrxnne",
+    "R6x0d6AyaoXAD3xgXAIcKZYYnUc",
+    "IljqdJ6BToKy6GxccoucIgJDnAg",
+    "SJoCdBtdQohvakxg3IPcTOuMngf",
+    "Zov3dx5zzohL8pxwBMJcvyrFnUd",
+    "TiZ3dJa0QoEfquxNHCgcumrmn0g",
+    "JFvFdRnIGoioQ7x3DGtc80rRnch",
+    "PgK1dkp5WoW9NjxmHfZc369zngg",
+    "GQ1MdWI4So2oqfxPCtNcnNAtnUg",
+    "EfS6dH3tvoUltnxM2nIcdi6fnDb",
+    "AdKQdOpS2o1kkHx4b24cT2GAnKh",
+    "N7PJdZ5HzohYQHxwf1HcJ8fwnmg",
+    "SyExdruOxoUvoUxym2acXwl2nTc",
+    "YFtkdWj52oNjKUx0Ga4cKDCYnGe",
+    "NEV9dMIRyojnsUxXxggc0IZVn4c",
+    "SC0VdNcgQoAAeKxCfBVccd0lnuc",
+    "AELodJUeCogMBUxjPuXcs4uMnx8",
+    "Uo5edgAJKoM8s7xUVWxcZmoYnKy",
+    "KxRkd6XBuowhuFxl3sLc2qkqnCh",
+    "EIgMd47KGoxJEkx4IoWcR5avn4c",
+    "WblndDZhLoJNaixIxd4ce93bnDd",
+    "XhUNd2U7Moy89BxWIlvc6O4AnIZ",
+    "KPNidi5eZo1MNpxcQFOcqrIUn6b",
+    "Qcb0dXS7hobAoExGfJOckdsUnQd",
+    "ALnSdeEyYoOCaRxRBoqcamECnff",
+    "P1yod2t9yo4VQ8xQgCAco44Bnsc",
+    "L80gdgKawokdk4x9HyIcHu4Cnfe",
+    "YSFRdFwlCon4G7xhiQdcBVEQnne",
+    "KLnrdbn8Bor1ypxm0FDcvt0pn3d",
+    "LtiKdcJhWo89boxRKpCcE0WlnGb",
+    "XaPxd8QW7oAhl1xdDfCcZqh8n4e",
+    "ZBD2duPw0oxqT3xsZTHculA9nlg",
+    "GJXndHRn7oYlsGxs2fyckaLyngf",
+    "QCkwdvNSXosVKJxfXsNcxOZ4nvb",
+    "SqINdaE9RoM5Tqxwi1pca4h1nVe",
+    "OEwhdkbpPoeiFExIgskcM22PnOh",
+    "NIQ2dk0Q7oMn0SxhY0icatDMnag",
+    "ImeldluVXowsksxlJTgci9BLnHb",
+    "Ure9dqkicoK06pxxJVKcqOTrnQg",
+    "KQWwdFkstoUo8vx9s51cqmGdn1c",
+    "LJdrdLhCKoyCnlxoju5cS3HUnbg",
+    "UGxUdaIPko5M0zxm6Drcs8A2nac",
+    "W3c0dYbDqojqslxymA1cBFWbnBg",
+    "SebadZfCxoDzcQxH7U2csspdnjg",
+    "FSAKde2ILo34UGxLoDHcQBHAnf6",
+    "LxHidRTC4oXgwexOVY2csOrfn1c",
+    "Fzx5ddjBlox8sLxbO0WcJvbjn5d",
+    "HEJ0dZe9koi926xyvf0cw4NJnng",
+    "GY3wdhhEOo5h0JxQFrPcbp04nQh",
+    "AEtkd2Bq0oRE5LxKzt5cr80dnif",
+    "KngCddEDKofbiOxyoLic7SAZn6f",
+    "UHVVdGVV7o3JbcxOcg4c3EL2nde",
+    "RRnxdaJFyogeLex4WRtcA0OHnCd",
+    "XJ98dAqo9oK143xOxkBcaCDxntM",
+    "Pxl0dsQfjorWdixZwsdcs5KDnnh",
+    "PnYddtP1ho3yaXx30dccpwKxn3c",
+    "LkYYdOjsOoGPNMxi4Gbc1VpvnLh",
+    "HrundEzQjo04lMxXjOncZCiBnfv",
+    "UPytd8gojoUj0wxpnCZcF1pyn3e",
+    "MdFHdAh6Robc7vxTtCDczAg4ndh",
+    "Z00cdVpPNo7clpxrhesc9PTtnVg",
+    "Wad1d3qQKo0oEpxbRCdcgTrQncb",
+    "NqUZdRfB5o6z67x6mCRc82evnth",
+    "HjXjdsP6eo59nTxzOaGceK2Rn6d",
+    "CLt9dSTXmoL8ZXxcsqNcukpxnWc",
+    "B99OdQlUzox4KdxXFKEcbe62nzf",
+    "PUGrdetYiooBT8xFEcZcMSLznsh",
+    "WPaAdRkwGo6Z65x6g0kcM1fnnbb",
+    "ZQlAdqWmwoH3pKxGEZxccCGgnve",
+    "PgtwdAulCoLxDUxAuZtcKwAHnlh",
+    "AcJWdePHho1sZUx91SncQvaInoe",
+    "NqvUdrAteoH4ygxlGIgcVLKcngg",
+    "UVfedGO2UoCoaXx9cMqcn7NrnUe",
+    "A29RdROwWoGEyexj2IOcyqUfn90",
+    "MhtadcN3xoHqaQx4ObTco1tsnJh",
+    "L1fPdw81voqE1gxDktbcb2ubnyg",
+    "AAngdr5PBo6B4Vx20GHc3pXtnid",
+    "NBSOdXAPlo11bKxSzRMc7fh2nRd",
+    "DT0Od46xiolNBMxapCFcb8dJntb",
+    "XkcsdVL8GodfK6xpyTpcpK5knye",
+    "BR5TdY83to2w1lxE990cvXv0nCb",
+    "AiVQdo5SYoRS33xAQgacGrkRnsf",
+    "RIFzdZIhBo4jBdx5j7acb4llnZ6",
+    "FovgdoyQgoCnafxkBxNceLgNnnd",
+    "U0KPd0OPgoCSmexW2vocWyqMnah",
+    "KRDNdo9hUoY0TdxxNdZcI31BnIb",
+    "H2acd8NzzoRCtsx7uGKce6XJnNh",
+    "SIKldtDococlyHxxdjpcHW6dnze",
+    "Qh12dbbTvoSTPVx4eUNcdwlMnQg",
+    "XkI7d9HVIo2UAxxVAAEc3iG1nih",
+    "SqOgdTKu3owTppxeGjncYyb3nAg",
+    "VBwmdqZzHoQc1Xx1jF9c6pALnvh",
+    "ChG3dsJOho4SFlxLgXucwX4pndh",
+    "IuPedhXEnoWySzxZ01iclJaMnZb",
+    "BDnhd00aBoYjyexVnnDcpweanvb",
+    "FG0gdzkN4os69HxOt9CcTQhTnLh",
+    "Qc3RdJjhYo5FIzxhgRvcs7s6nEh",
+    "NPa5d6hESobOXyxnTIGcmSPWnqe",
+    "QBQNdQvdSoLTmax60EFcgC5enjb",
+    "JnjLdiGsPogMUsxLZWAc26AdnQd",
+    "PC11dX1AooMrywxDbaucuKnInpg",
+    "AM1bdPHbkodkuTxmaPac6gGinyd",
+    "JOs5dpsl2oNOElxlbpMcEI53nPb",
+    "FFMSdGwhloJSc3xm9hUcsoaAnib",
+    "M991dAXFZosjYvxWzFQcjotinCG",
+    "V0DWd8jZLoWKoyx4OSjcHSgxnjv",
+    "Pbn4ddnXzobMGLxZGyXcH4dtnXk",
+    "KhSZdAVFKo90wDxCkgsc66yjnrh",
+    "DVoJdsxesoPbN5xg2M9cwQnonmc",
+    "DSGLdFFvMotc3bxRdBKctVJxnFc",
+    "HyQSdamCYoIcwzxyhGVcvzYZn3g",
+    "H2FRdw9RxoeomCx1xvjcZKSenmh"
+   ],
+   "align": "",
+   "text": {
+    "0": "安装Eelasticsearch"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Y2kDdOD2aoYeHxxUWftcoOxfnLg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. DevTools"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ChG3dsJOho4SFlxLgXucwX4pndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输入你的elasticsearch的任意节点的地址和端口，点击connect即可："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "FSAKde2ILo34UGxLoDHcQBHAnf6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志中已经成功加载ext.dic配置文件"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GQ1MdWI4So2oqfxPCtNcnNAtnUg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）查看数据卷目录"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HyQSdamCYoIcwzxyhGVcvzYZn3g": {
+   "type": "image",
+   "align": "",
+   "src": "317e3a16598dc2ffc3768ae2.webp",
+   "width": 965,
+   "height": 715,
+   "caption": {}
+  },
+  "NBSOdXAPlo11bKxSzRMc7fh2nRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里推荐使用cerebro来监控es集群状态，官方网址：https://github.com/lmenezes/cerebro"
+   },
+   "runs": {
+    "0": "*0+s*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgithub.com%2Flmenezes%2Fcerebro"
+    ]
+   }
+  },
+  "NPa5d6hESobOXyxnTIGcmSPWnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部署新的Kibana服务："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "SyExdruOxoUvoUxym2acXwl2nTc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[\n    {\n        \"CreatedAt\": \"2022-05-06T10:06:34+08:00\",\n        \"Driver\": \"local\",\n        \"Labels\": null,\n        \"Mountpoint\": \"/var/lib/docker/volumes/es-plugins/_data\",\n        \"Name\": \"es-plugins\",\n        \"Options\": null,\n        \"Scope\": \"local\"\n    }\n]"
+   },
+   "runs": {
+    "0": "*0|a+79*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YspedHC7DoX3S4xOJxacqBDxnwn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行docker命令，部署kibana"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "KhSZdAVFKo90wDxCkgsc66yjnrh": {
+   "type": "image",
+   "align": "left",
+   "src": "72c71f9c0f49dd3c3fa80f24.png",
+   "width": 630,
+   "height": 260,
+   "caption": {}
+  },
+  "UdlIdQU9XogRNfxipDucvIK1nea": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 部署kibana"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YXXgdvX4loiq42xeJ6gcA7JInSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ES_JAVA_OPTS=-Xms512m -Xmx512m\"：设置Java虚拟机的初始堆大小为512MB，最大堆大小为512MB。"
+   },
+   "runs": {
+    "0": "*0*1+w*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AcJWdePHho1sZUx91SncQvaInoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行 docker-compose 来启动集群："
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GZc6dQxpHoGMVbxxMWuczuxFnHd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-e ELASTICSEARCH_HOSTS=http://es:9200\"：设置elasticsearch的地址，因为kibana已经与elasticsearch在一个网络，因此可以用容器名直接访问elasticsearch"
+   },
+   "runs": {
+    "0": "*0*1+n*0*1*2+e*0*1+1*0+23"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KKvudDMf2oZFd8xtdR8cwp7xnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "X0XodH9CeotTZZxezYUcsMH5nYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个界面中可以编写DSL来操作elasticsearch。并且对DSL语句有自动补全功能。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "XkI7d9HVIo2UAxxVAAEc3iG1nih": {
+   "type": "image",
+   "align": "",
+   "src": "3912a49d7360c7fdbcbb9d15.webp",
+   "width": 863,
+   "height": 222,
+   "caption": {}
+  },
+  "AEtkd2Bq0oRE5LxKzt5cr80dnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在互联网项目中，在网络间传输的速度很快，所以很多语言是不允许在网络上传递的，如：关于宗教、政治等敏感词语，那么我们在搜索时也应该忽略当前词汇。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "JFvFdRnIGoioQ7x3DGtc80rRnch": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 进入容器内部\ndocker exec -it es /bin/bash\n\n# 在线下载并安装\n./bin/elasticsearch-plugin  install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.17.5/elasticsearch-analysis-ik-7.17.5.zip\n\n#退出\nexit\n#重启容器\ndocker restart es"
+   },
+   "runs": {
+    "0": "*0|9+5z*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QBQNdQvdSoLTmax60EFcgC5enjb": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n--name kibana-elas \\\n-e ELASTICSEARCH_HOSTS=http://192.168.150.88:19200 \\\n-p 15601:5601  \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/kibana:7.17.5"
+   },
+   "runs": {
+    "0": "*0|4+2z*0+1j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QNrmd4kovo2dErxQg4Tcfb7vnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F0TSdRjPwox5PyxUZ5dcMtVLn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana启动一般比较慢，需要多等待一会，可以通过命令："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "KngCddEDKofbiOxyoLic7SAZn6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器也提供了强大的停用词功能，让我们在索引时就直接忽略当前的停用词汇表中的内容。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "R6x0d6AyaoXAD3xgXAIcKZYYnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "SC0VdNcgQoAAeKxCfBVccd0lnuc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）解压缩分词器安装包"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SJoCdBtdQohvakxg3IPcTOuMngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "V0DWd8jZLoWKoyx4OSjcHSgxnjv": {
+   "type": "image",
+   "align": "left",
+   "src": "898c978a6ba4079f5394e6d9.png",
+   "width": 530,
+   "height": 372,
+   "caption": {}
+  },
+  "DfXFd7XFlomyAkxC0cocI94Wnug": {
+   "type": "image",
+   "align": "left",
+   "src": "719e30565ebfc4b8d7431f67.webp",
+   "width": 1122,
+   "height": 533,
+   "caption": {}
+  },
+  "Wad1d3qQKo0oEpxbRCdcgTrQncb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"ik_max_word\",\n  \"text\": \"传智播客Java就业率超过95%,刘德华都点赞,奥力给！\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+2e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HwxddnGy9o5qbbxH32mcax2ynIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "bootstrap.memory_lock=true：启用内存锁定，防止Elasticsearch进程的堆内存被交换到磁盘。"
+   },
+   "runs": {
+    "0": "*0*1+q*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NqUZdRfB5o6z67x6mCRc82evnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意当前文件的编码必须是 UTF-8 格式，严禁使用Windows记事本编辑"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "OEwhdkbpPoeiFExIgskcM22PnOh": {
+   "type": "image",
+   "align": "left",
+   "src": "2221a1b76ece8f814d272288.webp",
+   "width": 753,
+   "height": 365,
+   "caption": {}
+  },
+  "OrNqdeGuborWLfxE2ZgcZVDpn1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "cluster.initial_master_nodes=es01,es02,es03：指定初始主节点的名称列表，用于引导集群的初始选举。"
+   },
+   "runs": {
+    "0": "*0*1+s*0+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AdKQdOpS2o1kkHx4b24cT2GAnKh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker volume inspect es-plugins"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Fz9qd8l7fowVdexuKBRcUP44nKd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "cluster.name=es-docker-cluster：指定Elasticsearch集群的名称为es-docker-cluster。"
+   },
+   "runs": {
+    "0": "*0*1+u*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AAngdr5PBo6B4Vx20GHc3pXtnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana可以监控es集群，不过新版本需要依赖es的x-pack 功能，配置比较复杂。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "AiVQdo5SYoRS33xAQgacGrkRnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压好的目录如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "JwFcdMg0xofqkmxuCuEcRct1nCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DSL就是elasticsearch提供的特殊语法，基本格式如下："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "LJdrdLhCKoyCnlxoju5cS3HUnbg": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "传智播客\n奥力给"
+   },
+   "runs": {
+    "0": "*0|1+5*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YFtkdWj52oNjKUx0Ga4cKDCYnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ae0YdIyUFopx2pxiiJbcABlcnGb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 部署单点es"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DpiZdAXj9ogT8fxENvZc5jf9n1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-e \"http.host=0.0.0.0\"：监听的地址，可以外网访问"
+   },
+   "runs": {
+    "0": "*0*1+m*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JOs5dpsl2oNOElxlbpMcEI53nPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "利用cerebro还可以创建索引库："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Qdrvdq51Io61RIxBhZXcUU9QnXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "node.name=esxx：指定Elasticsearch节点的名称为esxx。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SqINdaE9RoM5Tqxwi1pca4h1nVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）打开IK分词器config目录："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "YSFRdFwlCon4G7xhiQdcBVEQnne": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"ik_max_word\",\n  \"text\": \"黑马程序员学习java太棒了\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+20*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZQlAdqWmwoH3pKxGEZxccCGgnve": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "version: '2.2'\nservices:\n  es01:\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/elasticsearch:7.17.5\n    container_name: es01\n    environment:\n      - node.name=es01\n      - cluster.name=es-docker-cluster\n      - discovery.seed_hosts=es02,es03\n      - cluster.initial_master_nodes=es01,es02,es03\n      - bootstrap.memory_lock=true\n      - \"ES_JAVA_OPTS=-Xms512m -Xmx512m\"\n    ulimits:\n      memlock:\n        soft: -1\n        hard: -1\n    volumes:\n      - data01:/usr/share/elasticsearch/data\n    ports:\n      - 19200:9200\n    networks:\n      - elastic\n  es02:\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/elasticsearch:7.17.5\n    container_name: es02\n    environment:\n      - node.name=es02\n      - cluster.name=es-docker-cluster\n      - discovery.seed_hosts=es01,es03\n      - cluster.initial_master_nodes=es01,es02,es03\n      - bootstrap.memory_lock=true\n      - \"ES_JAVA_OPTS=-Xms512m -Xmx512m\"\n    ulimits:\n      memlock:\n        soft: -1\n        hard: -1\n    volumes:\n      - data02:/usr/share/elasticsearch/data\n    ports:\n      - 19300:9200\n    networks:\n      - elastic\n  es03:\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/elasticsearch:7.17.5\n    container_name: es03\n    environment:\n      - node.name=es03\n      - cluster.name=es-docker-cluster\n      - discovery.seed_hosts=es01,es02\n      - cluster.initial_master_nodes=es01,es02,es03\n      - bootstrap.memory_lock=true\n      - \"ES_JAVA_OPTS=-Xms512m -Xmx512m\"\n    ulimits:\n      memlock:\n        soft: -1\n        hard: -1\n    volumes:\n      - data03:/usr/share/elasticsearch/data\n    ports:\n      - 19400:9200\n    networks:\n      - elastic\n\nvolumes:\n  data01:\n    driver: local\n  data02:\n    driver: local\n  data03:\n    driver: local\n\nnetworks:\n  elastic:\n    driver: bridge"
+   },
+   "runs": {
+    "0": "*0|21+1cc*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZDuHdyYsAoV3Ybx2SUkcm5J3n0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-v es-logs:/usr/share/elasticsearch/logs：挂载逻辑卷，绑定es的日志目录"
+   },
+   "runs": {
+    "0": "*0*1+14*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HEIhdNThEooIe4xzSVocWNNYnud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同理还有kibana的tar包也需要这样做。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KTxIdxs91oFFBLxIM4bcp61in6f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 部署"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "L1fPdw81voqE1gxDktbcb2ubnyg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 集群状态监控"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "MdFHdAh6Robc7vxTtCDczAg4ndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志中已经成功加载stopword.dic配置文件"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "NEV9dMIRyojnsUxXxggc0IZVn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明plugins目录被挂载到了：/var/lib/docker/volumes/es-plugins/_data这个目录中。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+14*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RqaodF3NpoJvQCxlEmJc2rrxnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TQ6Ed6gTfosFlQxrcEFcyo2TnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们采用elasticsearch的7.17.5版本的镜像，这个镜像体积非常大，不建议大家自己pull。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "B99OdQlUzox4KdxXFKEcbe62nzf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部署es集群可以直接使用docker-compose来完成，但这要求你的Linux虚拟机至少有4G的内存空间"
+   },
+   "runs": {
+    "0": "*0+1b*0*1+2*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IuPedhXEnoWySzxZ01iclJaMnZb": {
+   "type": "image",
+   "align": "",
+   "src": "ab241d13a0ba9a9388d16ef4.webp",
+   "width": 1237,
+   "height": 816,
+   "caption": {}
+  },
+  "U0KPd0OPgoCSmexW2vocWyqMnah": {
+   "type": "image",
+   "align": "left",
+   "src": "bef93c6bdfd6fc08cb5af721.png",
+   "width": 401,
+   "height": 171,
+   "caption": {}
+  },
+  "BDnhd00aBoYjyexVnnDcpweanvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "绿色的条，代表集群处于绿色（健康状态）。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "TiZ3dJa0QoEfquxNHCgcumrmn0g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 在线安装ik插件（较慢）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Vf6CdlyLnowkqixRkQKc40pKnFg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "-e \"ES_JAVA_OPTS=-Xms512m -Xmx512m\"：内存大小"
+   },
+   "runs": {
+    "0": "*0*1+z*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XhUNd2U7Moy89BxWIlvc6O4AnIZ": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）重启容器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "IYiWdwIPUoIo4Ex655ocPOdLnDc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker network create es-net"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PnYddtP1ho3yaXx30dccpwKxn3c": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "刘德华"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZY1DdhOKPoTLbWxV3shcXY2rnsh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 创建网络"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "AELodJUeCogMBUxjPuXcs4uMnx8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们需要把课前资料中的ik分词器解压缩，重命名为ik"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "AM1bdPHbkodkuTxmaPac6gGinyd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3.2. 利用cerebro创建索引库"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "DT0Od46xiolNBMxapCFcb8dJntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课前资料已经提供了安装包："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "M991dAXFZosjYvxWzFQcjotinCG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "填写索引库信息："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "QInuduNShoWXr7xaJb6cYkeBnth": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 导入数据\ndocker load -i es-7.17.5.tar"
+   },
+   "runs": {
+    "0": "*0|1+7*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SIKldtDococlyHxxdjpcHW6dnze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你当前电脑的环境变量JAVA_HOME版本是17或以上，是无法启动的，需要设置jdk11来运行，进入cerebro-0.9.4\\bin目录："
+   },
+   "runs": {
+    "0": "*0+c*0*1+9*0+k*0*1+5*0+6*0*1+h*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

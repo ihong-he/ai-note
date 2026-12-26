@@ -1,0 +1,2416 @@
+{
+ "page": "EFZCdUJMnokxgwxU0nfcxKtMnHc",
+ "blocks": {
+  "WZhId9A04oT2DdxTTVRc5bzYnMf": {
+   "type": "image",
+   "align": "",
+   "src": "8e69d72005a69c113f20ed13.webp",
+   "width": 1356,
+   "height": 244,
+   "caption": {}
+  },
+  "FwqDdbJj4o1f1hxJld1cWZ80nhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Jxlzda45xow7QRxAqIMcZG3KnCd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 集群扩容"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "M5P7dAN8roABoGx3G5DcfKLkneh": {
+   "type": "image",
+   "align": "center",
+   "src": "f3656ef8723f690219a3cf1c.webp",
+   "width": 1175,
+   "height": 423,
+   "caption": {}
+  },
+  "O29WdhrQToVd0hxD3RWcEqaxnEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-sync-mode\":\"automatic\"：同步策略，默认是manual，即新加入的镜像节点不会同步旧的消息。如果设置为automatic，则新加入的镜像节点会把主节点中所有消息都同步，会带来额外的网络开销"
+   },
+   "runs": {
+    "0": "*0*1+q*0+2a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Rpvzdtwzfo71i4xDPGAc9iVHnhc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker stop mq1"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TlQOdz7aqo6UvkxT0lgck0B7nrg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不具备负载均衡功能，因为所有操作都会有主节点完成（但是不同队列，其主节点可以不同，可以利用这个提高吞吐量）"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "Ash1daHPio2Pw6xQX6dcyh3Ynof": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl set_policy ha-two \"^two\\.\" '{\"ha-mode\":\"exactly\",\"ha-params\":2,\"ha-sync-mode\":\"automatic\"}'"
+   },
+   "runs": {
+    "0": "*0+2v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LaxZdNn3XobFPlxMKuKcMLocnMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用exactly模式的镜像，因为集群节点数量为3，因此镜像数量就设置为2."
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "QMqRd9b9Uo6rObxed2RcW0oQnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面，我们创建一个新的队列："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "T58VdhuzOoU5VUxriR4cW4IbnEY": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"^all\\.\"：匹配所有以all.开头的队列名"
+   },
+   "runs": {
+    "0": "*0*1+8*0+6*0*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VhQRdZuMxoU5Dbxs913cBlj8nRf": {
+   "type": "image",
+   "align": "",
+   "src": "b2f1aa30c92ae39a12d69f15.webp",
+   "width": 1201,
+   "height": 631,
+   "caption": {}
+  },
+  "YsH1djrTEoOQ0QxpoCtcaJbZnlg": {
+   "type": "image",
+   "align": "",
+   "src": "24b8a1e549100f6ad862c56e.webp",
+   "width": 1203,
+   "height": 443,
+   "caption": {}
+  },
+  "AivxdFpixonCixxSrbucamgjnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）进入容器控制台："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Iw4rdr3mlow2zHxD2azc05Dined": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "M8QRd2RjsoyhXzxDQV4cBNhGnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从RabbitMQ 3.8版本开始，引入了新的仲裁队列，他具备与镜像队里类似的功能，但使用更加方便。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "Oiz3dDjAioLbBZxXMx9cLMWGnFc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker exec -it mq1 bash"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "T8o7d6z3zoNdGdx044YcX82dnmg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 加入集群"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "G0HvdSuwLo5slMxDYKzcU79vnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在mq1这个节点上添加一个队列："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "HYyfddcRnoB07lxXv3ZcFTe7ndh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl start_app"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IaYMdJQXjoeRYnxeCl3cgPAsn4b": {
+   "type": "bullet",
+   "children": [
+    "M04mdmL4PoTw3nxf44mc6OXqn4e",
+    "K1YwdvrBDoZRVMxvVspcrxuWn8g",
+    "O29WdhrQToVd0hxD3RWcEqaxnEe"
+   ],
+   "align": "",
+   "text": {
+    "0": "'{\"ha-mode\":\"exactly\",\"ha-params\":2,\"ha-sync-mode\":\"automatic\"}': 策略内容"
+   },
+   "runs": {
+    "0": "*0*1+1s*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SSdDd0CVdovA87xd6zPcqYLKnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6）再次启动mq进程"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Eut4dWK4tohm47xOMpRcjtBrnDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后利用控制台发送一条消息到这个队列："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Os4Ydz2OIoDKEwxL421cQO1Tnw8": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3.nodes模式"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "QPTed3jXVoMmrUxKWEkcfbBan1A": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-mode\":\"nodes\"：策略模式，此处是nodes模式"
+   },
+   "runs": {
+    "0": "*0*1+h*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QnEKdFvtSoFSkRxkrxScznaknzc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl set_policy ha-nodes \"^nodes\\.\" '{\"ha-mode\":\"nodes\",\"ha-params\":[\"rabbit@nodeA\", \"rabbit@nodeB\"]}'"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ULHJdeIjDo95agxbSvWcfmk0n1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们以rabbitmqctl命令作为案例来讲解配置语法。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Uw4pdBlhAo5jfwxM2cVct3a2nAg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl stop_app"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YQnjdZJBio1JHdxSbxAcC2dTnqg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker stop hm-rabbitmq"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AeELdyXLEop6uaxPfo9cVY7bn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "N9gmdPfFKos65BxatticIhKfnyb": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d --net mq-net \\\n-v ${PWD}/mq3/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf \\\n-v ${PWD}/.erlang.cookie:/var/lib/rabbitmq/.erlang.cookie \\\n-e RABBITMQ_DEFAULT_USER=itheima \\\n-e RABBITMQ_DEFAULT_PASS=123321 \\\n--name mq3 \\\n--hostname mq3 \\\n-p 16003:5672 \\\n-p 15003:15672 \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/rabbitmq:3.9.17-management-delayed"
+   },
+   "runs": {
+    "0": "*0|9+7r*0+24"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QbitdYyIuoWKiSxpwL1cxcEinQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "TMUcdbtHfosbJQxy5kNcbnJ1nYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "V8gwdOm1UoLvHaxSwnjciDlKn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行命令"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "BgmZdu5XgoAsFYxxkIqct3jLndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当主节点接收到消费者的ACK时，所有镜像都会删除节点中的数据。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "TFiudP3LsocA7Fxabrsco6F4nKd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"^nodes\\.\"：匹配队列的正则表达式，符合命名规则的队列才生效，这里是任何以nodes.开头的队列名称"
+   },
+   "runs": {
+    "0": "*0*1+a*0+v*0*1+6*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UkCqdt7tZo5zHex9nnkcaMGmnvh": {
+   "type": "bullet",
+   "children": [
+    "YumCd3RLXoMzqExmlLwcyaE5nPI"
+   ],
+   "align": "",
+   "text": {
+    "0": "'{\"ha-mode\":\"all\"}'：策略内容"
+   },
+   "runs": {
+    "0": "*0*1+j*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A0KddfJlio9oCUxJ89oc2fzLnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "rabbit@mq1"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "ONM1dpACLoyc1RxPJ01cjm4pn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像模式：与普通模式不同，队列会在各个mq的镜像节点之间同步，因此你连接到任何一个镜像节点，均可获取到消息。而且如果一个节点宕机，并不会导致数据丢失。不过，这种方式增加了数据同步的带宽消耗。"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "YRPQdSUxjongHbxrVYBcw6ooneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行命令："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HJy4d2c0KoFopTxJyUKcTfnwnRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "rabbit@mq3"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HShxdtqE3oJInuxK5LZc4FStngc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d --net mq-net \\\n-v ${PWD}/mq1/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf \\\n-v ${PWD}/.erlang.cookie:/var/lib/rabbitmq/.erlang.cookie \\\n-e RABBITMQ_DEFAULT_USER=itheima \\\n-e RABBITMQ_DEFAULT_PASS=123321 \\\n--name mq1 \\\n--hostname mq1 \\\n-p 16001:5672 \\\n-p 15001:15672 \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/rabbitmq:3.9.17-management-delayed"
+   },
+   "runs": {
+    "0": "*0|9+7r*0+24"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NnQndYbe3o8eStxpATqcMscUn7f": {
+   "type": "image",
+   "align": "",
+   "src": "c565d0ab89696981105a01f6.webp",
+   "width": 1247,
+   "height": 314,
+   "caption": {}
+  },
+  "QXs4d8LmFoOVmJxuJ1hcjM1yn5b": {
+   "type": "image",
+   "align": "",
+   "src": "0ea39e14e19c9237aa80a79e.webp",
+   "width": 1013,
+   "height": 408,
+   "caption": {}
+  },
+  "ZcSHdkmBCojth1xy7hJcnGfUn5b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 获取cookie"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UxrodBiPMoWziAxXHSMcrUzPnZe": {
+   "type": "image",
+   "align": "",
+   "src": "cd0b1a8b56f368868f9bad81.webp",
+   "width": 1200,
+   "height": 765,
+   "caption": {}
+  },
+  "HkpndBxDHoMOEXxZ5w2cCJdknQd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.2. 可用性测试"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HtcldB8t9owjdkxzyxtcFgMqnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IOTfdvl3VoPhpBx542fcWbQznPe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 仲裁队列"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JGRkdRQHZoUxa7x0hMsc9caYnxg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MSNVdttyxonLwTxPsMBc3ICqnFc": {
+   "type": "image",
+   "align": "",
+   "src": "b90a664e3c96c0ec8ffe8a02.webp",
+   "width": 1316,
+   "height": 398,
+   "caption": {}
+  },
+  "S5frdktbqoBKXNxEQuzcYhPznh6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现依然是健康的！并且其主节点切换到了rabbit@mq2上"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "SvDTdHOzhovpKcxVUy8c0FpRny6": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 进入/tmp\ncd /tmp\n# 拷贝\ncp rabbitmq.conf mq1\ncp rabbitmq.conf mq2\ncp rabbitmq.conf mq3\ncp .erlang.cookie mq1\ncp .erlang.cookie mq2\ncp .erlang.cookie mq3"
+   },
+   "runs": {
+    "0": "*0|8+3l*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TeLadHx4yorVHMxgARecv0YFnmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在任意控制台查看队列："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CG93dPiF6oq0SzxSyYecYpJ3nvr": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmq-queues quorum_status \"quorum.queue\""
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CLwjdkm5GoMDM2x5SQycT0vsnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，我们让mq4也加入进来："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Kg4gdj7f8oZwtNxPeslcKJLHn1d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 镜像模式的特征"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "PWjEdRtK0oiycvx99aYc2TkMn7f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 镜像模式"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Pwl1d17vPod7xkxWFSqciEcunPb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Qo7KdJGpkoZe7AxexzPcPZp5njd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker exec -it mq4 bash"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XQEedi5uyoXrBAxqViMcLnN6n6f": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmq-queues quorum_status \"quorum.queue\""
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BHt0dmmWUoK7msx4Ts6cFrBtncW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图，在mq2和mq3两个控制台也都能看到："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "DHx6da395oVkqKxNHkocejF5nmc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker network create mq-net"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Rf62dK6fuoZdN6xtm4OcEQHhnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看集群状态："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "BbOZdep08oJf0LxCydncVuGnnsd": {
+   "type": "image",
+   "align": "",
+   "src": "a779ba92f22340fba126639f.webp",
+   "width": 1022,
+   "height": 545,
+   "caption": {}
+  },
+  "Dc2hdBwQ6oYDV9xuCKrcqR21nqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先查看下quorum.queue这个队列目前的副本情况，进入mq1容器："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "NkqhdDuNgon1S2xUKQWcioIwndc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像队列结构是一主多从（从就是镜像）"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "YumCd3RLXoMzqExmlLwcyaE5nPI": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-mode\":\"all\"：策略模式，此处是all模式，即所有节点都会称为镜像节点"
+   },
+   "runs": {
+    "0": "*0*1+f*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DAtCdyW8NoxCqcx95jbc2bOmnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看队列状态："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KGQCdXFj8oaygYxyXzKc8rzqnRf": {
+   "type": "sheet",
+   "sheet": "Kdt8sC21WhPVPDtY2pJcxEXlnxe_DZmQRB"
+  },
+  "MwZMd1p1hoRvUAxShjUcgjBTnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户发送给队列的一切请求，例如发送消息、消息回执默认都会在主节点完成，如果是从节点接收到请求，也会路由到主节点去完成。镜像节点仅仅起到备份数据作用。"
+   },
+   "runs": {
+    "0": "*0+1n*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OtPvdV6NcoQ1D8xekZwcNl5QnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后登录mq2或mq3的控制台，发现simple.queue也不可用了："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "VFvTd7snUoboqOxluiscTGRmn0f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. exactly模式"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "ZMi4diCZxohdbHxLL3Vc3T5Enfg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "rabbit@mq2"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "VJjFdY78Qo6nqpxhPT4cAvzJnOy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在任意一个mq控制台查看队列："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "W6Zqd6SUzoixlJxGFKvcYQLnnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法示例："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "CkIxdZwdFoypKZx8SNLcXaianXc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 启动集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DZL4dIH1JoeInMx0ej7c3KPpnqc": {
+   "type": "image",
+   "align": "",
+   "src": "e66f5245849bc68bf5e38d71.webp",
+   "width": 1159,
+   "height": 297,
+   "caption": {}
+  },
+  "HyFxdE3XsoXZ2ox0Tb2cGHEqnrg": {
+   "type": "image",
+   "align": "",
+   "src": "0c63f2d67c6019e59361598c.webp",
+   "width": 1041,
+   "height": 536,
+   "caption": {}
+  },
+  "I4DvdsuxVo6N7rxU53DcrTprnrz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）停止mq进程"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "MfT5dlGrooCTU2xAPzRcKfdonbd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl set_policy：固定写法"
+   },
+   "runs": {
+    "0": "*0*1+m*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U8VNdIQSNolBkPx3LBDcdDw1nKf": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker stop mq1"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZDtddL9gzoXNYSx6PuScm0GKn0f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 测试数据共享"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KccJdRxAMoapkGxzJwzcdbNmnDy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ke3mdUOv8ofwMKxwSWIcR826nic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到cookie值如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LRJ2dtTtnozveAx5E3CcaqbznYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要使两个节点能够通信，它们必须具有相同的共享秘密，称为Erlang cookie。cookie 只是一串最多 255 个字符的字母数字字符。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+d*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O8AvdMvDJo3ckJxKRdXcGjZrnrO": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 添加仲裁队列"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OUxBd2tBaof2YlxTelhcZCdenrb": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /tmp\n# 创建目录\nmkdir mq1 mq2 mq3"
+   },
+   "runs": {
+    "0": "*0|2+f*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BCNedQ8TOoRL8px2pF6cYy7Bnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群中的节点标示默认都是：rabbit@[hostname]，因此以上三个节点的名称分别为："
+   },
+   "runs": {
+    "0": "*0+d*0*1+h*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FVBAdkxCWo2sm1xRvkFcUEnPntg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "准备三个目录,mq1、mq2、mq3："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "HvTRdP07moTBOGxl1EecGoE9nZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们让其中一台节点mq1宕机："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Pp91dEiGIoTG85xj6sEc5EEmn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像模式的配置有3种模式："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "R2uldxY7uoXFdexsM0BcKZ8VnRc": {
+   "type": "bullet",
+   "children": [
+    "QPTed3jXVoMmrUxKWEkcfbBan1A",
+    "J0r7daqWdoTLJyx5FLPcCsPKntd"
+   ],
+   "align": "",
+   "text": {
+    "0": "'{\"ha-mode\":\"nodes\",\"ha-params\":[\"rabbit@nodeA\", \"rabbit@nodeB\"]}': 策略内容"
+   },
+   "runs": {
+    "0": "*0*1+1u*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wt4yd2nTwo078QxPLmhcbc42n8f": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /tmp\n# 创建cookie文件\ntouch .erlang.cookie\n# 写入cookie\necho \"LXTVEUWQXRDCSQQKRGEM\" > .erlang.cookie\n# 修改cookie文件的权限\nchmod 600 .erlang.cookie"
+   },
+   "runs": {
+    "0": "*0|6+36*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HSWHd0iy3oJUJrx2tPoc0lAdncD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明数据并没有拷贝到mq2和mq3。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "M8kxd9NLjoOUUZxv5Wsck6S9nyb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 增加仲裁队列副本"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "TfnMdCOtgo0K8fxHyqwckBbgnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U4q6dmJyxoeeIwx8BqQcXwNtntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再创建一个文件，记录cookie"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WnxYd8OOmoRZobxnyojc5NS4nBg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d --net mq-net \\\n-v ${PWD}/.erlang.cookie:/var/lib/rabbitmq/.erlang.cookie \\\n-e RABBITMQ_DEFAULT_USER=itheima \\\n-e RABBITMQ_DEFAULT_PASS=123321 \\\n--name mq4 \\\n--hostname mq4 \\\n-p 16004:5672 \\\n-p 15004:15672 \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/rabbitmq:3.9.17-management-delayed"
+   },
+   "runs": {
+    "0": "*0|8+65*0+24"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WzyldBdX8odrczxjHLrcWIannTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先来看普通模式集群，我们的计划部署3节点的mq集群："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "JZm0doMm7oMonEx9ed1ceL3bnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）重置RabbitMQ中的数据："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "L7i4dAS43orUx1x4tVEcRgp6nXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）加入mq1："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "MbENdmU3oohYkrx6cwdcVTxUnqO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认情况下，队列只保存在创建该队列的节点上。而镜像模式下，创建队列的节点被称为该队列的主节点，队列还会拷贝到集群中的其它节点，也叫做该队列的镜像节点。"
+   },
+   "runs": {
+    "0": "*0+17*0*1+3*0+o*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U4NXdfF9XoFV7MxhHljcvPyzntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以参考对镜像集群的测试，效果是一样的。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "J0r7daqWdoTLJyx5FLPcCsPKntd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-params\":[\"rabbit@mq1\", \"rabbit@mq2\"]：策略参数，这里指定副本所在节点名称"
+   },
+   "runs": {
+    "0": "*0*1+14*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Lz9CdSLbConz25xkJe5cdnkXnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方文档地址："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PbETdgbcYoS1dRxftjAcde0onfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://www.rabbitmq.com/ha.html"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.rabbitmq.com%2Fha.html"
+    ]
+   }
+  },
+  "ZuiqdFHJdoxLwPxQXzHc8HoenIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OuNKdcTB4o3PRAx4NK2ciZtLnZc": {
+   "type": "image",
+   "align": "",
+   "src": "065622528329e1dd93ca0918.webp",
+   "width": 1028,
+   "height": 573,
+   "caption": {}
+  },
+  "WKurdCEKVoEGaKx8tL5cRcbvncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先在之前启动的mq容器中获取一个cookie值，作为集群的cookie。执行下面的命令："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "BfSmd4rjMoFOTAx1IrXcDuCanxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DOOhdO7X9omUb8xmUDfc8krMnD4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）启动一个新的MQ容器："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EFZCdUJMnokxgwxU0nfcxKtMnHc": {
+   "type": "page",
+   "children": [
+    "K0qqdQWVCofzKkxW54Hc1vDQnQB",
+    "HzaydZv5woOtETxMRgpcSXldnZf",
+    "GFibd80pNo3OY3x9UpRcM4THnYg",
+    "Sjamd6Dhvox47rx5z0Kcc0YtnCf",
+    "ONM1dpACLoyc1RxPJ01cjm4pn9d",
+    "WzyldBdX8odrczxjHLrcWIannTe",
+    "KGQCdXFj8oaygYxyXzKc8rzqnRf",
+    "BCNedQ8TOoRL8px2pF6cYy7Bnxb",
+    "A0KddfJlio9oCUxJ89oc2fzLnbb",
+    "ZMi4diCZxohdbHxLL3Vc3T5Enfg",
+    "HJy4d2c0KoFopTxJyUKcTfnwnRe",
+    "ZcSHdkmBCojth1xy7hJcnGfUn5b",
+    "F53EdFSOYo0lizxxDNeceZ0xnjd",
+    "LRJ2dtTtnozveAx5E3CcaqbznYd",
+    "EwDtdT9v3o3oH9xEo3zcSBGWnie",
+    "ZDAudE1sloVUNSxODLHclrypn3c",
+    "WKurdCEKVoEGaKx8tL5cRcbvncd",
+    "SdH9dINgKoOIEMx7AnYcgp7cnRd",
+    "Ke3mdUOv8ofwMKxwSWIcR826nic",
+    "WgTvdRMXRo7QKNxqZ6ecR9DwnOh",
+    "SNkNdN41NoqOFbxE9sacNcn8nhe",
+    "YQnjdZJBio1JHdxSbxAcC2dTnqg",
+    "EpRsdn3KtoIKAsx7aoJc73gBnNe",
+    "XGsGdxmMLorOAfxYIEccnBHLn5c",
+    "Jzaud6UY8oMJdux6jkKcxGJEnZc",
+    "CEZRdjetjoaV4cxFBjNc2YIPnhd",
+    "LLA9dLN9FoVwKJxwhsOcFRiJnZf",
+    "U4q6dmJyxoeeIwx8BqQcXwNtntf",
+    "Wt4yd2nTwo078QxPLmhcbc42n8f",
+    "FVBAdkxCWo2sm1xRvkFcUEnPntg",
+    "OUxBd2tBaof2YlxTelhcZCdenrb",
+    "SjEBdSS7voPwyUxhC27cdRkcnQb",
+    "SvDTdHOzhovpKcxVUy8c0FpRny6",
+    "CkIxdZwdFoypKZx8SNLcXaianXc",
+    "G9q4dLmNRod5c2xQn6TcUzr4nWf",
+    "DHx6da395oVkqKxNHkocejF5nmc",
+    "V8gwdOm1UoLvHaxSwnjciDlKn1e",
+    "HShxdtqE3oJInuxK5LZc4FStngc",
+    "Mg1qdP9jdoZrotxhRdicuzqknKh",
+    "N9gmdPfFKos65BxatticIhKfnyb",
+    "Pwl1d17vPod7xkxWFSqciEcunPb",
+    "UxrodBiPMoWziAxXHSMcrUzPnZe",
+    "G0HvdSuwLo5slMxDYKzcU79vnVg",
+    "VhQRdZuMxoU5Dbxs913cBlj8nRf",
+    "BHt0dmmWUoK7msx4Ts6cFrBtncW",
+    "CmcxdrbN0oun5dxgDWScE98JnVe",
+    "Nha8dgQ8VohJAlx2FSoc99RTnGd",
+    "LsGNdOwxRoaIJIxcdK1cLJJ1nzb",
+    "Mh6zdnTwroRgDaxYHD1c17tanFb",
+    "Eut4dWK4tohm47xOMpRcjtBrnDc",
+    "JJ2YdHU4oo7EaTxsa9wcqqodnHb",
+    "FwqDdbJj4o1f1hxJld1cWZ80nhc",
+    "OlZxd2NRbo4JM8xYxATc6wmLnOb",
+    "BbOZdep08oJf0LxCydncVuGnnsd",
+    "HyFxdE3XsoXZ2ox0Tb2cGHEqnrg",
+    "HkpndBxDHoMOEXxZ5w2cCJdknQd",
+    "HvTRdP07moTBOGxl1EecGoE9nZb",
+    "U8VNdIQSNolBkPx3LBDcdDw1nKf",
+    "OtPvdV6NcoQ1D8xekZwcNl5QnSc",
+    "CAv8dgEDToRPvAxODmVc6rzjnFb",
+    "HSWHd0iy3oJUJrx2tPoc0lAdncD",
+    "PWjEdRtK0oiycvx99aYc2TkMn7f",
+    "C1wzdapysoKtBZxEmo8cbIPxndd",
+    "Lz9CdSLbConz25xkJe5cdnkXnAe",
+    "PbETdgbcYoS1dRxftjAcde0onfh",
+    "Kg4gdj7f8oZwtNxPeslcKJLHn1d",
+    "MbENdmU3oohYkrx6cwdcVTxUnqO",
+    "I7ApdMq5DoW4oZx1QJEcHypXnJc",
+    "MwZMd1p1hoRvUAxShjUcgjBTnGb",
+    "BgmZdu5XgoAsFYxxkIqct3jLndg",
+    "AeELdyXLEop6uaxPfo9cVY7bn4f",
+    "TMUcdbtHfosbJQxy5kNcbnJ1nYc",
+    "NkqhdDuNgon1S2xUKQWcioIwndc",
+    "Azold6QQpoflMaxHzLmcFCHAnSe",
+    "Sq7nd9GFDo4D4PxRby9caAaNn6e",
+    "TlQOdz7aqo6UvkxT0lgck0B7nrg",
+    "KKmUdmyUJoH6PexMkpqcxiLHnhe",
+    "Pp91dEiGIoTG85xj6sEc5EEmn2g",
+    "HYURdWEOcoLsqyxefejcNlqknOs",
+    "ULHJdeIjDo95agxbSvWcfmk0n1g",
+    "W6Zqd6SUzoixlJxGFKvcYQLnnZb",
+    "VFvTd7snUoboqOxluiscTGRmn0f",
+    "Ash1daHPio2Pw6xQX6dcyh3Ynof",
+    "XpX0d0ZjcorwjmxQv44cQXIZnh7",
+    "N216dFOkqo1aBnxt5fccBpWInvO",
+    "N6tjdudVwoT7zixIEOIcRpGln2f",
+    "IaYMdJQXjoeRYnxeCl3cgPAsn4b",
+    "Hdtxdf7H1o6oTsxrJgKcaKopn8b",
+    "BfdkdhevWoSHCexY9gvc0TLGn2e",
+    "KuK9dBtVlo4lpMxbsR1cOjwjn6f",
+    "T58VdhuzOoU5VUxriR4cW4IbnEY",
+    "UkCqdt7tZo5zHex9nnkcaMGmnvh",
+    "Os4Ydz2OIoDKEwxL421cQO1Tnw8",
+    "QnEKdFvtSoFSkRxkrxScznaknzc",
+    "MfT5dlGrooCTU2xAPzRcKfdonbd",
+    "We5Dd0wi5oCgeyx952ocHVYinDd",
+    "TFiudP3LsocA7Fxabrsco6F4nKd",
+    "R2uldxY7uoXFdexsM0BcKZ8VnRc",
+    "ZuiqdFHJdoxLwPxQXzHc8HoenIe",
+    "JGRkdRQHZoUxa7x0hMsc9caYnxg",
+    "LaxZdNn3XobFPlxMKuKcMLocnMe",
+    "FTlDdxxYboEoZBxq48dczEUPnHe",
+    "Z2OXdI63woYCiSxe7rPcSeZlnab",
+    "QMqRd9b9Uo6rObxed2RcW0oQnQc",
+    "YsH1djrTEoOQ0QxpoCtcaJbZnlg",
+    "VJjFdY78Qo6nqpxhPT4cAvzJnOy",
+    "QXs4d8LmFoOVmJxuJ1hcjM1yn5b",
+    "ZDtddL9gzoXNYSx6PuScm0GKn0f",
+    "K6qcdLeB1o5N1axgsAzclpUnnOf",
+    "OuNKdcTB4o3PRAx4NK2ciZtLnZc",
+    "TfnMdCOtgo0K8fxHyqwckBbgnof",
+    "Tg25dohlaoMZ4Ux6CaRcsYQPnGe",
+    "F39IdJ3F5oaxz3x6AliclAYJnqc",
+    "KZEmdmrY2oVzsHxCAsLc071tnHf",
+    "UMPNdrROPojS5VxSAQfcDynFnRb",
+    "Rpvzdtwzfo71i4xDPGAc9iVHnhc",
+    "NBQidCVmLoCRa9xWF82cZvhcnzd",
+    "Rf62dK6fuoZdN6xtm4OcEQHhnsh",
+    "WZhId9A04oT2DdxTTVRc5bzYnMf",
+    "HtcldB8t9owjdkxzyxtcFgMqnah",
+    "DAtCdyW8NoxCqcx95jbc2bOmnie",
+    "MSNVdttyxonLwTxPsMBc3ICqnFc",
+    "S5frdktbqoBKXNxEQuzcYhPznh6",
+    "IOTfdvl3VoPhpBx542fcWbQznPe",
+    "M8QRd2RjsoyhXzxDQV4cBNhGnIf",
+    "O8AvdMvDJo3ckJxKRdXcGjZrnrO",
+    "C2lmdcdnkoFxGXx3pfBcsl72nlc",
+    "HHYDdIw8PouW30xTkUOcv8xKnfe",
+    "TeLadHx4yorVHMxgARecv0YFnmb",
+    "NnQndYbe3o8eStxpATqcMscUn7f",
+    "HfDkd6L7NoXlWIxzLLPc4cXrnye",
+    "PzaWdP6Szo7nXrxm3kjc12PPn1J",
+    "M5P7dAN8roABoGx3G5DcfKLkneh",
+    "Q0SPdsJ6UokCDixkXALc3sPGn7f",
+    "U4NXdfF9XoFV7MxhHljcvPyzntb",
+    "Jxlzda45xow7QRxAqIMcZG3KnCd",
+    "T8o7d6z3zoNdGdx044YcX82dnmg",
+    "DOOhdO7X9omUb8xmUDfc8krMnD4",
+    "WnxYd8OOmoRZobxnyojc5NS4nBg",
+    "AivxdFpixonCixxSrbucamgjnbc",
+    "Qo7KdJGpkoZe7AxexzPcPZp5njd",
+    "I4DvdsuxVo6N7rxU53DcrTprnrz",
+    "Uw4pdBlhAo5jfwxM2cVct3a2nAg",
+    "JZm0doMm7oMonEx9ed1ceL3bnIg",
+    "HAi6dAUJBoZiOAxswmqcotYtngg",
+    "L7i4dAS43orUx1x4tVEcRgp6nXd",
+    "LM2NdXL79oEB8Gxa9U4csotOndh",
+    "SSdDd0CVdovA87xd6zPcqYLKnSb",
+    "HYyfddcRnoB07lxXv3ZcFTe7ndh",
+    "BfSmd4rjMoFOTAx1IrXcDuCanxc",
+    "WtErdSi5qo0icOxHA7pcYg5jnje",
+    "M8kxd9NLjoOUUZxv5Wsck6S9nyb",
+    "Dc2hdBwQ6oYDV9xuCKrcqR21nqh",
+    "Oiz3dDjAioLbBZxXMx9cLMWGnFc",
+    "YRPQdSUxjongHbxrVYBcw6ooneg",
+    "CG93dPiF6oq0SzxSyYecYpJ3nvr",
+    "Iw4rdr3mlow2zHxD2azc05Dined",
+    "RihKdTlOVoNFFMxKIL6cBlQPnbf",
+    "CLwjdkm5GoMDM2x5SQycT0vsnxf",
+    "Lrc6dbCyLoMTw3xvyKocZrBZncc",
+    "QbitdYyIuoWKiSxpwL1cxcEinQc",
+    "VFOrdJX7HoQUERxnYJxcX6xAn1e",
+    "KccJdRxAMoapkGxzJwzcdbNmnDy",
+    "JWyPd609UoG6WfxhpRVcwwhTndg",
+    "XQEedi5uyoXrBAxqViMcLnN6n6f",
+    "DZL4dIH1JoeInMx0ej7c3KPpnqc",
+    "TbwldOlDdovpSCxmGxqcGpYdnse",
+    "Mv0ld7wAgofJtfx48zDcUxPfnef"
+   ],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ集群部署"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HAi6dAUJBoZiOAxswmqcotYtngg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl reset"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HYURdWEOcoLsqyxefejcNlqknOs": {
+   "type": "sheet",
+   "sheet": "Kdt8sC21WhPVPDtY2pJcxEXlnxe_qTUioW"
+  },
+  "Mh6zdnTwroRgDaxYHD1c17tanFb": {
+   "type": "image",
+   "align": "",
+   "src": "650c7fff28e038c776432225.webp",
+   "width": 875,
+   "height": 341,
+   "caption": {}
+  },
+  "We5Dd0wi5oCgeyx952ocHVYinDd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ha-nodes：策略名称，自定义"
+   },
+   "runs": {
+    "0": "*0*1+8*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WgTvdRMXRo7QKNxqZ6ecR9DwnOh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "LXTVEUWQXRDCSQQKRGEM"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Azold6QQpoflMaxHzLmcFCHAnSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有操作都是主节点完成，然后同步给镜像节点"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "BfdkdhevWoSHCexY9gvc0TLGn2e": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl set_policy ha-all \"^all\\.\" '{\"ha-mode\":\"all\"}'"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Nha8dgQ8VohJAlx2FSoc99RTnGd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.1. 数据共享测试"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "OlZxd2NRbo4JM8xYxATc6wmLnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果在mq2、mq3上都能看到这条消息："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "TbwldOlDdovpSCxmGxqcGpYdnse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看控制台，发现quorum.queue的镜像数量也从原来的 +2 变成了 +3："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "UMPNdrROPojS5VxSAQfcDynFnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，我们让two.queue的主节点mq1宕机："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "HHYDdIw8PouW30xTkUOcv8xKnfe": {
+   "type": "image",
+   "align": "",
+   "src": "4ae22fe518a6178a7a4bf6f4.webp",
+   "width": 1267,
+   "height": 402,
+   "caption": {}
+  },
+  "JJ2YdHU4oo7EaTxsa9wcqqodnHb": {
+   "type": "image",
+   "align": "",
+   "src": "6302171941a1725513dae663.webp",
+   "width": 956,
+   "height": 542,
+   "caption": {}
+  },
+  "LsGNdOwxRoaIJIxcdK1cLJJ1nzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击这个队列，进入管理页面："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Sjamd6Dhvox47rx5z0Kcc0YtnCf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "普通模式：普通模式集群不进行数据同步，每个MQ都有自己的队列、数据信息（其它元数据信息如交换机等会同步）。例如我们有2个MQ：mq1和 mq2，如果你的消息在mq1，而你连接到了mq2，那么mq2会去mq1拉取消息，然后返回给你。如果mq1宕机，消息就会丢失。"
+   },
+   "runs": {
+    "0": "*0+3m"
+   },
+   "styles": {}
+  },
+  "CEZRdjetjoaV4cxFBjNc2YIPnhd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文件内容如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "FTlDdxxYboEoZBxq48dczEUPnHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行下面的命令："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "K1YwdvrBDoZRVMxvVspcrxuWn8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-params\":2：策略参数，这里是2，就是副本数量为2，1主1镜像"
+   },
+   "runs": {
+    "0": "*0*1+d*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LM2NdXL79oEB8Gxa9U4csotOndh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl join_cluster rabbit@mq1"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Lrc6dbCyLoMTw3xvyKocZrBZncc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "rabbitmq-queues add_member \"quorum.queue\" \"rabbit@mq4\""
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "N6tjdudVwoT7zixIEOIcRpGln2f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"^two\\.\"：匹配队列的正则表达式，符合命名规则的队列才生效，这里是任何以two.开头的队列名称"
+   },
+   "runs": {
+    "0": "*0*1+8*0+v*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NBQidCVmLoCRa9xWF82cZvhcnzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PzaWdP6Szo7nXrxm3kjc12PPn1J": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为仲裁队列默认的镜像数为3。如果想指定镜像数量，可以在创建队列时指定参数：x-quorum-initial-group-size=n"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "C1wzdapysoKtBZxEmo8cbIPxndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在刚刚的案例中，一旦创建队列的主机宕机，队列就会不可用。不具备高可用能力。如果要解决这个问题，必须使用官方提供的镜像集群方案。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "CAv8dgEDToRPvAxODmVc6rzjnFb": {
+   "type": "image",
+   "align": "",
+   "src": "d7973f34157f4f282796db1b.webp",
+   "width": 1269,
+   "height": 445,
+   "caption": {}
+  },
+  "EwDtdT9v3o3oH9xEo3zcSBGWnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个集群节点必须具有相同的 cookie。实例之间也需要它来相互通信。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+a*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KKmUdmyUJoH6PexMkpqcxiLHnhe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 镜像模式的配置"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "KuK9dBtVlo4lpMxbsR1cOjwjn6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ha-all：策略名称，自定义"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mg1qdP9jdoZrotxhRdicuzqknKh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d --net mq-net \\\n-v ${PWD}/mq2/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf \\\n-v ${PWD}/.erlang.cookie:/var/lib/rabbitmq/.erlang.cookie \\\n-e RABBITMQ_DEFAULT_USER=itheima \\\n-e RABBITMQ_DEFAULT_PASS=123321 \\\n--name mq2 \\\n--hostname mq2 \\\n-p 16002:5672 \\\n-p 15002:15672 \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/rabbitmq:3.9.17-management-delayed"
+   },
+   "runs": {
+    "0": "*0|9+7r*0+24"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SjEBdSS7voPwyUxhC27cdRkcnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后拷贝rabbitmq.conf、cookie文件到mq1、mq2、mq3："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "Tg25dohlaoMZ4Ux6CaRcsYQPnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后在mq1、mq2、mq3的任意控制台查看消息："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "WtErdSi5qo0icOxHA7pcYg5jnje": {
+   "type": "image",
+   "align": "",
+   "src": "a02ec804d7d01036db808072.webp",
+   "width": 1579,
+   "height": 305,
+   "caption": {}
+  },
+  "XGsGdxmMLorOAfxYIEccnBHLn5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在/tmp目录新建一个配置文件 rabbitmq.conf："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Jzaud6UY8oMJdux6jkKcxGJEnZc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /tmp\n# 创建文件\ntouch rabbitmq.conf"
+   },
+   "runs": {
+    "0": "*0|2+f*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LLA9dLN9FoVwKJxwhsOcFRiJnZf": {
+   "type": "code",
+   "children": [],
+   "language": "Nginx",
+   "align": "",
+   "text": {
+    "0": "loopback_users.guest = false\nlisteners.tcp.default = 5672\ncluster_formation.peer_discovery_backend = rabbit_peer_discovery_classic_config\ncluster_formation.classic_config.nodes.1 = rabbit@mq1\ncluster_formation.classic_config.nodes.2 = rabbit@mq2\ncluster_formation.classic_config.nodes.3 = rabbit@mq3"
+   },
+   "runs": {
+    "0": "*0|5+6u*0+1h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VFOrdJX7HoQUERxnYJxcX6xAn1e": {
+   "type": "image",
+   "align": "",
+   "src": "18f3bf6aaaf4f3280f963325.webp",
+   "width": 833,
+   "height": 85,
+   "caption": {}
+  },
+  "Z2OXdI63woYCiSxe7rPcSeZlnab": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker exec -it mq1 rabbitmqctl set_policy ha-two \"^two\\.\" '{\"ha-mode\":\"exactly\",\"ha-params\":2,\"ha-sync-mode\":\"automatic\"}'"
+   },
+   "runs": {
+    "0": "*0+3f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Sq7nd9GFDo4D4PxRby9caAaNn6e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主宕机后，镜像节点会替代成新的主（如果在主从同步完成前，主就已经宕机，可能出现数据丢失）"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "F53EdFSOYo0lizxxDNeceZ0xnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ底层依赖于Erlang，而Erlang虚拟机就是一个面向分布式的语言，默认就支持集群模式。集群模式中的每个RabbitMQ 节点使用 cookie 来确定它们是否被允许相互通信。"
+   },
+   "runs": {
+    "0": "*0+2p"
+   },
+   "styles": {}
+  },
+  "GFibd80pNo3OY3x9UpRcM4THnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在RabbitMQ的官方文档中，讲述了两种集群的配置方式："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "K0qqdQWVCofzKkxW54Hc1vDQnQB": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 集群部署"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "N216dFOkqo1aBnxt5fccBpWInvO": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ha-two：策略名称，自定义"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q0SPdsJ6UokCDixkXALc3sPGn7f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RihKdTlOVoNFFMxKIL6cBlQPnbf": {
+   "type": "image",
+   "align": "",
+   "src": "18032238cecad398bdbc8beb.webp",
+   "width": 1158,
+   "height": 247,
+   "caption": {}
+  },
+  "CmcxdrbN0oun5dxgDWScE98JnVe": {
+   "type": "image",
+   "align": "center",
+   "src": "ffcf0ce6387d597477dad877.webp",
+   "width": 967,
+   "height": 337,
+   "caption": {}
+  },
+  "EpRsdn3KtoIKAsx7aoJc73gBnNe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 准备集群配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HfDkd6L7NoXlWIxzLLPc4cXrnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，仲裁队列的 + 2字样。代表这个队列有2个镜像节点。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "M04mdmL4PoTw3nxf44mc6OXqn4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"ha-mode\":\"exactly\"：策略模式，此处是exactly模式，指定副本数量"
+   },
+   "runs": {
+    "0": "*0*1+j*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SNkNdN41NoqOFbxE9sacNcn8nhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，停止当前的mq容器，我们重新搭建集群。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "C2lmdcdnkoFxGXx3pfBcsl72nlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在任意控制台添加一个队列，一定要选择队列类型为Quorum类型。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Hdtxdf7H1o6oTsxrJgKcaKopn8b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. all模式"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HzaydZv5woOtETxMRgpcSXldnZf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 集群分类"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "K6qcdLeB1o5N1axgsAzclpUnnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "给two.queue发送一条消息："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KZEmdmrY2oVzsHxCAsLc071tnHf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 测试高可用"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "SdH9dINgKoOIEMx7AnYcgp7cnRd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker exec -it hm-rabbitmq cat /var/lib/rabbitmq/.erlang.cookie"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F39IdJ3F5oaxz3x6AliclAYJnqc": {
+   "type": "image",
+   "align": "",
+   "src": "b6dabdd7476f3f4e87842338.webp",
+   "width": 869,
+   "height": 495,
+   "caption": {}
+  },
+  "I7ApdMq5DoW4oZx1QJEcHypXnJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，不同队列可以在集群中的任意节点上创建，因此不同队列的主节点可以不同。甚至，一个队列的主节点可能是另一个队列的镜像节点。"
+   },
+   "runs": {
+    "0": "*0+14*0*1+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Mv0ld7wAgofJtfx48zDcUxPfnef": {
+   "type": "image",
+   "align": "",
+   "src": "e1ca185ceea4d32786dcc616.webp",
+   "width": 1034,
+   "height": 321,
+   "caption": {}
+  },
+  "XpX0d0ZjcorwjmxQv44cQXIZnh7": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "rabbitmqctl set_policy：固定写法"
+   },
+   "runs": {
+    "0": "*0*1+m*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G9q4dLmNRod5c2xQn6TcUzr4nWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个网络："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JWyPd609UoG6WfxhpRVcwwhTndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再次查看："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ZDAudE1sloVUNSxODLHclrypn3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

@@ -1,0 +1,1238 @@
+{
+ "page": "LDa9dKfZRotzQgx2ovqcpD3Bnve",
+ "blocks": {
+  "doxcnJJP3kpdMDhT69Kxfu0PhDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/logs"
+   },
+   "runs": {
+    "0": "*0+5*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRXDXFLSmzmRvlVECIjiY9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYqbIA65jvTKaSvpjinHnC4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZ9RIj4BH2bb9bJjO9Jc27f": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "备注说明"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnjlHw0psuApuL1SzXkYg095": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn7doFJP7sRPuvIaF3DFgKcb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9PWXbRfJTCvNvHg9ToxDTh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": \"https://web-framework.oss-cn-hangzhou.aliyuncs.com/2022-09-02-00-27-0400.jpg\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+3m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDOwVsMk8zxhwNlxTVUCgjd": {
+   "type": "quote_container",
+   "children": [
+    "doxcnjBlJ4dW9fNMfT4gz7OsMJh"
+   ]
+  },
+  "doxcnjBlJ4dW9fNMfT4gz7OsMJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户登录成功后，系统会自动下发JWT令牌，然后在后续的每次请求中，都需要在请求头header中携带到服务端，请求头的名称为 token ，值为 登录时下发的JWT令牌。 如果检测到用户未登录，则直接响应 401 状态码 。"
+   },
+   "runs": {
+    "0": "*0*1+1q*0*2*1+5*0*1+z*0*3*1+3*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjoAc2Dhdk6XWHqTZILkdfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBUvrDRBK9khrFjNTbWMkre": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_CzqH6y"
+  },
+  "doxcnJobfwHdm8JQrrXEz6uvWTe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWqozve4k5SiRLqiGNLflaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngW3kiYlcSAxUygONmYkj2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：查询日志数据列表"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnlJmWKQ4IVz8UVDAa3S4szd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn08dcPVoF9F51ulVIJnNPFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/login"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHb6GeD9IS4TDWaWGMw7sKQ": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "首页概览"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnY1wzGeroG0WaROVfSTanig": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnKXDn5mE4abP7e4FomfrjIh": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_7oWMV8"
+  },
+  "doxcnT8F9JzkeXbTQNzQ9IQN5sf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcna2yOxAkh4Utquq4EQiwO6b": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_4uuRz0"
+  },
+  "doxcnfBjmGcebLNnDuAj5nTlgYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntMGiYKqunB74dWW5zQt7Cc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn0vaHOUEUebkIXGaz63mDne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7B9WAquuKUz2gvQnmyctoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn7ujQkp8YtZVZ9rs49HcQpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnI7IvpvvqiGCeyXC9Oj9jTl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例(成功)："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnKR0Kh7a74KM2NCOG2BHCLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmiblHBhpJQq5onycevrsJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFsu1cFE4OzaCHXucvpE6JV": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnGAg5yqNjGLDbPvX0oBi8Fb": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_fU4P2l"
+  },
+  "doxcnGci7CbLkDWxgIpB7EIjmGW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXNodWYK5l4SSJxtOpHgmrd": {
+   "type": "image",
+   "align": "center",
+   "src": "2b12a30a28f27c1a2df7d89a.webp",
+   "width": 2557,
+   "height": 1288,
+   "caption": {}
+  },
+  "LDa9dKfZRotzQgx2ovqcpD3Bnve": {
+   "type": "page",
+   "children": [
+    "doxcnlYlPJmCrclgz8kqHWkrNig",
+    "doxcnwtRd0DCVOG5ZAX3wWJCRgf",
+    "doxcn08dcPVoF9F51ulVIJnNPFb",
+    "doxcnkuyh66wpuS3Pi8x4xMMyde",
+    "doxcnaVw26RbJOAkjPdWwLr00Yc",
+    "doxcnvd9FKhC7pvym7EZZ0de6bf",
+    "doxcnr8P3lsjF6ZPu9gwmUVZ4ff",
+    "doxcnEIE08d6UYhENDbND92R79b",
+    "doxcnKR0Kh7a74KM2NCOG2BHCLc",
+    "doxcnQimE91xWEDtCiVbIN0bLRd",
+    "doxcnWfnZOo89Y1iILMXiKQyYPh",
+    "doxcnTKcnZJ0JqcMbVs9mye0qee",
+    "doxcnBC1Apkz09oy383p9nTimRd",
+    "doxcnY1wzGeroG0WaROVfSTanig",
+    "doxcnmiblHBhpJQq5onycevrsJh",
+    "doxcnaqW39hzVc8JIMa61Py9uwd",
+    "doxcnKXDn5mE4abP7e4FomfrjIh",
+    "doxcnI7IvpvvqiGCeyXC9Oj9jTl",
+    "doxcnll4RtsrAquPKb2S8uNVTwe",
+    "doxcnQlddoWjnZxtvcxT71JmIJg",
+    "doxcn42i6GYPtyMNMmyiEcYvE8d",
+    "doxcnuSKx05xbPeehGgJYAvREHf",
+    "doxcnZ9RIj4BH2bb9bJjO9Jc27f",
+    "doxcnDOwVsMk8zxhwNlxTVUCgjd",
+    "doxcnuQ6Euz20ZJyCIzYq6X7Uxf",
+    "doxcnK3EMBuOjaHk9STbxkMDygc",
+    "doxcnWqozve4k5SiRLqiGNLflaf",
+    "doxcnVMnfAGqVplCkAmygXSoKFe",
+    "doxcn7doFJP7sRPuvIaF3DFgKcb",
+    "doxcnzH4Ms3iYkbpjKUdQ3oNeqd",
+    "doxcnFsu1cFE4OzaCHXucvpE6JV",
+    "doxcn0LhVW25A2E3zUlzPyJhNDd",
+    "doxcnJUSY8lt87AbVDyByEOdAFe",
+    "doxcntKvXnn8LMdeeZROvZJEZIc",
+    "doxcnicAeoGUmRFQSnnN5sHMHOe",
+    "doxcnxHceQAf1gdhXpYtZmsfSQb",
+    "doxcnkSJqQJHSHiBfY9xUD3dAed",
+    "doxcnnokXAagXFmB8mzsjLwzs1b",
+    "doxcngnWmsP9txdcsWpgCRHGAFd",
+    "doxcnhofA1KScElbuKXu6XNKLg2",
+    "doxcn6On0NuCfTqDnJpEavvcSXd",
+    "doxcnjoAc2Dhdk6XWHqTZILkdfg",
+    "doxcnYqbIA65jvTKaSvpjinHnC4",
+    "doxcnBUvrDRBK9khrFjNTbWMkre",
+    "doxcnKecHIPTkzLdXXi7R29JFyb",
+    "doxcn9PWXbRfJTCvNvHg9ToxDTh",
+    "doxcnHHNnL2pqd7J44WTJ5D0Bld",
+    "doxcnx30ItYDzEFgY3h4i9Vw0Wb",
+    "doxcnrIHab3So6rdB17EGrsBEWi",
+    "doxcnJobfwHdm8JQrrXEz6uvWTe",
+    "doxcnJJP3kpdMDhT69Kxfu0PhDe",
+    "doxcnRXDXFLSmzmRvlVECIjiY9g",
+    "doxcngW3kiYlcSAxUygONmYkj2b",
+    "doxcnjc9iiyxsN0auPM7ZQY9d9b",
+    "doxcnjlHw0psuApuL1SzXkYg095",
+    "doxcndPrw8VTrWXUGYObfCydVyd",
+    "doxcnT8F9JzkeXbTQNzQ9IQN5sf",
+    "doxcnVQVv0kHAn4JF94XewkpO4f",
+    "doxcntMGiYKqunB74dWW5zQt7Cc",
+    "doxcn8sxEuJFwovVof5mzixdEIc",
+    "doxcnPVDxkSBELnwiaw3JEfboEf",
+    "doxcnfBjmGcebLNnDuAj5nTlgYg",
+    "doxcnfjUJps7Spgn5suekmhylRb",
+    "doxcnFPZh08rgZLc22fonD4oE6g",
+    "doxcn7B9WAquuKUz2gvQnmyctoe",
+    "doxcnGAg5yqNjGLDbPvX0oBi8Fb",
+    "doxcn7VYUcMvgaj83wu4pSab2i0",
+    "doxcnXtCXWAn3c43vCD3U7e4SUJ",
+    "doxcnXNodWYK5l4SSJxtOpHgmrd",
+    "doxcnuUVErHlEFEx4aC21MaK56c",
+    "doxcnHb6GeD9IS4TDWaWGMw7sKQ",
+    "doxcnw9AGeNJnFJqknHAJxGIUrg",
+    "doxcndj4fBUNRqGDf1e8p524cLd",
+    "doxcnqV6vgeBWpIPE6a2GaK2Kdt",
+    "doxcnXFNMDbNR6k2L1AP26EEDRe",
+    "doxcnGci7CbLkDWxgIpB7EIjmGW",
+    "doxcnFxg0XtZ1YQviwemG67xWRe",
+    "doxcnVvpy0po7nZGPSnyAtRB73g",
+    "doxcn0vaHOUEUebkIXGaz63mDne",
+    "doxcnYHmnXLahca6ty0vxV8YcLe",
+    "doxcnMxaKowHZmNfCkwXgYh7kjm",
+    "doxcnlJmWKQ4IVz8UVDAa3S4szd",
+    "doxcna2yOxAkh4Utquq4EQiwO6b",
+    "doxcn7ujQkp8YtZVZ9rs49HcQpg",
+    "doxcnTrshigrhv0LU180vaS14SZ",
+    "doxcnAF9aoV2lQU20SlgGDHtALb"
+   ],
+   "align": "",
+   "text": {
+    "0": "9. 接口文档-其他接口"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn6On0NuCfTqDnJpEavvcSXd": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnVvpy0po7nZGPSnyAtRB73g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnnokXAagXFmB8mzsjLwzs1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnvd9FKhC7pvym7EZZ0de6bf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQlddoWjnZxtvcxT71JmIJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例(失败)："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnXFNMDbNR6k2L1AP26EEDRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：查询首页线索、商机的概览数据"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnaVw26RbJOAkjPdWwLr00Yc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于用户登录轻客管家项目，登录完毕后，系统下发JWT令牌。 "
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnll4RtsrAquPKb2S8uNVTwe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"id\": 2,\n        \"username\": \"zhangwuji\",\n        \"name\": \"张无忌\",\n        \"image\": \"https://java-ai.oss-cn-beijing.aliyuncs.com/2.png\",\n        \"roleLabel\": \"user_normal\",\n        \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJ6aGFuZ3d1amkiLCJuYW1lIjoi5byg5peg5b-MIiwiZXhwIjoxNzQ3MzQwNDY1fQ.BVzOz0f7HUzQ-GjO_gZCyfjPQL4vcwJbSgUvZJrWPYo\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+bh*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrIHab3So6rdB17EGrsBEWi": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "日志列表"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnuSKx05xbPeehGgJYAvREHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwtRd0DCVOG5ZAX3wWJCRgf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn7VYUcMvgaj83wu4pSab2i0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnQimE91xWEDtCiVbIN0bLRd": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_mnFvTP"
+  },
+  "doxcnWfnZOo89Y1iILMXiKQyYPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcntKvXnn8LMdeeZROvZJEZIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：上传图片接口"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnAF9aoV2lQU20SlgGDHtALb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFxg0XtZ1YQviwemG67xWRe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnkuyh66wpuS3Pi8x4xMMyde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHHNnL2pqd7J44WTJ5D0Bld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMxaKowHZmNfCkwXgYh7kjm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTrshigrhv0LU180vaS14SZ": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"clueTotal\": 9,\n        \"clueWaitAllot\": 3,\n        \"clueWaitFollow\": 3,\n        \"clueFollowing\": 1,\n        \"clueFalse\": 0,\n        \"clueConvertBusiness\": 2,\n        \"businessTotal\": 2,\n        \"businessWaitAllot\": 2,\n        \"businessWaitFollow\": 0,\n        \"businessFollowing\": 0,\n        \"businessFalse\": 0,\n        \"businessConvertCustomer\": 0\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|h+bk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndPrw8VTrWXUGYObfCydVyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：queryString"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlYlPJmCrclgz8kqHWkrNig": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "登录"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn42i6GYPtyMNMmyiEcYvE8d": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 0,\n    \"msg\": \"用户名或密码错误\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1l*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn8sxEuJFwovVof5mzixdEIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/logs?page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBC1Apkz09oy383p9nTimRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuQ6Euz20ZJyCIzYq6X7Uxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnw9AGeNJnFJqknHAJxGIUrg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnxHceQAf1gdhXpYtZmsfSQb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnVQVv0kHAn4JF94XewkpO4f": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_BrnhEV"
+  },
+  "doxcnr8P3lsjF6ZPu9gwmUVZ4ff": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnicAeoGUmRFQSnnN5sHMHOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjc9iiyxsN0auPM7ZQY9d9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKecHIPTkzLdXXi7R29JFyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnfjUJps7Spgn5suekmhylRb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcngnWmsP9txdcsWpgCRHGAFd": {
+   "type": "sheet",
+   "sheet": "O1NusAoxsh0MRVtRzBmci010nTc_iowkmO"
+  },
+  "doxcnJUSY8lt87AbVDyByEOdAFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndj4fBUNRqGDf1e8p524cLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/report/overview"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhofA1KScElbuKXu6XNKLg2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnx30ItYDzEFgY3h4i9Vw0Wb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0LhVW25A2E3zUlzPyJhNDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/upload"
+   },
+   "runs": {
+    "0": "*0+5*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFPZh08rgZLc22fonD4oE6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVMnfAGqVplCkAmygXSoKFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkSJqQJHSHiBfY9xUD3dAed": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：multipart/form-data"
+   },
+   "runs": {
+    "0": "*0+5*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnzH4Ms3iYkbpjKUdQ3oNeqd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "文件上传"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnEIE08d6UYhENDbND92R79b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnK3EMBuOjaHk9STbxkMDygc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnaqW39hzVc8JIMa61Py9uwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnYHmnXLahca6ty0vxV8YcLe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnqV6vgeBWpIPE6a2GaK2Kdt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuUVErHlEFEx4aC21MaK56c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPVDxkSBELnwiaw3JEfboEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/logs?page=1&pageSize=10&operateUserName=林冲"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTKcnZJ0JqcMbVs9mye0qee": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"username\": \"jinyong\",\n    \"password\": \"123456\"\n}"
+   },
+   "runs": {
+    "0": "*0|3+1i*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnXtCXWAn3c43vCD3U7e4SUJ": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 8,\n        \"rows\": [\n            {\n                \"id\": 7,\n                \"operateUserId\": 8,\n                \"operateTime\": \"2025-08-06T17:49:51\",\n                \"className\": \"com.qk.controller.RoleController\",\n                \"methodName\": \"deleteRole\",\n                \"methodParams\": \"[8]\",\n                \"returnValue\": \"Result(code=1, msg=success, data=null)\",\n                \"costTime\": 21,\n                \"operateUserName\": \"林冲\"\n            },\n            {\n                \"id\": 6,\n                \"operateUserId\": 8,\n                \"operateTime\": \"2025-08-06T17:49:49\",\n                \"className\": \"com.qk.controller.RoleController\",\n                \"methodName\": \"updateRole\",\n                \"methodParams\": \"[Role(id=8, name=测试666777, label=666777, remark=6666777, createTime=2025-08-06T17:49:45, updateTime=2025-08-06T17:49:45)]\",\n                \"returnValue\": \"Result(code=1, msg=success, data=null)\",\n                \"costTime\": 13,\n                \"operateUserName\": \"林冲\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|u+ui*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

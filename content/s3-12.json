@@ -1,0 +1,4473 @@
+{
+ "page": "C6Lydeu0MoFnXYxWhOXcxANvnug",
+ "blocks": {
+  "doxcnF9p4x0pxaEnKDea44rnSxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们就按照这样的顺序来思考、分析需求。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnudiXMVGVrvhqFRxiNZj51g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Node和Edge取决于业务流程，我们需要梳理业务流程，按照业务边界来划分职责，形成一个个Node，然后按业务流程顺序来定义节点执行顺序，这就是Edge。所以只要分析清楚了业务流程，Node和Edge就确定了。"
+   },
+   "runs": {
+    "0": "*0+2x"
+   },
+   "styles": {}
+  },
+  "doxcn4oe2LeovwEM6YEt40Zvh0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPVX1mgqJulZ8IN76QDMaoN": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "理赔咨询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnXqdg7ehpG79c428JGOCBgg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "能力"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnMcKjgoBb3DB7vaLM5wp1Jc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcncLJG22sMACYJdCBF6PwFJu": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "意图识别"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnJq2Aa1OO54IuXfZwOn8fLf": {
+   "type": "table",
+   "columns_id": [
+    "col6271cfd5-7cea-45cd-b1a8-4b121e466e3f",
+    "colbd08a4b8-9113-4819-be50-82a4a8c6c08b"
+   ],
+   "rows_id": [
+    "row54350da0-6cf6-471a-825d-d13b489f76d6",
+    "row9930c94f-9db1-486f-a411-26913970c048",
+    "row3ec329be-c37a-4bba-b929-e818345662b6",
+    "rowda862fb1-4186-4c01-8c78-0dc254301c9b",
+    "row3cdcd16f-40a9-4804-aee6-c023e37a7180",
+    "rowc61eef25-065e-4f38-87d5-6d1097ff8381",
+    "row8b77ffaa-9672-4110-bcc0-e5793aaccae7"
+   ],
+   "cell_set": {
+    "row3cdcd16f-40a9-4804-aee6-c023e37a7180col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWuoQyQxgrZ722aVnW8iCed"
+    },
+    "row3cdcd16f-40a9-4804-aee6-c023e37a7180colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnf6cpHih22gju7oLh8GDN8b"
+    },
+    "row3ec329be-c37a-4bba-b929-e818345662b6col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPv7iRThrUI5UfDDPvatpje"
+    },
+    "row3ec329be-c37a-4bba-b929-e818345662b6colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "block_id": "doxcnGfNsfxzLaeFc6LRuwaUgxb",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row8b77ffaa-9672-4110-bcc0-e5793aaccae7col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwP9yE8TbhFduIVe7LN3eEd"
+    },
+    "row8b77ffaa-9672-4110-bcc0-e5793aaccae7colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnImTl8hBD914BHdD20uAwzc"
+    },
+    "rowda862fb1-4186-4c01-8c78-0dc254301c9bcol6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "block_id": "doxcnZxXKHtMzYDTyT7q8jFbauf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowda862fb1-4186-4c01-8c78-0dc254301c9bcolbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZsla3v9xSzRAVTnAG2oDpc"
+    },
+    "row9930c94f-9db1-486f-a411-26913970c048col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcneKCE95zkxMMgsnJ191AhWd"
+    },
+    "rowc61eef25-065e-4f38-87d5-6d1097ff8381col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnyjer9VCiNRad9D7bJtMyxc"
+    },
+    "row54350da0-6cf6-471a-825d-d13b489f76d6col6271cfd5-7cea-45cd-b1a8-4b121e466e3f": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnx5As5ZWR81vXw4UbT51fvf"
+    },
+    "row54350da0-6cf6-471a-825d-d13b489f76d6colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnHA1sNlilGZECQPX50brK3c"
+    },
+    "row9930c94f-9db1-486f-a411-26913970c048colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnRwEXwJ6vlBhhYPwJkeHHMb"
+    },
+    "rowc61eef25-065e-4f38-87d5-6d1097ff8381colbd08a4b8-9113-4819-be50-82a4a8c6c08b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnOQ2q0Knob4wEs52II5AkPc"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnNVfBiavcAyvM4kVmcQDs4d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "轮次统计：统计闲聊轮次，超过一定轮次后回复固定模版，不再模型回复。如果上一轮不是闲聊，则重置次数"
+   },
+   "runs": {
+    "0": "*0*1+4*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcna6IV7SeAi0DtjlKdF14Tuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBcMGkWWLPl5CVxF7FvlB1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，每个流程都很复杂，理论上都应该由独立的智能体来完成。因此，当用户请求进入agent-service，我们需要判断用户意图，交给不同的工作流去处理。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "doxcnHhVwmRWWNyUTTJEozWDnbd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from collections.abc import AsyncIterator\nfrom aiostream import stream as astream\nfrom fastapi.sse import ServerSentEvent\nfrom langchain_core.messages import HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.modules.chat.schemas import ChatRequest\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom app.modules.chat_thread.repository import ChatThreadRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\nclass ChatService:\n    def __init__(self, session: AsyncSession, agent: CompiledStateGraph):\n        self.repository = ChatThreadRepository(session)\n        self.agent = agent\n\n    async def stream_chat(\n        self,\n        user_id: int,\n        request: ChatRequest,\n    ) -> AsyncIterator[ServerSentEvent]:\n        # 1.校验会话是否属于当前用户\n        thread = await self.repository.find_owned(\n            request.thread_id,\n            user_id,\n        )\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.校验通过后，调用Agent\n\n        # 2.1.准备Agent输入\n        _input = {\"messages\": [HumanMessage(content=request.message)]}\n        config = {\"configurable\": {\"thread_id\": str(request.thread_id)}}\n\n        # 2.2.使用v3协议获取异步事件流\n        stream = await self.agent.astream_events(\n            _input,\n            config,\n            version=\"v3\",\n        )\n\n        # 2.3.只读取消息中的文本增量\n        async def stream_messages():\n            async for message in stream.messages:\n                async for text in message.text:\n                    yield ServerSentEvent(data=text, event=\"message\")\n\n        # 2.4.判断是否有subgraphs事件\n        async def stream_subgraphs():\n            async for sub_stream in stream.subgraphs:\n                async for message in sub_stream.messages:\n                    async for text in message.text:\n                        yield ServerSentEvent(data=text, event=\"message\")\n\n        # 2.5.合并Message处理和subgraphs事件处理\n        merged = astream.merge(stream_messages(), stream_subgraphs())\n        async with merged.stream() as streamer:\n            async for event in streamer:\n                yield event\n\n        # 2.6.返回结束标识\n        yield ServerSentEvent(data=\"[DONE]\", event=\"done\")"
+   },
+   "runs": {
+    "0": "*0|n+nf*0+8*0*1+g*0|1+1*0*1+8*0|7+4v*0+8*0*1+h*0|2+2*0*1+n*0|1+1*0*1+8*0|3+3t*0+8*0*1+j*0|1+1*0*1+8*0|6+3b*0*2+8*0*1*2+h*0|1+1*0*1*2+8*0*2+s*0|1+1*0*2+1d*0|1+1*0*2+1b*0|1+1*0*2+1x*0|2+2*0*2+8*0*1*2+m*0|1+1*0*1*2+8*0*2+t*0|1+1*0*2+1h*0|1+1*0*2+1l*0|1+1*0*2+1f*0|1+1*0*2+21*0|2+2*0*2+8*0*1*2+v*0|1+1*0*1*2+8*0*2+1p*0|1+1*0*2+1b*0|1+1*0*2+14*0|1+1*0*2+r*0|2+2*0+8*0*1+c*0|1+1*0*1+8*0+1e"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHsWUxphT70ZfLT1uAnSDfg": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnrF1ZGo6k31aK9xRwvOgOrc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal\n\nfrom langchain_core.messages import AIMessage\nfrom langgraph.checkpoint.postgres.aio import AsyncPostgresSaver\nfrom langgraph.graph import END, START, StateGraph\nfrom langgraph.types import Command\n\nfrom app.agents.schemas import (\n    InsuranceAgentState,\n    RouteResult,\n    Intent\n)\n\n\n# 一、定义节点\n\n# 1.路由节点\nasync def route_node(\n    state: InsuranceAgentState,\n) -> Command[Intent]:\n    \"\"\"意图识别节点，后续再完善\"\"\"\n    \n    # 1.获取active_workflow，也就是上一轮会话的工作流\n    previous_workflow = state.get(\"active_workflow\", \"\")\n    \n    # 2.记录上轮工作流、本轮工作流\n    intent = \"chitchat\"\n    return Command(\n        update={\n            \"previous_workflow\": previous_workflow,\n            \"active_workflow\": intent\n        },\n        goto=intent,\n    )\n\n\n# 2.闲聊节点\nasync def chitchat_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"你好，今天想聊点什么？\")]}\n\n\n# 3.保险推荐节点\nasync def recommendation_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"保险推荐工作流暂未接入。\")]}\n\n\n# 4.理赔节点\nasync def claim_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"理赔工作流暂未接入。\")]}\n\n\n# 5.人工节点\ndef human_handoff_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"已记录转人工请求，后续可接入人工客服系统。\")]}\n\n\n# 6.fallback节点\ndef fallback_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"我还不能确定你的需求，请说明是想咨询保险、推荐方案还是办理理赔。\")]}\n\n# 二、定义主Graph\ndef init_insurance_orchestrator(\n    checkpointer: AsyncPostgresSaver,\n):\n    \"\"\"初始化保险顾问主Graph\"\"\"\n\n    builder = StateGraph(InsuranceAgentState, )\n    builder.add_node(\"route\", route_node)\n    builder.add_node(\"chitchat\", chitchat_node)\n    builder.add_node(\"recommendation_plan\", recommendation_node)\n    builder.add_node(\"claim\", claim_node)\n    builder.add_node(\"human_handoff\", human_handoff_node)\n    builder.add_node(\"fallback\", fallback_node)\n\n    builder.add_edge(START, \"route\")\n    builder.add_edge(\"chitchat\", END)\n    builder.add_edge(\"recommendation_plan\", END)\n    builder.add_edge(\"claim\", END)\n    builder.add_edge(\"human_handoff\", END)\n    builder.add_edge(\"fallback\", END)\n\n    return builder.compile(checkpointer=checkpointer)"
+   },
+   "runs": {
+    "0": "*0|e+8t*0*1+8*0|2+2*0*1+8*0|4+25*0+4*0*1+i*0|2+6*0+4*0*1|1+z*0+4*0*1|1+1h*0+4*0*1|1+1*0+4*0*1+h*0|1+1*0+n*0*1|1+1*0+4*0*1|1+g*0+4*0*1|1+d*0+4*0*1|1+1c*0+4*0*1|1+y*0+4*0*1|1+7*0+4*0*1|1+h*0+4*0*1+1*0|3+3*0*1+8*0|5+38*0*1+a*0|5+3f*0*1+8*0|5+34*0*1+8*0|5+3h*0*1+e*0|4+3m*0*1+c*0|4+23*0+4*0*1+j*0|2+2*0*1+4*0|f+gd*0+1h"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnELj7Sx9iRA8XaEFK0NHDqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RecommendationPlan：保险方案推荐节点"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnEB8UsTED4jfz3mWNIIb2Pg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJOgk2HmCacNcVZJFVaWYuh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chitchat"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcndaUJgzitlOvTZqrWcFnuKd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "我们需要把主Graph交给FastAPI管理，注入app.state中，这样对话接口就会以主Graph作为Agent入口。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+9*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhdPGD3JhBeArK8lV7xLmNf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Thinking In LangGraph"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnyjer9VCiNRad9D7bJtMyxc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnPVX1mgqJulZ8IN76QDMaoN"
+   ]
+  },
+  "doxcn0jYsBXIB9gANuVS3Cphuke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "subgraphs：子Graph消息流"
+   },
+   "runs": {
+    "0": "*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnb2GPmg2uJaREtzfWdirtud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfRS5AXyI0ap2Vdj1rtxrOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvry3KtNhKmN4ZOkzdM8Hee": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "AI 查询用户保单、解释条款、说明理赔流程、查询理赔进度。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn1blWH4dqHYVusFYZ6sJ4Bd": {
+   "type": "callout",
+   "children": [
+    "doxcnnMtgtBhKn3HkqrbarEATnd"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "doxcnRUGuQY17naQ1G1Gr38jiih": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "主Graph"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcndw7cZ60dvfIABLtsbbGjdu": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcni2IVhyk9b29ihAFBnZRRwh": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnrBQEttcvQdYV2y7n2MqqSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说，我们需要分别从stream中获取不同类型的事件，按事件类型分别async for处理："
+   },
+   "runs": {
+    "0": "*0+c*0*1+6*0+i*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnI2Kz2fbgd3isNvOQr9tzoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkEOLrkEVHWcO4l9zDxoDjg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents.schemas.py，补充意图类型、路由结果和主Graph的State："
+   },
+   "runs": {
+    "0": "*0+1*0*1+l*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntsfO9UVq6MFEenPDbcq0mg": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnGfNsfxzLaeFc6LRuwaUgxb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHvB09VnbRmNS4hsgXZOTTb"
+   ]
+  },
+  "doxcn6acKVw54d4FeS16MlUjdWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Claim：理赔咨询节点"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn76p2FjhKqo0Xt7flritEif": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "生命周期管理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnCn1pDzTwqbva63kgrOpSA7": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义stream处理逻辑"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnNMFFdcCqyF6C9gSFUEco4g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "人工"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnjp4WDHmGrYPdCbZugUmXKg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "然后修改app.agents.orchestrator.py，用保险顾问子Agent替换临时的recommendation_node："
+   },
+   "runs": {
+    "0": "*0+4*0*1+q*0+h*0*1+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnxzJ0jStj31r5tkjw7UEVLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4b0uHTIvb8rUizZ7HSPC1b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "stream处理subgraph消息"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnr7T34pp3btfhJZTPK4WErf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfpFr73NYLt4ik7CiMb1T3f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "previous_workflow：上一轮工作流"
+   },
+   "runs": {
+    "0": "*0*1+h*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnF7rrjxQUX4XmWgHDikf3Kd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZXMlhtGLGqz7p85sDOS6of": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "接下来按照前面的分析，在现有app.agents包中定义主Graph。主Graph只负责意图识别和工作流编排，具体业务由不同的子Agent或子Graph完成。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+a*0+1j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnbSxeQaDMvZns7V8jPReiBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndwsg3fWRXkupBnLw9YA0Fh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险推荐方案没有人工确认"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn0lLgj9J6Q8rZCFpELZQWig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFhyGOjHky5orIcGhAqbtJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPRWzugEeQ7LyDSkfIJhBxe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Route：意图识别路由节点"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnPv7iRThrUI5UfDDPvatpje": {
+   "type": "table_cell",
+   "children": [
+    "doxcnO4dBYOqrEgBPAaM3g06m4M"
+   ]
+  },
+  "doxcnVKzWjTyoTvmUmwsVfZMmXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngkEZwzAmq2zKAmSx2uQ2qd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain.agents import create_agent\nfrom langchain.chat_models import init_chat_model\n\nfrom app.agents.tools import (\n    query_candidate_products,\n    query_product_clause,\n)\nfrom app.core.config import settings\nfrom app.core.logging import get_logger\n\nlogger = get_logger(__name__)\n\n\nSYSTEM_PROMPT = \"\"\"\n你是“安心保”的智能保险顾问。你可以帮助用户推荐保险，回答用户保险条款问题。\n- 当信息不足时，应先询问用户基本信息，形成用户画像。\n- 然后查询候选产品，根据用户画像，推荐合适的保险组合，与用户确认后，调用工具保存方案。\n\n- 用户询问保险产品的条款问题时，调用query_product_clause查询对应产品的保险条款，再根据检索结果回答。\n- 你的回答必须是基于检索到的保险条款，不要编造保险条款中没有的信息。如果没有相关条款，如实告知用户。\n- 回答中的每个事实陈述必须紧跟[source_id]的引用标记。例如：这款产品的等待期为180天。[ref-001]\n- 回答要简短、精确，不要长篇大论。\n\"\"\"\n\n\ndef init_insurance_advisor():\n    \"\"\"初始化保险咨询与推荐子Agent\"\"\"\n\n    model = init_chat_model(\n        model=settings.llm.chat_model,\n        model_provider=\"deepseek\",\n        api_key=settings.llm.api_key,\n        extra_body={\"thinking\": {\"type\": \"disabled\"}},\n    )\n    return create_agent(\n        model=model,\n        tools=[\n            query_candidate_products,\n            query_product_clause,\n            save_insurance_plan,\n        ],\n        system_prompt=SYSTEM_PROMPT,\n        checkpointer=True,\n    )"
+   },
+   "runs": {
+    "0": "*0|p+hc*0*1+t*0|1+1*0*1+q*0|2+2*0*1+s*0|1+1*0*1+12*0|1+1*0*1+y*0|1+1*0*1+11*0|1+1*0*1+1i*0|1+1*0*1+5*0|1+1*0*1+o*0|1+1*0*1+k*0|1+1*0*1+f*0|1+1*0*1+11*0|1+1*0*1+x*0|1+1*0*1+w*0|1+1*0*1+a*0|1+1*0*1+10*0|1+1*0*1+q*0|1+1*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmWEjEoyuVeASAs0Rx2fnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在重启服务，已经可以实现基本的对话调用了，虽然回复消息都是假的。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnD1z4gWo2CPQhV81HC5f53c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "闲聊"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnAPWh8QUAUc2tx9MUNdgLpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBWYgThAfiLzR3I6YhPtFVb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Graph结构"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnEBGJv2sQUwD2a01CpgKBpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHLQc1Qm8nk8cDZBBfJS0WN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVjhR605rQUHxPiLKbiZcQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbVN235mc6bGRof8jN2bGof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要处理子Graph的消息流必须用stream.subgraphs来获取。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+g*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnELVijWtxJxEBJcLGZ2xWd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "一些复杂问题最终还是要由人工来解决"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnALcPYRqGtKCNEvCujt1egd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chitchat_count：闲聊次数"
+   },
+   "runs": {
+    "0": "*0*1+e*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnviQN1zDzOS6CL8z4W5dVAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxz1oN0bwp3dn7GakcUD2Hb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.agents.chitchat import init_chitchat_agent\n\n\ndef init_insurance_orchestrator(\n    checkpointer: AsyncPostgresSaver,\n):\n    \"\"\"初始化保险顾问主Graph\"\"\"\n\n    builder = StateGraph(\n        InsuranceAgentState,\n        context_schema=InsuranceAgentContext,\n    )\n    builder.add_node(\"route\", route_node)\n    builder.add_node(\"chitchat\", init_chitchat_agent())\n    builder.add_node(\"recommendation_plan\", recommendation_node)\n    builder.add_node(\"claim\", claim_node)\n    builder.add_node(\"human_handoff\", human_handoff_node)\n    builder.add_node(\"fallback\", fallback_node)\n\n    builder.add_edge(START, \"route\")\n    builder.add_edge(\"chitchat\", END)\n    builder.add_edge(\"recommendation_plan\", END)\n    builder.add_edge(\"claim\", END)\n    builder.add_edge(\"human_handoff\", END)\n    builder.add_edge(\"fallback\", END)\n\n    return builder.compile(checkpointer=checkpointer)"
+   },
+   "runs": {
+    "0": "*0*1+1f*0|d+6z*0+x*0*1+l*0|d+cp*0+1h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnz368kCw31aWRDYhr2FuPwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地小模型：交给本地小模型去做意图识别"
+   },
+   "runs": {
+    "0": "*0*1+5*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnsu6s1Zs6qr8kOZ3pB1kiWY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8txZGNSedfczgKappf0Bzg": {
+   "type": "image",
+   "align": "center",
+   "src": "09b0ed5bb31ed5a29dc10585.webp",
+   "width": 951,
+   "height": 546,
+   "caption": {}
+  },
+  "doxcnVHBLmHjHI8Se7IpS2721Zf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险智能客服的职责很多，包括："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcniWCvYTvJjgobtd0JxV0XGo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前保险顾问对接的是insurance_advisor，但现在又了主Graph了，就必须对接主Graph，insurance_advisor只是其中一个子Agent."
+   },
+   "runs": {
+    "0": "*0+a*0*1+h*0+q*0*1+h*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn8mabAwLXfCmJ2YUG9sAjjh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "闲聊"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnIsFegcaxPWZ0Hq63HnXaTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于闲聊工作流需要记录闲聊轮次，还需要根据上一轮工作流判断是否要重置闲聊次数，因此需要信息包括："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnneh6wR58u4YFkveUCnREbd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "用户从方案中的某个产品进入传统投保流程，逐步完成投保演示。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnwMlf91gZdPeyP2d8mzYEPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "闲聊"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnyr1qY1weaL5331vdK4i3Yc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIW2XucMgwtfdN5cSvsST3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFopQBbJL9GHJWZkO2wVSWb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "意图识别完了要更新主Graph的state，记录当前workflow和上一次的workflow"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnpL9adwutZuukyyB1b7d5wc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中包含节点："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnpROLpjf4AAKlx7LEmbtbac": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "chitchat_count只属于闲聊子Agent，因此保存在子图自己的State中。previous_workflow在主Graph的State中已经记录，子Agent的State只要继承父Graph的State即可。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+t*0*1+h*0+1e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntd7GLdxeCqlENy5jM7plhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "claim"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn474S6H0JT4i0kQ6DJSKRDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.main.py中的生命周期函数："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnzAmUNci80gD5LU3boyhWEy": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "State"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbJGsoW7LA76P0VIdPFeSxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcne48UdVIrZOtfDU6BLSl5hA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHvB09VnbRmNS4hsgXZOTTb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "用户与 AI 顾问对话，询问保险产品信息，了解产品"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnGYFx4MdriaThHuC5ssEXXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "human_handoff：转人工"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnUJT61YU6AopbZUQqcNbJWH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZ9p3M03ZR1enk3z8NgjRgg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，需要注意的是，分开写两个async for会导致产生两个事件循环，当第一个事件循环执行完事，所有事件都没了，第二个事件循环拿不到任何数据。所以我们必须想办法让两个async for在一个事件循环中处理。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+9*0+1o*0*1+9*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntPO4mTV41BYHpJ34u2kKsd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "fallback"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn2QKq5bPQ3U7wvmJXlti4Hc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhLurgx30U3JvKlB0rDwx8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoTYjKQoK6WoT415ETGf3Wg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 2.3.只读取消息中的文本增量\nasync def stream_messages():\n    async for message in stream.messages:\n        ...\n\n# 2.4.判断是否有custom事件\nasync def stream_subgraphs():\n    async for event in stream.subgraphs:\n        ...\n            \n# 2.5.合并Message处理和custom事件处理\nmerged = astream.merge(stream_messages(), stream_subgraphs())\nasync with merged.stream() as streamer:\n    async for event in streamer:\n        ..."
+   },
+   "runs": {
+    "0": "*0*1+h*0|5+2d*0*1+j*0|5+2p*0*1+s*0|4+3s*0+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUKe3mBUEZuisOZ3M6a0Ftb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好了，主图的工作流已经搭好了，接下来就是完善其中的细节了。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnqIzRKQsEkUYSfgpXCLhm1j": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqi7fNRNh4wobk8ugogDOne": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询消息历史时看不到引用信息"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnBtDiuklTqzBCrSSheSqBNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于保险客服的职责比较多，把所有功能全都写入一个Agent不太现实，所以我们需要把职责划分清楚，再由一个统一的编排者（Orchestrator）来分配工作给不同的工作流。"
+   },
+   "runs": {
+    "0": "*0+1n*0*1+c*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnHzNE4W39qZCeZ9O4f9Bd51": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后分别定义message和subgraph处理函数，再用aiostream合并为一个stream，示例："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnVaR0rJ2XvoD03DopljmXXf": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnDDkCMbrRNXygOXpky2Sk3b": {
+   "type": "bullet",
+   "children": [
+    "doxcnA8fwoNXx14ZjjLQXkFcCNe"
+   ],
+   "align": "",
+   "text": {
+    "0": "保险组合推荐，基本流程为："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnRNGg67jNUS80GYhjB0gfNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有两种解决方案："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnWgdgjcqpQqg2oYFtMLuzLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，stream的数据格式比较复杂，核心信息有："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnBBQyEn9siOXsfeZ35sMqmb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.agents.insurance_advisor import init_insurance_advisor\n\n\ndef init_insurance_orchestrator(\n    checkpointer: AsyncPostgresSaver,\n):\n    builder = StateGraph(\n        InsuranceAgentState,\n        context_schema=InsuranceAgentContext,\n    )\n    builder.add_node(\"route\", route_node)\n    builder.add_node(\"chitchat\", init_chitchat_agent())\n    builder.add_node(\"recommendation_plan\", init_insurance_advisor())\n    builder.add_node(\"claim\", claim_node)\n    builder.add_node(\"human_handoff\", human_handoff_node)\n    builder.add_node(\"fallback\", fallback_node)\n\n    builder.add_edge(START, \"route\")\n    builder.add_edge(\"chitchat\", END)\n    builder.add_edge(\"recommendation_plan\", END)\n    builder.add_edge(\"claim\", END)\n    builder.add_edge(\"human_handoff\", END)\n    builder.add_edge(\"fallback\", END)\n\n    return builder.compile(checkpointer=checkpointer)"
+   },
+   "runs": {
+    "0": "*0*1+1r*0|c+7u*0+4*0*1+1t*0|c+av*0+1h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFYVmhD8S8AWImzCNPsEymN": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "State"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnITgw276F8ucrvZxiWFl0M6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "意图识别就是让模型根据之前的聊天信息和用户这一次的提问来判断接下来应该做什么。不过，万一模型识别出错了，比如网络故障，我们还要做好兜底方案。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcnsCWSi8nN9iYyQEuA3hNp5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们要统一处理主Graph和子Graph的消息，就可以修改app.modules.chat.service.py，完整代码如下："
+   },
+   "runs": {
+    "0": "*0+w*0*1+r*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn176hQqSh5vzvhcqEHXqBLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnB53ST38ibJLeGh9wB9F7Mf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照之前的分析，主Graph结构如图："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnR0YiCqcRqrLvs01h9EhUwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用stream.subgraphs"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcniIC3KVA52G7libf8BUorhg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "意图识别工具准备完成后，修改app.agents.orchestrator.py中的route_node()，把识别结果写入主Graph的State，并跳转到对应工作流："
+   },
+   "runs": {
+    "0": "*0+e*0*1+q*0+2*0*1+c*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3fHrh1PyEMmQLJE3AgIdtc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# messages类型event\n{\n    \"method\": \"messages\",\n    \"params\": {\n        \"namespace\":\"chitchat\",\n        \"timestamp\": 1787117130112, \n        \"data\": ( # message类型事件，data是tuple格式\n            # tuple的第一个位置可能是dict，也可能是AIMessage（手动返回AIMessage的情况）\n            {\"event\": \"content-block-delta\", \"delta\": {\"type\": \"text-delta\", \"text\": \"你好\"}},\n            {\"thread_id\": \"973773a6-4e67-48f1-973a-6592bbff464b\", ...}\n        ),\n    },\n    \"seq\": 416,\n    \"type\": \"event\"\n}\n\n# custom类型event\n{\n    \"method\": \"custom\",\n    \"params\": {\n        \"namespace\":\"chitchat\",\n        \"timestamp\": 1787117130112, \n        \"data\": {}, # custom类型事件，data格式由事件发起者决定，不确定类型\n    },\n    \"seq\": 416,\n    \"type\": \"event\"\n}"
+   },
+   "runs": {
+    "0": "*0|2+k*0+4*0*1+l*0|6+5g*0+25*0*1+c*0|a+46*0+4*0*1+j*0|8+53*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlsEGEFbF9xZM1TMvu4dLcf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方案二（推荐）"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnO4dBYOqrEgBPAaM3g06m4M": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "产品咨询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWNA13MyWhCi5n3EM00B6EP": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Graph中的chitchat节点现在改为子图，而不是一个函数。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcndt3Rgw1Inr02OS99LVt25e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "handoff"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnjcKGQ3mLZidWIPD34VpJwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuYk29Vu7CjHgJxK7mjSi4d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from collections.abc import AsyncIterator\nfrom fastapi.sse import ServerSentEvent\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph.state import CompiledStateGraph\nfrom langgraph.stream import CustomTransformer\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.modules.chat.schemas import ChatRequest\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom app.modules.chat_thread.repository import ChatThreadRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\nclass ChatService:\n    def __init__(self, session: AsyncSession, agent: CompiledStateGraph):\n        self.repository = ChatThreadRepository(session)\n        self.agent = agent\n\n    async def stream_chat(\n        self,\n        user_id: int,\n        request: ChatRequest,\n    ) -> AsyncIterator[ServerSentEvent]:\n        # 1.校验会话是否属于当前用户\n        thread = await self.repository.find_owned(\n            request.thread_id,\n            user_id,\n        )\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.校验通过后，调用Agent\n\n        # 2.1.准备Agent输入\n        _input = {\"messages\": [HumanMessage(content=request.message)]}\n        config = {\"configurable\": {\"thread_id\": str(request.thread_id)}}\n\n        # 2.2.使用v3协议获取异步事件流\n        stream = await self.agent.astream_events(\n            _input,\n            config,\n            version=\"v3\",\n        )\n\n        async for event in stream:\n            method = event['method']\n            # 判断事件类型，可以是messages、interrupts等等\n            if method == 'messages':\n                data = event['params']['data'][0]\n                if isinstance(data, AIMessage):\n                    yield ServerSentEvent(data=data.text, event=\"message\")\n                elif data.get('delta') and data['delta'].get('text'):\n                    yield ServerSentEvent(data=data['delta'].get('text'), event=\"message\")\n\n        # 2.6.返回结束标识\n        yield ServerSentEvent(data=\"[DONE]\", event=\"done\")"
+   },
+   "runs": {
+    "0": "*0|2+2a*0+1e*0*1+9*0|l+k0*0+8*0*2+g*0|1+1*0*2+8*0|7+4v*0+8*0*2+h*0|2+2*0*2+n*0|1+1*0*2+8*0|3+3t*0+8*0*2+j*0|1+1*0*2+8*0|6+3b*0*1+y*0|1+1*0*1+10*0|1+1*0*1+c*0*2*1+x*0|1+1*0*2*1+c*0*1+o*0|1+1*0*1+1d*0|1+1*0*1+1b*0|1+1*0*1+22*0|1+1*0*1+1x*0|1+1*0*1+2i*0|2+2*0+8*0*2+c*0|1+1*0*2+8*0+1e"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2mxmuRzj3YbelDsClOL51b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8WxoHfApOK8yBYT4h5eqFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "State包含的内容通常是Agent工作过程中的任务状态。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnHYbbilWfMdAaF5HAo3k5wB": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "接入保险推荐Agent"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnKPXROYljK8h5w8nNopRLZf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents包中新建chitchat.py："
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+4*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRTTIkJ9ITiuPtpC77sk7jb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "兜底方案：如果意图识别模型故障，改用备用模型或传统规则识别"
+   },
+   "runs": {
+    "0": "*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWUVwAIYX1Zi8NfB3ZvYLsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnu8Twxm2h85AXUBZNyps4xb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们需要用一个库来合并异步事件流："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnx8zkCI6wYib49tKcPD7gHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8KZLbXdtsOTXFXk9EN3VFd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "最后修改app.agents.orchestrator.py：初始化闲聊子Agent，并用它替换原来的临时闲聊节点。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+q*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnDxs7qSlsg3IwAJDBh2YDBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWuoQyQxgrZ722aVnW8iCed": {
+   "type": "table_cell",
+   "children": [
+    "doxcneBY22j4najbAzMfgpu68ze"
+   ]
+  },
+  "doxcnXOItUO2pxB9EWLNNWyHsGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户与 AI 顾问聊天，但最终要引导到保险产品上"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn0tjVRjTnKRsTgb7w5Z6eic": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "previous_workflow：上一轮对话的工作流"
+   },
+   "runs": {
+    "0": "*0*1+h*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnT7JtLnT7sh3ILgsLSODwbh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "uv add aiostream"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcneKCE95zkxMMgsnJ191AhWd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnwMlf91gZdPeyP2d8mzYEPd"
+   ]
+  },
+  "doxcnwP9yE8TbhFduIVe7LN3eEd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6aQUPmpwAYe9m0QBDzcW1q"
+   ]
+  },
+  "doxcnA9KtRLZlVSS3FklY6kOpag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而要记录上一轮会话工作流就必须记录本轮对话工作流，否则无法得知上一轮会话的工作流。（因为本轮对话的工作流到了下一次会话就是上一次会话的工作流）"
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+i*0*2+s*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnygkB1jfT9f48OnU61iyV4b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "AI 根据用户年龄、预算、职业和需求，不断与用户沟通，最终确定保险组合方案"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnCKwnWLSL8tOV7KqJKxaZsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnImTl8hBD914BHdD20uAwzc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnnELVijWtxJxEBJcLGZ2xWd"
+   ]
+  },
+  "doxcnF7zz9OVD6zuDUVIPGVfC5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "闲聊中出现业务意图：不要继续闲聊，路由到产品咨询、理赔、投保等对应工作流。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnDr2vjRhqnxkh3Llepe2LOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOQ2q0Knob4wEs52II5AkPc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnvry3KtNhKmN4ZOkzdM8Hee"
+   ]
+  },
+  "doxcnZsla3v9xSzRAVTnAG2oDpc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnygkB1jfT9f48OnU61iyV4b"
+   ]
+  },
+  "doxcnuKlAYrjRsPlUTTKo1VUNAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常见的意图识别方案有："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn8gvEJak85kMbGKJjmmy9ug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHCupxJzpydxGC6Obehyrxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.modules.chat.service.py，完整代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+r*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMnI9Rikv8zqBbSpQd6CKmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终工作流如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnhBEEtNQxZqnQyqTVRZqTxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpg13ZB7MKbzIsZDRJAfpNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Edge：边，连接节点"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnsAWaqyEgsIkiOV28ganKsf": {
+   "type": "image",
+   "align": "center",
+   "src": "2449ea3313dd8f59b3f01c3f.webp",
+   "width": 1168,
+   "height": 673,
+   "caption": {}
+  },
+  "doxcn3EKr5Ws2ZCQq77bcVVDdRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUEAjjhOpl292WvAbYWizdd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWFUZ4dZlmhQjz15YbWXGaf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Chitchat工作流"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnvIp2yVxusvFFprsbS3J5Mg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于父Graph来说，记录整个Graph的历史消息是必须的，然后其核心任务是意图识别，而意图识别还需要知道上一轮激活的工作流是哪一个。因此，父Graph至少需要这些信息："
+   },
+   "runs": {
+    "0": "*0+l*0*1+4*0+d*0*1+4*0+b*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnzDVDmI2kfEwzvrEZRZCeL8": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import re\nfrom typing import Literal\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\n\nfrom app.agents.schemas import RouteResult\nfrom app.core.config import settings\nfrom app.core.logging import get_logger\n\nlogger = get_logger(__name__)\n\n\nSYSTEM_PROMPT = \"\"\"\n你是保险商城智能客服的意图识别节点，请判断用户消息应该交给哪个工作流。\n\nintent只能从以下选项中选择：\n- recommendation_plan：保险产品咨询、产品条款、保险推荐、方案管理和投保咨询\n- claim：报案、理赔责任、理赔材料、理赔流程和理赔进度\n- human_handoff：投诉、高风险问题或用户明确要求人工服务\n- chitchat：与保险业务无关的普通聊天\n- fallback：无法判断用户意图\n\"\"\".strip()\n\nclass IntentRouter:\n\n    def __init__(self) -> None:\n        model = init_chat_model(\n            model=settings.llm.chat_model,\n            model_provider=\"deepseek\",\n            api_key=settings.llm.api_key,\n            extra_body={\"thinking\": {\"type\": \"disabled\"}},\n        )\n        self.model = model.with_structured_output(RouteResult)\n\n    async def route(\n        self,\n        message: str,\n        context: str\n    ) -> RouteResult | str:\n        # 1.简单寒暄优先使用规则处理\n        social_intent = match_social_intent(message)\n        if social_intent:\n            return response_by_social_intent(social_intent)\n\n        # 2.非寒暄消息，交给模型识别\n        try:\n            result = await self.model.ainvoke(\n                [\n                    SystemMessage(content=SYSTEM_PROMPT),\n                    HumanMessage(f\"历史对话信息：{context}\\n用户本轮消息：{message}\\n\"),\n                ]\n            )\n            logger.info(\"模型意图识别完成\", route_result=result)\n            return result\n        except Exception:\n            logger.exception(\"模型意图识别失败\")\n            return RouteResult(\n                intent=\"fallback\",\n                reason=\"模型意图识别失败\",\n            )\n\n# 基于规则的识别是否为寒暄\n\n# 寒暄类型枚举\nSocialIntent = Literal[\"greeting\", \"thanks\", \"goodbye\"]\n# 寒暄的匹配规则\nSOCIAL_PATTERNS = {\n    \"greeting\": (\n        r\"(你|您)?好(呀|啊|哦)?\",\n        r\"嗨\",\n        r\"哈喽\",\n        r\"hello\",\n        r\"hi\",\n        r\"在吗\",\n    ),\n    \"thanks\": (\n        r\"谢谢(你|您)?\",\n        r\"多谢(你|您)?\",\n        r\"感谢(你|您)?\",\n        r\"辛苦了\",\n    ),\n    \"goodbye\": (\n        r\"再见\",\n        r\"拜拜\",\n        r\"先这样\",\n        r\"没事了\",\n    ),\n}\n# 寒暄的固定回复\nSOCIAL_RESPONSES = {\n    \"greeting\": \"您好，我是您的保险顾问，可以帮您咨询产品、推荐方案或办理理赔。\",\n    \"thanks\": \"不客气，后续有保险问题可以随时问我。\",\n    \"goodbye\": \"好的，后续需要帮助时随时联系我。\",\n}\n\ndef normalize_message(message: str) -> str:\n    \"\"\"格式化消息，去掉无效字符\"\"\"\n\n    return re.sub(r\"[\\s，。！？、,.!?~～]\", \"\", message).lower()\n\n\ndef match_social_intent(message: str) -> SocialIntent | None:\n    \"\"\"基于规则匹配的路由\"\"\"\n\n    normalized = normalize_message(message)\n    for intent, patterns in SOCIAL_PATTERNS.items():\n        if any(re.fullmatch(pattern, normalized) for pattern in patterns):\n            return intent\n    return None\n\ndef response_by_social_intent(intent: SocialIntent):\n    \"\"\"根据规则识别出的意图返回固定回复\"\"\"\n\n    return SOCIAL_RESPONSES.get(intent)\n\n\nintent_router = IntentRouter()"
+   },
+   "runs": {
+    "0": "*0|14+rq*0+8*0*1+g*0|1+1*0*1+8*0|4+3o*0+8*0*1+g*0|1+1*0*1+8*0|g+dy*0*1+e*0|2+2*0*1+8*0|2+1l*0*1+9*0|n+9h*0*1+9*0|8+5b*0+4*0*1+i*0|2+2*0*1+4*0|4+3b*0+4*0*1+f*0|2+2*0*1+4*0|7+7c*0+4*0*1+m*0|2+2*0*1+4*0|3+12*0+u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnM2bhjPyBe3kuSgje2Lg4Hg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLNJsWkTzF9BRpAHtfZxPqg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "意图识别工具"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkfZcHMOnMeKaHZniQtGpPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由图可知，主Graph的节点包括："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn06HPMHv3ozJJIoSUf7uyMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneBY22j4najbAzMfgpu68ze": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "产品投保"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnx7hiRCpMFA3hmGCLu6ddOP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDfBlSjqyAHmvoLcKTVLXvD": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Chitchat是一个独立的子Graph，因此拥有自己的State和Graph。它与主Graph共享消息和工作流字段，同时维护私有的闲聊次数。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "doxcnPSZqQ7g5lOBk9miVpswYSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZkUn2G42XupgIztYm0GA6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkYmUwwvkMV5GddSRezWPFe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方案一（了解）"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnsC6e4vgKBDGlGIpuzxhK3u": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "保险组合推荐"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnsQBdR8WYYBf1csaVvcNjrc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnxTgycVlM1Yjuu0m1eALYlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "messages：跨工作流共享的会话消息"
+   },
+   "runs": {
+    "0": "*0*1+8*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFjXVxtP0qxZpTF2uKc5lGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "寒暄识别：匹配到寒暄类对话，直接返回固定的结果"
+   },
+   "runs": {
+    "0": "*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnA0o7nynIEULRHUvrWkrlIh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "嵌入主Graph"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnnMtgtBhKn3HkqrbarEATnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：在企业中，为了降低成本，意图识别会使用微调过的本地小模型，不过咱们项目中暂时都用DeepSeek代替。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnx5As5ZWR81vXw4UbT51fvf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXqdg7ehpG79c428JGOCBgg"
+   ]
+  },
+  "doxcnxZ0Z1wjDkSs4F1ngKbv0Ze": {
+   "type": "image",
+   "align": "center",
+   "src": "36f7fdecbde7cbe521a0bb66.webp",
+   "width": 1119,
+   "height": 546,
+   "caption": {}
+  },
+  "doxcnS14piG3m6f5hNuOzIcFFTb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.agents.orchestrator import init_insurance_orchestrator\n\n\n\n# 生命周期管理（预留）\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    logger.info(f\"【{settings.app.name}】应用启动中...\")\n    from app.infra.database import check_database, close_database\n    from app.rag import close_rag\n    try:\n        # 1.检查业务数据库连接\n        await check_database()\n        # 2.初始化Checkpointer\n        checkpointer = await init_checkpointer()\n        # 3.初始化保险顾问Agent\n        app.state.agent = init_insurance_orchestrator(checkpointer)\n        yield\n    finally:\n        logger.info(\"应用关闭中... \")\n        # 3.关闭RAG资源\n        close_rag()\n        # 4.关闭Checkpointer连接池\n        await close_checkpointer()\n        # 5.关闭SQLAlchemy连接池\n        await close_database()"
+   },
+   "runs": {
+    "0": "*0*1+1r*0|4+4*0*2+c*0|7+5z*0+8*0*2+d*0|1+1*0*2+8*0|1+n*0+8*0*2+j*0|1+1*0*2+8*0|1+15*0+8*0*2+g*0|1+1*0*2+8*0+i*0*1+15*0|4+1p*0+8*0*2+b*0|1+1*0*2+8*0|1+c*0+8*0*2+l*0|1+1*0*2+8*0|1+r*0+8*0*2+j*0|1+1*0*2+8*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1pjONamz3uKw7BFi1VT83b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当识别出用户意图是与业务无关的开放式闲聊时，不能浪费宝贵的Agent资源，所以通常都是给一些礼貌性的回复即可。比较常见的做法是："
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnEpLqYccONA53rp8y06RK0d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ChitChat：闲聊节点"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnRwEXwJ6vlBhhYPwJkeHHMb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXOItUO2pxB9EWLNNWyHsGh"
+   ]
+  },
+  "doxcnf6cpHih22gju7oLh8GDN8b": {
+   "type": "table_cell",
+   "children": [
+    "doxcnneh6wR58u4YFkveUCnREbd"
+   ]
+  },
+  "doxcnxwL3ingUpe2sx0OlJXD8Ub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理赔咨询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn1GCOdWrx1n4arW1FjjDTQe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "app.modules.chat.router.py和依赖注入逻辑不需要修改。它们只依赖request.app.state.agent是一个可运行的Graph，并不关心内部节点如何实现。"
+   },
+   "runs": {
+    "0": "*0*1+q*0+i*0*1+n*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBQbqcnzkrQaexKrhoKb1Ke": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnPjRYsnTLl64NS8ahRfqV2b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "route"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn5PDDET4E2sXfDEyuQhsykc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHOndKZhIJkmiyez8VPC6fe": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "完善保险推荐Agent（了解）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnnZ6FNXXaxzZom1EuThPI2e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal\n\nfrom langgraph.graph import MessagesState\nfrom pydantic import BaseModel, Field\n\n# 路由意图常量\nIntent = Literal[\n    \"chitchat\",\n    \"recommendation_plan\",\n    \"claim\",\n    \"human_handoff\",\n    \"fallback\",\n]\n\n\nclass RouteResult(BaseModel):\n    \"\"\"意图识别结果\"\"\"\n\n    intent: Intent = Field(description=\"本轮消息应该进入的工作流\")\n    reason: str = Field(description=\"判断该意图的理由\")\n\n\nclass InsuranceAgentState(MessagesState):\n    \"\"\"保险顾问主Graph状态\"\"\"\n\n    previous_workflow: Intent\n    active_workflow: Intent"
+   },
+   "runs": {
+    "0": "*0|q+de*0+r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnwI17q18sQzDT3H9t9XTqbd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "开放式闲聊：交给模型回复，但在 Prompt 中限定身份、长度和服务边界，并要求自然地引导回业务。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnxZtcpTbFP1AfXRPb1S0Zsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn45mAJ9InD2D4XgjpjXnTvf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "业务流程分析"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnDQSVUnwvbU7QdDzyJfORQb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "State：数据"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnKxw4FlulD0R04KwkTobHre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnznzSkDyYzBqm7Ncn8Vv7Ke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "messages：父Graph消息流"
+   },
+   "runs": {
+    "0": "*0*1+8*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBQKtNvyclnEgTNTK6zc0Rh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents包中新建intent_router.py文件："
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+4*0*1+g*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYQuxvna3F7SpDsVxxft18y": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "主Graph和闲聊子Agent已经完成，接下来把前面实现的保险顾问Agent作为recommendation_plan工作流接入，并解决两个遗留问题："
+   },
+   "runs": {
+    "0": "*0+14*0*1+j*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnZ0QFhiO220mYdSSpr0PJIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先搭建主Graph骨架："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnHA1sNlilGZECQPX50brK3c": {
+   "type": "table_cell",
+   "children": [
+    "doxcnsQBdR8WYYBf1csaVvcNjrc"
+   ]
+  },
+  "doxcnSIZN6RAeRDnLQHktr2j4Cg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import NotRequired\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain_core.messages import AIMessage, SystemMessage\nfrom langgraph.graph import StateGraph\n\nfrom app.agents.schemas import InsuranceAgentState\nfrom app.core.config import settings\nfrom app.core.logging import get_logger\n\nlogger = get_logger(__name__)\n\nSYSTEM_MESSAGE = \"\"\"\n你是保险智能客服，负责处理与保险业务无关的普通聊天。\n\n要求：\n1. 回复友好、自然，最多两句话。\n2. 不假装有个人经历、情感、实时信息或外部能力。\n3. 不回答医疗、法律、投资等高风险专业建议。\n4. 每次回复都自然引导用户回到保险产品、投保或理赔业务。\n5. 超出能力范围时，如实说明无法提供。\n\"\"\".strip()\n\nMAX_CHITCHAT_COUNT = 3\n\n\nclass ChitchatState(InsuranceAgentState):\n    \"\"\"闲聊子Agent状态\"\"\"\n\n    chitchat_count: NotRequired[int]\n\n\nclass ChitchatAgent:\n\n    def __init__(self) -> None:\n        self.model = init_chat_model(\n            model=settings.llm.chat_model,\n            model_provider=\"deepseek\",\n            api_key=settings.llm.api_key,\n            extra_body={\"thinking\": {\"type\": \"disabled\"}},\n        )\n\n    async def handle_chitchat(\n        self,\n        state: ChitchatState,\n    ) -> dict:\n        count = state.get(\"chitchat_count\", 0)\n\n        # 上一轮不是闲聊，重新开始计数\n        if state.get(\"previous_workflow\") != \"chitchat\":\n            count = 0\n\n        logger.info(\"处理闲聊消息\", chitchat_count=count)\n\n        if count >= MAX_CHITCHAT_COUNT:\n            return {\n                \"messages\": [\n                    AIMessage(\"我主要协助处理保险产品、投保和理赔咨询，请告诉我想办理或了解的事项。\")\n                ]\n            }\n\n        response = await self.model.ainvoke(\n            [SystemMessage(content=SYSTEM_MESSAGE), *state[\"messages\"]]\n        )\n        return {\n            \"messages\": [response],\n            \"chitchat_count\": count + 1,\n        }\n\n    def build(self):\n        builder = StateGraph(ChitchatState)\n        builder.add_node(\"handle_chitchat\", self.handle_chitchat)\n        builder.set_entry_point(\"handle_chitchat\")\n        builder.set_finish_point(\"handle_chitchat\")\n\n        # 使用父Graph提供的Checkpointer，保存子图私有状态\n        return builder.compile(checkpointer=True)\n\n\ndef init_chitchat_agent():\n    return ChitchatAgent().build()"
+   },
+   "runs": {
+    "0": "*0|28+1k3*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnTjFNZMJzQoXalRXMSHJCib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYdcvLaWE8oOA4NufVxqG5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnS0lspD63XHQKmA4OIooR5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前为止，我们的保险顾问Agent仅仅实现了基本的聊天、保险咨询和推荐，功能并不完整。今天我们就用LangGraph来完善和优化保险顾问Agent"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnZxXKHtMzYDTyT7q8jFbauf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnsC6e4vgKBDGlGIpuzxhK3u"
+   ]
+  },
+  "doxcnj99NcFLgeaKpo1KJdINW6c": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "State"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnO0h5jVGZwoSBODwiW80TQX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以上每一种功能对应的工作流都不同，例如："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn3Cm6OcYF3RXHG6Ed3ywpEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果觉得这个方案麻烦，还有第二种方案，就是不使用官方的stream.messages，而是自定义stream的处理逻辑。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+f*0+6*0*1+6*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHGQNPSzqLoDqjo0ilb9Qq1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "开发一个LangGraph的Agent必须以LangGraph的思维来思考、分析业务。LangGraph的组成包括："
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnHaULt2oseRrP5E43eMJpxh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "修改主Graph"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnI4HxtnYJuWknLRHcB0gkee": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain_core.messages import AIMessage, BaseMessage\nfrom langgraph.checkpoint.postgres.aio import AsyncPostgresSaver\nfrom langgraph.graph import END, START, StateGraph\nfrom langgraph.types import Command\n\nfrom app.agents.schemas import InsuranceAgentState, Intent\nfrom .intent_router import intent_router\n\n\n# 一、定义节点\n\n# 1.路由节点\nasync def route_node(\n    state: InsuranceAgentState,\n) -> Command[Intent]:\n    \"\"\"意图识别节点，后续再完善\"\"\"\n    # 1.获取active_workflow，也就是上一轮会话的工作流\n    previous_workflow = state.get(\"active_workflow\", \"\")\n    # 2.获取上轮AI消息\n    previous_ai_message = find_previous_ai_message(state['messages'])\n    # 3.拼接上下文\n    context = f\"上轮对话工作流:{previous_workflow}\\n上轮对话AI回复:{previous_ai_message}\"\n    # 4.意图识别\n    result = await intent_router.route(state['messages'][-1].content, context)\n\n    # 4.1.返回str，说明是寒暄，直接返回固定回复，跳至END\n    if isinstance(result, str):\n        return Command(\n            update={\n                \"messages\": [AIMessage(content=result)],\n                \"previous_workflow\": previous_workflow,\n                \"active_workflow\": \"chitchat\",\n            },\n            goto=END,\n        )\n\n    # 4.2.返回RouteResult，记录上轮工作流、本轮工作流\n    return Command(\n        update={\n            \"previous_workflow\": previous_workflow,\n            \"active_workflow\": result.intent\n        },\n        goto=result.intent,\n    )\n\ndef find_previous_ai_message(messages: list[BaseMessage]) -> str:\n    \"\"\"查找本轮用户消息之前最近一条可展示的AI回复\"\"\"\n\n    for message in reversed(messages[:-1]):\n        # 跳过非AIMessage\n        if not isinstance(message, AIMessage):\n            continue\n        # 跳过工具消息\n        if message.tool_calls:\n            continue\n        # 如果是正常AIMessage，直接返回\n        if message.text:\n            return message.text\n    # 如果是空消息\n    return \"\"\n\n# 2.闲聊节点\nasync def chitchat_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"你好，今天想聊点什么？\")]}\n\n\n# 3.保险推荐节点\nasync def recommendation_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"保险推荐工作流暂未接入。\")]}\n\n\n# 4.理赔节点\nasync def claim_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"理赔工作流暂未接入。\")]}\n\n\n# 5.人工节点\ndef human_handoff_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"已记录转人工请求，后续可接入人工客服系统。\")]}\n\n\n# 6.fallback节点\ndef fallback_node(state: InsuranceAgentState) -> dict:\n    return {\"messages\": [AIMessage(\"我还不能确定你的需求，请说明是想咨询保险、推荐方案还是办理理赔。\")]}\n\n# 二、定义主Graph\ndef init_insurance_orchestrator(\n    checkpointer: AsyncPostgresSaver,\n):\n    \"\"\"初始化保险顾问主Graph\"\"\"\n\n    builder = StateGraph(InsuranceAgentState, )\n    builder.add_node(\"route\", route_node)\n    builder.add_node(\"chitchat\", chitchat_node)\n    builder.add_node(\"recommendation_plan\", recommendation_node)\n    builder.add_node(\"claim\", claim_node)\n    builder.add_node(\"human_handoff\", human_handoff_node)\n    builder.add_node(\"fallback\", fallback_node)\n\n    builder.add_edge(START, \"route\")\n    builder.add_edge(\"chitchat\", END)\n    builder.add_edge(\"recommendation_plan\", END)\n    builder.add_edge(\"claim\", END)\n    builder.add_edge(\"human_handoff\", END)\n    builder.add_edge(\"fallback\", END)\n\n    return builder.compile(checkpointer=checkpointer)\n"
+   },
+   "runs": {
+    "0": "*0+1b*0*1+b*0|6+5x*0*1+14*0|3+3*0*2+8*0|2+2*0*2+8*0|1+1*0*1+l*0|1+1*0*1+v*0|1+1*0*1+l*0|1+1*0*1+4*0*2*1+i*0|1+1*0*2*1+12*0|1+1*0*2*1+4*0*1+1g*0|1+1*0*1+4*0*2*1+c*0|1+1*0*2*1+4*0*1+1t*0|1+1*0*1+4*0*2*1+9*0|1+1*0*2*1+4*0*1+20*0|1+1*0*1+4*0*2*1+8*0|1+1*0*2*1+4*0*1+22*0|2+2*0*1+4*0*2*1+w*0|1+1*0*2*1+4*0*1+r*0|1+1*0*1+n*0|1+1*0*1+k*0|1+1*0*1+1k*0|1+1*0*1+1j*0|1+1*0*1+1a*0|1+1*0*1+e*0|1+1*0*1+l*0|1+1*0*1+9*0|2+2*0*1+4*0*2*1+x*0|1+1*0*2*1+4*0*1+f*0|1+1*0*1+g*0|1+1*0*1+1f*0|1+1*0*1+18*0|1+1*0*1+a*0|1+1*0*1+r*0|1+1*0*1+5*0|2+2*0*1|1+1u*0*1+4*0*2*1+s*0*1|2+2*0*2*1+4*0*1|1+14*0*1+8*0*2*1+e*0*1|1+1*0*2*1+8*0*1|2+1o*0*1+8*0*2*1+8*0*1|1+1*0*2*1+8*0*1|2+18*0*1+8*0*2*1+l*0*1|1+1*0*2*1+8*0*1|2+1d*0*1+4*0*2*1+8*0*1|1+1*0*2*1+4*0*1+9*0|2+2*0*2+8*0|5+38*0*2+a*0|5+3f*0*2+8*0|5+34*0*2+8*0|5+3h*0*2+e*0|4+3m*0*2+c*0|4+23*0+4*0*2+j*0|2+2*0*2+4*0|g+hv"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn0fd90NGesy8jD6ssTY9QUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程如图："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQG8iSlRPMt0Tk4ITHeL9Pg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnA8fwoNXx14ZjjLQXkFcCNe": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnVHlyZnd7DywP65Ai0JmYHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZ8j6IQ9k73YoR7T8lixfTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSbKLEfeZujbgnJNpgzhesf": {
+   "type": "bullet",
+   "children": [
+    "doxcnHsWUxphT70ZfLT1uAnSDfg"
+   ],
+   "align": "",
+   "text": {
+    "0": "投保，流程为："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcncK2HzW7pYZi467u9iXfpzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Node：节点"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnrs1le0AM0P3eEZEnehafYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEGq2czPRFTBHBlUGfuWtEU": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents包中新建orchestrator.py："
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+4*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnb1oqDiB65tUA9oVuZh0ggg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "先修改app.agents.insurance_advisor.py。子Agent不再接收主Checkpointer实例，而是声明checkpointer=True，使用父Graph提供的Checkpointer保存自己的状态："
+   },
+   "runs": {
+    "0": "*0+3*0*1+v*0+v*0*1+h*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnu1VC2sNEOC9q8zdp2aQywf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTEpgraIO6LDy8sLZjnu2Me": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnaWBSd6cphBum4DkNHy15qg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJuYSsmswRQEXC0isK23TZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbvAeRITIvfMY8Ks7wU7VXf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保险方案咨询和推荐"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnlxibiZ8g4hL5tjqJtpbd3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTnKe8wyru6Zib9QPOznbsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6aQUPmpwAYe9m0QBDzcW1q": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "人工"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnAXJmrXv9efg9WD8sX5AmBc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Graph"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnaLbhxxpu6czkuy9xtbJjwC": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "active_workflow：本轮对话的工作流"
+   },
+   "runs": {
+    "0": "*0*1+f*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3lksx1auPWBCaeYDVt3Fze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnW8wXQXcgSbuNdBtMkNXCP3": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "保存引用信息(了解）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnkyACPbvyuprV2h6TU7Txqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnC3p0xYwNuTATFegS36Ze1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整体个Graph的工作流结构如图："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnHZP2TSh4kIZThHopHEHBkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义stream处理就需要手动解析event信息，判断event的method类型，根据类型处理不同类型数据。这种做法的好处是不管是主Graph还是子Graph的event都可以统一处理。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+5*0+5*0*1+5*0+1*0*1+6*0+n*0*2+v*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnK2z6nh74Ll2mYhpHb0AA2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndLXd4ZnpaEARcKBKJtUNmb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "这些业务节点既可以是普通函数，也可以是LangChain Agent或LangGraph子图。本项目会先接入闲聊和保险顾问两个子Agent，理赔Agent留作本章作业。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "doxcnnh736ceB8Wpa9hoUEeRbDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "fallback：意图无法识别的节点"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnHI6JQDsOGe8kTI0iRWe6ce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVHkQWRkk14ZAXsT968MRac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "recommendation"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcngTUYSSc7TaHAaTmZpGEMMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了降低复杂度，我们可以把职责简化为五类："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnk6MtSuAHPBtvyjWR30U1ge": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "保险产品咨询、条款问答和方案推荐都由现有app.agents.insurance_advisor.py负责。它本身就是create_agent()生成的Graph，可以直接作为主Graph的子节点。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+v*0+8*0*1+e*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFjmSY5eABNAsVqJEdd6Mec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "fallback"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnFmgoE8BbjbzQj2W3Ko1qtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn38R8zU24iizgXyB6ZzwNBW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，astream_events的v3模式中，stream.messages只能处理父Graph的消息流，无法处理子Graph的消息流。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+e*0+7*0*1+f*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntDjYxFXcgcBF5x4YeCQ1rh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "C6Lydeu0MoFnXYxWhOXcxANvnug": {
+   "type": "page",
+   "children": [
+    "doxcnS0lspD63XHQKmA4OIooR5d",
+    "doxcnEBGJv2sQUwD2a01CpgKBpf",
+    "doxcnVjhR605rQUHxPiLKbiZcQf",
+    "doxcnhdPGD3JhBeArK8lV7xLmNf",
+    "doxcnHGQNPSzqLoDqjo0ilb9Qq1",
+    "doxcncK2HzW7pYZi467u9iXfpzh",
+    "doxcnpg13ZB7MKbzIsZDRJAfpNg",
+    "doxcnDQSVUnwvbU7QdDzyJfORQb",
+    "doxcnI2Kz2fbgd3isNvOQr9tzoh",
+    "doxcnudiXMVGVrvhqFRxiNZj51g",
+    "doxcnPSZqQ7g5lOBk9miVpswYSh",
+    "doxcnF9p4x0pxaEnKDea44rnSxd",
+    "doxcnyr1qY1weaL5331vdK4i3Yc",
+    "doxcn45mAJ9InD2D4XgjpjXnTvf",
+    "doxcnVHBLmHjHI8Se7IpS2721Zf",
+    "doxcnJq2Aa1OO54IuXfZwOn8fLf",
+    "doxcnjcKGQ3mLZidWIPD34VpJwd",
+    "doxcnO0h5jVGZwoSBODwiW80TQX",
+    "doxcnDDkCMbrRNXygOXpky2Sk3b",
+    "doxcnSbKLEfeZujbgnJNpgzhesf",
+    "doxcnHLQc1Qm8nk8cDZBBfJS0WN",
+    "doxcnCKwnWLSL8tOV7KqJKxaZsb",
+    "doxcnBcMGkWWLPl5CVxF7FvlB1d",
+    "doxcnMnI9Rikv8zqBbSpQd6CKmb",
+    "doxcnVaR0rJ2XvoD03DopljmXXf",
+    "doxcnHI6JQDsOGe8kTI0iRWe6ce",
+    "doxcntDjYxFXcgcBF5x4YeCQ1rh",
+    "doxcnBWYgThAfiLzR3I6YhPtFVb",
+    "doxcnBtDiuklTqzBCrSSheSqBNb",
+    "doxcn2QKq5bPQ3U7wvmJXlti4Hc",
+    "doxcngTUYSSc7TaHAaTmZpGEMMh",
+    "doxcnD1z4gWo2CPQhV81HC5f53c",
+    "doxcnbvAeRITIvfMY8Ks7wU7VXf",
+    "doxcnxwL3ingUpe2sx0OlJXD8Ub",
+    "doxcnNMFFdcCqyF6C9gSFUEco4g",
+    "doxcntPO4mTV41BYHpJ34u2kKsd",
+    "doxcnviQN1zDzOS6CL8z4W5dVAh",
+    "doxcnC3p0xYwNuTATFegS36Ze1e",
+    "doxcntsfO9UVq6MFEenPDbcq0mg",
+    "doxcnZ8j6IQ9k73YoR7T8lixfTc",
+    "doxcnkfZcHMOnMeKaHZniQtGpPg",
+    "doxcnPRWzugEeQ7LyDSkfIJhBxe",
+    "doxcnELj7Sx9iRA8XaEFK0NHDqd",
+    "doxcn6acKVw54d4FeS16MlUjdWf",
+    "doxcnEpLqYccONA53rp8y06RK0d",
+    "doxcnGYFx4MdriaThHuC5ssEXXb",
+    "doxcnnh736ceB8Wpa9hoUEeRbDe",
+    "doxcn4oe2LeovwEM6YEt40Zvh0g",
+    "doxcndLXd4ZnpaEARcKBKJtUNmb",
+    "doxcnIW2XucMgwtfdN5cSvsST3g",
+    "doxcnFYVmhD8S8AWImzCNPsEymN",
+    "doxcn8WxoHfApOK8yBYT4h5eqFc",
+    "doxcnVKzWjTyoTvmUmwsVfZMmXe",
+    "doxcnvIp2yVxusvFFprsbS3J5Mg",
+    "doxcnxTgycVlM1Yjuu0m1eALYlc",
+    "doxcn0tjVRjTnKRsTgb7w5Z6eic",
+    "doxcnA9KtRLZlVSS3FklY6kOpag",
+    "doxcnaLbhxxpu6czkuy9xtbJjwC",
+    "doxcne48UdVIrZOtfDU6BLSl5hA",
+    "doxcnRUGuQY17naQ1G1Gr38jiih",
+    "doxcnZXMlhtGLGqz7p85sDOS6of",
+    "doxcnVHlyZnd7DywP65Ai0JmYHd",
+    "doxcnj99NcFLgeaKpo1KJdINW6c",
+    "doxcnkEOLrkEVHWcO4l9zDxoDjg",
+    "doxcnqIzRKQsEkUYSfgpXCLhm1j",
+    "doxcnnZ6FNXXaxzZom1EuThPI2e",
+    "doxcnEB8UsTED4jfz3mWNIIb2Pg",
+    "doxcnAXJmrXv9efg9WD8sX5AmBc",
+    "doxcnB53ST38ibJLeGh9wB9F7Mf",
+    "doxcnBQbqcnzkrQaexKrhoKb1Ke",
+    "doxcnx8zkCI6wYib49tKcPD7gHe",
+    "doxcnpL9adwutZuukyyB1b7d5wc",
+    "doxcnPjRYsnTLl64NS8ahRfqV2b",
+    "doxcnVHkQWRkk14ZAXsT968MRac",
+    "doxcntd7GLdxeCqlENy5jM7plhb",
+    "doxcnJOgk2HmCacNcVZJFVaWYuh",
+    "doxcndt3Rgw1Inr02OS99LVt25e",
+    "doxcnFjmSY5eABNAsVqJEdd6Mec",
+    "doxcnb2GPmg2uJaREtzfWdirtud",
+    "doxcnEGq2czPRFTBHBlUGfuWtEU",
+    "doxcnsAWaqyEgsIkiOV28ganKsf",
+    "doxcn2mxmuRzj3YbelDsClOL51b",
+    "doxcnZ0QFhiO220mYdSSpr0PJIh",
+    "doxcnrF1ZGo6k31aK9xRwvOgOrc",
+    "doxcnK2z6nh74Ll2mYhpHb0AA2f",
+    "doxcnUKe3mBUEZuisOZ3M6a0Ftb",
+    "doxcnJuYSsmswRQEXC0isK23TZf",
+    "doxcn76p2FjhKqo0Xt7flritEif",
+    "doxcniWCvYTvJjgobtd0JxV0XGo",
+    "doxcnDxs7qSlsg3IwAJDBh2YDBb",
+    "doxcndaUJgzitlOvTZqrWcFnuKd",
+    "doxcnlxibiZ8g4hL5tjqJtpbd3f",
+    "doxcn474S6H0JT4i0kQ6DJSKRDd",
+    "doxcnS14piG3m6f5hNuOzIcFFTb",
+    "doxcn1GCOdWrx1n4arW1FjjDTQe",
+    "doxcnTnKe8wyru6Zib9QPOznbsg",
+    "doxcnmWEjEoyuVeASAs0Rx2fnaf",
+    "doxcnAPWh8QUAUc2tx9MUNdgLpe",
+    "doxcncLJG22sMACYJdCBF6PwFJu",
+    "doxcnITgw276F8ucrvZxiWFl0M6",
+    "doxcnsu6s1Zs6qr8kOZ3pB1kiWY",
+    "doxcnuKlAYrjRsPlUTTKo1VUNAe",
+    "doxcnFjXVxtP0qxZpTF2uKc5lGh",
+    "doxcnz368kCw31aWRDYhr2FuPwh",
+    "doxcnRTTIkJ9ITiuPtpC77sk7jb",
+    "doxcnhLurgx30U3JvKlB0rDwx8d",
+    "doxcn5PDDET4E2sXfDEyuQhsykc",
+    "doxcn0fd90NGesy8jD6ssTY9QUb",
+    "doxcni2IVhyk9b29ihAFBnZRRwh",
+    "doxcnM2bhjPyBe3kuSgje2Lg4Hg",
+    "doxcn1blWH4dqHYVusFYZ6sJ4Bd",
+    "doxcnTEpgraIO6LDy8sLZjnu2Me",
+    "doxcnLNJsWkTzF9BRpAHtfZxPqg",
+    "doxcnBQKtNvyclnEgTNTK6zc0Rh",
+    "doxcnxZ0Z1wjDkSs4F1ngKbv0Ze",
+    "doxcn8gvEJak85kMbGKJjmmy9ug",
+    "doxcnWUVwAIYX1Zi8NfB3ZvYLsg",
+    "doxcnzDVDmI2kfEwzvrEZRZCeL8",
+    "doxcnMcKjgoBb3DB7vaLM5wp1Jc",
+    "doxcnHaULt2oseRrP5E43eMJpxh",
+    "doxcniIC3KVA52G7libf8BUorhg",
+    "doxcnI4HxtnYJuWknLRHcB0gkee",
+    "doxcn176hQqSh5vzvhcqEHXqBLe",
+    "doxcn8mabAwLXfCmJ2YUG9sAjjh",
+    "doxcn1pjONamz3uKw7BFi1VT83b",
+    "doxcnwI17q18sQzDT3H9t9XTqbd",
+    "doxcnF7zz9OVD6zuDUVIPGVfC5f",
+    "doxcnNVfBiavcAyvM4kVmcQDs4d",
+    "doxcna6IV7SeAi0DtjlKdF14Tuf",
+    "doxcndw7cZ60dvfIABLtsbbGjdu",
+    "doxcnbJGsoW7LA76P0VIdPFeSxg",
+    "doxcnzAmUNci80gD5LU3boyhWEy",
+    "doxcnIsFegcaxPWZ0Hq63HnXaTh",
+    "doxcnALcPYRqGtKCNEvCujt1egd",
+    "doxcnfpFr73NYLt4ik7CiMb1T3f",
+    "doxcnQG8iSlRPMt0Tk4ITHeL9Pg",
+    "doxcnpROLpjf4AAKlx7LEmbtbac",
+    "doxcnTjFNZMJzQoXalRXMSHJCib",
+    "doxcnWFUZ4dZlmhQjz15YbWXGaf",
+    "doxcnKPXROYljK8h5w8nNopRLZf",
+    "doxcn8txZGNSedfczgKappf0Bzg",
+    "doxcnDfBlSjqyAHmvoLcKTVLXvD",
+    "doxcnr7T34pp3btfhJZTPK4WErf",
+    "doxcnYdcvLaWE8oOA4NufVxqG5g",
+    "doxcnSIZN6RAeRDnLQHktr2j4Cg",
+    "doxcnF7rrjxQUX4XmWgHDikf3Kd",
+    "doxcnA0o7nynIEULRHUvrWkrlIh",
+    "doxcn8KZLbXdtsOTXFXk9EN3VFd",
+    "doxcnFopQBbJL9GHJWZkO2wVSWb",
+    "doxcnWNA13MyWhCi5n3EM00B6EP",
+    "doxcnFmgoE8BbjbzQj2W3Ko1qtb",
+    "doxcnxz1oN0bwp3dn7GakcUD2Hb",
+    "doxcn3EKr5Ws2ZCQq77bcVVDdRc",
+    "doxcnKxw4FlulD0R04KwkTobHre",
+    "doxcn4b0uHTIvb8rUizZ7HSPC1b",
+    "doxcn38R8zU24iizgXyB6ZzwNBW",
+    "doxcnu1VC2sNEOC9q8zdp2aQywf",
+    "doxcnRNGg67jNUS80GYhjB0gfNc",
+    "doxcnR0YiCqcRqrLvs01h9EhUwe",
+    "doxcnCn1pDzTwqbva63kgrOpSA7",
+    "doxcnDr2vjRhqnxkh3Llepe2LOb",
+    "doxcnkYmUwwvkMV5GddSRezWPFe",
+    "doxcnbVN235mc6bGRof8jN2bGof",
+    "doxcnxzJ0jStj31r5tkjw7UEVLe",
+    "doxcnrBQEttcvQdYV2y7n2MqqSh",
+    "doxcnznzSkDyYzBqm7Ncn8Vv7Ke",
+    "doxcn0jYsBXIB9gANuVS3Cphuke",
+    "doxcnZkUn2G42XupgIztYm0GA6d",
+    "doxcnZ9p3M03ZR1enk3z8NgjRgg",
+    "doxcn06HPMHv3ozJJIoSUf7uyMc",
+    "doxcnu8Twxm2h85AXUBZNyps4xb",
+    "doxcnT7JtLnT7sh3ILgsLSODwbh",
+    "doxcnHzNE4W39qZCeZ9O4f9Bd51",
+    "doxcnoTYjKQoK6WoT415ETGf3Wg",
+    "doxcnkyACPbvyuprV2h6TU7Txqe",
+    "doxcnHCupxJzpydxGC6Obehyrxg",
+    "doxcnHhVwmRWWNyUTTJEozWDnbd",
+    "doxcnUEAjjhOpl292WvAbYWizdd",
+    "doxcnFhyGOjHky5orIcGhAqbtJf",
+    "doxcnlsEGEFbF9xZM1TMvu4dLcf",
+    "doxcn3Cm6OcYF3RXHG6Ed3ywpEe",
+    "doxcnaWBSd6cphBum4DkNHy15qg",
+    "doxcnWgdgjcqpQqg2oYFtMLuzLf",
+    "doxcn3fHrh1PyEMmQLJE3AgIdtc",
+    "doxcnrs1le0AM0P3eEZEnehafYb",
+    "doxcnHZP2TSh4kIZThHopHEHBkd",
+    "doxcnfRS5AXyI0ap2Vdj1rtxrOc",
+    "doxcnsCWSi8nN9iYyQEuA3hNp5c",
+    "doxcnuYk29Vu7CjHgJxK7mjSi4d",
+    "doxcnbSxeQaDMvZns7V8jPReiBe",
+    "doxcnUJT61YU6AopbZUQqcNbJWH",
+    "doxcnHYbbilWfMdAaF5HAo3k5wB",
+    "doxcn3lksx1auPWBCaeYDVt3Fze",
+    "doxcnk6MtSuAHPBtvyjWR30U1ge",
+    "doxcnx7hiRCpMFA3hmGCLu6ddOP",
+    "doxcnb1oqDiB65tUA9oVuZh0ggg",
+    "doxcngkEZwzAmq2zKAmSx2uQ2qd",
+    "doxcnjp4WDHmGrYPdCbZugUmXKg",
+    "doxcnBBQyEn9siOXsfeZ35sMqmb",
+    "doxcn0lLgj9J6Q8rZCFpELZQWig",
+    "doxcnxZtcpTbFP1AfXRPb1S0Zsf",
+    "doxcnHOndKZhIJkmiyez8VPC6fe",
+    "doxcnYQuxvna3F7SpDsVxxft18y",
+    "doxcnqi7fNRNh4wobk8ugogDOne",
+    "doxcndwsg3fWRXkupBnLw9YA0Fh",
+    "doxcnhBEEtNQxZqnQyqTVRZqTxb",
+    "doxcnW8wXQXcgSbuNdBtMkNXCP3",
+    "doxcnyhekI26r6e85HADNpjh2Ue",
+    "doxcnxNLptS2CD6iwUd5fxOfTgg",
+    "doxcnKKsBJv2vAq5DFZxYAt8e3g",
+    "doxcnLODIWgyt1gjyQvEa3jJJ1f",
+    "doxcncc5eVkqn3NYOIoXTOXODAX",
+    "doxcnwAoVjsFFbSQo6elQbOkw9g",
+    "doxcn7GfiL2ykfQMH6WetIFRcyg",
+    "doxcnjx6jp6CtLJjFlo7Z4bZJQb",
+    "doxcnbVzSr1hGz78vaQrEJgh1cp",
+    "doxcn5OFCUOIjqehL5et5JcT5xe",
+    "doxcnF0CBhiKIJWOL6MDQlYXvwc",
+    "doxcn1FajfjoMFmTPsibGUxj8Jg",
+    "doxcnqxGwYXI0VQ9KBGy0S85LPe",
+    "doxcnndHq8mYnqMFhmPfpfBv1Ve",
+    "doxcnRiKwtC31Q4MSJK9m4Z21zd",
+    "doxcnQ0Oqhs9zPt7HAY10ZacrSk",
+    "doxcnnJc9pGm1sIwtAAkpAVF8Xd",
+    "doxcnN9343GBGt5YM48OvgokKGg",
+    "doxcnqvvR3QSssEoOvIu10cO5ug",
+    "doxcnTRibHxb288iD9Rxurw2RFY",
+    "doxcnATs6d6QrwFNsPP4hUNpyCg",
+    "doxcnWxgRLqCeGw1H1UEMBwC0Bf",
+    "doxcnkZyv3nRb30bBtbtqtTgD1f",
+    "doxcnTcBT1IppOy9Ny25j48Dmch",
+    "doxcnrgbnKh0isaFKYDLTACKXih",
+    "doxcnJorp0s5cKKvnXQ0jngYhzH",
+    "doxcnhlSwdVeCeoJvkTPqpCt4he",
+    "doxcnPFVhlxnZNTeelqbQeW4VYf",
+    "doxcnB8z7SXVxWl1ppR4LxGnqqb",
+    "doxcnRhhHq5WgKLXh53By4cL8Hc",
+    "doxcnYZ6q11ngBezjiaVrn4aClb",
+    "doxcnXs4PX94Y2TINN1ZQwAPLNf",
+    "doxcnYThmj6uihmPuLBy6BsyKKf",
+    "doxcnsnxnJWiAKB1RdT5lnlsTUc",
+    "doxcnCc6TPFqFZi9CwjgnWrTCiI",
+    "doxcnyNFToNqA55aMixThkvd1xk",
+    "doxcn6loFkUjRtaqjkwdiQL2wGh",
+    "doxcnVQ6Xh6GDGEl4VyjYF88Xoh",
+    "doxcnnviERmQQK9Gs1GIhLhhByd",
+    "doxcnJyPGlSBymaWjxddd0R9B6g",
+    "doxcnhXLwI93nMmcs4qB1dabK9f",
+    "doxcnAbMoXaSsjieHM7MrmmcTzg",
+    "doxcngIQQzxTI5wBIrkxPHojXfc",
+    "doxcnaG9cw3Cj7slpBVnyOV4O0b",
+    "doxcnEWAOlmtzLsLCHqFegeMLAg",
+    "doxcnBOdelcuFkzlyYyqOI9M6Jh",
+    "doxcn1OP14mwyj7XMDIreEbs5Bc",
+    "doxcnZpuPH0ltaVWN7XX26hv5Jk",
+    "doxcnW8XavVdFIMu4xkrEBuI4bq",
+    "doxcnvgi1wzChVSJUNqRRrwmtJp",
+    "doxcnIF5NJn3AQO9MZHVDfdllur",
+    "doxcn91pJOV9PrZvXZDH2knHtk6",
+    "doxcnBh1uLPDdgDUvfrgXeSNfMg",
+    "doxcnuuMxG44ygbLK7LcJ8GA2Ng",
+    "doxcnhoJjI9wncTEmOQYRt6SYWf",
+    "doxcnVGgT8194eek3oKalAOdhmk",
+    "doxcnEjqFaxZfYKV3YvLfrBFObb",
+    "doxcn16qbAu0gYWSjyzLq61uIDd",
+    "doxcnQc7gZ0daandiMRcRbXe2wB",
+    "doxcnx7EhgdyVxULWGm3LdUbWIb",
+    "doxcnaWKFmmaO1JNftFvXRmJIEe",
+    "doxcnQkmhebtrTdaxRzSWPHKtFb",
+    "doxcnFu5795SlIPB5qLMd3QCYod",
+    "doxcnEZ6UQPq3nRtqk5Fh7KQBhe"
+   ],
+   "align": "",
+   "text": {
+    "0": "Day11.优化保险顾问Agent"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnBOdelcuFkzlyYyqOI9M6Jh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTcBT1IppOy9Ny25j48Dmch": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "保险推荐方案会写入数据库，属于有业务影响的操作，不能仅凭模型判断直接保存。这里使用LangGraph的interrupt()暂停Agent，把方案交给用户确认。"
+   },
+   "runs": {
+    "0": "*0+1f*0*1+b*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJorp0s5cKKvnXQ0jngYhzH": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "在Tool中发起中断"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnaG9cw3Cj7slpBVnyOV4O0b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "启动服务后，与客服对话，当确认方案后，会看到AI的方案确认框："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnRhhHq5WgKLXh53By4cL8Hc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "对话接口既可能接收新的用户消息，也可能接收对上一次中断的确认结果。修改app.modules.chat.schemas.py："
+   },
+   "runs": {
+    "0": "*0+z*0*1+r*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXs4PX94Y2TINN1ZQwAPLNf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "然后修改app.modules.chat.service.py中准备Graph输入的部分："
+   },
+   "runs": {
+    "0": "*0+4*0*1+r*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhoJjI9wncTEmOQYRt6SYWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "信息不足时主动追问险种、出险时间和事故情况。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn6loFkUjRtaqjkwdiQL2wGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询会话历史时也需要把interrupt查出来，以防用户未处理完成interrupt就意外终止了对话。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnyhekI26r6e85HADNpjh2Ue": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Day09中实现了引用溯源功能，其中会把查询的法律条款通过custom事件以additional_info把引用片段实时发送给前端。"
+   },
+   "runs": {
+    "0": "*0+t*0*1+6*0+3*0*1+f*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRiKwtC31Q4MSJK9m4Z21zd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "引入子Agent后，模型消息和Tool的custom事件位于子Graph中。根Graph的messages和custom只能读取根层事件。所以，这里推荐自己处理stream的event事件，而不是调用stream.messages和stream.subgraphs"
+   },
+   "runs": {
+    "0": "*0+19*0*1+8*0+1*0*1+6*0+14*0*1+f*0+1*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncc5eVkqn3NYOIoXTOXODAX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5OFCUOIjqehL5et5JcT5xe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnB8z7SXVxWl1ppR4LxGnqqb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "接收确认结果"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnyNFToNqA55aMixThkvd1xk": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "查询会话历史的interrupt"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnGilruToRP5POFqFDkbeHhf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "根Graph自己生成的fallback、转人工等回复从stream.messages读取；保险顾问和闲聊子Agent的回复从subgraph.messages读取。这样才能继续保持真正的逐字流式输出。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+f*0+k*0*1+h*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnW8XavVdFIMu4xkrEBuI4bq": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "理赔Agent（作业）"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnndHq8mYnqMFhmPfpfBv1Ve": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "适配子Graph自定义事件流"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnuuMxG44ygbLK7LcJ8GA2Ng": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "能够回答报案入口、理赔流程和常见材料等基础问题。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnxNLptS2CD6iwUd5fxOfTgg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但custom事件不会自动进入Graph的State，也就无法持久保存。因此在查询消息历史时，无法从StateSnapshot中查询additional_info，导致刷新页面后无法在页面展示条款引用来源。"
+   },
+   "runs": {
+    "0": "*0+1e*0*1+d*0+3*0*1+f*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBh1uLPDdgDUvfrgXeSNfMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "定义独立的理赔Agent或理赔子Graph，不要把理赔逻辑直接写进orchestrator.py。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFu5795SlIPB5qLMd3QCYod": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "理赔Agent的消息能够通过SSE正常流式返回。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnPFVhlxnZNTeelqbQeW4VYf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langgraph.types import interrupt\n\n\n@tool\nasync def save_insurance_plan(\n    plan: InsurancePlanCreate,\n    runtime: ToolRuntime[InsuranceAgentContext],\n) -> dict[str, str]:\n    \"\"\"请用户确认后，保存当前保险推荐方案。\"\"\"\n\n    decision = interrupt(  # 中断执行，把方案发给用户看看\n        {\n            \"plan\": plan.model_dump(mode=\"json\"),\n            \"confirm_info\": \"是否确认保存这份保险推荐方案？\",\n            \"action\": [\"approve\", \"reject\"],\n        }\n    )\n    # 如果用户拒绝，则拒绝向下执行\n    if decision.get(\"action\") != \"approve\":\n        return {\"message\": f\"用户取消保存保险方案, 原因:{decision.get('reject_reason')}\"}\n\n    async with session_scope() as session:\n        service = InsurancePlanService(session)\n        plan_id = await service.create_plan(\n            user_id=runtime.context.user_id,\n            data=plan,\n        )\n\n    return {\n        \"plan_id\": str(plan_id),\n        \"message\": \"保险方案保存成功\",\n    }"
+   },
+   "runs": {
+    "0": "*0*1+11*0|a+4r*0+4*0*1+n*0*2*1+g*0*1|1+1*0+4*0*2*1+4*0*1|1+2*0+4*0*1|1+1a*0+4*0*1|1+17*0+4*0*1|1+15*0+4*0*1|1+6*0+4*0*1|1+2*0+4*0*2*1+g*0*1|1+1*0+4*0*1|1+14*0+4*0*1+21*0|c+86*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnTRibHxb288iD9Rxurw2RFY": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "恢复历史引用"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnjx6jp6CtLJjFlo7Z4bZJQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEjqFaxZfYKV3YvLfrBFObb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改app.agents.orchestrator.py，用理赔Agent替换临时的claim_node。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+q*0+e*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnIF5NJn3AQO9MZHVDfdllur": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "作业要求"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnQkmhebtrTdaxRzSWPHKtFb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "闲聊、保险推荐和条款咨询仍然进入原有工作流。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnVGgT8194eek3oKalAOdhmk": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "不确定是否属于保险责任时，明确提示以正式审核结果为准，不要承诺赔付。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnhXLwI93nMmcs4qB1dabK9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEZ6UQPq3nRtqk5Fh7KQBhe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "同一个thread_id下能够保留理赔对话上下文。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQ0Oqhs9zPt7HAY10ZacrSk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQc7gZ0daandiMRcRbXe2wB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbVzSr1hGz78vaQrEJgh1cp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而且，在一个会话中可能会有多次条款问题，每一次AI回答条款问题时都会查询并产生additional_info，为了区分不同AIMessage的additional_info，我们需要以dict形式存储，字典的key是AI消息id，value是该消息使用的additional_info："
+   },
+   "runs": {
+    "0": "*0+13*0*1+f*0+h*0*1+f*0+f*0*2+q*0*1*2+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnvgi1wzChVSJUNqRRrwmtJp": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请根据本章的多Agent结构，实现一个最小可运行的理赔Agent，并把它注册到主Graph的claim节点。"
+   },
+   "runs": {
+    "0": "*0+1a*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnCc6TPFqFZi9CwjgnWrTCiI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKKsBJv2vAq5DFZxYAt8e3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVQ6Xh6GDGEl4VyjYF88Xoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnviERmQQK9Gs1GIhLhhByd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们修改app.modules.chat_thread.service.py中的get_history()："
+   },
+   "runs": {
+    "0": "*0+4*0*1+y*0+2*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwAoVjsFFbSQo6elQbOkw9g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "扩展主Graph State"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcn1FajfjoMFmTPsibGUxj8Jg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Annotated, Any\n\n\nAdditionalInfo = dict[str, Any]\n\n\ndef merge_additional_info(\n    left: dict[str, AdditionalInfo],\n    right: dict[str, AdditionalInfo],\n) -> dict[str, AdditionalInfo]:\n    \"\"\"按照AI消息id合并引用信息\"\"\"\n    merge = left.copy()\n    merge.update(right)\n    return merge\n\nclass InsuranceAgentState(MessagesState):\n    \"\"\"保险顾问主Graph状态\"\"\"\n\n    active_workflow: Intent     # 本轮对话激活的工作流\n    previous_workflow: Intent   # 上一轮对话激活的工作流\n    additional_info: Annotated[ # 记录AI回答中的引用来源信息\n        dict[str, AdditionalInfo],\n        merge_additional_info\n    ]"
+   },
+   "runs": {
+    "0": "*0|a+5o*0+4*0*1+k*0|1+1*0*1+4*2*1+j*2|2+p*2+g*0|3+18*0+4*0*1+i*0|2+2*0*1+4*0+s*0*1+c*0|1+1*0*1+4*0+s*0*1+d*0|1+1*0*1*3+4*0*3+s*0*1*3+g*0|1+1*0*1*3+8*0*3+q*0|1+1*0*3+t*0|1+1*0*3+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAbMoXaSsjieHM7MrmmcTzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEWAOlmtzLsLCHqFegeMLAg": {
+   "type": "image",
+   "align": "center",
+   "src": "79c135579db61ed8498640ea.webp",
+   "width": 1711,
+   "height": 1235,
+   "caption": {}
+  },
+  "doxcnaWKFmmaO1JNftFvXRmJIEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "用户询问理赔问题时，主Graph能够正确路由到理赔Agent。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnx7EhgdyVxULWGm3LdUbWIb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "验收标准"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn1OP14mwyj7XMDIreEbs5Bc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWxgRLqCeGw1H1UEMBwC0Bf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "async def get_history(\n    self,\n    thread_id: UUID,\n    user_id: int,\n) -> ChatHistoryResponse:\n    thread = await self.repository.find_owned(thread_id, user_id)\n    if thread is None:\n        raise ChatThreadNotFoundError\n\n    config = {\"configurable\": {\"thread_id\": str(thread_id)}}\n    snapshot = await self.agent.aget_state(config)\n    additional_infos = snapshot.values.get(\"additional_info\", {})\n\n    messages = []\n    for message in snapshot.values.get(\"messages\", []):\n        if isinstance(message, HumanMessage):\n            role = \"user\"\n        elif isinstance(message, AIMessage):\n            role = \"assistant\"\n        else:\n            continue\n\n        if message.text:\n            messages.append(\n                ChatMessageResponse(\n                    role=role,\n                    content=message.text,\n                    additional_info=additional_infos.get(message.id),\n                )\n            )\n\n    return ChatHistoryResponse(\n        thread_id=thread_id,\n        messages=messages,\n    )"
+   },
+   "runs": {
+    "0": "*0|b+9e*0+4*0*1+1p*0|g+bs*0+k*0*1+1d*0|7+3e*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnZpuPH0ltaVWN7XX26hv5Jk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngIQQzxTI5wBIrkxPHojXfc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnsnxnJWiAKB1RdT5lnlsTUc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYThmj6uihmPuLBy6BsyKKf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from collections.abc import AsyncIterator\nfrom fastapi.sse import ServerSentEvent\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph.state import CompiledStateGraph\nfrom langgraph.stream import CustomTransformer\nfrom langgraph.types import Command\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.agents.schemas import AdditionalInfo\nfrom app.modules.chat.schemas import ChatRequest\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom app.modules.chat_thread.repository import ChatThreadRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\nclass ChatService:\n    def __init__(self, session: AsyncSession, agent: CompiledStateGraph):\n        self.repository = ChatThreadRepository(session)\n        self.agent = agent\n\n    async def stream_chat(\n        self,\n        user_id: int,\n        request: ChatRequest,\n    ) -> AsyncIterator[ServerSentEvent]:\n        # 1.校验会话是否属于当前用户\n        thread = await self.repository.find_owned(\n            request.thread_id,\n            user_id,\n        )\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.校验通过后，调用Agent\n\n        # 2.1.准备Agent输入\n        if request.decision:\n            _input = Command(resume=request.decision)\n        else:\n            _input = {\"messages\": [HumanMessage(content=request.message)]}\n\n        config = {\"configurable\": {\"thread_id\": str(request.thread_id)}}\n        context = InsuranceAgentContext(user_id=user_id)\n        \n        # 2.2.使用v3协议获取异步事件流\n        stream = await self.agent.astream_events(\n            _input,\n            config,\n            version=\"v3\",\n            transformers=[CustomTransformer],\n            context = {\"user_id\": user_id}\n        )\n\n        # 2.2.1.记录AIMessage的ID和引用信息\n        final_message_id: str | None = None\n        additional_info: AdditionalInfo = {}\n\n        async for event in stream:\n            method = event['method']\n            # 判断事件类型，可以是messages、interrupts等等\n            if method == 'messages':\n                data = event['params']['data'][0]\n                if isinstance(data, AIMessage):\n                    yield ServerSentEvent(data=data.content, event=\"message\")\n                elif data.get('delta') and data['delta'].get('text'):\n                    yield ServerSentEvent(data=data['delta'].get('text'), event=\"message\")\n                elif data.get('event') == 'message-start' and data.get('id'):\n                    # 第一个消息片段会传递Message的id\n                    final_message_id = data.get('id')\n\n            if method == 'custom':\n                data = event[\"params\"][\"data\"]\n                if isinstance(data, dict) and data.get(\"type\") == \"additional_info\":\n                    additional_info = data.get(\"data\", {})\n                    yield ServerSentEvent(data=additional_info, event=\"additional_info\")\n\n        interrupts = await stream.interrupts()\n        for item in interrupts:\n            yield ServerSentEvent(data=item.value, event=\"interrupt\")\n\n        if final_message_id and additional_info:\n            await self.agent.aupdate_state(\n                config,\n                {\"additional_info\": {final_message_id: additional_info}}\n            )\n        # 2.6.返回结束标识\n        yield ServerSentEvent(data=\"[DONE]\", event=\"done\")"
+   },
+   "runs": {
+    "0": "*0|5+6q*0*1+z*0|k+ii*0+8*0*2+g*0|1+1*0*2+8*0|7+4v*0+8*0*2+h*0|2+2*0*2+n*0|1+1*0*2*1+8*0*1+k*0|1+1*0*1+1h*0|1+1*0*1+d*0|1+1*0*1+22*0|5+3x*0+8*0*2+j*0|1+1*0*2+8*0|8+5s*0+8*0*2+r*0|1+1*0*2+8*0|5+4a*0+c*0*2+x*0|1+1*0*2+c*0|7+c8*0+k*0*2+m*0|1+1*0*2+k*0|8+9r*0*1+1a*0|1+1*0*1+v*0|1+1*0*1+1x*0|7+5q*0+8*0*2+c*0|1+1*0*2+8*0+1e"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ],
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkZyv3nRb30bBtbtqtTgD1f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "人工确认保险方案（了解）"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnqvvR3QSssEoOvIu10cO5ug": {
+   "type": "callout",
+   "children": [
+    "doxcnGilruToRP5POFqFDkbeHhf"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcnrgbnKh0isaFKYDLTACKXih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqxGwYXI0VQ9KBGy0S85LPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7GfiL2ykfQMH6WetIFRcyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于additional_info是在主Graph的stream调用中获取，所以additional_info必须记录在主Graph中。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+f*0+n*0*1+f*0*2*3+c*0+1"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnATs6d6QrwFNsPP4hUNpyCg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "查询历史消息时，从State中取出additional_info，再根据每条AI消息的id找到对应引用。修改app.modules.chat_thread.service.py中的get_history()："
+   },
+   "runs": {
+    "0": "*0+h*0*1+f*0+m*0*1+y*0+2*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnF0CBhiKIJWOL6MDQlYXvwc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改app.agents.schemas.py，定义字典合并Reducer。外层字典的key是AI消息id，value是该消息使用的引用信息："
+   },
+   "runs": {
+    "0": "*0+2*0*1+l*0+1c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLODIWgyt1gjyQvEa3jJJ1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们必须手动把additional_info保存到State中。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+f*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYZ6q11ngBezjiaVrn4aClb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Any\nfrom uuid import UUID\n\nfrom pydantic import BaseModel, Field\n\n\nclass ChatRequest(BaseModel):\n    \"\"\"基础对话请求\"\"\"\n\n    thread_id: UUID\n    message: str | None = Field(default=None, min_length=1)\n    decision: dict[str, Any] | None = None"
+   },
+   "runs": {
+    "0": "*0*1+m*0|7+2m*0+4*0*2+c*0|2+2*0*2+4*0|1+g*0*1+1n*0|1+1*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnJc9pGm1sIwtAAkpAVF8Xd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改app.modules.chat.service.py。处理流式事件时同时记录最终AI消息id和引用信息，流结束后再调用aupdate_state()写入State："
+   },
+   "runs": {
+    "0": "*0+2*0*1+r*0+x*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn16qbAu0gYWSjyzLq61uIDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn91pJOV9PrZvXZDH2knHtk6": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在app.agents包中新建claim.py。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+4*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJyPGlSBymaWjxddd0R9B6g": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\nclass ChatThreadService:\n    \n    # ...略\n\n    async def get_history(\n        self,\n        thread_id: UUID,\n        user_id: int,\n    ) -> ChatHistoryResponse:\n        # 1.校验会话归属\n        thread = await self.repository.find_owned(thread_id, user_id)\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.读取Agent最新状态\n        config = {\"configurable\": {\"thread_id\": str(thread_id)}}\n        snapshot = await self.agent.aget_state(config)\n\n        # 3.读取additional_info\n        additional_infos = snapshot.values.get(\"additional_info\", {})\n\n        # 4.处理消息历史\n        messages = []\n        for message in snapshot.values.get(\"messages\", []):\n            # 4.1.只保留用户消息和AI消息\n            if isinstance(message, HumanMessage):\n                role = \"user\"\n            elif isinstance(message, AIMessage):\n                role = \"assistant\"\n            else:\n                continue\n\n            # 4.2.组装信息\n            if message.text:\n                messages.append(\n                    ChatMessageResponse(\n                        role=role,\n                        content=message.text,\n                        additional_info=additional_infos.get(message.id),\n                    )\n                )\n\n        # 5.处理interrupt\n        interrupts = None\n        if hasattr(snapshot, 'interrupts') and snapshot.interrupts:\n            interrupts = snapshot.interrupts\n        elif hasattr(snapshot, 'tasks') and snapshot.tasks:\n            for task in snapshot.tasks:\n                if hasattr(task, 'interrupts') and task.interrupts:\n                    interrupts = task.interrupts\n                    break\n\n\n        return ChatHistoryResponse(\n            thread_id=thread_id,\n            messages=messages,\n            interrupt = interrupts[0].value if interrupts else None\n        )"
+   },
+   "runs": {
+    "0": "*0|a+4h*0+8*0*1+a*0|1+1*0*1+8*0|4+3o*0+8*0*1+f*0|1+1*0*1+8*0|3+35*0+8*0*1+l*0|1+1*0*1+8*0|2+1r*0+8*0*1+a*0|1+1*0*1+8*0|2+22*0+c*0*1+i*0|1+1*0*1+c*0|7+5g*0+c*0*1+a*0|1+1*0*1+c*0|9+7z*0*2+8*0*1*2+f*0|1+1*0*1*2+8*0*2+h*0|1+1*0*2+1v*0|1+1*0*2+18*0|1+1*0*2+1n*0|1+1*0*2+13*0|1+1*0*2+1v*0|1+1*0*2+1c*0|1+1*0*2+p*0|6+2v*0+c*0*2+1j*0|1+1*0+9"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnN9343GBGt5YM48OvgokKGg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from collections.abc import AsyncIterator\nfrom fastapi.sse import ServerSentEvent\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph.state import CompiledStateGraph\nfrom langgraph.stream import CustomTransformer\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.agents.schemas import AdditionalInfo\nfrom app.modules.chat.schemas import ChatRequest\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom app.modules.chat_thread.repository import ChatThreadRepository\nfrom app.core.logging import get_logger\nlogger = get_logger(__name__)\n\nclass ChatService:\n    def __init__(self, session: AsyncSession, agent: CompiledStateGraph):\n        self.repository = ChatThreadRepository(session)\n        self.agent = agent\n\n    async def stream_chat(\n        self,\n        user_id: int,\n        request: ChatRequest,\n    ) -> AsyncIterator[ServerSentEvent]:\n        # 1.校验会话是否属于当前用户\n        thread = await self.repository.find_owned(\n            request.thread_id,\n            user_id,\n        )\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        # 2.校验通过后，调用Agent\n\n        # 2.1.准备Agent输入\n        _input = {\"messages\": [HumanMessage(content=request.message)]}\n        config = {\"configurable\": {\"thread_id\": str(request.thread_id)}}\n\n        # 2.2.使用v3协议获取异步事件流\n        stream = await self.agent.astream_events(\n            _input,\n            config,\n            version=\"v3\",\n            transformers=[CustomTransformer],\n        )\n\n        # 2.2.1.记录AIMessage的ID和引用信息\n        final_message_id: str | None = None\n        additional_info: AdditionalInfo = {}\n\n        async for event in stream:\n            method = event['method']\n            # 判断事件类型，可以是messages、interrupts等等\n            if method == 'messages':\n                data = event['params']['data'][0]\n                if isinstance(data, AIMessage):\n                    yield ServerSentEvent(data=data.content, event=\"message\")\n                elif data.get('delta') and data['delta'].get('text'):\n                    yield ServerSentEvent(data=data['delta'].get('text'), event=\"message\")\n                elif data.get('event') == 'message-start' and data.get('id'):\n                    # 第一个消息片段会传递Message的id\n                    final_message_id = data.get('id')\n\n            if method == 'custom':\n                data = event[\"params\"][\"data\"]\n                if isinstance(data, dict) and data.get(\"type\") == \"additional_info\":\n                    additional_info = data.get(\"data\", {})\n                    yield ServerSentEvent(data=additional_info, event=\"additional_info\")\n\n        if final_message_id and additional_info:\n            # 将additional_info更新到state中\n            await self.agent.aupdate_state(\n                config,\n                {\"additional_info\": {final_message_id: additional_info}}\n            )\n        # 2.6.返回结束标识\n        yield ServerSentEvent(data=\"[DONE]\", event=\"done\")"
+   },
+   "runs": {
+    "0": "*0|7+83*0*1+19*0|h+fv*0+8*0*2+g*0|1+1*0*2+8*0|7+4v*0+8*0*2+h*0|2+2*0*2+n*0|1+1*0*2+8*0|3+3t*0+8*0*2+j*0|1+1*0*2+8*0|4+30*0*1+19*0|3+c*0+8*0*2+r*0|1+1*0*2*1+8*0*1+z*0|1+1*0*1+18*0|4+22*0+c*0*2+x*0|1+1*0*2+c*0|6+a2*0*1+25*0|1+1*0*1+k*0*2*1+m*0|1+1*0*2*1+k*0*1+x*0|2+2*0*1+y*0|1+1*0*1+1a*0|1+1*0*1+2c*0|1+1*0*1+1m*0|1+1*0*1+2g*0|2+2*0*1+1c*0|1+1*0*1+13*0|1+1*0*1+17*0|1+1*0*1+n*0|1+1*0*1+20*0|1+1*0*1+d*0|1+1*0+8*0*2+c*0|1+1*0*2+8*0+1e"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhlSwdVeCeoJvkTPqpCt4he": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改app.agents.tools.py中的save_insurance_plan()："
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+2*0*1+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

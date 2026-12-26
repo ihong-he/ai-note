@@ -1,0 +1,4781 @@
+{
+ "page": "GolLdMp9oosJySxAdUocfLbJnee",
+ "blocks": {
+  "doxcnDQMyN3yffxNM3qvr9iEONc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并准备部门管理的基础代码结构: "
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcncHhjBqTdgQ12eFaCXFGhif": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "接口设计：查询接口文档中关于需求的接口的定义，包括地址，参数，响应数据类型等等"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcneXisskYNV4soTxztOAeZBg": {
+   "type": "image",
+   "align": "left",
+   "src": "aec21011e3cfba05fc4df4d8.png",
+   "width": 1848,
+   "height": 1224,
+   "caption": {}
+  },
+  "doxcngKqWqe4EhvuiYJcLcZnhoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终部门表的表结构如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnwVignwy16wrtHnPkIsLPdd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "code：表示状态码，1：成功，0：失败"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn9FMcTVQTG2gmneQm5l9yEh": {
+   "type": "code",
+   "children": [],
+   "language": "C++",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n/**\n * 部门实体类\n * 对应数据库表 dept\n */\n@Data\n@TableName(\"dept\")\npublic class Dept {\n\n    /**\n     * 部门id，主键\n     */\n    @TableId\n    private Integer id;\n\n    /**\n     * 部门名称\n     */\n    private String name;\n\n    /**\n     * 状态：0-停用，1-正常\n     */\n    private Integer status;\n\n    /**\n     * 创建时间\n     */\n    private LocalDateTime createTime;\n\n    /**\n     * 修改时间\n     */\n    private LocalDateTime updateTime;\n}"
+   },
+   "runs": {
+    "0": "*0|7+58*0*1+3*0|1+1*0*1+8*0|1+1*0*1+e*0|1+1*0*1+3*0|2+7*0*2+i*0|3+m*0+4*0*1+3*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0*2+8*0|3+q*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+m*0+4*0*1+3*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+z*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|1+y*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnGK2xmXp0ut431qnZ1CZbjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）将资料中提供的 \"前端环境\" 文件夹中的压缩包，拷贝到一个没有中文不带空格的目录下"
+   },
+   "runs": {
+    "0": "*0*1+v*0*1*2+b*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn5yynmxFxSXOWw9RQKhfR6c": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 项目搭建"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnCwXXOnkGpO0OJJTzFwSnlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实这里，是通过前端服务Nginx中提供的反向代理功能实现的。具体的请求访问流程，及Nginx的反向代理配置如下："
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnKUTeD3Iw4UaBOH4MLf7tAD": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnY6AwIkb4yHaSG68FHII5M1": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 开发模式"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbD6yL3eFDpLHK3ihJyPWof": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>com.itheima</groupId>\n    <artifactId>qk-parent</artifactId>\n    <version>1.0-SNAPSHOT</version>\n    <packaging>pom</packaging>\n    <modules>\n        <module>qk-common</module>\n        <module>qk-entity</module>\n        <module>qk-management</module>\n    </modules>\n\n    <parent>\n        <groupId>org.springframework.boot</groupId>\n        <artifactId>spring-boot-starter-parent</artifactId>\n        <version>3.5.0</version>\n        <relativePath/>\n    </parent>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n\n    <dependencies>\n        <!--lombok-->\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.38</version>\n        </dependency>\n\n        <!--hutool-->\n        <dependency>\n            <groupId>cn.hutool</groupId>\n            <artifactId>hutool-all</artifactId>\n            <version>5.8.44</version>\n        </dependency>\n    </dependencies>\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|t+qw*0*2+i*0|1+1*0*2+8*0*1*2+d*0|1+1*0*1*2+8*0*2+c*0|1+1*0*2+1c*0|1+1*0*2+17*0|1+1*0*2+12*0|1+1*0*2+l*0|2+2*0*2+8*0*1*2+d*0|1+1*0*1*2+8*0*2+c*0|1+1*0*2+14*0|1+1*0*2+1b*0|1+1*0*2+11*0|1+1*0*2+l*0|1+1*0*2+j*0|1+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndyBDAoYvPotQIxBT3gIqOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：如果在maven模块指定了继承哪个父工程，并且父工程与子工程的组织名、版本一致，子工程坐标中的<groupId> <version> 是可以省略的"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1b*0*3*2+j*0*2+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnfQjCqMRWoNS0JdhlILu4u1": {
+   "type": "image",
+   "align": "left",
+   "src": "be6a4240e27a27905751c2d0.png",
+   "width": 703,
+   "height": 976,
+   "caption": {}
+  },
+  "doxcnXZUke4lAGxQ560q8mHKgKg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " application.yml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnbCKqEA9BFBvvclbQlZWlph": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）配置分页插件"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcngtBXr9viuC8fYU4JrrYAkd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "需求分析：首先我们需要阅读需求文档，分析需求，理解需求"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnrfs4NGM1mNLff8fO1eV3Uc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作步骤如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnw6MX2mrn1v4zi7eZxFJ07c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "前后台并行开发：各自按照接口文档进行开发，实现需求"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn9mV9Qc3AG9jsLvOgLfMEJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目开发中会涉及到很多的接口，这些接口涉及到增、删、改、查各种各样的操作"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnDqnL0nuz7thMiBGIjBmisf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口文档有离线版和在线版本，接口文档示可以查询今天提供资料/接口文档里面的资料"
+   },
+   "runs": {
+    "0": "*0+r*0*1+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnIiCxfc9QLBrxmrWEmEHJKh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima;\n\nimport org.springframework.boot.SpringApplication;\nimport org.springframework.boot.autoconfigure.SpringBootApplication;\n\n@SpringBootApplication\npublic class QkApplication {\n    public static void main(String[] args) {\n        SpringApplication.run(QkApplication.class, args);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+6o*0+q*0*1+3*0|2+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnY5yHCj8uLceBhTtfmTlqed": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加测试数据，然后联调测试"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn2npU1VWDjr7C1R8p6qSXZ1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "data：响应的数据，一般是查询成功的时候返回具体内容"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn71HLETH7afTpUeIofAUyrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "①. 根据页面原型、需求文档，明确业务需求，确定数据主体/表（确定有哪些表）（AI辅助，开发人员检查、确认调整、优化）"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnGAqQIEbR0k70ivLRquhd5d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 公共依赖抽取"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnOpsJBmz1fAiCIYBH1qatrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分页核心思想："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcntDFaQWdeY4T5jjXSlOT2Jg": {
+   "type": "grid",
+   "children": [
+    "doxcnaZmesd78c36PvK764djh4r",
+    "doxcnHcHL3JCPUPlgdyJG8XjPac"
+   ]
+  },
+  "doxcnLlkfXQ7X9uSfwAYUs6UaKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意代码规范！！！！！！"
+   },
+   "runs": {
+    "0": "*0*1*2+c"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnawdlLVEMDR52APlx7UW2bc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以在 qk-parent 这个父工程中，引入lombok、hutool的依赖。 父工程的pom.xml配置如下："
+   },
+   "runs": {
+    "0": "*0+b*0*1+9*0+a*0*1+6*0+1*0*1+6*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoASUHPdLnFczVHDB0tpxVh": {
+   "type": "image",
+   "align": "left",
+   "src": "b81b43e11219d56ca58b0c2e.webp",
+   "width": 1826,
+   "height": 971,
+   "caption": {}
+  },
+  "doxcnwn2gLK6mfFKJaeX4AF2iEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实，对应分页查询来说，无论是哪个业务模块的分页查询，给前端响应的数据格式都是固定的，包含两项信息：total 表示总记录数，rows 表示结果列表。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "doxcn84ThutUcETUPEBC6znAQJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建项目父工程qk-parent，删除src目录，设置JDK和maven仓库，打包方式为pom，父工程为spring-boot-starter-parent"
+   },
+   "runs": {
+    "0": "*0+7*0*1+9*0+s*0*1+3*0+5*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnIV3hlS9MOSCQc1Pm9TnBbb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 条件分页查询部门\n *\n * @param name     部门名称\n * @param status   状态\n * @param page     页码\n * @param pageSize 每页记录数\n * @return 分页查询结果\n */\n@GetMapping(\"/depts\") //接收前端发送的GET请求\n// 当前端使用(?参数)方式提交请求参数时, 后端需要使用   @RequestParam(可以省略) 参数变量  的方式接收\n// @RequestParam注解的defaultValue属性可以设置默认值\npublic Result listDepts(String name, Integer status,\n                        @RequestParam(defaultValue = \"1\") Integer page,\n                        @RequestParam(defaultValue = \"10\") Integer pageSize) {\n    PageResult<Dept> pageResult = deptService.findDeptsByPage(name, status, page, pageSize);\n    return Result.success(pageResult);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+b*0|1+1*0*1+2*0|1+1*0*1+n*0|1+1*0*1+l*0|1+1*0*1+l*0|1+1*0*1+o*0|1+1*0*1+h*0|1+1*0*1+3*0|1+1*0+m*0*1+e*0|1+1*0*1+1s*0|1+1*0*1+14*0|5+8a*0+i*0*1+7*0|1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnKBEyYlvIpGj24yyTLx3gZe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "创建项目父工程qk-parent，打包方式为pom，设置父工程为spring-boot-starter-parent"
+   },
+   "runs": {
+    "0": "*0+7*0*1+9*0+6*0*1+3*0+7*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUOii0bdy50c8sKWI1n773g": {
+   "type": "image",
+   "align": "center",
+   "src": "18d85de1fe40d123205b1e38.webp",
+   "width": 1264,
+   "height": 408,
+   "caption": {}
+  },
+  "doxcnUlv1GCNMLKmTChioM32gea": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：由于在实体类中用到了MybatisPlus的注解，所以需要我们在qk-entity模块中添加它的依赖"
+   },
+   "runs": {
+    "0": "*0+z*0*1+9*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYKKewEDSNsPmJXjG7BREMc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n    <parent>\n        <groupId>com.itheima</groupId>\n        <artifactId>qk-parent</artifactId>\n        <version>1.0-SNAPSHOT</version>\n    </parent>\n\n    <artifactId>qk-management</artifactId>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n\n    <dependencies>\n        <!--springboot web框架-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-web</artifactId>\n        </dependency>\n\n        <!--mysql-->\n        <dependency>\n            <groupId>com.mysql</groupId>\n            <artifactId>mysql-connector-j</artifactId>\n            <scope>runtime</scope>\n        </dependency>\n\n        <!--测试-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-test</artifactId>\n            <scope>test</scope>\n        </dependency>\n\n        <!--lombok-->\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.38</version>\n        </dependency>\n\n        <!--hutool-->\n        <dependency>\n            <groupId>cn.hutool</groupId>\n            <artifactId>hutool-all</artifactId>\n            <version>5.8.44</version>\n        </dependency>\n\n        <!--依赖common entity-->\n        <dependency>\n            <groupId>com.itheima</groupId>\n            <artifactId>qk-common</artifactId>\n            <version>1.0-SNAPSHOT</version>\n        </dependency>\n        <dependency>\n            <groupId>com.itheima</groupId>\n            <artifactId>qk-entity</artifactId>\n            <version>1.0-SNAPSHOT</version>\n        </dependency>\n    </dependencies>\n\n    <build>\n        <plugins>\n            <plugin>\n                <groupId>org.springframework.boot</groupId>\n                <artifactId>spring-boot-maven-plugin</artifactId>\n            </plugin>\n        </plugins>\n    </build>\n\n</project>"
+   },
+   "runs": {
+    "0": "*0+12*0*1|1+1*0+1e*0*1|1+1*0+1q*0*1|1+1*0+30*0*1|1+1*0+12*0*1|1+1*0+c*0*1|1+1*0+12*0*1|1+1*0+16*0*1|1+1*0+13*0*1|1+1*0+d*0*1|2+2*0+16*0*1|2+2*0+g*0*1|1+1*0+1l*0*1|1+1*0+1l*0*1|1+1*0+22*0*1|1+1*0+h*0*1|2+2*0*2+i*0*1|1+1*0*2+v*0*1|1+1*0*2+k*0*1|1+1*0*2+1j*0*1|1+1*0*2+1o*0*1|1+1*0*2+l*0*1|2+2*0*2+k*0*1|1+1*0*2+k*0*1|1+1*0*2+14*0*1|1+1*0*2+1i*0*1|1+1*0*2+y*0*1|1+1*0*2+l*0*1|2+2*0*2+h*0*1|1+1*0*2+k*0*1|1+1*0*2+1j*0*1|1+1*0*2+1p*0*1|1+1*0*2+v*0*1|1+1*0*2+l*0*1|2+2*0*2+l*0*1|1+1*0*2+k*0*1|1+1*0*2+1c*0*1|1+1*0*2+17*0*1|1+1*0*2+12*0*1|1+1*0*2+l*0*1|2+2*0*2+l*0*1|1+1*0*2+k*0*1|1+1*0*2+14*0*1|1+1*0*2+1b*0*1|1+1*0*2+11*0*1|1+1*0*2+l*0*1|2+2*0*2+u*0*1|1+1*0*2+k*0*1|1+1*0*2+16*0*1|1+1*0*2+1a*0*1|1+1*0*2+17*0*1|1+1*0*2+l*0*1|1+1*0*2+k*0*1|1+1*0*2+16*0*1|1+1*0*2+1a*0*1|1+1*0*2+17*0*1|1+1*0*2+l*0*1|1+1*0*2+j*0*1|2+2*0*2+b*0*1|1+1*0*2+h*0*1|1+1*0*2+k*0*1|1+1*0*2+1n*0*1|1+1*0*2+1t*0*1|1+1*0*2+l*0*1|1+1*0*2+i*0*1|1+1*0*2+c*0*1|2+2*0+a"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncjQqNfbUSfPZWIjQVygqSr": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当前端使用POST和PUT的请求体提交json格式的参数时，后端需要使用  @RequestBody 类对象  的方式接收"
+   },
+   "runs": {
+    "0": "*0+12*0*1+i*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnvkmwwWNRRezmuMMp2SY7lh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么对于上述的这三项数据，我们可以在服务端定义一个统一响应结果的封装类 Result ，最终我们只需要将这三项数据封装到Result这个类中就可以了"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "doxcnzaXj6ejEyW6ZENKLXmRw8c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "rewrite：该指令用于重写匹配到的uri路径。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnmpgfxHoBDRXX2BK89UgrWc": {
+   "type": "image",
+   "align": "left",
+   "src": "366072cda0034e46ca519b6f.webp",
+   "width": 2558,
+   "height": 1392,
+   "caption": {}
+  },
+  "doxcnTTRJ7uvpVjczrHwASOF2Y5": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 接口联调"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnY52zfl6boqD1VPgoY6mPGd": {
+   "type": "image",
+   "align": "left",
+   "src": "85bf9b95ca91898cd380d922.webp",
+   "width": 1466,
+   "height": 781,
+   "caption": {}
+  },
+  "doxcnpmYZhPLvnBU0Qb0nzLQHJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后，在别的项目中，如果需要用到那个模块，我们就只需要在pom.xml中引入对应的依赖坐标就可以了。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnuppBzLwdR2RDxjpabIUh1J": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "功能模块多了，最终我们进行项目开发时，项目涉及到的代码量就比较大，涉及到的类、接口都会很多，最终项目的结构大约就是这个样子的"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcn0znShgKM33PIWTC0QpIkrb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn2j310QyZ7MnORj35txc11e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端传递过来的是页码，并没有起始索引。 起始索引 = （页码 - 1）* 每页展示记录数"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcn6TPxmIwGQpGlpb3I9nkGYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果在任务管理器中，能看到上述两个进程，就说明nginx已经启动成功。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnjRqvmW0JnFrXxPTEzJTlKd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 开发规范"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn8CKKPtSSbNjtnWD5tNSRTg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）创建子模块qk-common"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn8ewba8ZiSl5DOkptt55wPc": {
+   "type": "grid_column",
+   "children": [
+    "doxcnU3n7MkT2K9Y8KUvrXjLM3g"
+   ]
+  },
+  "doxcnF9MuGbWpHcq1eKNqqA02rh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service.impl;\n\nimport com.itheima.entity.Dept;\nimport com.itheima.mapper.DeptMapper;\nimport com.itheima.service.DeptService;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.stereotype.Service;\n\nimport java.time.LocalDateTime;\n\n@Service\npublic class DeptServiceImpl implements DeptService {\n\n    @Autowired\n    private DeptMapper deptMapper;\n\n    @Override\n    public void addDept(Dept dept) {\n        //补齐创建和修改时间\n        dept.setCreateTime(LocalDateTime.now());\n        dept.setUpdateTime(LocalDateTime.now());\n        \n        deptMapper.insert(dept);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|i+cn*0+8*0*1+b*0|1+1*0*1+8*0+x*0*1+3*0|1+5*0+15*0*1+3*0|4+1h*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHjYlE6PM81XiiD0QAz2y0l": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么基于前后台分离开发的模式下，我们后台开发者开发一个功能的具体流程如下图所示："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcncYOxDnpEPkCH72fMGNdIzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "清楚了页面原型与接口文档之后，接下来我们就可以编写对应的提示词来实现新增部门的功能了"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcncvulee3c6JeXU53PA9u3pb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 接口文档"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnk4rjJ4a0UcdjYkJsXznhUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前后端分离的开发模式中，我们会将项目拆分为前端工程、后端工程这2个工程，然后前端工程交给专业的前端人员开发，后端工程交给专业的后端人员开发"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcnkAM3I2W4Ih6CY9344Qgzmd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 部门列表查询"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SpTjdMiPZov8ZUxFO1GcYm2knId": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握logback方式输出项目的日志信息, 并且理解logback输出日志信息的好处"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnMb8sMcJehc3CSuo1yHCviO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Result属于项目开发中涉及到的通用组件，引入存放在 qk-common 这个模块中。创建包 com.qk.common , Result类代码如下:"
+   },
+   "runs": {
+    "0": "*0+s*0*1+9*0+b*0*1+d*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnWoQUf3Tv34FvmyavmhShDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看出来，分页还是非常麻烦的，所以MyBatisPlus提供的专门用于分页的插件，我们只要配置好，然后按照它的步骤编写代码即可实现分页功能"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcnABABqcGJ8BLz2ZYtn6SFNc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<dependencies>\n    <!--mybatis-plus-->\n    <dependency>\n        <groupId>com.baomidou</groupId>\n        <artifactId>mybatis-plus-spring-boot3-starter</artifactId>\n        <version>3.5.15</version>\n    </dependency>\n\n    <!--mybatis-plus分页插件依赖（3.5.9+版本需要单独引入）-->\n    <dependency>\n        <groupId>com.baomidou</groupId>\n        <artifactId>mybatis-plus-jsqlparser</artifactId>\n        <version>3.5.15</version>\n    </dependency>\n</dependencies>"
+   },
+   "runs": {
+    "0": "*0|1+f*0+4*0*1+j*0|1+1*0*1+4*0|6+4t*0+4*0*1+15*0|1+1*0*1+4*0|5+4i*0+f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHcHL3JCPUPlgdyJG8XjPac": {
+   "type": "grid_column",
+   "children": [
+    "doxcnaztiTDq29p3WH1hmogFeub"
+   ]
+  },
+  "doxcnnG5XI00XbM62AVzKYRRJUe": {
+   "type": "callout",
+   "children": [
+    "doxcnnj3DkLsrkGnVGxZce6g11c",
+    "doxcnQT5YxUyepnlFECvCFzgeie",
+    "doxcnU7VMguRDyEha2uTTcXJfnh",
+    "doxcnRhBjLnanvjpQ9KIR19TGXk"
+   ],
+   "emoji_value": "269c-fe0f",
+   "align": "left"
+  },
+  "doxcnnj3DkLsrkGnVGxZce6g11c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringBoot接收请求参数的方式："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcntr33yd6UpzdOau562rMBMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果列表的查询SQL：select * from dept where .... limit ?,?  ，第一个参数为起始索引，第二个参数为每页展示记录数"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+14*0*2+1*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "KiQpdAjcloewNExjsFAcXB3Tn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQu4gYDLtOkyDZPtL5ECHMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pom.xml如下"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnWNtRDpqasTCCBkbvfNrwAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）解压(解压到当前目录)"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncez477UH8Eupl0DnATrGIe": {
+   "type": "callout",
+   "children": [
+    "doxcnvKApLlF3AWF1q7ZMUnkBmb",
+    "doxcnQeYY4cTZkum2WbLd3Ab4WM",
+    "doxcnzaXj6ejEyW6ZENKLXmRw8c",
+    "doxcn9ZyNJLr1ssR3tAhOA2esed"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "doxcntjXh3cbJ9CEtEiTm1nKMRg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建子工程qk-common，设置父工程为qk-parent"
+   },
+   "runs": {
+    "0": "*0+5*0*1+9*0+7*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvcnFnUk7odfal7ILML6pvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）打开浏览器，访问：http://localhost:90"
+   },
+   "runs": {
+    "0": "*0*1+b*0*1*2*3+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A90%2F"
+    ]
+   }
+  },
+  "doxcnMgc2dm729NOY156oNAScAg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQflw31YUQlfprheoKcNizf": {
+   "type": "image",
+   "align": "left",
+   "src": "cf7fbe0c34d3766e07b94a8f.webp",
+   "width": 1616,
+   "height": 1166,
+   "caption": {}
+  },
+  "doxcnbOzVntXN8ifvJoAA83qFue": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport org.springframework.web.bind.annotation.RestController;\n\n@RestController\npublic class DeptController {\n}"
+   },
+   "runs": {
+    "0": "*0|6+3z*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkZVxNKXh6HgbSQb5mQ08Dc": {
+   "type": "image",
+   "align": "center",
+   "src": "62d2879141fd7454fbe037b7.webp",
+   "width": 1416,
+   "height": 843,
+   "caption": {}
+  },
+  "doxcngNFrDyrsEhhDhsbBRUsNuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部门管理的页面原型及页面开发规则如下："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnaaP0fpy1goO91yYmy5zQCg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 交互规范"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbJp1TM5X62C1Wlzhp4qqFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当前端使用POST和PUT的请求体提交json格式的参数时，后端需要使用  @RequestBody 类对象  的方式接收"
+   },
+   "runs": {
+    "0": "*0+12*0*1+i*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnyGIr82LjS7XRqkqYPMZs7g": {
+   "type": "image",
+   "align": "left",
+   "src": "16fa322c1f11d10f31103c0f.webp",
+   "width": 835,
+   "height": 377,
+   "caption": {}
+  },
+  "doxcnBWLkxLZphND99ildJ5YLiY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该模块仅仅用来管理一些实体类，也不需要单独启动运行，所以创建一个普通的maven项目即可，不需要创建springboot项目"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnCJmegtAqVjnTEKxjeZYyDh": {
+   "type": "image",
+   "align": "left",
+   "src": "a5f1920df53b396f98279cb2.webp",
+   "width": 892,
+   "height": 515,
+   "caption": {}
+  },
+  "doxcnTCluFSLNS2hb6VKFpDpj8O": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcndD12rrznCdzYUBkcwj9Rlc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据ID查询部门\n *\n * @param id 部门ID\n * @return 查询结果\n */\n@GetMapping(\"/depts/{id}\")\n// 当前端使用请求路径方式提交请求参数时, 后端需要使用   @PathVariable 变量  的方式接收\npublic Result findById(@PathVariable Integer id) {\n    Dept dept = deptService.findById(id);\n    return Result.success(dept);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+b*0|1+1*0*1+2*0|1+1*0*1+h*0|1+1*0*1+f*0|1+1*0*1+3*0|2+s*0*1+1j*0|3+2m*0+i*0*1+7*0|1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniPAQPdVXRlCKt6QVCh9GDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此在前后端交互时，所有的增、删、改、查的接口，无论是请求成功，还是失败，均响应统一格式的结果"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnnaNlZMH8tMo9SMJ1EHl1nb": {
+   "type": "image",
+   "align": "left",
+   "src": "c868005f92506421d0609e1e.webp",
+   "width": 2018,
+   "height": 1211,
+   "caption": {}
+  },
+  "doxcn1lnEYwEL6dYVwrZlDh9mWe": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.common;\n\nimport lombok.Data;\n\n/**\n * 后端统一返回结果\n */\n@Data\npublic class Result {\n\n    private Integer code; //编码：1成功，0为失败\n    private String msg; //错误信息\n    private Object data; //数据\n\n    public static Result success() {\n        Result result = new Result();\n        result.code = 1;\n        result.msg = \"success\";\n        return result;\n    }\n\n    public static Result success(Object object) {\n        Result result = new Result();\n        result.data = object;\n        result.code = 1;\n        result.msg = \"success\";\n        return result;\n    }\n\n    public static Result error(String msg) {\n        Result result = new Result();\n        result.msg = msg;\n        result.code = 0;\n        return result;\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|4+1e*0*1+3*0|1+1*0*1+b*0|1+1*0*1+3*0|4+u*0+q*0*1+d*0|1+1*0*1+4*0+k*0*1+6*0|1+1*0*1+4*0+l*0*1+4*0|2+2*0*1+4*0|m+en*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoBqKKyafURvciHhTkuMEFb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 测试"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnq6LHSw5VxztRibSc1CdrWb": {
+   "type": "image",
+   "align": "left",
+   "src": "506f16836f3215e8237c2ca2.webp",
+   "width": 1280,
+   "height": 565,
+   "caption": {}
+  },
+  "doxcn9RybmrtrMFmZwaJUJGslxg": {
+   "type": "image",
+   "align": "left",
+   "src": "427a6ddc66b4a23d83211dc7.webp",
+   "width": 1609,
+   "height": 1112,
+   "caption": {}
+  },
+  "doxcnYZpOjsgrIiX3WL6EQmi6Mn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "msg：提示信息"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn6WvLkxKdsVEQXwTtP27XAh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service.impl;\n\nimport com.itheima.service.DeptService;\nimport org.springframework.stereotype.Service;\n\n@Service\npublic class DeptServiceImpl implements DeptService {\n}"
+   },
+   "runs": {
+    "0": "*0|7+56*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnChRLM1ICpZtriHvfb2SB7c": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnuyuMKRsKuf8mZtOTfnXhTc": {
+   "type": "callout",
+   "children": [
+    "doxcndyBDAoYvPotQIxBT3gIqOh"
+   ],
+   "emoji_value": "1f34f",
+   "align": "left"
+  },
+  "doxcn6o8myF9cAdLJJA1yKCzqFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "qk-common模块，仅仅用来管理一些通用组件、工具类，并不需要单独启动运行，所以创建一个普通的maven项目即可，不需要创建springboot项目"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "doxcnoSpEiDEmWpgYdDGM69G0Ad": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 分页查询部门\n *\n * @param name     部门名称\n * @param status   部门状态\n * @param page     当前页码\n * @param pageSize 每页显示条数\n * @return 分页结果\n */\nPageResult<Dept> findDeptsByPage(String name, Integer status, Integer page, Integer pageSize);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+9*0|1+1*0*1+2*0|1+1*0*1+n*0|1+1*0*1+n*0|1+1*0*1+n*0|1+1*0*1+p*0|1+1*0*1+f*0|1+1*0*1+3*0|1+1*0+2m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLj1iF2HKgsf18LrZlN5tSd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解并且定义统一的结果格式"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnMIuLxzoIKWA052ryQ49SDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成轻客管家项目的搭建"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnaZmesd78c36PvK764djh4r": {
+   "type": "grid_column",
+   "children": [
+    "doxcnnaNlZMH8tMo9SMJ1EHl1nb",
+    "KiQpdAjcloewNExjsFAcXB3Tn0f"
+   ]
+  },
+  "XqKvd1njso0OdZxJrxgcCw66nRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握全局异常定义的步骤"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn2h9sBMQCtzbtkaoChi1Nif": {
+   "type": "grid_column",
+   "children": [
+    "doxcnEzefY8YV8TJ6xbA4iWZvzd"
+   ]
+  },
+  "doxcnXwLKgbBoSTL0qInJLslC5g": {
+   "type": "image",
+   "align": "left",
+   "src": "b70c7c2c212e5c4d43af1d39.png",
+   "width": 639,
+   "height": 342,
+   "caption": {}
+  },
+  "doxcn7bmHfoDjc7qm1vh5kx0zUe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic Dept findById(Integer id) {\n    return deptMapper.selectById(id);\n}"
+   },
+   "runs": {
+    "0": "*0|3+2b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmCoJ0NaaJFeFQD23k3EKPg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当前端使用(?参数)方式提交请求参数时, 后端需要使用   @RequestParam(可以省略) 参数变量  接收参数"
+   },
+   "runs": {
+    "0": "*0+u*0*1+o*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnmGDxqlMreOYwEFLXAA1gff": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn14GlpELdYUrjxFZEEmTIte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将项目中涉及到的实体类，单独抽取到一个maven模块中，就叫 qk-entity"
+   },
+   "runs": {
+    "0": "*0+v*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6dRCh61ZQvjoux91wUowjb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.Dept;\nimport org.apache.ibatis.annotations.Mapper;\n\n@Mapper\npublic interface DeptMapper extends BaseMapper<Dept> {\n}"
+   },
+   "runs": {
+    "0": "*0|8+6a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnEMlEWJF8fbef5VEC28tb5e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将项目中涉及到的核心业务代码，单独抽取到一个maven模块中，就叫 qk-management"
+   },
+   "runs": {
+    "0": "*0+y*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcneG0iOqHTxc8BEZHM0su0cc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "5",
+   "align": "",
+   "text": {
+    "0": "前后段联调测试：前段工程请求后端工程，测试功能"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnwaMOi10g3UUW05y0tIEsac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那为了方便于数据封装，我们可以定义一个分页结果的封装类 PageResult，将其存放在 qk-common 模块的 com.itheima.common 包下。"
+   },
+   "runs": {
+    "0": "*0+19*0*1+9*0+5*0*1+i*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0aJcZ9TVVOEG4Tt1lnl5rs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-management模块中添加分页插件的配置"
+   },
+   "runs": {
+    "0": "*0+1*0*1+d*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBGLDr4vwUuzw0AUkdyqDGc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnDbpgd4UuVbXGNo5GNhxVrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除此之外在需求文档中还有要求，查询时要有条件（非必传），还要对查询的结果根据最后修改时间进行倒序排序"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnU3n7MkT2K9Y8KUvrXjLM3g": {
+   "type": "image",
+   "align": "left",
+   "src": "5a4ce6cf33f983919ca328a2.png",
+   "width": 581,
+   "height": 703,
+   "caption": {}
+  },
+  "doxcnYJgomx9N0DOWOpUuqsj2Rb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建子工程qk-entity，设置父工程为qk-parent"
+   },
+   "runs": {
+    "0": "*0+5*0*1+9*0+7*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniaPBGqBEMViEk39qL7Mq4c": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 部门管理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn2vplvOvkjB2eHon4PaKPQq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pom.xml如下:"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn51qv9D6XjJxUeYqeTFD7ee": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service;\n\npublic interface DeptService {\n}"
+   },
+   "runs": {
+    "0": "*0|3+1p*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFy9BmBLw0wtRiAIgtUvCQh": {
+   "type": "image",
+   "align": "left",
+   "src": "d57f4ec6c7f221569b1aa8cc.webp",
+   "width": 1462,
+   "height": 735,
+   "caption": {}
+  },
+  "doxcnWdO8Kk54HQHG03V7wBQIwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pom.xml的代码如下："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnaztiTDq29p3WH1hmogFeub": {
+   "type": "image",
+   "align": "left",
+   "src": "004c7836f9310236d84f4d6a.webp",
+   "width": 463,
+   "height": 671,
+   "caption": {}
+  },
+  "doxcnmI3kaE8wlbNWc4fMm3JBpc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备包结构"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnxPMsRYU0IkiVsIwzos1YXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们通常会创建一个父工程，用来统一管理项目中的模块。然后再让其他的子模块继承这个父工程，最终的项目结构如下："
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcn4jlWzEEUhDtwHGgt3Qwusg": {
+   "type": "grid_column",
+   "children": [
+    "doxcn7insQ1hFC8aN86nE28Yoeh"
+   ]
+  },
+  "doxcnGRMBXmjkVJHmIFPRBHfyeg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进行了分模块设计与开发之后，在进行依赖配置的时候，如果各个子工程中都需要引入某一项依赖，比如lombok，如果在各个子工程中分别引入，会比较麻烦"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcnKp3D9ixTG1cHFdZrkG4eNd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnPF204DZ3TNdSVYbdBzNoTg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将项目中涉及到的工具类、通用组件，单独抽取到一个maven模块中，就叫 qk-common"
+   },
+   "runs": {
+    "0": "*0+10*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYMm8Qpk7YjeO2fJFE4TG6c": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 请求访问流程"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnhnCrpWVS8qnx07CO1qLmaf": {
+   "type": "image",
+   "align": "center",
+   "src": "d6dfa8921abe22913da19cd4.webp",
+   "width": 1771,
+   "height": 1080,
+   "caption": {}
+  },
+  "doxcnsWnoURRumEmNAdfuaP2v5d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnAkMhtutzrTdyO6z095KkBb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 根据ID查询部门"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnE1Jf2pe9DF1VSvfcGc07jf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据上述创建的部门表的表结构，创建对应的实体类Dept，最终Dept部门实体类代码如下："
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnPvaQILSTyWPlr08xffUDFe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcndgmFWHSFiHKi5OZqKGyBlc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.common.Result;\nimport com.itheima.entity.Dept;\nimport com.itheima.service.DeptService;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RestController;\n\n/**\n * 部门管理\n */\n@RestController\npublic class DeptController {\n\n    @Autowired\n    private DeptService deptService;\n\n    /**\n     * 新增部门\n     *\n     * @param dept 部门信息\n     * @return 操作结果\n     */\n    @PostMapping(\"/depts\") //对应前端提交时用到的请求方式\n    //当前端使用POST和PUT的请求体提交json格式的参数时，后端需要使用  @RequestBody 类对象  的方式接收\n    public Result addDept(@RequestBody Dept dept) {\n        deptService.addDept(dept);\n        return Result.success();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+aq*0*1+3*0|1+1*0*1+7*0|1+1*0*1+3*0|7+2t*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+n*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0+n*0*1+g*0|1+1*0*1+18*0*2*1+i*0*1+5*0|1+1*0*1+4*0|2+2b*0+m*0*1+7*0|2+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoJ6uiTIdiBKNMFyYkP47He": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以直接统一抽取到父工程，在父工程中统一进行配置的，父工程一旦引入了这部分公共的依赖之后，各个子工程都会继承下来"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnqs7KCuBH4dQczQILkKsBKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到，所有的项目代码都放在同一个maven项目中的， 如果说公司里面别的项目组，要复用我们的工具类，就非常的不方便"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnZT54Yrf54tN4DobKnKml4d": {
+   "type": "image",
+   "align": "center",
+   "src": "4d22f989173c37236bdec448.webp",
+   "width": 2381,
+   "height": 922,
+   "caption": {}
+  },
+  "doxcnPQqIX9QLiYVLBXI5MlClxz": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 前后端联调"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnVrI9A3tPXBUFHUSv0moyIf": {
+   "type": "image",
+   "align": "left",
+   "src": "5f499c682b9fbce466875c3a.png",
+   "width": 446,
+   "height": 611,
+   "caption": {}
+  },
+  "doxcnWyP4JdchPBVpf6FfN79qjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立完成部门所有接口的编写"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcng0kEBmnbJng2lKrwtzJCdd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）QkApplication"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnhYuStrK9Dur3gu6fJVWqAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够通过部门管理完成三种常见的参数格式的接受和处理"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnpFkVsv9ijq5NZxtxYDZ8jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，这里在查询的时候，我们要给服务端传递的有4个参数，分别是：部门名称name、状态status、页码page、每页展示记录数pageSize"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcnqwePlH9EmP6NxFdoTMmAKd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic PageResult<Dept> findDeptsByPage(String name, Integer status, Integer page, Integer pageSize) {\n    //分页插件使用步骤\n    //1.设置分页参数\n    Page<Dept> p = new Page<>(page, pageSize);\n\n    //2. 设置条件参数\n    LambdaQueryWrapper<Dept> wrapper = new LambdaQueryWrapper<>();\n    wrapper.like(StrUtil.isNotBlank(name), Dept::getName, name)\n            .eq(status != null, Dept::getStatus, status);\n    \n    //3. 执行分页查询\n    p = deptMapper.selectPage(p,wrapper);\n\n    //4. 返回结果\n    return new PageResult<>(p.getTotal(), p.getRecords());\n}"
+   },
+   "runs": {
+    "0": "*0+9*0*1|1+1*0+2u*0*1|1+1*0+e*0*1|1+1*0+e*0*1|1+1*0+1a*0*1|2+2*0+f*0*1|1+1*0+1u*0*1|1+1*0+1r*0*1|1+1*0+1l*0*1|1+1*0+4*0*1|1+1*0+f*0*1|1+1*0+15*0*1|2+2*0+d*0*1|1+1*0+1m*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJ5J5P8ud0X9Ir3Ll9f9yPR": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 数据库表"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpoDN3t74U7S58e6jX4eptd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-management 模块中，创建一个 application.yml 配置文件，来配置数据库连接的信息。具体配置如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+d*0+a*0*1+f*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5Y7YmVv4kDIIQKOvPIxbvc": {
+   "type": "image",
+   "align": "left",
+   "src": "b078f436bc6821436a10438a.webp",
+   "width": 1428,
+   "height": 114,
+   "caption": {}
+  },
+  "doxcnAspe72CQePRWPyENIllXae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口文档在单独的附件中"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnOSSzioy3nOTaedQ8wy88th": {
+   "type": "image",
+   "align": "left",
+   "src": "65b8c4dddda7584293f90a4e.png",
+   "width": 564,
+   "height": 588,
+   "caption": {}
+  },
+  "doxcnN4DTDmGsEIAZoYar3kvDde": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总记录数的查询SQL：select count(*) from dept where ..."
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnXmfr3OwQg43LfZNGP4Q3qb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于 qk-common 是 qk-parent的子模块，所以将其放在 qk-parent 下面就可以了。 选中 qk-parent 项目，右键选择new module"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+3*0*1+9*0+c*0*1+9*0+c*0*1+9*0+8*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndaTB6obFURplTPrkx2urqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果这些操作，给前端响应的结果的格式没有一个统一固定的格式，项目将变得难以维护和管理"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcneTAZ3YEQRqoZNsOWq4uJGe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnfz9cZmCAabd10pylgci8eg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-management 模块下，创建包结构 controller、service、mapper"
+   },
+   "runs": {
+    "0": "*0+2*0*1+d*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnPc4j8uOTGQvwwwyVasEbvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前后台开发人员都需要遵循固定的一套开发规范，这就是我们的接口文档（这个文档是根据产品经理的原型和需求文档整理得到的）"
+   },
+   "runs": {
+    "0": "*0+s*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWQiEahyNq4tOnzhHIAOMde": {
+   "type": "callout",
+   "children": [
+    "doxcntVSUuHC4s5Wu0jjIM0CISd",
+    "doxcncjQqNfbUSfPZWIjQVygqSr"
+   ],
+   "emoji_value": "269c-fe0f",
+   "align": "left"
+  },
+  "doxcnOJAFbNf1AJVUAflarx7VUc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.config;\n\nimport com.baomidou.mybatisplus.annotation.DbType;\nimport com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor;\nimport com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class MybatisPlusConfig {\n    /**\n     * 分页插件（3.5.x 最新版写法）\n     */\n    @Bean\n    public MybatisPlusInterceptor mybatisPlusInterceptor() {\n        //1) 创建MybatisPlusInterceptor拦截器对象\n        MybatisPlusInterceptor interceptor = new MybatisPlusInterceptor();\n\n        //2) 添加分页拦截器（指定数据库类型，性能更好）\n        PaginationInnerInterceptor paginationInterceptor = new PaginationInnerInterceptor(DbType.MYSQL);\n        interceptor.addInnerInterceptor(paginationInterceptor);\n        \n        return interceptor;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+b4*0+4*0*1+3*0|1+1*0*1+o*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1v*0+8*0*1+y*0|1+1*0*1+8*0|2+1w*0+8*0*1+q*0|1+1*0*1+8*0+2h*0*1+5*0|5+32*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmbF9jt8Fqqk0w3tyob98me": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们先一起来完成数据库表结构的设计。那在设计阶段呢，我们其实也可以借助于AI来辅助我们完成数据库表的设计。具体的流程如下："
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnqpzcoNKUr5TtRqkF1gSA8b": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnZZdMKxhF8WOX7I8SgmfuLf": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n    <parent>\n        <groupId>com.itheima</groupId>\n        <artifactId>qk-parent</artifactId>\n        <version>1.0-SNAPSHOT</version>\n    </parent>\n\n    <artifactId>qk-entity</artifactId>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|j+iw*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbjkHGkgO3EGkK2cn5FkprS": {
+   "type": "image",
+   "align": "left",
+   "src": "fb4b3e8419c5e5821d75ac37.webp",
+   "width": 1630,
+   "height": 1029,
+   "caption": {}
+  },
+  "doxcnhTZMr8cRd7Vdr0P8rvW0Gc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）创建子工程qk-management"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnu5v8YMh3hefGPzvs6BEFzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回结果的具体解释："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn7qsXPsTZPbFHvis9NuilBb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnDbp1M8EKRGzdjXKJOEjJvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们点击修改按钮的时候，需要根据id查询出被点击部门的信息显示到界面上"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnEzefY8YV8TJ6xbA4iWZvzd": {
+   "type": "image",
+   "align": "left",
+   "src": "48cd7d8ad989481afcaef47e.png",
+   "width": 825,
+   "height": 218,
+   "caption": {}
+  },
+  "doxcnU7VMguRDyEha2uTTcXJfnh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当前端使用(?参数)方式提交请求参数时, 后端需要使用   @RequestParam(可以省略) 参数变量  接收参数"
+   },
+   "runs": {
+    "0": "*0+u*0*1+o*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnXoZR6XGcSLHKpIr4fEbDsh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）创建父工程"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnYnv5MBkFqpysL5cZY6j0jg": {
+   "type": "grid_column",
+   "children": [
+    "doxcnQ1scmIevy6g7BIKz5XaLHd"
+   ]
+  },
+  "doxcniDQCFhKonKThkt35KCzBwg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database qk;\nuse qk;\n\n-- 部门表\ncreate table dept(\n    id          int unsigned primary key auto_increment comment '部门id，主键',\n    name        varchar(10)      not null unique comment '部门名称',\n    status      tinyint unsigned not null default 1 comment '状态：0-停用，1-正常',\n    create_time datetime         not null comment '创建时间',\n    update_time datetime         not null comment '修改时间'\n) comment '部门信息表';"
+   },
+   "runs": {
+    "0": "*0|3+t*0*1+6*0|7+9r*0+i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnufBt3D3Y86RW39yrlGZMMn": {
+   "type": "grid",
+   "children": [
+    "doxcn8ewba8ZiSl5DOkptt55wPc",
+    "doxcn2h9sBMQCtzbtkaoChi1Nif"
+   ]
+  },
+  "doxcn8uLqfBZ99AE7I88UmwLjdl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档，我们可以看到，最终服务端响应给前端的数据格式为："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnlQ30O5JDEbs4Hh0cOIEnv8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "②. 根据页面原型、需求文档，确定数据主体涉及到的字段、字段的类型、字段的约束等（AI辅助，开发人员检查、确认调整、优化）"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcn6sfAfInisOL1oZiD8QHSBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如，在 qk-management 模块中需要用到工具类、实体类，而工具类存放在 qk-common 模块中，实体类存放在 qk-entity 模块中"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+o*0*1+9*0+c*0*1+9*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnDOYuXye9i6rQmLFRTGfe5e": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "#数据库连接信息\nspring:\n  datasource:\n    driver-class-name: com.mysql.cj.jdbc.Driver\n    url: jdbc:mysql://localhost:3306/qk\n    username: root\n    password: root\n\n#mybatis-plus配置\nmybatis-plus:\n  configuration:\n    map-underscore-to-camel-case: true  # 开启驼峰命名\n    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 打印sql\n  global-config:\n    db-config:\n      id-type: auto # 全局主键策略 数据库自增\n  mapper-locations: classpath*:/mappers/*.xml # 映射文件位置"
+   },
+   "runs": {
+    "0": "*0*1+8*0|8+46*0+f*0*1|1+1*0+d*0*1|1+1*0+g*0*1|1+1*0+1c*0*1|1+1*0+1t*0*1|1+1*0+g*0*1|1+1*0+e*0*1|1+1*0+y*0*1|1+1*0+1i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLhkVdtC60AaJLbtkYCIiYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动类一定要放在com.itheima包下"
+   },
+   "runs": {
+    "0": "*0+8*0*1+b*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQT5YxUyepnlFECvCFzgeie": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当前端使用POST和PUT的请求体提交json格式的参数时，后端需要使用  @RequestBody 类对象  的方式接收"
+   },
+   "runs": {
+    "0": "*0+12*0*1+i*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnd7EL79ZsuBaxjbKP6rn09d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于 qk-management 里面存储的是轻客管家这个项目的核心代码，最终是要独立运行的。所以这里我们要创建一个SpringBoot项目"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcni659byqKZJjNPDxlvfuEph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqEXDzhCRFn1q7BE31CRIIe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcntVSUuHC4s5Wu0jjIM0CISd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringBoot接收请求参数的方式："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcneoRsHHnJqWYUG2Yod3kg6H": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以此时只需要在 qk-management 模块的pom.xml 中引入 qk-common、qk-entity 的依赖坐标即可"
+   },
+   "runs": {
+    "0": "*0+9*0*1+d*0+g*0*1+9*0+1*0*1+9*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniJZU0vhM42ntoO5WOapI1d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service;\n\nimport com.itheima.entity.Dept;\n\npublic interface DeptService {\n\n    /**\n     * 新增部门\n     *\n     * @param dept 部门信息\n     */\n    void addDept(Dept dept);\n}"
+   },
+   "runs": {
+    "0": "*0|6+2n*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+n*0|1+1*0*1+7*0|1+1*0*1+4*0|1+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCBIiIVYYgbrQgWzNymY369": {
+   "type": "image",
+   "align": "center",
+   "src": "4884e2921c01859e9851063d.webp",
+   "width": 2132,
+   "height": 507,
+   "caption": {}
+  },
+  "doxcnXOaoPiGfa7LVqCW4H4DEUe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.common;\n\nimport lombok.AllArgsConstructor;\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\nimport java.util.List;\n\n/**\n * 分页结果封装类\n * 用于封装分页查询的结果，包含总记录数和当前页的数据列表\n */\n@Data\n@NoArgsConstructor\n@AllArgsConstructor\npublic class PageResult<T> {\n    /**\n     * 总记录数\n     */\n    private long total;\n\n    /**\n     * 当前页的数据列表\n     */\n    //这里的T是泛型，表示当前页的数据列表的类型, 一般就是查询表对应的实体类\n    private List<T> rows;\n}"
+   },
+   "runs": {
+    "0": "*0|7+3w*0*1+3*0|1+1*0*1+a*0|1+1*0*1+u*0|1+1*0*1+3*0|5+23*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+l*0+4*0*1+3*0|1+1*0*1+f*0|1+1*0*1+7*0|1+1*0*1+16*0|1+1*0*1+4*0|1+m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnXjnVFCIPpYlzrmAouJUoTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Apifox工具测试通过了，我们再基于前后端分离的方式进行接口联调。具体操作如下："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcn2Qvi5oLap8LN5c6lNYA93g": {
+   "type": "image",
+   "align": "left",
+   "src": "c86446a01ef708615c0d3c39.png",
+   "width": 606,
+   "height": 547,
+   "caption": {}
+  },
+  "doxcnK6NWaaTRFU78SKPKPkTFUg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）创建子模块qk-entity"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1rqROCmYCWxP5bDR7nmAre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "③. 确定出该模块完整的表结构，建库建表"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnOtoNcgBrInncrviHm7eDHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而服务端需要给前端返回的数据包括部门列表和总记录数（对于总页数，其实并不需要给前端返回，因为只要返回总记录数，那对应的总页数，前端可以自动计算出来）"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "doxcnYAJ74voBLvMxqiNsPP0wxb": {
+   "type": "callout",
+   "children": [
+    "doxcnLlkfXQ7X9uSfwAYUs6UaKc"
+   ],
+   "emoji_value": "1f388",
+   "align": "left"
+  },
+  "doxcni1lAGewqZbZTbG6oPEvL2d": {
+   "type": "image",
+   "align": "left",
+   "src": "45dc78a2acbf2e448d13eedf.png",
+   "width": 380,
+   "height": 293,
+   "caption": {}
+  },
+  "doxcnwgQKE0t737xtBHIFqD18ub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建完毕后，我们可以看到qk-common已经继承了qk-parent这个父工程了"
+   },
+   "runs": {
+    "0": "*0+c*0*1+9*0+5*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GolLdMp9oosJySxAdUocfLbJnee": {
+   "type": "page",
+   "children": [
+    "doxcnChRLM1ICpZtriHvfb2SB7c",
+    "doxcnMIuLxzoIKWA052ryQ49SDe",
+    "doxcnLj1iF2HKgsf18LrZlN5tSd",
+    "doxcnhYuStrK9Dur3gu6fJVWqAh",
+    "doxcnWyP4JdchPBVpf6FfN79qjb",
+    "SpTjdMiPZov8ZUxFO1GcYm2knId",
+    "XqKvd1njso0OdZxJrxgcCw66nRc",
+    "doxcn5yynmxFxSXOWw9RQKhfR6c",
+    "doxcnZ7FMP3FubnCMTfriO0OQte",
+    "doxcn6QTnChkbRJgb8EpZKiknae",
+    "doxcnuppBzLwdR2RDxjpabIUh1J",
+    "doxcntDFaQWdeY4T5jjXSlOT2Jg",
+    "doxcnqs7KCuBH4dQczQILkKsBKg",
+    "doxcnPQLjZ3ZDn2NMvXVVwJMeXc",
+    "doxcnQDWCKp0M7gcflNwOfP2vaf",
+    "doxcnPF204DZ3TNdSVYbdBzNoTg",
+    "doxcn14GlpELdYUrjxFZEEmTIte",
+    "doxcnEMlEWJF8fbef5VEC28tb5e",
+    "doxcnpmYZhPLvnBU0Qb0nzLQHJh",
+    "doxcn6sfAfInisOL1oZiD8QHSBc",
+    "doxcneoRsHHnJqWYUG2Yod3kg6H",
+    "doxcn5A8kh86ZBjw8QzWf2QvODb",
+    "doxcnxPMsRYU0IkiVsIwzos1YXf",
+    "doxcnFy9BmBLw0wtRiAIgtUvCQh",
+    "doxcn3LAV0p2lcBxe8pVARb7HXf",
+    "doxcnrfs4NGM1mNLff8fO1eV3Uc",
+    "doxcnKBEyYlvIpGj24yyTLx3gZe",
+    "doxcntjXh3cbJ9CEtEiTm1nKMRg",
+    "doxcnYJgomx9N0DOWOpUuqsj2Rb",
+    "doxcnnjOjcRdw6JkdXVNMKOyEcP",
+    "doxcnCJmegtAqVjnTEKxjeZYyDh",
+    "doxcnXoZR6XGcSLHKpIr4fEbDsh",
+    "doxcn84ThutUcETUPEBC6znAQJf",
+    "doxcnZT54Yrf54tN4DobKnKml4d",
+    "doxcnWdO8Kk54HQHG03V7wBQIwf",
+    "doxcnTfWAzi9TB2Z94pZcpRGF7C",
+    "doxcn8CKKPtSSbNjtnWD5tNSRTg",
+    "doxcn6o8myF9cAdLJJA1yKCzqFd",
+    "doxcnXmfr3OwQg43LfZNGP4Q3qb",
+    "doxcn9RybmrtrMFmZwaJUJGslxg",
+    "doxcnwgQKE0t737xtBHIFqD18ub",
+    "doxcnbjkHGkgO3EGkK2cn5FkprS",
+    "doxcnuyuMKRsKuf8mZtOTfnXhTc",
+    "doxcnK6NWaaTRFU78SKPKPkTFUg",
+    "doxcn9bG8Lk5Q5Mk34oLjtDE2Ae",
+    "doxcnBWLkxLZphND99ildJ5YLiY",
+    "doxcnNIPdrFR9P91YjFsqAkcGme",
+    "doxcn2vplvOvkjB2eHon4PaKPQq",
+    "doxcnZZdMKxhF8WOX7I8SgmfuLf",
+    "doxcnhTZMr8cRd7Vdr0P8rvW0Gc",
+    "doxcnd7EL79ZsuBaxjbKP6rn09d",
+    "doxcnQflw31YUQlfprheoKcNizf",
+    "doxcnQu4gYDLtOkyDZPtL5ECHMc",
+    "doxcnYKKewEDSNsPmJXjG7BREMc",
+    "doxcnGAqQIEbR0k70ivLRquhd5d",
+    "doxcnGRMBXmjkVJHmIFPRBHfyeg",
+    "doxcnoJ6uiTIdiBKNMFyYkP47He",
+    "doxcnyGIr82LjS7XRqkqYPMZs7g",
+    "doxcnawdlLVEMDR52APlx7UW2bc",
+    "doxcnbD6yL3eFDpLHK3ihJyPWof",
+    "doxcnsiW3BGe3wd3Fu6Ye6IQGwd",
+    "doxcnfQjCqMRWoNS0JdhlILu4u1",
+    "doxcnfm2hSuOSA6xe1yksxPK6tc",
+    "doxcnjRqvmW0JnFrXxPTEzJTlKd",
+    "doxcnY6AwIkb4yHaSG68FHII5M1",
+    "doxcneW1pzseQzSKXKOjM4ZetLd",
+    "doxcnk4rjJ4a0UcdjYkJsXznhUh",
+    "doxcnPc4j8uOTGQvwwwyVasEbvh",
+    "doxcnY52zfl6boqD1VPgoY6mPGd",
+    "doxcnDqnL0nuz7thMiBGIjBmisf",
+    "doxcnHjYlE6PM81XiiD0QAz2y0l",
+    "doxcn5Y7YmVv4kDIIQKOvPIxbvc",
+    "doxcngtBXr9viuC8fYU4JrrYAkd",
+    "doxcncHhjBqTdgQ12eFaCXFGhif",
+    "doxcnw6MX2mrn1v4zi7eZxFJ07c",
+    "doxcnTxb3jEmNfbxhS4pLBZSu0c",
+    "doxcneG0iOqHTxc8BEZHM0su0cc",
+    "doxcnaaP0fpy1goO91yYmy5zQCg",
+    "doxcn9mV9Qc3AG9jsLvOgLfMEJf",
+    "doxcndaTB6obFURplTPrkx2urqf",
+    "doxcniPAQPdVXRlCKt6QVCh9GDh",
+    "doxcnufBt3D3Y86RW39yrlGZMMn",
+    "doxcnu5v8YMh3hefGPzvs6BEFzd",
+    "doxcnwVignwy16wrtHnPkIsLPdd",
+    "doxcnYZpOjsgrIiX3WL6EQmi6Mn",
+    "doxcn2npU1VWDjr7C1R8p6qSXZ1",
+    "doxcnvkmwwWNRRezmuMMp2SY7lh",
+    "doxcnMb8sMcJehc3CSuo1yHCviO",
+    "doxcn1lnEYwEL6dYVwrZlDh9mWe",
+    "doxcnOSSzioy3nOTaedQ8wy88th",
+    "doxcniaPBGqBEMViEk39qL7Mq4c",
+    "doxcnTCluFSLNS2hb6VKFpDpj8O",
+    "doxcnJ5J5P8ud0X9Ir3Ll9f9yPR",
+    "doxcnmbF9jt8Fqqk0w3tyob98me",
+    "doxcn71HLETH7afTpUeIofAUyrd",
+    "doxcnlQ30O5JDEbs4Hh0cOIEnv8",
+    "doxcn1rqROCmYCWxP5bDR7nmAre",
+    "doxcngNFrDyrsEhhDhsbBRUsNuh",
+    "doxcnhnCrpWVS8qnx07CO1qLmaf",
+    "doxcnkZVxNKXh6HgbSQb5mQ08Dc",
+    "doxcngKqWqe4EhvuiYJcLcZnhoh",
+    "doxcniDQCFhKonKThkt35KCzBwg",
+    "doxcnMJ9nexrtr7DhRA5ILp3nDe",
+    "doxcnE1Jf2pe9DF1VSvfcGc07jf",
+    "doxcni1lAGewqZbZTbG6oPEvL2d",
+    "doxcn9FMcTVQTG2gmneQm5l9yEh",
+    "doxcnUlv1GCNMLKmTChioM32gea",
+    "doxcnABABqcGJ8BLz2ZYtn6SFNc",
+    "doxcnmI3kaE8wlbNWc4fMm3JBpc",
+    "doxcnfz9cZmCAabd10pylgci8eg",
+    "doxcnVrI9A3tPXBUFHUSv0moyIf",
+    "doxcnDQMyN3yffxNM3qvr9iEONc",
+    "doxcnqpzcoNKUr5TtRqkF1gSA8b",
+    "doxcnbOzVntXN8ifvJoAA83qFue",
+    "doxcn5c4sVqDwGUAdd84b8JHWQe",
+    "doxcn51qv9D6XjJxUeYqeTFD7ee",
+    "doxcnKp3D9ixTG1cHFdZrkG4eNd",
+    "doxcn6WvLkxKdsVEQXwTtP27XAh",
+    "doxcnVAoXTysVDfL9s1sYRkRhLD",
+    "doxcn6dRCh61ZQvjoux91wUowjb",
+    "doxcng0kEBmnbJng2lKrwtzJCdd",
+    "doxcnLhkVdtC60AaJLbtkYCIiYc",
+    "doxcnIiCxfc9QLBrxmrWEmEHJKh",
+    "doxcn2Qvi5oLap8LN5c6lNYA93g",
+    "doxcnYAJ74voBLvMxqiNsPP0wxb",
+    "doxcnXZUke4lAGxQ560q8mHKgKg",
+    "doxcnpoDN3t74U7S58e6jX4eptd",
+    "doxcnDOYuXye9i6rQmLFRTGfe5e",
+    "doxcnJMrEy0ISUSLCu64phde8Vh",
+    "doxcnci3cMwkl9s0ceuQtCu4rZf",
+    "doxcnBSrE64bfzhYFiCdKIWmktd",
+    "doxcnXwLKgbBoSTL0qInJLslC5g",
+    "doxcnAspe72CQePRWPyENIllXae",
+    "doxcncYOxDnpEPkCH72fMGNdIzd",
+    "doxcnbdI9wm3L59uTwhzpIQBrmg",
+    "doxcnrRImxLgNjvklYapbMgPgJb",
+    "doxcndgmFWHSFiHKi5OZqKGyBlc",
+    "doxcnWQiEahyNq4tOnzhHIAOMde",
+    "doxcnPvaQILSTyWPlr08xffUDFe",
+    "doxcniJZU0vhM42ntoO5WOapI1d",
+    "doxcnqEXDzhCRFn1q7BE31CRIIe",
+    "doxcnF9MuGbWpHcq1eKNqqA02rh",
+    "doxcnoBqKKyafURvciHhTkuMEFb",
+    "doxcnbnyXLTxC7tOIqqCykJTmGe",
+    "doxcnXVNM7M1z7ajSAP5dD9jExc",
+    "doxcnPQqIX9QLiYVLBXI5MlClxz",
+    "doxcnXjnVFCIPpYlzrmAouJUoTb",
+    "doxcnGK2xmXp0ut431qnZ1CZbjh",
+    "doxcnZmbunTvdRaPDshwF8D82pg",
+    "doxcnWNtRDpqasTCCBkbvfNrwAf",
+    "doxcnoASUHPdLnFczVHDB0tpxVh",
+    "doxcnesjyXZzd0LzsWh3rS5T7Zc",
+    "doxcneXisskYNV4soTxztOAeZBg",
+    "doxcn6TPxmIwGQpGlpb3I9nkGYc",
+    "doxcnvcnFnUk7odfal7ILML6pvh",
+    "doxcnzJ2fcYB4POh8Zx6K2QFZHf",
+    "doxcnYMm8Qpk7YjeO2fJFE4TG6c",
+    "doxcnwDa1f6AIwqagccuWCXyMIb",
+    "doxcnrIgmeHpLHqoKZpucpH48ab",
+    "doxcnCwXXOnkGpO0OJJTzFwSnlb",
+    "doxcnUOii0bdy50c8sKWI1n773g",
+    "doxcncez477UH8Eupl0DnATrGIe",
+    "doxcni659byqKZJjNPDxlvfuEph",
+    "doxcnkAM3I2W4Ih6CY9344Qgzmd",
+    "doxcnMgc2dm729NOY156oNAScAg",
+    "doxcnrKc8nYik9h93GUIq46O2rg",
+    "doxcnDbpgd4UuVbXGNo5GNhxVrf",
+    "doxcnq6LHSw5VxztRibSc1CdrWb",
+    "doxcnpFkVsv9ijq5NZxtxYDZ8jg",
+    "doxcnOtoNcgBrInncrviHm7eDHc",
+    "doxcn3op8vqD7R9SN6YwgN9IuEe",
+    "doxcncvulee3c6JeXU53PA9u3pb",
+    "doxcn8uLqfBZ99AE7I88UmwLjdl",
+    "doxcnFGHg2fxPFpPdaBEw0Ov1rh",
+    "doxcnwn2gLK6mfFKJaeX4AF2iEe",
+    "doxcnwaMOi10g3UUW05y0tIEsac",
+    "doxcnM6i73RqKG33F5J82qjsLAe",
+    "doxcnXOaoPiGfa7LVqCW4H4DEUe",
+    "doxcnmGDxqlMreOYwEFLXAA1gff",
+    "doxcnbCKqEA9BFBvvclbQlZWlph",
+    "doxcn0aJcZ9TVVOEG4Tt1lnl5rs",
+    "doxcnOJAFbNf1AJVUAflarx7VUc",
+    "doxcneTAZ3YEQRqoZNsOWq4uJGe",
+    "doxcnIV3hlS9MOSCQc1Pm9TnBbb",
+    "doxcnxr4Ey1cOhJH9o3UT3g6Qnh",
+    "doxcnVQenBAcPvcAOb56TBE22Kc",
+    "doxcnoSpEiDEmWpgYdDGM69G0Ad",
+    "doxcnKUTeD3Iw4UaBOH4MLf7tAD",
+    "doxcnqwePlH9EmP6NxFdoTMmAKd",
+    "doxcnTTRJ7uvpVjczrHwASOF2Y5",
+    "doxcnY5yHCj8uLceBhTtfmTlqed",
+    "doxcn4kc8WAiByeA6rtNQWoxUwg",
+    "doxcnmpgfxHoBDRXX2BK89UgrWc",
+    "doxcnAkMhtutzrTdyO6z095KkBb",
+    "doxcn0znShgKM33PIWTC0QpIkrb",
+    "doxcnDbp1M8EKRGzdjXKJOEjJvf",
+    "doxcnCBIiIVYYgbrQgWzNymY369",
+    "doxcnsWnoURRumEmNAdfuaP2v5d",
+    "doxcnm7dGEBx1DU3KkGKCbxUftb",
+    "doxcndD12rrznCdzYUBkcwj9Rlc",
+    "doxcnnG5XI00XbM62AVzKYRRJUe",
+    "doxcn7qsXPsTZPbFHvis9NuilBb",
+    "doxcnlstkxgiaKU7OXyOk266mAb",
+    "doxcnBGLDr4vwUuzw0AUkdyqDGc",
+    "doxcn7bmHfoDjc7qm1vh5kx0zUe",
+    "doxcnka2Ima2HnnvnimpgdyGlyc",
+    "doxcnzDip029ZWKNiCqcyljw9Et",
+    "doxcn6d62sKvkCI8Q1FQic40ZNh",
+    "doxcnK6ANXst0Er7CQTtOXCcCJt",
+    "doxcnIKqq809CRwpT4QUX9dIdUd",
+    "doxcn7d3KlaT7dHn3FRshXyMwec",
+    "doxcnWSt2IzPt4SBksRvmNby6kh",
+    "doxcndufCglT7NmkX7tdWTWaVsm",
+    "doxcnHM5uB3j2Id21D0PDTHqGTf",
+    "doxcn3EFeOAjKV5FSIIyZqFY4Ic",
+    "doxcnstACCGizvpbTKHlDfHitCb",
+    "doxcnjuiBahiomtNp4CwmzTFjVV",
+    "doxcnSBp9lFZV3Afo3KMGBs4I3f",
+    "doxcnndrcTYcgehb5Jtns7ZNhne",
+    "doxcnth8z1WtyPzecX8r7e5XzKg",
+    "doxcnotOSrneHOC2jaovDqPjyKc",
+    "doxcnmXU7lMjBNMH1850JU6K3Rb",
+    "doxcnnOYOr3qsPrQIfaCiRwSxQc",
+    "doxcnEzxgi5p8Dz0YBNMvkSDnld",
+    "doxcnQvXIK7qmskDahxbAQLh0Sb",
+    "doxcnBjbuwXndbVOLdC3rDDgZUc",
+    "doxcnSEUpw0VXwGAVZRNFEhay5c",
+    "doxcndNOVF2X5A0JCAHvCbU4lHg",
+    "doxcnpZYdLyhZXuJGLsshHX2q7g",
+    "doxcnWhYwbxnkH7MzjNi3HySvzc",
+    "doxcnIUngk5ifc7WpE2b3KlFntd",
+    "doxcnyxHoJJ6FoxdkB1H8BUp0oh",
+    "doxcnMF87kbdXnRyhX4T6deJT5d",
+    "doxcnlEjQxmWuzmodvfOfsSe4Nh",
+    "doxcnTdAXZ5FvRmFGDWJrhLOkue",
+    "doxcnOeegdzLtjn0mUKyvN1CsAh",
+    "doxcnX5ouHfigpmFy0pEjQgk19d",
+    "doxcnt2MFR0O3e5fI64u5e3eqpK",
+    "QpeWdl9lxoTpzsxKtVwccmxNnLd",
+    "Or8jdi5xQob2W7xv8FjcGvfsn0c",
+    "DMoUd3xWfoNMZVxqmpicCgvOnWb",
+    "KD9Zd8bW8o4eNpxyrfEcWGGVngi",
+    "UjAqdUVfyovt8rxIg80cJL1Mnfd",
+    "E21Sd3CCkoNMsVxfrxQcoJPun7b",
+    "QoQld0YyTo5dm9xcg0mcr99Qnoh",
+    "PvPjdDM1xoLx8dxuyhdcGfWbned",
+    "QlIfdX3Y9oc4GzxVYGEcXCaSnWk",
+    "APscdtx7ko38JGxu1T4cyoOUnfh",
+    "GdFHdbD8KoFli2x7zohcSGoLnzc",
+    "FOdad7Zero7QoTxFg3VcJQhPnOh",
+    "UoLndQavmoIsrQxp7QDcLKBfnPh",
+    "L2f8dqaKcoPSiTx5Lz7colUPn0e",
+    "FMkldJSrbow2M5xFs31caR8Unfb",
+    "K6ACdyWUco762ixGOaNcSd8On5d",
+    "B7x6dYvQJo0IGEx3SCocjvNenUg",
+    "Q8ecdnVzqoJQ5NxTjV8cFeLXnie",
+    "IPyOdNWCbotFRWxy6V3cGTGenFh",
+    "QF3XdRApPoKH7axzsDXccDI6nCe",
+    "QHv8d511MoPmwoxkEjScPvpEnne",
+    "NrAEdhTQOoGfeMx9aG2ceQH8nyh",
+    "PAbwdMRlFoegwsxBp6gcvpLGnOe",
+    "OjlZdPRV0oVarExb6WBcp2ecncb",
+    "A8gmdEnbYozTjZxaMntciAuBnCf",
+    "StO1deR4XoDqJTxlvSTcJFi8ngY",
+    "UWlFdUI3DoRA6JxL0BRcczAInbd",
+    "QIMLd49eioZ0dtxDRFVcrdxwnuc",
+    "HxdNdO4YGoG7RVxjIfwczuWWn2g",
+    "BJkAdcMgWo5wAHxOG55cC1VonUh",
+    "N0iWdDuBoo3yDGxPpFocYiIrnLf",
+    "JGh9d9m4uoEN3SxoN6bcghmNnzb",
+    "EtAld1QfWojaMnx4DV0coaWWnOe",
+    "VWUTdUbgVoSoHSxBa9QcKTHOnCd",
+    "TYkpdegqcoG8lTxYsHacvuD9nVm",
+    "MkexdSaHEoAeYHxIZwgcXkmLnwh",
+    "Y7yxdrW3LoDyZyxlL3ocBynsnrh",
+    "WzLkdTji8oskB1xLbfyc86cqnYc",
+    "SOHpdh9Xko3cgdxnOzRctRRJnGd",
+    "Fq5ddVQnmosQeXxFtgIcjcAmnte",
+    "XcUxdxYK1oGtpmxDbprcnhnDnLd",
+    "RjWEdvNKWoDkb7xtQuQcEKLmnMd",
+    "O11TdhGNuoXPQuxOFVYctlSVn2g",
+    "QUTsd6spgoSM7HxjyXjcM7J2njf",
+    "WlIad11A0oYEKpxVLNgclwlwnsf"
+   ],
+   "align": "",
+   "text": {
+    "0": "第8章-轻客管家-部门管理、异常处理"
+   },
+   "runs": {
+    "0": "*0+d*1+5"
+   },
+   "styles": {}
+  },
+  "doxcn6QTnChkbRJgb8EpZKiknae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们进入到轻客管家项目的搭建，这个项目里面包含的功能模块比较多，包括：部门管理、角色管理、用户管理、日志管理、课程管理、活动管理等等"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcn9bG8Lk5Q5Mk34oLjtDE2Ae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "qk-entity 是 qk-parent 的子模块，所以将其放在 qk-parent 下面就可以了"
+   },
+   "runs": {
+    "0": "*0*1+9*0+3*0*1+a*0+c*0*1+9*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJMrEy0ISUSLCu64phde8Vh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 新增部门"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQeYY4cTZkum2WbLd3Ab4WM": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "^~ /api/：优先前缀匹配，且一旦匹配到该规则，Nginx 会停止搜索其他正则表达式匹配（如 ~ 或 ~*）。"
+   },
+   "runs": {
+    "0": "*0+1d*0*1+1*0+3*0*1+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlstkxgiaKU7OXyOk266mAb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据id查询部门\n *\n * @param id 部门id\n * @return 部门信息\n */\nDept findById(Integer id);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+b*0*1|1+1*0+2*0*1|1+1*0+h*0*1|1+1*0+f*0*1|1+1*0+3*0*1|1+1*0+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnM6i73RqKG33F5J82qjsLAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体代码如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnNIPdrFR9P91YjFsqAkcGme": {
+   "type": "image",
+   "align": "left",
+   "src": "c409aab301bfdfdea6f92d6f.webp",
+   "width": 1605,
+   "height": 1099,
+   "caption": {}
+  },
+  "doxcnVAoXTysVDfL9s1sYRkRhLD": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）DeptMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnVQenBAcPvcAOb56TBE22Kc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcncxgaU6jhW3YPHc7khxS7dM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringBoot接收请求参数的方式："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnm7dGEBx1DU3KkGKCbxUftb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn4kc8WAiByeA6rtNQWoxUwg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "INSERT INTO `dept` (`id`, `name`, `status`, `create_time`, `update_time`)\nVALUES (1, '研发部', 1, '2025-04-26 15:45:31', '2025-07-26 15:27:40'),\n       (2, '市场部', 1, '2025-04-26 15:45:31', '2025-07-26 15:27:40'),\n       (3, '销售一部', 1, '2025-04-26 15:45:31', '2025-07-26 15:27:46'),\n       (4, '人力资源部', 1, '2025-04-26 15:45:31', '2025-07-26 15:27:46'),\n       (5, '财务部', 1, '2025-04-26 15:45:31', '2025-07-26 15:28:04'),\n       (6, '客服部', 0, '2025-04-26 15:45:31', '2025-07-26 15:28:04'),\n       (7, '技术支持部', 1, '2025-04-26 15:45:31', '2025-07-26 15:28:08'),\n       (8, '产品部', 1, '2025-04-26 15:45:31', '2025-07-26 15:28:08'),\n       (9, '运营部', 0, '2025-04-26 15:45:31', '2025-08-06 21:36:43'),\n       (11, '法务部', 0, '2025-04-26 15:45:31', '2025-08-06 21:36:40'),\n       (12, '设计部', 1, '2025-04-26 15:45:31', '2025-07-26 15:28:18'),\n       (13, '公关部', 1, '2025-04-26 15:45:31', '2025-08-06 11:50:27'),\n       (15, '战略部', 1, '2025-04-26 15:45:31', '2025-07-27 18:16:40'),\n       (16, '市场一部', 1, '2025-07-09 11:32:42', '2025-07-26 15:28:25'),\n       (17, '服务中心', 1, '2025-07-27 09:56:01', '2025-07-27 09:56:01'),\n       (20, '教研一部', 1, '2025-07-27 10:39:43', '2025-07-27 10:39:43'),\n       (21, '教研二部', 1, '2025-07-27 10:40:24', '2025-07-27 10:40:24'),\n       (44, '战略投资部', 1, '2025-08-06 17:49:27', '2025-08-06 21:35:18'),\n       (47, '公关部66', 1, '2025-08-07 18:20:12', '2025-08-07 19:43:28');"
+   },
+   "runs": {
+    "0": "*0|j+10m*0+1y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnZmbunTvdRaPDshwF8D82pg": {
+   "type": "image",
+   "align": "left",
+   "src": "7bf86f9d7eace3c8d41cc5de.png",
+   "width": 243,
+   "height": 51,
+   "caption": {}
+  },
+  "doxcneW1pzseQzSKXKOjM4ZetLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目开发时，采用的是目前企业开发中最为主流的前后台分离开发方式"
+   },
+   "runs": {
+    "0": "*0+p*0*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnesjyXZzd0LzsWh3rS5T7Zc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）双击 nginx.exe 启动Nginx，一闪而过，就说明nginx已启动完成。"
+   },
+   "runs": {
+    "0": "*0*1+5*0*1*2*3+9*0*1+s"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnzJ2fcYB4POh8Zx6K2QFZHf": {
+   "type": "grid",
+   "children": [
+    "doxcnYnv5MBkFqpysL5cZY6j0jg",
+    "doxcn4jlWzEEUhDtwHGgt3Qwusg"
+   ]
+  },
+  "doxcn7insQ1hFC8aN86nE28Yoeh": {
+   "type": "image",
+   "align": "center",
+   "src": "4004725316bb2e240f4d9d27.webp",
+   "width": 2556,
+   "height": 1304,
+   "caption": {}
+  },
+  "doxcnPQLjZ3ZDn2NMvXVVwJMeXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以正确的思路是将一个项目拆分成多个模块，其它项目组要复用，直接导入模块的依赖即可，就像导入其它第三方的依赖一样，具体设计如下："
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcn5A8kh86ZBjw8QzWf2QvODb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样，一个大的项目中会包含若干个模块，而这些个模块中可能会引入各种各样的依赖，为了对这些模块能够进行集中的管理和维护"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnTxb3jEmNfbxhS4pLBZSu0c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "测试：前后台开发完了，各自按照接口文档进行测试"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnrKc8nYik9h93GUIq46O2rg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过页面原型我们可以看到，由于企业中部门的数据可能会比较多，所以这里要进行分页查询展示"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnrRImxLgNjvklYapbMgPgJb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn3LAV0p2lcBxe8pVARb7HXf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 模块创建"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn3op8vqD7R9SN6YwgN9IuEe": {
+   "type": "callout",
+   "children": [
+    "doxcnOpsJBmz1fAiCIYBH1qatrh",
+    "doxcntr33yd6UpzdOau562rMBMc",
+    "doxcn2j310QyZ7MnORj35txc11e",
+    "doxcnN4DTDmGsEIAZoYar3kvDde",
+    "doxcnWoQUf3Tv34FvmyavmhShDh"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "doxcnRhBjLnanvjpQ9KIR19TGXk": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当前端使用请求路径方式提交请求参数时, 后端需要使用   @PathVariable 变量  的方式接收"
+   },
+   "runs": {
+    "0": "*0+t*0*1+g*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnnjOjcRdw6JkdXVNMKOyEcP": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建子工程qk-management，设置父工程为qk-parent"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+7*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnrIgmeHpLHqoKZpucpH48ab": {
+   "type": "image",
+   "align": "center",
+   "src": "24577ca19aee1d26b126fcff.webp",
+   "width": 2565,
+   "height": 758,
+   "caption": {}
+  },
+  "doxcnwDa1f6AIwqagccuWCXyMIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端工程请求服务器的地址为 http://localhost:90/api/depts，是如何访问到后端的tomcat服务器的？"
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+t*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTfWAzi9TB2Z94pZcpRGF7C": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>com.itheima</groupId>\n    <artifactId>qk-parent</artifactId>\n    <version>1.0-SNAPSHOT</version>\n    <packaging>pom</packaging>\n\n    <parent>\n        <groupId>org.springframework.boot</groupId>\n        <artifactId>spring-boot-starter-parent</artifactId>\n        <version>3.5.0</version>\n        <relativePath/>\n    </parent>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n</project>"
+   },
+   "runs": {
+    "0": "*0+12*0*1|1+1*0+1e*0*1|1+1*0+1q*0*1|1+1*0+30*0*1|1+1*0+12*0*1|2+2*0+y*0*1|1+1*0+12*0*1|1+1*0+z*0*1|1+1*0+4*0*2+q*0*1|2+2*0+4*0*2+8*0*1|1+1*0*2+1f*0*1|1+1*0*2+1n*0*1|1+1*0*2+w*0*1|1+1*0*2+n*0*1|1+1*0*2+d*0*1|2+2*0+g*0*1|1+1*0+1l*0*1|1+1*0+1l*0*1|1+1*0+22*0*1|1+1*0+h*0*1|1+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn9ZyNJLr1ssR3tAhOA2esed": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "proxy_pass：该指令用于代理转发，它将匹配到的请求转发给位于后端的指令服务器。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnFGHg2fxPFpPdaBEw0Ov1rh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 3,\n        \"rows\": [\n            {\n                \"id\": 1,\n                \"name\": \"市场一部\",\n                \"status\": 1,\n                \"createTime\": \"2025-03-23T16:48:58\",\n                \"updateTime\": \"2025-04-24T20:36:04\"\n            },\n            {\n                \"id\": 2,\n                \"name\": \"市场二部\",\n                \"status\": 1,\n                \"createTime\": \"2025-03-23T16:16:26\",\n                \"updateTime\": \"2025-04-20T14:18:05\"\n            },\n            {\n                \"id\": 3,\n                \"name\": \"稽核\",\n                \"status\": 0,\n                \"createTime\": \"2025-03-23T17:49:10\",\n                \"updateTime\": \"2025-04-18T16:32:40\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|t+l8*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnQ1scmIevy6g7BIKz5XaLHd": {
+   "type": "image",
+   "align": "left",
+   "src": "cd59a7215f4b77ee73e49c99.webp",
+   "width": 2561,
+   "height": 1401,
+   "caption": {}
+  },
+  "doxcnQDWCKp0M7gcflNwOfP2vaf": {
+   "type": "image",
+   "align": "left",
+   "src": "9284ed49b29c6f8bd37941ad.webp",
+   "width": 1297,
+   "height": 688,
+   "caption": {}
+  },
+  "doxcnXVNM7M1z7ajSAP5dD9jExc": {
+   "type": "image",
+   "align": "left",
+   "src": "ca62780526073b806c289bc6.webp",
+   "width": 1194,
+   "height": 1112,
+   "caption": {}
+  },
+  "doxcn5c4sVqDwGUAdd84b8JHWQe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnBSrE64bfzhYFiCdKIWmktd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先我们先看一下部门管理中新增部门的页面原型，具体如下："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnbdI9wm3L59uTwhzpIQBrmg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnsiW3BGe3wd3Fu6Ye6IQGwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后我们可以打开右侧的maven面板，可以看看各个子工程中，都已经引入了lombok、junit依赖"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnvKApLlF3AWF1q7ZMUnkBmb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "location：用于定义匹配特定uri请求的规则。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnxr4Ey1cOhJH9o3UT3g6Qnh": {
+   "type": "callout",
+   "children": [
+    "doxcncxgaU6jhW3YPHc7khxS7dM",
+    "doxcnbJp1TM5X62C1Wlzhp4qqFb",
+    "doxcnmCoJ0NaaJFeFQD23k3EKPg"
+   ],
+   "emoji_value": "269c-fe0f",
+   "align": "left"
+  },
+  "doxcnMJ9nexrtr7DhRA5ILp3nDe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 实体类"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnZ7FMP3FubnCMTfriO0OQte": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 模块设计"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbnyXLTxC7tOIqqCykJTmGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们启动程序，然后使用apifox创建进行测试"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnci3cMwkl9s0ceuQtCu4rZf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnfm2hSuOSA6xe1yksxPK6tc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，qk-management这个模块pom.xml中的hutool、lombok依赖就可以删除了，因为这两个依赖已经从父工程继承到了"
+   },
+   "runs": {
+    "0": "*0+3*0*1+d*0+1g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpZYdLyhZXuJGLsshHX2q7g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 知识点总结"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "GdFHdbD8KoFli2x7zohcSGoLnzc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<configuration>\n    <!--\n        CONSOLE ：表示当前的日志信息是可以输出到控制台的。\n    -->\n\n    <appender name=\"CONSOLE\" class=\"ch.qos.logback.core.ConsoleAppender\">\n        <encoder class=\"ch.qos.logback.classic.encoder.PatternLayoutEncoder\">\n            <pattern>\n                %d{yyyy-MM-dd HH:mm:ss} [%thread] %highlight(%-5level) %cyan(%logger{36}) - %magenta(%msg) \\n\n            </pattern>\n        </encoder>\n    </appender>\n\n    <!-- File是输出的方向通向文件的 -->\n    <appender name=\"FILE\" class=\"ch.qos.logback.core.rolling.RollingFileAppender\">\n        <encoder>\n            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg \\n</pattern>\n            <charset>utf-8</charset>\n        </encoder>\n        <!--日志输出路径-->\n        <file>g:/log/itheima-data.log</file>\n        <!--指定日志文件拆分和压缩规则-->\n        <rollingPolicy\n                class=\"ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy\">\n            <!--通过指定压缩文件名称，来确定分割文件方式-->\n            <fileNamePattern>E:/log/itheima-data-%i-%d{yyyy-MM-dd}-.log.gz</fileNamePattern>\n            <!--文件拆分大小-->\n            <maxFileSize>1MB</maxFileSize>\n        </rollingPolicy>\n    </appender>\n    <!--\n        1、控制日志的输出情况：如，开启日志，取消日志\n        off >  error > warn > info > debug > trace > all\n        日志技术, 会输出比配置的级别要高的日志\n    -->\n    <root level=\"info\">\n        <appender-ref ref=\"CONSOLE\"/>\n        <appender-ref ref=\"FILE\"/>\n    </root>\n</configuration>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|2+h*0+4*0*1+4*0|1+1*0*1+11*0|1+1*0*1+7*0|2+2*0*1+4*0|8+9f*0+4*0*1+o*0|1+1*0*1+4*0|5+71*0+8*0*1+d*0|1+1*0*1+8*0|1+11*0+8*0*1+k*0|1+1*0*1+8*0|2+2q*0+c*0*1+r*0|1+1*0*1+c*0|1+29*0+c*0*1+d*0|1+1*0*1+c*0|3+20*0+4*0*1+4*0|1+1*0*1+v*0|1+1*0*1+1k*0|1+1*0*1+s*0|1+1*0*1+7*0|1+1*0*1+4*0|4+2x*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Or8jdi5xQob2W7xv8FjcGvfsn0c": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "日志记录"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Y7yxdrW3LoDyZyxlL3ocBynsnrh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.handler;\n\nimport com.itheima.common.Result;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.web.bind.annotation.ExceptionHandler;\nimport org.springframework.web.bind.annotation.RestControllerAdvice;\n\n@Slf4j\n@RestControllerAdvice\npublic class GlobalExceptionHandler {\n    \n    @ExceptionHandler(Exception.class) //处理Exception类型的异常\n    public Result handlerException(Exception e){//这个参数用于接收捕获到的异常\n        log.error(\"服务器发生异常\", e);\n        //捕获到异常之后，响应一个标准的Result\n        return Result.error(\"对不起,操作失败,请联系管理员\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+6o*0*1+l*0|3+18*0+4*0*1+z*0*2*1+i*0|1+1*0*2+4*0+18*0*2+g*0|1+1*0*2+b*0|1+m*0+8*0*2+n*0|1+1*0*2+8*0+e*0*2+5*0|2+r*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnOeegdzLtjn0mUKyvN1CsAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注: 我们可以将列表查询的参数采用dto将数据封装起来更加合适"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnstACCGizvpbTKHlDfHitCb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "A8gmdEnbYozTjZxaMntciAuBnCf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "service中也存在异常了，会抛给controller"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "DMoUd3xWfoNMZVxqmpicCgvOnWb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 基本使用"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnMF87kbdXnRyhX4T6deJT5d": {
+   "type": "ordered",
+   "children": [
+    "doxcnTifuugrTLsbRFpl3tJsQGh"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "@RequestBody：用于接收前端通过请求体提交的JSON格式的参数"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnqKcsbf6S8GmoyrWD7NpKmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "vo: （view object） "
+   },
+   "runs": {
+    "0": "*0*1*2+h*0*2+1"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3EFeOAjKV5FSIIyZqFY4Ic": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据id修改部门信息\n *\n * @param dept 部门信息\n */\nvoid updateById(Dept dept);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+d*0*1|1+1*0+2*0*1|1+1*0+j*0*1|1+1*0+3*0*1|1+1*0+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PAbwdMRlFoegwsxBp6gcvpLGnOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出现这个问题的原因是：我们代码中并没有做任何的处理，这样依赖"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "QIMLd49eioZ0dtxDRFVcrdxwnuc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 解决方案"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QpeWdl9lxoTpzsxKtVwccmxNnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XcUxdxYK1oGtpmxDbprcnhnDnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了精确提示，我们还可以做下面的优化"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcne6FxupXRTQs8tzl4WwmWOo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dto: （data transfer object）"
+   },
+   "runs": {
+    "0": "*0*1*2+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnka2Ima2HnnvnimpgdyGlyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnt2MFR0O3e5fI64u5e3eqpK": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@DateTimeFormat(pattern=\"yyyy-MM-dd HH:mm:ss\")  解决键值对参数和路径参数时间相关参数问题\n\n@JsonFormat(pattern=\"yyyy-MM-dd HH:mm:ss\") 解决json格式参数中包含时间参数的问题\n"
+   },
+   "runs": {
+    "0": "*0|3+3q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyxHoJJ6FoxdkB1H8BUp0oh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "@PathVariable：用于接收前端通过请求路径提交的参数 http://localhost:8080/depts/1"
+   },
+   "runs": {
+    "0": "*0+w*0*1+r*0+1*0*2+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   }
+  },
+  "WzLkdTji8oskB1xLbfyc86cqnYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新启动SpringBoot服务，打开浏览器，再来测试一下 修改员工 这个操作，我们依然设置已存在的 市场部 这个部门名称"
+   },
+   "runs": {
+    "0": "*0+1f*0*1*2+3*0*2+1*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn7d3KlaT7dHn3FRshXyMwec": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnSEUpw0VXwGAVZRNFEhay5c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）DeptServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcndNOVF2X5A0JCAHvCbU4lHg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic void deleteById(Integer id) {\n    deptMapper.deleteById(id);\n}"
+   },
+   "runs": {
+    "0": "*0|3+26*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSBp9lFZV3Afo3KMGBs4I3f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 删除部门"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnWhYwbxnkH7MzjNi3HySvzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接收请求参数的方式："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnHM5uB3j2Id21D0PDTHqGTf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "E21Sd3CCkoNMsVxfrxQcoJPun7b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Slf4j\npublic class DeptController {\n\n    public Result addDept(@RequestBody Dept dept) {\n        log.info(\"新增部门,参数:{}\",dept);\n        deptService.addDept(dept);\n        return Result.success();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+6*0|3+w*0*2+4*0|1+1c*0+8*0*2*1+3*0*1+p*0|2+10*0+m*0*2+7*0|2+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EtAld1QfWojaMnx4DV0coaWWnOe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 全局异常处理器"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "SOHpdh9Xko3cgdxnOzRctRRJnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们可以看到，出现异常之后，异常已经被全局异常处理器捕获了。然后返回的错误信息，被前端程序正常解析，然后提示出了对应的错误提示信息"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "doxcn3o5q3E4mAOYCq1sX5rTpvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 专门用于和数据库的表对接的bean, 我们一般定义成pojo/entities"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "UjAqdUVfyovt8rxIg80cJL1Mnfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在SpringBoot中使用Logback非常简单，只需要在类上添加一个@Slf4j注解，然后就可以在需要打印日志的方法直接调用log.info(), log.warn() ,log.error() 打印"
+   },
+   "runs": {
+    "0": "*0+e*0*1+7*0+f*0*1*2+8*0+k*0*1*2+a*0*2+q*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnTifuugrTLsbRFpl3tJsQGh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"name\":\"服务中心\",\n    \"status\":1\n}"
+   },
+   "runs": {
+    "0": "*0|3+10*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnth8z1WtyPzecX8r7e5XzKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当点击部门列表后面的 \"删除\" 按钮时，在页面上会进行二次确认，如果点击 \"确认\" 此时就要根据ID删除部门信息了。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "B7x6dYvQJo0IGEx3SCocjvNenUg": {
+   "type": "image",
+   "align": "left",
+   "src": "f19db420dbc6c1ff479c5d5c.webp",
+   "width": 2559,
+   "height": 1359,
+   "caption": {}
+  },
+  "KD9Zd8bW8o4eNpxyrfEcWGGVngi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了记录在Controller方法中接收的参数，我们来引入Logback来记录日志"
+   },
+   "runs": {
+    "0": "*0+t*0*1*2+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RjWEdvNKWoDkb7xtQuQcEKLmnMd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.handler;\n\nimport com.itheima.common.Result;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.dao.DuplicateKeyException;\nimport org.springframework.web.bind.annotation.ExceptionHandler;\nimport org.springframework.web.bind.annotation.RestControllerAdvice;\n\n@Slf4j\n@RestControllerAdvice\npublic class GlobalExceptionHandler {\n\n    @ExceptionHandler(DuplicateKeyException.class) //处理DuplicateKeyException类型的异常\n    public Result handlerException(DuplicateKeyException e){//这个参数用于接收捕获到的异常\n        if (e.getMessage().contains(\"dept.name\")){\n            log.error(\"部门名称已存在\");\n            return Result.error(\"部门名称已存在\");\n        }\n        return Result.error(\"对不起,操作失败,请联系管理员\");\n    }\n\n    @ExceptionHandler(Exception.class) //处理Exception类型的异常\n    public Result handlerException(Exception e){//这个参数用于接收捕获到的异常\n        log.error(\"服务器发生异常\", e);\n        //捕获到异常之后，响应一个标准的Result\n        return Result.error(\"对不起,操作失败,请联系管理员\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|c+9v*0+1f*0*1+u*0|1+1*0*1+4*0+1k*0*1+g*0|1+1*0*1+8*0|1+17*0+c*0*1+3*0|1+j*0+q*0*1+5*0|2+n*0+m*0*1+5*0|3+s*0+13*0*1+i*0|1+1*0*1+4*0+18*0*1+g*0|1+1*0*1+b*0|1+m*0+8*0*1+n*0|1+1*0*1+8*0+e*0*1+5*0|2+r*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UWlFdUI3DoRA6JxL0BRcczAInbd": {
+   "type": "image",
+   "align": "left",
+   "src": "7f20958615b4010b0c894fb3.webp",
+   "width": 844,
+   "height": 971,
+   "caption": {}
+  },
+  "VYnRddXCvo2cY9xj3ntc1nm7nHd": {
+   "type": "image",
+   "align": "left",
+   "src": "a65486b883ffe73820464db5.webp",
+   "width": 912,
+   "height": 910,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBjbuwXndbVOLdC3rDDgZUc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据id删除部门\n *\n * @param id 部门id\n */\nvoid deleteById(Integer id);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+b*0|1+1*0*1+2*0|1+1*0*1+h*0|1+1*0*1+3*0|1+1*0+s"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIhFVCZ1WijVmwDYnkna1Yf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主要为了封装请求参数的bean, 这个bean不是和数据库对接我们一般定义dto"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnnOYOr3qsPrQIfaCiRwSxQc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "APscdtx7ko38JGxu1T4cyoOUnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Logback日志框架的配置文件叫 logback.xml 内容如下，通过它可以设置日志的输出格式、位置、级别"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2+b*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "OjlZdPRV0oVarExb6WBcp2ecncb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Mapper接口在操作数据库的时候出错了，此时异常会往上抛(谁调用Mapper就抛给谁)，会抛给service"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnIUngk5ifc7WpE2b3KlFntd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "@RequestParam：用于接收前端通过请求路径后面?后传递的参数  http://localhost:8080/depts?name=开发部&status=1"
+   },
+   "runs": {
+    "0": "*0+1t*0*1+8*0+1*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   }
+  },
+  "doxcnTdAXZ5FvRmFGDWJrhLOkue": {
+   "type": "callout",
+   "children": [
+    "doxcnqKcsbf6S8GmoyrWD7NpKmh",
+    "doxcnmNy1xgaDJa2LxqqesoC7Yd",
+    "doxcne6FxupXRTQs8tzl4WwmWOo",
+    "doxcnIhFVCZ1WijVmwDYnkna1Yf",
+    "doxcnbYi9dBCKTaVI2dFKvqjnUd",
+    "doxcn3o5q3E4mAOYCq1sX5rTpvh"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "UoLndQavmoIsrQxp7QDcLKBfnPh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "全局异常处理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnEzxgi5p8Dz0YBNMvkSDnld": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "/**\n * 删除部门\n *\n * @param id 部门ID\n * @return 统一响应结果\n */\n@DeleteMapping(\"/depts/{id}\")\npublic Result deleteDept(@PathVariable(\"id\") Integer id) {\n    deptService.deleteById(id);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+h*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+t*0*1|1+1*0+1m*0*1|1+1*0+v*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnK6ANXst0Er7CQTtOXCcCJt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当修改完内容后，点击确定按钮，提交请求"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnX5ouHfigpmFy0pEjQgk19d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "@DateTimeFormat 和@JsonFormat : 可以解决参数中有时间相关的参数"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "IPyOdNWCbotFRWxy6V3cGTGenFh": {
+   "type": "image",
+   "align": "left",
+   "src": "c7eb941a5057d001701e8261.webp",
+   "width": 2458,
+   "height": 1054,
+   "caption": {}
+  },
+  "O11TdhGNuoXPQuxOFVYctlSVn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "效果如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QoQld0YyTo5dm9xcg0mcr99Qnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照此语法，修改DeptController代码如下"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "TYkpdegqcoG8lTxYsHacvuD9nVm": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "定义全局异常处理器，就是定义一个类，在类上加上一个注解@RestControllerAdvice，它的作用就是告诉SpringBoot这是一个专门用于处理异常的类"
+   },
+   "runs": {
+    "0": "*0+r*0*1+l*0+x"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnndrcTYcgehb5Jtns7ZNhne": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.1 功能分析"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "MkexdSaHEoAeYHxIZwgcXkmLnwh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "定义全局异常处理方法，在类中定义一个方法来捕获异常，在这个方法上需要加上注解@ExceptionHandler，它的作用是来指定我们要捕获的是哪一类型的异常"
+   },
+   "runs": {
+    "0": "*0+12*0*1+i*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "Po6DdbsS6oJeO0xWTPscC2DOnqc": {
+   "type": "image",
+   "align": "left",
+   "src": "fb2daaa1e7609af717923da1.webp",
+   "width": 1220,
+   "height": 1019,
+   "caption": {}
+  },
+  "QlIfdX3Y9oc4GzxVYGEcXCaSnWk": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 配置文件"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmNy1xgaDJa2LxqqesoC7Yd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主要是为匹配前端响应结果单独设定的特殊类我们称为VO,不是和数据库表进行完美对接"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "HxdNdO4YGoG7RVxjIfwczuWWn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么在三层构架项目中，出现了异常，该如何处理? "
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "I98BdZDPoo6zFhx6ngvcrnDVnRc": {
+   "type": "grid_column",
+   "children": [
+    "Po6DdbsS6oJeO0xWTPscC2DOnqc"
+   ]
+  },
+  "JGh9d9m4uoEN3SxoN6bcghmNnzb": {
+   "type": "grid",
+   "children": [
+    "NQxcdLY1CosM9zxvwXTczXQInXf",
+    "I98BdZDPoo6zFhx6ngvcrnDVnRc"
+   ]
+  },
+  "L2f8dqaKcoPSiTx5Lz7colUPn0e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 问题分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcndufCglT7NmkX7tdWTWaVsm": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "/**\n * 修改部门\n *\n * @param dept 部门信息\n * @return 统一响应结果\n */\n@PutMapping(\"/depts\")\npublic Result updateDept(@RequestBody Dept dept) {\n    deptService.updateById(dept);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+j*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+l*0*1|1+1*0+1e*0*1|1+1*0+x*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzDip029ZWKNiCqcyljw9Et": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 修改部门"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "FMkldJSrbow2M5xFs31caR8Unfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们在添加部门 或 修改部门数据的时候，如果输入一个在数据库表中已经存在的部门名称，点击保存按钮之后"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "PvPjdDM1xoLx8dxuyhdcGfWbned": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.common.PageResult;\nimport com.itheima.common.Result;\nimport com.itheima.entity.Dept;\nimport com.itheima.service.DeptService;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.*;\n\n/**\n * 部门管理\n */\n@RestController\n@Slf4j\npublic class DeptController {\n\n    @Autowired\n    private DeptService deptService;\n\n    /**\n     * 新增部门\n     *\n     * @param dept 部门信息\n     * @return 操作结果\n     */\n    @PostMapping(\"/depts\") //对应前端提交时用到的请求方式\n    //当前端使用POST和PUT的请求体提交json根式的参数时,后端需要使用  @RequestBody 类对象   的方式接收\n    public Result addDept(@RequestBody Dept dept) {\n        log.info(\"新增部门,参数:{}\", dept);\n        deptService.addDept(dept);\n        return Result.success();\n    }\n\n    /**\n     * 条件分页查询部门\n     *\n     * @param name     部门名称\n     * @param status   状态\n     * @param page     页码\n     * @param pageSize 每页记录数\n     * @return 分页查询结果\n     */\n    @GetMapping(\"/depts\") //接收前端发送的GET请求\n    // 当前端使用(?参数)方式提交请求参数时, 后端需要使用@RequestParam注解(可以省略)接收参数\n    // @RequestParam注解的defaultValue属性可以设置默认值\n    public Result listDepts(String name, Integer status,\n                            @RequestParam(defaultValue = \"1\") Integer page,\n                            @RequestParam(defaultValue = \"10\") Integer pageSize) {\n        log.info(\"分页查询部门, 参数: name={}, status={}, page={}, pageSize={}\", name, status, page, pageSize);\n        PageResult<Dept> pageResult = deptService.findDeptsByPage(name, status, page, pageSize);\n        return Result.success(pageResult);\n    }\n\n    /**\n     * 根据ID查询部门\n     *\n     * @param id 部门ID\n     * @return 查询结果\n     */\n    @GetMapping(\"/depts/{id}\")\n    // 当前端使用(路径/)方式提交请求参数时, 后端需要使用@PathVariable注解接收参数\n    public Result findById(@PathVariable Integer id) {\n        log.info(\"查询部门ID为{}的部门信息\", id);\n        Dept dept = deptService.findById(id);\n        return Result.success(dept);\n    }\n\n    /**\n     * 修改部门\n     *\n     * @param dept 部门信息\n     * @return 统一响应结果\n     */\n    @PutMapping(\"/depts\")\n    public Result updateDept(@RequestBody Dept dept) {\n        log.info(\"修改部门信息：{}\", dept);\n        deptService.updateById(dept);\n        return Result.success();\n    }\n    \n    /**\n     * 删除部门\n     *\n     * @param id 部门ID\n     * @return 统一响应结果\n     */\n    @DeleteMapping(\"/depts/{id}\")\n    public Result deleteDept(@PathVariable(\"id\") Integer id) {\n        log.info(\"删除部门：{}\", id);\n        deptService.deleteById(id);\n        return Result.success();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+91*0*1+3*0|1+1*0*1+7*0|1+1*0*1+3*0|8+30*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+n*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0+n*0*1+g*0|1+1*0*1+1w*0|1+1*0*1+4*0|1+1c*0+8*0*1*2+3*0*2+q*0|2+10*0+m*0*1+7*0|3+b*0+4*0*1+3*0|1+1*0*1+f*0|1+1*0*1+6*0|1+1*0*1+r*0|1+1*0*1+p*0|1+1*0*1+p*0|1+1*0*1+s*0|1+1*0*1+l*0|1+1*0*1+7*0|1+1*0*1+4*0+m*0*1+e*0|1+1*0*1+1n*0|1+1*0*1+18*0|1+1*0*1+4*0|3+5w*0+8*0*1*2+3*0*2+2k*0|2+2q*0+m*0*1+7*0|3+l*0+4*0*1+3*0|1+1*0*1+f*0|1+1*0*1+6*0|1+1*0*1+l*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|1+r*0+4*0*1+1d*0|1+1*0*1+4*0|1+1f*0+8*0*1*2+3*0*2+s*0|2+1b*0+m*0*1+7*0|3+f*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+n*0|1+1*0*1+l*0|1+1*0*1+7*0|1+1*0*1+4*0|2+25*0+8*0*1*2+3*0*2+p*0|2+13*0+m*0*1+7*0|3+f*0+4*0*1+3*0|1+1*0+4*0*1+7*0|1+1*0+4*0*1+2*0|1+1*0+4*0*1+h*0|1+1*0+4*0*1+h*0|1+1*0+4*0*1+3*0|3+2q*0+8*0*1*2+3*0*2+l*0|2+11*0+m*0*1+7*0|2+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QUTsd6spgoSM7HxjyXjcM7J2njf": {
+   "type": "image",
+   "align": "left",
+   "src": "edffa5abbeff9dbea0bd9ccc.webp",
+   "width": 861,
+   "height": 612,
+   "caption": {}
+  },
+  "doxcn6d62sKvkCI8Q1FQic40ZNh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnIKqq809CRwpT4QUX9dIdUd": {
+   "type": "image",
+   "align": "left",
+   "src": "21bcffb9e4d881baae9a8176.png",
+   "width": 751,
+   "height": 376,
+   "caption": {}
+  },
+  "BJkAdcMgWo5wAHxOG55cC1VonUh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方案一：在所有Controller的所有方法中进行try…catch处理，这么做缺点是代码臃肿（不推荐）"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "FOdad7Zero7QoTxFg3VcJQhPnOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K6ACdyWUco762ixGOaNcSd8On5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端提示了错误信息，但是返回的结果并不是统一的响应结果，而是框架默认返回的错误结果 "
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Q8ecdnVzqoJQ5NxTjV8cFeLXnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "状态码为500，表示服务器端异常，我们打开idea，来看一下，服务器端出了什么问题。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "NQxcdLY1CosM9zxvwXTczXQInXf": {
+   "type": "grid_column",
+   "children": [
+    "VYnRddXCvo2cY9xj3ntc1nm7nHd"
+   ]
+  },
+  "doxcnQvXIK7qmskDahxbAQLh0Sb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）DeptService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnWSt2IzPt4SBksRvmNby6kh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）DeptController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnlEjQxmWuzmodvfOfsSe4Nh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "(pojo/entities) , vo , dto 的区别"
+   },
+   "runs": {
+    "0": "*0+m*0*1+8"
+   },
+   "styles": {}
+  },
+  "doxcnbYi9dBCKTaVI2dFKvqjnUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pojo（Plain Old Java Object）/entities "
+   },
+   "runs": {
+    "0": "*0*1*2+10*0*2+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnjuiBahiomtNp4CwmzTFjVV": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic void updateById(Dept dept) {\n    //补齐修改时间\n    dept.setUpdateTime(LocalDateTime.now());\n    deptMapper.updateById(dept);\n}"
+   },
+   "runs": {
+    "0": "*0|2+1a*0+4*0*1+8*0|1+1*0*1+4*0+x*0*1+3*0|2+12*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmXU7lMjBNMH1850JU6K3Rb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.2 功能实现"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "N0iWdDuBoo3yDGxPpFocYiIrnLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方案二：全局异常处理器，也就三层代码中依旧不出来异常，而是专门做一个异常处理的类，这样做的好处：简单、优雅（推荐）"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "QF3XdRApPoKH7axzsDXccDI6nCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述错误信息的含义是，dept部门表的name 部门名称字段的值重复了（因为设计这张表时，为name字段建议了唯一约束）"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+4*0+4*0*1*2+4*0*2+1*0+m*0*1*2+4*0+a"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QHv8d511MoPmwoxkEjScPvpEnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "观察后端返回结果是一个JSON格式的数据，但这种JSON格式的数据显然不符合开发规范（Result），所以前端并不能解析出响应的JSON数据 "
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "WlIad11A0oYEKpxVLNgclwlwnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnotOSrneHOC2jaovDqPjyKc": {
+   "type": "image",
+   "align": "left",
+   "src": "292b95aeb195f58ef40d9d2d.webp",
+   "width": 2147,
+   "height": 1669,
+   "caption": {}
+  },
+  "Fq5ddVQnmosQeXxFtgIcjcAmnte": {
+   "type": "image",
+   "align": "center",
+   "src": "9c3a8399026c1fe0c46a57ed.webp",
+   "width": 2559,
+   "height": 1359,
+   "caption": {}
+  },
+  "NrAEdhTQOoGfeMx9aG2ceQH8nyh": {
+   "type": "image",
+   "align": "center",
+   "src": "7641a41c28fa0e828fb4edbe.webp",
+   "width": 2503,
+   "height": 526,
+   "caption": {}
+  },
+  "StO1deR4XoDqJTxlvSTcJFi8ngY": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在controller当中，我们也没有做任何的异常处理，所以最终异常会再往上抛。最终抛给框架之后，框架就会返回一个JSON格式的数据"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "VWUTdUbgVoSoHSxBa9QcKTHOnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全局异常处理器的使用步骤："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  }
+ }
+}

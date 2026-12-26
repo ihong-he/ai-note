@@ -1,0 +1,3850 @@
+{
+ "page": "FEsTd04zLoI5QhxwFQ3ceXjSnmh",
+ "blocks": {
+  "doxcnS7hnxJIDgjiGyunmsBNWJc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.f_循环结构;\n\n/*\n循环结构: while\n    格式:\n        初始化语句;\n        while (条件判断语句) {\n            循环体语句;  //被重复执行的代码\n            条件变更语句;\n        }\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //需求1: 使用while循环打印5次HelloWorld\n        int i = 0;\n        while (i < 5) {\n            System.out.println(\"Hello World\");\n\n            //变更i的值\n            i++;\n        }\n\n        //需求2: 计算1-10的和\n        int sum = 0;//定义累加器\n        i = 1;\n        while (i <= 10) {\n            sum += i;\n            i++;\n        }\n        System.out.println(sum);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+e*0|1+1*0*1+o*0|1+1*0*1+u*0|1+1*0*1+j*0|1+1*0*1+9*0|1+1*0*1+2*0|3+1v*0+8*0*1+u*0|1+1*0*1+8*0|2+z*0+j*0*1+3*0|2+q*0+c*0*1+7*0|1+1*0*1+c*0|3+g*0+8*0*1+f*0|1+1*0*1+8*0+c*0*1+7*0|1+1*0*1+8*0|5+2a*0+f*0*1+3*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6PEeoUxdbs8TAS2dfvKiFn": {
+   "type": "text",
+   "children": [
+    "doxcnTpdYv2ADEz9J2gHJrfl64b"
+   ],
+   "align": "",
+   "text": {
+    "0": "下面是Java中的关键词，包括48个关键字、2个保留字、3个特殊值"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnCY3NPrJRVQMgHlTWDH5bNf": {
+   "type": "image",
+   "align": "left",
+   "src": "d730cc0b52f7d6c9af8b6aaf.webp",
+   "width": 534,
+   "height": 499,
+   "caption": {}
+  },
+  "doxcnGgchh7pcnPYo5jObd18IzC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法（Method）是一段封装了特定功能的代码块，可被重复调用，无需反复编写相同逻辑，等同于Python中的函数"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnM9W8AOZ2SsF2Jh85H1cSJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本组成：只能由数字、字母、下划线(_)和美元符($)等组成"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnV5D7KtD9Em3rAbG7EerXmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意:"
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcniLYDS8cZdHs0FxnGkXcF0b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.b_变量;\n\n/*\n目标:\n   掌握和理解变量的注意事项\n\n    1. 变量要先声明后使用\n    2. 变量类型一旦确定，不能存储其他类型的数据\n    3. 变量可先定义后赋值，但使用前必须赋值\n    4.在同一个范围内不能出现同名的变量\n    5. 变量是从定义开始到“}”截止的范围内有效；且同一个范围内，定义的多个变量，它们的名称不能一样\n */\npublic class VariableDemo1 {\n\n    public static void main(String[] args) {\n        //1.变量必须先定义在使用\n        //System.out.println(age);\n        \n        //2.变量只能存储对应类型的数据, 不能存储其他数据!!!\n        //int age = \"梅军建\";\n        \n        //3.变量可以先定义后赋值, 但是在使用前必须保证有数据才能使用\n        //int age;\n        //age = 10;\n        //System.out.println(age);\n        \n        //4.在同一个范围内不能出现同名的变量\n        //int age = 10;\n        //int age = 20;\n        System.out.println(age);\n        \n        //5.变量只能在其所属的{}范围内才有效,否则无效\n        //{\n        //    int a = 20;\n        //}\n        //int a =30;\n        //System.out.println(a);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+3*0|1+1*0*1+f*0|2+2*0*1+g*0|1+1*0*1+r*0|1+1*0*1+p*0|1+1*0+5*0*1+h*0|1+1*0*1+1h*0|1+1*0*1+3*0|4+24*0+8*0*1+e*0|1+1*0*1+y*0|2+a*0*1+12*0|1+1*0*1+q*0|2+a*0*1+15*0|1+1*0*1+i*0|1+1*0*1+j*0|1+1*0*1+y*0|2+a*0*1+s*0|1+1*0*1+a*0|1+e*0+8*0*1+f*0|1+1*0*1+8*0+7*0*1+3*0|2+o*0+8*0*1+q*0|1+1*0*1+b*0|1+1*0*1+p*0|1+1*0*1+b*0|1+1*0*1+k*0|1+1*0*1+w*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "VariableDemo1\n"
+   }
+  },
+  "doxcnmLhE44eNG3G3zMx64UYCbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景: 适合不确定循环区间的循环, 比如不知循环次数的循环, 结合死循环和循环控制关键字break完成不知次数循环的一些业务操作"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnzCj6OHksArqCHJUVVVfAsW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5IfsvCkMR53cT8GrMTaotd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java中的if分支结构跟Python很相似，主要有三种，详细如下："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcn8v33FKvRA6kR56ofu1iBxf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "验证配置：打开新CMD，输入 java -version ，显示版本信息即成功"
+   },
+   "runs": {
+    "0": "*0+f*0*1*2+d*0*2+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnQhounNVdQLY7rduEoQNiIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握循环结构while和do while格式的使用"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnorYFPm41OAotAXAYJmbkad": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " for循环"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn311RVUvqhgnKU7XT6cV8xd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " if分支结构"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnPp4GX2Tl7m1SSLOBqfAsYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握方法的定义格式, 调用格式"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnj3ucqCCwO6fdeQ3m8v6CMb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_分支结构;\n\n/*\nswitch语法:\n    switch(表达式){\n        case 值1,值2,值3:\n            执行代码...;\n            break;\n        case 值4,值5:\n            执行代码...;\n            break;\n        … \n        case 值n:\n            执行代码...;\n            break;\n        default:\n            执行代码;\n    }\n    \n注意：\n    1. switch后面的表达式一般是一个变量，类型仅支持byte、short、int、char、String、枚举，不支持其他类型\n    2. 如果忘记写每个case中的break，会产生穿透现象（后续的case不再匹配，而是直接执行case中的语句，直到遇到break为止）\n */\npublic class Demo2 {\n    public static void main(String[] args) {\n        //定义一个月份month\n        int month = 3;\n\n        //1. 表达式类型只能是byte、short、int、char，JDK5开始支持枚举，JDK7开始支持String、不支持double、float、long。\n        switch (month) {\n            case 12, 1, 2:\n                System.out.println(\"冬季\");\n                break;\n            case 3, 4, 5:\n                System.out.println(\"春季\");\n                break;\n            case 6, 7, 8:\n                System.out.println(\"夏季\");\n                break;\n            case 9, 10, 11:\n                System.out.println(\"秋季\");\n                break;\n            default:\n                System.out.println(\"输入月份有误\");\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+9*0|1+1*0*1+g*0|1+1*0*1+m*0|1+1*0*1+k*0|1+1*0*1+i*0|1+1*0*1+j*0|1+1*0*1+k*0|1+1*0*1+i*0|1+1*0*1+a*0|1+1*0*1+g*0|1+1*0*1+k*0|1+1*0*1+i*0|1+1*0*1+g*0|1+1*0*1+h*0|1+1*0*1+5*0|1+1*0*1+4*0|1+1*0*1+3*0|1+1*0*1+1x*0|1+1*0*1+21*0|1+1*0*1+3*0|3+1v*0+8*0*1+d*0|1+1*0*1+8*0|2+g*0+8*0*1+28*0|1+1*0*1+8*0|2+18*0+n*0*1+3*0|3+1t*0+n*0*1+3*0|3+1t*0+n*0*1+3*0|3+1v*0+n*0*1+3*0|3+1o*0+n*0*1+3*0|3+10*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvB0Ug8cgdKccrtUSkfvzUf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "运算符"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn4YKn2f2cJHfAOwb6Cs8oDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面是常用的数据在程序中的书写格式："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnDoPBYb4YkEhLuyY9frCDze": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "推荐写法：类名推荐使用大驼峰命名法（例如：StudentInfo、IdCard），方法名和变量名推荐使用小驼峰命名法（例如：userName、studentNumber）"
+   },
+   "runs": {
+    "0": "*0+l*0*1+1*0+b*0*1+1*0+s*0*1+1*0+8*0*1+1*0+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnDSGA9Xyi23ZUw4P614LErc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " Java介绍"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnOfugoTS8cFTETphoTD1DUc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "将工程对应JDK版本设置为21"
+   },
+   "runs": {
+    "0": "*0+d*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEZu9BSwc8YvVudDBVEGDsd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够在IDEA创建项目, 模块, 包, 类"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnI7MSM5QyicZBbloOQo09Sm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnL7dYNEwB0ZjAeuzJlvfcKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标识符就是我们自定义的名字，如类名、变量名等等"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnp0GaEeBZj8iisXwlyjpnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "String(声明字符串类型的变量,需要使用双引号把值引起来)"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnwTsOko5H8wykAu6rItYb3e": {
+   "type": "image",
+   "align": "center",
+   "src": "70181268eacd7cb8f80ea256.png",
+   "width": 839,
+   "height": 800,
+   "caption": {}
+  },
+  "doxcnBgoe5qu7eRIEDrotptC0nc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装IDEA"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnE6l8Ot60xj6FqBcDKXfBvb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自增自减运算符"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn0QpjmJJkUENrUxtLITlx9f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用广泛：世界上最流行的编程语言之一，在国内使用最为广泛的编程语言"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcn5m8F1P7omV0lO2sOLeCJgf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编程是用来描述生活中的数据,从而服务于生活的, 现实生活的数据在程序中的写法我们称为\"字面量\""
+   },
+   "runs": {
+    "0": "*0+q*0*1*2+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnLpqFOyvcwjfvy8EhFEW02b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在项目中创建一个今天代码的模块，命名为day01"
+   },
+   "runs": {
+    "0": "*0+j*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnilXKkVQzIpNyTouXfVLkDf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "/ 除法 在Java中，两个整数相除，结果还是整数，其实就是商，如果想让结果是小数，那么必须让小数参与运算"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnlOpyvao8S0cEt37S5EYDQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够运用java常见的运算解决问题"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnoL0Iccl87r0kGcDk4gu8wg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回值类型：当方法有返回值的时候，此处要写返回值的具体类型；当方法没有返回值的时候，此处固定写成void"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1b"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnGETjUonWYFxak79YQZ3jec": {
+   "type": "image",
+   "align": "left",
+   "src": "75cff017dade5063ed3458aa.webp",
+   "width": 562,
+   "height": 136,
+   "caption": {}
+  },
+  "doxcnGViwlIm0hn0U9FLN0kqMRd": {
+   "type": "image",
+   "align": "center",
+   "src": "9f91f7a1caf76d9c606be738.webp",
+   "width": 1280,
+   "height": 642,
+   "caption": {}
+  },
+  "doxcnjLCNaXwxRDBAz4e26L2VLb": {
+   "type": "sheet",
+   "sheet": "LFa6s8cTJhVOgitE1d9c7wT6nsf_4DRduS"
+  },
+  "doxcnrQGQJZDVnwsD8ivmC4fLJh": {
+   "type": "callout",
+   "children": [
+    "doxcnqj0uVSrCqDlyPnkYBlOtdE",
+    "doxcnmuJ9GvFdwNCSlvMFBxf3Og",
+    "doxcnOfugoTS8cFTETphoTD1DUc",
+    "doxcnLpqFOyvcwjfvy8EhFEW02b",
+    "doxcn6pMtzXV06lpwc6iYLkXadf",
+    "doxcnrqdhsUJk596DhBjZoN6tta"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnH70SWxyFIlcO7F5mgaMEMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载地址：https://www.jetbrains.com/zh-cn/idea/download/"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1a"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.jetbrains.com%2Fzh-cn%2Fidea%2Fdownload%2F"
+    ]
+   }
+  },
+  "doxcnhpxd2aKnI6LWyESoQaRrve": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自动类型转换"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcndQoIcCjzwKYrd7WIzXtzGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqj0uVSrCqDlyPnkYBlOtdE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照如下步骤在IDEA中创建代码结构"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnh3u18rVnd9XacKHkjjkiNb": {
+   "type": "image",
+   "align": "left",
+   "src": "91748f3a85e8ce855aa97630.webp",
+   "width": 1810,
+   "height": 690,
+   "caption": {}
+  },
+  "doxcnTs1KeOhXsv6Yrs7TeymSsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcncYYkIM1EmkrYwoEynKeHAg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法与方法之间是平级关系，不能嵌套定义"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnUvzcf5bkOC7ZvuYf8LEyte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本数据类型:"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnX92VfJK1KOICZ2BdzBLPM3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：变量 = 条件表达式 ?  值1 : 值2;"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0*1*2+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnaOZe72LI8AjBrsQNvtS3Jd": {
+   "type": "image",
+   "align": "center",
+   "src": "d1b147b00a1fb3cf02493717.webp",
+   "width": 1923,
+   "height": 377,
+   "caption": {}
+  },
+  "doxcnK0xQfp0aXxtf3as1xlLPJd": {
+   "type": "grid_column",
+   "children": [
+    "doxcnOQDUqo5vVzufNATXnSRT5e"
+   ]
+  },
+  "doxcnTpdYv2ADEz9J2gHJrfl64b": {
+   "type": "image",
+   "align": "left",
+   "src": "b546c3b65c481e2883336429.webp",
+   "width": 1609,
+   "height": 493,
+   "caption": {}
+  },
+  "doxcnqlvUWR28WHwXCErVJWBGsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnr07KAIcFhvsH3FDFbUnJNc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立安装JDK和IDEA"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnyFwOJcDzD73OeuuTWhGL1d": {
+   "type": "grid",
+   "children": [
+    "doxcnsQ2P0zti2a7EiYEoMK4qYb",
+    "doxcnK0xQfp0aXxtf3as1xlLPJd"
+   ]
+  },
+  "doxcn9niAUTNfGw9ERkWmLfMAWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运算流程：首先计算关系表达式的值，如果值为true，返回值1，如果为false，返回值2"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcndv5wgh5EIIkUShD3PHkbOg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 注意事项"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAhYGKYe8igQKmByyglXZjb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "变量类型一旦确定，不能存储其他类型的数据"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnU5ReTwxwknOxTdaVIA25we": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1m0EMsi6xzsDorLOOvlHtb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "今日目标:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn94kDa8W7H7mqNbZaXealxJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "while循环会先检查循环条件，条件为true时执行循环体，为false时结束循环；若初始条件为false，循环体一次都不执行"
+   },
+   "runs": {
+    "0": "*0+j*0*1+4*0+8*0*1+5*0+c*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnsroweqdUwq5ayAuWjdx8te": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "IAaJdGz9YoekJKxCsQ8cuJsonhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8WIiTFOpfOhZS2n83PmWmc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    总结: java的代码一般写到类中, 类中可以定义很多方法, 但是主方法是程序的入口, 是被jvm自动识别的,是固定写法\n    public static void main(String[] args){\n        //编写代码\n    }\n\n    System.out.println(数据); 将数据输出到控制台中\n    快捷键:\n        psvm: 生成入口函数\n        sout: 生成输出语句\n        ctrl + d: 快速复制当前行数据\n        alt + ctrl + L : 格式化代码\n        ctrl + / : 快速生成单行注释\n        ctrl + shift + / : 快速生成多行注释\n */\npublic class HelloWorld {\n    // psvm 快速生成java的入口函数的方法, 这个原来是主方法, 是java规定的入口方法, 写法必须这么写!!!!\n    public static void main(String[] args) {\n        //sout输出语句\n        System.out.println(\"梅军建真帅!!!!\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+1s*0|1+1*0*1+17*0|1+1*0*1+e*0|1+1*0*1+5*0|2+2*0*1+12*0|1+1*0*1+8*0|1+1*0*1+k*0|1+1*0*1+k*0|1+1*0*1+r*0|1+1*0*1+u*0|1+1*0*1+r*0|1+1*0*1+z*0|1+1*0*1+3*0|2+r*0+4*0*1+1p*0|1+1*0*1+4*0|1+15*0+8*0*1+a*0|1+1*0*1+8*0+7*0*1+3*0|2+t*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHyXbPria290WC2h08s4K1c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.d_运算符;\n\n/*\n自增自减运算符主要用于对变量进行+1或者-1操作：\n    自增（++）：放在某个变量前面或者后面，对变量自身的值加1\n    自减（--）：放在某个变量前面或者后面，对变量自身的值减1\n注意：\n    1. 如果自增（自减）单独使用，那么它放在变量之前和之后，效果是一样的（++i  等于 i++）\n    2. 如果不是单独使用（比如放在表达式中或者同时有其它操作），那么它放在变量前后会存在明显区别\n        - 放在变量的前面，先对变量进行+1、-1，再拿变量的值进行运算\n        - 放在变量的后面，先拿变量的值进行运算，再对变量的值进行+1、-1\n */\npublic class Demo2 {\n    public static void main(String[] args) {\n        //1. 如果自增（自减）单独使用，那么它放在变量之前和之后，效果是一样的（++i  等于 i++）\n        int a = 10;\n        a++;\n        ++a;\n        a--;\n        --a;\n        System.out.println(a);\n        \n        System.out.println(\"=============================================\");\n\n        //2. 如果不是单独使用（比如放在表达式中或者同时有其它操作），那么它放在变量前后会存在明显区别\n        //放在变量的前面，先对变量进行+1、-1，再拿变量的值进行运算\n        int x = 10;\n        int x1 = x++;\n        System.out.println(x);//11\n        System.out.println(x1);//10\n\n        System.out.println(\"=============================================\");\n\n\n        //放在变量的后面，先拿变量的值进行运算，再对变量的值进行+1、-1\n        int y = 10;\n        int y1 = ++y;\n        System.out.println(y);//11\n        System.out.println(y1);//11\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+s*0*1+2*0|1+1*0*1+p*0|1+1*0*1+x*0|1+1*0*1+x*0|1+1*0*1+3*0|1+1*0*1+1g*0|1+1*0*1+1f*0|1+1*0*1+14*0|1+1*0*1+16*0|1+1*0*1+3*0|3+1v*0+8*0*1+1e*0|1+1*0*1+8*0|5+1s*0+f*0*1+3*0|2+m*0+f*0*1+3*0|2+1o*0+8*0*1+1d*0|1+1*0*1+14*0|1+1*0*1+8*0|2+y*0+f*0*1+3*0+c*0*1+4*0|1+1*0*1+8*0+7*0*1+3*0+d*0*1+4*0|2+2*0*1+8*0+7*0*1+3*0|3+1p*0+8*0*1+y*0|1+1*0*1+8*0|2+y*0+f*0*1+3*0+c*0*1+4*0|1+1*0*1+8*0+7*0*1+3*0+d*0*1+4*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngheaJPCNqV9zTRdhqz0Ezf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生态完善：开发社区庞大，Spring、MyBatis 等框架丰富"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnZLaK8mFdsZwJz2RXZrN64a": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当 小范围类型数据 赋值给 大范围类型变量 时，Java自动完成转换，无需手动干预（如byte→int）"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+7*0+5*0*1*2+7*0+m*0*1+4*0+1*0*1+3*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniLLM7sqpXkYJFzoH1gC22b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "三元运算符(三目运算符)"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnkFeg4JBmsbA4MslPs68aLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java数据类型分为基本数据类型和引用数据类型"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnMKIX4c4QMH4NYfaP8EApFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据类型范围的顺序：(byte , short ,char) -> int → long → float → double"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+1e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnNFQmssnBfOKepUKpk8wv0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntlkmuICL6rFw2qF9BH8kAd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 变量的定义"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnva46RC6mNCsIKxckwiX6kg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心优势："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnwiYjLLZqFFWMRp2sGzpYXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们来开发一个最简单的Java类，功能是运行的时候可以在控制台输出 Hello World"
+   },
+   "runs": {
+    "0": "*0+10*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn9Jud5zI4bl0JAMvGmuVY6c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法体：实现功能的代码"
+   },
+   "runs": {
+    "0": "*0*1+3*0+8"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnABHo7jYGyC6W46OCTTd5Mb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java应用覆盖多领域，核心场景如下表："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnpj3RIzLF2WnGUfMS3gNWve": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "字面量"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnxZbVm0AQPczau4D0JvUNfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "性能稳定：经多年优化，适配企业级高并发场景"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnDYQBinALjawTzVsTO0RMds": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "变量要先声明后使用"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcndf1q9D7ahubjLBOiWrqDbq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据类型转换就是指的不同类型的变量相互转换，分为自动类型转换和强制类型转换"
+   },
+   "runs": {
+    "0": "*0+a*0*1+b*0+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnTOv72Pxryy8BHKPwy6J8Zb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "转换格式：目标数据类型 变量名 = (目标数据类型)(变量值)"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnoQuonEn3ajYMkCM10vjNGf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "swith后面的表达式一般是一个变量，类型仅支持byte、short、int、char、String、枚举，不支持其他类型"
+   },
+   "runs": {
+    "0": "*0+o*0*1+4*0+1*0*1+5*0+1*0*1+3*0+1*0*1+4*0+1*0*1+6*0+1*0*1+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnquSSdO382JT7148wMsJABW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IDEA的快捷键和PyCharm几乎一样，参照使用就可以"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnHRmS9BJRmVYegrJXOKMN3U": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标: 学会java的变量的定义格式\n    语法格式:\n        数据类型 变量名 = 数据;\n    数据类型: java是强类型语句, 在定义变量的时候必须规定存储数据的类型\n        分类:\n            基本数据类型:\n                整数: byte(1字节) short(2) int(4) long(8)\n                    一个字节其实由8个二进制构成 -128  ~ 127\n                    short: 2个字节: -32768 ~ 32767\n                    int: 4个字节: -2147483648 ~ 2147483647\n                    long: 8个字节: -9223372036854775808 ~ 9223372036854775807\n                小数(浮点数): float(4个字节) double(8个字节)\n\n                字符:  char : 存储单个字符\n                布尔:  boolean: 存储单个逻辑值 true, false\n            引用数据类型:\n */\npublic class VariableDemo {\n\n    public static void main(String[] args) {\n        //1.定义一个变量存储整数\n        byte b = 127;\n        short s = 32767;\n        int i = 2147483647;\n        // 存储的整数过大, 必须加上L修饰,, 防止写错!!!, 小L太像1了不推荐!!!\n        long l = 2147483648L;\n        \n        //2.定义变量存储小数\n        // 小数默认应该采用双精度double容器存储, 如果非要使用float存储,需要加F, 小f也行!!!但是不推荐\n        float f = 3.14F;\n        double d = 3.14;\n        \n        //3.定义变量存储字符\n        // 必须使用单引号引起来, 有且只能有一个字符\n        char c = '梅';\n        // 在java中\\代表转义字符, 可以将字符转义成其他单个字符\n        char c1 = '\\t';\n        \n        //4. 定义变量存储boolean类型\n        boolean b1 = true;\n        \n        //5.定义变量记录字符串\n        String s1 = \"梅军建真帅\";\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+m*0|1+1*0*1+9*0|1+1*0*1+m*0|1+1*0*1+15*0|1+1*0*1+b*0|1+1*0*1+j*0|1+1*0*1+1h*0|1+1*0*1+1a*0|1+1*0*1+1b*0|1+1*0*1+1j*0|1+1*0*1+22*0|1+1*0*1+1d*0|2+2*0*1+y*0|1+1*0*1+1d*0|1+1*0*1+j*0|1+1*0*1+3*0|4+23*0+8*0*1+e*0|1+1*0*1+8*0|3+1v*0+8*0*1+17*0|1+1*0*1+8*0|2+v*0+8*0*1+c*0|1+1*0*1+1u*0|1+1*0*1+8*0|3+1f*0+8*0*1+c*0|1+1*0*1+w*0|1+1*0*1+8*0|1+e*0+8*0*1+w*0|1+1*0*1+8*0|2+p*0+8*0*1+k*0|1+1*0*1+8*0|6+2e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "VariableDemo\n"
+   }
+  },
+  "doxcnNctXZsHipSX7ruobvDforg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在类中创建一个main方法（Java程序的入口方法）"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnYaFkmoWmIVrBfGeUz7MBDd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Module（模块）：项目的子单元，对应一个项目中的独立业务"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcniQ7Dg7wEwWiEtuqawAOqMf": {
+   "type": "image",
+   "align": "left",
+   "src": "78a0891a4aafb2534d0f9863.png",
+   "width": 905,
+   "height": 285,
+   "caption": {}
+  },
+  "doxcnmjBWrhHofowCXFPWbZl7vd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在void方法中可以单独书写return，表示结束方法，return后面不能跟具体内容"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnECJSSpLoQwjEHvam69WYFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在main方法的左侧有个绿色的箭头，点击箭头选择使用Run模式  或者  Debug模式运行程序"
+   },
+   "runs": {
+    "0": "*0+q*0*1*2+5*0*1+6*0*1*2+7*0+4"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnN9DjHIV8XcOILKywYJ6wah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握java变量的定义格式以及使用的注意事项"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcniQaepZMqlVpCCl6HmiYSvg": {
+   "type": "image",
+   "align": "left",
+   "src": "806aae5a08e5cb42a0db0d84.webp",
+   "width": 516,
+   "height": 155,
+   "caption": {}
+  },
+  "doxcnF1toMufrunvSKWkSE06Fue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndwFGkPEBUvSjmzRV54yKie": {
+   "type": "image",
+   "align": "left",
+   "src": "a556528c183db63cd7441d85.webp",
+   "width": 680,
+   "height": 491,
+   "caption": {}
+  },
+  "doxcnb5tDy2oE5RT2e55D4V5Y0d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自增（++）：放在某个变量前面或者后面，对变量自身的值加1"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnb7rRTv0CcGD0PvyHvmhSJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcne1ZFXeKsyz8yzT6cFU5c5b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "IDEA快捷键"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnrhIJXdcHDRCwxJAEIy5NOb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 定义与调用"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn02xcdaGcWB4OMI8QJZKeSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装步骤：傻瓜式安装流程，注意安装路径不要有中文和空格就行"
+   },
+   "runs": {
+    "0": "*0+d*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn2K6GaT788fRHiEFczDGkxc": {
+   "type": "image",
+   "align": "center",
+   "src": "38ad43ac91054ccadbf9a741.webp",
+   "width": 2151,
+   "height": 266,
+   "caption": {}
+  },
+  "doxcntdrpJ8HmCWVHyUYlTDSWjd": {
+   "type": "sheet",
+   "sheet": "LFa6s8cTJhVOgitE1d9c7wT6nsf_1F2qmw"
+  },
+  "doxcnuAsJ5Gjqq5HEmtYwhj23We": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "public static：修饰符，目前作为固定语法使用，后续展开讲解"
+   },
+   "runs": {
+    "0": "*0*1+d*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn7cf4Z9SZYaAgKClKNz7ztd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基础语法"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnkuKsZVqFD4yvrhwZJMhJCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引用数据类型：主要包括字符串、集合、自定义对象等等"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn2G4btPntiMaJv9aFztq11b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "变量可先定义后赋值，但使用前必须赋值"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnJt7h6seX7RfqUfNaF4ONkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java中的switch分支结构类似于Python中的match分支结构，语法如下："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnPCmAuGtanGf0xRgsuE5OFe": {
+   "type": "image",
+   "align": "left",
+   "src": "135b5ea2051e44608bffa8b0.webp",
+   "width": 524,
+   "height": 142,
+   "caption": {}
+  },
+  "doxcn7gBw5lTDowSPliE3Gt4ywe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "标识符&关键字"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnMLXvAqsBO9eXkfDa194iTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只有当有字符串数据参与+号才是链接符号,其他都是加法!!! 字符串和任何数据做连接结果都是新的字符串"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnhm1OW9oDzhco9mPkgLTEFd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Java入门"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnoctVx6CoWIg6Li1T8Ibyrr": {
+   "type": "image",
+   "align": "left",
+   "src": "ec6ed1cda2bf87e637f5cd3a.webp",
+   "width": 2071,
+   "height": 920,
+   "caption": {}
+  },
+  "doxcnRLLpfb3zIjGrW0QmRwcpGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握java的字面量书写"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnWAZOR3MfWa3O2ksj3GtHMg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "while循环"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnhFPjsNxyaBiZFeHyn4iRi1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "浮点型: float(声明float类型的变量,需要在数据末尾加F) double"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcn5yKYQwhMS9jfwTgPxUMrEc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "赋值运算符"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnOo6CXGkEj6lk5Spi2hkUHh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "return：当方法有返回值的时候，使用此关键字返回具体的结果"
+   },
+   "runs": {
+    "0": "*0*1+6*0+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnVTCz7wBxNyIYo5vPqkuprc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWKkgmkKhNfUaDvJ0haYOIb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "数据类型介绍"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnYjsdwzmkdg1E66s67VNqvg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "添加环境变量，在环境变量path中追加一个值 %JAVA_HOME%\\bin"
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+4*0+7*0*1*2+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "ZP6ddvOpsodT8kx9BHhcK0NSnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "java.util.Scanner是 Java 提供的键盘录入类，用于获取用户从键盘输入的字符串、整数、小数等数据"
+   },
+   "runs": {
+    "0": "*0*1+h*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn86si9AGYNaWm5qShAi6nNF": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_分支结构;\n\n/*\n分支结构if\n    格式1: 如果条件成立,就执行语句体,否则不执行\n        if(条件){\n            语句体;\n        }\n\n    格式2: 如果条件成立,就执行语句体1, 否则就执行语句体2\n        if(条件){\n            语句体1;\n        }else{\n            语句体2;\n        }\n\n    格式3: 从上向下顺序判断,满足哪个条件,就执行哪个语句体;都不满足,执行else中的语句体\n           注意: 一旦执行了一个语句体,后面的语句体就都不会进行判断和执行了\n        if (条件1){\n            语句体1;\n        }else if(条件2) {\n            语句体2;\n        }else if(条件3) {\n            语句体4;\n        }\n        . . .\n        else {\n            语句体n+1;\n        }\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //需求1: 判断age,如果大于18岁,就输出: 恭喜你,已经是成人啦~~~   否则什么都不输出\n        int age = 16;\n        if (age > 18) {\n            System.out.println(\"恭喜你,已经是成人啦~~~\");\n        }\n        System.out.println(\"============================\");\n\n        //需求2: 判断age,如果大于18岁,就输出: 恭喜你,已经是成人啦~~~ 否则输出: 你还是个小屁孩,快乐的享受生活把~~~\n        int age2 = 16;\n        if (age2 > 18) {\n            System.out.println(\"恭喜你,已经是成人啦~~~ \");\n        } else {\n            System.out.println(\"你还是个小屁孩,快乐的享受生活把~~~\");\n        }\n        System.out.println(\"============================\");\n\n\n        //需求3: 根据考试成绩score打印考试奖励\n        //[95,100]  山地自行车一辆\n        //[90,95)   游乐场玩一次\n        //[80,90)   变形金刚玩具一个\n        //[0,80)   胖揍一顿\n        //其它值    分数错误\n        double score = -98.5;\n        if (score >= 95 && score <= 100) {\n            System.out.println(\"山地自行车一辆\");\n        } else if (score >= 90 && score < 95) {\n            System.out.println(\"游乐场玩一次\");\n        } else if (score >= 80 && score < 90) {\n            System.out.println(\"变形金刚玩具一个\");\n        } else if (score >= 0 && score < 80) {\n            System.out.println(\"胖揍一顿\");\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+6*0|1+1*0*1+s*0|1+1*0*1+f*0|1+1*0*1+g*0|1+1*0*1+9*0|2+2*0*1+y*0|1+1*0*1+f*0|1+1*0*1+h*0|1+1*0*1+e*0|1+1*0*1+h*0|1+1*0*1+9*0|2+2*0*1+1e*0|1+1*0*1+18*0|1+1*0*1+h*0|1+1*0*1+h*0|1+1*0*1+n*0|1+1*0*1+h*0|1+1*0*1+n*0|1+1*0*1+h*0|1+1*0*1+9*0|1+1*0*1+d*0|1+1*0*1+e*0|1+1*0*1+j*0|1+1*0*1+9*0|1+1*0*1+2*0|3+1v*0+8*0*1+1e*0|1+1*0*1+8*0|2+12*0+j*0*1+3*0|2+11*0+f*0*1+3*0|2+17*0+8*0*1+1t*0|1+1*0*1+8*0|2+14*0+j*0*1+3*0|2+19*0+j*0*1+3*0|2+17*0+f*0*1+3*0|3+18*0+8*0*1+o*0|1+1*0*1+r*0|1+1*0*1+q*0|1+1*0*1+s*0|1+1*0*1+n*0|1+1*0*1+l*0|1+1*0*1+8*0|2+1t*0+j*0*1+3*0|2+1x*0+j*0*1+3*0|2+1w*0+j*0*1+3*0|2+1x*0+j*0*1+3*0|3+y*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnj6mPnmEoZc8dYq1wwHsKRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关系运算符用于比较两个变量的大小, 结果是一个boolean类型的结果,经常结合条件判断语句一起使用"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnof0VDGCdUqaWlrxEJhWCae": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.b_operator;\n\n/*\n逻辑运算符: 把多个条件放在一起运算，最终返回布尔类型的值：true、false\n    &   逻辑与    理解为并且  多个条件中有一个是false，结果就是false\n    |   逻辑或    理解为或者  多个条件中有一个是true, 结果就是true\n    !   逻辑非    取反\n\n短路逻辑运算符\n    && 同&,但是一旦表达式有false,右边不再执行\n    || 同|,但是一旦表达式有true,右边不再执行\n */\npublic class Demo4 {\n    public static void main(String[] args) {\n        //& 逻辑与    理解为并且  多个条件中有一个是false，结果就是false\n        System.out.println(true & true);//true\n        System.out.println(true & false);//false\n        System.out.println(false & true);//false\n        System.out.println(false & false);//false\n        System.out.println(\"============================================\");\n\n        //| 逻辑或    理解为或者  多个条件中有一个是true, 结果就是true\n        System.out.println(true | true);//true\n        System.out.println(true | false);//true\n        System.out.println(false | true);//true\n        System.out.println(false | false);//false\n        System.out.println(\"============================================\");\n\n        //! 逻辑非    取反\n        System.out.println(!true);//false\n        System.out.println(!false);//true\n\n\n        //短路逻辑与&&    同&,但是一旦表达式有false,右边不再执行\n        int a = 10;\n        System.out.println(2 < 1 && a++ > 2);\n        System.out.println(a);//10\n\n        //短路逻辑或||    同|,但是一旦表达式有true,右边不再执行\n        int b = 10;\n        System.out.println(2 > 1 || b++ > 2);\n        System.out.println(b);//10\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+x*0*1+2*0|1+1*0*1+14*0|1+1*0*1+1a*0|1+1*0*1+19*0|1+1*0*1+h*0|2+2*0*1+7*0|1+1*0*1+u*0|1+1*0*1+t*0|1+1*0*1+3*0|3+1v*0+8*0*1+16*0|1+1*0*1+8*0+7*0*1+3*0+m*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0+n*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0+n*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0+o*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0|2+1n*0+8*0*1+15*0|1+1*0*1+8*0+7*0*1+3*0+m*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0+n*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0+n*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0+o*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0|2+1n*0+8*0*1+d*0|1+1*0*1+8*0+7*0*1+3*0+g*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0+h*0*1+6*0|3+3*0*1+18*0|1+1*0*1+8*0|1+c*0+f*0*1+3*0|1+s*0+f*0*1+3*0+c*0*1+4*0|2+2*0*1+17*0|1+1*0*1+8*0|1+c*0+f*0*1+3*0|1+s*0+f*0*1+3*0+c*0*1+4*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnTBOMdKgN9tWB50hPvjYjhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用于实现基本的算术运算（加、减、乘、除、取余），需要注意的是："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnYj1HOdGewfNto4lvmdcqbc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.g_方法;\n\n/*\n定义:\n     public static 返回值类型 方法名 (形参列表) {\n        方法体;\n        return 返回值;\n    }\n调用:\n    数据类型 变量名 = 方法名 (实参);\n\n方法声明的核心要素：\n    public static：修饰符，目前作为固定语法使用，后续展开讲解\n    返回值类型：当方法有返回值的时候，此处要写返回值的具体类型；当方法没有返回值的时候，此处固定写成void\n    方法名：推荐见名知意，采用小驼峰写法命名\n    形参列表：用于表示方法接受的参数，需要声明参数的类型和名称，如果方法不需要接收参数，此处省略\n    方法体：实现功能的代码\n    return：仅仅当方法有明确返回值的时候，使用此关键字返回具体的结果\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //调用方法获取10和20的和,并在main方法中打印\n        int res = getSum(10, 20);\n        System.out.println(res);\n    }\n\n    //需求: 定义一个方法，能够计算任意两个整数的和,并返回计算结果\n    public static int getSum(int a, int b) {\n        int result = a + b;\n        //明确的使用return 返回具体的内容\n        return result;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+3*0|1+1*0*1+11*0|1+1*0*1+c*0|1+1*0*1+j*0|1+1*0*1+5*0|1+1*0*1+3*0|1+1*0*1+o*0|2+2*0*1+a*0|1+1*0*1+13*0|1+1*0*1+1k*0|1+1*0*1+o*0|1+1*0*1+1e*0|1+1*0*1+f*0|1+1*0*1+13*0|1+1*0*1+2*0|3+1v*0+8*0*1+r*0|1+1*0*1+8*0+a*0*1+6*0|1+a*0+f*0*1+3*0|3+m*0+4*0*1+x*0|1+1*0*1+4*0|2+1x*0+8*0*1+l*0|1+1*0*1+8*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnne54gKfTIZDPHg7futNG5e": {
+   "type": "image",
+   "align": "left",
+   "src": "4cee1131f4b9ad30e70895eb.webp",
+   "width": 1141,
+   "height": 660,
+   "caption": {}
+  },
+  "doxcnrMiFMT2uyZWXDU3u9xbkN9": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方法"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcntBkPceEDPGLeLODm0Lmp7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "for循环将 “初始化循环变量、循环条件、更新循环变量” 整合到一行，结构紧凑，执行顺序清晰，是开发中最常用的循环"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcn02rWI0ZgYOgGgAtIdHqeTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBeckmAaNZXTZ642MA6A1Wc": {
+   "type": "image",
+   "align": "left",
+   "src": "3f85ec4bff272e2466b5b2ca.webp",
+   "width": 2154,
+   "height": 854,
+   "caption": {}
+  },
+  "doxcn88LJN77b5XuYmT0uz1trRk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK下载地址：https://www.oracle.com/java/technologies/downloads/"
+   },
+   "runs": {
+    "0": "*0+8*0*1+1f"
+   },
+   "styles": {}
+  },
+  "doxcnAf6I11aMvNabbDut0m2Umc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJUeKbJ9X0dddJg0Y2VlB9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "放在变量的前面，先对变量进行+1、-1，再拿变量的值进行运算"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcngFDNlsRxbxXe34DaZI8STD": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a_quickstart;\n\n\npublic class Demo1 {\n\n    /*\n        多行注释:\n        使用快捷键psvm创建main方法, 这是Java程序的入口方法\n     */\n    public static void main(String[] args) {\n        //单行注释：使用快捷键sout创建println方法, 用于向控制台输出数据\n        System.out.println(\"Hello World\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+1m*0+4*0*1+2*0|1+1*0*1+d*0|1+1*0*1+14*0|1+1*0*1+7*0|1+1*0*1+4*0|1+15*0+8*0*1+13*0|1+1*0*1+8*0+7*0*1+3*0|2+v*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "com.itheima.a_quickstart.Demo1\n"
+   }
+  },
+  "doxcnkbR1mvOEA3a3qP7x0ADmyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6pMtzXV06lpwc6iYLkXadf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在模块的src目录下新建一个包命名为com.itheima.a_quickstart"
+   },
+   "runs": {
+    "0": "*0+4*0*1+5*0+9*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7z9QNqGQFMfIzBNUIPK3j8": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "如果自增（自减）单独使用，那么它放在变量之前和之后，效果是一样的（++i  等于 i++）"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnP3nvEb2NxsruHk5TAbFfAs": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "continue: 用于跳出当前循环的本轮执行，直接进入循环的下一轮执行"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnZXlX7shTTIdyXPlDmCdMwf": {
+   "type": "image",
+   "align": "left",
+   "src": "bd892749e38cd679020806a1.webp",
+   "width": 1285,
+   "height": 540,
+   "caption": {}
+  },
+  "doxcnbRqkzCa8bewotucFoZlyaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握分支结构if和switch的使用"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn5nrrBbmL5N0HB3PA9Rud0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "java是一种强类型语言, 变量在初始化的时候, 必须限制其存储的数据类型"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcn6zXMEtVK4lNa6YEzqRouHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn6WNWB1gJeKDfJZFwKpDKee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "break: 跳出并结束当前所在循环的执行"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnpYn8MqmiiZqRe8QleEYwOh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "逻辑运算符"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnsQ2P0zti2a7EiYEoMK4qYb": {
+   "type": "grid_column",
+   "children": [
+    "doxcnCY3NPrJRVQMgHlTWDH5bNf"
+   ]
+  },
+  "doxcnWfxvXpJg1e3WB4PdQAFBQc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法的执行顺序和编写顺序无关，但是和调用顺序有关"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcngO2kdgVJdmBhNijBZsEZcb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景: 适合已知区间的循环, 因为for中可以定义三个语句, 可以清晰看到循环的区间 "
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnQK9qpDhYZk9pl4scFp0MRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IntelliJ IDEA是一款开发Java程序的常用软件，智能提示强、重构功能完善、生态集成好，是目前企业级开发首选"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnjMzXrFcY8zP9MrhMX54I1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "变量的定义格式：数据类型  变量名 =  数据值"
+   },
+   "runs": {
+    "0": "*0+8*0*1*2+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnAlWNPEWndubPQQGUfXIIKf": {
+   "type": "image",
+   "align": "center",
+   "src": "f60657c71c34391447528b91.webp",
+   "width": 1156,
+   "height": 134,
+   "caption": {}
+  },
+  "doxcnKVvixA5kNEIEqA61BB021b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBC5j0FLaRYgUxdzcF4YfQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnV5VJl0RRSN6PCGfFg4b5Lb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整型: byte  short  int  long(声明long类型的变量,需要在数据末尾加L)"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcno3tyr2ChcINoM11NfqVhrg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在main方法中编写输出Hello World到控制台的代码"
+   },
+   "runs": {
+    "0": "*0+c*0*1+b*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn8QcA9RidIPdbGNWHRy7Ihe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnhlrdKn06WzZu25VjFeXTfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2026.4.1版本的idea,默认集成JDK26, 生成的主方法不适配JDK21, 我们可以通过如下操作修改"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnRdqo987FE0meL3QHIODUTg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "开发程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnpYk7enHaEOitsznp8E3inb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立的编写Java入门程序"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnvFHIhoY4ntQcQcJyvWhgXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "放在变量的后面，先拿变量的值进行运算，再对变量的值进行+1、-1 "
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcn42ENEQ4KJLteYpFIeFPoWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自增自减运算符主要用于对变量进行+1或者-1操作："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn5NcHd8T8TwPYdZCuxwvndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnFEEsKxZ3SIeBYKOHuUREAP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面两个关键字用于在循环中进行跳转："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnTatJ6p2IP76aKZbsLAGxNd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标:\n        理解并能够输出字面量, 描述生活中的数据\n              生活             程序中\n        整数:  10,             10\n        小数:  10.2,           10.2\n        布尔:  真/假            true/false\n        字符:  我              '我'           字符必须使用单引号引起来, 被单引号引起来的有且只能有一个字符, 例如 '1'\n        字符串: 梅军建真帅       \"梅军建真帅\"   字符串必须使用双引号引起来\n        空值:   什么都没有       null          注意: null值不能直接打印\n */\npublic class Constants {\n\n    public static void main(String[] args) {\n        //打印整数\n        System.out.println(10);\n        //打印小数\n        System.out.println(10.2);\n        //打印布尔\n        System.out.println(true);\n        System.out.println(false);\n        //打印字符\n        System.out.println('1');\n        //打印字符串\n        System.out.println(\"梅军建真帅\");\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+7*0|1+1*0*1+s*0|1+1*0*1+w*0|1+1*0*1+v*0|1+1*0*1+x*0|1+1*0*1+12*0|1+1*0*1+29*0|1+1*0*1+1c*0|1+1*0*1+1j*0|1+1*0*1+3*0|4+20*0+8*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0|1+e*0+8*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0|1+g*0+8*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0|1+g*0+f*0*1+3*0|1+h*0+8*0*1+6*0|1+1*0*1+8*0+7*0*1+3*0|1+f*0+8*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0|3+q*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "Constants \n"
+   }
+  },
+  "doxcnCSdKJ0xKDXeRWXm3ySprNc": {
+   "type": "ordered",
+   "children": [
+    "doxcnJUeKbJ9X0dddJg0Y2VlB9d",
+    "doxcnvFHIhoY4ntQcQcJyvWhgXc"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果不是单独使用（比如放在表达式中或者同时有其它操作），那么它放在变量前后会存在明显区别"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnQYGkwIyi7MLZnIKffz8tY8": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 算术运算符"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnawSTJJudLtqqfg6fYp3Mpf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当 大范围类型数据 赋值给 小范围类型变量 时，需手动指定目标类型（如double→int）"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+7*0+5*0*1*2+7*0+e*0*1+6*0+1*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnd5nfE8wbqly3dDyMXpec3d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "方法不调用就不执行（main方法是由JVM主动调用的）"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnj7r2OuIKJoQY9ZEP4yrC7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwOjuRLgeiLkXTTi6TbFSJd": {
+   "type": "image",
+   "align": "left",
+   "src": "45c4352ca1e0378cc1147414.webp",
+   "width": 1491,
+   "height": 770,
+   "caption": {}
+  },
+  "Jk16dfx39oZGyPxZCJNcZKrcnNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAZfyWWNksLYNhBdHoCJUwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基础数据类型：主要包括四类八种"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnX00iWXVaZYNfrkzaqNzoFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngVBpsE3zHKW9SqTPh4qRBd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Project（工程）：顶级组织单元，在我们开发中经常是一个项目一个工程"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnibjR9ByE63lwbXWOCK38ob": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.c_数据类型;\n\n/*\n自动类型转换:\n    1. 当 小范围类型数据 赋值给 大范围类型变量 时，Java 自动完成转换，无需手动干预（如byte→int）\n        数据类型范围的顺序：byte → short → int → long → float → double、char→int\n    2. 在表达式中，小范围类型的变量，会自动转换成表达式中较大范围的类型，再参与运算\n */\npublic class Demo2 {\n    public static void main(String[] args) {\n        //1. 当 小范围类型数据 赋值给 大范围类型变量 时，Java 自动完成转换，无需手动干预（如byte→int）\n        byte a = 10;\n        int b = a;\n        System.out.println(b);\n\n        //char→int\n        char c = 'z';\n        int d = c;\n        System.out.println(d);\n\n        //2. 在表达式中，小范围类型的变量，会自动转换成表达式中较大范围的类型，再参与运算\n        byte e = 10;\n        short f = 20;\n        int g = 30;\n        float h = 40.0f;\n        double res = e + f + g + h;\n        System.out.println(res);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+7*0|1+1*0*1+1o*0|1+1*0*1+1x*0|1+1*0*1+19*0|1+1*0*1+3*0|3+1v*0+8*0*1+1m*0|1+1*0*1+8*0|2+w*0+f*0*1+3*0|2+e*0+8*0*1+a*0|1+1*0*1+8*0|2+x*0+f*0*1+3*0|2+e*0+8*0*1+17*0|1+1*0*1+8*0|5+38*0+f*0*1+3*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "com.itheima.c_数据类型.Demo2\n"
+   }
+  },
+  "doxcnj2bKGH9GuOz0Yqf9vhAkLj": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "目前我们不用浮点数做精确运算（后面使用java提供的BigDecimal类完成精确运算）"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnnaQOsV4IDl2FbyEdVqkODg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "switch分支结构"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn74PGH7iqtqfcbGFtBCSV1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDZJW3SdppntlK28PocXhsf": {
+   "type": "image",
+   "align": "left",
+   "src": "c8df7470b5f9c2f27265b379.webp",
+   "width": 1654,
+   "height": 729,
+   "caption": {}
+  },
+  "doxcnV2qcQACjXnGiNPY1m3v04e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "强制类型转换可能造成数据损失，需要特别注意"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnKviNb7rrfgeao3mNHnsOB5": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IDEA通过分层管理代码，降低复杂度，结构如下："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnOh3NWvb6RQPi1j7WFtyn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字面量的分类:"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnvYJYVIWtkNcQh7JDk0mkoe": {
+   "type": "ordered",
+   "children": [
+    "doxcnMLXvAqsBO9eXkfDa194iTb"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "+加法 在Java中，如果它的两边有任意一边是字符串，它表示的是字符串拼接"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcne7tlugpFMNTI3anvbYONrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天我们主要先研究基础数据类型和引用类型中的字符串，其他的暂时不理会，后面再学习"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcntDCSqyE5amD9UsWIiMRYHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrqdhsUJk596DhBjZoN6tta": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在包下创建一个类命名为Demo1"
+   },
+   "runs": {
+    "0": "*0+b*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXNeCuacvjOMdbA8C4sXhff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpTGtwcOJcnFwASJVNBoChe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class WhileDemo2 {\n\n    /*\n        分析思路:\n            (1)将变化的数据记录下来, 采用变量记录数据\n                int count = 0;\n                double paper = 0.0001;\n            (2)分析循环的动作\n                不断地折纸\n            (3)分析结束条件\n                当纸的厚度 <= 珠峰高度就循环\n     */\n    public static void main(String[] args) {\n        //(1)将变化的数据记录下来, 采用变量记录数据\n        int count = 0; //记录折叠的次数\n        double paper = 0.0001;//记录纸的厚度\n        //(2)分析循环的动作 , 不断地折纸\n        while (paper < 8848) {\n            //每折纸一次, 纸张厚度是原来的二倍\n            paper *= 2;\n            // 厚度一旦发生变化,就代表折纸一次,计数器累加\n            count++;\n            System.out.println(\"折叠\"+count+\"次,目前纸的厚度是:\"+paper);\n        }\n        System.out.println(\"================\");\n        System.out.println(\"折纸\"+count+\"次可以超过珠峰, 最后一次纸的厚度是:\"+ paper);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0+4*0*1+2*0|1+1*0*1+d*0|1+1*0*1+z*0|1+1*0*1+u*0|1+1*0*1+12*0|1+1*0*1+m*0|1+1*0*1+l*0|1+1*0*1+l*0|1+1*0*1+w*0|1+1*0*1+7*0|1+1*0+4*0*1+14*0|1+1*0*1+x*0|1+1*0*1+w*0|1+1*0*1+12*0|1+1*0*1+s*0|1+1*0*1+u*0|1+1*0*1+v*0|1+1*0*1+n*0|1+1*0*1+11*0|1+1*0*1+k*0|1+1*0*1+1q*0|1+1*0*1+9*0|1+1*0*1+1b*0|1+1*0*1+1w*0|1+1*0*1+5*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmuJ9GvFdwNCSlvMFBxf3Og": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建一个Empty Project，命名为java_base"
+   },
+   "runs": {
+    "0": "*0+4*0*1+d*0+4*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqemTaAdtKQMrXeexGs3BJe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "变量是从定义开始到“}”截止的范围内有效；且同一个范围内，定义的多个变量，它们的名称不能一样"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnwnvXVrhdqBiv1cSq9XH4pb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法的注意事项："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn0xIAaXJxb17VcgwjGdB8wP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法声明的核心要素："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnR4orZCAFtsp0jaT0uaVgHd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布尔型: boolean"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnNy9YVzAPhQ4nN3A9l8Q3Gh": {
+   "type": "image",
+   "align": "center",
+   "src": "daa4b12cf5ed1af88064afeb.webp",
+   "width": 1280,
+   "height": 322,
+   "caption": {}
+  },
+  "doxcnXIYnweiQXcHj1uy4yJG2Ld": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果忘记写每个case中的break，会产生穿透现象（后续的case不再匹配，而是直接执行case中的语句，直到遇到break为止）"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcngd5LeiKlV0cUNgD0Rtrh7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "强制要求：不能用关键词做为名字、不能以数字开头、且是区分大小写的"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnol4EfM8L9F0VgBkRpnHrDf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "形参列表：用于表示方法接受的参数，需要声明参数的类型和名称，如果方法不需要接收参数，此处省略"
+   },
+   "runs": {
+    "0": "*0*1+4*0+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "GYbEdPFh9oVMxvxnRLicUXdAnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常用方法：next()（字符串）、nextInt()（整数）、nextDouble()（小数）"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+6*0*1+9*0+5*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WmqldNHuNozovxxCNmlc5f0HnlS": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.i_键盘录入;\n\nimport java.util.Scanner;\n/*\njava.util.Scanner是 Java 提供的键盘录入工具类，用于获取用户从键盘输入的字符串、整数、小数等数据\n常用方法：next()（字符串）、nextInt()（整数）、nextDouble()（小数）\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //创建Scanner对象（System.in表示从键盘输入）\n        Scanner sc = new Scanner(System.in);\n\n        // 提示用户输入（提升用户体验，可选）\n        System.out.print(\"请输入您的姓名：\");\n        String name = sc.next();//字符串\n\n        System.out.print(\"请输入您的年龄：\");\n        int age = sc.nextInt();//整数\n\n        System.out.print(\"请输入您的身高（米）：\");\n        double height = sc.nextDouble();//小数\n\n        //使用输入的数据\n        System.out.println(\"\\n=== 用户信息 ===\");\n        System.out.println(\"姓名：\" + name);\n        System.out.println(\"年龄：\" + age + \"岁\");\n        System.out.println(\"身高：\" + height + \"米\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1j*0*1+2*0|1+1*0*1+1n*0|1+1*0*1+1b*0|1+1*0*1+2*0|3+1v*0+8*0*1+v*0|1+1*0*1+8*0+w*0*1+2*0|2+4*0+8*0*1+k*0|1+1*0*1+8*0+7*0*1+3*0|1+k*0+w*0*1+5*0|2+2*0*1+8*0+7*0*1+3*0|1+k*0+v*0*1+4*0|2+2*0*1+8*0+7*0*1+3*0|1+n*0+14*0*1+4*0|2+2*0*1+h*0|1+1*0*1+8*0+7*0*1+3*0|1+s*0+f*0*1+3*0|1+o*0+f*0*1+3*0|1+t*0+f*0*1+3*0|2+12*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoF5rxCoX4twGANPjaem4y0": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 安装JDK"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnMqQBhcgpzl9tMdGE2TTjfg": {
+   "type": "image",
+   "align": "center",
+   "src": "9405ee83939b7b9f68fb4343.webp",
+   "width": 1193,
+   "height": 661,
+   "caption": {}
+  },
+  "doxcnR0AtS4QBdjeJkXrJ2Pp4wb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法调用时，实参的类型、数量、顺序必须跟形参匹配；返回值类型必须跟return结果匹配"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn0MYWeMmGrzZkFR6JSDQ6ye": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标: 掌握java的算数运算符\n    符号: + - * / %\n    注意事项:\n        1. /: java中整数相除得到商, 得到是整数, 如果非要得到小数, 必须有浮点数参与运算\n        2. + : 可以做加法, 也可以做字符串连接符\n            什么时候做连接符: 只有当字符串参与+号运算才是做连接符, 字符串和任何数据做连接结果都是字符串\n */\npublic class OperatorDemo1 {\n\n    public static void main(String[] args) {\n        int a = 10;\n        int b = 3;\n        System.out.println(a + b); //13\n        System.out.println(a - b);//7\n        System.out.println(a * b);//30\n        System.out.println(a / b); //?  整数相除得到是商\n        System.out.println(a % b); //1\n       \n        // System.out.println(\"mjj\"+ a + b); // \"mjj103\" ,两个+号都是做字符串连接\n        // System.out.println(a + b + \"mjj\"); // 13mjj , 第一个做加法, 第二个做链接\n        System.out.println('a' + 10 + \"mjj\"); // 107mjj , 第一个做加法, 第二个做链接\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+k*0|1+1*0*1+h*0|1+1*0*1+9*0|1+1*0*1+1j*0|1+1*0*1+w*0|1+1*0*1+1o*0|1+1*0*1+3*0|6+37*0+f*0*1+3*0+h*0*1+4*0|1+1*0*1+8*0+7*0*1+3*0+g*0*1+3*0|1+1*0*1+8*0+7*0*1+3*0+g*0*1+4*0|1+1*0*1+8*0+7*0*1+3*0+h*0*1+d*0|1+1*0*1+8*0+7*0*1+3*0+h*0*1+3*0|1+1*0*1+7*0|1+1*0*1+1y*0|1+1*0*1+1z*0|1+1*0*1+8*0+7*0*1+3*0+s*0*1+q*0|2+2*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnRrCWO6owppobbITNMD4Pah": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "循环结构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn0lqWXbY5ybyjrX2bOYXT8c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.c_数据类型;\n\n/*\n强制类型转换:\n    1. 当 大范围类型数据 赋值给 小范围类型变量 时，需手动指定目标类型（如double→int）\n        转换格式：目标数据类型 变量名 = (目标数据类型)变量值\n    2. 强制类型转换可能造成数据损失，需要特别注意\n*/\npublic class Demo3 {\n    public static void main(String[] args) {\n        //1. 当 大范围类型数据 赋值给 小范围类型变量 时，需手动指定目标类型（如double→int）\n        //转换格式：目标数据类型 变量名 = (目标数据类型)变量值\n        int a = 20;\n        byte b = (byte) a; //将a从int类型强行转换为byte类型 再赋值给b\n        System.out.println(b);\n\n\n        //2. 强制类型转换可能造成数据损失，需要特别注意\n        int i = 1500;\n        byte j = (byte) i;\n        System.out.println(j);//-36\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+7*0|1+1*0+4*0*1+1d*0|1+1*0+4*0*1+x*0|1+1*0+4*0*1+o*0|1+1*0*1+2*0|3+1v*0+8*0*1+1f*0|1+1*0*1+13*0|1+1*0*1+8*0|1+c*0+r*0*1+r*0|1+1*0*1+8*0+7*0*1+3*0|3+f*0+8*0*1+q*0|1+1*0*1+8*0|2+15*0+f*0*1+3*0+c*0*1+5*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "com.itheima.c_数据类型.Demo3\n"
+   }
+  },
+  "doxcnNofZHzobjTikNkhLvOHTih": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自减（--）：放在某个变量前面或者后面，对变量自身的值减1"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnHsTlNhhtilIpSs6WesQA7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnShVKphm2JRbEk6ObHjXtTh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "跳转关键字"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcny1Ci9zkUyRpoxbavqjEjVf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.f_循环结构;\n\n/*\n跳转关键字\n    break: 跳出并结束当前所在循环的执行\n    continue: 用于跳出当前循环的本轮执行，直接进入循环的下一轮执行\n */\npublic class Demo4 {\n    public static void main(String[] args) {\n        //break: 跳出并结束当前所在循环的执行\n        for (int i = 0; i < 10; i++) {\n            if (i == 5) {\n                break; //当i=5的时候 结束循环\n            }\n            System.out.println(i);\n        }\n\n        //continue: 用于跳出当前循环的本轮执行，直接进入循环的下一轮执行\n        for (int i = 0; i < 10; i++) {\n            if (i == 5) {\n                continue; //当i=5的时候 结束打印5的这一次, 继续下一次\n            }\n            System.out.println(i);\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+5*0|1+1*0*1+p*0|1+1*0*1+14*0|1+1*0*1+3*0|3+1v*0+8*0*1+n*0|1+1*0*1+8*0|2+1l*0+n*0*1+e*0|1+1*0*1+c*0|1+2*0+j*0*1+3*0|3+o*0+8*0*1+12*0|1+1*0*1+8*0|2+1l*0+q*0*1+q*0|1+1*0*1+c*0|1+2*0+j*0*1+3*0|3+t*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FEsTd04zLoI5QhxwFQ3ceXjSnmh": {
+   "type": "page",
+   "children": [
+    "doxcn1m0EMsi6xzsDorLOOvlHtb",
+    "doxcnr07KAIcFhvsH3FDFbUnJNc",
+    "doxcnpYk7enHaEOitsznp8E3inb",
+    "doxcnEZu9BSwc8YvVudDBVEGDsd",
+    "doxcnRLLpfb3zIjGrW0QmRwcpGd",
+    "doxcnN9DjHIV8XcOILKywYJ6wah",
+    "doxcnlOpyvao8S0cEt37S5EYDQd",
+    "doxcnbRqkzCa8bewotucFoZlyaf",
+    "doxcnQhounNVdQLY7rduEoQNiIc",
+    "doxcnPp4GX2Tl7m1SSLOBqfAsYb",
+    "doxcnhm1OW9oDzhco9mPkgLTEFd",
+    "doxcnDSGA9Xyi23ZUw4P614LErc",
+    "doxcn0UrSM7BqSVce2weiPWxCxd",
+    "doxcnva46RC6mNCsIKxckwiX6kg",
+    "doxcn0QpjmJJkUENrUxtLITlx9f",
+    "doxcnxZbVm0AQPczau4D0JvUNfe",
+    "doxcngheaJPCNqV9zTRdhqz0Ezf",
+    "doxcnABHo7jYGyC6W46OCTTd5Mb",
+    "doxcnaRuWaE6gAPqd4DLRyBJm6f",
+    "doxcnNFQmssnBfOKepUKpk8wv0b",
+    "doxcnoF5rxCoX4twGANPjaem4y0",
+    "doxcnEGVQkDpMiSQmzrP8tzM99g",
+    "doxcntdrpJ8HmCWVHyUYlTDSWjd",
+    "doxcn88LJN77b5XuYmT0uz1trRk",
+    "doxcnlXnhqFoDuVP4co4aIF0V6e",
+    "doxcnr2WDXIKko7vV42KL33rXmh",
+    "doxcnzZ3iT75aESwS8s9oauOrZc",
+    "doxcnNy9YVzAPhQ4nN3A9l8Q3Gh",
+    "doxcnYjsdwzmkdg1E66s67VNqvg",
+    "doxcnwTsOko5H8wykAu6rItYb3e",
+    "doxcn8v33FKvRA6kR56ofu1iBxf",
+    "doxcnAlWNPEWndubPQQGUfXIIKf",
+    "doxcnh3DFM6JqbSCdWnbkBjBl1f",
+    "doxcnBgoe5qu7eRIEDrotptC0nc",
+    "doxcnQK9qpDhYZk9pl4scFp0MRe",
+    "doxcnH70SWxyFIlcO7F5mgaMEMc",
+    "doxcn02xcdaGcWB4OMI8QJZKeSh",
+    "doxcnV5D7KtD9Em3rAbG7EerXmh",
+    "doxcnhlrdKn06WzZu25VjFeXTfe",
+    "doxcnyFwOJcDzD73OeuuTWhGL1d",
+    "doxcnGViwlIm0hn0U9FLN0kqMRd",
+    "doxcn02rWI0ZgYOgGgAtIdHqeTb",
+    "doxcnsroweqdUwq5ayAuWjdx8te",
+    "doxcnhzeaWVF3Mu9oN258BuKmOg",
+    "doxcnKviNb7rrfgeao3mNHnsOB5",
+    "doxcngVBpsE3zHKW9SqTPh4qRBd",
+    "doxcnYaFkmoWmIVrBfGeUz7MBDd",
+    "doxcnUQQ85WxHael3LEM8TqNl8f",
+    "doxcnyaWpneExrC242X9DCKCzhv",
+    "doxcnMqQBhcgpzl9tMdGE2TTjfg",
+    "doxcnrQGQJZDVnwsD8ivmC4fLJh",
+    "doxcndwFGkPEBUvSjmzRV54yKie",
+    "doxcnj7r2OuIKJoQY9ZEP4yrC7f",
+    "doxcnRdqo987FE0meL3QHIODUTg",
+    "doxcnwiYjLLZqFFWMRp2sGzpYXd",
+    "doxcnNctXZsHipSX7ruobvDforg",
+    "doxcno3tyr2ChcINoM11NfqVhrg",
+    "doxcnECJSSpLoQwjEHvam69WYFb",
+    "doxcngFDNlsRxbxXe34DaZI8STD",
+    "doxcniQ7Dg7wEwWiEtuqawAOqMf",
+    "doxcnXNeCuacvjOMdbA8C4sXhff",
+    "doxcne1ZFXeKsyz8yzT6cFU5c5b",
+    "doxcnquSSdO382JT7148wMsJABW",
+    "doxcnne54gKfTIZDPHg7futNG5e",
+    "doxcn8WIiTFOpfOhZS2n83PmWmc",
+    "doxcntDCSqyE5amD9UsWIiMRYHd",
+    "doxcn7cf4Z9SZYaAgKClKNz7ztd",
+    "doxcnpj3RIzLF2WnGUfMS3gNWve",
+    "doxcn5m8F1P7omV0lO2sOLeCJgf",
+    "doxcnOh3NWvb6RQPi1j7WFtyn9e",
+    "doxcnjLCNaXwxRDBAz4e26L2VLb",
+    "doxcn4YKn2f2cJHfAOwb6Cs8oDh",
+    "doxcnTatJ6p2IP76aKZbsLAGxNd",
+    "doxcnqlvUWR28WHwXCErVJWBGsd",
+    "doxcn1MBQ0rthJad5Bi3uRp92Hh",
+    "doxcnomLQtkz6ohztrmj67e4mRG",
+    "doxcntlkmuICL6rFw2qF9BH8kAd",
+    "doxcnjMzXrFcY8zP9MrhMX54I1g",
+    "doxcn5nrrBbmL5N0HB3PA9Rud0g",
+    "doxcnh3u18rVnd9XacKHkjjkiNb",
+    "doxcnI7MSM5QyicZBbloOQo09Sm",
+    "doxcnWKkgmkKhNfUaDvJ0haYOIb",
+    "doxcnkFeg4JBmsbA4MslPs68aLh",
+    "doxcnAZfyWWNksLYNhBdHoCJUwh",
+    "doxcnkuKsZVqFD4yvrhwZJMhJCh",
+    "doxcne7tlugpFMNTI3anvbYONrf",
+    "doxcnBeckmAaNZXTZ642MA6A1Wc",
+    "doxcnUvzcf5bkOC7ZvuYf8LEyte",
+    "doxcnV5VJl0RRSN6PCGfFg4b5Lb",
+    "doxcnhFPjsNxyaBiZFeHyn4iRi1",
+    "doxcnHsliAh8ZPuXqEb4iC2C0qb",
+    "doxcnR4orZCAFtsp0jaT0uaVgHd",
+    "doxcnuo2HuZ3WB3DM7Ki7ZXnW1d",
+    "doxcnp0GaEeBZj8iisXwlyjpnKf",
+    "doxcnHRmS9BJRmVYegrJXOKMN3U",
+    "doxcnb7rRTv0CcGD0PvyHvmhSJc",
+    "doxcndv5wgh5EIIkUShD3PHkbOg",
+    "doxcnDYQBinALjawTzVsTO0RMds",
+    "doxcnAhYGKYe8igQKmByyglXZjb",
+    "doxcnGETjUonWYFxak79YQZ3jec",
+    "doxcn2G4btPntiMaJv9aFztq11b",
+    "doxcnPCmAuGtanGf0xRgsuE5OFe",
+    "doxcnqemTaAdtKQMrXeexGs3BJe",
+    "doxcniQaepZMqlVpCCl6HmiYSvg",
+    "doxcnU5ReTwxwknOxTdaVIA25we",
+    "doxcniLYDS8cZdHs0FxnGkXcF0b",
+    "doxcnkbR1mvOEA3a3qP7x0ADmyd",
+    "doxcn7gBw5lTDowSPliE3Gt4ywe",
+    "doxcnL7dYNEwB0ZjAeuzJlvfcKd",
+    "doxcnM9W8AOZ2SsF2Jh85H1cSJg",
+    "doxcngd5LeiKlV0cUNgD0Rtrh7d",
+    "doxcnDoPBYb4YkEhLuyY9frCDze",
+    "doxcn6PEeoUxdbs8TAS2dfvKiFn",
+    "doxcnrGUKXszOg3rHOY7IpIATRh",
+    "doxcndf1q9D7ahubjLBOiWrqDbq",
+    "doxcnhpxd2aKnI6LWyESoQaRrve",
+    "doxcnZLaK8mFdsZwJz2RXZrN64a",
+    "doxcnMKIX4c4QMH4NYfaP8EApFc",
+    "doxcnAlzJ36elVQYhmGMftvXPze",
+    "doxcnibjR9ByE63lwbXWOCK38ob",
+    "doxcnVTCz7wBxNyIYo5vPqkuprc",
+    "doxcnXfLmydm9MkLD9Sm97op1ef",
+    "doxcnawSTJJudLtqqfg6fYp3Mpf",
+    "doxcnTOv72Pxryy8BHKPwy6J8Zb",
+    "doxcnV2qcQACjXnGiNPY1m3v04e",
+    "doxcn0lqWXbY5ybyjrX2bOYXT8c",
+    "doxcnAf6I11aMvNabbDut0m2Umc",
+    "doxcnvB0Ug8cgdKccrtUSkfvzUf",
+    "doxcnQYGkwIyi7MLZnIKffz8tY8",
+    "doxcnTBOMdKgN9tWB50hPvjYjhg",
+    "doxcnilXKkVQzIpNyTouXfVLkDf",
+    "doxcnvYJYVIWtkNcQh7JDk0mkoe",
+    "doxcnj2bKGH9GuOz0Yqf9vhAkLj",
+    "doxcn0MYWeMmGrzZkFR6JSDQ6ye",
+    "doxcnjTbuORZzxXACUsDzVIrbAd",
+    "doxcnE6l8Ot60xj6FqBcDKXfBvb",
+    "doxcn42ENEQ4KJLteYpFIeFPoWe",
+    "doxcnb5tDy2oE5RT2e55D4V5Y0d",
+    "doxcnNofZHzobjTikNkhLvOHTih",
+    "doxcn8QcA9RidIPdbGNWHRy7Ihe",
+    "doxcn7z9QNqGQFMfIzBNUIPK3j8",
+    "doxcnCSdKJ0xKDXeRWXm3ySprNc",
+    "doxcnHyXbPria290WC2h08s4K1c",
+    "doxcnpf8ODzJS6G4Fo2AQrMwwce",
+    "doxcn5yKYQwhMS9jfwTgPxUMrEc",
+    "doxcn3PZZV2al3MMdmdfQRpFacg",
+    "doxcnR2G92k5CgRIP9yoyJDqH7d",
+    "doxcnTs1KeOhXsv6Yrs7TeymSsc",
+    "doxcndz4QNMDtXX1XAzl8VKOdOh",
+    "doxcnj6mPnmEoZc8dYq1wwHsKRh",
+    "doxcnZXlX7shTTIdyXPlDmCdMwf",
+    "doxcndQoIcCjzwKYrd7WIzXtzGf",
+    "doxcnpYn8MqmiiZqRe8QleEYwOh",
+    "doxcnDZJW3SdppntlK28PocXhsf",
+    "doxcnof0VDGCdUqaWlrxEJhWCae",
+    "doxcnHsTlNhhtilIpSs6WesQA7d",
+    "doxcniLLM7sqpXkYJFzoH1gC22b",
+    "doxcnX92VfJK1KOICZ2BdzBLPM3",
+    "doxcn9niAUTNfGw9ERkWmLfMAWh",
+    "doxcnO2XBFUyErS6KxzGRBFooHe",
+    "doxcnF1toMufrunvSKWkSE06Fue",
+    "doxcnn3FjwYXmaFE4mF5r9eZmjb",
+    "doxcndtwGT5LLd24bo9bTrXctBe",
+    "doxcn6bBmVNtgxVJGUQoKaANKcM",
+    "doxcn311RVUvqhgnKU7XT6cV8xd",
+    "doxcn5IfsvCkMR53cT8GrMTaotd",
+    "doxcnwOjuRLgeiLkXTTi6TbFSJd",
+    "doxcn86si9AGYNaWm5qShAi6nNF",
+    "doxcnKVvixA5kNEIEqA61BB021b",
+    "doxcnnaQOsV4IDl2FbyEdVqkODg",
+    "doxcnJt7h6seX7RfqUfNaF4ONkc",
+    "doxcnoctVx6CoWIg6Li1T8Ibyrr",
+    "doxcn5NcHd8T8TwPYdZCuxwvndd",
+    "doxcnoQuonEn3ajYMkCM10vjNGf",
+    "doxcnXIYnweiQXcHj1uy4yJG2Ld",
+    "doxcnj3ucqCCwO6fdeQ3m8v6CMb",
+    "doxcnzCj6OHksArqCHJUVVVfAsW",
+    "doxcnRrCWO6owppobbITNMD4Pah",
+    "doxcnorYFPm41OAotAXAYJmbkad",
+    "doxcntBkPceEDPGLeLODm0Lmp7d",
+    "doxcn2K6GaT788fRHiEFczDGkxc",
+    "doxcnTVrTuN9yUrKMgLsqBqUEif",
+    "doxcngO2kdgVJdmBhNijBZsEZcb",
+    "doxcn74PGH7iqtqfcbGFtBCSV1f",
+    "doxcnWAZOR3MfWa3O2ksj3GtHMg",
+    "doxcn94kDa8W7H7mqNbZaXealxJ",
+    "doxcnaOZe72LI8AjBrsQNvtS3Jd",
+    "doxcnS7hnxJIDgjiGyunmsBNWJc",
+    "doxcn6zXMEtVK4lNa6YEzqRouHc",
+    "doxcngJI8EhIrGqIyvixOBDbmid",
+    "doxcnpTGtwcOJcnFwASJVNBoChe",
+    "doxcnmLhE44eNG3G3zMx64UYCbf",
+    "doxcnX00iWXVaZYNfrkzaqNzoFh",
+    "doxcnShVKphm2JRbEk6ObHjXtTh",
+    "doxcnFEEsKxZ3SIeBYKOHuUREAP",
+    "doxcn6WNWB1gJeKDfJZFwKpDKee",
+    "doxcnP3nvEb2NxsruHk5TAbFfAs",
+    "doxcny1Ci9zkUyRpoxbavqjEjVf",
+    "Jk16dfx39oZGyPxZCJNcZKrcnNh",
+    "X82Wd9i9MopHLfxnRYBcKQUlnDd",
+    "ZP6ddvOpsodT8kx9BHhcK0NSnbc",
+    "GYbEdPFh9oVMxvxnRLicUXdAnUb",
+    "WmqldNHuNozovxxCNmlc5f0HnlS",
+    "IAaJdGz9YoekJKxCsQ8cuJsonhh",
+    "doxcnrMiFMT2uyZWXDU3u9xbkN9",
+    "doxcnrhIJXdcHDRCwxJAEIy5NOb",
+    "doxcnGgchh7pcnPYo5jObd18IzC",
+    "doxcnxJKJZxUOz8sZsqYk5U7QPf",
+    "doxcn0xIAaXJxb17VcgwjGdB8wP",
+    "doxcnuAsJ5Gjqq5HEmtYwhj23We",
+    "doxcnoL0Iccl87r0kGcDk4gu8wg",
+    "doxcnNJW01NTX5jVzYod4oblcfh",
+    "doxcnol4EfM8L9F0VgBkRpnHrDf",
+    "doxcn9Jud5zI4bl0JAMvGmuVY6c",
+    "doxcnOo6CXGkEj6lk5Spi2hkUHh",
+    "doxcnwnvXVrhdqBiv1cSq9XH4pb",
+    "doxcnd5nfE8wbqly3dDyMXpec3d",
+    "doxcnR0AtS4QBdjeJkXrJ2Pp4wb",
+    "doxcncYYkIM1EmkrYwoEynKeHAg",
+    "doxcnWfxvXpJg1e3WB4PdQAFBQc",
+    "doxcnmjBWrhHofowCXFPWbZl7vd",
+    "doxcnYj1HOdGewfNto4lvmdcqbc",
+    "doxcnBC5j0FLaRYgUxdzcF4YfQg",
+    "doxcnVT0WendKRaQ0uYBfEvgRUb",
+    "doxcnJEMaM3XhcKjylFKxqFmgKA",
+    "doxcnoMKMbj2D43qVhDe86ZjxFD",
+    "doxcnmlrCzaGFG8MTN6u0LzIEMb",
+    "doxcnjfWu9s2RwdYYSWIegPokZf",
+    "doxcn2hn6BywcQhVaN1Trb9pgld",
+    "doxcnLjZjfLe46BkqUDbVPWAZge",
+    "doxcnSo5egHY3FP5v6HsUX2ogTe",
+    "doxcngmAU46QdN3ld3nzjxv3fSc",
+    "doxcnvTqS6rfsNXcd0Z41vG096j",
+    "doxcn3HflOKyzItGGz3zguSBgdh",
+    "doxcn1oTVQEdVLS2FT7Ll9vO3Je",
+    "doxcnriBDPHuQzjKvG7Ti2XZIhc",
+    "doxcnkmBJQrjDqmRAghU8gFexNc",
+    "doxcnlpL9TEgvahpoy59o6Zu1xb",
+    "doxcnyE0AaIrjcA43YedM6mcCFb",
+    "doxcnw8tMThFDY6JDiI07gM7wWc",
+    "doxcnnjASXKhURr6vutSu30VGOd",
+    "doxcnpmztdR2YuPaJG6Fv5sWO4g",
+    "doxcna0LHy883cMsKDpMq35rLJc",
+    "doxcntRN9ZKMXG2xTOL27Z9tPXe",
+    "doxcnljL4JQEDBEFh0Hm49z1Knf",
+    "doxcnMteaoHl2QRaSBgVyg7Nasf",
+    "doxcnfNFxOwZlTMB7lMaW1q1Pns",
+    "doxcnsnCsJNPEuJv23raA7FR0Tb",
+    "doxcnX16Pr5B9UKritav1FRdyMh",
+    "doxcn3GsS2uqru1iAv6SOlgLvEg"
+   ],
+   "align": "",
+   "text": {
+    "0": "第1章-Java基础-基础语法、流程控制、方法"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnO2XBFUyErS6KxzGRBFooHe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.d_运算符;\n\n/*\n三元运算符\n    格式:\n        数据类型 变量名 = 条件表达式 ? 表达式1 : 表达式2;\n    执行流程:\n        先判断条件表达式，如果成立，返回表达式1的结果; 如果不成立，返回表达式2的结果\n*/\npublic class Demo5 {\n\n    public static void main(String[] args) {\n        //案例1: 使用三元运算符判断成绩score是否及格\n        int score = 9;\n        //数据类型 变量名 = 条件表达式 ? 表达式1 : 表达式2;\n        String result = score >= 60 ? \"及格\" : \"不及格\";\n        System.out.println(result);\n\n        //案例2: 使用三元运算符，判断两个整数中的最大值，并打印\n        int a = 10;\n        int b = 20;\n        //数据类型 变量名 = 条件表达式 ? 表达式1 : 表达式2;\n        int max = a > b ? a : b;\n        System.out.println(max);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+s*0*1+2*0|1+1*0*1+5*0|1+1*0*1+7*0|1+1*0*1+13*0|1+1*0*1+9*0|1+1*0*1+1c*0|1+1*0*1+2*0|4+1w*0+8*0*1+r*0|1+1*0*1+8*0|1+f*0+8*0*1+x*0|1+1*0*1+8*0|1+18*0+f*0*1+3*0|2+j*0+8*0*1+u*0|1+1*0*1+8*0|2+w*0+8*0*1+x*0|1+1*0*1+8*0|1+p*0+f*0*1+3*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUQQ85WxHael3LEM8TqNl8f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Package（包）：模块内分类管理代码，命名规范为「公司域名倒写 + 业务名称」（如 com.itheima.demo）"
+   },
+   "runs": {
+    "0": "*0+18*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnVT0WendKRaQ0uYBfEvgRUb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方法练习案例"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnpf8ODzJS6G4Fo2AQrMwwce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " "
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnr2WDXIKko7vV42KL33rXmh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "将资料中提供的jdk-21_windows-x64_bin.zip直接解压到本地软件安装目录（安装路径必须 “无中文、无空格”）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+q*0+m*0*2+7*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "X82Wd9i9MopHLfxnRYBcKQUlnDd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "键盘录入"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnNJW01NTX5jVzYod4oblcfh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法名：推荐见名知意，采用小驼峰写法命名"
+   },
+   "runs": {
+    "0": "*0*1+3*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnzZ3iT75aESwS8s9oauOrZc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "添加环境变量，变量名JAVA_HOME，变量值为 JDK安装路径"
+   },
+   "runs": {
+    "0": "*0+a*0*1+9*0+6*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnOQDUqo5vVzufNATXnSRT5e": {
+   "type": "image",
+   "align": "center",
+   "src": "c73775aae1ed397b2d6161f6.webp",
+   "width": 1280,
+   "height": 599,
+   "caption": {}
+  },
+  "doxcnaRuWaE6gAPqd4DLRyBJm6f": {
+   "type": "image",
+   "align": "center",
+   "src": "186d55644799a770f7b1c5a1.webp",
+   "width": 1280,
+   "height": 641,
+   "caption": {}
+  },
+  "doxcn6bBmVNtgxVJGUQoKaANKcM": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 分支结构(选择结构)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnEGVQkDpMiSQmzrP8tzM99g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK（Java Development Kit：Java开发者工具包) 是开发Java程序的基石，必须安装JDK才能开发Java代码，下面是其主要版本及其产生年份："
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "doxcnTVrTuN9yUrKMgLsqBqUEif": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.f_循环结构;\n\n/*\n循环结构:for\n    格式:\n        for(初始化语句; 条件判断语句; 条件变更语句) {\n            循环体语句; //重复执行的代码\n        }\n*/\npublic class Demo3 {\n    public static void main(String[] args) {\n        //需求1: 使用for循环 打印5次 HelloWorld\n        for (int i = 0; i <= 4; i++) {\n            System.out.println(\"HelloWorld\");\n        }\n\n        //需求2: 计算1-10的和\n        int sum = 0;//定义累加器\n        for (int i = 1; i <= 10; i++) {\n            sum += i;\n        }\n        System.out.println(sum);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+2*0|1+1*0*1+8*0|1+1*0*1+7*0|1+1*0*1+10*0|1+1*0*1+s*0|1+1*0*1+9*0|1+1*0*1+2*0|3+1v*0+8*0*1+u*0|1+1*0*1+8*0|1+v*0+j*0*1+3*0|3+z*0+8*0*1+f*0|1+1*0*1+8*0+c*0*1+7*0|1+1*0*1+8*0|3+1s*0+f*0*1+3*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndz4QNMDtXX1XAzl8VKOdOh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "关系运算符(比较运算符)"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnuo2HuZ3WB3DM7Ki7ZXnW1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引用数据类型"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn3PZZV2al3MMdmdfQRpFacg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "=号是最基本的赋值运算符，除此之外还有下面这些扩展赋值运算符"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnHsliAh8ZPuXqEb4iC2C0qb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字符型: char(声明char类型的变量,需要使用单引号把值引起来)"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnrGUKXszOg3rHOY7IpIATRh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "类型转换"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnAlzJ36elVQYhmGMftvXPze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: (byte,short,char) 只要参与数学运算就会无条件提升成int类型, 因为他们太小了, 容易数据溢出!!!!"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnjTbuORZzxXACUsDzVIrbAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnomLQtkz6ohztrmj67e4mRG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "变量是内存中一块有名字的空间，用于存储 “固定类型的  可变化数据”，通过变量名可重复使用数据"
+   },
+   "runs": {
+    "0": "*0+l*0*1+5*0+2*0*1+5*0+e"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnxJKJZxUOz8sZsqYk5U7QPf": {
+   "type": "image",
+   "align": "left",
+   "src": "2274c8fdd19f4a77a3de8626.webp",
+   "width": 1332,
+   "height": 613,
+   "caption": {}
+  },
+  "doxcn0UrSM7BqSVce2weiPWxCxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java是美国sun公司在1995年推出的一门被企业广泛使用的高级计算机语言，作者是：詹姆斯·高斯林(James Gosling)"
+   },
+   "runs": {
+    "0": "*0+v*0*1+7*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnn3FjwYXmaFE4mF5r9eZmjb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "流程控制"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnlXnhqFoDuVP4co4aIF0V6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK安装步骤："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnyaWpneExrC242X9DCKCzhv": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Class（类）：Java代码的最小单元，所有代码写在类中"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn1MBQ0rthJad5Bi3uRp92Hh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "变量(重点!!!)"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcndtwGT5LLd24bo9bTrXctBe": {
+   "type": "sheet",
+   "sheet": "LFa6s8cTJhVOgitE1d9c7wT6nsf_2KOW7D"
+  },
+  "doxcngJI8EhIrGqIyvixOBDbmid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "已知有一张足够大的纸, 厚度是0.1毫米, 现在要求对折,请问折多少次可以超过珠峰高度"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnh3DFM6JqbSCdWnbkBjBl1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhzeaWVF3Mu9oN258BuKmOg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 项目结构"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnR2G92k5CgRIP9yoyJDqH7d": {
+   "type": "image",
+   "align": "left",
+   "src": "ac973b964c3d826049c449b7.webp",
+   "width": 971,
+   "height": 440,
+   "caption": {}
+  },
+  "doxcnXfLmydm9MkLD9Sm97op1ef": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "强制类型转换"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn2hn6BywcQhVaN1Trb9pgld": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "方法是否需要接收数据？    "
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnjfWu9s2RwdYYSWIegPokZf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "求1-n的和"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnpmztdR2YuPaJG6Fv5sWO4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java支持方法重载，是为了让调用者不用去记忆太多繁琐的方法名称，比如JDK中的print()方法就有很多重载方法，支持我们使用一个方法接收众多类型的参数"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "doxcnyE0AaIrjcA43YedM6mcCFb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.g_方法;\n\n/*\n方法案例:\n    定义一个方法, 判断一个整数是奇数还是偶数，并把判断的结果在方法内输出出来。\n*/\npublic class Demo3 {\n    public static void main(String[] args) {\n        //调用方法\n        a(9);\n        a(20);\n    }\n\n\n    //定义方法\n    //1) 形参列表     int num\n    //2) 返回值类型   void\n    public static void a(int num) {\n        if (num % 2 == 0) {\n            System.out.println(num + \"是一个偶数\");\n        } else {\n            System.out.println(num + \"是一个奇数\");\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+5*0|1+1*0*1+16*0|1+1*0*1+2*0|3+1v*0+8*0*1+6*0|1+1*0*1+9*0|1+5*0+8*0*1+1*0|4+e*0+4*0*1+6*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+4*0|2+1o*0+j*0*1+3*0|2+16*0+j*0*1+3*0|3+15*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn3HflOKyzItGGz3zguSBgdh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "判断一个数的奇偶"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnJEMaM3XhcKjylFKxqFmgKA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面是我们定义一个方法时的步骤，根据这个步骤完成后面的两个练习"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnsnCsJNPEuJv23raA7FR0Tb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnw8tMThFDY6JDiI07gM7wWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlpL9TEgvahpoy59o6Zu1xb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "方法内部的业务：通过if语句判断number是奇数还是偶数，并输出结果"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnmlrCzaGFG8MTN6u0LzIEMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLjZjfLe46BkqUDbVPWAZge": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法是否需要返回数据？  "
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnMteaoHl2QRaSBgVyg7Nasf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "形参列表不同，主要包括三个维度：类型、数量、顺序，三个维度任意一个不同，就是重载"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnSo5egHY3FP5v6HsUX2ogTe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法内部的业务：完成求1-n的和并返回"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcna0LHy883cMsKDpMq35rLJc": {
+   "type": "image",
+   "align": "left",
+   "src": "67ef1a400f4dece483ce821d.webp",
+   "width": 453,
+   "height": 512,
+   "caption": {}
+  },
+  "doxcnfNFxOwZlTMB7lMaW1q1Pns": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_mehod_override;\n\n/*\n重载的定义:\n    在同一个类中，出现了名称相同，但是形参列表不同的多个方法，那么这些方法就构成了重载关系\n        1. 识别方法重载，只看方法名(相同)和参数列表(不同)，跟返回值无关\n        2. 形参列表不同，主要包括三个维度：类型、数量、顺序\n        3. 调用方法的时候，Java虚拟机会通过参数的不同来区分同名的方法\n\n方法重载意义和场景\n    Java支持方法重载，是为了让调用者不用去记忆太多繁琐的方法名称  （方便）\n    开发中我们经常为处理一类业务，提供多种解决方案，此时就可以使用重载来设计程序\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        System.out.println(add(1, 2));\n        System.out.println(add(1, 2, 3));\n        System.out.println(add(1, 2, 3, 4));\n        System.out.println(add(1.5, 2.5));\n    }\n\n    //需求: 定义三个方法,分别实现2个int数相加, 3个int数相加, 4个int数相加的功能\n    public static double add(int b, double a) {\n        return a + b;\n    }\n\n    public static double add(double a, int b) {\n        return a + b;\n    }\n\n    public static double add(double a, double b) {\n        return a + b;\n    }\n\n    public static int add(int a, int b) {\n        return a + b;\n    }\n\n    public static int add(int a, int b, int c) {\n        return a + b + c;\n    }\n\n    public static int add(int a, int b, int c, int d) {\n        return a + b + c + d;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+13*0*1+2*0|1+1*0*1+6*0|1+1*0*1+1b*0|1+1*0*1+17*0|1+1*0*1+z*0|1+1*0*1+16*0|2+2*0*1+9*0|1+1*0*1+16*0|1+1*0*1+16*0|1+1*0*1+2*0|3+1v*0+f*0*1+3*0+9*0*1+3*0|1+9*0+f*0*1+3*0+9*0*1+3*0|1+c*0+f*0*1+3*0+9*0*1+3*0|1+f*0+f*0*1+3*0+9*0*1+3*0|1+d*0*1+4*0|2+3*0+4*0*1+1c*0|1+1*0*1+4*0|n+d7*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkmBJQrjDqmRAghU8gFexNc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法是否需要返回数据？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnnjASXKhURr6vutSu30VGOd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方法的重载"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnoMKMbj2D43qVhDe86ZjxFD": {
+   "type": "image",
+   "align": "left",
+   "src": "dcf0bde0f78769726647991e.webp",
+   "width": 1578,
+   "height": 765,
+   "caption": {}
+  },
+  "doxcntRN9ZKMXG2xTOL27Z9tPXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在同一个类中，允许存在多个 “方法名相同但参数列表不同” 的方法，称为方法重载。调用时，JVM 会根据实参的数量和类型自动匹配对应的方法。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "doxcnvTqS6rfsNXcd0Z41vG096j": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1oTVQEdVLS2FT7Ll9vO3Je": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：判断一个整数是奇数还是偶数，并把判断的结果在方法内输出出来"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn3GsS2uqru1iAv6SOlgLvEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnX16Pr5B9UKritav1FRdyMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngmAU46QdN3ld3nzjxv3fSc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.g_方法;\n\n/*\n方法案例:\n    定义一个方法计算1-n的和(1-n都是整数),并返回结果\n*/\npublic class Demo2 {\n    public static void main(String[] args) {\n        //调用方法\n        int sum = getSum(5);\n        System.out.println(sum);\n    }\n\n\n    //定义函数\n    //1) 确认形参列表   int n\n    //2) 确认返回值类型  int\n    public static int getSum(int n) {\n        //1-n的和\n        //1. 使用for循环遍历出1-n之间所有的数字\n        int sum = 0; //累加器\n        for (int i = 1; i <= n; i++) {\n            sum = sum + i;\n        }\n\n        //返回累加之后的结果\n        return sum;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+5*0|1+1*0*1+w*0|1+1*0*1+2*0|3+1v*0+8*0*1+6*0|1+1*0*1+8*0+a*0*1+6*0|1+5*0+f*0*1+3*0|4+n*0+4*0*1+6*0|1+1*0*1+n*0|1+1*0*1+l*0|1+1*0*1+4*0|1+y*0+8*0*1+7*0|1+1*0*1+x*0|1+1*0*1+8*0+d*0*1+5*0|1+1*0*1+8*0|4+1x*0+8*0*1+b*0|1+1*0*1+8*0|2+i*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnljL4JQEDBEFh0Hm49z1Knf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用是用相同的方法名实现 “相似功能”（如 “计算两个数的和”“计算三个数的和”），减少记忆多个方法名的成本。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnriBDPHuQzjKvG7Ti2XZIhc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "方法是否需要接收数据进行处理？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  }
+ }
+}

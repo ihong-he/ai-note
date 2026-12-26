@@ -1,0 +1,3156 @@
+{
+ "page": "QRuDd7k1yow27MxlNuGc22dbnRb",
+ "blocks": {
+  "doxcn4n2NaTUKUt0RK2IbH6DYJh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SSH客户端"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnTCqJGroTIZ5Mi4pqpdIZkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniT4HW0SgAdgNzxzDflxgLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVny2zHNxG5l1OiuJ2Bv0Rh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以上就是VMware在安装时的每一步操作，基本上就是点击 \"下一步\" 一直进行安装。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnWEVSXUzwaHrYC2zx9FjwWb": {
+   "type": "image",
+   "align": "center",
+   "src": "e8ceb8670b75d77cd9d01fc1.webp",
+   "width": 1031,
+   "height": 576,
+   "caption": {}
+  },
+  "doxcnoG7gsiUfFu8FrAus7SKfVg": {
+   "type": "image",
+   "align": "center",
+   "src": "a3ab1736f48f4728b4571886.png",
+   "width": 1646,
+   "height": 409,
+   "caption": {}
+  },
+  "doxcnTPrizEoxPDEuQA7p8ar0gh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYE0ZQMlaMfASY5pHws0Yse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ssh保持连接"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnk6BvOzgNO3GtkN0OzzXGrl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8zSHVZDQEI4R84zaF0mPqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ens33网卡地址不显示，说明是NetworkManager冲突导致。可安装【4.2小节】来解决。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnTr0v7Ux2ZprfJADvwvsGdc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "常见问题说明"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnW0sLhgv57M1qD3um0JtUch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbpZRLLip16VKinDp4qeube": {
+   "type": "image",
+   "align": "center",
+   "src": "15fc284bba162c6c38ebd1d9.webp",
+   "width": 891,
+   "height": 285,
+   "caption": {}
+  },
+  "doxcnhtm14WwAHjnHb2Kya4fIbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CentOS系统自己的NetworkManager与network冲突"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnjoSc4jKvongXBCLbokAK0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBGYpphHmpmFNEql1Em4TWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5). 启动完毕之后，登录服务器。 输入用户名：root，密码：123321  （注意：linux系统输入密码是不显示的，输入完毕，回车即可登录）"
+   },
+   "runs": {
+    "0": "*0*1+o*0*1*2*3+4*0*1+4*0*1*2*3+6*0*1*3+2*0*1+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnMzRIlq8yePRDS4ZNkmdLAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoaa3VOeKXsQ1A08ZDOfpIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果装好虚拟机后连接不上，可能的原因有以下几种："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcntIlYLehvwygpsYZLjFLutp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7vtqHLcOesT45roQG6Xm0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn93o6NYYf2HqCXZP7zvG6Uc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "连接Linux服务器。"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnSrHTlrj6QGRIu6XjhRCzPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTNAa0Jaa2RGspY2mUutZwh": {
+   "type": "image",
+   "align": "left",
+   "src": "4e7fa152aa7b2c054f6d3b3f.webp",
+   "width": 816,
+   "height": 515,
+   "caption": {}
+  },
+  "doxcnTNKk6sScAm1LZTIE1b2jAb": {
+   "type": "image",
+   "align": "center",
+   "src": "0c767c74446bd1135f599da4.webp",
+   "width": 1058,
+   "height": 845,
+   "caption": {}
+  },
+  "doxcnY7tYsYoYH9PPzOok3cpmeh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8eQZ1ZMdBhuN9YxaJlhRkY": {
+   "type": "image",
+   "align": "center",
+   "src": "b5b55d13d82b651932005dd5.webp",
+   "width": 1783,
+   "height": 1003,
+   "caption": {}
+  },
+  "doxcnKw5zpE3G94b3RY0Y1Tqwxc": {
+   "type": "image",
+   "align": "center",
+   "src": "cab729b0fd7bbc340cc9c9c2.webp",
+   "width": 894,
+   "height": 593,
+   "caption": {}
+  },
+  "doxcnNLWpFjmTAN22hPuTyyAxDd": {
+   "type": "image",
+   "align": "center",
+   "src": "ce3d82deb316e7a2731f77d0.webp",
+   "width": 1012,
+   "height": 563,
+   "caption": {}
+  },
+  "doxcnO2wwEKZE839FjBrDDzJCzo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRdJKblFD0PwV018i4sY4st": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大多数情况下，我们没有x-server的需求，因此可以选择不要自启动："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnTz6JMuA7zxyvDUk86ZoK2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "填写名称（随意），然后点击【拍摄快照】："
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn70zWp3yGOjbXGwKO4C7W9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来还有几个ssh配置："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnGbLA2JD9etT9PSsFPTD7Hc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "systemctl stop NetworkManager\n\nsystemctl disable NetworkManager\n\nsystemctl start network"
+   },
+   "runs": {
+    "0": "*0|4+1t*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHp0C7k2ZikIfN1yin3ZAid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndBr2S1kKaxeXOXOTmxQjxe": {
+   "type": "image",
+   "align": "center",
+   "src": "d0abe687d6e0a69acb0d42e2.png",
+   "width": 887,
+   "height": 766,
+   "caption": {}
+  },
+  "doxcnfGvqUK5BWD7CLRmSwJKo7d": {
+   "type": "image",
+   "align": "center",
+   "src": "e58a84af5e1afd39c57ce840.webp",
+   "width": 1208,
+   "height": 754,
+   "caption": {}
+  },
+  "doxcnwEPwSY14MmllBvKMnTqn7e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你已经卸载过VMware的，可以先看看第5部分 --- 清理注册表残留。"
+   },
+   "runs": {
+    "0": "*0*1*2+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnKGKxxfVOUlQjVMKzyXuELd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "拍摄快照"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnMbOyQuM2FWtAyTSBR6Mvuh": {
+   "type": "image",
+   "align": "center",
+   "src": "1c3a06027f3646b8ab926c08.webp",
+   "width": 890,
+   "height": 378,
+   "caption": {}
+  },
+  "doxcn35yIXhRwGvQ2l9KF9MqXhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装完成后界面如图所示："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnW9MleL8FIQO9WHRUrUOyke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考视频："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnkwzAtJVcYBuWNGUhxzsSBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Xshell：个人免费，商业收费，之前爆出过有隐藏后门。不推荐"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnPkeVT4ymr1FEmEhNwGjmNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "VMware一旦卸载很容易导致注册表残留，再次安装也会失败。"
+   },
+   "runs": {
+    "0": "*0*1*2+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnWgjx29vzrwS4YVeHa6bvbe": {
+   "type": "image",
+   "align": "center",
+   "src": "5018a5f43c2ef0324c25b4f8.webp",
+   "width": 1305,
+   "height": 914,
+   "caption": {}
+  },
+  "doxcnh2Mv16dePYKRWLLcCjYq8b": {
+   "type": "image",
+   "align": "center",
+   "src": "d8d6798b07a57883791a77ae.png",
+   "width": 793,
+   "height": 319,
+   "caption": {}
+  },
+  "doxcntD0OchxK8VeNzntVItd0tc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分别是："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyX3NGO05T1GFWVBuX7X0ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3nRnjtrXreeDoSKwXHC4Xg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "紧接着需要你设置一个MobarXterm的全局密码用于做密码管理，建议设置一个与虚拟机密码不同的："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnZyBUGQMNSWe90CL0sC3VMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双击打开后，界面如图："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnfvR3WGKvokRsjv76q2q4oY": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装  (可选）"
+   },
+   "runs": {
+    "0": "*0+2*1+2*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnn5dQgZ9pJV95iU8hatWXDh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "网络配置"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnt1RrSEWn8UY9ksQVkiIGhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBLWqxXd2P5OAfbS7sxXFXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBsgdBtQVnyWbLMsnbMWcie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLJ1roWoJFwnNY18UDDWFqZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUpYZJP7WWvZaY71fcdJTdb": {
+   "type": "callout",
+   "children": [
+    "doxcnVWW6EJQcUOwPgx7f6L1srp",
+    "doxcnPkeVT4ymr1FEmEhNwGjmNd",
+    "doxcnBtImqOyuHcuMtA9s2uIE1d",
+    "doxcnwEPwSY14MmllBvKMnTqn7e",
+    "doxcnB3dTLEbCn8CCUMUR030XEb",
+    "doxcnDSwzeAdWFQi9PULTtqg2ac"
+   ],
+   "emoji_value": "26a1",
+   "align": "left"
+  },
+  "doxcnXfzc1WrDLVfjHgkj08yOBh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "ipconfig"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhBHJuFPb4GhRZ3ZdHsVX2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样，复制和粘贴可以全部通过鼠标操作，无需按键。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn2E0hTszHHKZt3g7a8FG1tc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnA3xCMEykAvhqPoyJhNgZsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课前资料提供了一个软件卸载神器，可以一键卸载软件，并且清除一切残留，包括注册表。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnCCEV5tHxmBenklfqkTJmuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后卸载："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnlczI9drZL7u0cfXUYSCIGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果这里正常显示，我们推测是VMware网卡问题。需要在Windows主机验证。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnuWimn9KXWDwLMkik6R0jmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先用VMware窗口登录虚拟机，然后输入下面命令，查看ip地址："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcn9ZESAixZh5OPxpfDu860rd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnV2NDVn0NeqH6QgWSXSGGJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开解压目录，双击 .vmx 文件，选择以 Vmware Workstation 打开这个文件。"
+   },
+   "runs": {
+    "0": "*0+a*0*1*2+4*0+8*0*1*2+i*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnktn0EfEFZQPyHLQjycqwPe": {
+   "type": "image",
+   "align": "left",
+   "src": "ec690462fc3b3953e7ce451f.webp",
+   "width": 1028,
+   "height": 449,
+   "caption": {}
+  },
+  "doxcnrD8346fu7DE2PC04RVJxph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在弹出的session管理页面中，按照下图填写信息并保存："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcngdOk8iK5VY8g7X2LsFs0mg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完成："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnyRsQ0pwe3bxQ8pWDaEkR5g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "关闭X-Server服务"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnJbKXLxJHuUvKAzO9j0oI6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzu1YnTSWxleegSwfDM7oTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDCQA10rPCPEciPD9HZY2qc": {
+   "type": "image",
+   "align": "center",
+   "src": "d11c00cedf5bfa0ddb1af0f4.webp",
+   "width": 895,
+   "height": 297,
+   "caption": {}
+  },
+  "doxcnOV7LDmcvJD0yqW0wwFvaAc": {
+   "type": "image",
+   "align": "center",
+   "src": "560780e546c82ee6825a1399.png",
+   "width": 801,
+   "height": 550,
+   "caption": {}
+  },
+  "doxcnR7EzOwWQVZKoYva8Znd72e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWSWVnmMMflCtR1HnJ0cJCw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 打开Vmware虚拟机，打开 编辑 -> 虚拟网络编辑器(N)..."
+   },
+   "runs": {
+    "0": "*0*1+j*0*1*2*3+2*0*1+4*0*1*2*3+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnhTisGr4ZmXjSr533yDZEfb": {
+   "type": "image",
+   "align": "center",
+   "src": "6860276cf9b72d088871037a.png",
+   "width": 1323,
+   "height": 476,
+   "caption": {}
+  },
+  "doxcnHzTThIYfd9lHxXofeP0hef": {
+   "type": "image",
+   "align": "center",
+   "src": "5012171ca08f78a4847f0730.webp",
+   "width": 914,
+   "height": 649,
+   "caption": {}
+  },
+  "doxcnS2EF76wPiKSRDeG5KZ93Ld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVWW6EJQcUOwPgx7f6L1srp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnmixSPwcA3X9BMvV1OKE9eg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ens33网卡地址正常显示，说明不是虚拟机问题，大概率是VMware的网卡导致，需要进一步核实。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnrndSh5YDt0BbL6AjEkIzGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1Rkm8RAtBZoswH2x63zkJb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "识别问题原因"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn7YZHqsZOE4PNwe6lvOyhBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你是Windows系统，而且本地内存比较小，建议使用MobarXterm作为SSH客户端，其官网地址："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnac8I7nNiLbB2PygbU5f6kd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压 资料/02.镜像/centos7.zip 到一个比较大的磁盘中 (没有中文的目录)。"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+k*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnB3dTLEbCn8CCUMUR030XEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前没有装过的，可以看1,2,3步就可以了。"
+   },
+   "runs": {
+    "0": "*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnIKFVTiVSQVNFH1tQKshjOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）选择 NAT模式，然后选择右下角的 更改设置。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*2*3+5*0+a*0*2*3+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnQy0m1LcPppU3mfp7gdoROg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "确定虚拟机一切正常后，可以给虚拟机添加快照，以后出现问题可以及时还原。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnnTzIAGIDeqSOPZN4NJoClf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认的登录用户"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn8Uuv8sCaVblMmE044I0x2f": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装VMware"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnM0hh9HxZVhzSagSR4RTd5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnNcCQePIFJn7OYFtC9RB8Mk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它会删除现在的虚拟网卡，然后重新安装。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnXrShkhbWCZC2KxDtEFx7uf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先要判断自己是哪种原因导致连接失败。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnuJUYrVfEvZXfW3gKeAKTHb": {
+   "type": "image",
+   "align": "center",
+   "src": "b3ce7c20059f2804c9678495.png",
+   "width": 1645,
+   "height": 406,
+   "caption": {}
+  },
+  "doxcno4SJwEAHYynGOxRojhsdbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里会有两种情况："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnpHUmhadrNoofjpfUKVSItc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0VjJakvTomPkWNp5b3aTIg": {
+   "type": "image",
+   "align": "center",
+   "src": "7d49272be736d375fe172ce6.webp",
+   "width": 964,
+   "height": 678,
+   "caption": {}
+  },
+  "doxcnNU8vBtVvC8sSLbyJ3TYwTc": {
+   "type": "image",
+   "align": "center",
+   "src": "1e9587b3ba7fc42fe0c15302.png",
+   "width": 841,
+   "height": 314,
+   "caption": {}
+  },
+  "doxcnaU0cihYrKtpzyE7PuuaMLd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "挂载Linux系统"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcncxsG3eoW7m9MPClaB34yBe": {
+   "type": "image",
+   "align": "center",
+   "src": "65119a4abfb6e2ebae9dc30c.webp",
+   "width": 546,
+   "height": 381,
+   "caption": {}
+  },
+  "doxcnjEO7W4KnIoU2n2il6hsjEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkJtf6iFv2PatjfcUpZ4MOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnOXydYdAXRXUIgqBpxek7vd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbjRwkY2s7AvsKtUOwx7nQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在VMware界面中操作虚拟机非常不友好，所以一般推荐使用专门的SSH客户端。市面上常见的有："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnTC2WJ6EmeUPuH6G3Tlwv8b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "VMnet8故障"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcntUZVLh4filNjMrRgFTxTKh": {
+   "type": "image",
+   "align": "center",
+   "src": "5715574d9e25bfd91ee69dc6.webp",
+   "width": 907,
+   "height": 356,
+   "caption": {}
+  },
+  "doxcn7KSqgwfCbuSI2BouotpnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnULcECB5ytnyjf50p357XPd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "VMWare的虚拟网卡没装成功，也就是说本地的vmnet8网卡不正确。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnfuEfMgD9At78M96YeunFDR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后就可以了, 可以再此安装Vmware软件, 然后挂载虚拟机了 。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnuHnA5uCu52U4SACefrA4oc": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "MobaXterm free Xserver and tabbed SSH client for Windows",
+    "url": "https://mobaxterm.mobatek.net/"
+   }
+  },
+  "doxcnTejrZz85KgdXD0MR0bPcSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpR3hYjcxiFBthQSJidz2Dd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "解压镜像"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnsHdXYtUyUHpw8qsCgGosSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）选择【还原默认设置】："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGDxia6r46kyTJsJDFlW5ue": {
+   "type": "image",
+   "align": "center",
+   "src": "713dabfa742cb095a1c77a23.png",
+   "width": 657,
+   "height": 513,
+   "caption": {}
+  },
+  "doxcnr5nm9Sz9A5z8Y7ZUQmJ2jd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "如果之前卸载Vmware，需要清理注册表教程！！！！！"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn8l78To8ojlGpSKj2KWSZBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXJWEmy7tikX2GbXwDfc7IG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "挂载完毕之后，启动Linux服务器。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnkHKKaqPOWqSZNno0SUWqIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyrWmOAHr1yCoANI1Oy2t8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压缩到一个非中文，不包含空格和特殊字符的目录："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnH3Qb2JFLOg8rHnCbfZFcTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "效果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnTktFmEizCAE29UVcP7vNWd": {
+   "type": "image",
+   "align": "center",
+   "src": "89f776a76dcdeddaf966333f.webp",
+   "width": 1225,
+   "height": 471,
+   "caption": {}
+  },
+  "doxcneL0oDTbZKWX5AHvAC5rlAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果虚拟网卡问题，就按照【4.3小节】 操作"
+   },
+   "runs": {
+    "0": "*0+d*0*1+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnvDzwOOW3gXGwIDyGspXM4e": {
+   "type": "image",
+   "align": "left",
+   "src": "466dd55ccb2a02fd153025f6.webp",
+   "width": 787,
+   "height": 539,
+   "caption": {}
+  },
+  "doxcnBtImqOyuHcuMtA9s2uIE1d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，如果之前安装过VMware，就不用安装了。不要卸载！！！！ 不要卸载！！！！"
+   },
+   "runs": {
+    "0": "*0*1*2+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnxR2AcxeGryn9rwhTQnlZ5e": {
+   "type": "view",
+   "children": [
+    "doxcnsWbWwF0sLRcFxMrzs5MM8f"
+   ]
+  },
+  "doxcn01fNH28HJgfG3eNNi05Emh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "连接服务器，输入服务器的信息，IP固定的：192.168.150.101，用户名：root，密码：123321"
+   },
+   "runs": {
+    "0": "*0+l*0*1*2*3+f*0+5*0*1*2*3+4*0+4*0*1*3+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnKhIXSBrCw32leXKlWmJrjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnO2hIvzFVJSXZIvKhFjSPec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRn5N1hxJbNeADCdB7A3Tvs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击完成后，就卸载干净了。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnEqelnLkDvVtCbHdywkEDvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在课前的资料/06.其它软件下找到"
+   },
+   "runs": {
+    "0": "*0+4*0*1+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcngry5tAKL9a5S5OlGhCeJlh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "配置右键粘贴"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnl05BKJZJCgM9tiYdctGWfh": {
+   "type": "image",
+   "align": "center",
+   "src": "61eae1dd0afb1b99922ccc1a.webp",
+   "width": 1163,
+   "height": 718,
+   "caption": {}
+  },
+  "doxcnVvmJx8mAbE7mqUlhltweRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnriyu5IJWTba10ZhYhkQyqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "a完成后，就会连接成功，并进入操作界面了："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn0mtn4UNzPpBxPXusksx4uc": {
+   "type": "image",
+   "align": "center",
+   "src": "e7d938ad281d0b0da6c51d77.webp",
+   "width": 2064,
+   "height": 1148,
+   "caption": {}
+  },
+  "doxcn6idyWKOdZ5L8DI3cTrJCpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCzvZc0QU7iWNmj2UMFzRFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "卸载后，会弹出提示，有注册表残留："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnHAxYLXP6qbLwNZimV3SXg4": {
+   "type": "image",
+   "align": "center",
+   "src": "3ee27388bb72e5fc4c4cfb8f.webp",
+   "width": 939,
+   "height": 643,
+   "caption": {}
+  },
+  "doxcnOF3I6OXwMy5gPAtFZm9ZIf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "配置默认编辑器"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnU9irQ0ejEPBmsL72YbslG3": {
+   "type": "image",
+   "align": "left",
+   "src": "250656f0d235034ff8a74b42.webp",
+   "width": 698,
+   "height": 681,
+   "caption": {}
+  },
+  "doxcnjZosZdoRZQhW7ZCJm5Jsb2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是VMware的虚拟网卡故障，VMnet8网卡地址错误，则需要重置虚拟网卡。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnpcPoT1NMAifmmAzLTe4EUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4OcRsuvxoYVy6lsQCmdagg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：该软件是免安装绿色版，建议复制到你常用的软件目录，尽量不要有中文、特殊字符、空格，然后创建快捷方式，或者添加到开始菜单。"
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+t*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn6Zw9ow7K0FxQgEGhFVuUVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在我们的课程资料中提供了VMware的安装程序。找到课程资料中的 Vmware的安装包（exe文件），然后双击下一步下一步的安装即可。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnJWEqYolyR5Eq8gY8115PEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnauZaDxwPTckdHX5K6ih2uf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbmouEUslV3wdZr4Kifllbe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "彻底卸载（神器）"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcneyt5GdzLWIyhNhnFmKma53": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyRU5xtWwhVHKUU7em8ztgg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "询问你是否要记住密码，选择yes："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnKhsPmd3fj0jfDT0o5aBHrc": {
+   "type": "image",
+   "align": "center",
+   "src": "093edbcebab25d3c386b4302.png",
+   "width": 839,
+   "height": 138,
+   "caption": {}
+  },
+  "doxcnMMw5eJLWz3QFDjXBr3ozCg": {
+   "type": "image",
+   "align": "left",
+   "src": "aaee2926c0c6041ea6b8c15a.webp",
+   "width": 1022,
+   "height": 292,
+   "caption": {}
+  },
+  "doxcng1F15Fc4QxY7cMiSWO1OOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先建议设置一下默认编辑器，这样我们通过MobarXterm的FTP工具打开文件时会以指定的编辑器打开，方便修改。我这里配置的是vscode："
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "doxcnup4bdQir3rIDymWIZKP4kd": {
+   "type": "image",
+   "align": "center",
+   "src": "1fcc8c7bad7e9978b272463f.webp",
+   "width": 1773,
+   "height": 1032,
+   "caption": {}
+  },
+  "doxcnw8HSI1eN1PtY608nTJyncT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSlZOhodR4xiTUlfMogTdWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndCLid7gJgQO5jTnOHBmjhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnscQ7HLjBhJfkAZyz14tpMO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6sO6HYsmhmamXJZ67C02if": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEZjDMLH4V4TlzcE1oQZ3Me": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnve1YOi9OGk5wBHKIQUorcc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你尚未卸载，但需要重装，可以查看：【5.2.彻底卸载（神器）】"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcn558knpaiPGtvu6rvFccSsg": {
+   "type": "image",
+   "align": "center",
+   "src": "90623b840eb47ab967bd743b.png",
+   "width": 1273,
+   "height": 900,
+   "caption": {}
+  },
+  "doxcnsWbWwF0sLRcFxMrzs5MM8f": {
+   "type": "file",
+   "align": "",
+   "name": "00.安装Vmware并挂载Linux系统.mp4"
+  },
+  "doxcnvi5xGge9CttKXEDlwG2Nnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双击.exe文件，然后进行正常的安装即可。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnFxxev5wk68jutzTwhS3XNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnL7IkNzToPJaHZKZJolnjNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnM9z82TVAQPEI50lol1zwjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装步骤:"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTRAWPzCZyny9hgtJ07E3lb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWMaDhacz5hE3J1aFSlhQff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击【拍摄快照】："
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnYC7x3F5Zrx7hiR0AJERA5z": {
+   "type": "image",
+   "align": "center",
+   "src": "0be1504b953bcf8654b39314.webp",
+   "width": 1795,
+   "height": 1003,
+   "caption": {}
+  },
+  "doxcnULbgHjhjcuGNZsUj7z8Vwh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SSH配置"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnk7LsRaTdVFx5bxsG6u4fku": {
+   "type": "image",
+   "align": "left",
+   "src": "466dd55ccb2a02fd153025f6.webp",
+   "width": 787,
+   "height": 539,
+   "caption": {}
+  },
+  "doxcnxXtQqQNYClS3lOILQyDeYF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置子网IP为 192.168.150.0，然后选择 应用 -> 确定。"
+   },
+   "runs": {
+    "0": "*0+8*0*1*2*3+d*0+6*0*2*4+2*0+4*0*2*4+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnuiFMuLixUbYlq6LypDxjqf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "ip addr"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcny3C0GlHGgCKi84XU4gU8Yg": {
+   "type": "image",
+   "align": "center",
+   "src": "12ac7832f7046cd7916aff46.webp",
+   "width": 1061,
+   "height": 565,
+   "caption": {}
+  },
+  "QRuDd7k1yow27MxlNuGc22dbnRb": {
+   "type": "page",
+   "children": [
+    "doxcnUpYZJP7WWvZaY71fcdJTdb",
+    "doxcnTPrizEoxPDEuQA7p8ar0gh",
+    "doxcnW9MleL8FIQO9WHRUrUOyke",
+    "doxcnxR2AcxeGryn9rwhTQnlZ5e",
+    "doxcnO2wwEKZE839FjBrDDzJCzo",
+    "doxcnEZjDMLH4V4TlzcE1oQZ3Me",
+    "doxcn8Uuv8sCaVblMmE044I0x2f",
+    "doxcnZIgo0zEepQ36YMirIm0mFg",
+    "doxcn6Zw9ow7K0FxQgEGhFVuUVf",
+    "doxcnbpZRLLip16VKinDp4qeube",
+    "doxcn6idyWKOdZ5L8DI3cTrJCpc",
+    "doxcnIDb83B5CiIPuyjj1kZQ81e",
+    "doxcnpcPoT1NMAifmmAzLTe4EUg",
+    "doxcnM9z82TVAQPEI50lol1zwjg",
+    "doxcnuJUYrVfEvZXfW3gKeAKTHb",
+    "doxcnoG7gsiUfFu8FrAus7SKfVg",
+    "doxcnVny2zHNxG5l1OiuJ2Bv0Rh",
+    "doxcn1v0PEUFiDneV9UFnCQYxsf",
+    "doxcn9ZESAixZh5OPxpfDu860rd",
+    "doxcnaU0cihYrKtpzyE7PuuaMLd",
+    "doxcnoAF6ZgKJSfU8bcF50pBTfg",
+    "doxcnn5dQgZ9pJV95iU8hatWXDh",
+    "doxcnnnkvArH0oJUJrIwjRS3nNf",
+    "doxcnvDzwOOW3gXGwIDyGspXM4e",
+    "doxcnSZRHkPAAeW9nm2NiJN5SDe",
+    "doxcno6wm7PgSEmQ0OhlHr3SOty",
+    "doxcnU9irQ0ejEPBmsL72YbslG3",
+    "doxcnN4y9nVbRtQLGxsu9k9C6eg",
+    "doxcnxXtQqQNYClS3lOILQyDeYF",
+    "doxcny3C0GlHGgCKi84XU4gU8Yg",
+    "doxcnR7EzOwWQVZKoYva8Znd72e",
+    "doxcnpR3hYjcxiFBthQSJidz2Dd",
+    "doxcnac8I7nNiLbB2PygbU5f6kd",
+    "doxcnVsOVfJpSGak07YuZ1orR8e",
+    "doxcnyX3NGO05T1GFWVBuX7X0ib",
+    "doxcn71ZqMx3iWsPjlmbMk6FI6d",
+    "doxcnV2NDVn0NeqH6QgWSXSGGJf",
+    "doxcnHAxYLXP6qbLwNZimV3SXg4",
+    "doxcnPCl7L3SdUI239xW6AFLjch",
+    "doxcnxUmeHY0S2jCyI8ZkARZKxg",
+    "doxcnXJWEmy7tikX2GbXwDfc7IG",
+    "doxcnMUiZFsDOcLSkTjdTYOCvgg",
+    "doxcnM0hh9HxZVhzSagSR4RTd5f",
+    "doxcnZwPi110pjLiONo3fRYuikg",
+    "doxcnktn0EfEFZQPyHLQjycqwPe",
+    "doxcnMzRIlq8yePRDS4ZNkmdLAh",
+    "doxcnBGYpphHmpmFNEql1Em4TWd",
+    "doxcnMMw5eJLWz3QFDjXBr3ozCg",
+    "doxcnpHUmhadrNoofjpfUKVSItc",
+    "doxcnTRAWPzCZyny9hgtJ07E3lb",
+    "doxcnKGKxxfVOUlQjVMKzyXuELd",
+    "doxcnQy0m1LcPppU3mfp7gdoROg",
+    "doxcnWgjx29vzrwS4YVeHa6bvbe",
+    "doxcnWMaDhacz5hE3J1aFSlhQff",
+    "doxcnTNKk6sScAm1LZTIE1b2jAb",
+    "doxcnTz6JMuA7zxyvDUk86ZoK2e",
+    "doxcncxsG3eoW7m9MPClaB34yBe",
+    "doxcngdOk8iK5VY8g7X2LsFs0mg",
+    "doxcnX6HR7NVhc8jMKIbX88AYVc",
+    "doxcnk6BvOzgNO3GtkN0OzzXGrl",
+    "doxcns2kudC18MjXS1OvTKeGbiQ",
+    "doxcn4n2NaTUKUt0RK2IbH6DYJh",
+    "doxcnbjRwkY2s7AvsKtUOwx7nQc",
+    "doxcnkwzAtJVcYBuWNGUhxzsSBf",
+    "doxcnQKSl3NwD2bSj6TrOicqZwe",
+    "doxcn3kcnxbkDzrAQxt0OGYQNHf",
+    "doxcnSrHTlrj6QGRIu6XjhRCzPf",
+    "doxcnauZaDxwPTckdHX5K6ih2uf",
+    "doxcnPbxITnP0bXd9wvCdjRzgr9",
+    "doxcnzzt1wwyhZanlaQ7DcaLF1b",
+    "doxcnDCQA10rPCPEciPD9HZY2qc",
+    "doxcnvi5xGge9CttKXEDlwG2Nnc",
+    "doxcn3dP9HZerRemrtHLiSDABmg",
+    "doxcnFxxev5wk68jutzTwhS3XNb",
+    "doxcn93o6NYYf2HqCXZP7zvG6Uc",
+    "doxcnBQStuGaQXB4HXWCE0LjdLf",
+    "doxcnTktFmEizCAE29UVcP7vNWd",
+    "doxcn01fNH28HJgfG3eNNi05Emh",
+    "doxcnMKWEE785byqdhYbS4kWjWc",
+    "doxcndCLid7gJgQO5jTnOHBmjhb",
+    "doxcnyKCdSMG1R8zGk5QX58grFD",
+    "doxcnhTisGr4ZmXjSr533yDZEfb",
+    "doxcnH3Qb2JFLOg8rHnCbfZFcTe",
+    "doxcnew7f6AzQttHZ7ADYsNpcdh",
+    "doxcnw8HSI1eN1PtY608nTJyncT",
+    "doxcn2E0hTszHHKZt3g7a8FG1tc",
+    "doxcnfvR3WGKvokRsjv76q2q4oY",
+    "doxcn7YZHqsZOE4PNwe6lvOyhBf",
+    "doxcnuHnA5uCu52U4SACefrA4oc",
+    "doxcnkHKKaqPOWqSZNno0SUWqIf",
+    "doxcni0QvLPUo0IWahb0G6RCj4c",
+    "doxcn35yIXhRwGvQ2l9KF9MqXhg",
+    "doxcnup4bdQir3rIDymWIZKP4kd",
+    "doxcna68PhmtKE5EtBCDy024IYX",
+    "doxcnS0WMpbsHtt2QKmGxUODh1f",
+    "doxcnrD8346fu7DE2PC04RVJxph",
+    "doxcnKw5zpE3G94b3RY0Y1Tqwxc",
+    "doxcnKpRD2bgBOyuFkD5GztBZhg",
+    "doxcnl05BKJZJCgM9tiYdctGWfh",
+    "doxcn12XYLHaMFlUebcZkGndxwf",
+    "doxcnWEVSXUzwaHrYC2zx9FjwWb",
+    "doxcnzu1YnTSWxleegSwfDM7oTg",
+    "doxcnSlZOhodR4xiTUlfMogTdWh",
+    "doxcnyRU5xtWwhVHKUU7em8ztgg",
+    "doxcnquNCA15W5lfR6Ae1Vq1xFf",
+    "doxcn3nRnjtrXreeDoSKwXHC4Xg",
+    "doxcnGDxia6r46kyTJsJDFlW5ue",
+    "doxcnJWEqYolyR5Eq8gY8115PEf",
+    "doxcnriyu5IJWTba10ZhYhkQyqg",
+    "doxcnYntNQFScxSMYV2Slrs5jBh",
+    "doxcnY7tYsYoYH9PPzOok3cpmeh",
+    "doxcnEu7sUikRmtqRMaf2T9boSS",
+    "doxcnKhsPmd3fj0jfDT0o5aBHrc",
+    "doxcnOF3I6OXwMy5gPAtFZm9ZIf",
+    "doxcng1F15Fc4QxY7cMiSWO1OOd",
+    "doxcnQDaD46gcKGjDI1dGkr0urf",
+    "doxcnt1RrSEWn8UY9ksQVkiIGhc",
+    "doxcngry5tAKL9a5S5OlGhCeJlh",
+    "doxcn6pzVJTkACdpFLXc1tlKYce",
+    "doxcnOV7LDmcvJD0yqW0wwFvaAc",
+    "doxcn7vtqHLcOesT45roQG6Xm0b",
+    "doxcnAOlGL7rEN6YWpn7w85l5pF",
+    "doxcnNU8vBtVvC8sSLbyJ3TYwTc",
+    "doxcn8l78To8ojlGpSKj2KWSZBf",
+    "doxcnhBHJuFPb4GhRZ3ZdHsVX2e",
+    "doxcnHp0C7k2ZikIfN1yin3ZAid",
+    "doxcnULbgHjhjcuGNZsUj7z8Vwh",
+    "doxcn70zWp3yGOjbXGwKO4C7W9c",
+    "doxcnHzTThIYfd9lHxXofeP0hef",
+    "doxcntD0OchxK8VeNzntVItd0tc",
+    "doxcnnTzIAGIDeqSOPZN4NJoClf",
+    "doxcnYE0ZQMlaMfASY5pHws0Yse",
+    "doxcnWnsGd7YFnpU8U7ptPNKrKh",
+    "doxcnhKL6MGhpby9RJS18LAlXAZ",
+    "doxcnyRsQ0pwe3bxQ8pWDaEkR5g",
+    "doxcnRdJKblFD0PwV018i4sY4st",
+    "doxcn0VjJakvTomPkWNp5b3aTIg",
+    "doxcnrqzCI8ubOl9hSRG2kWKYhC",
+    "doxcnscQ7HLjBhJfkAZyz14tpMO",
+    "doxcnS2EF76wPiKSRDeG5KZ93Ld",
+    "doxcnTr0v7Ux2ZprfJADvwvsGdc",
+    "doxcnoaa3VOeKXsQ1A08ZDOfpIe",
+    "doxcnULcECB5ytnyjf50p357XPd",
+    "doxcnhtm14WwAHjnHb2Kya4fIbc",
+    "doxcnTCqJGroTIZ5Mi4pqpdIZkd",
+    "doxcn1Rkm8RAtBZoswH2x63zkJb",
+    "doxcnXrShkhbWCZC2KxDtEFx7uf",
+    "doxcnuWimn9KXWDwLMkik6R0jmh",
+    "doxcnuiFMuLixUbYlq6LypDxjqf",
+    "doxcna8cfRA1UhhvWKPpv8QlWSh",
+    "doxcnh2Mv16dePYKRWLLcCjYq8b",
+    "doxcno4SJwEAHYynGOxRojhsdbh",
+    "doxcn8zSHVZDQEI4R84zaF0mPqd",
+    "doxcnmixSPwcA3X9BMvV1OKE9eg",
+    "doxcnTejrZz85KgdXD0MR0bPcSh",
+    "doxcnlczI9drZL7u0cfXUYSCIGe",
+    "doxcnL7IkNzToPJaHZKZJolnjNf",
+    "doxcnqXU3IjbODnzwevRIoUyjXc",
+    "doxcnXfzc1WrDLVfjHgkj08yOBh",
+    "doxcnQD7csrFXCzvBPR29nZczHe",
+    "doxcn0mtn4UNzPpBxPXusksx4uc",
+    "doxcniT4HW0SgAdgNzxzDflxgLb",
+    "doxcneL0oDTbZKWX5AHvAC5rlAe",
+    "doxcnJbKXLxJHuUvKAzO9j0oI6d",
+    "doxcnrndSh5YDt0BbL6AjEkIzGg",
+    "doxcnhPKHavxgn6ulwD7hzGvj5f",
+    "doxcnuFaHWrXNstDUahYeuYnn7c",
+    "doxcnGbLA2JD9etT9PSsFPTD7Hc",
+    "doxcnBLWqxXd2P5OAfbS7sxXFXe",
+    "doxcn6sO6HYsmhmamXJZ67C02if",
+    "doxcnTC2WJ6EmeUPuH6G3Tlwv8b",
+    "doxcnjZosZdoRZQhW7ZCJm5Jsb2",
+    "doxcnW0sLhgv57M1qD3um0JtUch",
+    "doxcnkJtf6iFv2PatjfcUpZ4MOf",
+    "doxcnWSWVnmMMflCtR1HnJ0cJCw",
+    "doxcnk7LsRaTdVFx5bxsG6u4fku",
+    "doxcn7ODf2GtIME82B88XA0dCcg",
+    "doxcnIKFVTiVSQVNFH1tQKshjOh",
+    "doxcnsLhwrfMLShlrByMOjmkeqc",
+    "doxcnSLGfyggX0uzrKEQ1MWELNd",
+    "doxcnsHdXYtUyUHpw8qsCgGosSe",
+    "doxcndBr2S1kKaxeXOXOTmxQjxe",
+    "doxcnNcCQePIFJn7OYFtC9RB8Mk",
+    "doxcneyt5GdzLWIyhNhnFmKma53",
+    "doxcnmiJ9RSqx3eti7SxOheK8jg",
+    "doxcnOXydYdAXRXUIgqBpxek7vd",
+    "doxcnr5nm9Sz9A5z8Y7ZUQmJ2jd",
+    "doxcnQXwbJA71pZeilZYxlWjvRh",
+    "doxcnve1YOi9OGk5wBHKIQUorcc",
+    "doxcnhWEjT00TBWurAmOwfQ6Omb",
+    "doxcnT2ISH5HMaeKeQYoqKcMW6b",
+    "doxcnEqelnLkDvVtCbHdywkEDvh",
+    "doxcnMbOyQuM2FWtAyTSBR6Mvuh",
+    "doxcnyrWmOAHr1yCoANI1Oy2t8b",
+    "doxcntUZVLh4filNjMrRgFTxTKh",
+    "doxcn2AB4gm8mRhkoR7WYnbzTgf",
+    "doxcnNLWpFjmTAN22hPuTyyAxDd",
+    "doxcnO2hIvzFVJSXZIvKhFjSPec",
+    "doxcnTNAa0Jaa2RGspY2mUutZwh",
+    "doxcnLJ1roWoJFwnNY18UDDWFqZ",
+    "doxcnk0ARqNipT9kwM7cd9tiHzd",
+    "doxcnOkHajOzly7sX6XAxIILofh",
+    "doxcn8eQZ1ZMdBhuN9YxaJlhRkY",
+    "doxcnYC7x3F5Zrx7hiR0AJERA5z",
+    "doxcnVvmJx8mAbE7mqUlhltweRb",
+    "doxcnfuEfMgD9At78M96YeunFDR",
+    "doxcnplUHRgKMYYY1wO744KDb6f",
+    "doxcnKhIXSBrCw32leXKlWmJrjg",
+    "doxcnbmouEUslV3wdZr4Kifllbe",
+    "doxcnA3xCMEykAvhqPoyJhNgZsc",
+    "doxcn27rB7PkdCatU3nTVmBXRLe",
+    "doxcnhmcN2g0qxjPco3VxQFadNb",
+    "doxcn7KSqgwfCbuSI2BouotpnCf",
+    "doxcnZyBUGQMNSWe90CL0sC3VMe",
+    "doxcn558knpaiPGtvu6rvFccSsg",
+    "doxcnjoSc4jKvongXBCLbokAK0b",
+    "doxcnQvGNs4adClFE0h8TimqN7d",
+    "doxcn4y3z3NNjPCNh7ZVSZhU9Tc",
+    "doxcnBsgdBtQVnyWbLMsnbMWcie",
+    "doxcnCCEV5tHxmBenklfqkTJmuf",
+    "doxcnNwWDNjdRj7pbl5xk4YeN0g",
+    "doxcntIlYLehvwygpsYZLjFLutp",
+    "doxcnCzvZc0QU7iWNmj2UMFzRFc",
+    "doxcnfGvqUK5BWD7CLRmSwJKo7d",
+    "doxcnRn5N1hxJbNeADCdB7A3Tvs",
+    "doxcnjEO7W4KnIoU2n2il6hsjEg",
+    "doxcnZWA6KaQZkZ3vP0sCwuJD9c"
+   ],
+   "align": "",
+   "text": {
+    "0": "预习任务-提前安装软件"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn2AB4gm8mRhkoR7WYnbzTgf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双击运行 CCleaner.exe："
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKpRD2bgBOyuFkD5GztBZhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击OK后会提示你是第一次连接，询问你是信任连接的服务："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnQDaD46gcKGjDI1dGkr0urf": {
+   "type": "image",
+   "align": "center",
+   "src": "cea25a7feac3bd3527caf43a.webp",
+   "width": 912,
+   "height": 650,
+   "caption": {}
+  },
+  "doxcnZIgo0zEepQ36YMirIm0mFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhKL6MGhpby9RJS18LAlXAZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVsOVfJpSGak07YuZ1orR8e": {
+   "type": "image",
+   "align": "center",
+   "src": "67003096ffdc1202d188107c.png",
+   "width": 650,
+   "height": 168,
+   "caption": {}
+  },
+  "doxcnplUHRgKMYYY1wO744KDb6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMKWEE785byqdhYbS4kWjWc": {
+   "type": "image",
+   "align": "center",
+   "src": "26d13f719ee0d3c8d8697b55.webp",
+   "width": 902,
+   "height": 839,
+   "caption": {}
+  },
+  "doxcna68PhmtKE5EtBCDy024IYX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击session按钮，进入会话管理："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcn3kcnxbkDzrAQxt0OGYQNHf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MobaXterm：基础功能免费、高级功能收费。开源、功能强大、内存占用低（只有10m左右），但是界面不太漂亮。不过只支持Windows"
+   },
+   "runs": {
+    "0": "*0+1m*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnEu7sUikRmtqRMaf2T9boSS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里需要做一些基础的配置："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnZwPi110pjLiONo3fRYuikg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动过程中，如果出现如下界面，选择 我已移动该虚拟机。"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2*3+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnquNCA15W5lfR6Ae1Vq1xFf": {
+   "type": "image",
+   "align": "center",
+   "src": "342e3071788598a0b1e387a7.webp",
+   "width": 1163,
+   "height": 718,
+   "caption": {}
+  },
+  "doxcnhWEjT00TBWurAmOwfQ6Omb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn12XYLHaMFlUebcZkGndxwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择accept之后，会要求你输入root账户的密码，密码输入是不可见的，直接输入即可，默认是123321："
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+6*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn6pzVJTkACdpFLXc1tlKYce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复制粘贴是很常用的配置，MobarXterm默认左键选中即复制，但是需要配置右键点击为粘贴："
+   },
+   "runs": {
+    "0": "*0+t*0*1+2*0+c*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnmiJ9RSqx3eti7SxOheK8jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "等待安装完毕后，重新按照【2.1.网络设置】，把VMnet8调整为192.168.150.x网段"
+   },
+   "runs": {
+    "0": "*0+d*0*1+8*0+c*0*2+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnnkvArH0oJUJrIwjRS3nNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开Vmware虚拟机，打开 编辑 -> 虚拟网络编辑器(N)..."
+   },
+   "runs": {
+    "0": "*0+f*0*1*2+2*0+4*0*1*2+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnSLGfyggX0uzrKEQ1MWELNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn71ZqMx3iWsPjlmbMk6FI6d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "挂载虚拟机"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnPbxITnP0bXd9wvCdjRzgr9": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装FinalShell"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnYntNQFScxSMYV2Slrs5jBh": {
+   "type": "image",
+   "align": "center",
+   "src": "dd4fbada0017e1ae97241a78.webp",
+   "width": 1739,
+   "height": 1022,
+   "caption": {}
+  },
+  "doxcnMUiZFsDOcLSkTjdTYOCvgg": {
+   "type": "image",
+   "align": "center",
+   "src": "22b68ced758677e9e10572b2.webp",
+   "width": 987,
+   "height": 557,
+   "caption": {}
+  },
+  "doxcn3dP9HZerRemrtHLiSDABmg": {
+   "type": "image",
+   "align": "left",
+   "src": "bb4816141952ab1f501385a3.webp",
+   "width": 682,
+   "height": 488,
+   "caption": {}
+  },
+  "doxcnAOlGL7rEN6YWpn7w85l5pF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击第二个按钮时，会弹出窗口，把所有警告项目都取消，确定即可。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnN4y9nVbRtQLGxsu9k9C6eg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPCl7L3SdUI239xW6AFLjch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQvGNs4adClFE0h8TimqN7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在下方输入框输入Vmware，搜索："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnqXU3IjbODnzwevRIoUyjXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Windows上打开CMD窗口，输入命令："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn1v0PEUFiDneV9UFnCQYxsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7ODf2GtIME82B88XA0dCcg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnNwWDNjdRj7pbl5xk4YeN0g": {
+   "type": "image",
+   "align": "center",
+   "src": "c9b4a99d9d47653faafab398.webp",
+   "width": 1212,
+   "height": 758,
+   "caption": {}
+  },
+  "doxcnS0WMpbsHtt2QKmGxUODh1f": {
+   "type": "image",
+   "align": "center",
+   "src": "ae449bd6cec18ef8271b3a48.webp",
+   "width": 855,
+   "height": 248,
+   "caption": {}
+  },
+  "doxcnzzt1wwyhZanlaQ7DcaLF1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在课程资料中，提供了finalShell的安装包（资料\\03.ssh客户端 目录下）。"
+   },
+   "runs": {
+    "0": "*0+p*0*1*2+c*0*2+1*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcno6wm7PgSEmQ0OhlHr3SOty": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择 NAT模式，然后选择右下角的 更改设置。"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+5*0+a*0*1*2+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnoAF6ZgKJSfU8bcF50pBTfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先调整虚拟机网络，再挂载系统。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnBQStuGaQXB4HXWCE0LjdLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开FinalShell，选择SSH连接。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnT2ISH5HMaeKeQYoqKcMW6b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "清理残留"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnX6HR7NVhc8jMKIbX88AYVc": {
+   "type": "image",
+   "align": "center",
+   "src": "82045d655fff92bb8eb57c08.webp",
+   "width": 1046,
+   "height": 842,
+   "caption": {}
+  },
+  "doxcnZWA6KaQZkZ3vP0sCwuJD9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，重启电脑，即可重新安装Vmware"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnxUmeHY0S2jCyI8ZkARZKxg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "启动"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnWnsGd7YFnpU8U7ptPNKrKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "取消连接成功后的欢迎banner"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcni0QvLPUo0IWahb0G6RCj4c": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装和登录"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnOkHajOzly7sX6XAxIILofh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcna8cfRA1UhhvWKPpv8QlWSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnrqzCI8ubOl9hSRG2kWKYhC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuFaHWrXNstDUahYeuYnn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是在虚拟机内，ens33没有地址，则执行下面的命令："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcn27rB7PkdCatU3nTVmBXRLe": {
+   "type": "image",
+   "align": "center",
+   "src": "a98b3dea341e83c4547a023b.webp",
+   "width": 976,
+   "height": 449,
+   "caption": {}
+  },
+  "doxcnk0ARqNipT9kwM7cd9tiHzd": {
+   "type": "image",
+   "align": "center",
+   "src": "cc0fd2f493aad8d8e4699f2a.webp",
+   "width": 1781,
+   "height": 1005,
+   "caption": {}
+  },
+  "doxcnsLhwrfMLShlrByMOjmkeqc": {
+   "type": "image",
+   "align": "left",
+   "src": "250656f0d235034ff8a74b42.webp",
+   "width": 698,
+   "height": 681,
+   "caption": {}
+  },
+  "doxcnDSwzeAdWFQi9PULTtqg2ac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIDb83B5CiIPuyjj1kZQ81e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "备注：如果之前安装过，就不用安装了。不要卸载！！！！ 不要卸载！！！！  不要卸载！！！！"
+   },
+   "runs": {
+    "0": "*0*1*2+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnQD7csrFXCzvBPR29nZczHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnQKSl3NwD2bSj6TrOicqZwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Finalshell：基础功能免费，高级功能收费，基于Java，内存占用较高（在1个G左右）。"
+   },
+   "runs": {
+    "0": "*0+3*1+2*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnQXwbJA71pZeilZYxlWjvRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你已经卸载，需要处理残留，可以查看：【5.1.清理残留】"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnew7f6AzQttHZ7ADYsNpcdh": {
+   "type": "image",
+   "align": "center",
+   "src": "10494b66a5006f42c8a67217.webp",
+   "width": 1630,
+   "height": 935,
+   "caption": {}
+  },
+  "doxcnhmcN2g0qxjPco3VxQFadNb": {
+   "type": "callout",
+   "children": [
+    "doxcn4OcRsuvxoYVy6lsQCmdagg"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "doxcn4y3z3NNjPCNh7ZVSZhU9Tc": {
+   "type": "image",
+   "align": "center",
+   "src": "ce7185b141a44bb7fa05b478.webp",
+   "width": 1210,
+   "height": 756,
+   "caption": {}
+  },
+  "doxcnSZRHkPAAeW9nm2NiJN5SDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhPKHavxgn6ulwD7hzGvj5f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "NetworkManger冲突"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnyKCdSMG1R8zGk5QX58grFD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置完毕后,双击即可连接服务器。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcns2kudC18MjXS1OvTKeGbiQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

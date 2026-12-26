@@ -1,0 +1,4696 @@
+{
+ "page": "GldXdFta0oGVb4x9PqRcAJubnjb",
+ "blocks": {
+  "doxcn9uK1iwzwa305Lbh8F4A9Af": {
+   "type": "image",
+   "align": "center",
+   "src": "cb6a80412393142f72bcd368.webp",
+   "width": 2549,
+   "height": 1379,
+   "caption": {}
+  },
+  "doxcnXCx9ocZuDsdUKzB41Gx27f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "resultMap手动映射封装的规则？"
+   },
+   "runs": {
+    "0": "*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcncuBILf9iAAoH3cDzA5AFrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "独立完成线索相关接口的编写"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnziiwGIOTzm3YdeHbXWCJOm": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"id\": 37,\n    \"phone\": \"15508761231\",\n    \"channel\": 1,\n    \"activityId\": 1,\n    \"name\": \"卫丹\",\n    \"gender\": 2,\n    \"age\": 24,\n    \"wechat\": \"wxweidan1212\",\n    \"qq\": \"8450313640\",\n    \"userId\": null,\n    \"status\": 1,\n    \"subject\": 1,\n    \"level\": 2,\n    \"nextTime\": \"2025-05-22 12:00:00\",\n    \"createTime\": \"2025-05-20 16:25:58\",\n    \"updateTime\": \"2025-05-20 17:11:22\",\n    \"trackRecords\": [\n        {\n            \"id\": 38,\n            \"clueId\": 37,\n            \"userId\": 3,\n            \"subject\": 1,\n            \"level\": 3,\n            \"record\": \"了解一下目前java方向的就业前景\",\n            \"nextTime\": \"2025-05-20 12:00:00\",\n            \"type\": 1,\n            \"falseReason\": null,\n            \"createTime\": \"2025-05-20 17:10:04\",\n            \"assignName\": \"张三丰\"\n        },\n        {\n            \"id\": 39,\n            \"clueId\": 37,\n            \"userId\": 3,\n            \"subject\": 1,\n            \"level\": 2,\n            \"record\": \"了解一下java目前的学习路线\",\n            \"nextTime\": \"2025-05-22 12:00:00\",\n            \"type\": 1,\n            \"falseReason\": null,\n            \"createTime\": \"2025-05-20 17:11:22\",\n            \"assignName\": \"张三丰\"\n        }\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|1+2*0*1+d*0|1+1*0*1+r*0|1+1*0*1+h*0|1+1*0*1+k*0|1+1*0*1+h*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+t*0|1+1*0*1+n*0|1+1*0*1+j*0|1+1*0*1+g*0|1+1*0*1+h*0|1+1*0*1+f*0|1+1*0*1+12*0|1+1*0*1+14*0|1+1*0*1+14*0|1+1*0*2+l*0|1+1*0*2+9*0|1+1*0*2+l*0|1+1*0*2+p*0|1+1*0*2+o*0|1+1*0*2+p*0|1+1*0*2+n*0|1+1*0*2+16*0|1+1*0*2+1a*0|1+1*0*2+m*0|1+1*0*2+w*0|1+1*0*2+1c*0|1+1*0*2+v*0|1+1*0*2+a*0|1+1*0*2+9*0|1+1*0*2+l*0|1+1*0*2+p*0|1+1*0*2+o*0|1+1*0*2+p*0|1+1*0*2+n*0|1+1*0*2+14*0|1+1*0*2+1a*0|1+1*0*2+m*0|1+1*0*2+w*0|1+1*0*2+1c*0|1+1*0*2+v*0|1+1*0*2+9*0|1+1*0*2+5*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(186,206,253,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1Vtw0tmeHwHcq27IZHFUIb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 线索列表\n *\n * @param clueQueryDto\n * @return\n */\nPageResult<Clue> listClues(ClueQueryDto clueQueryDto);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+m*0*1|1+1*0+a*0*1|1+1*0+3*0*1|1+1*0+1i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqBVm6VweOLUrqLPhOM4f0e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.ClueTrackRecord;\nimport org.apache.ibatis.annotations.Mapper;\n\n@Mapper\npublic interface ClueTrackRecordMapper extends BaseMapper<ClueTrackRecord> {\n\n}"
+   },
+   "runs": {
+    "0": "*0|9+78*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnus3ZX7REPJNuoJmloHSd3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以在线索跟进业务方法上加上 @Transactional 来控制事务 "
+   },
+   "runs": {
+    "0": "*0+m*0*1*2+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnEmRpyOR5TqHjkEvZRAbX8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它可以加在一个方法上，Spring会在方法执行开始之前来开启事务，方法执行完毕之后提交事务，如果在这个方法执行的过程当中出现了异常，就会回滚事务"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcnh4nv8ZhhUL7KlEnjz550Fh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "具体操作步骤："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnkZLnfKKe9U2pWgoEkdDwCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，重新启动服务，我们就可以进行联调测试了 （注意：要使用角色为管理员的账号登录哦）。"
+   },
+   "runs": {
+    "0": "*0+t*0*1+i*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnuStcQ73Ng2HpEFU4yQu5Kd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在跟进线索的时候，我们是可以对线索的基本信息进行调整修改的，也可以录入本次线索跟进的信息。所以，当我们点击 \"确定\" 按钮的时候，会执行两步操作："
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnJJeSLdRzcVV21UsbHpK9Sh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过页面原型，可以看到，线索列表数据查询时，既要查询线索的基本信息，还需要查询线索的归属人姓名，所以这里呢，就会涉及到多表查询，基础SQL如下："
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcntDnljjDRVLyBBr8oXlUkMh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnwFDrjRre5RZ5X2UnLlGPMX": {
+   "type": "image",
+   "align": "left",
+   "src": "63dfe703f01d1aa4d49e44a6.webp",
+   "width": 2550,
+   "height": 1384,
+   "caption": {}
+  },
+  "doxcn0l0objyEwjuL8hKTBSSksd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "概念： 事务是一组操作的集合，它是一个不可分割的工作单位。也就是事务可以控制一个集合中的所有子操作要么同时成功，要么同时失败"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnOKLfb4b5GzOPKI91E8yRKd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "3",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 问题分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnWXsK0IHy6DVERyVhEuJzrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-entity 模块的 com.itheima.dto 包中定义实体类。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+5*0*1+f*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnq4MXcTWeUoFzEPPhXr7mZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）clue 线索表中id为11的线索数据更新成功了"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+4*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnGlHI0E7se04HdHCZMyjy3R": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中的 ofType 属性表示集合中的单条记录的类型"
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTVaEZ5IC9bduzfXsoVM05g": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）ClueMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnUDuBa04RoFmKDD751IqAgh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnfY1N7isK9ITNbOpHVGy5pg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在Spring中控制事务的方式非常简单，那就是使用一个@Transactional注解"
+   },
+   "runs": {
+    "0": "*0+s*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1Zmx4XT1kq0Hs21zreytRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "public T get()                     返回当前线程所对应的线程局部变量的值"
+   },
+   "runs": {
+    "0": "*0*1*2+e*0*1+1*0+12"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn90T3mf7NfDt8NxpCFRV4we": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 集合属性就使用 <collection property=\"trackRecords\" ofType=\"com.qk.entity.ClueTrackRecord\"> 标签"
+   },
+   "runs": {
+    "0": "*0+9*0*1+23*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYIQXatvdohUMn13lKxRR6g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要在这组操作执行之前，先开启事务  start transaction; / begin;"
+   },
+   "runs": {
+    "0": "*0+j*0*1*2+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn6ExqJnpncGENqlcgtPMzbe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果在线索跟进过程中，发现这个线索，有强烈的意向，可以点击 “转商机” 将线索转为商机，有商机专员进一步跟进最终转客户、成交"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnGNmlJmhbJh8f462haXURKe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）ClueQueryDto"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnNQozGkdSEROhqMU849Wltf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如何解决这个问题呢？ 这需要通过数据库中的事务来解决这个问题。 "
+   },
+   "runs": {
+    "0": "*0+m*0*1+2*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWatLW8CIldCnqWJWADzong": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）ClueMapper"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngrNCFofwghQhHWPvBFgAZc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询回显：查询线索的基本信息、线索的跟进记录列表，回显在页面中"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcni2UXDQ3ROWY8xX7yohCWPb": {
+   "type": "image",
+   "align": "left",
+   "src": "667635db9e6d5f0c4a597909.webp",
+   "width": 2553,
+   "height": 1391,
+   "caption": {}
+  },
+  "doxcnzkm3p3fOfHsQ6uTWOLKtEf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn2sRlO2Y13f8BQqOQRMgIPe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service.impl;\n\nimport com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;\nimport com.itheima.entity.Clue;\nimport com.itheima.mapper.ClueMapper;\nimport com.itheima.service.ClueService;\nimport org.springframework.stereotype.Service;\n\n@Service\npublic class ClueServiceImpl extends ServiceImpl<ClueMapper, Clue> implements ClueService {\n\n}"
+   },
+   "runs": {
+    "0": "*0|b+a3*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNn9XfnnqmcLzsTzBCovxpb": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\n\nimport java.time.LocalDateTime;\nimport java.util.List;\n\n/**\n * 线索实体类\n */\n@Data\n@TableName(\"clue\")\npublic class Clue {\n    @TableId\n    private Integer id; // 线索id, 主键\n    private String phone; // 手机号\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private Integer activityId; // 活动信息，关联活动的id\n    private String name; // 客户姓名\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // qq号\n    private Integer userId; // 归属人id，关联用户id\n    private Integer status; // 线索状态，1:待分配, 2:跟进中, 3:伪线索, 4:转为商机\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private LocalDateTime nextTime; // 下次跟进时间\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n    @TableField(fill = FieldFill.INSERT_UPDATE)\n    private LocalDateTime updateTime; // 修改时间\n\n    //扩展字段\n    @TableField(exist = false)\n    private String assignName; //归属人姓名\n\n    //线索跟进记录列表 - 扩展\n    @TableField(exist = false)\n    private List<ClueTrackRecord> trackRecords;\n\n    //扩展属性 \n    @TableField(exist = false)\n    private String record;\n}"
+   },
+   "runs": {
+    "0": "*0|b+8x*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|5+1n*0+o*0*1+b*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+s*0*1+f*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+o*0*1+z*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+n*0*1+14*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+t*0*1+6*0|1+2*0+12*0*1+7*0|1+1*0*1+4*0+t*0*1+d*0|1+2*0+12*0*1+7*0|2+2*0*1+a*0|1+1*0*1+4*0|1+r*0+v*0*1+7*0|2+2*0*1+j*0|1+1*0*1+4*0|3+24*0*2+4*0*1*2+7*0|1+1*0*1*2+4*0*2+q*0|1+1*0*2+q*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngdhsHy3exVa2VboJmxBVrU": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "use qk;\n-- 线索表\nCREATE TABLE clue (\n  id int unsigned PRIMARY KEY AUTO_INCREMENT COMMENT '线索ID, 主键',\n  phone char(11) NOT NULL UNIQUE COMMENT '手机号',\n  channel tinyint unsigned NOT NULL COMMENT '渠道来源，1:线上活动, 2:推广介绍',\n  activity_id int unsigned COMMENT '活动信息，关联活动的ID',\n  name varchar(20) COMMENT '客户姓名',\n  gender tinyint unsigned COMMENT '性别，1:男, 2:女',\n  age tinyint unsigned COMMENT '年龄',\n  wechat varchar(50) COMMENT '微信号',\n  qq varchar(20) COMMENT 'QQ号',\n  user_id int unsigned COMMENT '归属人ID，关联用户ID',\n  status tinyint unsigned NOT NULL DEFAULT '1' COMMENT '线索状态，1:待分配, 2:待跟进, 3:跟进中, 4:伪线索, 5:转为商机',\n  subject tinyint unsigned COMMENT '意向学科，1:AI智能应用开发(Java), 2:AI大模型开发(Python)，3:AI鸿蒙开发，4:AI大数据，5:AI嵌入式，6:AI测试，7:AI运维',\n  level tinyint unsigned COMMENT '意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油',\n  next_time datetime COMMENT '下次跟进时间',\n  create_time datetime not null comment '创建时间',\n  update_time datetime not null comment '修改时间'\n) COMMENT '线索表';\n\nINSERT INTO clue (id, phone, channel, activity_id, name, gender, age, wechat, qq, user_id, status, subject, level, next_time, create_time, update_time) VALUES \n  (1,'14700000001',2,3,'张思',1,23,'wx2324342323','3434343423',2,3,NULL,NULL,'2025-06-25 10:00:00','2025-05-24 17:13:50','2025-06-21 15:11:34'),\n  (2,'13589890912',1,2,'李久阶',1,22,'wx28392839','2323232323',NULL,1,1,NULL,NULL,'2025-05-24 17:16:03','2025-06-21 15:08:16'),\n  (3,'13909120913',2,3,'李迪',1,22,'wx17327323','2456754323',NULL,1,1,NULL,NULL,'2025-05-28 11:54:02','2025-07-20 18:08:18'),\n  (4,'13688889991',1,2,'钱四',1,21,'wxdjjd92922','2345643236',NULL,1,1,NULL,NULL,'2025-05-28 14:16:55','2025-06-10 21:15:03'),\n  (5,'15509091231',1,4,'欧斯卡',2,22,'wx283232423','23456789657',NULL,1,NULL,NULL,NULL,'2025-05-28 19:41:46','2025-05-29 09:48:05'),\n  (6,'17709092901',1,10,'奚梦',1,22,'jsdhfsf2324','3456789432',NULL,1,1,NULL,NULL,'2025-05-28 19:44:15','2025-06-10 21:04:18'),\n  (7,'13589898881',2,11,'伊斯科',1,19,'wx8943895345','34343232536',NULL,1,2,NULL,NULL,'2025-05-28 19:45:06','2025-06-09 14:42:38'),\n  (8,'13511110000',2,13,'齐欧式',1,30,'wxqi299232','2435676543',NULL,1,2,NULL,NULL,'2025-05-29 10:45:07','2025-06-22 14:52:08'),\n  (9,'13511110001',1,2,'李秋菊',2,22,'liqiuju23874','234567865',NULL,1,1,NULL,NULL,'2025-05-29 10:47:22','2025-06-22 14:51:37'),\n  (10,'13398980102',1,2,'张岱',1,22,'wx13728785434','234567543',NULL,1,1,NULL,NULL,'2025-06-16 15:31:22','2025-07-20 20:59:46'),\n  (11,'15508761231',1,1,'卫丹',2,24,'wxweidan1212','8450313640',NULL,1,NULL,NULL,NULL,'2025-07-16 18:46:10','2025-07-20 15:47:32'),\n  (12,'17792098192',2,3,'张吉',1,21,'wx289483544','245676856',NULL,1,NULL,NULL,NULL,'2025-07-20 15:17:56','2025-07-20 15:43:56');\n\n-- 线索跟进记录表\nCREATE TABLE clue_track_record (\n  id int unsigned PRIMARY KEY AUTO_INCREMENT COMMENT '跟进记录ID, 主键',\n  clue_id int unsigned NOT NULL COMMENT '线索ID，关联线索ID',\n  user_id int unsigned NOT NULL COMMENT '跟进人ID，关联用户ID',\n  subject tinyint unsigned COMMENT '意向学科，1:AI智能应用开发(Java), 2:AI大模型开发(Python)，3:AI鸿蒙开发，4:AI大数据，5:AI嵌入式，6:AI测试，7:AI运维',\n  level tinyint unsigned COMMENT '意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油',\n  record varchar(100) COMMENT '跟进记录',\n  next_time datetime COMMENT '下次跟进时间',\n  type tinyint unsigned COMMENT '跟进类型, 1:正常跟进、0:伪线索',\n  false_reason tinyint unsigned COMMENT '伪线索原因, 1:空号、2:停机、3:竞品、4:无法联系、5:其他',\n  create_time datetime not null comment '创建时间'\n) COMMENT '线索跟进记录表';\n\nINSERT INTO clue_track_record (id, clue_id, user_id, subject, level, record, next_time, type, false_reason, create_time) VALUES \n  (1,1,2,1,1,'无','2025-05-29 10:00:00',1,NULL,'2025-05-29 10:25:00'),\n  (2,1,2,1,1,'有意向,目前大三','2025-05-30 10:00:00',1,NULL,'2025-05-29 10:25:00');"
+   },
+   "runs": {
+    "0": "*0|1f+2q6*0+24"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoIxORIO5iyMfjlteGpAli0": {
+   "type": "image",
+   "align": "left",
+   "src": "26a9d4aa63a31b8055d559d0.png",
+   "width": 1530,
+   "height": 1199,
+   "caption": {}
+  },
+  "doxcnsG4csJkk0tCU2Q16jNfSDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新启动服务后，打开页面测试一下："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnI9kheJn43SWxP26LgB3rpe": {
+   "type": "image",
+   "align": "center",
+   "src": "c8eb73da24dd416b758a5d8b.webp",
+   "width": 2558,
+   "height": 1392,
+   "caption": {}
+  },
+  "doxcnZRfo9NIEmCyQ126E28kW4E": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在LoginInterceptor中，解析完当前登录用户ID，将其存入ThreadLocal，用完之后需将其删除"
+   },
+   "runs": {
+    "0": "*0+1*0*1*2+g*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnZhT8DCjrLECwtbSY1A5Q6f": {
+   "type": "code",
+   "children": [],
+   "language": "C++",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n/**\n * 线索跟进记录实体类\n */\n@Data\n@TableName(\"clue_track_record\")\npublic class ClueTrackRecord {\n    @TableId\n    private Integer id; // 跟进记录id, 主键\n    private Integer clueId; // 线索id，关联线索id\n    private Integer userId; // 跟进人id，关联用户id\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private String record; // 跟进记录\n    private LocalDateTime nextTime; // 下次跟进时间\n    private Integer type; // 跟进类型, 1:正常跟进、0:伪线索\n    private Integer falseReason; // 伪线索原因, 1:空号、2:停机、3:竞品、4:无法联系、5:其他\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n\n    //扩展字段-跟进人姓名\n    @TableField(exist = false)\n    private String assignName;\n}"
+   },
+   "runs": {
+    "0": "*0+r*0*1|2+2*0+1h*0*1|1+1*0+1i*0*1|1+1*0+1f*0*1|1+1*0+1h*0*1|1+1*0+j*0*1|1+1*0+v*0*1|2+2*0+3*0*1|1+1*0+c*0*1|1+1*0+3*0*1|1+1*0+5*0*1|1+1*0+v*0*1|1+1*0+u*0*1|1+1*0+c*0*1|1+1*0+11*0*1|1+1*0+16*0*1|1+1*0+17*0*1|1+1*0+33*0*1|1+1*0+1v*0*1|1+1*0+y*0*1|1+1*0+19*0*1|1+1*0+1b*0*1|1+1*0+1x*0*1|1+1*0+14*0*1|1+1*0+19*0*1|2+2*0*2+g*0*1|1+1*0*2+u*0*1|1+1*0*2+u*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkrqxlHlSQ2G2keFY08b2Yf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）clue_track_record 线索跟进记录表中，却没有插入新的跟进记录 "
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+h*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnvQ9xhYU0CFrtdmhD5CnLjf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "left",
+   "text": {
+    "0": "package com.itheima.service;\n\nimport com.baomidou.mybatisplus.extension.service.IService;\nimport com.itheima.entity.Clue;\n\npublic interface ClueService extends IService<Clue> {\n\n}"
+   },
+   "runs": {
+    "0": "*0|7+4y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "ClueService\n"
+   }
+  },
+  "doxcnZ9BYjwMzhiAuzbJjXg8oJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们可以在 Clue 中再增加一个扩展属性 record，具体如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+c*0*1+6*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuc2DnJqu4TMRZNNk8moXNp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的功能包括：添加线索、列表查询、线索分配、线索跟进、伪线索处理、转商机处理"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnELviDGvI0LtyWQ0rbHxEpj": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类上：当前类中所有的方法都交由spring进行事务管理 "
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnraMVrp8QVDi864q7HEgONz": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " Spring事务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnuTeylHrDC8XH3zwgxqdONc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.common.Result;\nimport com.itheima.entity.Clue;\nimport com.itheima.service.ClueService;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@RequestMapping(\"/clues\")\npublic class ClueController {\n\n    @Autowired\n    private ClueService clueService;\n\n    /**\n     * 新增线索\n     *\n     * @param clue 线索\n     * @return\n     */\n    @PostMapping\n    public Result addClue(@RequestBody Clue clue) {\n        log.info(\"新增线索: {}\", clue);\n        clue.setStatus(1);//1:待分配\n        clueService.saveOrUpdate(clue);\n        return Result.success();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|x+p6*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnGjS90jVFArwQso55wtJxSe": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "线索跟进"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnDYjwgGCsrh4dGwbYMtxaFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：测试完毕后，记得一定一定要把我们手动抛出的异常给删除掉。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn8jvZ7fBRUWXZW3XfFpMaHf": {
+   "type": "image",
+   "align": "left",
+   "src": "32a054a50e6ccc97f31cc6ae.webp",
+   "width": 1607,
+   "height": 368,
+   "caption": {}
+  },
+  "doxcnFyP6HhwZquoOyc8TeNPmic": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--定义ResultMap封装线索详情-->\n<resultMap id=\"clueResultMap\" type=\"com.itheima.entity.Clue\">\n    <id property=\"id\" column=\"id\"/>\n    <result property=\"phone\" column=\"phone\"/>\n    <result property=\"channel\" column=\"channel\"/>\n    <result property=\"activityId\" column=\"activity_id\"/>\n    <result property=\"name\" column=\"name\"/>\n    <result property=\"gender\" column=\"gender\"/>\n    <result property=\"age\" column=\"age\"/>\n    <result property=\"wechat\" column=\"wechat\"/>\n    <result property=\"qq\" column=\"qq\"/>\n    <result property=\"userId\" column=\"user_id\"/>\n    <result property=\"status\" column=\"status\"/>\n    <result property=\"subject\" column=\"subject\"/>\n    <result property=\"level\" column=\"level\"/>\n    <result property=\"nextTime\" column=\"next_time\"/>\n    <result property=\"createTime\" column=\"create_time\"/>\n    <result property=\"updateTime\" column=\"update_time\"/>\n    <collection property=\"trackRecords\" ofType=\"com.itheima.entity.ClueTrackRecord\">\n        <id property=\"id\" column=\"tr_id\"/>\n        <result property=\"clueId\" column=\"tr_clue_id\"/>\n        <result property=\"userId\" column=\"tr_user_id\"/>\n        <result property=\"subject\" column=\"tr_subject\"/>\n        <result property=\"level\" column=\"tr_level\"/>\n        <result property=\"record\" column=\"tr_record\"/>\n        <result property=\"nextTime\" column=\"tr_next_time\"/>\n        <result property=\"type\" column=\"tr_type\"/>\n        <result property=\"falseReason\" column=\"tr_false_reason\"/>\n        <result property=\"createTime\" column=\"tr_create_time\"/>\n        <result property=\"assignName\" column=\"tr_assign_name\"/>\n    </collection>\n</resultMap>\n\n<!-- 根据ID查询线索详细信息 -->\n<select id=\"getClueById\" resultMap=\"clueResultMap\">\n    SELECT\n        c.id,\n        c.phone,\n        c.channel,\n        c.activity_id,\n        c.name,\n        c.gender,\n        c.age,\n        c.wechat,\n        c.qq,\n        c.user_id,\n        c.status,\n        c.subject,\n        c.level,\n        c.next_time,\n        c.create_time,\n        c.update_time,\n        tr.id tr_id,\n        tr.clue_id tr_clue_id,\n        tr.user_id tr_user_id,\n        tr.subject tr_subject,\n        tr.level tr_level,\n        tr.record tr_record,\n        tr.next_time tr_next_time,\n        tr.type tr_type,\n        tr.false_reason tr_false_reason,\n        tr.create_time tr_create_time,\n        u.name tr_assign_name\n    FROM clue c\n             LEFT JOIN clue_track_record tr ON c.id = tr.clue_id\n             LEFT JOIN user u ON tr.user_id = u.id\n    WHERE c.id = #{id}\n    ORDER BY tr.create_time DESC\n</select>"
+   },
+   "runs": {
+    "0": "*0*1+o*0|x+17s*0*1+l*0|z+om*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnGnZzsvKWgn7V2GvGrTjLme": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "系统会将线索商机给某个具体的员工进行跟进，员工通过多次电话沟通确认转化意向，转化成功的变成客户，转化失败的进入伪公海池"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnc1W0XSJlLDtttpbTAA2DlL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5). ClueMapper.xml"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnej6cbOBU7losERG63KabNf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 开启事务\nstart transaction; / begin;\n\n-- 1. 更新线索基本信息\nupdate clue set subject  = 1, level = 1, next_time = '2025-07-10 10:00:00', update_time = '2025-07-09 10:05:00' where id = 8;\n\n-- 2. 添加线索的跟进记录\ninsert into clue_track_record (clue_id, user_id, subject, level, record, next_time, type, false_reason, create_time)\n      values (8, 1, 1, 1, '用户有意向,正在考虑', '2025-07-10 10:00:00', 1, null, '2025-07-09 10:05:00'); \n\n-- 提交事务(全部成功) / 回滚事务(有任何一个失败)\ncommit; / rollback;"
+   },
+   "runs": {
+    "0": "*0*1+7*0|1+1*0*2+h*0*1+4*0*2+5*0*1+1*0|2+2*0*1+e*0|1+1*0*2+7*0+5*0*2+d*0+2*0*3+1*0+2*0*2+6*0+2*0*3+1*0+2*0*2+a*0+2*0*4+l*0+2*0*2+c*0+3*0*4+j*0+2*0*2+9*0+2*0*3+1*0|2+3*0*1+f*0|1+1*0*2+c*0+j*0*2+7*0+2*0*2+7*0+2*0*2+7*0+2*0*2+5*0+2*0*2+6*0+2*0*2+9*0+2*0*2+4*0+2*0*2+c*0+2*0*2+b*0|1+2*0+6*0*2+7*0+1*0*3+1*0+2*0*3+1*0+2*0*3+1*0+2*0*3+1*0+2*0*4+c*0+2*0*4+l*0+2*0*3+1*0+2*0*2+4*0+3*0*4+j*0|2+6*0*1+t*0|1+1*0*4+6*0+4*0*5+8*0+1"
+   },
+   "styles": {
+    "5": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnz0LuKpyrDjm7U48Pr2PSM2": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果这组操作中，有任何一个操作执行失败，都应该回滚事务 rollback;"
+   },
+   "runs": {
+    "0": "*0+s*0*1*2+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnAuOXQVLBdh7PTSF0f54oDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有包含，用户每次请求都会在请求头中携带token，而token中是可以解析出用户信息的"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn8yqsFodwjALrS0bRp4jLEb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnBonCvruaf3UqvQTW2gRmZf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 列表查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnK5vIE01zkRFUAY5G8J97pf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析产生这个问题的原因："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnlHbmyyQb1S7k43eTAA0Cvg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnrAFVMZ6eUnaiagaetFJArh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在Service程序中，从ThreadLocal中获取当前登录用户的ID"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn5UaywW8qZfCuNj0m26Wypd": {
+   "type": "image",
+   "align": "left",
+   "src": "827099bc7ca6fa9f0ed1fff8.png",
+   "width": 581,
+   "height": 650,
+   "caption": {}
+  },
+  "doxcnoYcKRFt0bUrH2zUwGs3olg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加事务的作用就是让这两个操作，要么同时失败，要么同时成功"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnocehFrDqVVJL4Two8CI4lg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思考2：token到达后台之后，如何从service实现类中获取呢？"
+   },
+   "runs": {
+    "0": "*0*1*2+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnwvRBVufhfJvEBhBPdjPI1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据数据表，生成对应的实体类，放到 qk-entity 模块的 com.itheima.entity 包中"
+   },
+   "runs": {
+    "0": "*0+i*0*1+9*0+5*0*1+i*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnGImHyJCDHiLe6Omm2AczUb": {
+   "type": "code",
+   "children": [],
+   "language": "C++",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dto;\n\nimport lombok.Data;\n\n/**\n * 线索查询参数封装类\n */\n@Data\npublic class ClueQueryDto {\n\n    /**\n     * 线索ID\n     */\n    private Integer clueId;\n\n    /**\n     * 手机号\n     */\n    private String phone;\n\n    /**\n     * 线索状态，1:待分配, 2:跟进中, 3:已关闭, 4:伪线索\n     */\n    private Integer status;\n\n    /**\n     * 线索来源，1:线上活动, 2:推广介绍\n     */\n    private Integer channel;\n\n    /**\n     * 线索归属人\n     */\n    private String assignName;\n\n    /**\n     * 分页查询的页码，如果未指定，默认为1\n     */\n    private Integer page = 1;\n\n    /**\n     * 分页查询的每页记录数，如果未指定，默认为10\n     */\n    private Integer pageSize = 10;    \n}"
+   },
+   "runs": {
+    "0": "*0|4+1b*0*1+3*0|1+1*0*1+c*0|1+1*0*1+3*0|4+10*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+a*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+12*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+q*0|1+1*0*1+7*0|1+1*0*1+4*0|2+q*0+4*0*1+3*0|1+1*0*1+c*0|1+1*0*1+7*0|1+1*0*1+4*0|2+s*0+4*0*1+3*0|1+1*0*1+p*0|1+1*0*1+7*0|1+1*0*1+4*0|2+r*0+4*0*1+3*0|1+1*0*1+t*0|1+1*0*1+7*0|1+1*0*1+4*0|1+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnPDsjmS9fuiR9dhWyPCL99d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueTrackRecord "
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnRa02V8Euyd5YcXQxFSwgYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刚才我们在添加跟进记录时，需要设置跟进人，而这个跟进人其实就是当前登录用户，那么我们如何在ClueServiceImpl的业务方法中获取到当前登录用户呢 ？"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "doxcncIv7KgZPgd6J82HclQxCZc": {
+   "type": "image",
+   "align": "left",
+   "src": "e8a2edc2a9630d6c11e9c0ab.webp",
+   "width": 1331,
+   "height": 260,
+   "caption": {}
+  },
+  "doxcnegGilIMSSTqkoLkRWMJP8y": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 数据库表"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn4EOJgAURMVXqUZsC82aKcf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " Mapper接口"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnGTUHJA3msBLM3R4plZNE6u": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加Spring事务管理后，由于服务端程序引发了异常，所以事务进行回滚。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnHnxPuFoMJlamKW4uCZ8ABg": {
+   "type": "image",
+   "align": "center",
+   "src": "d1e1a0d38a7bc13960826c1b.webp",
+   "width": 2545,
+   "height": 1388,
+   "caption": {}
+  },
+  "doxcnm83YnWAOFV3RcwwACc8iXb": {
+   "type": "image",
+   "align": "center",
+   "src": "0077865c82700724bfe79e0b.webp",
+   "width": 2553,
+   "height": 1392,
+   "caption": {}
+  },
+  "doxcntzxN6kCxKXVcwctD3E2RJg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 根据线索ID、手机号、状态、线索来源、线索归属人姓名，来查询线索基本信息 及 线索归属人姓名\nselect\n    c.*,\n    u.name as assign_name\nfrom clue c\n    left join user u on c.user_id = u.id\nwhere\n    c.id = 1 and c.phone like '%138%' and c.status = 1 and c.channel = 1 and u.name like '%张%';"
+   },
+   "runs": {
+    "0": "*0*1+1d*0|7+2u*0+2n"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzwFH3fNYiVzK7EHzajVItb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 分配线索"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnEA4tbCzbX2VuKaXnGxPHTh": {
+   "type": "image",
+   "align": "left",
+   "src": "3a4d136a6357fdc050c9493f.webp",
+   "width": 765,
+   "height": 518,
+   "caption": {}
+  },
+  "doxcnUmbFy3o7vEUzFfEDE2K6Lg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Mybatis中封装查询结果，什么时候用 resultType，什么时候用 resultMap ?"
+   },
+   "runs": {
+    "0": "*0+l*0*1+a*0+7*0*1+9*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUJx7vZNCKwP3RtD56hse9q": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 实体类"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnVm98eRTGC1rzXTNEKiC66e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\n\nimport java.time.LocalDateTime;\nimport java.util.List;\n\n/**\n * 线索实体类\n */\n@Data\n@TableName(\"clue\")\npublic class Clue {\n    @TableId\n    private Integer id; // 线索id, 主键\n    private String phone; // 手机号\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private Integer activityId; // 活动信息，关联活动的id\n    private String name; // 客户姓名\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // qq号\n    private Integer userId; // 归属人id，关联用户id\n    private Integer status; // 线索状态，1:待分配, 2:跟进中, 3:伪线索, 4:转为商机\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private LocalDateTime nextTime; // 下次跟进时间\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n    @TableField(fill = FieldFill.INSERT_UPDATE)\n    private LocalDateTime updateTime; // 修改时间\n\n    //扩展字段\n    @TableField(exist = false)\n    private String assignName; //归属人姓名\n\n    //线索跟进记录列表 - 扩展\n    @TableField(exist = false)\n    private List<ClueTrackRecord> trackRecords;\n}"
+   },
+   "runs": {
+    "0": "*0|b+8x*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|5+1n*0+o*0*1+b*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+s*0*1+f*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+o*0*1+z*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+n*0*1+14*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+t*0*1+6*0|1+2*0+12*0*1+7*0|1+1*0*1+4*0+t*0*1+d*0|1+2*0+12*0*1+7*0|2+2*0*1+a*0|1+1*0*1+4*0|1+r*0+v*0*1+7*0|2+2*0*1*2+j*0|1+1*0*1*2+4*0*2+q*0|1+1*0*2+1b*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcny6Nr0k7nccrcEDXC0KZugc": {
+   "type": "image",
+   "align": "left",
+   "src": "f8cbc70b322553dd2d1b3945.webp",
+   "width": 1920,
+   "height": 771,
+   "caption": {}
+  },
+  "doxcnLQHdB6Jz9dpYlzXgN311vd": {
+   "type": "image",
+   "align": "left",
+   "src": "42a450f888a66e8d004d9fb5.png",
+   "width": 2129,
+   "height": 651,
+   "caption": {}
+  },
+  "doxcngtDBI5fsPLLq2A31uvrCUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开浏览器，进行前后端联调测试"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnVzaq8fWUFdJqtS9A1OYEOK": {
+   "type": "image",
+   "align": "left",
+   "src": "3126befcdc7a3334fe392642.webp",
+   "width": 916,
+   "height": 682,
+   "caption": {}
+  },
+  "doxcnfpGtCLzzivJrhqgTbUxMif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线索跟进时，跟进的信息包括：意向学科、意向等级、下次跟进时间、跟进记录等信息。而一个线索，可以被跟进人多次跟进："
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcniLM7yAq0wgTNANtNYHofWv": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic Clue getClueById(Integer id) {\n    return this.baseMapper.getClueById(id);\n}"
+   },
+   "runs": {
+    "0": "*0|3+2k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6Gn0UHToHdhRzP3LNJGENb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnanNEBV4URX7omLN9NeZ48g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Autowired\nprivate ClueTrackRecordMapper clueTrackRecordMapper;\n\n@Override\npublic void trackClue(Clue clue) {\n    // 更新线索状态为“跟进中”（假设状态值为3）\n    clue.setStatus(3); // 跟进中\n    clue.setUpdateTime(LocalDateTime.now()); // 更新时间\n    this.updateById(clue);\n\n    // 添加跟进记录\n    ClueTrackRecord trackRecord = new ClueTrackRecord();\n    trackRecord.setClueId(clue.getId());\n    trackRecord.setUserId(1); // 当前用户ID - 假设当前用户ID为1 TODO 后面优化调整\n    trackRecord.setSubject(clue.getSubject());\n    trackRecord.setLevel(clue.getLevel());\n    trackRecord.setRecord(clue.getRecord());\n    trackRecord.setNextTime(clue.getNextTime());\n    trackRecord.setType(1); // 正常跟进\n    trackRecord.setCreateTime(LocalDateTime.now());\n    clueTrackRecordMapper.insert(trackRecord);\n}"
+   },
+   "runs": {
+    "0": "*0|5+32*0+4*0*1+o*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+x*0*1+3*0+5*0*1+7*0|1+1*0*1+4*0|2+o*0+4*0*1+9*0|1+1*0*1+4*0|2+2m*0+u*0*1+y*0|1+1*0*1+4*0|4+50*0+s*0*1+7*0|1+1*0*1+4*0+14*0*1+3*0|2+1g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnduZNMWJS6iTCjChhpUJymg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改实体类 ClueTrackRecord，在其中增加属性 String assignName，用于封装跟进记录中的跟进人姓名。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+f*0+9*0*2+h*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnGqoDFPBrN1sucf7uQl3Bvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有操作如果全部都执行成功，则提交事务 commit; "
+   },
+   "runs": {
+    "0": "*0+k*0*1*2+7*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3l11zB6HUFCR3VgHjc69Ff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击 “确定” 之后，提示 “对不起, 操作失败, 请联系管理员”。我们可以打开IDEA控制台看一下，报出的错误信息。 我们看到，更新了线索的基本信息之后，系统出现了异常。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+2*0+9*0*2+h*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnCHbJovsbwNjO4iE0knVKUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 resources 目录下新增配置文件 ClueMapper.xml，具体配置如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+b*0*1+e*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnsQVgE1CJukARJFhXUDK4e": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 新增线索"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GldXdFta0oGVb4x9PqRcAJubnjb": {
+   "type": "page",
+   "children": [
+    "doxcnfk5fT9GvceaimBWLkrIQCe",
+    "doxcnw1wVTBPgMp8tG4KHXAkcqb",
+    "doxcn2Vz5cO8YXVnRnLVymAQJle",
+    "doxcncuBILf9iAAoH3cDzA5AFrf",
+    "doxcnFUXfiB8I3mmutbLvDxjQId",
+    "doxcn2iubRMaaTJ1fZjFpSUKFGg",
+    "doxcnF2hk2EhB1zbuoYnuY5Ja7f",
+    "doxcn9LuNliR06zMkUwJOD9ICmf",
+    "doxcn3xHc37N9oNmHv762uIvfpb",
+    "doxcnviycUzD2RqbO9yhMhYNZoh",
+    "doxcnH0VoTAASq8cWdRgi1DfiAf",
+    "doxcncIv7KgZPgd6J82HclQxCZc",
+    "doxcnD29O2ijV4q3lQHIIvH3glC",
+    "doxcn7hQUxWHIW8gcDFYckVsFNY",
+    "doxcn2N1HNRkXaDEHTCRDcvDSGg",
+    "doxcnGnZzsvKWgn7V2GvGrTjLme",
+    "doxcn8jvZ7fBRUWXZW3XfFpMaHf",
+    "doxcnCpfjGD87i2TaHmYQ6kStfd",
+    "doxcnNHiNlA3yksGIJ8JrokgzSf",
+    "doxcnuc2DnJqu4TMRZNNk8moXNp",
+    "doxcn7IJyVGCzepLpLSyZFWvKce",
+    "doxcnlntSOSVI0kZwbtPhgOutAf",
+    "doxcnegGilIMSSTqkoLkRWMJP8y",
+    "doxcn3Fz7BLUQQarzCWnNTqysVe",
+    "doxcngdhsHy3exVa2VboJmxBVrU",
+    "doxcnUJx7vZNCKwP3RtD56hse9q",
+    "doxcnwvRBVufhfJvEBhBPdjPI1c",
+    "doxcnP8OY6hcaGJ0nwQBuaZMYQc",
+    "doxcnC74cPyir2EyVfDONOiR0Jg",
+    "doxcnPDsjmS9fuiR9dhWyPCL99d",
+    "doxcnZjbRQBeNU2TMCuLilISoXc",
+    "doxcn4EOJgAURMVXqUZsC82aKcf",
+    "doxcnFkIofTvaNOMlaOVnplKBAh",
+    "doxcnFlIKEChsl9OCNqIk5QMsQM",
+    "doxcnAdQKobXi37X3jGbRW2kMlf",
+    "doxcna9r5jAHUyCs5BZ0JApnAFd",
+    "doxcnqBVm6VweOLUrqLPhOM4f0e",
+    "doxcnmJ3VtKiSWLWEev9iXedcuz",
+    "doxcnRjeubReskQ4INolq1ZDWqb",
+    "doxcnvQ9xhYU0CFrtdmhD5CnLjf",
+    "doxcnzkm3p3fOfHsQ6uTWOLKtEf",
+    "doxcnHNIVs2PDkLMlmiXZLj2Hfe",
+    "doxcn2sRlO2Y13f8BQqOQRMgIPe",
+    "doxcnnsQVgE1CJukARJFhXUDK4e",
+    "doxcnue8UMvePQWfVB60mm1W6Us",
+    "doxcnEA4tbCzbX2VuKaXnGxPHTh",
+    "doxcnBoncoexx9cCbivB38OKteg",
+    "doxcnuTeylHrDC8XH3zwgxqdONc",
+    "doxcnBonCvruaf3UqvQTW2gRmZf",
+    "doxcnDsXP6xmxOxzO5YZ5NMt2Ql",
+    "doxcnJJeSLdRzcVV21UsbHpK9Sh",
+    "doxcntzxN6kCxKXVcwctD3E2RJg",
+    "doxcnGNmlJmhbJh8f462haXURKe",
+    "doxcn85Ttu0PUmz2qLJTIHM1d7c",
+    "doxcnG9lXa4Y3mKsI5yeGzlsSoe",
+    "doxcnWXsK0IHy6DVERyVhEuJzrb",
+    "doxcnGImHyJCDHiLe6Omm2AczUb",
+    "doxcn58O3DIg0yjYHsKD6mxox1g",
+    "doxcnlQPPbuKycoHBlWftsR1AId",
+    "doxcn7bgEtRshHwShLHqjzTZUXc",
+    "doxcn1Vtw0tmeHwHcq27IZHFUIb",
+    "doxcn3nofH5lqHh7M253P7dAAhd",
+    "doxcnmsNOzaE2rN6h3567z7JBNf",
+    "doxcnSrOroRjDW1Dv1LEOV78tIh",
+    "doxcnTVaEZ5IC9bduzfXsoVM05g",
+    "doxcnwvBkuz966BAQMs6rRHi23e",
+    "doxcn4whzFQ5qvD94L8aNpcZB1b",
+    "doxcnCHbJovsbwNjO4iE0knVKUg",
+    "doxcn68bS4hf2UwnrPcuni1kV5Z",
+    "doxcn3GiGR0mppzCjDWYsqmjqnb",
+    "doxcndEfPmBfWbtuSEyaNmcWxZc",
+    "doxcnXtOX6pMY13Ry1DIfrnDjzb",
+    "doxcnGQcHAdwMrZiGQFntZE9zph",
+    "doxcn9uK1iwzwa305Lbh8F4A9Af",
+    "doxcnzwFH3fNYiVzK7EHzajVItb",
+    "doxcntz4SP1wmQHOhbT9TmKC4zm",
+    "doxcnSlwifwyPcFqeAAZPMfyqxc",
+    "doxcn3oFcH97706BhMIucMoiORe",
+    "doxcnjn2yrAnPiFKgW4whmv4dHd",
+    "doxcnkZLnfKKe9U2pWgoEkdDwCf",
+    "doxcncMOHPxvmsoTZSNSdEkXaTc",
+    "doxcnsCwOOsX6OKuX7xhZDSpEBH",
+    "doxcnGjS90jVFArwQso55wtJxSe",
+    "doxcnKJ7vPmREofwWJemJPoKEWd",
+    "doxcnx2795fzIadfrwtzWIJlySe",
+    "doxcnfpGtCLzzivJrhqgTbUxMif",
+    "doxcnubuiShDZUkpYfbTWzNqlvb",
+    "doxcn6ExqJnpncGENqlcgtPMzbe",
+    "doxcnbNiGgn8XNf9nl1SJondjQT",
+    "doxcngrNCFofwghQhHWPvBFgAZc",
+    "doxcnnpsMgIuIVXpBL6x2Sh2lob",
+    "doxcnW5LHxFLuZbGt9S1xxKnVgb",
+    "doxcnC0JCcV5SQEF1qNk3kSGPVc",
+    "doxcnZhQcC41QCiZsMCVjvzxpcc",
+    "doxcnVzaq8fWUFdJqtS9A1OYEOK",
+    "doxcnUAwdVn2sC8iC30dK678A3d",
+    "doxcnn20kJOnrjKzWczXCkseRac",
+    "doxcnziiwGIOTzm3YdeHbXWCJOm",
+    "doxcnJpdgtiKlP0oZXmBHJ3VNNb",
+    "doxcn92m5G8Pv4V3fEL6Kt3qXZg",
+    "doxcnggcubenbIzD7HP8EtNXIPe",
+    "doxcn7zB19R3g4lXWE8D9wbR7Eg",
+    "doxcnVm98eRTGC1rzXTNEKiC66e",
+    "doxcnduZNMWJS6iTCjChhpUJymg",
+    "doxcnZhT8DCjrLECwtbSY1A5Q6f",
+    "doxcnufMIAMK9uYQ3TtLi5dvTkg",
+    "doxcnWnvGE7CkF8tQY2ga5gVnIe",
+    "doxcn8yqsFodwjALrS0bRp4jLEb",
+    "doxcnQNVl1WDQPPicErOWm5Vncb",
+    "doxcng4o3ISAKZp80JU4X7mivBf",
+    "doxcntDnljjDRVLyBBr8oXlUkMh",
+    "doxcnWaT7hEtzQA213o5FDn9eXc",
+    "doxcn6Gn0UHToHdhRzP3LNJGENb",
+    "doxcniLM7yAq0wgTNANtNYHofWv",
+    "doxcnWatLW8CIldCnqWJWADzong",
+    "doxcnyfaM5F4eiJFTFufkBBIibb",
+    "doxcnc1W0XSJlLDtttpbTAA2DlL",
+    "doxcnFyP6HhwZquoOyc8TeNPmic",
+    "doxcnLoHQ2VupdogiYJXf4S45Nh",
+    "doxcnFVeJrloCDZhAxSCx89bQ5f",
+    "doxcngtDBI5fsPLLq2A31uvrCUg",
+    "doxcnm83YnWAOFV3RcwwACc8iXb",
+    "doxcnjmFlMHIqp7OwVi96ohuOIc",
+    "doxcnzx8HnAGzTQ6MhwBWbMO5ue",
+    "doxcnw2kEPfGNXjQkJFdrTQT22d",
+    "doxcnuStcQ73Ng2HpEFU4yQu5Kd",
+    "doxcnQ9buYu6EZNpWxB22E0Vhxc",
+    "doxcnCf94oWzcOfeRFbDrm1d9ye",
+    "doxcnDCEvmR6ymXGObBd9FdNMmd",
+    "doxcnKZvyS9M5nfUVpUNTeuwdoP",
+    "doxcnVJOXSgNJ0vp9IV6wA3ORKf",
+    "doxcnpPENOHPQmePMEUqycIzNRz",
+    "doxcn5h4urOnTCSESeeHiWMEIFq",
+    "doxcnZ9BYjwMzhiAuzbJjXg8oJd",
+    "doxcnNn9XfnnqmcLzsTzBCovxpb",
+    "doxcnUDuBa04RoFmKDD751IqAgh",
+    "doxcnCM5nfBO90qqxhRy57Dn9Xb",
+    "doxcnW7LuIKncSDEG3VXCWjsS6d",
+    "doxcnlHbmyyQb1S7k43eTAA0Cvg",
+    "doxcn7ByqoybECB4bhw7Yw0liYc",
+    "doxcn39snHq5pqEVO2tM2IE7LKe",
+    "doxcnanNEBV4URX7omLN9NeZ48g",
+    "doxcndQ5bg4lrEnYRSfxQfosnxC",
+    "doxcnheUgAKneUwDK93VzKqCz2J",
+    "doxcni2UXDQ3ROWY8xX7yohCWPb",
+    "doxcnZ27uqWUzwYBWGL3Mr498pf",
+    "doxcnm6FPxH2skZHLPZbiJFABD1",
+    "doxcnOKLfb4b5GzOPKI91E8yRKd",
+    "doxcn1amw8t0fpiIBYewB47py8b",
+    "doxcnAhAYgL01mHiJSftW1CWbOe",
+    "doxcn2IB6q9GEtJNbFhsWpg0uxf",
+    "doxcndJxqmnhFyMIBdvqpULWzqh",
+    "doxcn1jLj1slGM0A53LW4tIAdOg",
+    "doxcnj8Y7JFuO89x3dIS6FAbuvb",
+    "doxcniIZsea3MeCemeCLSZDrzTc",
+    "doxcnwFDrjRre5RZ5X2UnLlGPMX",
+    "doxcn3l11zB6HUFCR3VgHjc69Ff",
+    "doxcnhD1FPnJfZATfmQVPEIUiSf",
+    "doxcnCammRWsg0UWirBTyOU5klc",
+    "doxcnq4MXcTWeUoFzEPPhXr7mZb",
+    "doxcnLQHdB6Jz9dpYlzXgN311vd",
+    "doxcnkrqxlHlSQ2G2keFY08b2Yf",
+    "doxcnbkecqHzWSh8jvedhdVdrLb",
+    "doxcnIqpOtqOUSXqnyoHPDf06Fh",
+    "doxcn0VIwmcyEGuoyJ157fSkUic",
+    "doxcnNQozGkdSEROhqMU849Wltf",
+    "doxcntXnJOSGADZ7ujRuK1DC2Ef",
+    "doxcn0l0objyEwjuL8hKTBSSksd",
+    "doxcn0PVy4qQ6lkFvSZLabvnukd",
+    "doxcnsfJR9rSEogWAZFKaFRgosh",
+    "doxcnoYcKRFt0bUrH2zUwGs3olg",
+    "doxcnBzIDRib9JuxHBC21nTUbUf",
+    "doxcnpiR4qkaICXcKXATxsaUhmg",
+    "doxcnYIQXatvdohUMn13lKxRR6g",
+    "doxcnGqoDFPBrN1sucf7uQl3Bvh",
+    "doxcnz0LuKpyrDjm7U48Pr2PSM2",
+    "doxcna1vIqfwsLnYF1ww67QUB33",
+    "doxcnej6cbOBU7losERG63KabNf",
+    "doxcnraMVrp8QVDi864q7HEgONz",
+    "doxcnQi5h7GNFjuHxhWvDsAyl1g",
+    "doxcnZWegxiEFxVutOdcV6wtVgb",
+    "doxcnK5vIE01zkRFUAY5G8J97pf",
+    "doxcn5tJhUS2NJTxhYTCrZbli5c",
+    "doxcnRs7iDnAoZ4Nlf23rRAARyd",
+    "doxcnGeL57uqBX5qNxBwvsH1sHb",
+    "doxcnOc0mUI4lB8i04ef0btWLMc",
+    "doxcn5UaywW8qZfCuNj0m26Wypd",
+    "doxcnfY1N7isK9ITNbOpHVGy5pg",
+    "doxcnEmRpyOR5TqHjkEvZRAbX8f",
+    "doxcn7kpGGVki1RjTvCFqYiHw9b",
+    "doxcnke1Rm3qwlcxJUGywgyuThd",
+    "doxcnELviDGvI0LtyWQ0rbHxEpj",
+    "doxcnvd6HmGKnEa7wpVXNl9sBLb",
+    "doxcnus3ZX7REPJNuoJmloHSd3c",
+    "doxcnoIxORIO5iyMfjlteGpAli0",
+    "doxcnNy9VUveegrnBVYBEOkipNh",
+    "doxcncN5M4PJwoRZNlLgnnEKWjf",
+    "doxcnB4J4PR9aEUPrCXbpPjelah",
+    "doxcnI9kheJn43SWxP26LgB3rpe",
+    "doxcnHnxPuFoMJlamKW4uCZ8ABg",
+    "doxcnGTUHJA3msBLM3R4plZNE6u",
+    "doxcnKSTF80sNNkcmOBz5w4LI3e",
+    "doxcnoZCn1vfpkhy9UhDEiEMryh",
+    "doxcnsG4csJkk0tCU2Q16jNfSDe",
+    "doxcnywFzXR9F7AMDse0CrdXsCh",
+    "doxcnkZodlYR3r2Iew42Z0MzNjl",
+    "doxcnsNWLMpRafLrIn9PNYdEVJf",
+    "doxcn1vuA5DvY4VaU9i0R9gt4jb",
+    "doxcnRa02V8Euyd5YcXQxFSwgYe",
+    "doxcnuBysjWp6ukgMiYsQ8tZs6c",
+    "doxcny6Nr0k7nccrcEDXC0KZugc",
+    "doxcnqLr1AwWTIekeYpzajuNLyh",
+    "doxcnXEQqvsThaWnPEuKNnW29ae",
+    "doxcnmTvsQGgizqo2XW2cXEk4Uc",
+    "doxcn9dQaM4JElCCI82DtiHFSfc",
+    "doxcn1Zmx4XT1kq0Hs21zreytRf",
+    "doxcnoNhKLqEc3hEbZy3KNdWRQc",
+    "doxcnh4nv8ZhhUL7KlEnjz550Fh",
+    "doxcn312TYlePuEEswfJhEWb1Pf",
+    "doxcnzt5TwkNt9oaT0tqXwh3bKh",
+    "doxcnZRfo9NIEmCyQ126E28kW4E",
+    "doxcnTxGn6BnT1m8GkVhkunzGYY",
+    "doxcnrAFVMZ6eUnaiagaetFJArh",
+    "doxcntszWo2VMiwnblIjS1gv1Mc",
+    "doxcndKW9SD6S21xd8kIlS6CgCf",
+    "doxcn35SvMfBBtoVWdZU6TOSesb",
+    "doxcngLQkKgh3mroq2I8J5phUAb",
+    "doxcnAYjbhgGnPCcktlDizuLzae",
+    "doxcnhxDL1kSBiC0hypniMRLVqb",
+    "doxcnP3QScrQjIzvWBZAP4VOJg5",
+    "doxcnaDMNo6ZEhJdD3euPrOZW7c",
+    "doxcnIaVborkhJFCR7xTQzjj4Mb",
+    "doxcn9GM6XVYUbXNUMYPGyRFOJg",
+    "doxcn4RbVchk38sUapyr0uAsAbc",
+    "doxcnhVNOKdUEMzEZ9iy2BYIQfe",
+    "doxcnzJJ4vjzuc9R3couDTKIfkb",
+    "doxcnKHXCzqsau6AIXiq20BsqZA",
+    "doxcnzqTUI7dY8BIC0QUDemiNxh",
+    "doxcn6AxDqaZpPfqtBFmUkfr8Ae",
+    "doxcnCv8q35JRQsyBfghbUt2Fpd",
+    "doxcniJnBXLR8rZBvyQNEou9ZFd",
+    "doxcnSLTl4WQ2gv9jV44WKQDmlg",
+    "doxcnAHvBBLDuvexBR8wMLNKtEe",
+    "doxcnyelV2kCkO0g6LNQgg2oLQc",
+    "doxcnDzkLwUCj90F0lsNjo3aeDd",
+    "doxcnOZIyDS05i1ayfPcoSo0bNw",
+    "doxcn6OsCsIsuhGeJZn49EjhbIb",
+    "doxcnFEadclujBlXs9Aqx5aGDDb",
+    "doxcnxv4VCgTjv110croNwPWg4b",
+    "doxcnDfmomfdzKrvnJ632uPYR1c",
+    "doxcnLvioa3Ip7pQaiLwFOlUcMf",
+    "doxcn8Qfaxol8TuaAZqzwt5BXEf",
+    "doxcnGHpeMKMKL5ZOeRXroi97Kb",
+    "doxcnEPWRkUNJMohguVmOP9Vp7d",
+    "doxcnP6URLLyEgU8hQkamyvyZqg",
+    "doxcnllwjMPrBXjBCbLy4Qo3YXc",
+    "doxcnLsttCCXbcISsIy096botNb",
+    "doxcn3NthLpbp0Gh6RD7DfdC7nf",
+    "doxcnzTzO1sZvCvSBA8ZN7pskuh",
+    "doxcnKBK59H88V9UDun8TxMBaBb",
+    "doxcnmthntw3RY40I7dPJQsDXRe",
+    "doxcnawFHdEp8cPKmgtVrhL5LQg",
+    "doxcnJEWQmoVkWIatDGW5tqCiqc",
+    "doxcnHJRZTgtaJmL4vV9H3HhPXd",
+    "doxcndRA1CLpxjDd0hZQyqOrOPd",
+    "doxcnUnemebFdIVWyfvROfj6Ngg",
+    "doxcnXSqriw1nSKVKjPEwveK0jf",
+    "doxcn47dk4fPvXiSzzBRh3eJnRd",
+    "doxcnriUDwhBR7lfRyhSQvojr3d",
+    "doxcnq7EtPyiClch9RUrZMrqOwh",
+    "doxcnHt9UQQKyKFCNtwzAnef8fd",
+    "doxcndMGpnPKq7i8Bp1qnBiRBRh",
+    "doxcncK4i5zX83oguy8GFqTNFkc",
+    "doxcnSGQcXyrRXiP9za7MUGVIUh",
+    "doxcnB7F3L56Ihu5MSXe3J1HNLh",
+    "doxcnEO6kL7y0jrbdrdzrFtvAEf",
+    "doxcnPz8HppVzj8WIXLwmbeTfhc",
+    "doxcneFwxlMBj0Ep81hmMX3UAUg",
+    "doxcnYQmfVGT71JgS8shmGDGHZe"
+   ],
+   "align": "",
+   "text": {
+    "0": "第12章-轻客管家-线索管理"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnKSTF80sNNkcmOBz5w4LI3e": {
+   "type": "image",
+   "align": "center",
+   "src": "6acc316f4ce245786ddf48fe.png",
+   "width": 2447,
+   "height": 1074,
+   "caption": {}
+  },
+  "doxcnP8OY6hcaGJ0nwQBuaZMYQc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）Clue "
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnmfayZV470YJIBUODkEqQWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 其他普通属性，就使用 <result property=\"phone\" column=\"phone\"/> 标签"
+   },
+   "runs": {
+    "0": "*0+c*0*1+15*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnC74cPyir2EyVfDONOiR0Jg": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\n\nimport java.time.LocalDateTime;\n\n/**\n * 线索实体类\n */\n@Data\n@TableName(\"clue\")\npublic class Clue {\n    @TableId\n    private Integer id; // 线索id, 主键\n    private String phone; // 手机号\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private Integer activityId; // 活动信息，关联活动的id\n    private String name; // 客户姓名\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // qq号\n    private Integer userId; // 归属人id，关联用户id\n    private Integer status; // 线索状态，1:待分配, 2:跟进中, 3:伪线索, 4:转为商机\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private LocalDateTime nextTime; // 下次跟进时间\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n    @TableField(fill = FieldFill.INSERT_UPDATE)\n    private LocalDateTime updateTime; // 修改时间\n}"
+   },
+   "runs": {
+    "0": "*0|a+8a*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|5+1n*0+o*0*1+b*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+s*0*1+f*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+o*0*1+z*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+n*0*1+14*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+t*0*1+6*0|1+2*0+12*0*1+7*0|1+1*0*1+4*0+t*0*1+d*0|1+2*0+12*0*1+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFlIKEChsl9OCNqIk5QMsQM": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1) ClueMapper"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnH0VoTAASq8cWdRgi1DfiAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户：已与企业发生实际交易或签订合同的主体，即“付费用户”"
+   },
+   "runs": {
+    "0": "*0*1+3*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncMOHPxvmsoTZSNSdEkXaTc": {
+   "type": "image",
+   "align": "center",
+   "src": "b31498f47136eecb8ea44fde.webp",
+   "width": 2546,
+   "height": 1390,
+   "caption": {}
+  },
+  "doxcn7bgEtRshHwShLHqjzTZUXc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnWaT7hEtzQA213o5FDn9eXc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据ID查询线索详细信息\n *\n * @param id 线索ID\n * @return 线索详细信息\n */\nClue getClueById(Integer id);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+f*0*1|1+1*0+2*0*1|1+1*0+h*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnviycUzD2RqbO9yhMhYNZoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "商机：商机是已验证的、有较高成交潜力的客户，通常已明确表达需求或购买意向"
+   },
+   "runs": {
+    "0": "*0*1+3*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1vuA5DvY4VaU9i0R9gt4jb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Transactional(rollbackFor = Exception.class)\n@Override\npublic void trackClue(Clue clue) throws Exception {\n    // 更新线索状态为“跟进中”（假设状态值为3）\n    clue.setStatus(3); // 跟进中\n    clue.setUpdateTime(LocalDateTime.now()); // 更新时间\n    this.updateById(clue);\n\n    // 添加跟进记录\n    ClueTrackRecord trackRecord = new ClueTrackRecord();\n    trackRecord.setClueId(clue.getId());\n    trackRecord.setUserId(1); // 当前用户ID - 假设当前用户ID为1 TODO 后面优化调整\n    trackRecord.setSubject(clue.getSubject());\n    trackRecord.setLevel(clue.getLevel());\n    trackRecord.setRecord(clue.getRecord());\n    trackRecord.setNextTime(clue.getNextTime());\n    trackRecord.setType(1); // 正常跟进\n    trackRecord.setCreateTime(LocalDateTime.now());\n    clueTrackRecordMapper.insert(trackRecord);\n}"
+   },
+   "runs": {
+    "0": "*0|3+30*0+4*0*1+o*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+x*0*1+3*0+5*0*1+7*0|1+1*0*1+4*0|2+o*0+4*0*1+9*0|1+1*0*1+4*0|2+2m*0*2+u*0*1*2+y*0|1+1*0*1+4*0|4+50*0+s*0*1+7*0|1+1*0*1+4*0+14*0*1+3*0|2+1g*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnD29O2ijV4q3lQHIIvH3glC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的业务流程如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnIqpOtqOUSXqnyoHPDf06Fh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终我们看到，程序出现了异常 ，clue 线索表中的线索数据更新成功了，clue_track_record 表中却没有插入线索跟进记录"
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+4*0+g*0*1*2+h*0+e"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndJxqmnhFyMIBdvqpULWzqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果说，第一步 根据ID更新线索的基本信息成功了，而第二步，保存线索跟进记录出错了，会发生什么现象呢?"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnmTvsQGgizqo2XW2cXEk4Uc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "ThreadLocal的常见方法："
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnywFzXR9F7AMDse0CrdXsCh": {
+   "type": "image",
+   "align": "center",
+   "src": "d27f8702be4dd4c2ca1b17a9.webp",
+   "width": 2544,
+   "height": 1388,
+   "caption": {}
+  },
+  "doxcn312TYlePuEEswfJhEWb1Pf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在 qk-common 模块的 com.itheima.util 包中，引入工具类UserHolder，在工具类中操作ThreadLocal"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+9*0+5*0*1*2+g*0+9*0*1*2+a*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn9dQaM4JElCCI82DtiHFSfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "public void set(T value)   设置当前线程的线程局部变量的值"
+   },
+   "runs": {
+    "0": "*0*1*2+o*0*1+1*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn0PVy4qQ6lkFvSZLabvnukd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "就拿线索跟进的这个业务为例，在这个业务操作中，包含了两个操作，那这两个操作是一个不可分割的工作单位"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnRjeubReskQ4INolq1ZDWqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.service，增加如下 ClueService"
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+6*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnubuiShDZUkpYfbTWzNqlvb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果在线索跟进过程中，发现这个线索，没有意向，可以点击 “伪线索” 将线索标记为伪线索"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn2IB6q9GEtJNbFhsWpg0uxf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二次：是insert，保存线索的跟进记录信息"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnHNIVs2PDkLMlmiXZLj2Hfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.service.impl，增加如下 ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+2*0*1+o*0+6*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRs7iDnAoZ4Nlf23rRAARyd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行 1/0 操作，抛出异常"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnpPENOHPQmePMEUqycIzNRz": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnvd6HmGKnEa7wpVXNl9sBLb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口上：接口下所有的实现类当中所有的方法都交给spring 进行事务管理"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn68bS4hf2UwnrPcuni1kV5Z": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<!DOCTYPE mapper PUBLIC \"-//mybatis.org//DTD Mapper 3.0//EN\" \"http://mybatis.org/dtd/mybatis-3-mapper.dtd\">\n\n<mapper namespace=\"com.itheima.mapper.ClueMapper\">\n\n    <!-- 线索列表 -->\n    <select id=\"listClues\" resultType=\"com.itheima.entity.Clue\">\n        select\n        c.*,\n        u.name as assign_name\n        from clue c\n        left join user u on c.user_id = u.id\n        <where>\n            <if test=\"clueQueryDto.clueId != null\">\n                and c.id = #{clueQueryDto.clueId}\n            </if>\n            <if test=\"clueQueryDto.phone != null and clueQueryDto.phone != ''\">\n                and c.phone like '%${clueQueryDto.phone}%'\n            </if>\n            <if test=\"clueQueryDto.status != null\">\n                and c.status = #{clueQueryDto.status}\n            </if>\n            <if test=\"clueQueryDto.channel != null\">\n                and c.channel = #{clueQueryDto.channel}\n            </if>\n            <if test=\"clueQueryDto.assignName != null and clueQueryDto.assignName != ''\">\n                and u.name like concat('%', #{clueQueryDto.assignName}, '%')\n            </if>\n            AND c.status not in (4,5)\n        </where>\n        order by c.update_time desc\n    </select>\n</mapper>"
+   },
+   "runs": {
+    "0": "*0+13*0*1|1+1*0+2z*0*1|2+2*0+1e*0*1|2+2*0+h*0*1|1+1*0+1s*0*1|1+1*0+e*0*1|1+1*0+c*0*1|1+1*0+t*0*1|1+1*0+j*0*1|1+1*0+18*0*1|1+1*0+f*0*1|1+1*0+1f*0*1|1+1*0+1d*0*1|1+1*0+h*0*1|1+1*0+27*0*1|1+1*0+1m*0*1|1+1*0+h*0*1|1+1*0+1f*0*1|1+1*0+1h*0*1|1+1*0+h*0*1|1+1*0+1g*0*1|1+1*0+1j*0*1|1+1*0+h*0*1|1+1*0+2h*0*1|1+1*0+24*0*1|1+1*0+h*0*1|1+1*0+11*0*1|1+1*0+g*0*1|1+1*0+z*0*1|1+1*0+d*0*1|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndQ5bg4lrEnYRSfxQfosnxC": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 测试"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcngH2XW3k21fChh4Bkaq6GGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这种一对多的查询中，我们要想成功的封装的结果，需要手动的基于 <resultMap> 来进行封装结果"
+   },
+   "runs": {
+    "0": "*0+w*0*1+b*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnj8Y7JFuO89x3dIS6FAbuvb": {
+   "type": "image",
+   "align": "left",
+   "src": "f39339500e17bb3f3941128d.webp",
+   "width": 1152,
+   "height": 894,
+   "caption": {}
+  },
+  "doxcn7kpGGVki1RjTvCFqYiHw9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个注解可以加在业务层的方法上、类上、接口上"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnF2hk2EhB1zbuoYnuY5Ja7f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZWegxiEFxVutOdcV6wtVgb": {
+   "type": "image",
+   "align": "center",
+   "src": "9e5f27ac5e48faa94b9b2110.png",
+   "width": 1267,
+   "height": 650,
+   "caption": {}
+  },
+  "doxcna9r5jAHUyCs5BZ0JApnAFd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2) ClueTrackRecordMapper"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnnpsMgIuIVXpBL6x2Sh2lob": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线索跟进：录入本次跟进信息后，点击确定，跟进此线索"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnuBysjWp6ukgMiYsQ8tZs6c": {
+   "type": "callout",
+   "children": [
+    "doxcn85LQxmqIjvMC0vJEp9rHkf",
+    "doxcnAuOXQVLBdh7PTSF0f54oDb",
+    "doxcnocehFrDqVVJL4Two8CI4lg",
+    "doxcnff9b8XDtAVciPIx3AjS8he"
+   ],
+   "emoji_value": "26f3",
+   "align": "left"
+  },
+  "doxcn85Ttu0PUmz2qLJTIHM1d7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在列表查询时，会涉及到很多的请求参数，包括查询参数：clueId、phone、status、channel、assignName，以及分页参数：page、pageSize。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "doxcnlQPPbuKycoHBlWftsR1AId": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 列表查询\n *\n * @param clueQueryDto 查询参数\n * @return 查询结果\n */\n@GetMapping\npublic Result listClues(ClueQueryDto clueQueryDto) {\n    log.info(\"查询参数: {}\", clueQueryDto);\n    PageResult<Clue> pageResult = clueService.listClues(clueQueryDto);\n    return Result.success(pageResult);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+7*0|1+1*0*1+2*0|1+1*0*1+r*0|1+1*0*1+f*0|1+1*0*1+3*0|3+1u*0+4*0*1+3*0|2+2w*0+i*0*1+7*0|1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLoHQ2VupdogiYJXf4S45Nh": {
+   "type": "callout",
+   "children": [
+    "doxcngH2XW3k21fChh4Bkaq6GGb",
+    "doxcnUmbFy3o7vEUzFfEDE2K6Lg",
+    "doxcnYeRsHcClkaqco8tOZrYbKe",
+    "doxcnvZjXT491Y13qcMDBjQIROg",
+    "doxcnXCx9ocZuDsdUKzB41Gx27f",
+    "doxcnbOerVn9FtexPzPjXz6xmTd",
+    "doxcnmfayZV470YJIBUODkEqQWe",
+    "doxcn90T3mf7NfDt8NxpCFRV4we",
+    "doxcnGlHI0E7se04HdHCZMyjy3R"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "doxcnQNVl1WDQPPicErOWm5Vncb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）ClueController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTxGn6BnT1m8GkVhkunzGYY": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.interceptor;\n\nimport com.itheima.util.JwtUtil;\nimport com.itheima.util.UserHoler;\nimport io.jsonwebtoken.Claims;\nimport jakarta.servlet.http.HttpServletRequest;\nimport jakarta.servlet.http.HttpServletResponse;\nimport lombok.extern.slf4j.Slf4j;\nimport org.apache.http.HttpStatus;\nimport org.springframework.stereotype.Component;\nimport org.springframework.util.StringUtils;\nimport org.springframework.web.servlet.HandlerInterceptor;\nimport org.springframework.web.servlet.ModelAndView;\n\n//自定义拦截器\n@Component\n@Slf4j\npublic class LoginInterceptor implements HandlerInterceptor {\n\n    //目标资源方法执行前执行。 返回true：放行    返回false：不放行\n    @Override\n    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {\n        //1. 获取请求url\n        String url = request.getRequestURL().toString();\n\n        //2. 判断请求url中是否包含login，如果包含，说明是登录操作，放行。\n        if (url.contains(\"login\")) { //登录请求\n            log.info(\"登录请求 , 直接放行\");\n            return true;\n        }\n\n        //3. 获取请求头中的令牌（token）。\n        String jwt = request.getHeader(\"token\");\n\n        //4. 判断令牌是否存在，如果不存在，返回错误结果（未登录）。\n        if (!StringUtils.hasLength(jwt)) { //jwt为空\n            log.info(\"获取到jwt令牌为空, 返回错误结果\");\n            response.setStatus(HttpStatus.SC_UNAUTHORIZED);\n            return false;\n        }\n\n        //5. 解析token，如果解析失败，返回错误结果（未登录）。\n        try {\n            Claims claims = JwtUtil.parseToken(jwt);\n            //获取用户id, 存入ThreadLocal\n            Integer userId = claims.get(\"id\", Integer.class);\n            UserHoler.setCurrentUser(userId);\n        } catch (Exception e) {\n            e.printStackTrace();\n            log.info(\"解析令牌失败, 返回错误结果\");\n            response.setStatus(HttpStatus.SC_UNAUTHORIZED);\n            return false;\n        }\n\n        //6. 放行。\n        log.info(\"令牌合法, 放行\");\n        return true;\n    }\n\n    //目标资源方法执行后执行\n    @Override\n    public void postHandle(HttpServletRequest request, HttpServletResponse response, Object handler, ModelAndView modelAndView) throws Exception {\n        System.out.println(\"postHandle ... \");\n    }\n\n    //视图渲染完毕后执行，最后执行\n    @Override\n    public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {\n        //用户删除\n        UserHoler.removeCurrentUser();\n        System.out.println(\"afterCompletion .... \");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|e+e2*0*1+8*0|5+2a*0+4*0*1+13*0|1+1*0*1+4*0|2+3o*0+8*0*1+c*0|1+1*0*1+8*0|2+1e*0+8*0*1+13*0|1+1*0*1+8*0+t*0*1+6*0|1+1*0*1+f*0|4+1m*0+8*0*1+m*0|1+1*0*1+8*0|2+16*0+8*0*1+w*0|1+1*0*1+8*0+h*0*1+9*0+9*0*1+7*0|1+1*0*1+f*0|1+t*0+16*0*1+f*0|4+14*0+8*0*1+w*0|1+1*0*1+8*0|1+6*0*2+10*0*1*2+a*0*2+6*0|1+1*0*2+c*0*1*2+n*0|1+1*0*1*2+c*0*2+1d*0|1+1*0*2+m*0*1*2+e*0*2+9*0|3+1u*0+c*0*1+3*0|1+p*0+16*0*1+f*0|4+14*0+8*0*1+8*0|1+1*0*1+b*0|4+1b*0+4*0*1+d*0|1+1*0*1+4*0|2+4d*0+f*0*1+3*0|3+10*0+4*0*1+g*0|1+1*0*1+4*0|2+45*0+7*0*2+1*0*1*2+6*0|1+1*0*1*2+8*0*2+a*0*1*2+h*0*2+3*0|1+1*0+f*0*1+3*0|2+15*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnXtOX6pMY13Ry1DIfrnDjzb": {
+   "type": "callout",
+   "children": [
+    "doxcnWxAF4eEsbdj52OwpDM0K5b"
+   ],
+   "emoji_value": "26f3",
+   "align": "left"
+  },
+  "doxcnAhAYgL01mHiJSftW1CWbOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一次：是update，根据ID更新线索的基本信息"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnjmFlMHIqp7OwVi96ohuOIc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 线索跟进"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnm6FPxH2skZHLPZbiJFABD1": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 事务管理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnw2kEPfGNXjQkJFdrTQT22d": {
+   "type": "image",
+   "align": "left",
+   "src": "e60fa1c106f7d55206a96572.webp",
+   "width": 2550,
+   "height": 1394,
+   "caption": {}
+  },
+  "doxcncN5M4PJwoRZNlLgnnEKWjf": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "#spring事务管理日志\nlogging: \n  level: \n    org.springframework.jdbc.support.JdbcTransactionManager: debug"
+   },
+   "runs": {
+    "0": "*0|1+e*0*1+9*0|1+1*0+2*0*1+7*0|1+1*0+4*0*1+3*0+1n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBoncoexx9cCbivB38OKteg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.controller，增加如下 ClueController"
+   },
+   "runs": {
+    "0": "*0+2*0*1+m*0+6*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnW7LuIKncSDEG3VXCWjsS6d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 跟进线索\n *\n * @param clue 线索信息\n * @return Result\n */\n@PutMapping\npublic Result trackClue(@RequestBody Clue clue) {\n    log.info(\"跟进线索: {}\", clue);\n    clueService.trackClue(clue);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+j*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+b*0*1|1+1*0+1d*0*1|1+1*0+v*0*1|1+1*0+w*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWxAF4eEsbdj52OwpDM0K5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：扩展字段，在数据库表中是不存在这个字段的，所以需要在扩展字段 assignName 上加上注解 @TableField(exist=false)"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+v*0*3*2+a*0*2+7*0*3*2+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnff9b8XDtAVciPIx3AjS8he": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这时候我们需要用到一个对象，ThreadLocal（线程局部变量），他可以做到在一个线程中共享数据，如下图所示"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcntXnJOSGADZ7ujRuK1DC2Ef": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 事务介绍"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn2N1HNRkXaDEHTCRDcvDSGg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "系统会将线索分配给某个具体的员工进行跟进，员工通过多次电话沟通确认转化意向，转化成功的变成商机，转化失败的进入伪线索池"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnBzIDRib9JuxHBC21nTUbUf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 具体操作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnC0JCcV5SQEF1qNk3kSGPVc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 查询回显"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn1amw8t0fpiIBYewB47py8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前我们实现的线索跟进功能中，操作了两次数据库"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnYeRsHcClkaqco8tOZrYbKe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果查询返回的字段名与实体的属性名可以直接对应上，用resultType "
+   },
+   "runs": {
+    "0": "*0+q*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniIZsea3MeCemeCLSZDrzTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就重启服务，打开浏览器，来做一个测试："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnFVeJrloCDZhAxSCx89bQ5f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 测试"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnCf94oWzcOfeRFbDrm1d9ye": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "添加线索跟进记录"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnke1Rm3qwlcxJUGywgyuThd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法上：当前方法交给spring进行事务管理"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn7zB19R3g4lXWE8D9wbR7Eg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改实体类 Clue，在其中增加属性 List<ClueTrackRecord> trackRecords，用于封装线索的根据明细"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+4*0+9*0*1*2+y*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn7hQUxWHIW8gcDFYckVsFNY": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "企业发布课程，然后通过各种活动进行推广，进而收集线索，将线索录入到系统中"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnCammRWsg0UWirBTyOU5klc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们再打开数据库，看看表结构中的数据是否正常"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnJpdgtiKlP0oZXmBHJ3VNNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上面的绿色部分为线索的基本信息，蓝色部分为线索的跟进记录列表"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnKJ7vPmREofwWJemJPoKEWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线索跟进是指，管理员将线索分配给指定的线索专员后，线索专员会及时跟进这个线索的情况，并将跟进情况记录在跟进记录表中"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnoNhKLqEc3hEbZy3KNdWRQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "public void remove()          移除当前线程的线程局部变量"
+   },
+   "runs": {
+    "0": "*0*1*2+k*0*1+1*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn5h4urOnTCSESeeHiWMEIFq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们依然可以考虑使用 Clue 实体类，来封装上述接口请求的数据，但是有一个属性 record 在Clue中，并没有对应的属性可以封装"
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+q*0*1+6*0+2*0*1+4*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnZhQcC41QCiZsMCVjvzxpcc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "  需求说明"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnmJ3VtKiSWLWEev9iXedcuz": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn3GiGR0mppzCjDWYsqmjqnb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7）在实体类Clue中增加扩展字段 assignName，用于封装归属人姓名"
+   },
+   "runs": {
+    "0": "*0+i*0*1+a*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3nofH5lqHh7M253P7dAAhd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnDCEvmR6ymXGObBd9FdNMmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档，我们可以看到请求参数的格式如下： "
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnUAwdVn2sC8iC30dK678A3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在查询回显的时候，我们既需要查询线索的基本信息，还需要查询线索的跟进记录列表，将其展示在跟进历史的表格中"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnZjbRQBeNU2TMCuLilISoXc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n/**\n * 线索跟进记录实体类\n */\n@Data\n@TableName(\"clue_track_record\")\npublic class ClueTrackRecord {\n    @TableId\n    private Integer id; // 跟进记录id, 主键\n    private Integer clueId; // 线索id，关联线索id\n    private Integer userId; // 跟进人id，关联用户id\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private String record; // 跟进记录\n    private LocalDateTime nextTime; // 下次跟进时间\n    private Integer type; // 跟进类型, 1:正常跟进、0:伪线索\n    private Integer falseReason; // 伪线索原因, 1:空号、2:停机、3:竞品、4:无法联系、5:其他\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n}"
+   },
+   "runs": {
+    "0": "*0|9+89*0*1+3*0|1+1*0*1+c*0|1+1*0*1+3*0|5+2b*0+o*0*1+d*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+n*0*1+14*0|1+1*0*1+4*0+n*0*1+7*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+m*0*1+l*0|1+1*0*1+4*0+t*0*1+10*0|1+1*0*1+4*0+t*0*1+6*0|1+2*0+12*0*1+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmsNOzaE2rN6h3567z7JBNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增加如下方法:"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnsNWLMpRafLrIn9PNYdEVJf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 获取当前登录用户"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn3Fz7BLUQQarzCWnNTqysVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过页面原型以及需求文档，我们可以分析出线索管理模块会涉及两张表，分别是：线索表、线索跟进记录表，具体的表结构如下："
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnw1wVTBPgMp8tG4KHXAkcqb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解线索,商机,客户的三者的关系"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnzt5TwkNt9oaT0tqXwh3bKh": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.util;\n\n/**\n * 操作当前登录用户信息\n */\npublic class UserHoler {\n\n    // 当前登录用户\n    private static ThreadLocal<Integer> CURRENT_USER = new ThreadLocal<>();\n\n    // 设置当前登录用户\n    public static void setCurrentUser(Integer userId) {\n        CURRENT_USER.set(userId);\n    }\n\n    // 获取当前登录用户\n    public static Integer getCurrentUser() {\n        return CURRENT_USER.get();\n    }\n\n    // 移除当前登录用户\n    public static void removeCurrentUser() {\n        CURRENT_USER.remove();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+3*0|1+1*0*1+d*0|1+1*0*1+3*0|3+r*0+4*0*1+9*0|1+1*0*1+4*0+10*0*1+d*0|2+o*0+4*0*1+b*0|1+1*0*1+4*0|1+1g*0+8*0*1+c*0|3+l*0+4*0*1+b*0|1+1*0*1+4*0|1+15*0+f*0*1+c*0|3+f*0+4*0*1+b*0|1+1*0*1+4*0|1+15*0+8*0*1+c*0|2+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlntSOSVI0kZwbtPhgOutAf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnCM5nfBO90qqxhRy57Dn9Xb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）ClueController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnFkIofTvaNOMlaOVnplKBAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据数据表，生成对应的接口，放到 qk-management 模块的 com.itheima.mapper 包中"
+   },
+   "runs": {
+    "0": "*0+h*0*1+d*0+5*0*1+i*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVJOXSgNJ0vp9IV6wA3ORKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个请求参数中，既包括线索的基本信息，还包括线索的跟进记录信息。上述的 绿色部分就是线索的基本信息，蓝色部分就是线索的跟进记录信息。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnZ27uqWUzwYBWGL3Mr498pf": {
+   "type": "image",
+   "align": "left",
+   "src": "8273ca9e3139276a08ed6ae5.webp",
+   "width": 2551,
+   "height": 1387,
+   "caption": {}
+  },
+  "doxcnfk5fT9GvceaimBWLkrIQCe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn92m5G8Pv4V3fEL6Kt3qXZg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn9LuNliR06zMkUwJOD9ICmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们继续轻客管家项目功能的开发，这里主要要完成的是线索管理、商机管理、客户管理的功能开发"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnvZjXT491Y13qcMDBjQIROg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果查询返回的字段名与实体的属性名对应不上，或实体属性比较复杂，可以通过resultMap手动封装"
+   },
+   "runs": {
+    "0": "*0+10*0*1+9*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5tJhUS2NJTxhYTCrZbli5c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先执行更新线索的操作，这步执行完毕，就已经更新了 clue 表中的线索数据"
+   },
+   "runs": {
+    "0": "*0+p*0*1+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3oFcH97706BhMIucMoiORe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）ClueController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3xHc37N9oNmHv762uIvfpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线索：线索是未经验证的潜在客户。是与客户初次接触获得的原始信息，比如从B站、抖音、大学宣讲、线下推广等渠道获取到的客户的简单信息（手机号、微信等）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4whzFQ5qvD94L8aNpcZB1b": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6）ClueMapper.xml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnAdQKobXi37X3jGbRW2kMlf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.Clue;\nimport org.apache.ibatis.annotations.Mapper;\n\n@Mapper\npublic interface ClueMapper extends BaseMapper<Clue> {\n}"
+   },
+   "runs": {
+    "0": "*0|8+6a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSlwifwyPcFqeAAZPMfyqxc": {
+   "type": "image",
+   "align": "left",
+   "src": "633fdd8de0df2e008e805074.webp",
+   "width": 2771,
+   "height": 1184,
+   "caption": {}
+  },
+  "doxcnXEQqvsThaWnPEuKNnW29ae": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在后续的流程中（比如在controller、service等），要想获取到当前登录员工的信息，可以直接从ThreadLocal中获取出来就可以了"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcn2Vz5cO8YXVnRnLVymAQJle": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够通过XML完成一对多, 一对一业务操作"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnCpfjGD87i2TaHmYQ6kStfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们要完成的就是线索模块功能实现，具体的页面原型如下："
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFUXfiB8I3mmutbLvDxjQId": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握ThreadLocal完成层与层之间数据共享问题"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcn1jLj1slGM0A53LW4tIAdOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们来做一个测试 。 我们可以在代码中，人为在线索跟进的service层的方法中，构造一个错误："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnGQcHAdwMrZiGQFntZE9zph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以重新启动服务，打开前端页面进行联调测试了。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnGeL57uqBX5qNxBwvsH1sHb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "抛出异常之前，下面所有的代码都不会执行了，插入线索跟进记录，这个操作也不会执行"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnNHiNlA3yksGIJ8JrokgzSf": {
+   "type": "image",
+   "align": "left",
+   "src": "75bbc9b375d01954bdec03a5.webp",
+   "width": 1603,
+   "height": 837,
+   "caption": {}
+  },
+  "doxcnOc0mUI4lB8i04ef0btWLMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要想控制这个问题不再出现，就要添加事务，使得执行流程如下图所示"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnsCwOOsX6OKuX7xhZDSpEBH": {
+   "type": "image",
+   "align": "center",
+   "src": "1d5f4adbc063efac2475ecaf.webp",
+   "width": 2555,
+   "height": 1392,
+   "caption": {}
+  },
+  "doxcnufMIAMK9uYQ3TtLi5dvTkg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）编写SQL语句"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnx2795fzIadfrwtzWIJlySe": {
+   "type": "image",
+   "align": "left",
+   "src": "04dc1cb92c55c58095a587d4.webp",
+   "width": 1512,
+   "height": 857,
+   "caption": {}
+  },
+  "doxcn7IJyVGCzepLpLSyZFWvKce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnB4J4PR9aEUPrCXbpPjelah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们再次添加员工，看看控制台输出的日志信息。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnNy9VUveegrnBVYBEOkipNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：可以在application.yml配置文件中开启事务管理日志，这样就可以在控制看到和事务相关的日志信息了"
+   },
+   "runs": {
+    "0": "*0+6*0*1+f*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcna1vIqfwsLnYF1ww67QUB33": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就可以将线索跟进的业务操作，进行事务管理。 具体的SQL如下："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnbkecqHzWSh8jvedhdVdrLb": {
+   "type": "image",
+   "align": "left",
+   "src": "a627a7cb19cb0902879b9a1a.webp",
+   "width": 2114,
+   "height": 807,
+   "caption": {}
+  },
+  "doxcnn20kJOnrjKzWczXCkseRac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档，我们可以看到根据ID查询线索详细信息，最终需要给前端响应的数据格式为："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnoZCn1vfpkhy9UhDEiEMryh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开数据库，我们会看到 clue 表 与 clue_track_record 表中的数据都没有任何变化，这样就保证了数据的一致性、完整性"
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+4*0+5*0*1*2+h*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcntz4SP1wmQHOhbT9TmKC4zm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分配线索，是指管理员需要将 “待分配” 状态的线索分配给指定的 线索专员，来跟进这个线索。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcn39snHq5pqEVO2tM2IE7LKe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnsfJR9rSEogWAZFKaFRgosh": {
+   "type": "image",
+   "align": "center",
+   "src": "f1f43a96e744aad0ed3dae69.png",
+   "width": 1556,
+   "height": 293,
+   "caption": {}
+  },
+  "doxcn0VIwmcyEGuoyJ157fSkUic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是我们不允许出现的一个情况，因为这属于一个业务操作，也就是两个表中数据要么都成功，要么都失败，而不能出现有成功又失败的情况"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnheUgAKneUwDK93VzKqCz2J": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开浏览器，进行前后端联调测试。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnqLr1AwWTIekeYpzajuNLyh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在拦截器中，我们之前已经完成了令牌的解析，那么我们可以将解析后的结果（当前登录用户的ID）存储到ThreadLocal中"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcnwvBkuz966BAQMs6rRHi23e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 线索列表\n *\n * @param cluePage     分页参数\n * @param clueQueryDto 查询参数\n * @return 查询结果\n */\nPage<Clue> listClues(Page<Clue> cluePage, ClueQueryDto clueQueryDto);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+7*0|1+1*0*1+2*0|1+1*0*1+r*0|1+1*0*1+r*0|1+1*0*1+f*0|1+1*0*1+3*0|1+1*0+1x"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzx8HnAGzTQ6MhwBWbMO5ue": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbOerVn9FtexPzPjXz6xmTd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id主键属性就使用 <id property=\"id\" column=\"id\"/> 标签"
+   },
+   "runs": {
+    "0": "*0*1+2*0+8*0*1+v*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndEfPmBfWbtuSEyaNmcWxZc": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "/**\n * 线索实体类\n */\n@Data\npublic class Clue {\n    private Integer id; // 线索id, 主键\n    private String phone; // 手机号\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private Integer activityId; // 活动信息，关联活动的id\n    private String name; // 客户姓名\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // qq号\n    private Integer userId; // 归属人id，关联用户id\n    private Integer status; // 线索状态，1:待分配, 2:跟进中, 3:伪线索, 4:转为商机\n    private Integer subject; // 意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维\n    private Integer level; // 意向等级, 1:近期学习、2:打算学习(考虑中)、3:进行了解、4:打酱油\n    private LocalDateTime nextTime; // 下次跟进时间\n    private LocalDateTime createTime; // 创建时间\n    private LocalDateTime updateTime; // 修改时间\n\n    //扩展字段\n    @TableField(exist = false)\n    private String assignName; //归属人姓名\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|3+r*0+o*0*1+b*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+s*0*1+f*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+o*0*1+z*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+n*0*1+14*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+y*0*1+7*0|1+1*0*1+4*0+y*0*1+7*0|2+2*0*1*2+a*0|1+1*0*2+u*0|1+1*0*1*2+4*0*2+r*0*1*2+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn58O3DIg0yjYHsKD6mxox1g": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnggcubenbIzD7HP8EtNXIPe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）修改实体类，封装响应结果"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnhD1FPnJfZATfmQVPEIUiSf": {
+   "type": "image",
+   "align": "left",
+   "src": "ef8636375bc3c90f5e8a6091.png",
+   "width": 2444,
+   "height": 950,
+   "caption": {}
+  },
+  "doxcn7ByqoybECB4bhw7Yw0liYc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n/**\n * 跟进线索\n *\n * @param clue 线索信息\n */\nvoid trackClue(Clue clue);"
+   },
+   "runs": {
+    "0": "*0*1|6+14*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnKZvyS9M5nfUVpUNTeuwdoP": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"id\": 37,\n    \"phone\": \"15508761231\",\n    \"channel\": 1,\n    \"activityId\": 1,\n    \"name\": \"卫丹\",\n    \"gender\": 2,\n    \"age\": 24,\n    \"wechat\": \"wxweidan1212\",\n    \"qq\": \"8450313640\",\n    \"userId\": 12,\n    \"status\": 2,\n    \"subject\": 1,\n    \"level\": 2,\n    \"nextTime\": \"2025-05-22 12:00:00\",\n    \"record\": \"了解了一下IT行业的就业前景\"\n}"
+   },
+   "runs": {
+    "0": "*0|1+2*0*1+d*0|1+1*0*1+r*0|1+1*0*1+h*0|1+1*0*1+k*0|1+1*0*1+h*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+t*0|1+1*0*1+n*0|1+1*0*1+h*0|1+1*0*1+g*0|1+1*0*1+h*0|1+1*0*1+f*0|1+1*0*1+12*0|1+1*0*2+u*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(186,206,253,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSrOroRjDW1Dv1LEOV78tIh": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic PageResult<Clue> listClues(ClueQueryDto clueQueryDto) {\n    Page<Clue> page = new Page<>(clueQueryDto.getPage(), clueQueryDto.getPageSize());\n    page = this.baseMapper.listClues(page, clueQueryDto);\n    return new PageResult<Clue>(page.getTotal(), page.getRecords());\n}"
+   },
+   "runs": {
+    "0": "*0|5+7y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcng4o3ISAKZp80JU4X7mivBf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据ID查询线索详细信息\n * @param id 线索ID\n * @return 线索详细信息\n */\n@GetMapping(\"/{id}\")\npublic Result getClueById(@PathVariable Integer id) {\n    log.info(\"根据ID查询线索详细信息, id: {}\", id);\n    Clue clue = clueService.getClueById(id);\n    return Result.success(clue);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+f*0|1+1*0*1+h*0|1+1*0*1+h*0|1+1*0*1+3*0|3+24*0+4*0*1+3*0|2+28*0+i*0*1+7*0|1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn85LQxmqIjvMC0vJEp9rHkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思考1：在每一次业务请求的过程中，前端携带的内容中是否包含有用户信息？"
+   },
+   "runs": {
+    "0": "*0*1*2+z"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWnvGE7CkF8tQY2ga5gVnIe": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "SELECT\n    c.id,\n    c.phone,\n    c.channel,\n    c.activity_id,\n    c.name,\n    c.gender,\n    c.age,\n    c.wechat,\n    c.qq,\n    c.user_id,\n    c.status,\n    c.subject,\n    c.level,\n    c.next_time,\n    c.create_time,\n    c.update_time,\n    tr.id tr_id,\n    tr.clue_id tr_clue_id,\n    tr.user_id tr_user_id,\n    tr.subject tr_subject,\n    tr.level tr_level,\n    tr.record tr_record,\n    tr.next_time tr_next_time,\n    tr.type tr_type,\n    tr.false_reason tr_false_reason,\n    tr.create_time tr_create_time,\n    u2.name tr_assign_name\nFROM clue c\nLEFT JOIN clue_track_record tr ON c.id = tr.clue_id\nLEFT JOIN user u2 ON tr.user_id = u2.id\nWHERE c.id = 8\nORDER BY tr.create_time DESC"
+   },
+   "runs": {
+    "0": "*0|w+i5*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnue8UMvePQWfVB60mm1W6Us": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们点击线索列表中的 \"添加线索\" 按钮，就可以录入线索。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnG9lXa4Y3mKsI5yeGzlsSoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果查询参数，比较多，建议定义实体类进行封装，便于统一维护和管理。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnjn2yrAnPiFKgW4whmv4dHd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 分配线索\n *\n * @param clueId 线索ID\n * @param userId 用户ID\n * @return Result\n */\n@PutMapping(\"/assign/{clueId}/{userId}\")\npublic Result assignClue(@PathVariable Integer clueId, @PathVariable Integer userId) {\n    log.info(\"分配线索: 线索ID={}, 用户ID={}\", clueId, userId);\n\n    // 查询线索是否存在\n    Clue clue = new Clue();\n    clue.setId(clueId);\n    clue.setStatus(2); // 待跟进\n    clue.setUserId(userId); // 设置归属人ID\n    clue.setUpdateTime(LocalDateTime.now()); // 更新时间\n\n    // 保存更新后的线索信息\n    clueService.updateById(clue);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+l*0*1|1+1*0+l*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+14*0*1|1+1*0+2e*0*1|1+1*0+1j*0*1|2+2*0+f*0*1|1+1*0+r*0*1|1+1*0+n*0*1|1+1*0+t*0*1|1+1*0+12*0*1|1+1*0+1g*0*1|2+2*0+h*2|1+1*2+4*2*3+b*2+i*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkZodlYR3r2Iew42Z0MzNjl": {
+   "type": "callout",
+   "children": [
+    "doxcnDYjwgGCsrh4dGwbYMtxaFg"
+   ],
+   "emoji_value": "1f388",
+   "align": "left"
+  },
+  "doxcnpiR4qkaICXcKXATxsaUhmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "事务控制主要三步操作：开启事务、提交事务/回滚事务"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnbNiGgn8XNf9nl1SJondjQT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么对于我们接下来，要完成的线索跟进功能来说，其实需要分为两步实现："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnyfaM5F4eiJFTFufkBBIibb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据ID查询线索详细信息\n * @param id 线索ID\n * @return 线索详细信息\n */\nClue getClueById(Integer id);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+f*0|1+1*0*1+h*0|1+1*0*1+h*0|1+1*0*1+3*0|1+1*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnQ9buYu6EZNpWxB22E0Vhxc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "根据ID更新线索基本信息"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnDsXP6xmxOxzO5YZ5NMt2Ql": {
+   "type": "image",
+   "align": "left",
+   "src": "9e25ddcdb55c2716dd83274f.webp",
+   "width": 2307,
+   "height": 1281,
+   "caption": {}
+  },
+  "doxcnQi5h7GNFjuHxhWvDsAyl1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上述实现的线索跟进的功能中，一旦在更新线索基本信息后出现异常。 我们就会发现，线索信息更新成功，但是线索跟进记录保存失败，造成了数据的不完整不一致"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "doxcnW5LHxFLuZbGt9S1xxKnVgb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2iubRMaaTJ1fZjFpSUKFGg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "业务介绍"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnGHpeMKMKL5ZOeRXroi97Kb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "备注说明对应于跟进记录 record 。（subject，level，nexttime没有值，就不需要指定）"
+   },
+   "runs": {
+    "0": "*0+c*0*1+6*0+3*0*1+7*0+1*0*1+5*0+1*0*1+8*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHt9UQQKyKFCNtwzAnef8fd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnllwjMPrBXjBCbLy4Qo3YXc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）MarkFalseClueDto"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnEPWRkUNJMohguVmOP9Vp7d": {
+   "type": "image",
+   "align": "left",
+   "src": "14e6c7c48076164e1133ab50.webp",
+   "width": 2551,
+   "height": 1346,
+   "caption": {}
+  },
+  "doxcndRA1CLpxjDd0hZQyqOrOPd": {
+   "type": "code",
+   "children": [],
+   "language": "C++",
+   "align": "",
+   "text": {
+    "0": "package com.qk.dto;\n\nimport lombok.Data;\n\n/**\n * 标记伪线索的DTO\n */\n@Data\npublic class MarkFalseClueDto {\n    /**\n     * 伪线索原因, 1:空号、2:停机、3:竞品、4:无法联系、5:其他\n     */\n    private Integer reason;\n    /**\n     * 备注信息\n     */\n    private String remark;\n}"
+   },
+   "runs": {
+    "0": "*0|4+16*0*1+3*0|1+1*0*1+c*0|1+1*0*1+3*0|3+13*0+4*0*1+3*0|1+1*0*1+14*0|1+1*0*1+7*0|1+1*0*1+4*0|1+o*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmthntw3RY40I7dPJQsDXRe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 伪线索\n *\n * @param id 线索ID\n * @param markFalseClueDto 伪线索信息\n */\nvoid markFalseClue(Integer id, MarkFalseClueDto markFalseClueDto);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+6*0|1+1*0*1+2*0|1+1*0*1+h*0|1+1*0*1+w*0|1+1*0*1+3*0|1+1*0+1u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnP3QScrQjIzvWBZAP4VOJg5": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnPz8HppVzj8WIXLwmbeTfhc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6）ClueMapper.xml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnzTzO1sZvCvSBA8ZN7pskuh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 将线索标记为伪线索\n *\n * @param id 线索id\n * @param markFalseClueDto 伪线索\n */\n@PutMapping(\"/false/{id}\")\npublic Result markFalseClue(@PathVariable Integer id, @RequestBody MarkFalseClueDto markFalseClueDto) {\n    log.info(\"将线索标记为伪线索, id: {}, {}\", id, markFalseClueDto);\n    clueService.markFalseClue(id, markFalseClueDto);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+c*0|1+1*0*1+2*0|1+1*0*1+h*0|1+1*0*1+u*0|1+1*0*1+3*0|3+3o*0+4*0*1+3*0|2+2z*0+i*0*1+7*0|1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJEWQmoVkWIatDGW5tqCiqc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Transactional(rollbackFor = Exception.class)\n@Override\npublic void markFalseClue(Integer id, MarkFalseClueDto markFalseClueDto) {\n    // 1. 修改线索状态为\"伪线索\"\n    Clue clue = new Clue();\n    clue.setId(id);\n    clue.setStatus(4); // 状态值 4 表示伪线索\n    clue.setUpdateTime(LocalDateTime.now());\n    this.updateById(clue);\n\n    // 2. 添加跟进记录\n    ClueTrackRecord trackRecord = new ClueTrackRecord();\n    trackRecord.setClueId(id);\n    trackRecord.setUserId(UserHoler.getCurrentUser()); // 当前登录用户ID\n    trackRecord.setType(0); // 类型 0 表示伪线索\n    trackRecord.setFalseReason(markFalseClueDto.getReason());\n    trackRecord.setRecord(markFalseClueDto.getRemark());\n    trackRecord.setCreateTime(LocalDateTime.now());\n    clueTrackRecordMapper.insert(trackRecord);\n}"
+   },
+   "runs": {
+    "0": "*0|3+3n*0+4*0*1+i*0|1+1*0*1+4*0|2+18*0+n*0*1+e*0|1+1*0*1+4*0+x*0*1+3*0|3+x*0+4*0*1+c*0|1+1*0*1+4*0|2+2c*0+10*0*1+e*0+5*0*1+b*0|1+1*0*1+4*0+o*0*1+d*0|1+1*0*1+4*0|2+37*0+18*0*1+3*0|2+1g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndMGpnPKq7i8Bp1qnBiRBRh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 查询线索池列表\n *\n * @param cluePoolDto 查询参数\n * @return 线索列表\n */\nPageResult<Clue> getPoolClues(CluePoolDto cluePoolDto);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+a*0|1+1*0*1+2*0|1+1*0*1+q*0|1+1*0*1+f*0|1+1*0*1+3*0|1+1*0+1j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnq7EtPyiClch9RUrZMrqOwh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 查询线索池列表\n *\n * @param cluePoolDto 查询参数\n * @return\n */\n@GetMapping(\"/pool\")\npublic Result getPoolClues(CluePoolDto cluePoolDto) {\n    log.info(\"查询线索池列表,  {}\", cluePoolDto);\n    PageResult<Clue> pageResult = clueService.getPoolClues(cluePoolDto);\n    return Result.success(pageResult);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+a*0|1+1*0*1+2*0|1+1*0*1+q*0|1+1*0*1+a*0|1+1*0*1+3*0|3+24*0+4*0*1+3*0|2+31*0+i*0*1+7*0|1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhVNOKdUEMzEZ9iy2BYIQfe": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.qk.entity;\n\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\nimport java.util.List;\n\n/**\n * 商机实体类\n */\n@Data\n@TableName(\"business\")\npublic class Business {\n    private Integer id; // 商机id, 主键\n    private String name; // 客户姓名\n    private String phone; // 手机号\n    private Integer gender; // 性别，1:男, 2:女\n    private Integer age; // 年龄\n    private String wechat; // 微信号\n    private String qq; // qq号\n    private Integer subject; // 意向学科，1:AI智能应用开发(java), 2:AI大模型开发(python)，3:AI鸿蒙开发，4:AI大数据，5:AI嵌入式，6:AI测试，7:AI运维\n    private Integer courseId; // 意向课程, 课程id\n    private Integer degree; // 学历, 1:高中、2:中专、3:大专、4:本科、5:硕士、6:博士、7:其他\n    private Integer jobStatus; // 在职情况, 1: 在职, 0: 离职\n    private Integer channel; // 渠道来源，1:线上活动, 2:推广介绍\n    private String remark; // 备注\n    private Integer status; // 商机状态，1:待分配, 2:待跟进, 3:跟进中, 4:回收, 5:转客户\n    private Integer userId; // 归属人id，关联用户id\n    private Integer clueId; // 归属线索id\n    private LocalDateTime nextTime; // 下次跟进时间\n    @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n    @TableField(fill = FieldFill.INSERT_UPDATE)\n    private LocalDateTime updateTime; // 修改时间\n}"
+   },
+   "runs": {
+    "0": "*0|8+5t*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|4+1i*0+o*0*1+b*0|1+1*0*1+4*0+l*0*1+7*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+o*0*1+e*0|1+1*0*1+4*0+l*0*1+5*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+p*0*1+2a*0|1+1*0*1+4*0+q*0*1+d*0|1+1*0*1+4*0+o*0*1+15*0|1+1*0*1+4*0+r*0*1+l*0|1+1*0*1+4*0+p*0*1+m*0|1+1*0*1+4*0+n*0*1+5*0|1+1*0*1+4*0+o*0*1+14*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+o*0*1+9*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+t*0*1+6*0|1+2*0+12*0*1+7*0|1+1*0*1+4*0+t*0*1+d*0|1+2*0+12*0*1+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "Business \n"
+   }
+  },
+  "doxcnhxDL1kSBiC0hypniMRLVqb": {
+   "type": "image",
+   "align": "left",
+   "src": "735e3b48564734c8a1d14e18.webp",
+   "width": 2538,
+   "height": 1170,
+   "caption": {}
+  },
+  "doxcn6AxDqaZpPfqtBFmUkfr8Ae": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.BusinessTrackRecord;\nimport org.apache.ibatis.annotations.Mapper;\n\n/**\n * 商机跟进记录管理Mapper\n */\n @Mapper\npublic interface BusinessTrackRecordMapper extends BaseMapper<BusinessTrackRecord> {\n}"
+   },
+   "runs": {
+    "0": "*0|6+4y*0*1+3*0|1+1*0*1+h*0|1+1*0*1+3*0|1+1*0*1+1*0|2+2l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "BusinessTrackRecordMapper\n"
+   }
+  },
+  "doxcn9GM6XVYUbXNUMYPGyRFOJg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）准备商机相关的实体类"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnP6URLLyEgU8hQkamyvyZqg": {
+   "type": "image",
+   "align": "left",
+   "src": "10318a8ee7311cd73444766e.webp",
+   "width": 1542,
+   "height": 327,
+   "caption": {}
+  },
+  "doxcnLvioa3Ip7pQaiLwFOlUcMf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "根据ID更新线索的状态为 4 （伪线索）"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnawFHdEp8cPKmgtVrhL5LQg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+2*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncK4i5zX83oguy8GFqTNFkc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnriUDwhBR7lfRyhSQvojr3d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueController"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnxv4VCgTjv110croNwPWg4b": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 伪线索"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnDfmomfdzKrvnJ632uPYR1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "伪线索操作是指该线索没有意向，将其标记为伪线索，后续不再跟进。实现逻辑如下："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnHJRZTgtaJmL4vV9H3HhPXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLsttCCXbcISsIy096botNb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dto;\n\nimport lombok.Data;\n\n/**\n * 标记伪线索的DTO\n */\n@Data\npublic class MarkFalseClueDto {\n    /**\n     * 伪线索原因, 1:空号、2:停机、3:竞品、4:无法联系、5:其他\n     */\n    private Integer reason;\n    /**\n     * 备注信息\n     */\n    private String remark;\n}"
+   },
+   "runs": {
+    "0": "*0|4+1b*0*1+3*0|1+1*0*1+c*0|1+1*0*1+3*0|3+13*0+4*0*1+3*0|1+1*0*1+14*0|1+1*0*1+7*0|1+1*0*1+4*0|1+o*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyelV2kCkO0g6LNQgg2oLQc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 将线索转为商机\n * @param id 线索ID\n */\nvoid convertToBusiness(Integer id);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+a*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+z"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDzkLwUCj90F0lsNjo3aeDd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）ClueServiceImpl"
+   },
+   "runs": {
+    "0": "*0+2*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnaDMNo6ZEhJdD3euPrOZW7c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）准备商机相关表结构"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnAHvBBLDuvexBR8wMLNKtEe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAYjbhgGnPCcktlDizuLzae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在线索跟进的过程中，如果跟进人发现线索有意向，是公司的潜在客户，就可以点击 “转商机” 按钮，将其转为商机 "
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnCv8q35JRQsyBfghbUt2Fpd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcndKW9SD6S21xd8kIlS6CgCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码优化完毕之后，我们重新启动服务测试。就可以看到，可以获取到不同的登录用户信息了。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnKHXCzqsau6AIXiq20BsqZA": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）准备对应的Mapper接口"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnYQmfVGT71JgS8shmGDGHZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneFwxlMBj0Ep81hmMX3UAUg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<select id=\"getPoolClues\" resultType=\"com.itheima.entity.Clue\">\n    SELECT c.*, a.name AS activityName FROM clue c LEFT JOIN activity a ON c.activity_id = a.id\n    <where>\n        <if test=\"cluePoolDto.clueId != null\">AND c.id = #{cluePoolDto.clueId}</if>\n        <if test=\"cluePoolDto.phone != null and cluePoolDto.phone != ''\">AND c.phone LIKE CONCAT('%',\n            #{cluePoolDto.phone}, '%')\n        </if>\n        <if test=\"cluePoolDto.channel != null\">AND c.channel = #{cluePoolDto.channel}</if>\n       \n    </where>\n    ORDER BY c.update_time DESC\n</select>"
+   },
+   "runs": {
+    "0": "*0|9+e6*0*1+4*0|2+15*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzqTUI7dY8BIC0QUDemiNxh": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.Business;\nimport org.apache.ibatis.annotations.Mapper;\n\n/**\n * 商机管理Mapper\n */\n @Mapper\npublic interface BusinessMapper extends BaseMapper<Business> {\n}"
+   },
+   "runs": {
+    "0": "*0|6+4n*0*1+3*0|1+1*0*1+d*0|1+1*0*1+3*0|1+1*0*1+1*0|2+1z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "BusinessMapper\n"
+   }
+  },
+  "doxcn35SvMfBBtoVWdZU6TOSesb": {
+   "type": "image",
+   "align": "left",
+   "src": "40cf27e083423a3ffca1a13b.webp",
+   "width": 2133,
+   "height": 719,
+   "caption": {}
+  },
+  "doxcnB7F3L56Ihu5MSXe3J1HNLh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）ClueMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnEO6kL7y0jrbdrdzrFtvAEf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 查询线索池列表\n */\nPage<Clue> getPoolClues(Page<Clue> page, CluePoolDto cluePoolDto);"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+a*0|1+1*0*1+3*0|1+1*0+1u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSLTl4WQ2gv9jV44WKQDmlg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 将线索转为商机\n *\n * @param id 线索ID\n * @return 操作结果\n */\n@PutMapping(\"/toBusiness/{id}\")\npublic Result convertToBusiness(@PathVariable Integer id) {\n    log.info(\"将线索转为商机, id: {}\", id);\n    clueService.convertToBusiness(id);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+a*0*1|1+1*0+2*0*1|1+1*0+h*0*1|1+1*0+f*0*1|1+1*0+3*0*1|1+1*0+v*0*1|1+1*0+1n*0*1|1+1*0+10*0*1|1+1*0+12*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnXSqriw1nSKVKjPEwveK0jf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）CluePoolDto"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn3NthLpbp0Gh6RD7DfdC7nf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn8Qfaxol8TuaAZqzwt5BXEf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "添加一条跟进记录，跟进的类型type为0，表示伪线索；图中的伪线索的原因对应于 falseReason"
+   },
+   "runs": {
+    "0": "*0+e*0*1+4*0+m*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKBK59H88V9UDun8TxMBaBb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）ClueService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntszWo2VMiwnblIjS1gv1Mc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\n@Transactional(rollbackFor = Exception.class)//指定哪些异常进行回滚\npublic void trackClue(Clue clue) {\n    // 更新线索状态为“跟进中”（假设状态值为3）\n    clue.setStatus(3); // 跟进中\n    clue.setUpdateTime(LocalDateTime.now()); // 更新时间\n    this.updateById(clue);\n\n    // 添加跟进记录\n    ClueTrackRecord trackRecord = new ClueTrackRecord();\n    trackRecord.setClueId(clue.getId());\n    trackRecord.setUserId(UserHoler.getCurrentUser());\n    trackRecord.setSubject(clue.getSubject());\n    trackRecord.setLevel(clue.getLevel());\n    trackRecord.setRecord(clue.getRecord());\n    trackRecord.setNextTime(clue.getNextTime());\n    trackRecord.setType(1); // 正常跟进\n    trackRecord.setCreateTime(LocalDateTime.now());\n    clueTrackRecordMapper.insert(trackRecord);\n}"
+   },
+   "runs": {
+    "0": "*0|1+a*0+19*0*1+c*0|2+10*0+4*0*1+o*0|1+1*0*1+4*0+j*0*1+6*0|1+1*0*1+4*0+x*0*1+3*0+5*0*1+7*0|1+1*0*1+4*0|2+o*0+4*0*1+9*0|1+1*0*1+4*0|2+2m*0+4*0*2+w*0*1*2+e*0*2+4*0|5+55*0+s*0*1+7*0|1+1*0*1+4*0+14*0*1+3*0|2+1g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIaVborkhJFCR7xTQzjj4Mb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 商机表\ncreate table business (\n  id int unsigned not null primary key auto_increment comment '线索id, 主键',\n  name varchar(20) comment '客户姓名',\n  phone char(11) not null unique comment '手机号',\n  gender tinyint unsigned comment '性别，1:男, 2:女',\n  age tinyint unsigned comment '年龄',\n  wechat varchar(30) comment '微信号',\n  qq varchar(15) comment 'qq号',\n  subject tinyint unsigned comment '意向学科，1:ai智能应用开发(java), 2:ai大模型开发(python)，3:ai鸿蒙开发，4:ai大数据，5:ai嵌入式，6:ai测试，7:ai运维',\n  course_id int unsigned comment '意向课程, 课程id',\n  degree tinyint unsigned comment '学历, 1:高中、2:中专、3:大专、4:本科、5:硕士、6:博士、7:其他',\n    job_status tinyint unsigned comment '在职情况, 1: 在职, 0: 离职',\n  channel tinyint unsigned not null comment '渠道来源，1:线上活动, 2:推广介绍',\n  remark varchar(50) comment '备注',\n  status tinyint unsigned not null default '1' comment '商机状态，1:待分配, 2:待跟进, 3:跟进中, 4:回收, 5:转客户',\n  user_id int unsigned comment '归属人id，关联用户id',\n  clue_id int unsigned comment '归属线索id',\n  next_time datetime comment '下次跟进时间',\n  create_time datetime not null comment '创建时间',\n  update_time datetime not null comment '修改时间'\n) comment '商机表';\n\n-- 商机跟进记录表\ncreate table business_track_record (\n  id int unsigned primary key auto_increment comment '跟进记录id, 主键',\n  business_id int unsigned not null comment '商机id，关联商机id',\n  user_id int unsigned not null comment '跟进人id，关联用户id',\n  track_status tinyint unsigned not null comment '跟进状态, 1:接通, 2:拒绝, 3:无人接听',\n  key_items varchar(50) comment '沟通重点',\n  next_time datetime comment '下次跟进时间',\n  record varchar(50) comment '沟通纪要',\n  create_time datetime not null comment '创建时间'\n) comment '商机跟进记录表';\n"
+   },
+   "runs": {
+    "0": "*0|k+sa*0+v*0*1+1*0|e+ek"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUnemebFdIVWyfvROfj6Ngg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 线索池"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcngLQkKgh3mroq2I8J5phUAb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 转商机"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnFEadclujBlXs9Aqx5aGDDb": {
+   "type": "image",
+   "align": "left",
+   "src": "e6541166ee235b21a1b1d6f0.webp",
+   "width": 2553,
+   "height": 1394,
+   "caption": {}
+  },
+  "doxcnOZIyDS05i1ayfPcoSo0bNw": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Autowired\nprivate BusinessMapper businessMapper;\n\n@Transactional(rollbackFor = Exception.class)\n@Override\npublic void convertToBusiness(Integer id) {\n    // 1. 修改线索信息\n    Clue clue = this.getById(id);\n    clue.setStatus(5); //转为商机\n    clue.setUpdateTime(LocalDateTime.now());\n    this.updateById(clue);\n\n    // 2. 创建商机信息\n    Business business = BeanUtil.copyProperties(clue, Business.class);\n    business.setId(null); //  设置商机ID为空, 表示为新增商机, 主键自动增长\n    business.setUserId(null); //  设置商机归属人为空\n    business.setNextTime(null); //  设置下次联系时间为空\n    business.setStatus(1);\n    business.setClueId(clue.getId());\n    business.setCreateTime(LocalDateTime.now());\n    business.setUpdateTime(LocalDateTime.now());\n\n    // 3. 插入商机记录\n    businessMapper.insert(business);\n}"
+   },
+   "runs": {
+    "0": "*0|6+47*0+4*0*1+c*0|1+1*0*1+4*0|1+u*0+n*0*1+6*0|1+1*0*1+4*0|3+1x*0+4*0*1+c*0|1+1*0*1+4*0|1+1v*0+q*0*1+t*0|1+1*0*1+4*0+q*0*1+d*0|1+1*0*1+4*0+s*0*1+e*0|1+1*0*1+4*0|5+4g*0+4*0*1+c*0|1+1*0*1+4*0|1+x*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSGQcXyrRXiP9za7MUGVIUh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic PageResult<Clue> getPoolClues(CluePoolDto cluePoolDto) {\n    Page<Clue> page = new Page<>(cluePoolDto.getPage(), cluePoolDto.getPageSize());\n    page = baseMapper.getPoolClues(page, cluePoolDto);\n    return new PageResult<>(page.getTotal(), page.getRecords());\n}"
+   },
+   "runs": {
+    "0": "*0|5+7q*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniJnBXLR8rZBvyQNEou9ZFd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）ClueController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn47dk4fPvXiSzzBRh3eJnRd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dto;\n\nimport lombok.Data;\n\n@Data\npublic class CluePoolDto {\n    private Integer clueId;\n    private String phone;\n    private Integer channel;\n    private Integer page = 1;\n    private Integer pageSize = 10;\n}"
+   },
+   "runs": {
+    "0": "*0|b+6c*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn4RbVchk38sUapyr0uAsAbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-entity 模块的 com.itheima.entity 包中，添加如下两个实体类"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+9*0+5*0*1*2+i*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn6OsCsIsuhGeJZn49EjhbIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，重启服务，测试："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnzJJ4vjzuc9R3couDTKIfkb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.qk.entity;\n\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n/**\n * 商机跟进记录实体类\n */\n@Data\n@TableName(\"business_track_record\")\npublic class BusinessTrackRecord {\n    private Integer id; // 跟进记录id, 主键\n    private Integer businessId; // 商机id，关联商机id\n    private Integer userId; // 跟进人id，关联用户id\n    private Integer trackStatus; // 跟进状态, 1:接通, 2:拒绝, 3:无人接听\n    private String keyItems; // 沟通重点\n    private LocalDateTime nextTime; // 下次跟进时间\n    private String record; // 沟通纪要\n     @TableField(fill = FieldFill.INSERT)\n    private LocalDateTime createTime; // 创建时间\n    //扩展 - 跟进人姓名\n    @TableField(exist = false)\n    private String assignName;\n}"
+   },
+   "runs": {
+    "0": "*0|7+56*0*1+3*0|1+1*0*1+c*0|1+1*0*1+3*0|4+26*0+o*0*1+d*0|1+1*0*1+4*0+s*0*1+e*0|1+1*0*1+4*0+o*0*1+f*0|1+1*0*1+4*0+t*0*1+r*0|1+1*0*1+4*0+p*0*1+7*0|1+1*0*1+4*0+w*0*1+9*0|1+1*0*1+4*0+n*0*1+7*0|1+1*0+4*0*1+1*0+t*0*1+6*0|1+2*0*1+4*0+y*0*1+7*0|1+1*0*1+g*0|1+1*0*1+4*0|2+1m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "BusinessTrackRecord \n"
+   }
+  }
+ }
+}

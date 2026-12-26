@@ -1,0 +1,136 @@
+{
+ "page": "Au5JdBvE8o111RxdHQpcydGRn8c",
+ "blocks": {
+  "doxcn5GJihXZ2WtNXREuAjD7Qjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk的数据库中插入activity的数据表"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnUcDcyLN1DG4LQLLjNuEwwg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "完成用户剩余的接口"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnXl3q6egt0WtqP0RMOlvSub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnaYJuIOLomtRc9GUqjwTZIc": {
+   "type": "image",
+   "align": "center",
+   "src": "554345999f1f62dac7b65834.webp",
+   "width": 2531,
+   "height": 1285,
+   "caption": {}
+  },
+  "doxcnecO4KiPDW36HmhRiozMbEb": {
+   "type": "image",
+   "align": "center",
+   "src": "ad9d9a863ee4c3eeb6a591ab.webp",
+   "width": 2540,
+   "height": 981,
+   "caption": {}
+  },
+  "Au5JdBvE8o111RxdHQpcydGRn8c": {
+   "type": "page",
+   "children": [
+    "doxcnUcDcyLN1DG4LQLLjNuEwwg",
+    "doxcnORLEczyavhwjixPHgLdyrR",
+    "doxcnaYJuIOLomtRc9GUqjwTZIc",
+    "doxcn5GJihXZ2WtNXREuAjD7Qjc",
+    "doxcnr7L03KdaclOR7xuNOMX5Be",
+    "doxcnlBw330x1Ey0yz7us3I6QPd",
+    "doxcnoNMy4iE2qWRyyfbVSvG1Ye",
+    "doxcnecO4KiPDW36HmhRiozMbEb",
+    "doxcnXl3q6egt0WtqP0RMOlvSub"
+   ],
+   "align": "",
+   "text": {
+    "0": "作业"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnORLEczyavhwjixPHgLdyrR": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "完成活动模块的接口"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnlBw330x1Ey0yz7us3I6QPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后参考接口文档完成功能"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnoNMy4iE2qWRyyfbVSvG1Ye": {
+   "type": "image",
+   "align": "left",
+   "src": "dc5d70eeeb10d94a6a33477e.webp",
+   "width": 374,
+   "height": 546,
+   "caption": {}
+  },
+  "doxcnr7L03KdaclOR7xuNOMX5Be": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 活动表\ncreate table activity (\n  id int unsigned primary key auto_increment comment 'id, 主键',\n  channel tinyint unsigned  not null comment '渠道来源, 1:线上活动, 2:推广介绍',\n  name varchar(20) not null comment '活动名称',\n  start_time datetime not null comment '开始时间',\n  end_time datetime not null comment '结束时间',\n  description varchar(100) not null comment '活动简介',\n  type tinyint unsigned not null comment '活动类型, 1:课程折扣, 2:代金券',\n  discount double(2,1) comment '课程折扣',\n  voucher int unsigned comment '代金券金额（元）',\n  create_time datetime not null comment '创建时间',\n  update_time datetime not null comment '修改时间'\n) comment '活动表';\n\nINSERT INTO activity (id, channel, name, start_time, end_time, description, type, discount, voucher, create_time, update_time) VALUES \n    (1,1,'618-AI训练营折扣','2025-05-31 16:00:00','2025-06-30 15:59:59','618-AI训练营折扣',1,8.5,NULL,'2025-05-14 17:49:58','2025-05-14 17:49:58'),\n    (2,2,'B站推广介绍','2025-05-19 16:00:00','2025-06-05 15:59:59','B站推广介绍-全新课程升级',2,NULL,300,'2025-05-15 10:51:23','2025-05-15 10:51:23'),\n    (3,1,'测试活动1','2025-06-01 00:00:00','2025-06-30 23:59:59','描述1',1,7.5,200,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (4,2,'测试活动2','2025-07-01 00:00:00','2025-07-31 23:59:59','描述2',2,NULL,250,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (5,1,'测试活动3','2025-08-01 00:00:00','2025-08-31 23:59:59','描述3',1,9.0,NULL,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (6,2,'测试活动4','2025-09-01 00:00:00','2025-09-30 23:59:59','描述4',2,6.5,150,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (7,1,'测试活动5','2025-10-01 00:00:00','2025-10-31 23:59:59','描述5',1,8.0,300,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (8,2,'测试活动6','2025-11-01 00:00:00','2025-11-30 23:59:59','描述6',2,NULL,100,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (9,1,'测试活动7','2025-12-01 00:00:00','2025-12-31 23:59:59','描述7',1,7.0,NULL,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (10,2,'测试活动8','2026-01-01 00:00:00','2026-01-31 23:59:59','描述8',2,8.5,200,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (11,1,'测试活动9','2026-02-01 00:00:00','2026-02-28 23:59:59','描述9',1,9.5,250,'2025-05-15 11:09:04','2025-05-15 11:09:04'),\n    (12,1,'暑期超值优惠活动','2025-06-24 16:00:00','2025-07-25 15:59:59','暑期超值优惠活动, 主要是针对于暑期大学生',2,NULL,800,'2025-06-22 14:47:34','2025-06-22 14:47:34');"
+   },
+   "runs": {
+    "0": "*0+1*0+5*0*1|1+1*0+n*0*1|1+1*0+1q*0*1|1+1*0+1w*0*1|1+1*0+17*0*1|1+1*0+1a*0*1|1+1*0+18*0*1|1+1*0+1f*0*1|1+1*0+1r*0*1|1+1*0+12*0*1|1+1*0+16*0*1|1+1*0+1b*0*1|1+1*0+1a*0*1|1+1*0|e+16r*0+41"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

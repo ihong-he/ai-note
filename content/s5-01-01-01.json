@@ -1,0 +1,7441 @@
+{
+ "page": "PacjdUM0xoBiw5xjCzAcS8aXnzb",
+ "blocks": {
+  "MJyTdbkQboVlctx1qLpcZhRInLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Prompt："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MzGaden1goXPyQxWHDncamERnvG": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.4. 下单"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Orw6doSHmoRFnwxPwihc7nAnnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单完成后跳转到支付页面，目前只支持余额支付："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "ZnNWd42gpo8SxAxPCwVc2e17nUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ✅hm-common/src/main/java/com/hmall/common/ 下所有 Java 文件完整"
+   },
+   "runs": {
+    "0": "*0*1+2*0*2+15*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "C8DOd4pE0ot6FQxyE9cc7F4Ynef": {
+   "type": "image",
+   "align": "",
+   "src": "116759cb1e7646925714ba98.webp",
+   "width": 1855,
+   "height": 766,
+   "caption": {}
+  },
+  "REuldZChEotWaBxY6xjczZSvnre": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够创建商品服务、购物车服务"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UZYbdZLJvoAlyGxYoN8cmKQinWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目部署时需要对所有模块一起编译、打包，打成一个 jar 包或 war 包，如下图："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Jzced7Xj5ohCpgxPoqvcEzBinxg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @ApiOperation(\"用户登录接口\")\n    @PostMapping(\"login\")\n    public UserLoginVO login(@RequestBody @Validated LoginFormDTO loginFormDTO){\n        return userService.login(loginFormDTO);\n    }"
+   },
+   "runs": {
+    "0": "*0|4+53*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LepGdvmHloAjMDxIqt7c98ZJn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "✅ 拿到 AI 输出后，验证以下关键点：（如果发现缺失，再给AI提示词描述问题，即可完成补全）"
+   },
+   "runs": {
+    "0": "*0*1+j*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O4tadOItUojAwbxwf8qclTp2nZb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.3. 购物车"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "CBJidPBxiofxpuxXBTpcYCZbnNc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 准备工作"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DOyxdv236oROB3xIGogc7MSmnSg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "单体项目：hmall/\n新项目：hmall-micro/\n\n请帮我把单体项目拆分成微服务项目。第一步，在 hmall-micro/ 下创建：\n\n1. 父工程 pom.xml：\n   - 读取 hmall/pom.xml 了解现有依赖版本\n   - 在此基础上增加 Spring Cloud 和 Spring Cloud Alibaba 的 BOM 管理：\n     · spring-cloud-dependencies 2021.0.3（type=pom, scope=import）\n     · spring-cloud-alibaba-dependencies 2021.0.4.0（type=pom, scope=import）\n   - artifactId 改为 hmall-micro，packaging 为 pom\n   - 原项目的 <modules> 标签先清空（后续逐步添加微服务模块）\n\n2. hm-common 公共模块：\n   - 直接复制 hmall/hm-common 整个目录到 hmall-micro/hm-common\n   - 无需修改任何代码（纯工具模块，不涉及业务拆分）\n\n3. Git 管理：\n   - 在 hmall-micro/ 下执行 git init\n   - 复制 hmall/.gitignore 到 hmall-micro/.gitignore\n   - 执行 git add . && git commit -m \"init: 微服务项目初始化\""
+   },
+   "runs": {
+    "0": "*0|k+gs*0+1f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FBymdBaRXoicIkxEKHGcP1Wsnee": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.3. Spring Cloud Alibaba"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "YCepdYHxyo4nKTx9rWEctUnVnhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当项目规模较小时，这种模式上手快，部署、运维也都很方便，因此早期很多小型项目都采用这种模式。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "KSD9dnQ69ofYkYxQDupcM002n9c": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 创建微服务工程"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "KhWOdLhlvoS8GfxqnFacBqqznEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Alibaba 主要组件："
+   },
+   "runs": {
+    "0": "*0*1+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RJ8jdKBWxo4qMFxKsrbcQrgUnCe": {
+   "type": "callout",
+   "children": [
+    "Pi2bdNztuovkgzxpsWycQQLcncd",
+    "IGmTdq5gqoqIzDxvhRScwnKwn5y",
+    "LyTEdUyuqokQvmx2lVicoEGenKd",
+    "ExM3daCXmohhVXxwDsycsFy6nTh",
+    "Xbkdd2eveoyTAFxWAymcwBzqnYg"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "GUwGdZHZXodGMPxwAmpc9TCvnKc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 第一步：用 AI 创建新项目 hmall-micro"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Q9HZdRgVToGQPExbmnYcY01En2f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "校验用户密码（登录的密码）"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "A6VDdWOiaolfeaxYFXoc6tU5n0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前 SpringBoot 最新版本为 4.1.x，但企业中大部分还在使用 2.7.x 及以下版本，所以本课程使用：Spring Cloud 2021.0.x 以及 Spring Boot 2.7.x 版本，重点讲解 Spring Cloud Alibaba 框架的核心组件。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+5*0+d*0*1+5*0+9*0*2+2e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BYRRdAnIMoszRYxEasOcP7HunFc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "清理购物车中商品"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "GI8udalXdolsASxFdP6c19mUnnf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够测试黑马商城项目的业务流程"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NqlLdC4qrozETvxpYgWcF9i9nTe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.2. 搜索商品"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Z1wNdSeM4omzHXxxASScKFjtnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个微服务是一个Spring Boot工程，微服务之间的通信协作、服务保护等各种问题都有对应的解决方案和微服务组件。Spring Cloud 框架是目前 Java 领域最全面的微服务组件集合。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+b*0+13*0*2+f*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AMqkdwp6Po1mwLxCjFFcqTgMnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "黑马商城项目包括的业务模块：认证模块、用户管理、商品管理、购物车、交易模块、支付模块等。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "C5BEdAzvaoXzGMxsfeKcK5M5nGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点（随着项目规模变大，团队人员增加，问题逐渐暴露）："
+   },
+   "runs": {
+    "0": "*0*1+2*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NqUydRrRZoDpLKx7GvzcHjNhnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析这个 Spring Boot 单体电商项目的结构，列出所有 Controller 及其 URL 映射，"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "Kdg7dsabAo7R29xfkwQcy1eknmg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够搭建黑马商城项目环境"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "RTs1ddpCYoeyv2x5Sg3cP7Donyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud 主要组件："
+   },
+   "runs": {
+    "0": "*0*1+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AIf1dUjvDoFauwxwJ12cqkrxn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录入口在 com.hmall.controller.UserController#login 中的 login 方法："
+   },
+   "runs": {
+    "0": "*0+6*0*1+15*0+4*0*1+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Arcpd1qiaoMyXRxQ4Nic9ICRnGe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够了解分布式架构和云原生架构"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "IxqkdaMonoVplBxOwoccDG0Fnjb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 第二步：用 AI 创建商品服务 item-service"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "Sdq7dHl6SoVvBYxUphvcCM7dnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 会读取原项目的 pom.xml 和 hm-common 目录，自动完成版本升级（加入 Spring Cloud 依赖）和代码迁移。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+7*0+3*0*1+9*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Z9GndwnF9oxCHOxJrP7cAJ71ngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "云原生架构可以理解为：微服务架构的项目使用云平台（阿里云、腾讯云等）去构建部署。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E7nAdPspwo1sirxgvO7c4VCOnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，黑马商城项目可以把商品、用户、购物车、交易等模块拆分，交给不同的团队独立开发和部署："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Ggscd75PToLMIaxErZfcAvlTneg": {
+   "type": "image",
+   "align": "",
+   "src": "3e12ef4e24f2f62b25929572.webp",
+   "width": 1495,
+   "height": 600,
+   "caption": {}
+  },
+  "Sdnnd4pTYovzXCxHFgvcx5CGncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改支付流水状态"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "TsrgdzfX5oazvWxf9O0cXqffnzg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "② 用 AI 生成 item-service 完整工程"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "WLG9dvOeSoouhDxDhEKcyBnFnoO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在提供好的虚拟机中的MySQL服务，已经存在hm-item数据库，如果不存在，在git仓库中找到 hm-item.sql文件，自行执行。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+7*0+b*0*2+3*0+6*0*1+b*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fitheima-micro-service-vm-env%2Ftree%2Fmaster%2Fdocker-compose%2Fshared%2Fmysql%2Finit"
+    ]
+   }
+  },
+  "BAFFdoGshoXfvGxbw4TcE1Opn7c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1.2. 了解项目结构"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LyTEdUyuqokQvmx2lVicoEGenKd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个微服务是一个 Spring Boot 工程，微服务的地址统一由服务注册中心管理"
+   },
+   "runs": {
+    "0": "*0+x*0*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ORSWdNTzUotWN1x0h1oczosMnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "✅pom.xml 的 <packaging> 为 pom"
+   },
+   "runs": {
+    "0": "*0*1+1*0*2+7*0+3*0*2+b*0+3*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WN3NdMRGLoWMBVxgGWlcYHwTngg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "会使用 OpenFeign 实现声明式远程调用"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DOvgdaaLioSpafxxRv8cOIaGn6d": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 系统架构类型"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KRhPdnv7XoZfzAx2GyrcaWlInSd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.4. 面试题"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NURAdw8rXoP0F8xwHbVcfzUUnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目是为教学需求设计的简化版电商项目。技术架构为 Spring Boot 2.7.x + MySQL 8 + MQ + Redis + Elasticsearch。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+1k*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RpWPdbklooe1fixxD2Kc83IUnsh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🎓 item-service：老师演示，用 AI 一步生成 → 你跟做验证"
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Bmz4ddSu3oSpagxsLYwcVSNGnqd": {
+   "type": "image",
+   "align": "",
+   "src": "939ee3b5d61ccc2de2a76a26.webp",
+   "width": 929,
+   "height": 471,
+   "caption": {}
+  },
+  "E6sDdfY9OohhC8xVC1LcLPDfnHk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "❌ 缺点：项目复杂性增加（每个服务需独立设计、开发和测试；管理多个服务间的依赖关系更困难）；运维成本增加（需管理和监控多个服务实例，每个服务需单独部署、监控和维护）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+2*0+26"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FthjdLNvzoDKcgxt7dpcCzQwn9c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.1. 登录功能"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Grw4dK0YwotAE3xzMG1ctRvennc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "画出从下单到支付的核心业务流程调用链。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Y8ITdPFqKo00iUx20JRcmALhnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本节我们开始使用微服务架构去开发黑马商城项目。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YMFfdB8SxoztwmxrpD6cjIH2ntG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：SpringBoot 和 SpringCloud，请你谈谈对他们的理解？"
+   },
+   "runs": {
+    "0": "*0*1+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AJjzdUPmNorcFcxAYm0c8ZbQnQi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/MdQmzpjo"
+   },
+   "runs": {
+    "0": "*0*1+7*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FMdQmzpjo"
+    ]
+   }
+  },
+  "LroldoOXjoMvNVxSZyzcKPqUn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发展到微服务架构后，会将一个项目划分为多个微服务，例如：商品服务、用户服务、认证服务、订单服务等。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "GkAWdra3YoK3UAxHRRfcUGKHnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付成功后 user 表余额没有减少，请帮我排查可能的原因并给出修复方案。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ICi7dRAWWoBN1LxG0Lxc7Uffn2b": {
+   "type": "callout",
+   "children": [
+    "Eitpdn0X0ossmlxQM9dcjMdxnjf",
+    "QewndUCfuopNJqx2IbPc5B4mnxe"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "WmHFdD9vfo9s3qx6cOCczROcnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务架构：将整个项目按业务模块拆分为多个服务，每个服务是一个独立工程。服务之间要做到边界清晰、单一职责，服务的功能范围可以很小，所以称为\"微服务\"。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S3sSd8PhJoyOsQxvFq6cVjlFnNf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.1. 运行项目"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZB9Dd3iFjoO94jxlXK9cGcmVnIh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "团队协作成本高：数十人同时协作开发同一个 Java 工程，由于所有模块都在一个工程中，最终要把所有模块代码合并到一个分支，代码冲突率增加，协作成本显著上升。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IGmTdq5gqoqIzDxvhRScwnKwn5y": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户端统一请求到网关（如 Nginx），由网关将请求转发到微服务"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "JzeSdqkqpoY2HQx1VXxcXauLnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "✅pom.xml 的 <parent> 指向 spring-boot-starter-parent 2.7.12"
+   },
+   "runs": {
+    "0": "*0*1+1*0*1*2+7*0*1+3*0*1*2+8*0*1+4*0*1*2+q*0*1+7"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KImCdWhpFozy2UxGKSDcwKAwntc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用场景：微服务架构适合大型项目。"
+   },
+   "runs": {
+    "0": "*0*1*2+4*0*2+d"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZOkCd7fA1omT2wxg3QecdcW5njf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "item-service/pom.xml（依赖、插件配置完整）"
+   },
+   "runs": {
+    "0": "*0*1+k*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GW7yd7KlZoFC19xddrmcR9pqn5f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. 认识 Spring Cloud"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IwscdeDAqoTwqCxgDJQcUH76nDE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这一章我们从单体架构的优缺点来分析，看看开发大型项目采用单体架构存在哪些问题，而微服务架构又是如何解决这些问题的。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "R7M4dOUpvoP5ufxFFNXc5kXCnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KsSJdLLfroi3dhxyzGOc1Wezn0f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "整个项目只有一个工程，结构简单，开发周期短。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "VknPd3aIFosnO7xwT1ccT75rnc0": {
+   "type": "image",
+   "align": "left",
+   "src": "2accf4f56a5f0d4bdc19fa33.webp",
+   "width": 542,
+   "height": 492,
+   "caption": {}
+  },
+  "KKRpdWLrkoTCGmxWgp0cv2isnDf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 分布式架构与云原生"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "OeiYdDAmcoQwQwxj0lncr7B2nrc": {
+   "type": "image",
+   "align": "",
+   "src": "4b1d6a9a4de0516ed3d25f45.webp",
+   "width": 1522,
+   "height": 517,
+   "caption": {}
+  },
+  "TN5XdeVils0lbmbblZFc7Dn1nqb": {
+   "type": "synced_source",
+   "children": [
+    "GVKodVTxuoRi3Rx3KOBcWglQnih"
+   ],
+   "align": "left",
+   "text": {
+    "0": "同步块"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "M4wBdcfMXocMCvx2KpOcBz04n6b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 单体架构"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "O1h7dgyiSoRe3fx0QDDcgXmVnsh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.7. 小结"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "S5YBdRGtYojZPXxel1gc8LeEnYb": {
+   "type": "callout",
+   "children": [
+    "MPGdd4nWeo15JCxn6UycEzUBnW9",
+    "GUSId32Uwo18ZjxtdhGcazoNnNf"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "NYzJd2jQ9ovet2xZRNOclEgonJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 AI 操作——将单体项目中的商品模块完整拆分为独立微服务。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T9Ahd0kcYoEkVbxz8tPcShe3nhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里目前是使用数据库实现了简单的分页查询。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Un8wd1qEMo6Gp5xLIoqc2zzanre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "EcAfdsuyDoDYP3xvGD8cCsELnvc": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_ZLnDoY"
+  },
+  "ExM3daCXmohhVXxwDsycsFy6nTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个微服务有自己的数据库，比如：商品数据库、用户数据库"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "GUSId32Uwo18ZjxtdhGcazoNnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 从团队协作、发布效率、扩展性三个维度回答。单体架构在项目规模变大后，多人协作代码冲突多、发布耗时长、无法按模块独立扩容。微服务架构通过服务拆分解决协作问题，独立部署提升发布效率，按需扩展提升资源使用率。同时也要提到微服务带来的复杂性增加等代价，说明是经过权衡后的决策。 "
+   },
+   "runs": {
+    "0": "*0+3s"
+   },
+   "styles": {}
+  },
+  "PJ6odUFXMoYerTx2FJLc94PInzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在你电脑上创建一个新的空目录作为微服务项目的根目录，建议命名为 hmall-micro。下文用 <你的项目路径>/hmall-micro 指代新项目路径。"
+   },
+   "runs": {
+    "0": "*0+w*0*1+b*0+5*0*1+k*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ToX5dX8o8oG2dzxHQFJcMLOwnGf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "环境准备"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Ej2Rd85VNoIFlRxexkWcvyFln2b": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.6. Bug 修复练习"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "HYrUdylZmo1uAMxCn9CcSkhyntg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3. 熟悉项目业务功能"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "HvY3dIXPHoTUlbxfXKZcILD0nsh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1.3. 准备好目标目录"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "O9w8d9KjkogwjMxHoLicerVPnLe": {
+   "type": "image",
+   "align": "",
+   "src": "24bc1bf8cdf9d02aff82e686.webp",
+   "width": 1721,
+   "height": 843,
+   "caption": {}
+  },
+  "X61Ndrvzzo4f3wx7EwCc3pnjnxm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单体架构（Monolithic Structure）：整个项目只有一个工程，所有业务模块都在这一个工程中，并采用一个数据库。"
+   },
+   "runs": {
+    "0": "*0*1+q*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ID0IdGKudoGo0Ex4xKmc8WqJnih": {
+   "type": "image",
+   "align": "center",
+   "src": "9d97cf263f684bc7bf6d19bf.webp",
+   "width": 1438,
+   "height": 412,
+   "caption": {}
+  },
+  "JnODdwgVVoJbD4xMgwzcjAEFnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同时这里还可以对购物车实现修改、删除等操作。相关功能全部在 com.hmall.controller.CartController 中："
+   },
+   "runs": {
+    "0": "*0+u*0*1+z*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Jp5Mds3xCobzvLxEJZQcE28dn2e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "能够说出单体架构与微服务架构的优缺点"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "RguXdSjUPovMRbxHFRacR0NcnbL": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3.5. 支付"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YsmQdSUA3o3sEFxvOMocpllznoJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在拆分之前，先了解黑马商城的核心业务流程。熟悉一个项目的方法是：先搞懂业务需求、业务流程、业务模块，再熟悉技术架构和技术点，可通过阅读代码和系统测试分模块深入。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+6*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H1t0dcV7ZoybEvxG2QmcMzqgnvb": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_AaXl9p"
+  },
+  "LZh7dWkyvo55EMxnlp5cj1BgnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本节工作方式（所有操作均使用 Claude Code / Open Code 等可读取本地文件的 AI 工具）："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OdqZd0XwgoI4nqxrZOVcqxZ9nIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在选择余额支付后，会发起请求到服务端，服务端立刻创建一个支付流水单并返回支付流水单号到前端。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "QFBtdtYCvo4D9VxLsDPcPXNdn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们采用\"AI 生成 + 人工验证\"模式：AI 负责生成代码，你来审查代码是否正确。你不是\"无脑粘贴\"，而是带着检查清单审视 AI 的输出——这比你手写更能帮你建立对微服务工程结构的认知。"
+   },
+   "runs": {
+    "0": "*0*1+m*0+y*0*1+f*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YON5dOBs0oCHFtxp0EQcKoIHnF8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7 个 Java 文件（controller/service/mapper/domain），包路径全部从 com.hmall 修正为 com.hmall.item"
+   },
+   "runs": {
+    "0": "*0+1h*0*1+9*0+5*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GIfQdL2wDo04syxcrC5cUrb1nfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求入口在 com.hmall.controller.PayController 中："
+   },
+   "runs": {
+    "0": "*0+6*0*1+y*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IlWDd12SkomS4JxtbJScu8z8nnd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个新的订单"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NqK8d44PNoAK9mx3dIEcAXyanKv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ✅git init 已执行，.gitignore 已从原项目拷贝"
+   },
+   "runs": {
+    "0": "*0*1+2*0*2+8*0+5*0*2+a*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MaxodX4v2oPa4Ixd9Wwc2w6JnTp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在正式开始拆分之前，我们先用一分钟对齐认知：为什么要用 AI 来创建微服务工程？"
+   },
+   "runs": {
+    "0": "*0+m*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UaQ8dZleBosx6XxIJl3ckeh5nqh": {
+   "type": "image",
+   "align": "",
+   "src": "29d8a1d0a00721f11d40d707.webp",
+   "width": 1272,
+   "height": 873,
+   "caption": {}
+  },
+  "CZrUd9pmuoy1Z3xWg8pcvfqhndd": {
+   "type": "callout",
+   "children": [
+    "Tdrld0Hy6oHHXDxw8wXcPLwwnQc",
+    "LiSldkaoDoL1AzxxrnQceY1gnMb",
+    "ZOkCd7fA1omT2wxg3QecdcW5njf",
+    "XdVEdSC0ho1n9DxDNiZcmz9Onhb",
+    "SA0QdB4Gso5D4mxpQEocBRdDnGd",
+    "YON5dOBs0oCHFtxp0EQcKoIHnF8",
+    "F6BYdkwGOoP1xOxkfQ6clQ0KnAc"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "FQK1dRrCto5k5SxdbpGcOs9jnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目是为教学需求而设计的简化版项目，访问地址：http://192.168.150.88:18080/"
+   },
+   "runs": {
+    "0": "*0+o*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A18080%2F"
+    ]
+   }
+  },
+  "IoUkdH8o8ocqCMxc0a5chcH7nsd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "系统发布效率低：任何模块变更都需要发布整个系统，任何一处出现问题都会导致发布失败，往往一次发布需要数十分钟甚至数小时。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RZENdrtZRoeb30xbDLwcmY98nDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SeMNduyKqo6axYxZarQcJrdRnog": {
+   "type": "image",
+   "align": "",
+   "src": "85b54e3fb554927568e4d9f7.webp",
+   "width": 1248,
+   "height": 971,
+   "caption": {}
+  },
+  "IF7ddkrT8o3fgAxfyKLc1dWUnhh": {
+   "type": "image",
+   "align": "left",
+   "src": "63ede1f3be8f497d4458fad9.webp",
+   "width": 444,
+   "height": 480,
+   "caption": {}
+  },
+  "Qrj1dNNfVozFMQxfnOGcg9IGn6e": {
+   "type": "image",
+   "align": "",
+   "src": "191c003cdfc8e87319cb9475.webp",
+   "width": 1265,
+   "height": 816,
+   "caption": {}
+  },
+  "M6BqdvgLtomfv6xHgfWc5XvqnSd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出商城项目的业务模块及技术架构"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "NilvdPtVVovmD0xvTKAcsSianuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目创建完成："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XC68dGVIloRYLoxhCVCcpCZxnqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 课前务必完成。后续章节不再重复此要求。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "YWzsdR7M3obWtsx7MOmcnUeGnLb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2. 云原生（Cloud Native）"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JQbNduUjYoDUxNxT2aZcJMP9nnc": {
+   "type": "image",
+   "align": "",
+   "src": "57328b75f5ca5117d76d4a17.webp",
+   "width": 929,
+   "height": 566,
+   "caption": {}
+  },
+  "UJY4dKdU9obumLx8x7hcMU01nVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ✅hm-common/pom.xml 内容与原项目一致"
+   },
+   "runs": {
+    "0": "*0*1+2*0*2+h*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VBtkd5W1woM4XXx9pU6cAXjJnke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "✅ 优点：有利于项目的扩展与维护（服务之间解耦，易于理解和维护；每个服务可独立扩展，提高资源使用效率）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+2*0+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F6BYdkwGOoP1xOxkfQ6clQ0KnAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你做的事：对照验证清单检查 → IDE 导入 → 启动测试。全程约 5 分钟。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "GB7KdeGSZoEYQNxhlEUcWKcznNY": {
+   "type": "image",
+   "align": "",
+   "src": "58e7c4d90a3e999f50a3d272.webp",
+   "width": 1110,
+   "height": 348,
+   "caption": {}
+  },
+  "UMIQd0bl6okc29xXCfhcxXg4nMC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "✅新项目目录 hmall-micro 已创建，包含 pom.xml 和 hm-common/ 目录"
+   },
+   "runs": {
+    "0": "*0*1+1*0+6*0*2+b*0+8*0*2+7*0+3*0*2+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VImXdE6dGodsnsxcZOOcyAjunVs": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🖐 cart-service：你自己用 AI 生成 → 独立完成并调试"
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VOQAdqwOkoVkNnxjj2wchVfSnPc": {
+   "type": "image",
+   "align": "",
+   "src": "e3bf77a1f45c5409bc452f4a.webp",
+   "width": 1236,
+   "height": 931,
+   "caption": {}
+  },
+  "CFoPd57TLoOcRTxjA0CcEHaon42": {
+   "type": "image",
+   "align": "left",
+   "src": "09680a7f66696383f0134cf6.png",
+   "width": 334,
+   "height": 285,
+   "caption": {}
+  },
+  "EFPidpcRXoiytAxuBokcfmbPnLe": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_9KAhu9"
+  },
+  "EckXd3AF8omQ2bx3Y5Vcf9VPnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在搜索到的商品列表中，点击按钮\"加入购物车\"，即可将商品加入购物车："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "SA0QdB4Gso5D4mxpQEocBRdDnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application.yaml（端口 8081、数据库 hm-item、knife4j 配置）"
+   },
+   "runs": {
+    "0": "*0*1+g*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YfePdHujioZmG0x7KdrcxJapnMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：你们 Spring Cloud 用的什么版本？"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B2IJdQMrjoIHZIxC71xcVjdVnAd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 用 AI 创建微服务工程"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "NAlddGWdYoxKWVx2P9zc8kdznbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拿到 AI 生成的代码后，按以下清单逐项检查，不要跳过：（如果发现缺失，再给AI提示词描述问题，即可完成补全）"
+   },
+   "runs": {
+    "0": "*0+n*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fb1Ad1SS0oL7H3xOD75cnzEdndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击提交订单，会提交请求到服务端，服务端做 3 件事情："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Rmf5d2lj5oc56oxRv5wc9xZBnKe": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_3FtPam"
+  },
+  "O1vidwsacoXvy9xS4f5cUImVn9d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务自治：每个微服务都是独立的，可以独立部署、扩展和维护，拥有自己的数据库实例，确保服务之间的隔离性和最小化相互影响。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QVrhdQT3Ko7RDWxthO2chA0jnbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.1. 分布式架构"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "TZbodWiLDoRTGuxA9BZceOJwnB3": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI 加速器 — 快速理解项目"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "X3d2dkNf7oH9ikxP95jctYVQnM2": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出服务注册与发现流程"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "COJCdpPw9oyzFRxzux9cw9c2ndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：Spring Cloud Alibaba 与 Spring Cloud 的区别和联系？"
+   },
+   "runs": {
+    "0": "*0*1+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fk06d2911oUo5sxooHccU4hAnJR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，微服务架构就是一种分布式架构，将各个服务分布在不同的计算机上，这些服务之间通过协作去完成业务流程。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JARWdR5jeopNNFxtLZCcMXf7nAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录参考：https://opncd.ai/share/GRpapTo4"
+   },
+   "runs": {
+    "0": "*0*1+9*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FGRpapTo4"
+    ]
+   }
+  },
+  "LVrAd9vibohR8fxLC24cbacNnub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接运行启动类："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "B8nWdeGuIo0a1FxZ77ichjXKnS7": {
+   "type": "image",
+   "align": "",
+   "src": "fe1e3968b22912d1d6c8bbdb.webp",
+   "width": 1635,
+   "height": 440,
+   "caption": {}
+  },
+  "EHbwdXfFvoyOtPxaLo7cv8A6n5B": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_1puPdM"
+  },
+  "VPxSdA7TVo8cVWxAXDqcs66knWg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "H38Mdpd6zo2hUExmEhdcbStunyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试参数：100002672302,100002624500,100002533430，结果如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+12*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PacjdUM0xoBiw5xjCzAcS8aXnzb": {
+   "type": "page",
+   "children": [
+    "VPxSdA7TVo8cVWxAXDqcs66knWg",
+    "Jp5Mds3xCobzvLxEJZQcE28dn2e",
+    "Arcpd1qiaoMyXRxQ4Nic9ICRnGe",
+    "Kdg7dsabAo7R29xfkwQcy1eknmg",
+    "GI8udalXdolsASxFdP6c19mUnnf",
+    "M6BqdvgLtomfv6xHgfWc5XvqnSd",
+    "REuldZChEotWaBxY6xjczZSvnre",
+    "X3d2dkNf7oH9ikxP95jctYVQnM2",
+    "QqC9deu7NoW9PSxnQvPcTGkPnPh",
+    "WN3NdMRGLoWMBVxgGWlcYHwTngg",
+    "NrSud4idSoXwEfxqsFocGOnNnYc",
+    "ToX5dX8o8oG2dzxHQFJcMLOwnGf",
+    "Xa1QdUjtkoLXBvxZczbcl7mFn4e",
+    "DveAd5FvJoEv2KxhxCactwOdnTd",
+    "Rwh8dTYVxoagGMxZCSrcLjhQnrf",
+    "NURAdw8rXoP0F8xwHbVcfzUUnBc",
+    "DOvgdaaLioSpafxxRv8cOIaGn6d",
+    "EseadPT98ozOepx4jVScoBLinNc",
+    "IwscdeDAqoTwqCxgDJQcUH76nDE",
+    "M4wBdcfMXocMCvx2KpOcBz04n6b",
+    "X61Ndrvzzo4f3wx7EwCc3pnjnxm",
+    "UZYbdZLJvoAlyGxYoN8cmKQinWg",
+    "ID0IdGKudoGo0Ex4xKmc8WqJnih",
+    "YCepdYHxyo4nKTx9rWEctUnVnhg",
+    "RZENdrtZRoeb30xbDLwcmY98nDb",
+    "KsSJdLLfroi3dhxyzGOc1Wezn0f",
+    "MVmydQdnCoARq0xUjzAcrpgBnvc",
+    "C5BEdAzvaoXzGMxsfeKcK5M5nGb",
+    "ZB9Dd3iFjoO94jxlXK9cGcmVnIh",
+    "IoUkdH8o8ocqCMxc0a5chcH7nsd",
+    "JcpHdZoF0ooh33xRE7scsfeXnCd",
+    "Va4TdYJXGoj4gFxtpszcxtcLnPg",
+    "UU4xd319Go68zKxXHbGcitQvn0g",
+    "FC2BdtFAtoDIFExifTzcwT8gnth",
+    "UgGndYNhko9R1Zxoq9ocLBpbnvd",
+    "G5YpdgkzcozwqTxUGEtcLAaJn9e",
+    "WmHFdD9vfo9s3qx6cOCczROcnwb",
+    "E7nAdPspwo1sirxgvO7c4VCOnBf",
+    "UaQ8dZleBosx6XxIJl3ckeh5nqh",
+    "WCuFd14s8oGKYRxkByDcS3gWnWd",
+    "D6s0dYFnBoqvEtx3P02ccaVLnth",
+    "YlTwdwf2rodgxcxVbxGcxxJfnwd",
+    "O1vidwsacoXvy9xS4f5cUImVn9d",
+    "AYotduaCboHg1ExN0RCcfXVMndf",
+    "JIqIdv55boShayxpRr1cQ7IKndd",
+    "EcAfdsuyDoDYP3xvGD8cCsELnvc",
+    "Eo8wd2Mi1okIpyxfmNncpY2ynad",
+    "VBtkd5W1woM4XXx9pU6cAXjJnke",
+    "E6sDdfY9OohhC8xVC1LcLPDfnHk",
+    "KImCdWhpFozy2UxGKSDcwKAwntc",
+    "KKRpdWLrkoTCGmxWgp0cv2isnDf",
+    "QVrhdQT3Ko7RDWxthO2chA0jnbc",
+    "QQu4dZDIVoOjVFxemUTcP3B3ngb",
+    "Tho0dN9i1oqN5Zx1ne2cq3b0n0e",
+    "LroldoOXjoMvNVxSZyzcKPqUn0b",
+    "Fk06d2911oUo5sxooHccU4hAnJR",
+    "YWzsdR7M3obWtsx7MOmcnUeGnLb",
+    "P6OWdT6FSo1RJMxBTNEcNCBBnxh",
+    "GhgodHRwcoH2Q4xVPTMccRNHnyd",
+    "ZZfGdVMa8okUmwx3xBccQEIMn0d",
+    "H1t0dcV7ZoybEvxG2QmcMzqgnvb",
+    "K6USdBfN5oY04WxMCOdcQIw4nk0",
+    "QPGkd5fY9oqAFHxWZ3QcLcWAnuh",
+    "S5YBdRGtYojZPXxel1gc8LeEnYb",
+    "NO5RdPjgzoZsgkxIJjecg8YVnKd",
+    "OexodsbBbo0O6Kx10Cyc7DJhnjc",
+    "S3sSd8PhJoyOsQxvFq6cVjlFnNf",
+    "FQK1dRrCto5k5SxdbpGcOs9jnzg",
+    "Qrj1dNNfVozFMQxfnOGcg9IGn6e",
+    "MEczdgFAgoP3g1x2jK8c41FFnks",
+    "PXmEdAvSKopHb8xyJozcAYZ4n2b",
+    "HYrUdylZmo1uAMxCn9CcSkhyntg",
+    "YsmQdSUA3o3sEFxvOMocpllznoJ",
+    "FthjdLNvzoDKcgxt7dpcCzQwn9c",
+    "AIf1dUjvDoFauwxwJ12cqkrxn1c",
+    "Jzced7Xj5ohCpgxPoqvcEzBinxg",
+    "NqlLdC4qrozETvxpYgWcF9i9nTe",
+    "GgUIdwn7FocZo7xTcpPcgqS6noS",
+    "VOQAdqwOkoVkNnxjj2wchVfSnPc",
+    "Y5avdgFvCoVe0yxTnGGccAVNn0d",
+    "ViGZdIPfcoPZEqxSMyYcYCf2nWr",
+    "T9Ahd0kcYoEkVbxz8tPcShe3nhe",
+    "O4tadOItUojAwbxwf8qclTp2nZb",
+    "EckXd3AF8omQ2bx3Y5Vcf9VPnAg",
+    "T7FQdkb4BoYnDVxJpBDcB5TYn5d",
+    "HlwKdBCy4opK4XxQMaQcOWRyn6I",
+    "VvJRdb4MVo4C1fxAa4ccWMH9nB6",
+    "JnODdwgVVoJbD4xMgwzcjAEFnlg",
+    "Bmz4ddSu3oSpagxsLYwcVSNGnqd",
+    "MzGaden1goXPyQxWHDncamERnvG",
+    "KK09dltEQosRjDxnbUZcFemtnDf",
+    "SeMNduyKqo6axYxZarQcJrdRnog",
+    "Fb1Ad1SS0oL7H3xOD75cnzEdndf",
+    "IlWDd12SkomS4JxtbJScu8z8nnd",
+    "Ad8Gdn3WyoiP7WxDEBccdxzgndb",
+    "BYRRdAnIMoszRYxEasOcP7HunFc",
+    "UuRvdYmy6osCbhxRjr4csDJXnFg",
+    "J08ad6PupoKijTx9A0Sc2nUynND",
+    "RguXdSjUPovMRbxHFRacR0NcnbL",
+    "Orw6doSHmoRFnwxPwihc7nAnnbe",
+    "B8nWdeGuIo0a1FxZ77ichjXKnS7",
+    "OdqZd0XwgoI4nqxrZOVcqxZ9nIe",
+    "BJiadCNrtoJSrYxVaJhcdUpqnBc",
+    "Q9HZdRgVToGQPExbmnYcY01En2f",
+    "WcJedGd1qofjt7xsYtQcOjECnjh",
+    "Sdnnd4pTYovzXCxHFgvcx5CGncc",
+    "P1ZmdL3OooemicxVgL1coJfXnmh",
+    "OeiYdDAmcoQwQwxj0lncr7B2nrc",
+    "GIfQdL2wDo04syxcrC5cUrb1nfb",
+    "O9w8d9KjkogwjMxHoLicerVPnLe",
+    "V8K8dx3GPoP1XZxxHnAcVxtCnqh",
+    "GB7KdeGSZoEYQNxhlEUcWKcznNY",
+    "Ej2Rd85VNoIFlRxexkWcvyFln2b",
+    "ICi7dRAWWoBN1LxG0Lxc7Uffn2b",
+    "BXj7dqFzkoQknrx1kCecyHa7nGh",
+    "O1h7dgyiSoRe3fx0QDDcgXmVnsh",
+    "AMqkdwp6Po1mwLxCjFFcqTgMnZg",
+    "S8grd2radojHJyxgyJNcmIZbnOb",
+    "TN5XdeVils0lbmbblZFc7Dn1nqb",
+    "MLBLdCsM8oHSBDxAjX0ckOk6nbf",
+    "KSD9dnQ69ofYkYxQDupcM002n9c",
+    "Y8ITdPFqKo00iUx20JRcmALhnsf",
+    "DKlvd3siSoNvJFxiE3kcxql9n0d",
+    "QzI8dOH1kogcOQxoHIEchAzNnIg",
+    "RJ8jdKBWxo4qMFxKsrbcQrgUnCe",
+    "GW7yd7KlZoFC19xddrmcR9pqn5f",
+    "Z1wNdSeM4omzHXxxASScKFjtnnc",
+    "Ggscd75PToLMIaxErZfcAvlTneg",
+    "S1DudQLeBoepe7xJmKlcTBl9nag",
+    "F779dGajooev0Exl3uycWAMcngc",
+    "RTs1ddpCYoeyv2x5Sg3cP7Donyf",
+    "Rmf5d2lj5oc56oxRv5wc9xZBnKe",
+    "FYSIdb1wzoTFcvxBbXIc7kUenCe",
+    "JQbNduUjYoDUxNxT2aZcJMP9nnc",
+    "A6VDdWOiaolfeaxYFXoc6tU5n0d",
+    "FBymdBaRXoicIkxEKHGcP1Wsnee",
+    "VsEQdWBr0o7fc7xqPfZcAgvcnag",
+    "KhWOdLhlvoS8GfxqnFacBqqznEg",
+    "EFPidpcRXoiytAxuBokcfmbPnLe",
+    "R576dbtFcoKcmCxNOVdceNLynsd",
+    "EHbwdXfFvoyOtPxaLo7cv8A6n5B",
+    "KRhPdnv7XoZfzAx2GyrcaWlInSd",
+    "YMFfdB8SxoztwmxrpD6cjIH2ntG",
+    "NVFZdidktofS0YxP9PTctCbSnPf",
+    "COJCdpPw9oyzFRxzux9cw9c2ndh",
+    "XST0dhOwvo0dRtxvyE2cRAcFnDh",
+    "YfePdHujioZmG0x7KdrcxJapnMe",
+    "JoMDdwB1coJPCYxIvKJcmy7hn9d",
+    "B2IJdQMrjoIHZIxC71xcVjdVnAd",
+    "MaxodX4v2oPa4Ixd9Wwc2w6JnTp",
+    "Nhmzd94lNopMBMxx8uIcRpS7neN",
+    "TZFOdRBwfoAoSAxDBREcfPoNn7f",
+    "LklSdrQ92ovnZDxBArAcQ9yFnrb",
+    "JpltdtWrYoIUIAxnT12czyMnnVf",
+    "QFBtdtYCvo4D9VxLsDPcPXNdn8f",
+    "ZkY1dJRNSoGsqyx5DLvcgGq1nEg",
+    "CBJidPBxiofxpuxXBTpcYCZbnNc",
+    "YN9bdgt1Vovz7UxyiUPcr4c2nwb",
+    "VTtmdyaSGoabY1xGTQNcyfUnn6e",
+    "BAFFdoGshoXfvGxbw4TcE1Opn7c",
+    "Bcr5dP0VuoYhtgxEBBscs9Etnze",
+    "NGfudbh6Sok48hxboF2cJmTonGe",
+    "AekndjS6Von3agxF4pMcLhYbnfd",
+    "HvY3dIXPHoTUlbxfXKZcILD0nsh",
+    "PJ6odUFXMoYerTx2FJLc94PInzb",
+    "GUwGdZHZXodGMPxwAmpc9TCvnKc",
+    "K61WdXzsroVrpwxWzZxc1TeTnoh",
+    "Sdq7dHl6SoVvBYxUphvcCM7dnce",
+    "MJyTdbkQboVlctx1qLpcZhRInLc",
+    "DOyxdv236oROB3xIGogc7MSmnSg",
+    "LepGdvmHloAjMDxIqt7c98ZJn5e",
+    "UMIQd0bl6okc29xXCfhcxXg4nMC",
+    "JzeSdqkqpoY2HQx1VXxcXauLnZe",
+    "ORSWdNTzUotWN1x0h1oczosMnUe",
+    "NODpdc78VoX03yxFmXmc1qPYnYf",
+    "HJ3Hddvd3oQlwGxO7OPc1gm2n53",
+    "NilvdPtVVovmD0xvTKAcsSianuh",
+    "VknPd3aIFosnO7xwT1ccT75rnc0",
+    "AJjzdUPmNorcFcxAYm0c8ZbQnQi",
+    "IxqkdaMonoVplBxOwoccDG0Fnjb",
+    "CZR2dh0VdogVWRxNb40cw102nCe",
+    "WLG9dvOeSoouhDxDhEKcyBnFnoO",
+    "CFoPd57TLoOcRTxjA0CcEHaon42",
+    "TsrgdzfX5oazvWxf9O0cXqffnzg",
+    "NYzJd2jQ9ovet2xZRNOclEgonJe",
+    "HdLGdnyQ6ounj4xqk34cGT2On3c",
+    "QefxdyUYOo2H8IxIZKxcB409nKd",
+    "HkiLdQmneo2p6mx8dBRc86PBnBc",
+    "NAlddGWdYoxKWVx2P9zc8kdznbg",
+    "WIHsdD3S3osidTxaIhzchImXn0e",
+    "C3Z9dY8X8opgusxVuHBcKYnlnad",
+    "LVrAd9vibohR8fxLC24cbacNnub",
+    "IF7ddkrT8o3fgAxfyKLc1dWUnhh",
+    "Uga5dsmdMomuZtx44O9cE9lFnFb",
+    "C8DOd4pE0ot6FQxyE9cc7F4Ynef",
+    "H38Mdpd6zo2hUExmEhdcbStunyf",
+    "PxOydxtO6oAHNgxTmwQcIvX4nAg",
+    "VhuZdZ39Ro005ixnwlcc5gvDnbf",
+    "CZrUd9pmuoy1Z3xWg8pcvfqhndd",
+    "BlYndOUu0oAfCpx5QxccC14JnLd",
+    "JhK1dm53GoTfYNxwNHaccFpzn5f",
+    "NS4VdH0cDoxDs9xUZ7ZcoF5onSe",
+    "BQQPdOuKWoEN9gxIo40cc9tLn4f",
+    "JJkDdbs6fonWauxCUzVciV04ncd",
+    "GsU8dFdImoRB8GxC8t2cXs5tnnd",
+    "UysWdEo7aoIPUrxsTHqcwqiFnMg",
+    "BwkxdOt1dogHfsxXXFTcq9otnvb",
+    "UCzfdPMInoVd9fxhkRgc19UwnEg",
+    "EQ0CdQQrBogeW7xcxcKcwUcNnQg",
+    "XTjhdtcL4o6QjuxpXEFcKsg5ngf",
+    "OBdSd5YQooRVHFxsq9LcF4Xhnue",
+    "XoyidYroaosQUrx6T2qcqJazn9f",
+    "LJ2NdFr05omxUgxv0X6cFHa4nA5",
+    "WcIWdV266or9h0xKQrYcq9CTnoc",
+    "G29yde5PLoJ36jxBl3JcWkTBnzd",
+    "TMSNdHctAogz8gxaacDcdtoknXb",
+    "IkYzdCBWbocO1ZxljwRcEPbPnre",
+    "JEYjdXhK8oVsjRxDi4xc8PzYnob",
+    "PAK6dVF4VopqYuxtBl1cRSclncF",
+    "H8fsdD1dMoBIetxEOq3ca7fwnSh",
+    "TBCxdQ82ZoFvGBxbw76cnDRhnsi",
+    "Kqe3dauvOoniNrxNZFecf6pxnMg",
+    "H66IdbZmco8JlxxGbdvc9Fznn0d",
+    "B6NtdKqsEoTrVOxWG0TcYLc6nKW",
+    "PbEEdV7khoIZxdxzVbAcdUwonoe",
+    "Y5yhdbLGRoVwusxUDUsczKQDnTg",
+    "RAxNd8FnOoTo4gxqu9ScG9etnFh",
+    "FYcjdp6AQoU4xHxoWXxcwH60nTe",
+    "XvcVd77tLoSM3uxt6ZHc3azrnxP",
+    "YrBUdKpyfo0v6Px2zOvcEVWwnvg",
+    "ZrkGdX0UxoNz1Hx7UIacw9cSnIf",
+    "Lud5dwIrhog3E7xKtFscTNsJn0d",
+    "PhoFdzheIo9BzFxT8hcc6wC2n6d",
+    "XnwpdO29bo78RZxGB80cvcz1nee",
+    "SDBudJyfPoIgRsx1iJTcbkaznLe",
+    "NQccdAnFDoQNkGxRgYDcqhM8nWc",
+    "J1CAdy9Qxo6snZxaPwlc16fkn4b",
+    "WRqndNuWpoAQYyxFXVhcTwjqnvg",
+    "RX7KdYqH3oIrrWxz7SJcQOPxndh",
+    "EALGdmzUHok6n4xm2N3cdJtbnUh",
+    "IvLOdxxAco4DhxxbKGLcMp9jnQh",
+    "S2PFdXxgDokJS1xKpJocNlCMngc",
+    "XfjmdXAusoyzIKx3GB0cPUq1nah",
+    "HzYPdUPzHop9H4xRDj3cTplunKc",
+    "RG2zdhtxhofekixShoAcHRonnUb",
+    "VBQFdsA95oQjCyxI3djc8OJ0nlb",
+    "NeYQdmzW0oHJzvxA3AWch0D6nlh",
+    "EWaYdWmdNoJDgxxgcPZczKX1nBh",
+    "ObkrdHVVgoBfQhxWQ6jcx2SKnqf",
+    "T7K4dbZZMog2FsxzSAmc4VtknKg",
+    "LRoUdRvQPoKCtCxFp2BcmbUonEc",
+    "GdtsdZlUDo9hqaxVWxEcTL5anWf",
+    "MTtldZ8b7ohf0BxEehbcAp16nCf",
+    "JtONdaDJBoiMHfxc4IycIvb4n0c",
+    "RJZXd0bjlodgA7x9F1ocTjaMn9d",
+    "VC1pddxqzoLgMexJHvzcKPDsnKb",
+    "Uo9wd4KoGoapGYx0gwvcWF4KnNe",
+    "CXvidphFooi8YbxOaJEcTor4nEg",
+    "GqkQdqjOtozllyxjZUJctVd8nAR",
+    "UXKmdJe71oGPobxrohRci2rOntd",
+    "CHETdsY2KoV2NUx7bouc0yqlnNh",
+    "GY7idsRw1oT6bsxulLucFDaSnuf",
+    "ZMN8duuLYoALf8xTYl5cZQylnae",
+    "RO35dk6fKowtszxFOBYcShX0n7d",
+    "FsXudXKdvoVrLFxEzguc8dSDn3c",
+    "FlUNdqB4soszrax3QMhcHNqVnxf",
+    "LdZddcmNboC94DxuP0Pcus6Hnmc",
+    "DmhGd55pxo7KHlxAIsFco40Onxf",
+    "LLLbdvqxcoNR9uxxUVQccQgCn7d",
+    "OcqwdUvEJoITNVxhDwccem5XnEh",
+    "G0PddrQQ9oncoTxWhWPc1WEzn9e",
+    "Tx4Qde3OUoIXQcxzVDQc6FutnXg",
+    "XFmCdErSqoukzYxdG0tcVdojnrc",
+    "ESFmda928oUczZxMtJrc2FeRn0b",
+    "RD7TdysBFonEo7xPfVCcRoavnZf",
+    "Z9i1dKmK4oM5j3xrQxgcG44xnLe",
+    "TDCyd4XBboYCeixusqlcpR90nud",
+    "Tg3gdgq0SoGb64xomUecVDKYnYg",
+    "GSuMdt6uUoFjaExjQWOc3aJInSd",
+    "ODmQdOutYo1hISxqSvvcOqU3ngg",
+    "KW2kdUFB6oXdbZxFCozcEFgunPf",
+    "LgHGdjgVioOuZMxgiM9c9V57nXc",
+    "S51kdbtsboG9nWxAw7TcmdS3njg",
+    "Nn2hdT68ho3t3hxP3zmc7v9Cndh",
+    "By78dfzDvojBGUxHwWBcb0A6ntf",
+    "TapqdvRtUo3pPtxVAoSc8GRDnKf",
+    "ZyaldvuzloCxlaxnDZecWFxknjg",
+    "HN0Od7J6moXDaIxqsqecDnxhnFb",
+    "CfVtd70xKoMdyWx95hDckI44nah",
+    "Gc5jdXCbuoHrTfxOXF1czZJNnJh",
+    "FrD5dAYF8osLrpxkOHNcC5pgnSe",
+    "FoFyd1to8oVqewxc0GscwoHUn7e",
+    "ZfqcdGGXhoitoVxjYUyc1sDnnb8",
+    "FQjFdxjEfoeJbMx8DajcBYYbnTb",
+    "TevAdpH7Hokcb5x2kJmcLybcn5f",
+    "AdSwd1QH3oqPHFxsIKOc16ODn4d",
+    "VRKFdwNvsottX4xB3rlcJG0RnKs",
+    "OzeSdHobzokSCxxxNrQc0b0mn5c",
+    "GsvvdHcpLotCQIxFhmicgR2Onab",
+    "WraOdWFR9oDfAoxEV5gca0h6nMg",
+    "MrFRdbRtPoc6cpxZiSicxLFGn3c",
+    "OqrpdEO8UoeOWsxGpq7c9CvFndg",
+    "HjDHd1tf1oY0Gix3nowc6OTHn3e",
+    "WmmKdx9rvoExFXxGgjOcrw4OnZd",
+    "HBrId7mdWoRZ4pxCWjKcTwUhndV",
+    "KzQCdS6cBoXjVyxm0AOcTwORnnh",
+    "E4ykdm6NmoKrKbxdvmZcpKDOnzg",
+    "VDlwdjA8toOe4vxNGCAcTlCBnle",
+    "Tc8UdX723oWyNRxjEc7cOXB4n0g",
+    "XG4Qdk0Vdokwhzxk37ZcK8vAnSf",
+    "LoOudCON6oQiR2xhRuPcgnZ9n1f",
+    "FybedG6fFoKbtZxv3fTcd2GandX",
+    "FB8HdGnXIoplzjxLWgFcy7QmnVc",
+    "AUP0dZG2xodGg8xbtZ4csmQmn1c",
+    "XPiHdCcLsoL2F9xxUZCcUH9nnue",
+    "POhKdM0TFoN0a5xtYKcc0o0Bnjb",
+    "AXn7dRwtuo9ICsx7mLeccYJCnsf",
+    "Fu1BdT1qFo4Q63x4eZIc3X1FnEh",
+    "HRuAdSOMXo4rkjxPEzncrl5ynFb",
+    "MALXd3vpFooBaUxK31Iclfq8nlb",
+    "B4KTdvwtsobBhWxR5wTcY6TOnPc",
+    "Lb69dIu5YoaTaxxS75YcX0imnIg",
+    "ByVGdGmzYog876xonO2cAH55ncb",
+    "Ma2VdOvTcoIhSBxVt1gcMl7tnmd",
+    "I5yfddi4vow9AuxeDmAciDNJnSf",
+    "OaaDdq1r5oV8LixsYXec1F4PnKe",
+    "P8HTdjtJGoBeD3xQPKUctgUznSf",
+    "GFDsdcF58owwdYxqVl9cvrA1nCe",
+    "C1UJdh0Z3orESZxX4yWcDAVMn5f",
+    "HP4ldvfiZochJGxetlgcClE1nWd",
+    "BT2ddErpvox6NHxCZTpcMmnuneg",
+    "CCCCd6IVUo3itexvreqc3psxnac",
+    "N5B6dFB5WoqiI5x57kYcv8mgnme",
+    "LLkkdcXCOoe5XTxbtAHc4flVnvg",
+    "Gjn2dCX7ZoUlujxncm9cORNSnK0",
+    "ViifdVkx3ouFJExXQt1csNhEnto",
+    "SDt9dP1vTo21xTxZqcjcJwJKnpg",
+    "NzdHdPpwYo6UiGxdGpWcmrM6n6f",
+    "SjZ3dnYbNo2XalxVdIbcsQbIn4c",
+    "MckidBZogo2t4xxtk6kcbF3pnIe",
+    "LJsXd1gVLoPiKTx1CzOcQ0Gknfj",
+    "GZJWdeJRSoRreBxMnoqcJhahnff",
+    "IHFzd7K2MoqPicxnGrccL7QInIf",
+    "RvjPdWEgXoso4cxiSlVckOtanD0",
+    "KcTPdNy5Lo90EfxHchLc5ZeUnBe",
+    "ZO8Fd4PC4oqgHRxanHRcgHjOnNf",
+    "XlvMd3Gs0oLZwXxiFR9cs0p4nxc",
+    "ICEydZgNdokqL6xqEMlc1KzQnjd",
+    "IN1DdxGfWouGMSxKbBjcb7fmnxb",
+    "Sj4OddepooZDjdxbZUTcPompn4b",
+    "VZ9IdWj1EoCLyexwn21cpfg6nKe",
+    "DQuSdFvkQo13Vkxae2IcGQZynsn",
+    "GikEdxT8VoTYymxSSTncMx3tnvf",
+    "R8Byd7BEyoRUolxeWSBcVFVXn1c",
+    "ONuNdurEJoGx1ixMRJJcqNpgnif",
+    "E77ddoK6sokVnex1dGScxxmHnte",
+    "J5lUdM051ot2U3xFMVqcuujxnye",
+    "FEl5dyusao7G6IxcSo6c62vrnyf",
+    "KQkedpxEMoWnwkxZpkYcIjAEnWf",
+    "DGcDdx8JWoFVj3xmT7vc57nNnXc",
+    "YZhsd3j9LoLW5ExtwcncZhzgnqd",
+    "XiI4d6MNgooyI8xyelXcAGsOnVd",
+    "JwqWdX0iBoi7tsxwQEDcBPTOnpb",
+    "HF9Cdx2EGoXl9ExI1sVcl3Hunpb",
+    "MEOhdHNteoTDQux70vocVFsfnca",
+    "GY6CdjIepoTLemxHiMLceiD3nMd",
+    "UCYjdEMp4oKZeqxX9Mac35Tnnzb",
+    "SBPhdFBkGo209hxsg4GcBx40nic",
+    "EejAdyKOxouCLFxRWA3cjxr4nWc",
+    "RgLSd91IVoW1izxvxKUc20ZbnTc",
+    "UicFd8lKhouWewxta8sckXfynOf",
+    "VsgfdnoBqoy5ZExYi0bc8fa8nzg",
+    "FoI1dcaqBojcMUxCbFuceLcbnJT",
+    "FxyZdz3oooHFkYxz0Edc4bHunij",
+    "W9rsds1dSooMsoxdqbMcqvJpnye",
+    "JfsndluC1oznRpxKEuCcWSlRnHc",
+    "KlL8dC4I3oswYWxmyodcrAl1nIg",
+    "NwURdMTtBoMW7Nx9X2Oc2kDrnYe",
+    "NkyIdgeKaoYjKmxUaBQcAlWRn3e",
+    "FH47dc3bgoZx7zxPoR0cVo2snQd",
+    "Cwe6dls1Yo70BGxYlLucCv6inKh",
+    "FyeGdfbe3oPBIYxgTGmcoUcfn2d",
+    "T2i2db3AKogUrBxqh5LcswLonLh",
+    "ZMTvdlDrwoIaU5xiPydcYonOnmg",
+    "PUEWdqmHfonkpfxnm3Xct8Snn8d",
+    "T0k6dH1ynolROHx2Xjyc0Ykjnvd",
+    "Apn8dNx3IoF1U3xSDRZcbFEZnvc",
+    "EqNgd0AfUoWo0mxD7rRcoqPJn4f",
+    "SvnPd3khPorVpmxHlPDc5oqxnxf",
+    "AoJSd0ESAofXkux2kOlcUTmgnVh",
+    "Pw3ldRYYkodLxCxorjYcLTYNn7e",
+    "ZgBndHMZton7qXxHlaVc2bZFnfd",
+    "EYxZd1CJBogxFkxzf5qc7Xu1nGg",
+    "TX1xd1cxgo9Vsdx4dsPco3FqnEf",
+    "UpqndBDiUooLxAxtEqxcLGEin11",
+    "C2ladkFOGofaG4xMQrOcE9vKnGg",
+    "Q8ZkdvW5aouEZBxR1R2cUD8Cncd",
+    "JmBldFDgdoMzE3xeIklcCT48nZf",
+    "Cw9Yd7w1aoTFd0xhONhcu2J3nSe",
+    "NQ8CdIjJnoqZEGxlDIvcprJKnAn",
+    "Jp3sdLp3loXShjxuiOzctCiNnrL",
+    "Xy8hdGFbjoVYf3xnlV7cLAzNnKj",
+    "F5vkdGhv3o99DIxQOFQcSvtLnBb",
+    "EaqCdlWRGoMkzUxIjuCcr1Xjneg",
+    "QXE8dHSpaoRYOGxL4bVckq2AnOf",
+    "LJs8dETxJo6IlSxhnaLcWCyvn9f",
+    "PRv5dLM2doNYhexVxxdcAy6tnQf",
+    "HEb0dOSxeosu8hxH7ckcAg9unCg",
+    "AXNwdTYiMo2yDfxlFEAcYAJkngG",
+    "BG5zdMvCyosS4cxXmfpcsQx6nAg",
+    "Q0Tdd8EK5oyF3Zx3bKCcmIMlnTg",
+    "VSdTdTL6jo0tCyxoWwecC3DSnah",
+    "I6GydLNSPoPCcgx11EocMrzKnQe",
+    "YEbtdj7BNoRx5KxZsfzcDZ45nrh",
+    "MgmIdEp2korqGnxhro1cmqd5nVd",
+    "YhYhdypAToNxRJx6MEpc8TMlnGc",
+    "JGR1d0lm3opVGTxh4JScmpW2nBc",
+    "WAekdrxMUoqPGGxav15cg7CwnqN",
+    "PAlfdbXuqo9ZdTxZvLTc7p57nBd",
+    "R7h6dItY6oUemPxBDagcJpZCnPd",
+    "TqR6dDmauojKYnxn0tfcJAeKnbf",
+    "Qmygdvoz8ogJgPxHYGbccVihnXl",
+    "Ju3add7eCo4oo8xTHiccrjlenrh",
+    "WZBid14DFoXrbzxWr4GcqLAwn3d",
+    "VceFdcAIDov5e0x3G0HcmqnZn9g",
+    "LaTLdPbmKoYhHZxqzQ0c8RVpnuh",
+    "X03adDLqVoeTnixRRCQc0cRgnvb"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap01-微服务：服务注册与发现"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Uga5dsmdMomuZtx44O9cE9lFnFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问 http://localhost:8081/doc.html id 批量查询商品\"接口："
+   },
+   "runs": {
+    "0": "*0+3*0*1+u*0+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A8081%2Fdoc.html"
+    ]
+   }
+  },
+  "JcpHdZoF0ooh33xRE7scsfeXnCd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "扩展困难：所有功能紧密集成，这意味着当某一部分（如订单处理）需要更多资源时，整个系统必须一起扩展。例如双十一期间订单量激增，不仅订单接口需要更多支持，支付接口也是如此。但由于采用了单体架构，不能单独扩展这些服务，只能增加整个系统的资源或部署更多服务器节点，导致其他部分资源浪费。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VTtmdyaSGoabY1xGTQNcyfUnn6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本课程推荐使用 Claude Code 或 Open Code，它们都能直接读取本地项目文件，无需手动逐个粘贴代码。你也可以使用任何支持本地文件读取的 AI 编码工具（如 Cursor、GitHub Copilot Chat 等），不强制要求特定工具。只需确保你的 AI 工具能够访问本地项目目录即可。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+b*0+3*0*1+9*0+2d*0*1+9*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C2mJdNUwlo3aK4xfCLnc6uHInde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GVKodVTxuoRi3Rx3KOBcWglQnih": {
+   "type": "callout",
+   "children": [
+    "TZbodWiLDoRTGuxA9BZceOJwnB3",
+    "NqUydRrRZoDpLKx7GvzcHjNhnRg",
+    "Grw4dK0YwotAE3xzMG1ctRvennc",
+    "JARWdR5jeopNNFxtLZCcMXf7nAc"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "HkiLdQmneo2p6mx8dBRc86PBnBc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "③ 验证清单"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "UgGndYNhko9R1Zxoq9ocLBpbnvd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 微服务架构"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "V8K8dx3GPoP1XZxxHnAcVxtCnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付成功后可查看 user 表的余额字段是否减少："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CZR2dh0VdogVWRxNb40cw102nCe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "① 检查数据是否存在"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "QQu4dZDIVoOjVFxemUTcP3B3ngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分布式架构是指，由多个独立计算机组成的一个系统，各部分分别部署在不同计算机上，这些计算机通过网络互相连接，协同工作以完成共同任务。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "QqC9deu7NoW9PSxnQvPcTGkPnPh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用 Nacos 实现服务注册与发现"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "VsEQdWBr0o7fc7xqPfZcAgvcnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Alibaba 是阿里巴巴基于 Spring Cloud 开发的一套微服务开发工具包，在当前非常流行。它针对 Spring Cloud 的一些组件进行了扩展和替换，以更好地适应中国开发者的需求。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+19*0*1+t*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WcJedGd1qofjt7xsYtQcOjECnjh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "扣减余额"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "G5YpdgkzcozwqTxUGEtcLAaJn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "随着软件业的兴起以及互联网的发展，对于一些大型软件项目，单体架构已不能适应需求。软件架构经过几代演变，如今对于大型项目更多会采用微服务架构。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "Nhmzd94lNopMBMxx8uIcRpS7neN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单体拆微服务，需要做大量重复性模板工作——写 pom.xml、改包路径、调整配置文件、复制代码。这些操作："
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+4*0*2+7*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QefxdyUYOo2H8IxIZKxcB409nKd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "请阅读单体项目（hmall/）中与「商品」相关的所有代码（Controller、Service、Mapper、Entity、DTO、配置文件），帮我生成独立的商品微服务 item-service，放到 hmall-micro/item-service/ 下。\n\n要求：\n1. 继承父工程 hmall-micro（com.hmall:1.0.0）\n2. 包路径从 com.hmall 改为 com.hmall.item\n3. 依赖：hm-common、spring-boot-starter-web、mysql-connector-java、mybatis-plus-boot-starter\n4. 端口 8081，服务名 item-service\n5. 每个微服务使用自己的数据库，数据库名为 hm-item\n6. 启动类 ItemServiceApplication，包名：com.hmall\n7. 所有 Java 文件的 package 和 import 同步修改\n8. 保留 knife4j 以及 数据库环境相关的配置"
+   },
+   "runs": {
+    "0": "*0|a+c3*0+r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V6CgdzM8hozl5DxD6DQcNHWvn5d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI 结对编程 — Bug 排查"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "VhuZdZ39Ro005ixnwlcc5gvDnbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "商品微服务创建成功。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Y5avdgFvCoVe0yxTnGGccAVNn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该页面调用接口 /search/list，对应的后端代码："
+   },
+   "runs": {
+    "0": "*0+8*0*1+c*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HlwKdBCy4opK4XxQMaQcOWRyn6I": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加入成功后进入购物车列表页，查看购物车商品列表："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "K6USdBfN5oY04WxMCOdcQIw4nk0": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "QzI8dOH1kogcOQxoHIEchAzNnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用微服务架构开发黑马商城项目，首先需要划分微服务，通常是按业务模块进行划分，同时将通用功能抽取成独立的微服务。微服务要做到单一职责、高内聚低耦合。"
+   },
+   "runs": {
+    "0": "*0+s*0*1*2+9*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "UU4xd319Go68zKxXHbGcitQvn0g": {
+   "type": "image",
+   "align": "",
+   "src": "3dff355b920b387d7189a018.webp",
+   "width": 762,
+   "height": 446,
+   "caption": {}
+  },
+  "EseadPT98ozOepx4jVScoBLinNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前我们学习的项目是单体项目，可以满足小型项目或传统项目的开发。而在互联网时代，越来越多的公司采用微服务架构。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "HdLGdnyQ6ounj4xqk34cGT2On3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Prompt（直接复制给 AI）："
+   },
+   "runs": {
+    "0": "*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LklSdrQ92ovnZDxBArAcQ9yFnrb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "手工操作易出错（漏改 namespace、端口冲突、依赖遗漏）→ 交给 AI 更可靠"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "NGfudbh6Sok48hxboF2cJmTonGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目结构如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "OGhtd7mTpoM2G4xCi9gc8wNqnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " SpringBoot 是快速开发框架，核心是自动装配，简化了 Spring 应用的搭建和配置。SpringCloud 是基于 SpringBoot 的微服务治理框架，使用 SpringBoot 的自动装配能力来集成各种微服务组件（服务发现、配置中心、网关等）。类比：SpringBoot 是地基，SpringCloud 是在地基上搭建的微服务治理大厦。 "
+   },
+   "runs": {
+    "0": "*0+4y"
+   },
+   "styles": {}
+  },
+  "UuRvdYmy6osCbhxRjr4csDJXnFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "业务入口在 com.hmall.controller.OrderController 中的 createOrder 方法："
+   },
+   "runs": {
+    "0": "*0+6*0*1+10*0+4*0*1+b*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VvJRdb4MVo4C1fxAa4ccWMH9nB6": {
+   "type": "image",
+   "align": "",
+   "src": "f99b078c5a67de9e43623289.webp",
+   "width": 1576,
+   "height": 792,
+   "caption": {}
+  },
+  "Eo8wd2Mi1okIpyxfmNncpY2ynad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优缺点总结："
+   },
+   "runs": {
+    "0": "*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J08ad6PupoKijTx9A0Sc2nUynND": {
+   "type": "image",
+   "align": "",
+   "src": "504145cc4195f5c7e691ed0e.webp",
+   "width": 1862,
+   "height": 739,
+   "caption": {}
+  },
+  "MVmydQdnCoARq0xUjzAcrpgBnvc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "部署简单。"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Xbkdd2eveoyTAFxWAymcwBzqnYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据层除了 MySQL 之外还有 Redis、ES 等非关系数据库，满足不同需求"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "KK09dltEQosRjDxnbUZcFemtnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在购物车页面点击\"结算\"按钮，进入订单结算页面："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "QPGkd5fY9oqAFHxWZ3QcLcWAnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q：你们的项目为什么要用微服务架构？"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xa1QdUjtkoLXBvxZczbcl7mFn4e": {
+   "type": "callout",
+   "children": [
+    "XC68dGVIloRYLoxhCVCcpCZxnqf"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "NODpdc78VoX03yxFmXmc1qPYnYf": {
+   "type": "text",
+   "children": [
+    "UJY4dKdU9obumLx8x7hcMU01nVh",
+    "ZnNWd42gpo8SxAxPCwVc2e17nUe",
+    "NqK8d44PNoAK9mx3dIEcAXyanKv"
+   ],
+   "align": "",
+   "text": {
+    "0": "✅<dependencyManagement> 中包含 spring-cloud 和 spring-cloud-alibaba 的 BOM"
+   },
+   "runs": {
+    "0": "*0*1+1*0*2+m*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YN9bdgt1Vovz7UxyiUPcr4c2nwb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1.1. AI 工具"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FC2BdtFAtoDIFExifTzcwT8gnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用场景：单体架构适合小型项目。"
+   },
+   "runs": {
+    "0": "*0*1*2+4*0*2+c"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P1ZmdL3OooemicxVgL1coJfXnmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改交易订单状态"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "R576dbtFcoKcmCxNOVdceNLynsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Alibaba 与 Spring Cloud 的关系："
+   },
+   "runs": {
+    "0": "*0*1+13*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FYSIdb1wzoTFcvxBbXIc7kUenCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringBoot 与 SpringCloud 版本对应关系（SpringCloud 依赖 SpringBoot）："
+   },
+   "runs": {
+    "0": "*0*1+v*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tdrld0Hy6oHHXDxw8wXcPLwwnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🎓 item-service 小结：AI 帮了什么忙？"
+   },
+   "runs": {
+    "0": "*0*1+i*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WIHsdD3S3osidTxaIhzchImXn0e": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_Ww6bvJ"
+  },
+  "BXj7dqFzkoQknrx1kCecyHa7nGh": {
+   "type": "callout",
+   "children": [
+    "V6CgdzM8hozl5DxD6DQcNHWvn5d",
+    "GkAWdra3YoK3UAxHRRfcUGKHnof"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "C3Z9dY8X8opgusxVuHBcKYnlnad": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⑤ 启动与测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "DKbEdmiZboe3LTx9Y3Sc8PbSnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以简单理解为：微服务架构就是由若干小的单体系统组成的。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HJ3Hddvd3oQlwGxO7OPc1gm2n53": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 IDE 中打开 hmall-micro 目录，如果 pom.xml 图标不正确，右键 → Add as Maven Project 并指定 JDK 17。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+b*0+1m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PxOydxtO6oAHNgxTmwQcIvX4nAg": {
+   "type": "image",
+   "align": "",
+   "src": "136861803edc14229c3af2c6.webp",
+   "width": 929,
+   "height": 397,
+   "caption": {}
+  },
+  "QewndUCfuopNJqx2IbPc5B4mnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请排查问题并进行修复，修复后进行测试验证。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "ZZfGdVMa8okUmwx3xBccQEIMn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "五大核心特征："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AekndjS6Von3agxF4pMcLhYbnfd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "hmall/\n├── pom.xml                    # 父 POM（版本管理）\n├── hm-common/                 # 公共模块（工具类、异常、通用配置）\n│   └── src/main/java/com/hmall/common/\n└── hm-service/                # 单体服务（所有业务代码）\n    └── src/main/java/com/hmall/\n        ├── controller/        # ItemController, CartController, UserController...\n        ├── service/           # 业务接口 + impl 实现\n        ├── mapper/            # MyBatis Mapper 接口\n        ├── domain/\n        │   ├── po/            # 数据库实体（Item, Cart, User, Order...）\n        │   ├── dto/           # 数据传输对象\n        │   └── vo/            # 视图对象\n        └── config/            # 配置类\n    └── src/main/resources/\n        ├── application.yaml\n        ├── application-dev.yaml\n        ├── application-local.yaml\n        └── mapper/            # MyBatis XML 映射文件"
+   },
+   "runs": {
+    "0": "*0|i+kb*0+1d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F779dGajooev0Exl3uycWAMcngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://spring.io/projects/spring-cloud#overview"
+   },
+   "runs": {
+    "0": "*0*1+1c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fspring.io%2Fprojects%2Fspring-cloud%23overview"
+    ]
+   }
+  },
+  "NO5RdPjgzoZsgkxIJjecg8YVnKd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 构建微服务工程"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "CaYhdxDLSoHlV7xKZ8ycakcinKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 目前使用的 Spring Cloud 2021.0.x + Spring Boot 2.7.x + Spring Cloud Alibaba 2021.0.4.0。选择这个版本是因为企业中目前主流仍是 2.7.x 及以下版本，稳定性经过验证。 "
+   },
+   "runs": {
+    "0": "*0+3f"
+   },
+   "styles": {}
+  },
+  "D6s0dYFnBoqvEtx3P02ccaVLnth": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "单一职责原则：每个微服务专注于执行单一业务功能，尽量减少对外部服务的依赖，实现高内聚低耦合。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OexodsbBbo0O6Kx10Cyc7DJhnjc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 熟悉黑马商城"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "MLBLdCsM8oHSBDxAjX0ckOk6nbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O6lDdO02rok45zxOP0rcdDLCnUf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 作业中的 user/trade/pay-service：课后独立用 AI 完成"
+   },
+   "runs": {
+    "0": "*0+3*0*1+r*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T7FQdkb4BoYnDVxJpBDcB5TYn5d": {
+   "type": "image",
+   "align": "",
+   "src": "075ae4b2ff51cd7547538ce7.webp",
+   "width": 1423,
+   "height": 576,
+   "caption": {}
+  },
+  "Bcr5dP0VuoYhtgxEBBscs9Etnze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们已准备好单体项目，你需要知道它在你自己电脑上的路径（每个人的路径可能不同，例如 D:\\projects\\hmall 或 /home/user/hmall）。下文用 <你的项目路径> 指代，请自行替换。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+h*0+3*0*1+g*0+6*0*1+8*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GhgodHRwcoH2Q4xVPTMccRNHnyd": {
+   "type": "callout",
+   "children": [
+    "Z9GndwnF9oxCHOxJrP7cAJ71ngf"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "LiSldkaoDoL1AzxxrnQceY1gnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你只给了 AI 一句话——指出原项目位置、描述\"商品相关的代码\"。AI 自己读了 ItemController、IItemService、ItemServiceImpl、ItemMapper、Item、ItemDTO、OrderDetailDTO 等文件，理解了代码结构，然后一次性生成了："
+   },
+   "runs": {
+    "0": "*0+41"
+   },
+   "styles": {}
+  },
+  "Ad8Gdn3WyoiP7WxDEBccdxzgndb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "扣减商品库存"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JIqIdv55boShayxpRr1cQ7IKndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务如何解决单体架构的问题："
+   },
+   "runs": {
+    "0": "*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K61WdXzsroVrpwxWzZxc1TeTnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目标：基于原单体项目，创建微服务项目 hmall-micro，包括父工程 pom.xml 和 hm-common 公共模块。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+h*0*2+b*0+7*0*2+7*0+3*0*2+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NrSud4idSoXwEfxqsFocGOnNnYc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够抽取 API 工程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XdVEdSC0ho1n9DxDNiZcmz9Onhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ItemServiceApplication.java（启动类 + @MapperScan）"
+   },
+   "runs": {
+    "0": "*0*1+r*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MPGdd4nWeo15JCxn6UycEzUBnW9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 📝参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PXmEdAvSKopHb8xyJozcAYZ4n2b": {
+   "type": "image",
+   "align": "",
+   "src": "a6467d5f6fc5e329439f62b4.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "DveAd5FvJoEv2KxhxCactwOdnTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请参照 开发环境搭建 文档来搭建黑马商城项目运行环境，最终将黑马商城项目跑起来。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+u"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FWagywj23oilRVckgBNycgeFNnGg"
+    ]
+   }
+  },
+  "JoMDdwB1coJPCYxIvKJcmy7hn9d": {
+   "type": "callout",
+   "children": [
+    "R7M4dOUpvoP5ufxFFNXc5kXCnzb",
+    "CaYhdxDLSoHlV7xKZ8ycakcinKe"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "MEczdgFAgoP3g1x2jK8c41FFnks": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.2. 网络架构"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZkY1dJRNSoGsqyx5DLvcgGq1nEg": {
+   "type": "callout",
+   "children": [
+    "LZh7dWkyvo55EMxnlp5cj1BgnHh",
+    "RpWPdbklooe1fixxD2Kc83IUnsh",
+    "VImXdE6dGodsnsxcZOOcyAjunVs",
+    "O6lDdO02rok45zxOP0rcdDLCnUf"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "BJiadCNrtoJSrYxVaJhcdUpqnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当用户输入密码并点击确认支付时，服务端会做几件事情："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "TZFOdRBwfoAoSAxDBREcfPoNn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤固定、规则明确 → AI 非常擅长"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "XST0dhOwvo0dRtxvyE2cRAcFnDh": {
+   "type": "callout",
+   "children": [
+    "Un8wd1qEMo6Gp5xLIoqc2zzanre",
+    "I8LHdeUAIovYVBx4lgicyxMlnmf"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "Rwh8dTYVxoagGMxZCSrcLjhQnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "黑马商城是一个基于 Spring Boot 开发的单体项目，数据库使用 MySQL。微服务框架阶段的课程将以它为案例驱动，使用微服务架构去重构，并解决重构过程中出现的各种问题。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "AYotduaCboHg1ExN0RCcfXVMndf": {
+   "type": "callout",
+   "children": [
+    "DKbEdmiZboe3LTx9Y3Sc8PbSnfh"
+   ],
+   "emoji_value": "1f4e3",
+   "align": "left"
+  },
+  "GgUIdwn7FocZo7xTcpPcgqS6noS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在首页搜索框输入关键字，点击搜索即可进入搜索列表页面："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "JpltdtWrYoIUIAxnT12czyMnnVf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没有学习深度价值 → 不值得花课堂时间"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "S8grd2radojHJyxgyJNcmIZbnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术架构：Spring Boot 2.7.x + MySQL 8 + MQ + Redis + Elasticsearch。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1k*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tho0dN9i1oqN5Zx1ne2cq3b0n0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "早期的分布式架构是将整个项目拆分成多个系统，相比微服务架构划分服务的粒度是粗的。比如：一个电商项目包括认证系统、门户、主站等。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "WCuFd14s8oGKYRxkByDcS3gWnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务架构的核心特点："
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DKlvd3siSoNvJFxiE3kcxql9n0d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 系统架构设计"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "I8LHdeUAIovYVBx4lgicyxMlnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "联系：两者都基于 Spring Boot；Spring Cloud Alibaba 遵循 Spring Cloud 的设计理念和模式；组件可以互相配合使用。 区别：服务发现方面，Spring Cloud 用 Eureka（已停更），Alibaba 用 Nacos；断路器方面，原生用 Hystrix（已停更），Alibaba 用 Sentinel；配置中心方面，原生用 Config Server，Alibaba 用 Nacos；Alibaba 还额外支持 Dubbo 作为 RPC 框架。 "
+   },
+   "runs": {
+    "0": "*0*1+2*0+25*0*1+2*0+4l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P6OWdT6FSo1RJMxBTNEcNCBBnxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "云原生应用程序是为云环境而设计的，能够使用云平台的弹性、可扩展性和服务导向的特性。云原生架构的核心理念包括容器化、微服务、持续交付和 DevOps 实践。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "ViGZdIPfcoPZEqxSMyYcYCf2nWr": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Api(tags = \"搜索相关接口\")\n@RestController\n@RequestMapping(\"/search\")\n@RequiredArgsConstructor\npublic class SearchController {\n\n    private final IItemService itemService;\n\n    @ApiOperation(\"搜索商品\")\n    @GetMapping(\"/list\")\n    public PageDTO<ItemDTO> search(ItemPageQuery query) {\n        // 分页查询\n        var result = itemService.lambdaQuery()\n                .like(StrUtil.isNotBlank(query.getKey()), Item::getName, query.getKey())\n                .eq(StrUtil.isNotBlank(query.getBrand()), Item::getBrand, query.getBrand())\n                .eq(StrUtil.isNotBlank(query.getCategory()), Item::getCategory, query.getCategory())\n                .eq(Item::getStatus, 1)\n                .between(query.getMaxPrice() != null, Item::getPrice, query.getMinPrice(), query.getMaxPrice())\n                .page(query.toMpPage(\"update_time\", false));\n        // 封装并返回\n        return PageDTO.of(result, ItemDTO.class);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|m+p8*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Eitpdn0X0ossmlxQM9dcjMdxnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Bug 描述：在测试中发现支付成功后 user 表的余额字段并没有减少相应的金额。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S1DudQLeBoepe7xJmKlcTBl9nag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud 是一个基于 Spring Boot 的微服务开发框架，它依托于 Spring Boot 的自动装配能力，提供了一套完整的微服务解决方案，包括服务发现、配置管理、API 网关、断路器、智能路由、负载均衡、消息总线、服务间通信等功能。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+38"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Va4TdYJXGoj4gFxtpszcxtcLnPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如下图，单体架构通常用集群的方式提高系统的处理能力："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "NVFZdidktofS0YxP9PTctCbSnPf": {
+   "type": "callout",
+   "children": [
+    "C2mJdNUwlo3aK4xfCLnc6uHInde",
+    "OGhtd7mTpoM2G4xCi9gc8wNqnvg"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "Pi2bdNztuovkgzxpsWycQQLcncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "架构要点："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YlTwdwf2rodgxcxVbxGcxxJfnwd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "团队自治：每个微服务通常由一个小团队（1~3 人，即所谓的\"两块披萨团队\"）负责，包括开发、测试、部署和运维等全过程。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BlYndOUu0oAfCpx5QxccC14JnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/hmR54ca1"
+   },
+   "runs": {
+    "0": "*0*1+7*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FhmR54ca1"
+    ]
+   }
+  },
+  "KzQCdS6cBoXjVyxm0AOcTwORnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 cart-service 的 application.yml 中添加："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+3*0*1+f*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RD7TdysBFonEo7xPfVCcRoavnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 item-service 的 application.yml 中添加 Nacos 地址配置："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+3*0*1+f*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RgLSd91IVoW1izxvxKUc20ZbnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UCYjdEMp4oKZeqxX9Mac35Tnnzb": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能解释为什么需要 LoadBalancer 负载均衡"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "UCzfdPMInoVd9fxhkRgc19UwnEg": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_itqD0E"
+  },
+  "UXKmdJe71oGPobxrohRci2rOntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们就去实现整个服务注册与发现的流程。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Apn8dNx3IoF1U3xSDRZcbFEZnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FsXudXKdvoVrLFxEzguc8dSDn3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机中已经安装好了nacos，通过地址访问：http://192.168.150.88:8848/nacos/"
+   },
+   "runs": {
+    "0": "*0+n*0*1+x"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A8848%2Fnacos%2F"
+    ]
+   }
+  },
+  "Lb69dIu5YoaTaxxS75YcX0imnIg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.7. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TH8Edd9wxoxuG4xQRHBcLWLAnqh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "订单服务在数据库创建订单"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Wh4wdeERzoksLZxiDLlcSMpFnwe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "订单服务请求库存服务扣减库存"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "B3FSdzo1Roh0H2x9xhjcRuGunTg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI 加油站"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "IHFzd7K2MoqPicxnGrccL7QInIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个调用方都要自己写一遍 Feign 接口和 DTO，比如订单服务也要调用商品服务，就得重复写一遍 ItemClient。如何避免重复编码？"
+   },
+   "runs": {
+    "0": "*0+1e*0*1+a*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LoOudCON6oQiR2xhRuPcgnZ9n1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PUEWdqmHfonkpfxnm3Xct8Snn8d": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "启动后 Nacos 控制台能看到 user-service"
+   },
+   "runs": {
+    "0": "*0+h*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HBrId7mdWoRZ4pxCWjKcTwUhndV": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.3. 配置 Nacos 地址"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "LSrnd2Q3joGDvPxPltYcexehnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RMI（Remote Method Invocation）：Java 原生的远程调用机制"
+   },
+   "runs": {
+    "0": "*0*1+3*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SVqqdopiSoXl9txvmRycWoKsnlR": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "集成 LoadBalancer 从 Nacos 获取实例列表，负载均衡选取目标实例 "
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Sj4OddepooZDjdxbZUTcPompn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "抽取完成后的效果："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CfVtd70xKoMdyWx95hDckI44nah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务注册三步走："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HOm0dikM6oELCYxfXZrcBdV9nnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "REST（HTTP + JSON/XML）：轻量级，应用最广泛"
+   },
+   "runs": {
+    "0": "*0*1+4*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JJkDdbs6fonWauxCUzVciV04ncd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "② 用 AI 生成 cart-service"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "MEOhdHNteoTDQux70vocVFsfnca": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能说出服务注册与发现的完整流程（注册 → 订阅 → 负载均衡 → 调用 → 心跳 → 变更推送）"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "NJUidcZh3oUANXxsaAAcRPYSnHa": {
+   "type": "bullet",
+   "children": [
+    "CMthdICbloiRKDxmnoAcuvFsndb",
+    "JRogdUvN9ohfGuxHBlic3vRCnIc",
+    "JEVjdJEfxotLPrx8BtdcJsncnHk",
+    "SfgRdFFhzoV8LDxv90fcoeiPnSf",
+    "H03BdiVorostg1xN7iic7N0Cnvh"
+   ],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "PAK6dVF4VopqYuxtBl1cRSclncF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心原则：AI 做机械劳动（模板代码、批量替换、配置生成），人做价值劳动（需求描述、验证审查、调试测试）。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RX7KdYqH3oIrrWxz7SJcQOPxndh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 核心角色"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YZhsd3j9LoLW5ExtwcncZhzgnqd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能说出 Spring Cloud 和 Spring Cloud Alibaba 的核心组件及区别"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "FyeGdfbe3oPBIYxgTGmcoUcfn2d": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "UserContext.getUser() 已改为 1L"
+   },
+   "runs": {
+    "0": "*0*1+l*0+5*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XoyidYroaosQUrx6T2qcqJazn9f": {
+   "type": "image",
+   "align": "left",
+   "src": "15b1cd4866a7cab7761b0f4b.webp",
+   "width": 568,
+   "height": 529,
+   "caption": {}
+  },
+  "S51kdbtsboG9nWxAw7TcmdS3njg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当然，也可以启动多个服务实例（不同的端口）："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JEYjdXhK8oVsjRxDi4xc8PzYnob": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_i1M1DY"
+  },
+  "MckidBZogo2t4xxtk6kcbF3pnIe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "重启即可生效，无需修改任何业务代码。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P87Idf6xUooo2wxMcqTcx5vUnBd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "反序列化响应为返回值类型 整个过程对开发者透明，只需定义接口即可。 "
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "WPi3ddE28oc6PvxSj8Ocjf0xnUe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI 加油站 — 远程调用技术"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WbEzdV9u7oDhz8xfqgLcaVVtndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：调用方为客户端（消费者），被调方为服务端（生产者）。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XPiHdCcLsoL2F9xxUZCcUH9nnue": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.5. 启用OpenFeign"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "YRsrd10jmoxYv7xj7eRcMR7vnQH": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"什么是 CAP 理论？Nacos 是如何在 CP 和 AP 之间切换的？\""
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Fu1BdT1qFo4Q63x4eZIc3X1FnEh": {
+   "type": "callout",
+   "children": [
+    "HlcUdXrgPodZA2x78gcccn60nFg"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "KKS1dcXRRomztCxC9P3ciSS1nFA": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "订单服务请求账户服务扣减余额"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IvLOdxxAco4DhxxbKGLcMp9jnQh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务提供者：提供接口供其它微服务访问，比如 item-service"
+   },
+   "runs": {
+    "0": "*0*1+5*0+h*0*2+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LLLbdvqxcoNR9uxxUVQccQgCn7d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 服务注册"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SfgRdFFhzoV8LDxv90fcoeiPnSf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提供者定期发送心跳维持注册状态，注册中心长时间收不到心跳则将实例剔除；"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "Tc8UdX723oWyNRxjEc7cOXB4n0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 cart-service 中创建 client 包，编写 ItemClient 接口。参考 item-service 的 ItemController 方法签名："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+5*0*1+6*0+6*0*1+a*0+7*0*1+c*0+3*0*1+e*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VZ9IdWj1EoCLyexwn21cpfg6nKe": {
+   "type": "image",
+   "align": "left",
+   "src": "e9cffff1b870da56e9428113.webp",
+   "width": 560,
+   "height": 428,
+   "caption": {}
+  },
+  "JCPzdY5G1o6BclxPTkUcX9A4nFo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心包含三个角色："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "G0PddrQQ9oncoTxWhWPc1WEzn9e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.1. 步骤一：添加依赖"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "H03BdiVorostg1xN7iic7N0Cnvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当实例上下线时，注册中心主动推送变更通知，消费者更新本地服务列表。 "
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "HRuAdSOMXo4rkjxPEzncrl5ynFb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.6. 使用 FeignClient"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "By78dfzDvojBGUxHwWBcb0A6ntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在nacos中，同样也会注册2个服务："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "FH47dc3bgoZx7zxPoR0cVo2snQd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "pom.xml 包含 Nacos 依赖，parent 指向 hmall-micro"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "B4KTdvwtsobBhWxR5wTcY6TOnPc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private final ItemClient itemClient;\n\n    private void handleCartItems(List<CartVO> vos) {\n        var itemIds = vos.stream().map(CartVO::getItemId).collect(Collectors.toSet());\n        // 通过Feign来获取商品最新价格/状态/库存\n        var items = this.itemClient.queryItemByIds(itemIds);\n        if (CollUtils.isEmpty(items)) {\n            return;\n        }\n        var itemMap = items.stream().collect(Collectors.toMap(ItemDTO::getId, Function.identity()));\n        for (var v : vos) {\n            var item = itemMap.get(v.getItemId());\n            if (item == null) {\n                continue;\n            }\n            v.setNewPrice(item.getPrice());\n            v.setStatus(item.getStatus());\n            v.setStock(item.getStock());\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|j+kh*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HzYPdUPzHop9H4xRDj3cTplunKc": {
+   "type": "image",
+   "align": "",
+   "src": "728c2631778468aabaa4abb2.webp",
+   "width": 1770,
+   "height": 1012,
+   "caption": {}
+  },
+  "NHsGdlfxsoe7cyxiuIEcvwQ4nTf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户请求订单服务提交订单"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Nn2hdT68ho3t3hxP3zmc7v9Cndh": {
+   "type": "image",
+   "align": "left",
+   "src": "f0f28108d3a65970280e149e.png",
+   "width": 332,
+   "height": 243,
+   "caption": {}
+  },
+  "FEl5dyusao7G6IxcSo6c62vrnyf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "第1章  认识微服务\n  ├── 单体架构：简单但协作/发布/扩展困难\n  ├── 微服务架构：按业务拆分，独立部署，独立数据库\n  ├── 分布式架构 & 云原生（容器化 + 微服务 + CI/CD + DevOps）\n  └── Spring Cloud + Spring Cloud Alibaba 技术选型\n         ↓\n第2章  AI 驱动构建微服务工程\n  ├── 父工程 hmall-micro：统一版本管理（Spring Boot 2.7 + SC 2021.0 + SCA 2021.0）\n  ├── hm-common：AI 从单体项目直接复制\n  ├── item-service：AI 读取商品相关代码 → 生成完整微服务（端口 8081，数据库 hm-item）\n  └── cart-service：AI 读取购物车代码 → 生成微服务（端口 8082，数据库 hm-cart）\n         ↓\n       发现问题：购物车需要调商品服务，但两者是独立进程\n         ↓\n第3章  Nacos 服务注册与发现\n  ├── 注册中心：保存所有服务实例信息 + 心跳健康检查\n  ├── 服务注册：item-service 启动 → 注册到 Nacos（支持多实例）\n  └── 服务发现：cart-service 拉取实例列表 → OpenFeign 声明式调用\n         │                    ┌── @FeignClient 接口定义\n         │                    ├── 动态代理 + LoadBalancer 负载均衡（轮询）\n         │                    └── 底层 HTTP 通信\n         ↓\n第4章  最佳实践\n  ├── OkHttp 连接池：替换默认 HttpURLConnection，性能提升\n  └── API 工程抽取（hm-api）：AI 一次性完成\n       ├── 创建 hm-api 模块，存放共享 Feign 接口 + DTO\n       ├── cart-service 引入 hm-api，删除本地重复代码\n       └── item-service 引入 hm-api，统一使用共享 DTO"
+   },
+   "runs": {
+    "0": "*0|r+qg*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Iw1id65RjoiwwRxoW3rc0JB6n0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现问题：与商品有关的几个字段值都为空！原因正是我们让 AI 注释掉了 itemService.queryItemByIds。这引出了微服务架构的核心课题：服务间如何通信和调用？"
+   },
+   "runs": {
+    "0": "*0*1+4*0+w*0*2+q*0+g*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JLwCdyoMcoR2oix2v0scPYConib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 Java 中实现远程调用（RPC）的主流技术："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KW2kdUFB6oXdbZxFCozcEFgunPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看服务详情："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GsU8dFdImoRB8GxC8t2cXs5tnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Prompt（直接复制给 AI）："
+   },
+   "runs": {
+    "0": "*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LRoUdRvQPoKCtCxFp2BcmbUonEc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务订阅：消费者从注册中心订阅想要的服务，获取服务实例列表（一个服务可能多实例部署）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KQkedpxEMoWnwkxZpkYcIjAEnWf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 关键能力自查"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XiI4d6MNgooyI8xyelXcAGsOnVd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能用 AI 将单体项目拆分为微服务工程（父工程 + common + 子模块）"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "Z9i1dKmK4oM5j3xrQxgcG44xnLe": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  application:\n    name: item-service  # 服务名称\n  cloud:\n    nacos:\n      server-addr: 192.168.150.88:8848  # nacos服务地址\n      username: nacos # 用户名\n      password: nacos # 密码\n      discovery:\n        ip: 192.168.150.1 # 本服务所在机器的ip地址"
+   },
+   "runs": {
+    "0": "*0|9+5i*0+14"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DQuSdFvkQo13Vkxae2IcGQZynsn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/Il9UfZJB"
+   },
+   "runs": {
+    "0": "*0*1+7*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FIl9UfZJB"
+    ]
+   }
+  },
+  "JRogdUvN9ohfGuxHBlic3vRCnIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务消费者从注册中心订阅服务，获取实例列表；"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "VBQFdsA95oQjCyxI3djc8OJ0nlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前开源的注册中心中间件有很多，国内比较常见的有："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "WcIWdV266or9h0xKQrYcq9CTnoc": {
+   "type": "image",
+   "align": "left",
+   "src": "7f02da714e056d2f88b9f2c5.webp",
+   "width": 749,
+   "height": 539,
+   "caption": {}
+  },
+  "IkYzdCBWbocO1ZxljwRcEPbPnre": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.5. AI 工程化小结"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "ESFmda928oUczZxMtJrc2FeRn0b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2. 步骤二：配置 Nacos 地址"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "GR7jdvhmUooLKIx9ksJcSuNTnOh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册中心、服务提供者、服务消费者。 "
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "GdtsdZlUDo9hqaxVWxEcTL5anWf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "客户端负载均衡：消费者作为客户端，通过负载均衡算法挑选一个服务提供者实例"
+   },
+   "runs": {
+    "0": "*0*1+7*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WraOdWFR9oDfAoxEV5gca0h6nMg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.2. 引入依赖"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CCCCd6IVUo3itexvreqc3psxnac": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 最佳实践"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "FoI1dcaqBojcMUxCbFuceLcbnJT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "工作方式：AI 读取单体项目中的相关代码 → 生成完整微服务 → 你验证 → 启动测试。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E8fhdEwS6oo4jwxMoU5cnqDXn06": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "item-service 这么多实例，cart-service 如何知道每一个实例的地址？"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "BT2ddErpvox6NHxCZTpcMmnuneg": {
+   "type": "callout",
+   "children": [
+    "TnPUd6WhSoTtNRxvJ4rcqS3WnIg",
+    "JCPzdY5G1o6BclxPTkUcX9A4nFo",
+    "GR7jdvhmUooLKIx9ksJcSuNTnOh",
+    "NJUidcZh3oUANXxsaAAcRPYSnHa"
+   ],
+   "emoji_value": "1f305",
+   "align": "left"
+  },
+  "E77ddoK6sokVnex1dGScxxmHnte": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 总结"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "FYcjdp6AQoU4xHxoWXxcwH60nTe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 服务注册与发现"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "RvjPdWEgXoso4cxiSlVckOtanD0": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 两种方案"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AdSwd1QH3oqPHFxsIKOc16ODn4d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.1. OpenFeign 核心原理"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PpHmd2Q4wohGjdxFMJxcjJY9nwg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调用代理方法时，根据注解信息（服务名、路径、参数、返回类型）构造 HTTP 请求 "
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "LeIpd4whPoWOKrxZRaVcjLgvnef": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过 HTTP 客户端（默认 HttpURLConnection，可替换 OkHttp）发送请求 "
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "EALGdmzUHok6n4xm2N3cdJtbnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在微服务远程调用的过程中，包括两个角色："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Cs87dlLHho8sU0xqxD4coWAAnYd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HTTP 请求要写 URL 地址，cart-service 到底该调用哪个实例？"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "HF9Cdx2EGoXl9ExI1sVcl3Hunpb": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能部署 Nacos 并让微服务成功注册，理解多实例场景"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "PbEEdV7khoIZxdxzVbAcdUwonoe": {
+   "type": "image",
+   "align": "",
+   "src": "06e5b718e06d3ca9d5b8a5d5.webp",
+   "width": 984,
+   "height": 422,
+   "caption": {}
+  },
+  "RO35dk6fKowtszxFOBYcShX0n7d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 访问 Nacos"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "SDt9dP1vTo21xTxZqcjcJwJKnpg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<dependency>\n    <groupId>io.github.openfeign</groupId>\n    <artifactId>feign-okhttp</artifactId>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|3+2q*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SvnPd3khPorVpmxHlPDc5oqxnxf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 作业二：创建交易微服务（trade-service）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "XG4Qdk0Vdokwhzxk37ZcK8vAnSf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.hmall.cart.client;\n \nimport com.hmall.cart.domain.dto.ItemDTO; // 拷贝 商品微服务 中的java文件到 com.hmall.cart.domain.dto 下\nimport org.springframework.cloud.openfeign.FeignClient;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.RequestParam;\n\nimport java.util.Collection;\nimport java.util.List;\n\n@FeignClient(name = \"item-service\", path = \"/items\")\npublic interface ItemClient {\n\n    @GetMapping\n    List<ItemDTO> queryItemByIds(@RequestParam(\"ids\") Collection<Long> ids);\n}"
+   },
+   "runs": {
+    "0": "*0|f+es*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CMthdICbloiRKDxmnoAcuvFsndb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务提供者启动时向注册中心注册自己的信息（服务名+IP+端口）；"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "JEVjdJEfxotLPrx8BtdcJsncnHk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者通过客户端负载均衡算法选择一个实例发起远程调用；"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "LJ2NdFr05omxUgxv0X6cFHa4nA5": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "启动 CartServiceApplication，访问 http://localhost:8082/doc.html，测试查询购物车接口："
+   },
+   "runs": {
+    "0": "*0+3*0*1+m*0+4*0*1+u*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R8Byd7BEyoRUolxeWSBcVFVXn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q：OpenFeign 的工作原理？"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T0k6dH1ynolROHx2Xjyc0Ykjnvd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "访问 http://localhost:8084/doc.html，测试登录接口成功"
+   },
+   "runs": {
+    "0": "*0+3*0*1+u*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZMLRdQ8B2oRyJ5xrC7dcDjUDnGI": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"Nacos、Eureka、Consul 三种注册中心的区别和选型建议是什么？\""
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "CXvidphFooi8YbxOaJEcTor4nEg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. Nacos 安装配置"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LLkkdcXCOoe5XTxbtAHc4flVnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Feign 底层默认使用 JDK 的 HttpURLConnection 发起 HTTP 请求，不支持连接池，每次请求创建新连接，性能较差。生产环境推荐替换为 OkHttp（支持连接池、连接复用）。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+h*0+c*0*2+6*0+q*0*2+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WRqndNuWpoAQYyxFXVhcTwjqnvg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 服务注册与发现流程"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Kqe3dauvOoniNrxNZFecf6pxnMg": {
+   "type": "image",
+   "align": "",
+   "src": "0c9dc953b190bcc231161178.webp",
+   "width": 1543,
+   "height": 812,
+   "caption": {}
+  },
+  "GFDsdcF58owwdYxqVl9cvrA1nCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q：微服务是怎么实现远程调用的？"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NkyIdgeKaoYjKmxUaBQcAlWRn3e": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "检查数据库 hm-user 是否存在"
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TfjZdJlpqoOqIVxcMJPcz9rtnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "XFmCdErSqoukzYxdG0tcVdojnrc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--nacos 服务注册发现-->\n<dependency>\n  <groupId>com.alibaba.cloud</groupId>\n  <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|4+40*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FybedG6fFoKbtZxv3fTcd2GandX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "各注解含义："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Gazid4frdo0DWcxL9GbcrhBfnUg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Apache Dubbo：高性能 RPC 框架，支持多种协议"
+   },
+   "runs": {
+    "0": "*0*1+c*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FB8HdGnXIoplzjxLWgFcy7QmnVc": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_2pyYTa"
+  },
+  "XlvMd3Gs0oLZwXxiFR9cs0p4nxc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3. AI抽取"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OzeSdHobzokSCxxxNrQc0b0mn5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义接口时，用 Spring MVC 注解声明四个关键信息："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "EejAdyKOxouCLFxRWA3cjxr4nWc": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能为 OpenFeign 配置 OkHttp 连接池"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "HN0Od7J6moXDaIxqsqecDnxhnFb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.4. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Lud5dwIrhog3E7xKtFscTNsJn0d": {
+   "type": "image",
+   "align": "",
+   "src": "3cdbc26f2c1163fd4dcbbe8e.webp",
+   "width": 1002,
+   "height": 436,
+   "caption": {}
+  },
+  "NQccdAnFDoQNkGxRgYDcqhM8nWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在之前 Nginx 课程中已接触过服务端负载均衡方案。微服务架构中更推荐使用注册中心（如 Nacos）+ 客户端负载均衡，因为支持自动服务发现和实时健康检查。下面我们重点学习这种方案。"
+   },
+   "runs": {
+    "0": "*0+12*0*1+m*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W9rsds1dSooMsoxdqbMcqvJpnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将 hm-service 中用户管理相关的业务抽取为独立的 user-service。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+i*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AUP0dZG2xodGg8xbtZ4csmQmn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无需实现类。OpenFeign 收集以上信息，自动生成代理对象，向 http://item-service/items?ids=xxx 发 GET 请求并解析响应。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+t*0*2+x*0+f"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NS4VdH0cDoxDs9xUZ7ZcoF5onSe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "① 检查 hm-cart 数据库是否存在"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Uo9wd4KoGoapGYx0gwvcWF4KnNe": {
+   "type": "callout",
+   "children": [
+    "B3FSdzo1Roh0H2x9xhjcRuGunTg",
+    "ZMLRdQ8B2oRyJ5xrC7dcDjUDnGI",
+    "YRsrd10jmoxYv7xj7eRcMR7vnQH"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "EQ0CdQQrBogeW7xcxcKcwUcNnQg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "④ 在 IDE 中导入并测试"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "TevAdpH7Hokcb5x2kJmcLybcn5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用 OpenFeign 来实现——它是 Spring Cloud 提供的声明式 HTTP 客户端，只需定义接口就能完成服务发现、负载均衡和远程调用。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+9*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VsgfdnoBqoy5ZExYi0bc8fa8nzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个任务均使用 AI 完成。每个任务提供参考 Prompt，你只需发送给 AI，然后对照验证清单检查输出。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "GsvvdHcpLotCQIxFhmicgR2Onab": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_S2yX6o"
+  },
+  "TapqdvRtUo3pPtxVAoSc8GRDnKf": {
+   "type": "image",
+   "align": "",
+   "src": "843d5ed940995f4c34e25be6.webp",
+   "width": 1238,
+   "height": 289,
+   "caption": {}
+  },
+  "VRKFdwNvsottX4xB3rlcJG0RnKs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OpenFeign 是一个声明式 HTTP 客户端框架，它的核心思路是：你只需定义一个接口 + 注解，OpenFeign 通过 JDK 动态代理自动生成实现类，完成服务拉取、负载均衡、HTTP 请求发送、响应解析等全部工作。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+4*0*1+e*0+9*0*1+24"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ICEydZgNdokqL6xqEMlc1KzQnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将基于 AI 实现通用 API 的抽取。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "FoFyd1to8oVqewxc0GscwoHUn7e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "可通过 Nacos 控制台的服务列表查询服务注册信息"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "OqrpdEO8UoeOWsxGpq7c9CvFndg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--nacos 服务注册发现-->\n<dependency>\n    <groupId>com.alibaba.cloud</groupId>\n    <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>\n</dependency>\n<!--openFeign 声明式远程调用-->\n<dependency>\n    <groupId>org.springframework.cloud</groupId>\n    <artifactId>spring-cloud-starter-openfeign</artifactId>\n</dependency>\n<!--负载均衡器-->\n<dependency>\n    <groupId>org.springframework.cloud</groupId>\n    <artifactId>spring-cloud-starter-loadbalancer</artifactId>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|e+ct*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XnwpdO29bo78RZxGB80cvcz1nee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两种解决思路："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BQQPdOuKWoEN9gxIo40cc9tLn4f": {
+   "type": "image",
+   "align": "left",
+   "src": "fefe3f448677ff2f13407fc8.png",
+   "width": 333,
+   "height": 282,
+   "caption": {}
+  },
+  "JhK1dm53GoTfYNxwNHaccFpzn5f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.4. 练习：用 AI 创建购物车服务 cart-service"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "NzdHdPpwYo6UiGxdGpWcmrM6n6f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "在 application.yml 中开启："
+   },
+   "runs": {
+    "0": "*0+2*0*1+f*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RJZXd0bjlodgA7x9F1ocTjaMn9d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "故障剔除：注册中心长时间收不到心跳，认为该实例宕机，从实例列表中剔除"
+   },
+   "runs": {
+    "0": "*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gc5jdXCbuoHrTfxOXF1czZJNnJh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在微服务添加 spring-cloud-starter-alibaba-nacos-discovery 依赖"
+   },
+   "runs": {
+    "0": "*0+7*0*1+18*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KlL8dC4I3oswYWxmyodcrAl1nIg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "请阅读单体项目（hmall/）中与「用户」相关的所有代码（Controller、Service、Mapper、Entity、DTO/VO、配置文件），帮我生成独立的用户微服务 user-service，放到 hmall-micro/user-service/ 下。\n\n要求：\n1. 继承父工程 hmall-micro（com.hmall:1.0.0）\n2. 包路径从 com.hmall 改为 com.hmall.user\n3. 依赖：hm-common、spring-boot-starter-web、mysql-connector-java、mybatis-plus-boot-starter\n4. 端口 8084，服务名 user-service，数据库 hm-user\n5. 启动类 UserServiceApplication，加 @MapperScan(\"com.hmall.user.mapper\")\n6. 接入 Nacos 服务注册（添加 spring-cloud-starter-alibaba-nacos-discovery 依赖，配置 nacos 地址）\n7. UserContext.getUser() 暂时无法工作，改为固定返回 1L\n8. 所有 Java 文件的 package 和 import 同步修改"
+   },
+   "runs": {
+    "0": "*0|a+er*0+10"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TBCxdQ82ZoFvGBxbw76cnDRhnsi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过购物车测试发现了核心问题："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "FrD5dAYF8osLrpxkOHNcC5pgnSe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "application.yml 中添加 Nacos 地址配置，微服务根据配置连接 Nacos 进行注册"
+   },
+   "runs": {
+    "0": "*0*1+f*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OcqwdUvEJoITNVxhDwccem5XnEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们把 item-service 注册到 Nacos。三步走：引入依赖 → 配置 Nacos 地址 → 重启。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+c*0+f*0*2+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "KzmmdZBVVowpZuxzIxtcM1KNn5y": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "试试用 AI 了解：\"Spring Boot 中实现远程调用的技术有哪些？各有什么优缺点？\""
+   },
+   "runs": {
+    "0": "*0+a*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ODmQdOutYo1hISxqSvvcOqU3ngg": {
+   "type": "image",
+   "align": "",
+   "src": "060f0950b0c7f5c4a8e9ab40.webp",
+   "width": 1339,
+   "height": 481,
+   "caption": {}
+  },
+  "Tx4Qde3OUoIXQcxzVDQc6FutnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 item-service 的 pom.xml 中添加 Nacos 服务发现的依赖："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+3*0*1+7*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AQvedJwFBoYKgVxyODjc8TvanJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "HlcUdXrgPodZA2x78gcccn60nFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@EnableFeignClients注解的作用寻找使用 @FeignClient 注解的接口生成Feign客户端(代理对象)，自动配置 Feign 客户端与 Spring Cloud LoadBalancer 的集成。"
+   },
+   "runs": {
+    "0": "*0*1+j*0+a*0*1+c*0+s*0*1+5*0+6*0*1+p*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MALXd3vpFooBaUxK31Iclfq8nlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 CartServiceImpl 中注入 ItemClient，替代之前注释掉的商品查询逻辑："
+   },
+   "runs": {
+    "0": "*0+2*0*1+f*0+5*0*1+a*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ObkrdHVVgoBfQhxWQ6jcx2SKnqf": {
+   "type": "image",
+   "align": "",
+   "src": "fda640fd4860ba3aa9712f6a.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "Cwe6dls1Yo70BGxYlLucCv6inKh": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "所有文件的 package 为 com.hmall.user.xxx"
+   },
+   "runs": {
+    "0": "*0+g*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IN1DdxGfWouGMSxKbBjcb7fmnxb": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "目前 cart-service 中有 ItemClient 和 ItemDTO，item-service 中也有自己的 ItemDTO。为了避免重复编码，请帮我做以下事情：\n\n1. 在 hmall-micro 下创建 hm-api 模块：\n   - 继承父工程 hmall-micro\n   - 依赖：spring-cloud-starter-openfeign、spring-cloud-starter-loadbalancer、hm-common\n   - 创建包 com.hmall.api.item，在里面放 ItemClient 接口\n   - 创建包 com.hmall.api.item.dto，在里面放 ItemDTO\n   - ItemClient 和 ItemDTO 从 cart-service 迁移过来，包路径同步修改\n\n2. 改造 cart-service：\n   - pom.xml 添加 hm-api 依赖\n   - 删除本地的 ItemClient 和 ItemDTO\n   - CartServiceImpl 中 ItemDTO 的 import 改为 com.hmall.api.item.dto.ItemDTO\n   - 启动类 @EnableFeignClients 改为 basePackages = \"com.hmall.api\"\n\n3. 改造 item-service：\n   - pom.xml 添加 hm-api 依赖\n   - 删除本地的 ItemDTO（com.hmall.item.domain.dto.ItemDTO）\n   - 所有用到 ItemDTO 的文件（Controller、Service、ServiceImpl 等），import 改为 com.hmall.api.item.dto.ItemDTO"
+   },
+   "runs": {
+    "0": "*0|i+j5*0+2o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NwURdMTtBoMW7Nx9X2Oc2kDrnYe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2. 验证清单"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DmhGd55pxo7KHlxAIsFco40Onxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录成功。"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "JRNfdOHZBoX9NYxVtj6cvEmhnbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务之间通过 HTTP 协议进行通信。调用方（消费者）从注册中心（Nacos）获取服务提供者的实例列表，通过客户端负载均衡（Spring Cloud LoadBalancer）选取一个实例，然后发起 HTTP 请求。底层的 HTTP 客户端可以使用 OpenFeign（声明式接口代理）来简化调用代码，让远程调用像本地方法调用一样简单。 "
+   },
+   "runs": {
+    "0": "*0+4q"
+   },
+   "styles": {}
+  },
+  "MTtldZ8b7ohf0BxEehbcAp16nCf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "远程调用：消费者向选中的实例发起远程调用"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZMN8duuLYoALf8xTYl5cZQylnae": {
+   "type": "image",
+   "align": "",
+   "src": "5dd332653b5e3ac44ff0ad4b.webp",
+   "width": 1613,
+   "height": 681,
+   "caption": {}
+  },
+  "J1CAdy9Qxo6snZxaPwlc16fkn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GZJWdeJRSoRreBxMnoqcJhahnff": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 问题"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ViifdVkx3ouFJExXQt1csNhEnto": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在 cart-service 的 pom.xml 中添加依赖："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+3*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GY6CdjIepoTLemxHiMLceiD3nMd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能用 OpenFeign 声明式接口实现微服务间远程调用"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "GY7idsRw1oT6bsxulLucFDaSnuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方网站：https://nacos.io/zh-cn/docs/v2/what-is-nacos.html"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1d"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fnacos.io%2Fzh-cn%2Fdocs%2Fv2%2Fwhat-is-nacos.html"
+    ]
+   }
+  },
+  "Gm53dCZp0ohiqAx2BfecvjR6nzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "N5B6dFB5WoqiI5x57kYcv8mgnme": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 更换底层 HTTP 客户端为 OkHttp"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "ZrkGdX0UxoNz1Hx7UIacw9cSnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "试想一下，假如商品微服务被调用较多，为了应对更高的并发，我们进行了多实例部署："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "B6NtdKqsEoTrVOxWG0TcYLc6nKW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一次典型的业务操作会由多个微服务互相协作完成。例如一次下单操作的执行流程："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "F60EdxLlGoisxZxaCNecoCIsnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🔔为什么需要 LoadBalancer（负载均衡器）？ "
+   },
+   "runs": {
+    "0": "*0+2*0*1+q*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SBPhdFBkGo209hxsg4GcBx40nic": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能用 AI 完成 API 工程抽取（hm-api 创建 + cart-service 和 item-service 同步改造）"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "SReodNJMmoEurZxyKvMcRtNSnyC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从以上执行流程可以看出，提交订单是由订单服务、账户服务、库存服务三个微服务共同协作完成的。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "WmmKdx9rvoExFXxGgjOcrw4OnZd": {
+   "type": "callout",
+   "children": [
+    "F60EdxLlGoisxZxaCNecoCIsnrh",
+    "Obk7dzr5mowwVfxaoapc26b5nyc"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "ZyaldvuzloCxlaxnDZecWFxknjg": {
+   "type": "image",
+   "align": "",
+   "src": "f12ffdac7bba51739af2830b.webp",
+   "width": 972,
+   "height": 361,
+   "caption": {}
+  },
+  "BwkxdOt1dogHfsxXXFTcq9otnvb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "③ 验证清单（对照着检查 AI 输出）"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "FZkLdMQZqoIn9px0rELcjKPEnth": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "INSERT INTO `cart` (`id`, `user_id`, `item_id`, `num`, `name`, `spec`, `price`, `image`, `create_time`, `update_time`) VALUES\n        (7, 1, 100000006163, 1, '巴布豆(BOBDOG)柔薄悦动婴儿拉拉裤XXL码80片(15kg以上)', '{}', 67100, 'https://m.360buyimg.com/mobilecms/s720x720_jfs/t23998/350/2363990466/222391/a6e9581d/5b7cba5bN0c18fb4f.jpg!q70.jpg.webp', '2023-05-20 13:07:09', '2023-05-20 13:07:09');"
+   },
+   "runs": {
+    "0": "*0|1+3i*0+71"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FlUNdqB4soszrax3QMhcHNqVnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认用户名密码是：nacos / nacos ，进行登录。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "JwqWdX0iBoi7tsxwQEDcBPTOnpb": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能用 AI 生成的代码创建可运行的微服务，并通过验证清单检查"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "OBdSd5YQooRVHFxsq9LcF4Xhnue": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "项目结构如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "DGcDdx8JWoFVj3xmT7vc57nNnXc": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "能说出单体架构的三大痛点以及微服务如何解决"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HP4ldvfiZochJGxetlgcClE1nWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q：说一下服务注册与发现的完整流程？"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TDCyd4XBboYCeixusqlcpR90nud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：修改 nacos 的 IP 和端口为你实际的地址。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "UicFd8lKhouWewxta8sckXfynOf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ZgBndHMZton7qXxHlaVc2bZFnfd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.1. Prompt"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GqkQdqjOtozllyxjZUJctVd8nAR": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "I5yfddi4vow9AuxeDmAciDNJnSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也可以通过断点的方式查看："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "T2i2db3AKogUrBxqh5LcswLonLh": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "application.yaml 端口 8084，数据库 hm-user，配置了 nacos 地址"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Tg3gdgq0SoGb64xomUecVDKYnYg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.3. 步骤三：启动服务实例"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "TnPUd6WhSoTtNRxvJ4rcqS3WnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📝 参考答案"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PhoFdzheIo9BzFxT8hcc6wC2n6d": {
+   "type": "callout",
+   "children": [
+    "OpVsdEQEhouo0UxbXa6cIIaqn4f",
+    "E8fhdEwS6oo4jwxMoU5cnqDXn06",
+    "Cs87dlLHho8sU0xqxD4coWAAnYd",
+    "BpM9dfJRZozkYFxaxKIc1U1VnTu",
+    "NQajdj5eGocWPgxr3A1ckVEXnZd"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "CHETdsY2KoV2NUx7bouc0yqlnNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos 是国内产品，中文文档比较丰富，而且同时具备配置管理功能（后面会学习），因此在国内使用较多，课堂中我们以 Nacos 为例来学习。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+4*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KzTKdpv4CoMqjVxTiQicNJ2Rn0c": {
+   "type": "image",
+   "align": "",
+   "src": "db0066610402e9b381d2fc24.webp",
+   "width": 1161,
+   "height": 529,
+   "caption": {}
+  },
+  "Ma2VdOvTcoIhSBxVt1gcMl7tnmd": {
+   "type": "image",
+   "align": "",
+   "src": "7a341961cc2021143d5674d1.webp",
+   "width": 1132,
+   "height": 582,
+   "caption": {}
+  },
+  "P8HTdjtJGoBeD3xQPKUctgUznSf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "S2PFdXxgDokJS1xKpJocNlCMngc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务消费者：调用其它微服务提供的接口，比如 cart-service"
+   },
+   "runs": {
+    "0": "*0*1+5*0+h*0*2+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VDlwdjA8toOe4vxNGCAcTlCBnle": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.4. 编写 Feign 客户端接口"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Y5yhdbLGRoVwusxUDUsczKQDnTg": {
+   "type": "callout",
+   "children": [
+    "FTxsdPVsmoIREFxsm9tcQXZln5g",
+    "NHsGdlfxsoe7cyxiuIEcvwQ4nTf",
+    "TH8Edd9wxoxuG4xQRHBcLWLAnqh",
+    "KKS1dcXRRomztCxC9P3ciSS1nFA",
+    "Wh4wdeERzoksLZxiDLlcSMpFnwe",
+    "SReodNJMmoEurZxyKvMcRtNSnyC",
+    "WbEzdV9u7oDhz8xfqgLcaVVtndg"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "BpM9dfJRZozkYFxaxKIc1U1VnTu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果运行过程中某一个 item-service 实例宕机，cart-service 依然在调用该怎么办？"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "ZO8Fd4PC4oqgHRxanHRcgHjOnNf": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_zpiaEp"
+  },
+  "J5lUdM051ot2U3xFMVqcuujxnye": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 本课核心知识地图"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KcTPdNy5Lo90EfxHchLc5ZeUnBe": {
+   "type": "image",
+   "align": "",
+   "src": "dff45ed904b9754a120076a2.webp",
+   "width": 1457,
+   "height": 1041,
+   "caption": {}
+  },
+  "RAxNd8FnOoTo4gxqu9ScG9etnFh": {
+   "type": "callout",
+   "children": [
+    "WPi3ddE28oc6PvxSj8Ocjf0xnUe",
+    "JLwCdyoMcoR2oix2v0scPYConib",
+    "LSrnd2Q3joGDvPxPltYcexehnoe",
+    "HOm0dikM6oELCYxfXZrcBdV9nnb",
+    "Gazid4frdo0DWcxL9GbcrhBfnUg",
+    "PzE6dcfEToD5KoxhHyqcvu3BnSb",
+    "KzmmdZBVVowpZuxzIxtcM1KNn5y"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "XvcVd77tLoSM3uxt6ZHc3azrnxP": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 问题引出：服务地址如何管理？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "GikEdxT8VoTYymxSSTncMx3tnvf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "FQjFdxjEfoeJbMx8DajcBYYbnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面已经把 item-service 注册到了 Nacos。现在购物车服务需要从 Nacos 发现商品服务并调用它。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+c*0+t*0*2+6*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H66IdbZmco8JlxxGbdvc9Fznn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "购物车业务中需要查询商品信息（图中被注释的代码），但商品信息查询的逻辑全部迁移到了 item-service 服务，导致购物车查到的商品数据不完整。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+c*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LdZddcmNboC94DxuP0Pcus6Hnmc": {
+   "type": "image",
+   "align": "",
+   "src": "df8d7d0517fc547f405164f1.webp",
+   "width": 1905,
+   "height": 945,
+   "caption": {}
+  },
+  "LgHGdjgVioOuZMxgiM9c9V57nXc": {
+   "type": "image",
+   "align": "",
+   "src": "bd301690aef02f17d83f3924.webp",
+   "width": 1314,
+   "height": 694,
+   "caption": {}
+  },
+  "NeYQdmzW0oHJzvxA3AWch0D6nlh": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_6pGbfu"
+  },
+  "Obk7dzr5mowwVfxaoapc26b5nyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面为了演示多实例场景，在 Nacos 中注册了 2 个 item-service 实例（端口 8081 和 7081）。当 cart-service 调用 item-service 时，Nacos 返回的是 2 个实例的列表，LoadBalancer 的作用就是按照某种策略（默认轮询）从中选出一个来调用，分散请求压力。如果某个实例宕机，LoadBalancer 也会自动跳过它。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+j*0+43"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AoJSd0ESAofXkux2kOlcUTmgnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将 hm-service 中交易相关的业务抽取为独立的 trade-service。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+g*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pw3ldRYYkodLxCxorjYcLTYNn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单流程：创建订单 → 查询商品列表 → 计算总价 → 保存订单 → 扣减库存（调 item-service）→ 清空购物车（调 cart-service）。需要远程调用的部分用 OpenFeign 实现，并将 Feign 接口放入 hm-api。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+35*0*2+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PzE6dcfEToD5KoxhHyqcvu3BnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不管哪种技术，底层都是通过 TCP/UDP 网络协议进行通信。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XTjhdtcL4o6QjuxpXEFcKsg5ngf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在 IDE 中刷新项目即可看到新模块。如未被识别，右键 cart-service/pom.xml → Add as Maven Project。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+k*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GSuMdt6uUoFjaExjQWOc3aJInSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动服务，可以在naocs中已经注册成功了："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "EqNgd0AfUoWo0mxD7rRcoqPJn4f": {
+   "type": "image",
+   "align": "",
+   "src": "30de4220ec7510ddb063ca45.webp",
+   "width": 1728,
+   "height": 702,
+   "caption": {}
+  },
+  "FTxsdPVsmoIREFxsm9tcQXZln5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HjDHd1tf1oY0Gix3nowc6OTHn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos 依赖同时包含注册和发现功能，cart-service 启动后也会注册到 Nacos。OpenFeign 内部集成了 LoadBalancer，发请求时自动做负载均衡。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+c*0+1l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JfsndluC1oznRpxKEuCcWSlRnHc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.1. Prompt"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ZfqcdGGXhoitoVxjYUyc1sDnnb8": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. 服务发现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "C1UJdh0Z3orESZxX4yWcDAVMn5f": {
+   "type": "callout",
+   "children": [
+    "Gm53dCZp0ohiqAx2BfecvjR6nzb",
+    "JRNfdOHZBoX9NYxVtj6cvEmhnbd"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "MrFRdbRtPoc6cpxZiSicxLFGn3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 cart-service 的 pom.xml 中一次性添加 Nacos 服务发现、OpenFeign 和 LoadBalancer 三个依赖："
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+3*0*1+7*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JtONdaDJBoiMHfxc4IycIvb4n0c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "心跳检测：服务提供者定期向注册中心发送心跳，报告健康状态"
+   },
+   "runs": {
+    "0": "*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NQajdj5eGocWPgxr3A1ckVEXnZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果并发太高，item-service 临时多部署了 N 台实例，cart-service 如何知道新实例的地址？"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "POhKdM0TFoN0a5xtYKcc0o0Bnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们在cart-service的CartApplication启动类上添加注解，启动OpenFeign功能："
+   },
+   "runs": {
+    "0": "*0+7*0*1+c*0+1*0*1+f*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TMSNdHctAogz8gxaacDcdtoknXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/93W54R1P"
+   },
+   "runs": {
+    "0": "*0*1+7*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F93W54R1P"
+    ]
+   }
+  },
+  "XfjmdXAusoyzIKx3GB0cPUq1nah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在大型微服务项目中，服务提供者的数量非常多，为了管理这些服务提供者，引入了注册中心的概念。注册中心、服务提供者、服务消费者三者间关系如下："
+   },
+   "runs": {
+    "0": "*0+11*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "G29yde5PLoJ36jxBl3JcWkTBnzd": {
+   "type": "text",
+   "children": [
+    "FZkLdMQZqoIn9px0rELcjKPEnth",
+    "TfjZdJlpqoOqIVxcMJPcz9rtnGc",
+    "KzTKdpv4CoMqjVxTiQicNJ2Rn0c",
+    "Iw1id65RjoiwwRxoW3rc0JB6n0f"
+   ],
+   "align": "",
+   "text": {
+    "0": "\n如果 cart 表为空，先导入初始数据："
+   },
+   "runs": {
+    "0": "*0|1+1*0+k"
+   },
+   "styles": {}
+  },
+  "LJsXd1gVLoPiKTx1CzOcQ0Gknfj": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 抽取 API 工程"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "H8fsdD1dMoBIetxEOq3ca7fwnSh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.6. 问题分析：服务间如何通信？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "T7K4dbZZMog2FsxzSAmc4VtknKg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "服务注册：服务启动时向注册中心注册自己的服务信息（服务名、IP、端口）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZMTvdlDrwoIaU5xiPydcYonOnmg": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "启动类有 @MapperScan(\"com.hmall.user.mapper\")"
+   },
+   "runs": {
+    "0": "*0+5*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FxyZdz3oooHFkYxz0Edc4bHunij": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 作业一：创建用户微服务（user-service）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "EWaYdWmdNoJDgxxgcPZczKX1nBh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. 完整流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Gjn2dCX7ZoUlujxncm9cORNSnK0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作步骤："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UysWdEo7aoIPUrxsTHqcwqiFnMg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "请阅读单体项目（hmall/）中与「购物车」相关的所有代码（Controller、Service、Mapper、Entity、DTO/VO、配置文件），帮我生成独立的购物车微服务 cart-service，放到 hmall-micro/cart-service/ 下。\n\n要求：\n1. 继承父工程 hmall-micro（com.hmall:1.0.0）\n2. 包路径从 com.hmall 改为 com.hmall.cart\n3. 依赖：hm-common、spring-boot-starter-web、mysql-connector-java、mybatis-plus-boot-starter\n4. 端口 8082，服务名 cart-service\n5. 每个微服务使用自己的数据库，数据库名为 hm-cart\n5. 启动类 CartServiceApplication，加 @MapperScan(\"com.hmall.cart.mapper\")\n\n⚠️ 特殊处理——购物车服务原本依赖 item-service，但目前 item-service 是独立服务：\n- CartServiceImpl 中注入了 IItemService，请删除该字段及所有引用\n- handleCartItems 中调用了 itemService.queryItemByIds，请注释掉这部分逻辑\n- UserContext.getUser() 目前无法工作（用户服务未拆分），将所有调用改为固定返回 1L"
+   },
+   "runs": {
+    "0": "*0|d+gi*0+1i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ByVGdGmzYog876xonO2cAH55ncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，已经查询到商品的最新价格等数据了。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "OpVsdEQEhouo0UxbXa6cIIaqn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时每个 item-service 的实例其 IP 或端口不同，问题来了："
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RG2zdhtxhofekixShoAcHRonnUb": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_CPBcJ4"
+  },
+  "SDBudJyfPoIgRsx1iJTcbkaznLe": {
+   "type": "sheet",
+   "sheet": "NTJJsh3wEhvBEetrQWwcSOijnie_bIJ4XZ"
+  },
+  "VC1pddxqzoLgMexJHvzcKPDsnKb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "变更推送：当服务列表变更时，注册中心主动通知微服务，更新本地服务列表"
+   },
+   "runs": {
+    "0": "*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AXn7dRwtuo9ICsx7mLeccYJCnsf": {
+   "type": "image",
+   "align": "",
+   "src": "470bd9642000a8ed036b60fd.webp",
+   "width": 833,
+   "height": 304,
+   "caption": {}
+  },
+  "XVJadDMnOobjWgxV6q0c5fIBnmx": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": " @EnableFeignClients扫描所有 @FeignClient 接口，通过 JDK 动态代理生成代理对象并注册到 Spring 容器 "
+   },
+   "runs": {
+    "0": "*0+p*0*1+c*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ONuNdurEJoGx1ixMRJJcqNpgnif": {
+   "type": "callout",
+   "children": [
+    "AQvedJwFBoYKgVxyODjc8TvanJg",
+    "XVJadDMnOobjWgxV6q0c5fIBnmx",
+    "PpHmd2Q4wohGjdxFMJxcjJY9nwg",
+    "SVqqdopiSoXl9txvmRycWoKsnlR",
+    "LeIpd4whPoWOKrxZRaVcjLgvnef",
+    "P87Idf6xUooo2wxMcqTcx5vUnBd"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "OaaDdq1r5oV8LixsYXec1F4PnKe": {
+   "type": "image",
+   "align": "",
+   "src": "be422c13838b5aa6d6ed5b4e.webp",
+   "width": 1137,
+   "height": 552,
+   "caption": {}
+  },
+  "SjZ3dnYbNo2XalxVdIbcsQbIn4c": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "feign:\n  okhttp:\n    enabled: true"
+   },
+   "runs": {
+    "0": "*0|2+h*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YrBUdKpyfo0v6Px2zOvcEVWwnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上一章我们实现了微服务的构建，但购物车服务无法调用商品服务——本质问题是：微服务之间如何知道彼此的地址并互相调用？"
+   },
+   "runs": {
+    "0": "*0+12*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E4ykdm6NmoKrKbxdvmZcpKDOnzg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  cloud:\n    nacos:\n      server-addr: 192.168.150.88:8848  # nacos服务地址\n      username: nacos # 用户名\n      password: nacos # 密码\n      discovery:\n        ip: 192.168.150.1 # 本服务所在机器的ip地址"
+   },
+   "runs": {
+    "0": "*0|7+48*0+14"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Xy8hdGFbjoVYf3xnlV7cLAzNnKj": {
+   "type": "image",
+   "align": "",
+   "src": "b7ebc3f15827b2f144a60f6f.webp",
+   "width": 1164,
+   "height": 653,
+   "caption": {}
+  },
+  "Cw9Yd7w1aoTFd0xhONhcu2J3nSe": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "启动后 Nacos 能看到 trade-service"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "HEb0dOSxeosu8hxH7ckcAg9unCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付流程：扣减用户余额（调 user-service）→ 标记支付单已支付 → 标记订单已支付（调 trade-service）。远程调用部分用 OpenFeign + hm-api。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NQ8CdIjJnoqZEGxlDIvcprJKnAn": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "测试创建订单接口（参数：用户 ID=1，addressId 查 hm-user.address 表，itemId 查 hm-item.item 表）"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "TqR6dDmauojKYnxn0tfcJAeKnbf": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "支付成功后 hm-pay.pay-order 表 status 为 3"
+   },
+   "runs": {
+    "0": "*0+6*0*1+g*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VceFdcAIDov5e0x3G0HcmqnZn9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当多个 FeignClient 接口指向同一个服务时（同一 value），需要使用 contextId 来区分，如果不写contextId 启动会报错。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+5*0+7*0*1+9*0+9*0*1+9*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WAekdrxMUoqPGGxav15cg7CwnqN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "X03adDLqVoeTnixRRCQc0cRgnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用client的话，按类型注入即可区分，因为两个接口类型不同；如果同类型出现多个 bean，可以使用 @Resource(name=...) 精确指定注入。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+18*0*1+j*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LJs8dETxJo6IlSxhnaLcWCyvn9f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 任务三：创建支付微服务（pay-service）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "NeCSd2nD4o23yAxJRPqcbtFenRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"FeignClient 调用报错：Load balancer does not contain an instance for...\""
+   },
+   "runs": {
+    "0": "*0*1+1w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EYxZd1CJBogxFkxzf5qc7Xu1nGg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "请阅读单体项目（hmall/）中与「交易/订单」相关的所有代码，帮我生成独立的交易微服务 trade-service，放到 hmall-micro/trade-service/ 下。\n\n要求：\n1. 继承父工程 hmall-micro（com.hmall:1.0.0）\n2. 包路径从 com.hmall 改为 com.hmall.trade\n3. 依赖：hm-common、spring-boot-starter-web、mysql-connector-java、mybatis-plus-boot-starter、spring-cloud-starter-alibaba-nacos-discovery\n4. 端口 8085，服务名 trade-service，数据库 hm-trade，配置 Nacos 地址\n5. 启动类 TradeServiceApplication，加 @MapperScan(\"com.hmall.trade.mapper\")\n6. UserContext.getUser() 改为固定返回 1L\n7. 所有 Java 文件的 package 和 import 同步修改\n\n⚠️ 远程调用处理：\n- OrderServiceImpl.createOrder() 中需要：查询商品、扣减库存（item-service）、清空购物车（cart-service）\n- 这些功能目前在单体中是本地调用，现在需要改为 OpenFeign 远程调用\n- 请生成对应的 FeignClient 接口（如 ItemClient 中新增扣减库存方法，CartClient 中新增清空购物车方法）\n- 将这些 Feign 接口放入 hm-api 模块：ItemClient 放 com.hmall.api.item 包，CartClient 新增到 com.hmall.api.cart 包\n- 涉及的 DTO（如 OrderDetailDTO）也迁移到 hm-api 对应包下\n- item-service 和 cart-service 中若有对应的 DTO，也同步删除并改为引用 hm-api\n- trade-service 启动类配置 @EnableFeignClients(basePackages = \"com.hmall.api\")"
+   },
+   "runs": {
+    "0": "*0|i+p4*0+21"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EaqCdlWRGoMkzUxIjuCcr1Xjneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JGR1d0lm3opVGTxh4JScmpW2nBc": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "测试创建支付单接口（参数：bizOrderNo、amount、payChannelCode=balance、payType=5）"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "Q8ZkdvW5aouEZBxR1R2cUD8Cncd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "trade-service 启动类配置了 @EnableFeignClients(basePackages = \"com.hmall.api\")"
+   },
+   "runs": {
+    "0": "*0+l*0*1+1f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QXE8dHSpaoRYOGxL4bVckq2AnOf": {
+   "type": "image",
+   "align": "",
+   "src": "060e09b97fe5862517e7654b.webp",
+   "width": 1358,
+   "height": 606,
+   "caption": {}
+  },
+  "R7h6dItY6oUemPxBDagcJpZCnPd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "测试余额支付接口（id=支付单ID，pw=123）"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CsEndIVuPoJ3mexeUI3c5hUVntg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 遇到问题？把错误日志贴给 AI"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "FgJ8dX4rYobMV5xIm2ycUnqdnYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"OpenFeign 调用返回 404 怎么排查？\""
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HojOdrbLWogglIxeu2ZcQ7dZnUh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"Spring Boot 启动报错：Field xxx required a bean of type xxx...\""
+   },
+   "runs": {
+    "0": "*0*1+1n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MxTad82VXofSKHxBFCzcCOoqnGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"Nacos 注册成功但服务发现不到实例怎么办？\""
+   },
+   "runs": {
+    "0": "*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VSdTdTL6jo0tCyxoWwecC3DSnah": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "hm-api 中新增了 UserClient、TradeClient 及相关 DTO"
+   },
+   "runs": {
+    "0": "*0*1+6*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YEbtdj7BNoRx5KxZsfzcDZ45nrh": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "UserContext.getUser() 已改为 1L"
+   },
+   "runs": {
+    "0": "*0*1+l*0+5*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "C2ladkFOGofaG4xMQrOcE9vKnGg": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "item-service 和 cart-service 中对应的本地 DTO 已删除，import 已改为 hm-api"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "I6GydLNSPoPCcgx11EocMrzKnQe": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "user-service 和 trade-service 中对应 DTO 已同步迁移"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Qmygdvoz8ogJgPxHYGbccVihnXl": {
+   "type": "divider"
+  },
+  "UpqndBDiUooLxAxtEqxcLGEin11": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "hm-api 中新增了 ItemClient 的扣减库存方法、CartClient、OrderDetailDTO"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F5vkdGhv3o99DIxQOFQcSvtLnBb": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "用返回的订单 ID 测试查询订单接口"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Jp3sdLp3loXShjxuiOzctCiNnrL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YhYhdypAToNxRJx6MEpc8TMlnGc": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "先通过 trade-service 创建一笔订单，拿到订单 ID"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "WZBid14DFoXrbzxWr4GcqLAwn3d": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 附录：扩展知识"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "BG5zdMvCyosS4cxXmfpcsQx6nAg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "请阅读单体项目（hmall/）中与「支付」相关的所有代码，帮我生成独立的支付微服务 pay-service，放到 hmall-micro/pay-service/ 下。\n\n要求：\n1. 继承父工程 hmall-micro（com.hmall:1.0.0）\n2. 包路径从 com.hmall 改为 com.hmall.pay\n3. 依赖：hm-common、spring-boot-starter-web、mysql-connector-java、mybatis-plus-boot-starter、spring-cloud-starter-alibaba-nacos-discovery\n4. 端口 8086，服务名 pay-service，数据库 hm-pay，配置 Nacos 地址\n5. 启动类 PayServiceApplication，加 @MapperScan(\"com.hmall.pay.mapper\")\n6. UserContext.getUser() 改为固定返回 1L\n7. 所有 Java 文件的 package 和 import 同步修改\n\n⚠️ 远程调用处理：\n- PayOrderServiceImpl 中需要：扣减用户余额（user-service）、更新订单状态（trade-service）\n- 生成对应的 FeignClient 接口，放入 hm-api 模块：\n  · UserClient（com.hmall.api.user）- 扣减余额方法\n  · TradeClient（com.hmall.api.trade）- 更新订单状态方法\n- 涉及的 DTO 也迁移到 hm-api\n- user-service 和 trade-service 中若有对应 DTO，同步删除并改为引用 hm-api\n- pay-service 启动类配置 @EnableFeignClients(basePackages = \"com.hmall.api\")"
+   },
+   "runs": {
+    "0": "*0|i+lg*0+1z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JmBldFDgdoMzE3xeIklcCT48nZf": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "UserContext.getUser() 已改为 1L"
+   },
+   "runs": {
+    "0": "*0*1+l*0+5*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ju3add7eCo4oo8xTHiccrjlenrh": {
+   "type": "callout",
+   "children": [
+    "CsEndIVuPoJ3mexeUI3c5hUVntg",
+    "HojOdrbLWogglIxeu2ZcQ7dZnUh",
+    "FgJ8dX4rYobMV5xIm2ycUnqdnYg",
+    "MxTad82VXofSKHxBFCzcCOoqnGe",
+    "NeCSd2nD4o23yAxJRPqcbtFenRg"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "LaTLdPbmKoYhHZxqzQ0c8RVpnuh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@FeignClient(value = \"base-data\", contextId = \"userClient\")\npublic interface UserClient {\n    @GetMapping(\"/api/users/{id}\")\n    User getUserById(@PathVariable(\"id\") Long id);\n}\n\n@FeignClient(value = \"base-data\", contextId = \"messageClient\")\npublic interface MessageClient {\n    @GetMapping(\"/api/messages/{id}\")\n    Message getMessageById(@PathVariable(\"id\") Long id);\n}"
+   },
+   "runs": {
+    "0": "*0|a+aa*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PAlfdbXuqo9ZdTxZvLTc7p57nBd": {
+   "type": "image",
+   "align": "",
+   "src": "11dccee289584b171d89db51.webp",
+   "width": 986,
+   "height": 708,
+   "caption": {}
+  },
+  "PRv5dLM2doNYhexVxxdcAy6tnQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将 hm-service 中支付相关的业务抽取为独立的 pay-service。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+g*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TX1xd1cxgo9Vsdx4dsPco3FqnEf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.2. 验证清单"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AXNwdTYiMo2yDfxlFEAcYAJkngG": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.1. Prompt"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "MgmIdEp2korqGnxhro1cmqd5nVd": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": false,
+   "text": {
+    "0": "启动后 Nacos 能看到 pay-service"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Q0Tdd8EK5oyF3Zx3bKCcmIMlnTg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.2. 验证清单"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  }
+ }
+}

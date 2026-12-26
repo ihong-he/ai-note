@@ -1,0 +1,678 @@
+{
+ "page": "QgfFdEEvlo1MR1x2gdvcb5o4nlc",
+ "blocks": {
+  "Kt9DdR7ODoIF6zxI1UVcHcK4nOb": {
+   "type": "image",
+   "align": "",
+   "src": "1fbcd3253a755e3a2e32fd49.webp",
+   "width": 1571,
+   "height": 756,
+   "caption": {}
+  },
+  "ODVQdqzE1oHTEMxSk9Gcc3ZMnFg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一种情况，消息发送到交换机（exchange），但是没有队列与交换机绑定，消息会丢失。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "VbwZddRcMoXOMwxVpoAcWUAynDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在配文件中开启配置publisher-confirm-type，即可在发送消息时添加回调方法："
+   },
+   "runs": {
+    "0": "*0+9*0*1+m*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WfJQdKwvdo0bFpxAsIscXfRhnBc": {
+   "type": "image",
+   "align": "",
+   "src": "e1ee9d20dc79eac5661a9ed5.webp",
+   "width": 1079,
+   "height": 574,
+   "caption": {}
+  },
+  "XxmNdykbdo0cCxx9q9ZcnYLQnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送时指定交换机、路由key、消息内容、延时时间（毫秒）即可。"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CCOmdiuyqoxtpCxkDgzcsRSEnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在base微服务中添加了配置以及启用Spring-retry机制："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "HYmNdkehCo2YLixfd1wcBqQMnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目中，为了统一使用RabbitMQ，所以将MQ的使用进行了封装，并且对于消息的可靠性进行了统一的封装。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "IeEBdvgzDoMZsTxvnCVcjhYnnTg": {
+   "type": "image",
+   "align": "",
+   "src": "0029e1d7cba1a5c73483549c.webp",
+   "width": 917,
+   "height": 413,
+   "caption": {}
+  },
+  "PGDgdeVbQoUM1Dxi6MccruJ7nIh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.mq.config;\n\nimport cn.hutool.core.util.StrUtil;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.beans.BeansException;\nimport org.springframework.context.ApplicationContext;\nimport org.springframework.context.ApplicationContextAware;\nimport org.springframework.context.annotation.Configuration;\n\n@Slf4j\n@Configuration\npublic class MessageConfig implements ApplicationContextAware {\n\n    /**\n     * 发送者回执 没有路由到队列的情况\n     *\n     * @param applicationContext 应用上下文\n     * @throws BeansException 异常\n     */\n    @Override\n    public void setApplicationContext(ApplicationContext applicationContext) throws BeansException {\n        // 获取RabbitTemplate\n        RabbitTemplate rabbitTemplate = applicationContext.getBean(RabbitTemplate.class);\n        // 设置ReturnCallback\n        rabbitTemplate.setReturnsCallback(message -> {\n            if (StrUtil.contains(message.getExchange(), Constants.MQ.DELAYED_KEYWORD)) {\n                //延迟消息没有发到队列是正常情况，无需记录日志\n                return;\n            }\n            // 投递失败，记录日志\n            log.error(\"消息没有投递到队列，应答码：{}，原因：{}，交换机：{}，路由键：{},消息：{}\",\n                    message.getReplyCode(), message.getReplyText(), message.getExchange(), message.getRoutingKey(), message.getMessage());\n        });\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|11+12t*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WswZdsLv9owVgTxRQ5vcBsnFn2c": {
+   "type": "image",
+   "align": "",
+   "src": "4b35d47958c39b614b728395.webp",
+   "width": 1671,
+   "height": 283,
+   "caption": {}
+  },
+  "DZ33dl5qTowMEEx1YUDciHljn1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于消息只是到了交换机，并没有到达队列，这种情况记录日志即可，因为我们也不确定哪个队列需要这个消息。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "G004dprKzooTJlx2DN1c3osVnFh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 统一封装"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KwZydSVicojv3xxwRKNc8EN9ncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一种情况："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C4avdsa9FotOfvx7KNzcVBkMn29": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置重试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Ml8Cd20IFodpzLxCaYBcj6vRnCb": {
+   "type": "image",
+   "align": "",
+   "src": "7eaf3694c7f24d0c51be6191.webp",
+   "width": 1037,
+   "height": 116,
+   "caption": {}
+  },
+  "PgP9dXrrcozvqtxcvTAcLSbfnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果3次后依然失败，需要将消息发送到指定的队列，为了区分不同的微服务，所以会针对不同微服务创建不同的队列，但是交换机是同一个："
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "Sa2Vdv7dkobO3UxpjyJcpGPwnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同样，如果出现异常情况也是将消息持久化："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "EV2ydpYEOoqOngxg1KBc5TOJn6d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二种情况，在消息的发送后进行确认，如果发送失败需要将消息持久化，例如：发送的交换机不存在的情况。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "YU1SdzhmDosbrxxkNm5cUkUinAe": {
+   "type": "image",
+   "align": "",
+   "src": "a56b7344c431fa45d08c414c.png",
+   "width": 693,
+   "height": 248,
+   "caption": {}
+  },
+  "V7tBdblnzo0MKSxfHmVc6TSbnBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其绑定关系如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "JtZYd9kfFoF6iFx49twcQ8p9nAh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.mq.job;\n\nimport cn.hutool.core.collection.CollUtil;\nimport com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;\nimport com.itheima.chaincloud.mq.entity.FailMsgEntity;\nimport com.itheima.chaincloud.mq.service.FailMsgService;\nimport com.itheima.chaincloud.mq.service.MQService;\nimport com.xxl.job.core.handler.annotation.XxlJob;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.boot.autoconfigure.condition.ConditionalOnBean;\nimport org.springframework.stereotype.Component;\n\nimport javax.annotation.Resource;\n\n/**\n * 失败消息的处理任务\n *\n * @author zzj\n * @version 1.0\n */\n@Slf4j\n@Component\n@ConditionalOnBean({MQService.class, FailMsgService.class})\npublic class FailMsgJob {\n\n    @Resource\n    private FailMsgService failMsgService;\n    @Resource\n    private MQService mqService;\n\n    @XxlJob(\"failMsgJob\")\n    public void execute() {\n        //查询失败的数据，每次最多处理100条错误消息\n        var queryWrapper = new LambdaQueryWrapper<FailMsgEntity>()\n                .orderByAsc(FailMsgEntity::getCreated)\n                .last(\"limit 100\");\n        var failMsgEntityList = this.failMsgService.list(queryWrapper);\n        if (CollUtil.isEmpty(failMsgEntityList)) {\n            return;\n        }\n\n        for (var failMsgEntity : failMsgEntityList) {\n            try {\n                //发送消息\n                this.mqService.sendMsg(failMsgEntity.getExchange(), failMsgEntity.getRoutingKey(), failMsgEntity.getMsg());\n                //删除数据\n                this.failMsgService.removeById(failMsgEntity.getId());\n            } catch (Exception e) {\n                log.error(\"处理错误消息失败, failMsgEntity = {}\", failMsgEntity);\n            }\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1g+1ar*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LANWdQZLIoDxcixIvDjcibe3nCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用示例如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Sdweds6zmo8ocwxGpWUc6oZUnTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是非正常情况就需要特殊处理了，一般会有三种非正常情况需要处理："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "PEZndLemAocvlwxI2IAcva8Enpb": {
+   "type": "image",
+   "align": "",
+   "src": "1c7eacdb4993fc275039e52a.webp",
+   "width": 847,
+   "height": 427,
+   "caption": {}
+  },
+  "Bf1MdwXXIoqESexKUKdcpRgwnrf": {
+   "type": "image",
+   "align": "",
+   "src": "df385f4e992ac99516a2f956.webp",
+   "width": 1231,
+   "height": 348,
+   "caption": {}
+  },
+  "MYredPWuHo97AVx6iwDcT9znnFf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 发送消息"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Qwqrdyb2wo9rf1xXNz2cMZ0uncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二种情况："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VkjUdbNtOoQ2LEx5SQzcvDkGnIb": {
+   "type": "image",
+   "align": "",
+   "src": "2a801d92040d320e4d97b89e.webp",
+   "width": 1012,
+   "height": 294,
+   "caption": {}
+  },
+  "WSVkdUBy2oW4lsxEbkRcGs0Mnfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了在各个微服务中方便发送消息，所以在chain-cloud-ms-base微服务中进行了封装，使用时com.itheima.chaincloud.api.base.common.MQFeign调用即可。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+j*0+d*0*1+1a*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yvvmd2h0KozNlXxqbpVcle0unOb": {
+   "type": "image",
+   "align": "",
+   "src": "730deeea6c8ebe29881890ed.webp",
+   "width": 1097,
+   "height": 390,
+   "caption": {}
+  },
+  "KVUedtU2HoI5bQxPWkrcRRCXndg": {
+   "type": "image",
+   "align": "",
+   "src": "43807fdf95eea01096757c1d.webp",
+   "width": 1564,
+   "height": 456,
+   "caption": {}
+  },
+  "IeSZd2iePovItxxe8JJcOXaKnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job任务，主要负责从数据库中查询出错误消息数据然后进行重试："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "K84udHpuioJ3JsxcQg4c1OY9nuc": {
+   "type": "image",
+   "align": "",
+   "src": "e9075546dc1902d686526a6c.png",
+   "width": 670,
+   "height": 191,
+   "caption": {}
+  },
+  "O31wd1YN3oMooKxZTiNcXmSGn6d": {
+   "type": "image",
+   "align": "",
+   "src": "190cba13e6de1bff4c5374b4.webp",
+   "width": 1618,
+   "height": 476,
+   "caption": {}
+  },
+  "KoxmdSNqtoORYtx12OxcCikVnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于消息的消费，首先采用的自动确认策略："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LyX6d7tnaoAg4NxaR2rcLrbnneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job中的任务调度："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "SjU5dwrUQo6L0MxA8GwcN4rvn5b": {
+   "type": "image",
+   "align": "",
+   "src": "aa80adc10357166a72944825.webp",
+   "width": 845,
+   "height": 439,
+   "caption": {}
+  },
+  "TUdld7Q2ToNEKJxS2J9cJiaMnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三种情况："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tv1FdPSHiojP6VxycnrcESXmnVg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三种情况，由于网络、MQ服务宕机等原因导致消息没有发送到MQ服务器。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "QgfFdEEvlo1MR1x2gdvcb5o4nlc": {
+   "type": "page",
+   "children": [
+    "HYmNdkehCo2YLixfd1wcBqQMnZe",
+    "MYredPWuHo97AVx6iwDcT9znnFf",
+    "E17Rdor6qooWcZxIV77cru6SnSg",
+    "CBrbd21hdoti9Ixmk9ocmIKNnjc",
+    "Sdweds6zmo8ocwxGpWUc6oZUnTh",
+    "ODVQdqzE1oHTEMxSk9Gcc3ZMnFg",
+    "Y0l3d1EYvoFqe7xsv2ScXWlJnIg",
+    "EV2ydpYEOoqOngxg1KBc5TOJn6d",
+    "T4hRdiQiJo7hjoxPO9Pcxurunhb",
+    "Tv1FdPSHiojP6VxycnrcESXmnVg",
+    "K84udHpuioJ3JsxcQg4c1OY9nuc",
+    "KwZydSVicojv3xxwRKNc8EN9ncc",
+    "DZ33dl5qTowMEEx1YUDciHljn1f",
+    "Al1Ld8xjQo9p5Px4kG7caFZpnLb",
+    "PEZndLemAocvlwxI2IAcva8Enpb",
+    "PGDgdeVbQoUM1Dxi6MccruJ7nIh",
+    "Qwqrdyb2wo9rf1xXNz2cMZ0uncc",
+    "VbwZddRcMoXOMwxVpoAcWUAynDg",
+    "SjU5dwrUQo6L0MxA8GwcN4rvn5b",
+    "YB32dbHAFobpLGx6cahcajNhnIW",
+    "VsH5dv88HofPY5xcvs5c2sS6nbb",
+    "Sa2Vdv7dkobO3UxpjyJcpGPwnUh",
+    "M0KVd1vDWoudwTxDlc7cv1xhnqc",
+    "TUdld7Q2ToNEKJxS2J9cJiaMnEb",
+    "K9qld1tYloWX0NxAKu0c9HSlndf",
+    "Kt9DdR7ODoIF6zxI1UVcHcK4nOb",
+    "C4avdsa9FotOfvx7KNzcVBkMn29",
+    "WswZdsLv9owVgTxRQ5vcBsnFn2c",
+    "NtvidQasmoaApJxDVvZcaH2znod",
+    "Bf1MdwXXIoqESexKUKdcpRgwnrf",
+    "IeSZd2iePovItxxe8JJcOXaKnCd",
+    "JtZYd9kfFoF6iFx49twcQ8p9nAh",
+    "LyX6d7tnaoAg4NxaR2rcLrbnneb",
+    "KVUedtU2HoI5bQxPWkrcRRCXndg",
+    "IxggdEfNfoH2sZxtYsicv5nPnMe",
+    "KoxmdSNqtoORYtx12OxcCikVnMf",
+    "Ml8Cd20IFodpzLxCaYBcj6vRnCb",
+    "H6aFdCiDDoaEZSxP6cBcrCVinee",
+    "VkjUdbNtOoQ2LEx5SQzcvDkGnIb",
+    "PgP9dXrrcozvqtxcvTAcLSbfnFh",
+    "SUvOd15uho3O82xVRe0cPZcrn5b",
+    "ULVNdcdWOoo0UqxbJCecgJlEnhP",
+    "WfJQdKwvdo0bFpxAsIscXfRhnBc",
+    "V7tBdblnzo0MKSxfHmVc6TSbnBg",
+    "YU1SdzhmDosbrxxkNm5cUkUinAe",
+    "G004dprKzooTJlx2DN1c3osVnFh",
+    "WSVkdUBy2oW4lsxEbkRcGs0Mnfe",
+    "CCOmdiuyqoxtpCxkDgzcsRSEnaf",
+    "Yvvmd2h0KozNlXxqbpVcle0unOb",
+    "IeEBdvgzDoMZsTxvnCVcjhYnnTg",
+    "LANWdQZLIoDxcixIvDjcibe3nCb",
+    "O31wd1YN3oMooKxZTiNcXmSGn6d",
+    "XxmNdykbdo0cCxx9q9ZcnYLQnve"
+   ],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-mq"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YB32dbHAFobpLGx6cahcajNhnIW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在代码中进行处理，将消息数据持久化到数据库中，后续通过xxl-job进行处理，将消息进行重新发送。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "K9qld1tYloWX0NxAKu0c9HSlndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将发送消息的代码进行try{}catch{}处理，如果出现异常会通过Spring-retry机制进重试，最多重试3次，如果依然失败就将消息数据进行持久化："
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "T4hRdiQiJo7hjoxPO9Pcxurunhb": {
+   "type": "image",
+   "align": "",
+   "src": "8a80fb39f5a708b53ef6a62d.webp",
+   "width": 1013,
+   "height": 223,
+   "caption": {}
+  },
+  "Y0l3d1EYvoFqe7xsv2ScXWlJnIg": {
+   "type": "image",
+   "align": "",
+   "src": "05c855194e8f1561a0bbfa2e.webp",
+   "width": 1222,
+   "height": 257,
+   "caption": {}
+  },
+  "M0KVd1vDWoudwTxDlc7cv1xhnqc": {
+   "type": "image",
+   "align": "",
+   "src": "e75847a5c92c09080e90e6c0.webp",
+   "width": 1480,
+   "height": 441,
+   "caption": {}
+  },
+  "ULVNdcdWOoo0UqxbJCecgJlEnhP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终会以微服务名称创建队列："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CBrbd21hdoti9Ixmk9ocmIKNnjc": {
+   "type": "image",
+   "align": "",
+   "src": "c330a68b7b3518d79a6ad604.webp",
+   "width": 1197,
+   "height": 239,
+   "caption": {}
+  },
+  "E17Rdor6qooWcZxIV77cru6SnSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于发送消息的场景，正常情况没有问题，直接发送即可："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SUvOd15uho3O82xVRe0cPZcrn5b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.mq.config;\n\nimport com.itheima.chaincloud.common.constant.Constants;\nimport org.springframework.amqp.core.Binding;\nimport org.springframework.amqp.core.BindingBuilder;\nimport org.springframework.amqp.core.Queue;\nimport org.springframework.amqp.core.TopicExchange;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.amqp.rabbit.retry.MessageRecoverer;\nimport org.springframework.amqp.rabbit.retry.RepublishMessageRecoverer;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class ErrorMessageConfig {\n\n    @Value(\"${spring.application.name}\") //获取微服务的名称\n    private String appName;\n\n    @Bean\n    public TopicExchange errorMessageExchange() {\n        //定义错误消息的交换机，类型为：topic\n        return new TopicExchange(Constants.MQ.Exchanges.ERROR, true, false);\n    }\n\n    @Bean\n    public Queue errorQueue() {\n        //【前缀+微服务】名作为错误消息存放的队列名称，并且开启了持久化\n        return new Queue(Constants.MQ.Queues.ERROR_PREFIX + appName, true);\n    }\n\n    @Bean\n    public Binding errorBinding(Queue errorQueue, TopicExchange errorMessageExchange) {\n        //完成绑定关系\n        return BindingBuilder.bind(errorQueue).to(errorMessageExchange).with(appName);\n    }\n\n    @Bean\n    public MessageRecoverer republishMessageRecoverer(RabbitTemplate rabbitTemplate) {\n        //设置全部重试失败后进行重新发送消息，指定了交换机以及路由key\n        //需要注意的是，路由key是应用名称，与上述的绑定关系中的路由key一致\n        return new RepublishMessageRecoverer(rabbitTemplate, Constants.MQ.Exchanges.ERROR, appName);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|18+19h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Al1Ld8xjQo9p5Px4kG7caFZpnLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置如下（nacos中的shared-spring-rabbitmq.yml文件）："
+   },
+   "runs": {
+    "0": "*0+c*0*1+q*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H6aFdCiDDoaEZSxP6cBcrCVinee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果出现消费错误，会进行重试，最多重试3次："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IxggdEfNfoH2sZxtYsicv5nPnMe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 消费消息"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "NtvidQasmoaApJxDVvZcaH2znod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终的落库操作："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "VsH5dv88HofPY5xcvs5c2sS6nbb": {
+   "type": "image",
+   "align": "",
+   "src": "3d277739c29085d283059305.webp",
+   "width": 1585,
+   "height": 668,
+   "caption": {}
+  }
+ }
+}

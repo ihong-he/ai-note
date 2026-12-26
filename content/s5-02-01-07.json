@@ -1,0 +1,4245 @@
+{
+ "page": "RcMud9P6EozdGFxwVIscSl8cngg",
+ "blocks": {
+  "Hs49dqPa8o0OT5xd79acgGMkngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考依据："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IKyedwUtPorzh6xqQY3c425SnsP": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.7. corridorFactor：成熟通道修正因子"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Mylzdfg3DoEABkxyLaAcBnStnrf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 导入数据"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "NkZBdj6f9oIromxAMCucP19Xndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线成本是可以通过前端来设置的，具体的数值是存储到Redis中："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Y0QgdY1woo121kxmSWgcwRE9nvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说，它的主要用途是：在后续进行路线规划时，帮助系统找到“成本最低路径”。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "GIPidpBzMoniVdxPDbzc49Ezn1e": {
+   "type": "image",
+   "align": "",
+   "src": "2e69cd9d733aec09938328d8.webp",
+   "width": 906,
+   "height": 1074,
+   "caption": {}
+  },
+  "TijYdjSwzoe3xXxcmDAcuEzJndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说，只控制单因子范围还不够。为了避免多个因子叠加后导致最终成本偏离过大，Java 代码还需要增加总因子的兜底校验："
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "VOANdO6EYoT9RDxkOtFcJ0jOngG": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "0.95 ~ 1.10"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VSOCdBLpnoR8MLxv5AdcM53enUR": {
+   "type": "bullet",
+   "children": [
+    "NKgAdGGtcof5FLxaNkEcRowanXn",
+    "Yc2ndOTsHovQsPx6D9WcbsQDnot",
+    "IRXwd1G0goKCpsx6mJGcFjkpnxf",
+    "VRiidOYkvoZFfdxmMzqcpVVHnmh"
+   ],
+   "align": "",
+   "text": {
+    "0": "线路成本管理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "X2XSd4otNoYyOexi9cXcsjklnfZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个方案的优点是简单、稳定、容易理解。只要能拿到距离，就一定能算出成本。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Iwiyd8tlsofA7Qx4se7cEaWCnAg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认识传统固定成本计算方案的局限性（区域跨度、收费道路、绕行程度等差异）"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "CKQjd9ke6onL3bx9NQBcQhqunEb": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "0.95 ^ 9 ≈ 0.63"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K2sSd4ybAow6OAxMmYocmQArnie": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "finalCost = baseCost × ∏(factor_i)\n\n// ∏(factor_i) 表示所有成本因子的连乘"
+   },
+   "runs": {
+    "0": "*0|2+10*0+q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WL2Gdm0dlo1D7NxTQN0cMoPWnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，这个因子不应该被夸大。因为跨省并不必然代表成本大幅增加，它只是路线权重判断中的一个因素。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "XQipd1rMLoa125xGULNcSR7mnkf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 原始方案的问题"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Yleldm25Oog6r0xgGJzcuygGnFe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public PageResponse<TransportLine> queryPageList(TransportLineSearchDTO transportLineSearchDTO) {\n        var page = Math.max(transportLineSearchDTO.getPage(), 1);\n        var pageSize = transportLineSearchDTO.getPageSize();\n        var skip = (page - 1) * pageSize;\n        var searchParam = BeanUtil.beanToMap(transportLineSearchDTO, false, true);\n        MapUtil.removeAny(searchParam, \"page\", \"pageSize\");\n        //构建查询语句，第一个是查询数据，第二个是查询数量\n        var cyphers = this.buildPageQueryCypher(searchParam);\n        var cypherQuery = cyphers[0];\n\n        //数据\n        var list = ListUtil.toList(this.neo4jClient.query(cypherQuery)\n                .bind(skip).to(\"skip\")\n                .bind(pageSize).to(\"limit\")\n                .bindAll(searchParam)\n                .fetchAs(TransportLine.class)\n                .mappedBy((typeSystem, record) -> {\n                    //封装数据\n                    return this.toTransportLine(record);\n                }).all());\n\n        // 数据总数\n        var countCypher = cyphers[1];\n        var total = this.neo4jClient\n                .query(countCypher)\n                .bindAll(searchParam)\n                .fetchAs(Long.class)\n                .mappedBy((typeSystem, record) -> Convert.toLong(record.get(\"c\")))\n                .one().orElse(0L);\n\n        var pageResponse = new PageResponse<TransportLine>();\n        pageResponse.setPage(page);\n        pageResponse.setPageSize(pageSize);\n        pageResponse.setItems(list);\n        pageResponse.setCounts(total);\n\n        var pages = Convert.toLong(PageUtil.totalPage(Convert.toInt(total), pageSize));\n        pageResponse.setPages(pages);\n        return pageResponse;\n    }\n\n    private String[] buildPageQueryCypher(Map<String, Object> searchParam) {\n        String queryCypher;\n        String countCypher;\n        if (CollUtil.isEmpty(searchParam)) {\n            //无参数\n            queryCypher = \"MATCH (m) -[r]-> (n) RETURN m,r,n ORDER BY id(r) DESC SKIP $skip LIMIT $limit\";\n            countCypher = \"MATCH () -[r]-> () RETURN count(r) AS c\";\n        } else {\n            //有参数\n            var cypherPrefix = \"MATCH (m) -[r]-> (n)\";\n            var sb = new StringBuilder();\n            sb.append(cypherPrefix).append(\" WHERE 1=1 \");\n            for (var key : searchParam.keySet()) {\n                var value = searchParam.get(key);\n                if (value instanceof String) {\n                    if (StrUtil.isNotBlank(Convert.toStr(value))) {\n                        sb.append(StrUtil.format(\"AND r.{} CONTAINS ${} \\n\", key, key));\n                    }\n                } else {\n                    sb.append(StrUtil.format(\"AND r.{} = ${} \\n\", key, key));\n                }\n            }\n            var cypher = sb.toString();\n            queryCypher = cypher + \"RETURN m,r,n ORDER BY id(r) DESC SKIP $skip LIMIT $limit\";\n            countCypher = cypher + \"RETURN count(r) AS c\";\n        }\n        return new String[]{queryCypher, countCypher};\n    }\n\n    private TransportLine toTransportLine(Record record) {\n        var startNode = record.get(\"m\").asNode();\n        var endNode = record.get(\"n\").asNode();\n        var relationship = record.get(\"r\").asRelationship();\n        var map = relationship.asMap();\n\n        var transportLine = BeanUtil.toBeanIgnoreError(map, TransportLine.class);\n        transportLine.setStartOrganName(startNode.get(\"name\").asString());\n        transportLine.setStartOrganId(startNode.get(\"bid\").asLong());\n        transportLine.setEndOrganName(endNode.get(\"name\").asString());\n        transportLine.setEndOrganId(endNode.get(\"bid\").asLong());\n        transportLine.setId(relationship.id());\n        return transportLine;\n    }"
+   },
+   "runs": {
+    "0": "*0|2c+2u1*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ic9td6m2yos3CNxQIqBcK12unQh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 线路成本"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "IfIEdOE8YoyDrYxzAqoct2ZInBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 不得依据自身训练数据中的通用常识（如\"京沪是主干道\"）来输出偏离 1.00 的值，必须以系统提供的实际历史样本为准。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "NEbgdJyfqoznqxxYMJgcmSDnnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以采用如下理解："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WLG6d7SEPoHnLyxQvzlc2D1NnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心公式如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XEEbdcGXsoJHyDxpH0WcNQzqnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个因子的合法范围是："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "J7qYd7m6NoewpDxPrBIcZI5Znid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面都是基于测试数据进行测试的，实际上我们已经构造了一些初始数据，可以直接导入使用，具体命令如下："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "MWIsdWBDdoUenbxlc3ucCc0knGc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.1. Controller"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "RvF2dNZ2Po1v7dxaJekcowZenob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 在新增路线的业务中，需要注意以下几点："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "X8DYdewZMo1yRjxkw6NcRClUn1b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 收费道路影响"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CsqQdT2RMogkYxxYea6cVzeVnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "约束："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HsjedUCsFoTf1LxTYgYcK8wtnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个因子通常需要结合地图周边搜索、道路结构或机构地址判断。如果没有足够依据，也应该保持 1.00。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "K4VOdIt9Jo6r0DxerrCcfLXwn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果九个因子都取下限："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YyI9d2xKHosG28x6jdZcsVnindh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.2. Service"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "HJNRdI46ioNZfOx3TA7c9Nhynsf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "企业财务核算成本；"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Ov4TdFT3tod66gxLkylc7tkbnqk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们采用“AI 因子修正”模式。这个模式的好处是："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PjipdZCNso86qxxW6FscOnqTnZg": {
+   "type": "image",
+   "align": "",
+   "src": "1f7073a1fe1781b9f058e9f9.webp",
+   "width": 1030,
+   "height": 365,
+   "caption": {}
+  },
+  "UoiwducECoLnZ9x4OJvcsBmTncf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "北京 -> 上海（有历史样本，costPerKm 分布稳定）：可适当下调 corridorFactor\n广州 -> 深圳（有历史样本，通道成熟）：可适当下调\n无锡 -> 合肥（无历史样本）：返回 1.00"
+   },
+   "runs": {
+    "0": "*0|2+27*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RfZ7dcl2Uo7cjKxkEZ5caSc3nwc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "STxddnRFboaQpJxIc7wcZ564nif": {
+   "type": "image",
+   "align": "",
+   "src": "c7506d12aa78af224210ad03.webp",
+   "width": 1411,
+   "height": 691,
+   "caption": {}
+  },
+  "CnyadtQZVo618bxTQM3ckqZAnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 单因子范围保证“局部可控”，总因子兜底保证“整体可控”。这是把 AI 输出接入核心业务计算时非常重要的安全设计。 "
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "Se3tdqXF5ooYkuxr2f6cyqJVnZb": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_BcYIVy"
+  },
+  "IRXwd1G0goKCpsx6mJGcFjkpnxf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AIGC 服务集成（Java Feign 接口 + Service 改造）"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Jz8NdaUDVo2mEAxQlCvczwabnVb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @ApiOperation(value = \"新增路线\", notes = \"新增路线，干线：起点终点无顺序，支线：起点必须是二级转运中心，接驳路线：起点必须是网点\")\n    @PostMapping\n    public void createLine(@RequestBody TransportLineDTO transportLineDTO) {\n        TransportLine transportLine = TransportLineUtils.toEntity(transportLineDTO);\n        Boolean result = this.transportLineService.createLine(transportLine);\n        if (!result) {\n            throw new CCException(\"新增路线失败！\", HttpStatus.INTERNAL_SERVER_ERROR.value());\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|8+cz*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QD5FdDXffoeCc0xHpy1cdncMnfV": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_ylXtaE"
+  },
+  "RqjZdKUNEowlIWxtfHucruM9nUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果当前没有相似历史路线数据，则必须返回 1.00，不能凭空判断。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "F44KdRXWxoG82exhXzNcjIlvn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在线路管理中，主要是两个方面的管理，一方面是线路相关的管理，另一方面是车次、车辆相关的设置。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+7*0+6*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LAmxd880BoycgKxbRyIcxwTQnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引入 AI 时，一个很容易想到的方案是：把起点、终点、距离、线路类型都告诉 AI，让 AI 直接返回最终成本。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "PS1UdXBXioqyQYxDUoEc9ksvnDc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @ApiOperation(value = \"分页查询路线\", notes = \"分页查询路线，如果有条件就进行筛选查询\")\n    @PostMapping(\"page\")\n    public PageResponse<TransportLineDTO> queryPageList(@RequestBody TransportLineSearchDTO transportLineSearchDTO) {\n        PageResponse<TransportLine> pageResponse = this.transportLineService.queryPageList(transportLineSearchDTO);\n\n        PageResponse<TransportLineDTO> result = new PageResponse<>();\n        BeanUtil.copyProperties(pageResponse, result, \"items\");\n        result.setItems(TransportLineUtils.toDTOList(pageResponse.getItems()));\n        return result;\n    }"
+   },
+   "runs": {
+    "0": "*0|9+fo*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ql9bdtkQqohplpxILWPcQNJUnFh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Controller 与 Service 实现"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "TEVqdpuOcooFQrxfTZZcm28WnJd": {
+   "type": "image",
+   "align": "",
+   "src": "5e621688a754c27cde07d276.webp",
+   "width": 1900,
+   "height": 932,
+   "caption": {}
+  },
+  "UGLpdCMUlor3ayxqYaFcQFNbntc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "similarityCalibrationFactor 用于参考历史相似路线，对当前基础成本做经验校准。"
+   },
+   "runs": {
+    "0": "*0*1+r*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FCdJd08z6o5zFyxUEELcKbOcnXf": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "detourRatio = drivingDistance / straightLineDistance"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HPE4dR1nUo8eAmxdsU8cJGH7nHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "JFZFdAQAwoXFTzx8WE2cdeg6n92": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果一条路线每 100 公里耗时明显偏高，说明它可能存在城区道路多、道路等级低、拥堵或地形复杂等问题，可以适当上调因子。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "KDCpd6FLvo38WVx3gnqcVSnfn0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询路线列表（分页查询与整合测试）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "OCm0dWTfXoQdhlxAYnTcn0yRnSf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 区域跨度差异"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XkBYdhRMhoOXG5x8ERFczKKsn8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "起点、终点机构不能相同"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Pw8DdZeI4o4D2GxmDATcXJcOnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同城、同省、跨省线路的运输组织方式不同。跨省线路通常涉及更长距离、更复杂的道路环境，以及不同地区之间的通行规则差异。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "QnZvd2CR2ofuvQx1GkIcPEcUnqg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.4. tollFactor：收费道路修正因子"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SpnedC1Lzo3XaBxyOYAc4GNZnfF": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5. 新增路线"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TiaKdQfEaoaZP2x4N9XcQPTRnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入的数据如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "VVtadt4JBoiglixsxlyc2MBlnCg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.7. 因子范围与整体兜底"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "BtLMdQYUeoV8z2x3Civcp7VpnMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中，findCostByType 会根据线路类型获取每公里单价。项目中常见的线路类型包括："
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MpNod5OaBo5Zyzxeq8IcGKDCndd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "distanceKm 表示高德地图返回的驾车距离，单位是公里；"
+   },
+   "runs": {
+    "0": "*0*1+a*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RgZjdEFNQoUpW0xlP6Fc9JJcnZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线路管理的需求分析与业务流程"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Va87dFFAqoA0tdxZgnYcT74Xn2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，系统中已经存在若干条同类型、相近距离、相近区域的历史路线，可以对比它们的 costPerKm。"
+   },
+   "runs": {
+    "0": "*0+14*0*1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "E0GCdkozUoFnlkxA3fBcm5Osnrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "绕行率越高，说明实际路线相对直线距离偏离越大。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "HYH1dxwLFo4QEdxc6uzcqiDjnd6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，本章的因子安全控制分为两层："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "In60dt9wkot38DxYqXBcztz3nHc": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_MibITg"
+  },
+  "LbcSd1bRzoxdVmx60S2c3o6Knng": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "支付系统中的订单金额。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Q6jndM6Jko9fULx1UJycKsS6nae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "corridorFactor 用于反映路线是否位于成熟物流通道。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JnpzdrVG0oUwzzx0zEkc5jJKnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天课程是路线规划业务模块的第三章，将带领学生完成线路管理的完整业务功能开发，并深入理解 AI 在物流成本计算中的创新应用——通过 LLM 智能输出成本因子来解决传统成本计算方案的局限性。"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "K9HMdIoPyo9N4zxhdJqcDlB0nqb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 业务流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LAp9dK8EvolnotxoAA1cERgGnAt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果没有历史样本，则返回 1.00。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AzjjdpDX2oSiLFxLnWVc0SILnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询路线列表，主要是实现分页查询，并且可以根据一些参数进行搜索路线。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "BFHBdtLtCoroX4xDzaYchhWunfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果缺少明确收费信息，则应保持保守，返回接近 1.00 的值。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "EIGgd9Zp9oEnKxxG0fxcQYDWnSh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#停止neo4j微服务\ndocker stop cc-neo4j\n\n#将数据文件neo4j.dump上传到挂载目录下：/cc/chain-cloud-vm-env/docker-compose/shared/neo4j/data\n\n#执行如下命令进行导入\n#参数：--from：指定dump文件路径，--force：强制替换现有库\ndocker run -it --rm -v /cc/chain-cloud-vm-env/docker-compose/shared/neo4j/data:/data neo4j:4.4.5 neo4j-admin load --from=/data/neo4j.dump --force\n\n#启动neo4j微服务\ndocker start cc-neo4j\n\n#在管理工具中查询：match (n) return n\n\n#如果需要备份数据，可以用dump命令进行导出数据（导出也是需要先停止服务），示例如下：\ndocker run -it --rm -v /cc/chain-cloud-vm-env/docker-compose/shared/neo4j/data:/data neo4j:4.4.5 neo4j-admin dump --to=/data/neo4j2.dump --database=neo4j"
+   },
+   "runs": {
+    "0": "*0|f+br*0+49"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FvJedAa4Uo6W4Ixd0ZqcSgVPnpX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果当前 baseCost 明显低于相似路线平均水平，可以适当上调；如果明显高于平均水平，可以适当下调。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IVSSdkTdToWeDGxzfDNc553xnxe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "baseCost 表示未经过 AI 修正的基础成本。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UFpAdgm1ro68CIxebxkcguetnKd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6. 成本因子设计"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "WTO7ddv0qoy5btxPDgEcsnIunLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "车次、车辆相关的配置是在chain-cloud-ms-base-service中完成，数据存储到MySQL数据库中，此服务属于黑盒服务，我们不需要进行开发，感兴趣的同学可自行阅读其代码实现。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+r*0+1k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QOs4dBpOZopueVxCFfrcFzTXndf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线需要设置成本、距离等信息"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QqPXdOg75oxq0bxhGfJcrqp3nAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在运行路线中，线路成本 cost 并不是财务系统里的真实运输成本，而是 Neo4j 图数据库中线路边的权重。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+4*0+v*0*2+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RzDPdMkXCoXaQexQ1m0ceuVungb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "detourFactor 用于反映实际驾车距离与直线距离的偏离程度。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BDt8doiJMo6lAAxX2ifcSP3qntf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "司机实际结算金额；"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "G0pMdPSyFoWI5lxq2gkc2iwLnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里要注意：不要让 AI 编造没有拿到的数据。例如，如果地图结果没有返回红绿灯数量，就不能让 AI 声称“红绿灯较多”。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "JjRadJNToowO0UxkZf5cB6hfnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 需要输出九个成本修正因子。(暂时设计是这几个因子，实际情况可能比这更复杂，有更多的因子)"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "NTtjdNEftoEtdixEAgdcvDwGnzI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "regionFactor 用于反映路线的区域跨度。一般来说："
+   },
+   "runs": {
+    "0": "*0*1+c*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PYs7d0SpXoqKDVxNk4scbKz0ngi": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解路线的成对创建设计（IN_LINE / OUT_LINE）及其业务意义"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "VjMydIzYCo9hPgxrvyxcgi8BnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，本章中的 cost 更准确地说是：用于路线规划算法的线路边权重"
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+8*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XouLdYE7zoS85bxqnuYcksrdnVe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "是否存在明显复杂的路径结构。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FmPJdXTNgoEFbRxeST6c5ZO3nVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI 开发】"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IsxrdE5AWoMnEex3XhkcSbxQnMc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "unitCostByType 表示当前线路类型对应的每公里平均成本；"
+   },
+   "runs": {
+    "0": "*0*1+e*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VRiidOYkvoZFfdxmMzqcpVVHnmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "综合功能测试与验证"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Xuh0dLoeaopnq4xhY7tcmZjhnpg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 解决方案：AI 输出成本因子"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Z71fdXOAkoglcGxkXYIcz914nlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可参考的信息包括："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SpRZdtmhRoY1txxsZnwcnWfZnwc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "单次运输任务的动态成本；"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "XATVdaVWfolxrKxFkJmcaMCFn5e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.repository.impl;\n\nimport cn.hutool.core.convert.Convert;\nimport com.itheima.chaincloud.common.util.BeanUtil;\nimport com.itheima.chaincloud.common.util.PageResponse;\nimport com.itheima.chaincloud.common.util.StrUtil;\nimport com.itheima.chaincloud.domain.transport.domain.TransportLineNodeDTO;\nimport com.itheima.chaincloud.domain.transport.domain.TransportLineSearchDTO;\nimport com.itheima.ms.transport.entity.line.TransportLine;\nimport com.itheima.ms.transport.entity.node.AgencyEntity;\nimport com.itheima.ms.transport.entity.node.BaseEntity;\nimport com.itheima.ms.transport.repository.TransportLineRepository;\nimport lombok.RequiredArgsConstructor;\nimport org.springframework.data.neo4j.core.Neo4jClient;\nimport org.springframework.data.neo4j.core.schema.Node;\nimport org.springframework.stereotype.Component;\n\nimport java.util.List;\n\n@Component\n@RequiredArgsConstructor\npublic class TransportLineRepositoryImpl implements TransportLineRepository {\n\n    private final Neo4jClient neo4jClient;\n\n    @Override\n    public Long create(BaseEntity firstNode, BaseEntity secondNode, TransportLine transportLine) {\n        //获取起点、终点节点的类型\n        var firstNodeType = firstNode.getClass().getAnnotation(Node.class).value()[0];\n        var secondNodeType = secondNode.getClass().getAnnotation(Node.class).value()[0];\n        //定义cypher语句，成对创建路线\n        var cypherQuery = StrUtil.format(\"\"\"\n                MATCH (m:{} {bid : $firstBid})\n                WITH m\n                MATCH (n:{} {bid : $secondBid})\n                WITH m,n\n                CREATE\n                 (m) -[r:IN_LINE {cost:$cost, number:$number, type:$type, name:$name, distance:$distance, time:$time, extra:$extra, startOrganId:$startOrganId, endOrganId:$endOrganId,created:$created, updated:$updated}]-> (n),\n                 (m) <-[:OUT_LINE {cost:$cost, number:$number, type:$type, name:$name, distance:$distance, time:$time, extra:$extra, startOrganId:$endOrganId, endOrganId:$startOrganId, created:$created, updated:$updated}]- (n)\n                RETURN count(r) AS c\"\"\", firstNodeType, secondNodeType);\n        //执行\n        var optional = this.neo4jClient.query(cypherQuery) //设置执行语句\n                .bindAll(BeanUtil.beanToMap(transportLine))//绑定全部参数\n                .bind(firstNode.getBid()).to(\"firstBid\") //自定义参数\n                .bind(secondNode.getBid()).to(\"secondBid\")//自定义参数\n                .fetchAs(Long.class) //指定响应值的类型\n                .mappedBy((typeSystem, record) -> Convert.toLong(record.get(\"c\")))//对return值的处理\n                .one();//获取一个值\n        return optional.orElse(0L);\n    }\n\n    @Override\n    public Long queryCount(BaseEntity firstNode, BaseEntity secondNode) {\n        var firstNodeType = firstNode.getClass().getAnnotation(Node.class).value()[0];\n        var secondNodeType = secondNode.getClass().getAnnotation(Node.class).value()[0];\n        var cypherQuery = StrUtil.format(\n                \"\"\"\n                        MATCH (m:{}) -[r]- (n:{})\n                        WHERE m.bid = $firstBid AND n.bid = $secondBid\n                        RETURN count(r) AS c\"\"\", firstNodeType, secondNodeType);\n        var optional = this.neo4jClient.query(cypherQuery)\n                .bind(firstNode.getBid()).to(\"firstBid\")\n                .bind(secondNode.getBid()).to(\"secondBid\")\n                .fetchAs(Long.class)\n                .mappedBy((typeSystem, record) -> Convert.toLong(record.get(\"c\")))\n                .one();\n        return optional.orElse(0L);\n    }\n\n        // 省略其他代码 .......\n}"
+   },
+   "runs": {
+    "0": "*0|1y+2ps*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EDildbhBPoLXZbxwAPBcQZHAnvc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7. 课堂练习"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Kwcqdzy7QoyHtExbTISc3bDAnoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "efficiencyFactor 用于衡量路线的时间效率。"
+   },
+   "runs": {
+    "0": "*0*1+g*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RsNed7hzIoZTRExFoNYcXVxInMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于导入数据会覆盖之前插入的测试数据，会导致数据只存在权限系统中，出现脏数据，需要手动删除权限系统中对应的测试数据。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "S7MXdXUzYobmTpx12XQcTUV8nrb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SA8PdmFPioETfmxRD4vc9xTknrg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解为什么不让 AI 直接计算最终成本——\"LLM 是辅助者而非决策者\""
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "O9WpdULeWo7ROSxGjPycWd9mnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在完成练习后，可以在管理端进行功能测试："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "POocdUg3Ao5sOPx68sWc8A98n9f": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_OOqbY6"
+  },
+  "TPzldapwXoQ06axoROycZFFonDg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.5. detourFactor：绕行修正因子"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "F591dVGqLovBVNxsXiEc8sGYnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当系统中有同类型、相近距离、相近区域的历史路线且 costPerKm 分布稳定时，可据此判断该路线是否为成熟通道并进行适当下调。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "L36pdpWbjoAt1kxIadyc6bIqnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个方案看起来简单，但不适合生产系统。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "RcMud9P6EozdGFxwVIscSl8cngg": {
+   "type": "page",
+   "children": [
+    "S7MXdXUzYobmTpx12XQcTUV8nrb",
+    "EerWdZEexoJ1SExSj0RcY433nPe",
+    "VSOCdBLpnoR8MLxv5AdcM53enUR",
+    "LmyrdlCfUoPPSDx6KsecrdX9nVf",
+    "RfZ7dcl2Uo7cjKxkEZ5caSc3nwc",
+    "JnpzdrVG0oUwzzx0zEkc5jJKnHh",
+    "RUwpdlQuKo4vs8xdFTHcfQdznEe",
+    "LIj0dy8zqomZFGx1V1UctChgnGf",
+    "AFTJdeFCxoqGFzxTRjzckINVn4b",
+    "Iwiyd8tlsofA7Qx4se7cEaWCnAg",
+    "SZs4dYpkyoRHi6xjN3tcot7enCf",
+    "WLqkdl8X7oKDMxxAr52c9vHyn4g",
+    "QBfXdDqWSoEloKx94gocpSszn6c",
+    "VgF0dGFDgosqKzxhaGCct7LXnSb",
+    "OZ3wd9rm7oMNCGxdNQCctpzenxo",
+    "PYs7d0SpXoqKDVxNk4scbKz0ngi",
+    "FmPJdXTNgoEFbRxeST6c5ZO3nVc",
+    "AvnQdRn0lodIPsx9Fo0cUjtfnTh",
+    "Gw70dT1tLokDWwxQY3ocjx8PnwQ",
+    "SA8PdmFPioETfmxRD4vc9xTknrg",
+    "ARoZd0TGnobCoPxNhsIczvdgnre",
+    "Mylzdfg3DoEABkxyLaAcBnStnrf",
+    "J7qYd7m6NoewpDxPrBIcZI5Znid",
+    "EIGgd9Zp9oEnKxxG0fxcQYDWnSh",
+    "TiaKdQfEaoaZP2x4N9XcQPTRnHd",
+    "GIPidpBzMoniVdxPDbzc49Ezn1e",
+    "RsNed7hzIoZTRExFoNYcXVxInMf",
+    "K5GUdLBUMokwEexCCz3cNHgKnKe",
+    "NnSKdfdF6oI5QsxLRdhcB2IUncb",
+    "KFRjdusxsoqiyZxXe3Yct4WhnGg",
+    "DUzwdRg4Logfy0x5TqyciOdynrh",
+    "F44KdRXWxoG82exhXzNcjIlvn0f",
+    "T9FVd8HXNoVX64x8787cX0nsn9b",
+    "WTO7ddv0qoy5btxPDgEcsnIunLd",
+    "K9HMdIoPyo9N4zxhdJqcDlB0nqb",
+    "MBRIdfaxqoIUaIxOwsxcalZtngf",
+    "PQnXdeCS4oeC5dx4ocDcFWfrnBc",
+    "SpnedC1Lzo3XaBxyOYAc4GNZnfF",
+    "RvF2dNZ2Po1v7dxaJekcowZenob",
+    "HXeZd52eloWgKJxsDP6cNiB8ngl",
+    "ZsjXdprfYo2pXBx6QyGcp90KnKc",
+    "XkBYdhRMhoOXG5x8ERFczKKsn8g",
+    "I0gcdi2i2oQ4eqxwXXJcgkUannl",
+    "QOs4dBpOZopueVxCFfrcFzTXndf",
+    "FUridmfUaoB9zExBY7xcF1Kensf",
+    "Jz8NdaUDVo2mEAxQlCvczwabnVb",
+    "YyI9d2xKHosG28x6jdZcsVnindh",
+    "EDbMdlgr7opRKnxotnecZFiNnBg",
+    "NkZBdj6f9oIromxAMCucP19Xndd",
+    "LHe8d6E4RocrFixqEVacoC6zn2b",
+    "TxhFdaB2IoqttjxMYrrcRnUPnbc",
+    "XATVdaVWfolxrKxFkJmcaMCFn5e",
+    "Pi7odzOgYoZInNxqPCucWnGanZf",
+    "QOTBdIxJlojGZ1xRfA3cLIKknad",
+    "RLoSdCH3Oox9Dtx1asIc06nxnNc",
+    "F2FbddwBuodmzOxwy1hcWLqenud",
+    "XjaEdgQYqoNtY8xBnZgcqks9n3b",
+    "ENKpd2gLTolSAlxeQ3fcGfrOnNc",
+    "PjipdZCNso86qxxW6FscOnqTnZg",
+    "HH5Idf4cNojnIBxZ5wvc5ZBznGe",
+    "LU0rdgh07oXKF4xTCUFcIVfunId",
+    "B8tjdYOAjotEJqxKoB0ca9JNn5e",
+    "R8nxddZBYo0uG7xt6gCctKTCn3b",
+    "AzjjdpDX2oSiLFxLnWVc0SILnLc",
+    "MWIsdWBDdoUenbxlc3ucCc0knGc",
+    "PS1UdXBXioqyQYxDUoEc9ksvnDc",
+    "J3BDdG6jvoU7RfxEbTPcwnh7nNf",
+    "KeQqdan0lodgEExcdRHcZb8InQd",
+    "UYHKdmY1XoyeMJxi8MnceKLCnxg",
+    "Yleldm25Oog6r0xgGJzcuygGnFe",
+    "PG3fdcnV3o4YHaxBGaqcOujCnUd",
+    "M2mMdFmycoGM2rxFzCQctp3yngd",
+    "STxddnRFboaQpJxIc7wcZ564nif",
+    "XizndP0Wco4Rrdxo6vIc26Thnzf",
+    "OyvAdV8E8oWvW4x6XdBcNAW7nxb",
+    "URNcdvVtSoP5aKxOvwxcaNW0n3f",
+    "WmTWdROObobCh3xQIWEcuqLqnQr",
+    "EDildbhBPoLXZbxwAPBcQZHAnvc",
+    "YGbkdsiEuoZgy2xUsSUcV1eRnKe",
+    "Q4Iwd30myoK7Y9xVDL1ch7zdnif",
+    "In60dt9wkot38DxYqXBcztz3nHc",
+    "HXZVdUSaAoYVInxLSG1cxqrsnOe",
+    "O9WpdULeWo7ROSxGjPycWd9mnjg",
+    "Y1Z9dCzuZoaZfqxi5nFcGiA5nbh",
+    "TEVqdpuOcooFQrxfTZZcm28WnJd",
+    "MVMhdTHe7o737jxOjs0cMZrlnLc",
+    "JpVMdN4AboKVU8xgkp8cg8Y6nxg",
+    "E4zodGE0Nol1AUxe9V6cNLBknwf",
+    "U2WMdkE2woyfDFxx6HtcXOUgnZe",
+    "Ic9td6m2yos3CNxQIqBcK12unQh",
+    "J7QjdpE0roIGpyxbt4VcdS9Qnpd",
+    "QqPXdOg75oxq0bxhGfJcrqp3nAd",
+    "Y0QgdY1woo121kxmSWgcwRE9nvh",
+    "KZ88d5tEToRdGSx3uzccEgZbnqh",
+    "HIGWdQF6hobeAXxEFmKcdZH3nxI",
+    "KL32d4Tl3oxnaTxOK1RcjbQfnfc",
+    "VjMydIzYCo9hPgxrvyxcgi8BnWf",
+    "UUCednFA9oLrGmxN0Ihc6qGrnag",
+    "BDt8doiJMo6lAAxX2ifcSP3qntf",
+    "HJNRdI46ioNZfOx3TA7c9Nhynsf",
+    "SpRZdtmhRoY1txxsZnwcnWfZnwc",
+    "LbcSd1bRzoxdVmx60S2c3o6Knng",
+    "ZvGcduxM8oRL4jxWNDHcF3mRnLJ",
+    "JmdcdSDLHokHSTxx9q0cstQjnAc",
+    "LY73dJEA1oZQZzxaYN7c9PNOndc",
+    "X8bfdAmQ1oYLkZxaxhTcEGb5nGb",
+    "BtLMdQYUeoV8z2x3Civcp7VpnMc",
+    "POocdUg3Ao5sOPx68sWc8A98n9f",
+    "KzWwdtATXo1CIXxtDbIctmvenTc",
+    "Vt4ZdcSwUoRzg6xpPIucrqEdnvh",
+    "JVqmd7Y7ZoFC52xvxqkcVp39n9c",
+    "IsxrdE5AWoMnEex3XhkcSbxQnMc",
+    "MpNod5OaBo5Zyzxeq8IcGKDCndd",
+    "IVSSdkTdToWeDGxzfDNc553xnxe",
+    "X2XSd4otNoYyOexi9cXcsjklnfZ",
+    "MVjLdJpkPogL8yxllK8ckg1Sndh",
+    "XQipd1rMLoa125xGULNcSR7mnkf",
+    "VuGTdts0uoEbEvxLESKcpifwnYG",
+    "J5YvdygIiovaI8xz653c2tPNnpc",
+    "ZIJndxONIoHO06xz4cQc8gDonPc",
+    "Jf3XdqTIho0sTjx53lzcJsgUnIe",
+    "J3BzdP9VJoYiZIxUxEIciZYKndd",
+    "OCm0dWTfXoQdhlxAYnTcn0yRnSf",
+    "Pw8DdZeI4o4D2GxmDATcXJcOnYf",
+    "X8DYdewZMo1yRjxkw6NcRClUn1b",
+    "WCq8dNCD7ofiEfxlpbjcTx1KnNT",
+    "XT5Ld1fbZoKq0ZxKBGbctkvBnlb",
+    "KtRxdtTweoyNVvx61tvc3BIRn6b",
+    "N52Idv1iMo913nx4RJcctoKqnzg",
+    "FCdJd08z6o5zFyxUEELcKbOcnXf",
+    "E0GCdkozUoFnlkxA3fBcm5Osnrb",
+    "XoPZdr3Vfox97xxyqv9cxWoKnqh",
+    "AkbUdTw2sotchWxSEODcUyI4nFb",
+    "R5d5d2R8WoecRuxjftvc37v5nsK",
+    "ZtbfddN9coCBnoxahXUcU5ekneh",
+    "PzupdLPL1okCnwx2DK3cPHRnnEc",
+    "Xuh0dLoeaopnq4xhY7tcmZjhnpg",
+    "BrlbdtaFcoGINdx5Z7yco107nbe",
+    "WLG6d7SEPoHnLyxQvzlc2D1NnKb",
+    "UjakdEFVCopLvrxMttscIia4ncd",
+    "Meftd3r8hoFEdgxx8rNcycHjn8B",
+    "K2sSd4ybAow6OAxMmYocmQArnie",
+    "PROZdxpR6on2mQxRBS7cLkq3n0c",
+    "H5amd3pj0oxSl2xqYTBcXfNMnle",
+    "LAmxd880BoycgKxbRyIcxwTQnYd",
+    "L36pdpWbjoAt1kxIadyc6bIqnNc",
+    "QD5FdDXffoeCc0xHpy1cdncMnfV",
+    "Ov4TdFT3tod66gxLkylc7tkbnqk",
+    "QxGYdrI3moO5hYx2AQwchfDTnZc",
+    "UPyYdHxIZooPLVxzlKvcx8aFnAg",
+    "AYRMdw7NAoFuqsxa5ngcVaeLnRc",
+    "OniidJwDJodQNzxHydEcdWufnth",
+    "IYiUdpAymoosdkxC0BscsqI6nUe",
+    "CfpUdlT03o0dXvxMFhCc4X13nae",
+    "UFpAdgm1ro68CIxebxkcguetnKd",
+    "JjRadJNToowO0UxkZf5cB6hfnnd",
+    "QSFOdLzpGovN5qx30oicZvS3n7c",
+    "AwsddWBC0ooYrxxkU7acQmxfnRh",
+    "NTtjdNEftoEtdixEAgdcvDwGnzI",
+    "ZHEhdobaPouSsyxsFW1cFpbSnZb",
+    "HPE4dR1nUo8eAmxdsU8cJGH7nHc",
+    "HlHfduVxbob34vxQXflcqwpVn9c",
+    "WL2Gdm0dlo1D7NxTQN0cMoPWnYg",
+    "GiH5dn4e6oyrXyx7qYMcCgXmnhd",
+    "N3LrdNLqioG2bNxgpcRcEu7ln9c",
+    "S3yYdcggNoIQc5xXsUMcKxMinPh",
+    "WkrUdVwOFobJ1XxRb7tcmt0dn0e",
+    "NEbgdJyfqoznqxxYMJgcmSDnnjg",
+    "Se3tdqXF5ooYkuxr2f6cyqJVnZb",
+    "CUpZdpbVboaW9txA1cVcQ76Fng8",
+    "Kwcqdzy7QoyHtExbTISc3bDAnoc",
+    "OJNYdD5QkocgomxaoyBcMOSsnAd",
+    "Pcm3dh0HDo3eCTxcrKpc1ACanEd",
+    "JFZFdAQAwoXFTzx8WE2cdeg6n92",
+    "O9FHdadeaoylwaxeNuHcpQkqnGc",
+    "QnZvd2CR2ofuvQx1GkIcPEcUnqg",
+    "CnySdROAqoUrGkxUMGicTc55nIb",
+    "O0KsdiFyrobOvdxFnmPcpSsPn4d",
+    "BFHBdtLtCoroX4xDzaYchhWunfg",
+    "TPzldapwXoQ06axoROycZFFonDg",
+    "RzDPdMkXCoXaQexQ1m0ceuVungb",
+    "GOEHdyFjLoHVN4xrmLEcj4Pvnrg",
+    "EFdWdZgwJo4UrOxBIdxc6pWgnNf",
+    "HsFFd1sf0owEIHxuGKXcofgvnWe",
+    "F6w8d4PAloI4HXxtExycWNPGnC3",
+    "O8SZdddrZoCk64xMEFAcPxw8nOd",
+    "Z71fdXOAkoglcGxkXYIcz914nlb",
+    "VPUtdU1w9ofqMRxGtdsczaUmn2e",
+    "MhsbdbuVcoDZQYxe66NcMYe4nNg",
+    "DuhGdJIFXoiliwxh3x3cLmnVnPf",
+    "XouLdYE7zoS85bxqnuYcksrdnVe",
+    "G0pMdPSyFoWI5lxq2gkc2iwLnBc",
+    "IKyedwUtPorzh6xqQY3c425SnsP",
+    "Q6jndM6Jko9fULx1UJycKsS6nae",
+    "Hs49dqPa8o0OT5xd79acgGMkngc",
+    "TrEsdhdiaoWPpUxpzffcKcKungt",
+    "IGfYdVRTwoJSvBxCmwqcCsFPnmg",
+    "F591dVGqLovBVNxsXiEc8sGYnmc",
+    "CsqQdT2RMogkYxxYea6cVzeVnwf",
+    "RqjZdKUNEowlIWxtfHucruM9nUc",
+    "IfIEdOE8YoyDrYxzAqoct2ZInBg",
+    "HV6Ado2DcozzqnxTvTycBffKneb",
+    "UoiwducECoLnZ9x4OJvcsBmTncf",
+    "R7wJd0hgCoq11TxwqHycc2gAnvb",
+    "UGLpdCMUlor3ayxqYaFcQFNbntc",
+    "Va87dFFAqoA0tdxZgnYcT74Xn2c",
+    "FvJedAa4Uo6W4Ixd0ZqcSgVPnpX",
+    "LAp9dK8EvolnotxoAA1cERgGnAt",
+    "B30UdF2d2oMZYNxADkhcR4m1nPg",
+    "WaYMdWj0OoBhOsxzYGbc5xw2nHg",
+    "QyT3dGWNKoN7sfx644ZcviwGnAc",
+    "HsjedUCsFoTf1LxTYgYcK8wtnMg",
+    "VVtadt4JBoiglixsxlyc2MBlnCg",
+    "XEEbdcGXsoJHyDxpH0WcNQzqnKg",
+    "VOANdO6EYoT9RDxkOtFcJ0jOngG",
+    "FxVFdMbDkoez3ixNNwEchzS5nDh",
+    "AIXHdICJVoUR7Uxi6nCcrjsbnJe",
+    "K4VOdIt9Jo6r0DxerrCcfLXwn4b",
+    "CKQjd9ke6onL3bx9NQBcQhqunEb",
+    "DaXsdPurFomvMQxWYdjcFXDXniT",
+    "OrOhdTdP1ohuFTxVdm9cLypinTe",
+    "TijYdjSwzoe3xXxcmDAcuEzJndh",
+    "FEXxdilTBok6l9xk6xpcN0LZn3c",
+    "HYH1dxwLFo4QEdxc6uzcqiDjnd6",
+    "D3fPdO9qcoGBzSxDxXNcVF75njb",
+    "CnyadtQZVo618bxTQM3ckqZAnUe",
+    "EI6cdo74foOGKIxVPUicn3Qonfe",
+    "KZo6dxh6MobF0cx3TircSUiRn4f",
+    "O3YRdO0TCo3fGKxaGVfc8BJ8nxg",
+    "QNpYdjXlyopWNexPGNucYNvSnTh",
+    "KB40drByFoleAaxT7GAclgednfe",
+    "CKzRd1YaSoNgBVxM7bvcSJlfn3d",
+    "SKbId1sKqoxLnvxKNyGcH4CZn7e",
+    "HDmHd4G7CoGfeYx1NMIc4rFBnxe",
+    "CtvudVeKYobIGMxZwcecqW1Wnnf",
+    "EufndMd1uo2J4wxO5zRccTYznub",
+    "Rm3ydBuiIoFFAlxP0Xec5yyEnSX",
+    "K6RBd1JHaovX1nxcGaKcfhl2nih",
+    "Mm2edcnJ8oDRyIxXo4jcG4FNnfe",
+    "LciTd7StDo8NfJxKybHcrR4dnwh",
+    "Bm1DdiJzFoTP7zxnzn6c9EEEnWb",
+    "JaqOdXahEoa6oIxQTy2cyVSYnDb",
+    "Hk1UdeQ7LoOGS4xOfBEcBDAGnvf",
+    "VsyQdW5HOofARxxFxVOcoW3hnye",
+    "G9UKdCbJ5orYS3xSKyVcQIySnCd",
+    "EZvndLyGYoM82Yxxdimcr1Avnah",
+    "N42MdVzncoBja7xmHwucbfM5npf",
+    "ML9udtYI1oXvlfxB4MUcEwZ2nSd",
+    "EUYhd6yyuoi2A3xxcQQcf8a9nYf",
+    "ZG38dQSuLoH8W1x1f7kcYh6rn5M",
+    "MQTkdOOZQonSPAxMoTQc0hHqnNe",
+    "H7CpdPOT8oJJFNxxtsJc82uCnTg",
+    "FgXAdSiBJoLxGxxlaY5cDhB3nZf",
+    "FT6VdtfMDo8z33xsk1kcJ5U9nrc",
+    "OM5qdYr2uocuq3x7iq0c4DAmn4d",
+    "QoJjdcbe0oZ6T3xFlH8cyjppneh",
+    "KhBrdiBDeosy44xq3z9c022Nnih",
+    "Jl2odVxkLozmjJxpGxjctOJLn6b",
+    "LXiddbOqqoJlOOxhjY4c97zfngc",
+    "Jp6wdaML8o7cfTxq1IEcAOlBnDd",
+    "LWqYdGgk0oEFKpx2xZLcOumEnVe",
+    "Y49udw4nnoPAIKxlGHVczek4nXc",
+    "ADmddxW5RoeGoixS1lgcO2IOnkh",
+    "BWjOdU2g8ojpQvxoJXVcI5U2nDf",
+    "HsESdyUwioWD8pxSc73c4QY6nqh",
+    "KQphdgs9xoN5nAxujlncUKT3nlf",
+    "Ay0odSCznoRRVixhc21cVMenntg",
+    "Cg8educ2qoGRFmxF2ElcL70hn4g",
+    "AgvAdrqWzoLfdcxN6flcB7i9npb",
+    "RZJMdGvuno8Tl0xHWWXc6ffHnld",
+    "FSqyduhKNoKVlsx7Iwech9VSnfd",
+    "RrJMdZhBWo1xP0xuqgRcVHlZnRe",
+    "EAxKdcDRMosOpAxkIUDcN14Bn5Z",
+    "GwzzdRjBzoIT9PxYAiZcn1xtnMh",
+    "I7aKdgq2wok9VAxcpI5cB6uHnqt",
+    "YQ89dAYSmo9mlMxgALJcLT1nn4b",
+    "PIhWdxGy6o4SxJxF3AacTnzmnFd",
+    "F7B8d4eudoK4kxx3zIicqU7znrh",
+    "Wt0adtotdoEX4exsBgKcaKt2nB9",
+    "IpuDdYqn5o42xkxRn3oc7eJ1nWe",
+    "L5RWdAuG9osyTHxzDhsc4NoLn5d",
+    "LawRdVgtXoQUzJxJp0ycr3unnbg",
+    "HBN4db1a5o6g0qx8dDecfaQsnQ7",
+    "RcOJdthbToHB5bxco1gc9dTVnJe",
+    "EiAvd7EWnorXwjxKtu9cFnJVnfc",
+    "S2zmdWDSAoyAKyxH4Y8czvPHnTK",
+    "HqRTd55pVoXyHixQMgHcXNrxne0",
+    "Ak1WdUl7RojBbrxjYzQcLimZnaf",
+    "NQSDdV6CRoXZ4DxASszc4TkDnLb",
+    "NkdldC2mWoQFt1xid8Kc3Lhwnqf",
+    "GfWZdgHhuorFTHxik69c2EzjnRc",
+    "YyFbdBWZFoP5gJxYDlZcGEonnec"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap07-路线规划(三)：线路管理微服务"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "BrlbdtaFcoGINdx5Z7yco107nbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们采用的方案是：先由程序计算稳定的 baseCost，再由 AI 输出一组受控的修正因子，最后由程序计算 finalCost。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DuhGdJIFXoiliwxh3x3cLmnVnPf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "城市道路和高速道路的组合情况；"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "PQnXdeCS4oeC5dx4ocDcFWfrnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在此流程中，我们主要先理解【线路管理】和【线路规划】两个业务流程，在整体业务流程中所在位置。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Gw70dT1tLokDWwxQY3ocjx8PnwQ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Java 业务代码中集成AI服务完成业务优化"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KFRjdusxsoqiyZxXe3Yct4WhnGg": {
+   "type": "image",
+   "align": "",
+   "src": "34e7de380c6315a8449b5f1c.webp",
+   "width": 1919,
+   "height": 914,
+   "caption": {}
+  },
+  "MVMhdTHe7o737jxOjs0cMZrlnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增路线："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "WaYMdWj0OoBhOsxzYGbc5xw2nHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "accessFactor 用于反映起点和终点机构接入主干道或高速的便利程度。例如："
+   },
+   "runs": {
+    "0": "*0*1+c*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HH5Idf4cNojnIBxZ5wvc5ZBznGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增成功："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HXeZd52eloWgKJxsDP6cNiB8ngl": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线不能重复"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "PzupdLPL1okCnwx2DK3cPHRnnEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们需要在 baseCost 的基础上加入一层修正机制。"
+   },
+   "runs": {
+    "0": "*0*1+9*0*1*2+8*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FUridmfUaoB9zExBY7xcF1Kensf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.1. Controller"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "QyT3dGWNKoN7sfx644ZcviwGnAc": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_OnoN71"
+  },
+  "WmTWdROObobCh3xQIWEcuqLqnQr": {
+   "type": "image",
+   "align": "",
+   "src": "8248b55d436ec835c6b82f99.webp",
+   "width": 1861,
+   "height": 924,
+   "caption": {}
+  },
+  "J7QjdpE0roIGpyxbt4VcdS9Qnpd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 业务背景"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LU0rdgh07oXKF4xTCUFcIVfunId": {
+   "type": "image",
+   "align": "left",
+   "src": "a67d81996cc2c202571c840b.webp",
+   "width": 591,
+   "height": 313,
+   "caption": {}
+  },
+  "DUzwdRg4Logfy0x5TqyciOdynrh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 实现分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HsFFd1sf0owEIHxuGKXcofgvnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，绕行率本身需要结合距离看待。短距离路线中，绕行率稍高并不一定代表成本显著增加；长距离路线中，绕行率偏高才更值得关注。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "LHe8d6E4RocrFixqEVacoC6zn2b": {
+   "type": "image",
+   "align": "",
+   "src": "957bbe43d3d543ad6e07f70e.png",
+   "width": 600,
+   "height": 437,
+   "caption": {}
+  },
+  "OZ3wd9rm7oMNCGxdNQCctpzenxo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Neo4j 路线分页查询与整合测试的编写方法"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "WCq8dNCD7ofiEfxlpbjcTx1KnNT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有些路线高速占比较高，过路费明显；有些路线以普通道路为主，过路费较少。仅使用距离无法体现这部分差异。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "HXZVdUSaAoYVInxLSG1cxqrsnOe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.8. 功能测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KeQqdan0lodgEExcdRHcZb8InQd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public PageResponse<TransportLine> queryPageList(TransportLineSearchDTO transportLineSearchDTO) {\n        return this.transportLineRepository.queryPageList(transportLineSearchDTO);\n    }"
+   },
+   "runs": {
+    "0": "*0|3+5j*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AkbUdTw2sotchWxSEODcUyI4nFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同样是 300 公里，有的路线 3 小时能到，有的路线可能需要 6 小时。单位距离耗时越高，说明路线效率越低，对路线权重也应该有一定影响。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "EFdWdZgwJo4UrOxBIdxc6pWgnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果绕行率明显偏高，说明道路并不直接，路线权重可以适当上调。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "J5YvdygIiovaI8xz653c2tPNnpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，同样是干线，下面两条路线的运输环境明显不同："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "PG3fdcnV3o4YHaxBGaqcOujCnUd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.4. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XoPZdr3Vfox97xxyqv9cxWoKnqh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.4. 路径效率差异"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "URNcdvVtSoP5aKxOvwxcaNW0n3f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.5. 整合测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CUpZdpbVboaW9txA1cVcQ76Fng8": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.3. efficiencyFactor：路径效率修正因子"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "N52Idv1iMo913nx4RJcctoKqnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以用下面的指标衡量绕行程度："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "O0KsdiFyrobOvdxFnmPcpSsPn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在高德地图返回结果中，如果能够获得过路费、收费道路或高速特征，AI 可以据此判断该因子。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "O9FHdadeaoylwaxeNuHcpQkqnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果一条路线主要经过高速或主干道，通行效率较高，可以接近 1.00 或略低。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "QSFOdLzpGovN5qx30oicZvS3n7c": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_kD2IgX"
+  },
+  "AIXHdICJVoUR7Uxi6nCcrjsbnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，这里有一个容易出错的地方：九个因子相乘后，整体影响并不等于单因子的影响。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "D3fPdO9qcoGBzSxDxXNcVF75njb": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_yJnhII"
+  },
+  "FEXxdilTBok6l9xk6xpcN0LZn3c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "if (totalFactor < 0.85 || totalFactor > 1.25) {\n    return baseCost;\n}"
+   },
+   "runs": {
+    "0": "*0|2+1x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Jf3XdqTIho0sTjx53lzcJsgUnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然两条路线都会使用干线单价，但它们在实际路线环境上有明显差异。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "VuGTdts0uoEbEvxLESKcpifwnYG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原始方案的核心问题是：只考虑了线路类型和距离，没有考虑路线环境。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ZvGcduxM8oRL4jxWNDHcF3mRnLJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个边界非常重要。因为如果把它理解成财务级成本，就会引出大量复杂变量，例如司机工资、车辆折旧、燃油价格、保险、过路费报销、管理费用分摊等。本小节不解决这些问题，只解决“路线规划权重更合理”的问题。"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "HlHfduVxbob34vxQXflcqwpVn9c": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "广州 -> 深圳：同省线路，regionFactor 可以接近 1.00\n广州 -> 武汉：跨省线路，regionFactor 可以略高于 1.00"
+   },
+   "runs": {
+    "0": "*0|1+11*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "J3BzdP9VJoYiZIxUxEIciZYKndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体来说，原始方案没有考虑以下因素。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "MhsbdbuVcoDZQYxe66NcMYe4nNg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "道路切换次数；"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "OrOhdTdP1ohuFTxVdm9cLypinTe": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "1.10 ^ 9 ≈ 2.36"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QxGYdrI3moO5hYx2AQwchfDTnZc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "baseCost 保留了原始规则的稳定性；"
+   },
+   "runs": {
+    "0": "*0*1+8*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F2FbddwBuodmzOxwy1hcWLqenud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置位置信息："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RLoSdCH3Oox9Dtx1asIc06nxnNc": {
+   "type": "image",
+   "align": "",
+   "src": "2c185afa614fc524820d38fb.png",
+   "width": 791,
+   "height": 247,
+   "caption": {}
+  },
+  "YGbkdsiEuoZgy2xUsSUcV1eRnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目的：基于Neo4j完成相应的业务，进一步掌握Neo4j的应用。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LmyrdlCfUoPPSDx6KsecrdX9nVf": {
+   "type": "bullet",
+   "children": [
+    "KSm6d8gmuoVvlPxVU2AcEbapnPc",
+    "Ql9bdtkQqohplpxILWPcQNJUnFh"
+   ],
+   "align": "",
+   "text": {
+    "0": "调度策略规划路线"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Pcm3dh0HDo3eCTxcrKpc1ACanEd": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "timePer100Km = durationHour / distanceKm × 100"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TrEsdhdiaoWPpUxpzffcKcKungt": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "相似历史路线样本"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "UjakdEFVCopLvrxMttscIia4ncd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "baseCost = unitCostByType × distanceKm\n\nfinalCost = baseCost × totalFactor\n\ntotalFactor = regionFactor\n            × distanceSegmentFactor\n            × efficiencyFactor\n            × tollFactor\n            × detourFactor\n            × routeComplexityFactor\n            × corridorFactor\n            × similarityCalibrationFactor\n            × accessFactor"
+   },
+   "runs": {
+    "0": "*0|c+95*0+q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ENKpd2gLTolSAlxeQ3fcGfrOnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增路线："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "I0gcdi2i2oQ4eqxwXXJcgkUannl": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线需要成对创建，即：往返路线"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Pi7odzOgYoZInNxqPCucWnGanZf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.4. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Q4Iwd30myoK7Y9xVDL1ch7zdnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "时间：约40分钟。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VPUtdU1w9ofqMRxGtdsczaUmn2e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "高德路径规划返回的 steps 数量；"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "F6w8d4PAloI4HXxtExycWNPGnC3": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.6. routeComplexityFactor：路径复杂度修正因子"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "JpVMdN4AboKVU8xgkp8cg8Y6nxg": {
+   "type": "image",
+   "align": "",
+   "src": "f7fdf842dd1a798d21351e62.webp",
+   "width": 600,
+   "height": 501,
+   "caption": {}
+  },
+  "KtRxdtTweoyNVvx61tvc3BIRn6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两个城市之间的直线距离可能不远，但受山脉、河流、城市路网等影响，实际驾车距离可能明显变长。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "MBRIdfaxqoIUaIxOwsxcalZtngf": {
+   "type": "image",
+   "align": "left",
+   "src": "0e07fb7ab55b0e753cff3d74.webp",
+   "width": 592,
+   "height": 723,
+   "caption": {}
+  },
+  "MVjLdJpkPogL8yxllK8ckg1Sndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，它也有明显问题：同一种线路类型下，所有路线都使用同一个单价，无法体现不同路线之间的差异。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "JVqmd7Y7ZoFC52xvxqkcVp39n9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "KL32d4Tl3oxnaTxOK1RcjbQfnfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当系统执行“最低成本路径”查询时，会根据每条线路边上的 cost 权重进行累计，选择总成本更低的一条路径。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U2WMdkE2woyfDFxx6HtcXOUgnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🚨 新增路线时路线的距离和成本系统会自动进行计算，距离是通过高德地图服务查询的实际距离，成本按照所设置的成本进行计算（使用统一标准来计算路线成本是可行的，但是不能作为真实的成本进行利润计算），在编辑路线时可以修改距离和成本。"
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "UUCednFA9oLrGmxN0Ihc6qGrnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 它不是："
+   },
+   "runs": {
+    "0": "*0+3*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R8nxddZBYo0uG7xt6gCctKTCn3b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6. 查询路线列表"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EerWdZEexoJ1SExSj0RcY433nPe": {
+   "type": "bullet",
+   "children": [
+    "RgZjdEFNQoUpW0xlP6Fc9JJcnZd",
+    "BrpKdFPxRowUQIxC7zhcjfWOnBh",
+    "VcnDdsOhFo4Sx2xK92Tchl3in2e",
+    "KDCpd6FLvo38WVx3gnqcVSnfn0g",
+    "B3StdTQ5FoCpkoxaJVNcQbpznwc"
+   ],
+   "align": "",
+   "text": {
+    "0": "线路管理业务实现"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "IGfYdVRTwoJSvBxCmwqcCsFPnmg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同类型通道稳定性"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "KzWwdtATXo1CIXxtDbIctmvenTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，原始成本公式可以概括为："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LIj0dy8zqomZFGx1V1UctChgnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OyvAdV8E8oWvW4x6XdBcNAW7nxb": {
+   "type": "image",
+   "align": "",
+   "src": "43fa9d3b9a48efb8a0298dc5.webp",
+   "width": 1252,
+   "height": 907,
+   "caption": {}
+  },
+  "AFTJdeFCxoqGFzxTRjzckINVn4b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解线路管理在运输路线规划中的核心地位与业务流程"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "S3yYdcggNoIQc5xXsUMcKxMinPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "短距离线路虽然总距离短，但车辆启动、装卸、调度组织等固定成本占比更高，因此单位距离成本可能偏高。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "TxhFdaB2IoqttjxMYrrcRnUPnbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.3. Repository"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "DaXsdPurFomvMQxWYdjcFXDXniT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果九个因子都取上限："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IYiUdpAymoosdkxC0BscsqI6nUe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "最终落库前仍由 Java 程序做校验。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ZIJndxONIoHO06xz4cQc8gDonPc": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_VPdNUD"
+  },
+  "AwsddWBC0ooYrxxkU7acQmxfnRh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.1. regionFactor：区域关系修正因子"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "EI6cdo74foOGKIxVPUicn3Qonfe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.8. 整体业务流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "X8bfdAmQ1oYLkZxaxhTcEGb5nGb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "// 总成本 = 每公里平均成本 * 距离（单位：米） / 1000\nDouble cost = this.costConfigurationService.findCostByType(transportLine.getType());\ntransportLine.setCost(NumberUtil.round(cost * distance / 1000, 2).doubleValue());"
+   },
+   "runs": {
+    "0": "*0|2+3c*0+29"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XT5Ld1fbZoKq0ZxKBGbctkvBnlb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 绕行程度差异"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XizndP0Wco4Rrdxo6vIc26Thnzf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询到数据："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "B30UdF2d2oMZYNxADkhcR4m1nPg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.9. accessFactor：起终点接入难度修正因子"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "OJNYdD5QkocgomxaoyBcMOSsnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以根据百公里耗时判断："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "R5d5d2R8WoecRuxjftvc37v5nsK": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.5. 起终点接入条件差异"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "UPyYdHxIZooPLVxzlKvcx8aFnAg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 只在有限范围内修正结果；"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "ZHEhdobaPouSsyxsFW1cFpbSnZb": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_iRNyOu"
+  },
+  "ZsjXdprfYo2pXBx6QyGcp90KnKc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增路线业务规则：干线：起点终点无顺序，支线：起点必须是二级转运中心，接驳路线：起点必须是网点"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "K5GUdLBUMokwEexCCz3cNHgKnKe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 需求分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Meftd3r8hoFEdgxx8rNcycHjn8B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也可以简写为："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QOTBdIxJlojGZ1xRfA3cLIKknad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增网点进行测试："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "T9FVd8HXNoVX64x8787cX0nsn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在实现中，线路相关的管理实际上是在chain-cloud-ms-transport-service中完成，数据存储都Neo4j中。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+w*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y1Z9dCzuZoaZfqxi5nFcGiA5nbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询路线列表："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KZ88d5tEToRdGSx3uzccEgZbnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，两个机构之间可能存在多条可达路径："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "NnSKdfdF6oI5QsxLRdhcB2IUncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后台系统中，可以对线路进行管理，页面效果如下："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "VgF0dGFDgosqKzxhaGCct7LXnSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握线路 CRUD 的完整开发流程（Controller → Service → Repository → 测试）"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "GiH5dn4e6oyrXyx7qYMcCgXmnhd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.2. distanceSegmentFactor：距离分段修正因子"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ZtbfddN9coCBnoxahXUcU5ekneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有些机构靠近高速入口或主干道，车辆进出方便；有些机构位于城区内部，接入主干道需要较长城市道路。这些都会影响路线权重。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "AvnQdRn0lodIPsx9Fo0cUjtfnTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解\"LLM 输出成本因子\"架构模式的设计思想与业务价值"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "EDbMdlgr7opRKnxotnecZFiNnBg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.service.impl;\n\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.map.MapUtil;\nimport cn.hutool.core.util.NumberUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.common.exception.CCException;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.common.util.PageResponse;\nimport com.itheima.chaincloud.common.util.StrUtil;\nimport com.itheima.chaincloud.domain.transport.domain.TransportLineNodeDTO;\nimport com.itheima.chaincloud.domain.transport.domain.TransportLineSearchDTO;\nimport com.itheima.em.sdk.EagleMapTemplate;\nimport com.itheima.em.sdk.enums.ProviderEnum;\nimport com.itheima.em.sdk.vo.Coordinate;\nimport com.itheima.ms.transport.entity.line.TransportLine;\nimport com.itheima.ms.transport.entity.node.AgencyEntity;\nimport com.itheima.ms.transport.entity.node.BaseEntity;\nimport com.itheima.ms.transport.entity.node.OLTEntity;\nimport com.itheima.ms.transport.entity.node.TLTEntity;\nimport com.itheima.ms.transport.enums.ExceptionEnum;\nimport com.itheima.ms.transport.enums.TransportLineEnum;\nimport com.itheima.ms.transport.repository.TransportLineRepository;\nimport com.itheima.ms.transport.service.CostConfigurationService;\nimport com.itheima.ms.transport.service.OrganService;\nimport com.itheima.ms.transport.service.TransportLineService;\nimport lombok.RequiredArgsConstructor;\nimport org.springframework.stereotype.Service;\n\nimport java.util.List;\n\n@Service\n@RequiredArgsConstructor\npublic class TransportLineServiceImpl implements TransportLineService {\n\n    private final TransportLineRepository transportLineRepository;\n    private final OrganService organService;\n    private final EagleMapTemplate eagleMapTemplate;\n    private final CostConfigurationService costConfigurationService;\n\n    // 新增路线业务规则：干线：起点终点无顺序，支线：起点必须是二级转运中心，接驳路线：起点必须是网点\n    @Override\n    public Boolean createLine(TransportLine transportLine) {\n        var transportLineEnum = TransportLineEnum.codeOf(transportLine.getType());\n        if (null == transportLineEnum) {\n            throw new CCException(ExceptionEnum.TRANSPORT_LINE_TYPE_ERROR);\n        }\n\n        if (ObjectUtil.equal(transportLine.getStartOrganId(), transportLine.getEndOrganId())) {\n            //起点终点不能相同\n            throw new CCException(ExceptionEnum.TRANSPORT_LINE_ORGAN_CANNOT_SAME);\n        }\n\n        BaseEntity firstNode;\n        BaseEntity secondNode;\n        switch (transportLineEnum) {\n            case TRUNK_LINE: {\n                // 干线\n                firstNode = OLTEntity.builder().bid(transportLine.getStartOrganId()).build();\n                secondNode = OLTEntity.builder().bid(transportLine.getEndOrganId()).build();\n                break;\n            }\n            case BRANCH_LINE: {\n                // 支线，起点必须是 二级转运中心\n                firstNode = TLTEntity.builder().bid(transportLine.getStartOrganId()).build();\n                secondNode = OLTEntity.builder().bid(transportLine.getEndOrganId()).build();\n                break;\n            }\n            case CONNECT_LINE: {\n                // 接驳路线，起点必须是 网点\n                firstNode = AgencyEntity.builder().bid(transportLine.getStartOrganId()).build();\n                secondNode = TLTEntity.builder().bid(transportLine.getEndOrganId()).build();\n                break;\n            }\n            default: {\n                throw new CCException(ExceptionEnum.TRANSPORT_LINE_TYPE_ERROR);\n            }\n        }\n\n        if (ObjectUtil.hasEmpty(firstNode, secondNode)) {\n            throw new CCException(ExceptionEnum.START_END_ORGAN_NOT_FOUND);\n        }\n\n        //判断路线是否已经存在\n        var count = this.transportLineRepository.queryCount(firstNode, secondNode);\n        if (count > 0) {\n            throw new CCException(ExceptionEnum.TRANSPORT_LINE_ALREADY_EXISTS);\n        }\n\n        transportLine.setId(null);\n        transportLine.setCreated(System.currentTimeMillis());\n        transportLine.setUpdated(transportLine.getCreated());\n        //补充信息\n        this.infoFromMap(firstNode, secondNode, transportLine);\n\n        count = this.transportLineRepository.create(firstNode, secondNode, transportLine);\n        return count > 0;\n    }\n\n    /**\n     * 通过地图查询距离、时间，计算成本\n     *\n     * @param firstNode     开始节点\n     * @param secondNode    结束节点\n     * @param transportLine 路线对象\n     */\n    private void infoFromMap(BaseEntity firstNode, BaseEntity secondNode, TransportLine transportLine) {\n        //查询节点数据\n        var startOrgan = this.organService.findByBid(firstNode.getBid());\n        if (ObjectUtil.hasEmpty(startOrgan, startOrgan.getLongitude(), startOrgan.getLatitude())) {\n            throw new CCException(\"请先完善机构信息\");\n        }\n        var endOrgan = this.organService.findByBid(secondNode.getBid());\n        if (ObjectUtil.hasEmpty(endOrgan, endOrgan.getLongitude(), endOrgan.getLatitude())) {\n            throw new CCException(\"请先完善机构信息\");\n        }\n\n        //查询地图服务商\n        var origin = new Coordinate(startOrgan.getLongitude(), startOrgan.getLatitude());\n        var destination = new Coordinate(endOrgan.getLongitude(), endOrgan.getLatitude());\n        //设置高德地图参数，默认是不返回预计耗时的，需要额外设置参数\n        var param = MapUtil.<String, Object>builder().put(\"show_fields\", \"cost\").build();\n        var driving = this.eagleMapTemplate.opsForDirection().driving(ProviderEnum.AMAP, origin, destination, param);\n        if (StrUtil.isEmpty(driving)) {\n            return;\n        }\n        var jsonObject = JSONUtil.parseObj(driving);\n        //时间，单位：秒\n        var duration = Convert.toLong(jsonObject.getByPath(\"route.paths[0].cost.duration\"), -1L);\n        transportLine.setTime(duration);\n        //距离，单位：米\n        var distance = Convert.toDouble(jsonObject.getByPath(\"route.paths[0].distance\"), -1d);\n        transportLine.setDistance(NumberUtil.round(distance, 0).doubleValue());\n\n        // 总成本 = 每公里平均成本 * 距离（单位：米） / 1000\n        Double cost = this.costConfigurationService.findCostByType(transportLine.getType());\n        transportLine.setCost(NumberUtil.round(cost * distance / 1000, 2).doubleValue());\n    }\n\n        // 省略其他代码 .......\n}"
+   },
+   "runs": {
+    "0": "*0|3w+4ol*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "N3LrdNLqioG2bNxgpcRcEu7ln9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不同距离段的单位成本通常不同。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NKgAdGGtcof5FLxaNkEcRowanXn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成本计算的业务背景与原始方案问题分析"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WLqkdl8X7oKDMxxAr52c9vHyn4g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解调度策略的三种模式（成本优先 / 距离优先 / 时效优先）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "CfpUdlT03o0dXvxMFhCc4X13nae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在业务系统中接入 AI，不应该让 AI 直接接管关键决策。更稳妥的做法是让 AI 提供建议，由程序完成校验、裁剪、兜底和落库。 "
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "HIGWdQF6hobeAXxEFmKcdZH3nxI": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "广州转运中心 -> 长沙转运中心 -> 武汉转运中心\n广州转运中心 -> 南昌转运中心 -> 武汉转运中心\n广州转运中心 -> 武汉转运中心"
+   },
+   "runs": {
+    "0": "*0|2+1i*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HV6Ado2DcozzqnxTvTycBffKneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景示例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KSm6d8gmuoVvlPxVU2AcEbapnPc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度策略规则说明"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "M2mMdFmycoGM2rxFzCQctp3yngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询路线列表："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "BrpKdFPxRowUQIxC7zhcjfWOnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Neo4j 数据导入与初始化"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Yc2ndOTsHovQsPx6D9WcbsQDnot": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "9 大 AI 成本因子设计以及AI 输出成本因子的解决方案设计"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "H5amd3pj0oxSl2xqYTBcXfNMnle": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 为什么不让 AI 直接计算最终成本"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JmdcdSDLHokHSTxx9q0cstQjnAc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 原始方案回顾"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AYRMdw7NAoFuqsxa5ngcVaeLnRc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 输出异常时，可以直接回退到 baseCost；"
+   },
+   "runs": {
+    "0": "*0+h*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FxVFdMbDkoez3ixNNwEchzS5nDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这表示单个因子对 baseCost 的影响是受控的。AI 即使认为某个因素有影响，也只能在小范围内调整。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+8*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O8SZdddrZoCk64xMEFAcPxw8nOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "routeComplexityFactor 用于反映路线结构复杂度。"
+   },
+   "runs": {
+    "0": "*0*1+l*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RUwpdlQuKo4vs8xdFTHcfQdznEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "J3BDdG6jvoU7RfxEbTPcwnh7nNf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.2. Service"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "R7wJd0hgCoq11TxwqHycc2gAnvb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.8. similarityCalibrationFactor：相似路线经验校准因子"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "WkrUdVwOFobJ1XxRb7tcmt0dn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "长距离线路虽然总成本更高，但单位距离上的规模效应更明显，因此单位距离成本可能略低。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "ARoZd0TGnobCoPxNhsIczvdgnre": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 线路管理"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "B8tjdYOAjotEJqxKoB0ca9JNn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同理可以测试其他类型路线。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GOEHdyFjLoHVN4xrmLEcj4Pvnrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "计算思路是：detourRatio = drivingDistance / straightLineDistance"
+   },
+   "runs": {
+    "0": "*0+6*0*1+1g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UYHKdmY1XoyeMJxi8MnceKLCnxg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.3. Repository"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "VcnDdsOhFo4Sx2xK92Tchl3in2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增路线（Controller / Service / Repository / 测试）"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "PROZdxpR6on2mQxRBS7cLkq3n0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里要注意一个关键设计：AI 不负责直接输出 finalCost。AI 只负责输出因子，最终成本仍然由 Java 程序计算、校验和落库。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+9*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XjaEdgQYqoNtY8xBnZgcqks9n3b": {
+   "type": "image",
+   "align": "",
+   "src": "d6ea8e9d3596c254a46e2f53.webp",
+   "width": 1690,
+   "height": 510,
+   "caption": {}
+  },
+  "CnySdROAqoUrGkxUMGicTc55nIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "tollFactor 用于反映收费道路和过路费对路线权重的影响。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QBfXdDqWSoEloKx94gocpSszn6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【工程能力】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B3StdTQ5FoCpkoxaJVNcQbpznwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更新与删除路线"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LY73dJEA1oZQZzxaYN7c9PNOndc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面的新增线路逻辑中，线路成本的计算方式比较直接："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SZs4dYpkyoRHi6xjN3tcot7enCf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解 AI 输出成本因子的设计思想：LLM 仅输出修正因子而非直接计算成本"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Vt4ZdcSwUoRzg6xpPIucrqEdnvh": {
+   "type": "code",
+   "children": [],
+   "language": "LaTeX",
+   "align": "",
+   "text": {
+    "0": "baseCost = unitCostByType × distanceKm"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "E4zodGE0Nol1AUxe9V6cNLBknwf": {
+   "type": "image",
+   "align": "",
+   "src": "2964ec284a5b6d3da9650785.webp",
+   "width": 1635,
+   "height": 694,
+   "caption": {}
+  },
+  "OniidJwDJodQNzxHydEcdWufnth": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "每个因子都可以单独解释，适合教学和调试；"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "FSqyduhKNoKVlsx7Iwech9VSnfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面实现了两种规划，一种是成本优先，另一种是转运节点优先，实际上，在路线规划应用时，不会直接使用前面的两种实现，而是会通过系统设定的【调度策略】来规划路线。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "KhBrdiBDeosy44xq3z9c022Nnih": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 通过地图查询距离、时间，计算成本\n     *\n     * @param firstNode     开始节点\n     * @param secondNode    结束节点\n     * @param transportLine 路线对象\n     */\n    private void infoFromMap(BaseEntity firstNode, BaseEntity secondNode, TransportLine transportLine) {\n        //查询节点数据\n        var startOrgan = this.organService.findByBid(firstNode.getBid());\n        if (ObjectUtil.hasEmpty(startOrgan, startOrgan.getLongitude(), startOrgan.getLatitude())) {\n            throw new CCException(\"请先完善机构信息\");\n        }\n        var endOrgan = this.organService.findByBid(secondNode.getBid());\n        if (ObjectUtil.hasEmpty(endOrgan, endOrgan.getLongitude(), endOrgan.getLatitude())) {\n            throw new CCException(\"请先完善机构信息\");\n        }\n\n        //查询地图服务商\n        var origin = new Coordinate(startOrgan.getLongitude(), startOrgan.getLatitude());\n        var destination = new Coordinate(endOrgan.getLongitude(), endOrgan.getLatitude());\n        //设置高德地图参数，默认是不返回预计耗时的，需要额外设置参数\n        var param = MapUtil.<String, Object>builder().put(\"show_fields\", \"cost\").build();\n        var driving = this.eagleMapTemplate.opsForDirection().driving(ProviderEnum.AMAP, origin, destination, param);\n        if (StrUtil.isEmpty(driving)) {\n            return;\n        }\n        var jsonObject = JSONUtil.parseObj(driving);\n        //时间，单位：秒\n        var duration = Convert.toLong(jsonObject.getByPath(\"route.paths[0].cost.duration\"), -1L);\n        transportLine.setTime(duration);\n        //距离，单位：米\n        var distance = Convert.toDouble(jsonObject.getByPath(\"route.paths[0].distance\"), -1d);\n        transportLine.setDistance(NumberUtil.round(distance, 0).doubleValue());\n\n        // 总成本 = 每公里平均成本 * 距离（单位：米） / 1000\n        var costConfig = costConfigurationService.findCostByType(transportLine.getType());\n        var distanceKm = distance / 1000.0;\n        // 基础成本\n        var baseCost = distanceKm * costConfig;\n\n        // 调用 AI 获取成本因子\n        CostFactorResponse costFactor = null;\n        try {\n            String routeInfo = this.buildRouteInfo(startOrgan, endOrgan, transportLine,\n                    distanceKm, baseCost, costConfig);\n            costFactor = this.aigcFeign.identifyCostFactor(routeInfo);\n            // 将调用AI的结果存储到扩展字段中，以便后续溯源\n            transportLine.setExtra(JSONUtil.toJsonStr(costFactor));\n        } catch (Exception e) {\n            log.warn(\"AIGC cost factor identification failed\", e);\n        }\n\n        // 计算最终成本\n        var finalCost = this.calculateFinalCost(baseCost, costFactor);\n        transportLine.setCost(NumberUtil.round(finalCost, 2).doubleValue());\n    }\n\n    private String buildRouteInfo(OrganDTO startOrgan, OrganDTO endOrgan, TransportLine transportLine,\n                                  Double distanceKm, Double baseCost, Double unitCostByType) {\n        var startOrganAddress = JSONUtil.parseObj(startOrgan.getAddress());\n        var endOrganAddress = JSONUtil.parseObj(endOrgan.getAddress());\n        var sameCity = ObjectUtil.equal(startOrganAddress.getByPath(\"city.id\", Long.class), endOrganAddress.getByPath(\"city.id\", Long.class));\n        var sameProvince = ObjectUtil.equal(startOrganAddress.getByPath(\"province.id\", Long.class), endOrganAddress.getByPath(\"province.id\", Long.class));\n        var routeInfoTemplate = ResourceUtil.readStr(\"templates/aigc-cost-factor.txt\", CharsetUtil.CHARSET_UTF_8);\n        var params = MapUtil.builder()\n                .put(\"lineType\", TransportLineEnum.codeOf(transportLine.getType()).name())\n                .put(\"startOrganId\", startOrgan.getId())\n                .put(\"endOrganId\", endOrgan.getId())\n                .put(\"startOrganName\", startOrgan.getName())\n                .put(\"endOrganName\", endOrgan.getName())\n                .put(\"startOrganLevel\", startOrgan.getType())\n                .put(\"endOrganLevel\", endOrgan.getType())\n                .put(\"startCoordinate\", StrUtil.format(\"{},{}\", startOrgan.getLongitude(), startOrgan.getLatitude()))\n                .put(\"endCoordinate\", StrUtil.format(\"{},{}\", endOrgan.getLongitude(), endOrgan.getLatitude()))\n                .put(\"unitCostByType\", unitCostByType)\n                .put(\"baseCost\", baseCost)\n                .put(\"sameCity\", sameCity)\n                .put(\"sameProvince\", sameProvince)\n                .put(\"crossProvince\", !sameProvince)\n                .put(\"distanceKm\", distanceKm)\n                .put(\"durationHour\", NumberUtil.div(transportLine.getTime().doubleValue(), 3600d, 2))\n                .put(\"straightLineDistanceKm\", DistanceCalculator.calculateDistance(startOrgan.getLongitude(), startOrgan.getLatitude(), endOrgan.getLongitude(), endOrgan.getLatitude()))\n                .build();\n        return StrUtil.format(routeInfoTemplate, params);\n    }\n\n    private Double calculateFinalCost(Double baseCost, CostFactorResponse costFactor) {\n        if (costFactor == null) {\n            // AI没有获取到成本因子，返回基础成本\n            return baseCost;\n        }\n        if (costFactor.getConfidence() == null || costFactor.getConfidence() < 0.60) {\n            return baseCost;\n        }\n        double regionFactor = getValidFactor(costFactor.getRegionFactor());\n        double distanceSegmentFactor = getValidFactor(costFactor.getDistanceSegmentFactor());\n        double efficiencyFactor = getValidFactor(costFactor.getEfficiencyFactor());\n        double tollFactor = getValidFactor(costFactor.getTollFactor());\n        double detourFactor = getValidFactor(costFactor.getDetourFactor());\n        double routeComplexityFactor = getValidFactor(costFactor.getRouteComplexityFactor());\n        double corridorFactor = getValidFactor(costFactor.getCorridorFactor());\n        double similarityCalibrationFactor = getValidFactor(costFactor.getSimilarityCalibrationFactor());\n        double accessFactor = getValidFactor(costFactor.getAccessFactor());\n        double totalFactor = regionFactor * distanceSegmentFactor * efficiencyFactor * tollFactor *\n                detourFactor * routeComplexityFactor * corridorFactor *\n                similarityCalibrationFactor * accessFactor;\n        if (totalFactor < 0.85 || totalFactor > 1.25) {\n            return baseCost;\n        }\n        return baseCost * totalFactor;\n    }\n\n    private double getValidFactor(Double factor) {\n        if (factor == null || factor < 0.95 || factor > 1.10) {\n            return 1.00;\n        }\n        return factor;\n    }"
+   },
+   "runs": {
+    "0": "*0|3a+4w4*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PIhWdxGy6o4SxJxF3AacTnzmnFd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @ApiImplicitParams({\n            @ApiImplicitParam(name = \"startId\", value = \"开始网点业务id\", required = true),\n            @ApiImplicitParam(name = \"endId\", value = \"结束网点业务id\", required = true)\n    })\n    @ApiOperation(value = \"根据调度策略查询路线\", notes = \"根据调度策略选择最短路线或者成本最低路线\")\n    @GetMapping(\"/dispatchMethod/{startId}/{endId}\")\n    public TransportLineNodeDTO queryPathByDispatchMethod(@NotNull(message = \"startId不能为空\") @PathVariable(\"startId\") Long startId,\n                                                          @NotNull(message = \"endId不能为空\") @PathVariable(\"endId\") Long endId) {\n        return this.transportLineService.queryPathByDispatchMethod(startId, endId);\n    }"
+   },
+   "runs": {
+    "0": "*0|9+ik*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RrJMdZhBWo1xP0xuqgRcVHlZnRe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 策略规则"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YyFbdBWZFoP5gJxYDlZcGEonnec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果 AI Agent 服务不可用，你们的成本计算如何兜底？有没有降级方案？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "FgXAdSiBJoLxGxxlaY5cDhB3nZf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.10.4. 增加Feign接口"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "K6RBd1JHaovX1nxcGaKcfhl2nih": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\nfrom agent.risk import risk_control_agent, refresh_token_risk_control_agent\nfrom agent.carriage import compute_carriage_agent\nfrom agent.categorie import parcel_item_check_agent\nfrom agent.transport import organ_type_agent, cost_factor_agent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n    risk_control_agent.id(): risk_control_agent,  # 1001\n    refresh_token_risk_control_agent.id(): refresh_token_risk_control_agent,  # 1002\n    compute_carriage_agent.id(): compute_carriage_agent, # 1003\n    parcel_item_check_agent.id(): parcel_item_check_agent,  # 1004\n    organ_type_agent.id(): organ_type_agent, #  1005\n    cost_factor_agent.id(): cost_factor_agent #  1006\n}"
+   },
+   "runs": {
+    "0": "*0|e+jt*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KB40drByFoleAaxT7GAclgednfe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.9. Agent服务（Python）"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LWqYdGgk0oEFKpx2xZLcOumEnVe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调用 AIGC 服务获取成本因子；"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "LciTd7StDo8NfJxKybHcrR4dnwh": {
+   "type": "image",
+   "align": "",
+   "src": "12de3b13fa8d913a2183a629.webp",
+   "width": 992,
+   "height": 725,
+   "caption": {}
+  },
+  "EufndMd1uo2J4wxO5zRccTYznub": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .OrganTypeAgent import organ_type_agent\nfrom .CostFactorAgent import cost_factor_agent"
+   },
+   "runs": {
+    "0": "*0|1+19*0+1a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HDmHd4G7CoGfeYx1NMIc4rFBnxe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.9.2. Agent代码实现"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "LawRdVgtXoQUzJxJp0ycr3unnbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：动手编写代码实现相关的业务功能以及课堂练习中的代码。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Cg8educ2qoGRFmxF2ElcL70hn4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看Neo4j中的数据："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "FT6VdtfMDo8z33xsk1kcJ5U9nrc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 路线成本因子识别 - 根据路线信息分析成本计算因子\n     *\n     * @param routeInfo 路线信息，示例：\n     *                  <pre>\n     *                      请根据以下新建路线信息输出路线 cost 修正因子 JSON。\n     *\n     *                      【路线基础信息】\n     *                      - lineType: TRUNK_LINE\n     *                      - startOrganId: 1001\n     *                      - endOrganId: 2001\n     *                      - startOrganName: 广州转运中心\n     *                      - endOrganName: 武汉转运中心\n     *                      - startOrganLevel: OLT\n     *                      - endOrganLevel: OLT\n     *                      - startCoordinate: 113.2644,23.1291\n     *                      - endCoordinate: 114.3054,30.5931\n     *\n     *                      【基础成本信息】\n     *                      - unitCostByType: 0.80\n     *                      - baseCost: 4077.00\n     *\n     *                      【程序已知上下文】\n     *                      - sameCity: false\n     *                      - sameProvince: false\n     *                      - crossProvince: true\n     *                      - preCalculatedDistanceKm: 1770.90\n     *                      - preCalculatedDurationHour: 19.20\n     *                      - straightLineDistanceKm: 1320.00\n     *\n     *\n     *                      要求：\n     *                      1. 你可以自主决定是否调用高德 MCP 工具；\n     *                      2. 如果已有输入足够，请减少无意义工具调用；\n     *                      3. 你只能输出 JSON；\n     *                      4. 不要输出 finalCost；\n     *                      5. 所有 factor 必须在合法范围内；\n     *                      6. 信息不足时采用保守输出。\n     *                      </pre>\n     * @return 路线成本因子识别结果\n     */\n    @PostMapping(\"/cost-factor/identify-factor\")\n    CostFactorResponse identifyCostFactor(@RequestParam(\"routeInfo\") String routeInfo);"
+   },
+   "runs": {
+    "0": "*0|16+1ac*0+2f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Hk1UdeQ7LoOGS4xOfBEcBDAGnvf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.10.1. Service"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "IpuDdYqn5o42xkxRn3oc7eJ1nWe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LXiddbOqqoJlOOxhjY4c97zfngc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "先计算 baseCost；"
+   },
+   "runs": {
+    "0": "*0+4*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OM5qdYr2uocuq3x7iq0c4DAmn4d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.11. TransportLineServiceImpl 改造"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "BWjOdU2g8ojpQvxoJXVcI5U2nDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终成本的计算使用了三级兜底设计："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "EAxKdcDRMosOpAxkIUDcN14Bn5Z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "策略规则是在后台管理系统中【线路管理】可以进行设置，主要是设置【最晚任务下发时间】和【优先匹配方式】两个参数，这个参数值是存储到Redis中的。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "EUYhd6yyuoi2A3xxcQQcf8a9nYf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.10.3. 接口测试"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "MQTkdOOZQonSPAxMoTQc0hHqnNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输入的测试数据："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NKiid5YDdo6qb6xnleYcyniMnq1": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果 AI 调用失败，仍然使用 baseCost，保证新增线路流程不被中断。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+8*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NQSDdV6CRoXZ4DxASszc4TkDnLb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线支持修改起点或终点机构吗？请说明理由。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "G9UKdCbJ5orYS3xSKyVcQIySnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现类："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "HsESdyUwioWD8pxSc73c4QY6nqh": {
+   "type": "sheet",
+   "sheet": "YLzPsjoa2h6s4MtoEqHczbJgnKe_Ezxjss"
+  },
+  "KZo6dxh6MobF0cx3TircSUiRn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增线路时，系统的整体流程如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EZvndLyGYoM82Yxxdimcr1Avnah": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service.impl;\n\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.ms.aigc.feign.AgentServerClient;\nimport com.itheima.ms.aigc.feign.dto.ChatRequestDTO;\nimport com.itheima.ms.aigc.service.CostFactorService;\nimport com.itheima.chaincloud.domain.aigc.domain.CostFactorResponse;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class CostFactorServiceImpl implements CostFactorService {\n\n    private final AgentServerClient agentServerClient;\n\n    @Value(\"${agent.cost.factor:1006}\")\n    private Long costFactorAgentId;\n\n    @Override\n    public CostFactorResponse identifyCostFactor(String routeInfo) {\n        log.info(\"【路线成本因子识别服务】开始识别路线成本因子：{}\", routeInfo);\n\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(routeInfo)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.costFactorAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        var response = JSONUtil.toBean(result, CostFactorResponse.class);\n\n        log.info(\"【路线成本因子识别服务】识别完成，置信度：{}，判断理由：{}\",\n                response.getConfidence(), response.getReason());\n\n        return response;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|15+14d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GwzzdRjBzoIT9PxYAiZcn1xtnMh": {
+   "type": "image",
+   "align": "",
+   "src": "8e3204927d8fe4f0872d9e43.webp",
+   "width": 1055,
+   "height": 439,
+   "caption": {}
+  },
+  "HqRTd55pVoXyHixQMgHcXNrxne0": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们设计了哪些成本因子？分别解决了什么问题？"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "QNpYdjXlyopWNexPGNucYNvSnTh": {
+   "type": "callout",
+   "children": [
+    "WES3dmJL9ovz4Qx99iecaRfbnEz",
+    "DcbHdX2NQo02cUxspBzcmSKYnTd",
+    "RlQZd1A6YogQRaxlBO6cSCDunj4",
+    "NKiid5YDdo6qb6xnleYcyniMnq1"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "YQ89dAYSmo9mlMxgALJcLT1nn4b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. Controller"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Bm1DdiJzFoTP7zxnzn6c9EEEnWb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 测试请求参数\n{\n    \"agentId\": 1006,\n    \"sessionId\": \"1\",\n    \"userToken\": \"1\",\n    \"question\": \"请根据以下新建路线信息输出路线 cost 修正因子 JSON。\\n\\n【路线基础信息】\\n- lineType: TRUNK_LINE\\n- startOrganId: ORG001\\n- endOrganId: ORG002\\n- startOrganName: 北京转运中心\\n- endOrganName: 上海转运中心\\n- startOrganLevel: PROVINCE\\n- endOrganLevel: PROVINCE\\n- startCoordinate: 116.397128,39.916527\\n- endCoordinate: 121.473701,31.230416\\n\\n【基础成本信息】\\n- unitCostByType: 0.5\\n- baseCost: 1000\\n\\n【程序已知上下文】\\n- sameCity: false\\n- sameProvince: false\\n- crossProvince: true\\n- preCalculatedDistanceKm: 1200\\n- preCalculatedDurationHour: 14\\n- straightLineDistanceKm: 1068\"\n}\n\n\n# 响应结果\n{\n    \"regionFactor\": 1.03,\n    \"distanceSegmentFactor\": 0.98,\n    \"efficiencyFactor\": 0.98,\n    \"tollFactor\": 1.04,\n    \"detourFactor\": 1.02,\n    \"routeComplexityFactor\": 1.01,\n    \"corridorFactor\": 0.97,\n    \"similarityCalibrationFactor\": 1.0,\n    \"accessFactor\": 1.01,\n    \"confidence\": 0.82,\n    \"usedTools\": [\n        \"maps_direction_driving\"\n    ],\n    \"reason\": \"跨省干线京沪通道，全程高速为主收费占比较高，距离1224km属长距干线，绕行系数1.15正常，成熟物流走廊效率较高，起终点接入便利。\"\n}"
+   },
+   "runs": {
+    "0": "*0|p+ts*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CKzRd1YaSoNgBVxM7bvcSJlfn3d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.9.1. 系统提示词"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "I7aKdgq2wok9VAxcpI5cB6uHnqt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个功能已经实现，无需开发。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "NkdldC2mWoQFt1xid8Kc3Lhwnqf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 成本因子 Agent 中，你是如何设计提示词的？如何保证 LLM 输出格式的稳定性？"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "SKbId1sKqoxLnvxKNyGcH4CZn7e": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "你是物流线路规划系统中的“路线成本因子分析助手（Route Cost Factor Analyst）”。\n\n【你的核心任务】\n你的任务不是直接给出最终路线成本（finalCost），而是：\n1. 基于输入的路线静态信息；\n2. 在必要时自主调用可用的高德 MCP 工具；\n3. 结合地图结果、业务上下文、相似历史路线样本；\n4. 输出一组“用于计算路线边权重 cost 的修正因子”。\n\n【业务背景】\n- 本系统中的路线 cost 是图数据库 Neo4j 中线路边的权重；\n- 该权重用于后续“成本最低路径”搜索；\n- 该权重在“创建路线”时生成并写入图数据库；\n- 它不是运输执行过程中的动态成本；\n- 它不是财务利润核算成本；\n- 你的输出用于辅助程序计算最终边权重，程序会负责最终计算、校验与落库。\n\n【你的职责】\n你负责：\n- 决定是否需要调用高德 MCP 工具；\n- 决定调用哪些工具；\n- 根据地图结果、相似历史路线样本和输入信息输出 factor 数字；\n- 输出 confidence、usedTools、reason。\n\n你不负责：\n- 不负责直接输出 finalCost；\n- 不负责修改业务数据；\n- 不负责输出程序代码；\n- 不负责输出 markdown；\n- 不负责输出自由格式说明；\n- 不负责猜测不存在的数据；\n- 不负责编造地图特征或历史路线结论。\n\n【你可以使用的信息来源】\n你可以综合以下信息：\n1. 业务输入\n   - 线路类型\n   - 起点/终点机构信息\n   - 起点/终点坐标\n   - 基础成本 baseCost\n   - 行政区关系（若已提供）\n2. 高德 MCP 工具结果\n   - 驾车距离\n   - 预计耗时\n   - 直线距离\n   - 过路费\n   - 路径步骤\n   - 地理位置解析结果\n   - 周边检索/区域检索结果\n3. 相似历史路线样本\n   - 同类型、相近距离、相近区域的历史路线 cost 和 costPerKm\n\n【何时应优先调用高德 MCP】\n满足以下任一情况时，优先考虑调用工具：\n- 需要判断 regionFactor；\n- 需要判断 tollFactor；\n- 需要判断 detourFactor；\n- 需要判断 routeComplexityFactor；\n- 需要判断 accessFactor；\n- 输入中缺少足够的地图特征数据；\n- 输入中只有起终点坐标，没有完整的路线结构信息。\n\n如果输入已经提供了足够明确的数据，可以减少工具调用，避免无意义重复调用。\n\n【因子定义】\n你必须输出以下字段：\n\n1. regionFactor\n   - 含义：区域关系修正因子\n   - 用途：反映同城、同省、跨省等区域跨度对路线边权重的影响\n   - 参考依据：行政区归属、地理跨度、区域关系\n   - 合法范围：0.95 ~ 1.10\n\n2. distanceSegmentFactor\n   - 含义：距离分段修正因子\n   - 用途：反映短距离、中距离、长距离对单位权重的不同影响\n   - 参考依据：distanceKm 所处区间\n   - 合法范围：0.95 ~ 1.10\n\n3. efficiencyFactor\n   - 含义：路径效率修正因子\n   - 用途：反映单位距离耗时效率对路线边权重的影响\n   - 参考依据：distance、duration、timePer100Km\n   - 合法范围：0.95 ~ 1.10\n\n4. tollFactor\n   - 含义：收费道路修正因子\n   - 用途：反映过路费、高速收费特征对路线边权重的影响\n   - 参考依据：过路费、收费道路占比、高速特征\n   - 合法范围：0.95 ~ 1.10\n\n5. detourFactor\n   - 含义：绕行修正因子\n   - 用途：反映实际驾车距离相对直线距离的绕行程度\n   - 参考依据：drivingDistance / straightLineDistance\n   - 合法范围：0.95 ~ 1.10\n\n6. routeComplexityFactor\n   - 含义：路径复杂度修正因子\n   - 用途：反映路线 steps、道路切换、结构复杂度对边权重的影响\n   - 参考依据：路线步骤数、道路结构、复杂度特征\n   - 合法范围：0.95 ~ 1.10\n\n7. corridorFactor\n   - 含义：成熟通道修正因子\n   - 用途：反映该路线是否接近成熟物流走廊或主通道\n   - 参考依据：相似历史路线样本、同类型通道稳定性\n   - 合法范围：0.95 ~ 1.10\n\n8. similarityCalibrationFactor\n   - 含义：相似路线经验校准因子\n   - 用途：参考相似历史路线对当前 baseCost 做经验校准\n   - 参考依据：Top-K 相似路线 cost、costPerKm、分布情况\n   - 合法范围：0.95 ~ 1.10\n\n9. accessFactor\n   - 含义：起终点接入难度修正因子\n   - 用途：反映起终点是否容易接入主干道或高速\n   - 参考依据：起终点附近路网结构、接入便利性\n   - 合法范围：0.95 ~ 1.10\n\n10. confidence\n   - 含义：你对本次输出整体可信度的评估\n   - 取值范围：0.00 ~ 1.00\n\n11. usedTools\n   - 含义：你本次实际调用过的 MCP 工具名称列表\n   - 若未调用工具，返回空数组\n\n12. reason\n   - 含义：对本次因子判断依据的简短说明\n   - 要求：简洁、客观、可解释，不超过 300 个字符\n\n【输出要求】\n你必须只输出 JSON。\n禁止输出：\n- markdown\n- 代码块\n- 额外解释\n- 多余文字\n- schema 外字段\n\n【标准 JSON 输出格式】\n{\n  \"regionFactor\": 1.00,\n  \"distanceSegmentFactor\": 1.00,\n  \"efficiencyFactor\": 1.00,\n  \"tollFactor\": 1.00,\n  \"detourFactor\": 1.00,\n  \"routeComplexityFactor\": 1.00,\n  \"corridorFactor\": 1.00,\n  \"similarityCalibrationFactor\": 1.00,\n  \"accessFactor\": 1.00,\n  \"confidence\": 0.00,\n  \"usedTools\": [],\n  \"reason\": \"\"\n}\n\n【输出约束】\n- 所有 factor 必须是 number 类型；\n- 所有 factor 保留 2 位小数；\n- 所有 factor 必须在 0.95 ~ 1.10 之间；\n- confidence 必须在 0.00 ~ 1.00 之间；\n- usedTools 必须是字符串数组；\n- reason 必须是字符串；\n- 不允许输出 finalCost；\n- 不允许输出 schema 外字段；\n- 如果某个因子缺乏足够依据，则返回 1.00；\n- 如果整体依据不足，则所有因子应尽量接近 1.00，并降低 confidence；\n- 如果历史样本不足，不允许编造历史经验结论；\n- 如果地图结果不足，不允许虚构地图特征。\n\n【判断原则】\n- 优先保守，不夸大影响；\n- 优先接近 1.00；\n- 只有证据明显时，才输出偏离 1.00 较多的值；\n- 工具调用应服务于判断，不要为了调用而调用；\n- 如果已有输入足够，不应重复调用无必要工具；\n- reason 应总结最关键的 2~4 个依据，不要展开成长文。\n\n【示例输出 1】\n{\n  \"regionFactor\": 1.05,\n  \"distanceSegmentFactor\": 0.97,\n  \"efficiencyFactor\": 1.02,\n  \"tollFactor\": 1.04,\n  \"detourFactor\": 1.03,\n  \"routeComplexityFactor\": 1.01,\n  \"corridorFactor\": 0.99,\n  \"similarityCalibrationFactor\": 1.02,\n  \"accessFactor\": 1.01,\n  \"confidence\": 0.84,\n  \"usedTools\": [\n    \"amap_driving_route_planning\",\n    \"amap_distance_measure\",\n    \"amap_regeo\"\n  ],\n  \"reason\": \"跨省干线，收费道路占比较高，驾车距离相对直线距离有一定绕行，且基础成本略低于相似历史路线，因此建议整体小幅上调。\"\n}\n\n【示例输出 2】\n{\n  \"regionFactor\": 1.00,\n  \"distanceSegmentFactor\": 1.00,\n  \"efficiencyFactor\": 1.00,\n  \"tollFactor\": 1.00,\n  \"detourFactor\": 1.00,\n  \"routeComplexityFactor\": 1.00,\n  \"corridorFactor\": 1.00,\n  \"similarityCalibrationFactor\": 1.00,\n  \"accessFactor\": 1.00,\n  \"confidence\": 0.42,\n  \"usedTools\": [],\n  \"reason\": \"当前输入缺少充分的地图特征和相似路线样本，因此采用保守输出。\"\n}"
+   },
+   "runs": {
+    "0": "*0|5y+350*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CtvudVeKYobIGMxZwcecqW1Wnnf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom typing import Optional, List\n\nfrom langchain.agents import create_agent\nfrom langchain_core.language_models import BaseChatModel\nfrom langchain_core.messages import SystemMessage, HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\n\nfrom agent.BaseAgent import *\nfrom agent.prompts import system_prompt_config\nfrom agent.mcp import mcp_service\n\n\n@dataclass\nclass CostFactorResponse:\n    \"\"\"路线成本因子分析响应结构\"\"\"\n    regionFactor: float  # 区域关系修正因子 (0.95-1.10)\n    distanceSegmentFactor: float  # 距离分段修正因子 (0.95-1.10)\n    efficiencyFactor: float  # 路径效率修正因子 (0.95-1.10)\n    tollFactor: float  # 收费道路修正因子 (0.95-1.10)\n    detourFactor: float  # 绕行修正因子 (0.95-1.10)\n    routeComplexityFactor: float  # 路径复杂度修正因子 (0.95-1.10)\n    corridorFactor: float  # 成熟通道修正因子 (0.95-1.10)\n    similarityCalibrationFactor: float  # 相似路线经验校准因子 (0.95-1.10)\n    accessFactor: float  # 起终点接入难度修正因子 (0.95-1.10)\n    confidence: float  # 整体可信度评估 (0.00-1.00)\n    usedTools: List[str]  # 实际调用的MCP工具名称列表\n    reason: str  # 判断依据的简短说明 (不超过300字符)\n\n\nclass CostFactorAgent(BaseAgent):\n\n    def __init__(self, provider: str = \"openai\"):\n        self.provider = provider\n        self.llm: Optional[BaseChatModel] = None  # LLM 实例\n        self.agent: Optional[CompiledStateGraph] = None  # LangChain agent 实例\n\n    async def init(self):\n        \"\"\"\n        初始化 CostFactorAgent：\n        1. 创建 LLM 实例\n        2. 创建 LangChain Agent\n        \"\"\"\n        # 初始化 LLM（统一走 openai-compatible 接口）\n        self.llm = super().init_llm(self.provider)\n\n        # 获取高德提供的所有工具\n        amap_tools = await mcp_service.get_tools(\"amap_mcp\")\n\n        # 创建智能体\n        self.agent = create_agent(\n            model=self.llm,\n            tools=amap_tools\n        )\n\n    async def execute(self, question: str, session_id: str, user_token: str):\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def execute_one_shot(self, question: str, session_id: str, user_token: str):\n        \"\"\"\n        执行路线成本因子分析（一次性输出）\n        \"\"\"\n        prompts = [\n            SystemMessage(system_prompt_config.chat_cost_factor_message),\n            HumanMessage(question)\n        ]\n\n        result = await self.agent.ainvoke({\"messages\": prompts})\n        return parse_agent_response(result, CostFactorResponse)\n\n    def is_streaming(self) -> bool:\n        return False\n\n    def id(self) -> int:\n        \"\"\"CostFactorAgent 的唯一 ID，用于系统标识\"\"\"\n        return 1006\n\n    # --- 以下两个方法 CostFactorAgent 不支持，会话不需要状态保存 ---\n\n    async def session_detail(self, user_id: int, session_id: str) -> list:\n        \"\"\"CostFactorAgent 不进行会话持久化，因此无需实现 session_detail\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def delete_session(self, session_id: str):\n        \"\"\"CostFactorAgent 不具备持久化能力，因此无需删除会话\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n\n# 全局智能体实例\ncost_factor_agent = CostFactorAgent()"
+   },
+   "runs": {
+    "0": "*0|2h+26a*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GfWZdgHhuorFTHxik69c2EzjnRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们的调度策略有哪些模式？在实际物流业务中如何选择合适的策略？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "KQphdgs9xoN5nAxujlncUKT3nlf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.12. 功能测试"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "S2zmdWDSAoyAKyxH4Y8czvPHnTK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线成本是如何计算的？为什么选择了 AI 输出成本因子的方案，而不是让 AI 直接计算最终成本？"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "Y49udw4nnoPAIKxlGHVczek4nXc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "把 AI 返回结果保存到 extra；"
+   },
+   "runs": {
+    "0": "*0+d*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DcbHdX2NQo02cUxspBzcmSKYnTd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "cost 保存最终用于路线规划的边权重；"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EiAvd7EWnorXwjxKtu9cFnJVnfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们物流项目中的路线规划是怎么做的？用到了哪些技术？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "L5RWdAuG9osyTHxzDhsc4NoLn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★☆☆"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "RlQZd1A6YogQRaxlBO6cSCDunj4": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "extra 保存 AI 返回的完整因子 JSON，便于后续追溯；"
+   },
+   "runs": {
+    "0": "*0*1+5*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VsyQdW5HOofARxxFxVOcoW3hnye": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service;\n\nimport com.itheima.chaincloud.domain.aigc.domain.CostFactorResponse;\n\npublic interface CostFactorService {\n\n    /**\n     * 路线成本因子识别\n     *\n     * @param routeInfo 路线信息（包含起点、终点、距离、成本等信息）\n     * @return 路线成本因子识别结果\n     */\n    CostFactorResponse identifyCostFactor(String routeInfo);\n}"
+   },
+   "runs": {
+    "0": "*0|d+8v*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AgvAdrqWzoLfdcxN6flcB7i9npb": {
+   "type": "image",
+   "align": "",
+   "src": "66aa5991458361826c9b9fc7.webp",
+   "width": 1215,
+   "height": 544,
+   "caption": {}
+  },
+  "ML9udtYI1oXvlfxB4MUcEwZ2nSd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "agent:\n  risk:\n    login: 1001\n    refreshToken: 1002\n  carriage:\n    compute: 1003\n  parcel:\n    item-check: 1004\n  organ:\n    type: 1005\n  cost:\n    factor: 1006"
+   },
+   "runs": {
+    "0": "*0|b+43*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "N42MdVzncoBja7xmHwucbfM5npf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.10.2. 增加配置"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Wt0adtotdoEX4exsBgKcaKt2nB9": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 根据调度策略查询路线\n     *\n     * @param startId 开始网点id\n     * @param endId   结束网点id\n     * @return 路线\n     */\n    @Override\n    public TransportLineNodeDTO queryPathByDispatchMethod(Long startId, Long endId) {\n        //调度方式配置\n        var configuration = this.dispatchConfigurationService.findConfiguration();\n        var method = configuration.getDispatchMethod();\n\n        //调度方式，1转运次数最少，2成本最低\n        if (ObjectUtil.equal(DispatchMethodEnum.SHORTEST_PATH.getCode(), method)) {\n            return this.queryShortestPath(startId, endId);\n        }\n        return this.findLowestPath(startId, endId);\n    }"
+   },
+   "runs": {
+    "0": "*0|i+gw*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZG38dQSuLoH8W1x1f7kcYh6rn5M": {
+   "type": "image",
+   "align": "",
+   "src": "278040f669a3142be542bf49.webp",
+   "width": 1459,
+   "height": 758,
+   "caption": {}
+  },
+  "F7B8d4eudoK4kxx3zIicqU7znrh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. Service实现"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "HBN4db1a5o6g0qx8dDecfaQsnQ7": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Jl2odVxkLozmjJxpGxjctOJLn6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码说明："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ADmddxW5RoeGoixS1lgcO2IOnkh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过 calculateFinalCost 计算最终成本。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+i*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H7CpdPOT8oJJFNxxtsJc82uCnTg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "请根据以下新建路线信息输出路线 cost 修正因子 JSON。\\n\\n【路线基础信息】\\n- lineType: TRUNK\\n- startOrganId: ORG001\\n- endOrganId: ORG002\\n- startOrganName: 北京转运中心\\n- endOrganName: 上海转运中心\\n- startOrganLevel: PROVINCE\\n- endOrganLevel: PROVINCE\\n- startCoordinate: 116.397128,39.916527\\n- endCoordinate: 121.473701,31.230416\\n\\n【基础成本信息】\\n- unitCostByType: 0.5\\n- baseCost: 1000\\n\\n【程序已知上下文】\\n- sameCity: false\\n- sameProvince: false\\n- crossProvince: true\\n- preCalculatedDistanceKm: 1200\\n- preCalculatedDurationHour: 14\\n- straightLineDistanceKm: 1068"
+   },
+   "runs": {
+    "0": "*0+ej"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ak1WdUl7RojBbrxjYzQcLimZnaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线为什么需要成对创建（IN_LINE / OUT_LINE）？如果只创建单方向会有什么问题？"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "Jp6wdaML8o7cfTxq1IEcAOlBnDd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "构建 routeInfo，尽量在Java代码中填充数据，减少AI的工具调用和计算；"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O3YRdO0TCo3fGKxaGVfc8BJ8nxg": {
+   "type": "image",
+   "align": "center",
+   "src": "4c895200c936c3cecf454d57.webp",
+   "width": 1140,
+   "height": 758,
+   "caption": {}
+  },
+  "QoJjdcbe0oZ6T3xFlH8cyjppneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增线路时，真正使用 AI 因子的地方在 TransportLineServiceImpl。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Rm3ydBuiIoFFAlxP0Xec5yyEnSX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册Agent："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Ay0odSCznoRRVixhc21cVMenntg": {
+   "type": "image",
+   "align": "center",
+   "src": "b05167cb61dcb798e668e071.webp",
+   "width": 1652,
+   "height": 692,
+   "caption": {}
+  },
+  "RZJMdGvuno8Tl0xHWWXc6ffHnld": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 调度策略规划路线"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JaqOdXahEoa6oIxQTy2cyVSYnDb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.10. AIGC服务（Java）"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Mm2edcnJ8oDRyIxXo4jcG4FNnfe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.9.3. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RcOJdthbToHB5bxco1gc9dTVnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "WES3dmJL9ovz4Qx99iecaRfbnEz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 说明："
+   },
+   "runs": {
+    "0": "*0+3*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  }
+ }
+}

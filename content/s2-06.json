@@ -1,0 +1,6819 @@
+{
+ "page": "EstKdh94tozZrbxC093ckiCDnUh",
+ "blocks": {
+  "FVz5dRoKNoPodwxnHk0c4xOwnxo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表示浏览器能接收的资源类型，如text/*，image/*或者*/*表示所有；"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "OXrUdviwloZlIlxtkTDcLdnsnfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "500：服务器发生了不可预期的错误"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Ibgzd4qYlo7zyWxzosQctjGmnNc": {
+   "type": "table_cell",
+   "children": [
+    "BbiidwbbnogjJRxF8RBcPQjknWf"
+   ]
+  },
+  "IwikdbmLsoQNqIxDQjScpMl8n5d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GET请求的请求参数在请求行中，故不需要设置请求体"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Ml0yd4ZbQoeGOWxmEyicza5wnOf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Content-Encoding：表示该响应压缩算法，例如gzip ；"
+   },
+   "runs": {
+    "0": "*0*1+g*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Rt95d8NE9oK8eBxYC67cHYKgn3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "127.0.0.1：本地回环地址（本机地址），代表当前电脑自身，项目本地开发调试高频使用。 本机域名对应：localhost，和127.0.0.1作用完全一致，都可访问本机服务。"
+   },
+   "runs": {
+    "0": "*0*1*2+9*0+18*0*1*3*2*4+9*0+2*0*1*2+9*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "EkQbdMWiVoz57Kxe9j5cdyFfndn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HVXTd0x7Zoow28xf0O8c8TEhnzf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "我们在浏览器地址栏输入 www.baidu.com 之后，一敲回车，首先会访问DNS（域名解析服务器），在域名解析服务器中就记录了域名与IP的对应关系，就会根据对应的域名找到对应的IP地址，比如对应的IP地址为 110.242.69.21。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+d*0+29*0*1*2+d*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IZYTdhJePoxQJpxU8bjcGjvznXg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "域名"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "QbTCdafQvoamedxqWMycWC6Wngb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "EHKIdt5Hvo5jCrxv9xhcxUZZnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "user：用户提示词，用户发送给大模型的消息。"
+   },
+   "runs": {
+    "0": "*0*1*2+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Kj0QdPZYHodYfdxD4RJc20JjnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FuSTdD1tloTq7HxoW2AcPS2Wnjc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP：唯一定位一台互联网上的设备(127.0.0.1为本机地址)"
+   },
+   "runs": {
+    "0": "*0*1+3*0+e*0*2+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GRkidh1ULoeuQ4xsiyDcCuUHnud": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用DeepSeek"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "R41Ydl2SioFe1DxWQRkckvNpnEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求协议：浏览器将数据以请求格式发送到服务器。包括：请求行、请求头 、请求体"
+   },
+   "runs": {
+    "0": "*0*1+5*0+l*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UGf4dUOgho1N2Qx3LoPcp43Unrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Content-Type: application/json"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DmB1dTrWhosXmTx7xmgcVnAsnqb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "URL：https://api.deepseek.com/chat/completions"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GOMpdMZzUo0ODgxbWImcccJLnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点:  速度快"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "OvzydxbyFoJ3fgxChY2c5D2Zn0c": {
+   "type": "image",
+   "align": "center",
+   "src": "7ae8a4985d20ae71bc2ae824.webp",
+   "width": 2546,
+   "height": 1237,
+   "caption": {}
+  },
+  "QYnVdUgrXoZb5pxids3cmSK7nTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方：https://apifox.com/"
+   },
+   "runs": {
+    "0": "*0*1+3*0*2+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WgWSdArdRoFtPxxwJ2OcnyqJnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Y8Z9dnKAKoA6J9xYMD8cIf5OnYX": {
+   "type": "table",
+   "columns_id": [
+    "colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2",
+    "colb3984fb8-58a7-4637-b65b-7d8937b95793"
+   ],
+   "rows_id": [
+    "rowacc98fdb-b292-42b2-a4bf-21efc0a0d7d9",
+    "row182d7309-b22d-4e39-90f6-98f0eefe5423",
+    "row44bb0056-c4c4-4372-8fac-72fa8b98c2ec",
+    "row6da84f23-b114-4abf-b1ff-f7d5e0927cb5",
+    "row4e0a3a6f-3167-4730-895c-45043e481eb1",
+    "rowae49e9ef-9333-4407-ae7a-c4ae004d4217",
+    "row91d41faa-d767-4388-84fd-9ae3ebb42c52",
+    "row57f5dafd-3006-4ba6-ada8-44cac4e027f1"
+   ],
+   "cell_set": {
+    "row182d7309-b22d-4e39-90f6-98f0eefe5423colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "block_id": "Gl72dnPc0oCTYWxAfsBcxV94neg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row91d41faa-d767-4388-84fd-9ae3ebb42c52colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Djipd7VXAomSvTx61IZc1opqnta"
+    },
+    "rowae49e9ef-9333-4407-ae7a-c4ae004d4217colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QDRjdFHdEogAoyxm1IUcJesunBh"
+    },
+    "row182d7309-b22d-4e39-90f6-98f0eefe5423colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "NmbQdFyj4osk2Gxma8KcPWlKnnh"
+    },
+    "row44bb0056-c4c4-4372-8fac-72fa8b98c2eccolb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "S9j7dvJosoYRIKxuRCwcxMrWnGe"
+    },
+    "row6da84f23-b114-4abf-b1ff-f7d5e0927cb5colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "TPOkdFv07oWS1MxJ8Vnca9mNnVe"
+    },
+    "row57f5dafd-3006-4ba6-ada8-44cac4e027f1colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "block_id": "CztqdrDKNowa6jxewRucnm4nnAc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row6da84f23-b114-4abf-b1ff-f7d5e0927cb5colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "block_id": "BEmodCcUPod6nTxcv0HcQzxDnLY",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowae49e9ef-9333-4407-ae7a-c4ae004d4217colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "block_id": "CxLSdYr9ZoJsFtxADfPcNfRDncd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row44bb0056-c4c4-4372-8fac-72fa8b98c2eccolab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EOO0dcEadoQ2FKxq1QLcth3lnCZ"
+    },
+    "row4e0a3a6f-3167-4730-895c-45043e481eb1colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "ItuldfEESo0Q5WxMsJacBa9Wnkf"
+    },
+    "row57f5dafd-3006-4ba6-ada8-44cac4e027f1colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "T178dHwqlotl6cxwo73cxbNqnYb"
+    },
+    "rowacc98fdb-b292-42b2-a4bf-21efc0a0d7d9colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QygYdjg99onenBxnl7xcrLwUnce"
+    },
+    "row4e0a3a6f-3167-4730-895c-45043e481eb1colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "IOhsdiVS5oxu7gxrB5JcePLun2c"
+    },
+    "row91d41faa-d767-4388-84fd-9ae3ebb42c52colb3984fb8-58a7-4637-b65b-7d8937b95793": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Ibgzd4qYlo7zyWxzosQctjGmnNc"
+    },
+    "rowacc98fdb-b292-42b2-a4bf-21efc0a0d7d9colab4e6e5b-fbd1-4b56-8160-9a1717dfc7c2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "CgaXdT8CZo0tpgxYKNncgui8nBe"
+    }
+   }
+  },
+  "J0vZdzcxHo6hITx0Hhhc2T1Cnvc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "调用DeepSeek"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "P0XmddH0dojjJJxBce9cmlzNnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那之前我们使用大模型，都是在网页对话产品、编程工具 或 Coze这类的智能体平台中使用AI大模型，来帮我们解决具体的问题 。 而接下来，我们是要在我们开发的AI应用 - 《AI智能伴侣》这个项目中接入AI大模型，那这里就不是使用官方提供的对话产品了，而是要使用Python代码来调用AI大模型了，那这里我们就采用国内的顶尖模型DeepSeek。"
+   },
+   "runs": {
+    "0": "*0+4s"
+   },
+   "styles": {}
+  },
+  "TsoddfVJhojjsSxMGM7cZHfwnee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GET: 请求参数在请求行中，没有请求体。如：/api/courses?name=Python&status=1 其中的?之后的name=Python&status=1就是请求参数，name、status是参数名，Python、1就是参数值，形式就是 key=value&key=value。GET请求请求参数大小在浏览器中是有限制的 。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+c*0*1*2+l*0+8*0*1+k*0+7*0*1+4*0+1*0*1+6*0+5*0*1+6*0+1*0*1+1*0+b*0*1+j*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "DMYpdgY59of9OXx2q56cS5lNnlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式：POST"
+   },
+   "runs": {
+    "0": "*0*1+3*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DwtSdiEGMo8OhFxU35GcoXDRnPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IRT9d4zBmoKJDfx3kH9cqFcknJc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "域名(Domain Name)：是由一串用点分隔的英文字母组成的。IP地址不便于记忆，因此设计出了域名，并通过DNS（域名解析服务器）来将域名和IP地址相互映射，便于记忆和访问。"
+   },
+   "runs": {
+    "0": "*0*1+g*0+21"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Sz5Jd8J7boePqexWtPbcqNurnFh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求数据格式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "VesVdDbJAoHXc9xoPqMcFAt7n4c": {
+   "type": "image",
+   "align": "center",
+   "src": "ef37f35c13034740087c3ff7.webp",
+   "width": 1552,
+   "height": 620,
+   "caption": {}
+  },
+  "DIyXdfqpuoIiUBxLQPhcaJJGn8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那我们今天呢，就先来学习这个AI应用在开发的时候，涉及到的一些基础知识。包括："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "MN4NdTnQxoDz3rx0oXJc6q2Znbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "assistant：大模型返回的消息"
+   },
+   "runs": {
+    "0": "*0*1*2+9*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Na2IdGlaYozxH0xl5J0cnXfOnYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装：双击安装包后，正常下一步下一步的安装即可。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QIuFdqpPwo64mIx5FFDcypUYnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Qpe0dHxxgoN2O3xcRS8cPPmKnAc": {
+   "type": "bullet",
+   "children": [
+    "TsoddfVJhojjsSxMGM7cZHfwnee",
+    "Q1uqdSe6IoGiSqxTFY6cALranwb"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求方式：常见的请求方式有GET、POST"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "T8Z7dI1GiohAXMx2rZAcVG1Pnod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刚才提到HTTP协议是规定了请求和响应数据的格式，那具体的格式是什么呢? 接下来，我们就来详细剖析。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "TdwddU0ypoNrvfxV0p9c4arWncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Hxkqd18bEoqkzgx8p8gcnpAOnKB": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "200：客户端请求成功"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QzDldqGIHoGjO9xXM90cUX7In5b": {
+   "type": "image",
+   "align": "center",
+   "src": "c2822fdaa962828a5fb90617.webp",
+   "width": 1450,
+   "height": 567,
+   "caption": {}
+  },
+  "ECDwdBX5pogqYFxfGracEkp8ntf": {
+   "type": "image",
+   "align": "center",
+   "src": "22cab01539d2cd76de22e874.webp",
+   "width": 1429,
+   "height": 639,
+   "caption": {}
+  },
+  "ISD6d2Is1oRvsgxjKwzcLyITnfb": {
+   "type": "image",
+   "align": "center",
+   "src": "50bda6e8e0a53daad76a9f05.png",
+   "width": 1795,
+   "height": 740,
+   "caption": {}
+  },
+  "IUDGdBrkQom9zPxkxIvcFcNvnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "stream：是否流式输出，true表示流式输出；false表示非流式输出。"
+   },
+   "runs": {
+    "0": "*0*1*2+6*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IXW8dw06EorKo9xg8L2cwSMrn8F": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那大家发现没有，我们网络当中的这些 IP 地址长得是不都很像啊？都是一串数字，而且这些数字都是由四段组成的，看起来好像都差不多。记起来呢，也是比较麻烦的。比如我们自己如果要记住百度的 IP 地址 110.242.69.21，这个记起来是不是很麻烦，很容易混淆。但是反过来大家再想一想。"
+   },
+   "runs": {
+    "0": "*0+2q*0*1*2+d*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "Lnl7dI407osPCCxP5QhceY8FnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而我们学习HTTP协议，就是来学习请求和响应数据的具体格式内容。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "MOOpdA54Vo2nGOx34YEc1KFPnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务器向浏览器进行响应时，浏览器按照固定的格式进行解析："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PtyvdVjGwobiStx7x3dcbltBnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HHJGdaPNeowEGMx4gSzc0EgFnpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击 \"⚡️快捷请求\" 然后输入接口的相关信息，就可以进行测试了。"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+8*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "DGcUdfo7aoIFrUxfY0HcP8Xdnbb": {
+   "type": "bullet",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "由128 位二进制组成，设计目的是解决 IPv4 地址资源不足的问题"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "FyYNdiSxvoBwYfx6QJEcgoGAnsh": {
+   "type": "bullet",
+   "children": [
+    "ILyLde9s0ofZYAxvRSAcsfDsnlf",
+    "Ov9wdxp33ojRnZxJbf1cz6Odn1e",
+    "BufndcFWxodEUBxQIIvcii68neh",
+    "Tn1ld7ib2oB5mwxK0YpcKrbWn9d",
+    "IUDGdBrkQom9zPxkxIvcFcNvnXc"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数解读："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MMhtd8xc0oxmJox9XXEcZVjLncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在上网的时候，我有没有去记住百度的 IP 地址？我有没有记住爱奇艺的地址？有没有记住腾讯视频的地址？\n没有。因为我们在访问百度的时候，我们是不是直接打开浏览器？我们在地址栏当中直接输入 www.baidu.com，就可以直接访问到百度了。我们有没有输入 IP 地址？"
+   },
+   "runs": {
+    "0": "*0|1+1h*0*1+2*0+14*0*2+d*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PuUQdKhyOoMJ4UxhLp6cJUeFnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QDRjdFHdEogAoyxm1IUcJesunBh": {
+   "type": "table_cell",
+   "children": [
+    "KjCnd1sfZoXEQgxIUyacpPZInNg"
+   ]
+  },
+  "YNwmd3MgLowMJTxYPvVcyGlZnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来呢，我们先基于Apifox这样的接口测试工具，演示一下如何调用DeepSeek的API接口，然后再来基于Python代码调用DeepSeek。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "JbJDdFswhoXz9KxzvmWc9xjZnBd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "特点"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "RALndydTooQaGkxyu8BcwYUqnbf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "IP"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "ZBeDdIi9bo0GNWxJ8hQcBJYYnNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP 地址是设备在互联网中的唯一身份证，核心作用是定位网络中设备的位置，每一台联网设备都有专属 IP 且不重复。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "LHthdE2l1oQuQQxeRg1c7Xagnpc": {
+   "type": "bullet",
+   "children": [
+    "UGf4dUOgho1N2Qx3LoPcp43Unrf",
+    "Zg3bd24dSol8TDxkT2JcoPl0nOe"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求头："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BkUgdkfkxouhqxxUxUHcdV4Rnce": {
+   "type": "bullet",
+   "children": [
+    "Qpe0dHxxgoN2O3xcRS8cPPmKnAc",
+    "Rqp8dnj5NoV2Oax9ufTcNsmanpf"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求行(以上图中黄色部分)：请求数据的第一行，里面包含本次请求的方式、请求的资源路径、协议。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FSWhdP5DVouq2MxqC6Cc34wSnre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "T178dHwqlotl6cxwo73cxbNqnYb": {
+   "type": "table_cell",
+   "children": [
+    "RLIddBKaXoR1eRxJ3IXc0v8Qn3J"
+   ]
+  },
+  "E0Cjd0y1YoLDC6xr7Ekc7WennXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "服务端程序：可以基于Python中的Django、Flask 或 FastAPI框架来进行开发，大大简化代码书写，提高开发效率。而当前企业项目开发中，最流行的当属 FastAPI，因此我们课上采用的就是FastAPI。"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "T4sadUYQKoON9Bx55KpcVsb1n13": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建项目：点击 \"+新建项目\" 按钮创建一个新项目"
+   },
+   "runs": {
+    "0": "*0*1+5*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VZfAdV4T8oZufFxfAs2cFWNunUf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Apifox调用测试"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "WtdXddQxcoRgpUxujg8ck21Lntf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应协议组成："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZUhodJSkio2FTnx3HV1cVZGcngg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "400：请求参数错误"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "D4r2dtNngo2y92xNao4csCB3nDc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Accept"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "KKTCd1FmSoEnhLxOxEZcsEoYnsg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "含义"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "NmbQdFyj4osk2Gxma8KcPWlKnnh": {
+   "type": "table_cell",
+   "children": [
+    "Ib1gdvFjioR67px1BLsca8Y4nvh"
+   ]
+  },
+  "Q2D2dILWnofI2zxqZibcoa3Ynkd": {
+   "type": "bullet",
+   "children": [
+    "DGcUdfo7aoIFrUxfY0HcP8Xdnbb",
+    "SNeXdPalFo482WxzH4lcsEkWnjg"
+   ],
+   "align": "",
+   "text": {
+    "0": "IPv6"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "TPOkdFv07oWS1MxJ8Vnca9mNnVe": {
+   "type": "table_cell",
+   "children": [
+    "FVz5dRoKNoPodwxnHk0c4xOwnxo"
+   ]
+  },
+  "A0rwd80jKoXiLzxChMqcvcyxnNf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择请求方式，填写请求url地址，请求头信息。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "CxLSdYr9ZoJsFtxADfPcNfRDncd": {
+   "type": "table_cell",
+   "children": [
+    "A35OdLp6WofLNkx3b0UcoCDin7g"
+   ]
+  },
+  "H3CbdFyq1oTK9zxjb35cGmsUnAc": {
+   "type": "image",
+   "align": "center",
+   "src": "9e79aaee0a7b76fc0cbef2ee.webp",
+   "width": 1306,
+   "height": 285,
+   "caption": {}
+  },
+  "QNcId4q3roH9WExGMdacau9Kn7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在AI应用实战中，我们要完成的是一个 《AI智能伴侣》这样一个AI应用，最终我们在浏览器地址栏输入完项目的访问地址之后，一敲回车，就可以访问到我们这个项目的页面。那通过浏览器所能够访问到的这一类网站，我们也称为Web网站 或 Web应用。"
+   },
+   "runs": {
+    "0": "*0+3c"
+   },
+   "styles": {}
+  },
+  "SNeXdPalFo482WxzH4lcsEkWnjg": {
+   "type": "bullet",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "日常开发和上网优先接触的仍是 IPv4"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "BEmodCcUPod6nTxcv0HcQzxDnLY": {
+   "type": "table_cell",
+   "children": [
+    "D4r2dtNngo2y92xNao4csCB3nDc"
+   ]
+  },
+  "PkAtdYoYaosgjwxZ3OzcIXCWnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A21Td5tmQoz4POxuHTucpab7nve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KjCnd1sfZoXEQgxIUyacpPZInNg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Accept-Encoding"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "GHn9duAcHoT5B3xYt9ycGgB6nO8": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据格式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "HpYZdot9soVxifxCJJucwIF7n3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "协议/版本：HTTP/1.1"
+   },
+   "runs": {
+    "0": "*0+6*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pirndox9fo1r4AxVZ3dcEDL1nMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IFxjdzoFdoArZdx8q90cxJkWnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IyeddN5tRo7tfOxJcahcxHXVnqb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HTTP协议默认端口号为 80。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Mt0GdwzKLo8ZL0xfxTBcKakknmf": {
+   "type": "bullet",
+   "children": [
+    "IwikdbmLsoQNqIxDQjScpMl8n5d",
+    "TCVmdd8GyoNVwpx9CGgcbDisnTd"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求体(以上图中蓝色部分) ：存储请求参数 "
+   },
+   "runs": {
+    "0": "*0*1+3*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Phh9dHr0GoyB9mxaIFBceiERnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表示浏览器偏好的语言，服务器可以据此返回不同语言的网页；"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "QtH3dp3dRo6Nfoxrn6vcj85Tnlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "域名：降低IP地址的书写与记忆成本(localhost为本机域名)"
+   },
+   "runs": {
+    "0": "*0*1+3*0+f*0*2*3+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S9j7dvJosoYRIKxuRCwcxMrWnGe": {
+   "type": "table_cell",
+   "children": [
+    "S0nadfg0MoV4QGxKzAdcf7kEnXh"
+   ]
+  },
+  "WoaCduvvYo8v26xxkzAcQfkenmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是没有的。其实我们所输入的 www.baidu.com 这个其实是百度这个网站的域名。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+a*0*2+d*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ALCcdk6ZcoRJgExpW6zclurwn1b": {
+   "type": "image",
+   "align": "center",
+   "src": "c6281bb07c1853b33e0c83e0.png",
+   "width": 1417,
+   "height": 203,
+   "caption": {}
+  },
+  "DAQIddWWOosXPBx5KICcZkKAnwf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端程序：主要负责将数据以好看的样式呈现出来。（界面展示）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "EstKdh94tozZrbxC093ckiCDnUh": {
+   "type": "page",
+   "children": [
+    "WOogd3yUYoazUVx9KcecG9LCnMe",
+    "OW3cddlUBoUQDkxljRRcXeHRnVf",
+    "QNcId4q3roH9WExGMdacau9Kn7g",
+    "MFzad9SjLohAcdxyKgkcRBNSn7c",
+    "JEA8dLMCDoY8GJxbH5AcHr6lnLg",
+    "DAQIddWWOosXPBx5KICcZkKAnwf",
+    "Gnq7d1sZ9oeom0xV2bpcIMrQn3b",
+    "WOBTd20pRozN9Ox7MPpc2osknAe",
+    "DdY7dKMy0ongVSx6PTtc1226nDc",
+    "FkZpdGdWYoJ9rWxdzAuc8RLZnub",
+    "U8PzdVgucoZtgxxMtixcbnuOnce",
+    "Uo9Md020LojKJtxyCfCcVnPandb",
+    "D1VbdHF2toXnEOxxkAicVqJtnWg",
+    "LX86dRY7LoLSAcxFhyecyPP7ntf",
+    "E0Cjd0y1YoLDC6xr7Ekc7WennXg",
+    "CjtedcTdtolMhtxnC8scgiSinAf",
+    "DIyXdfqpuoIiUBxLQPhcaJJGn8c",
+    "PGufdA2NZovGvgxnOXCcxEornMg",
+    "GRkidh1ULoeuQ4xsiyDcCuUHnud",
+    "ETnHdPn8bob1SdxIacoctokDnLh",
+    "Pirndox9fo1r4AxVZ3dcEDL1nMh",
+    "C7X6dJtV3oxJyRx8zpecisE6nlg",
+    "S3oEdFpqroJlJvxJjgxcjap0nFh",
+    "VC3BdE2yBo7b1dxANLBctI5YnJg",
+    "WELFdF4a5o3ULpxShrnc7nb2nxe",
+    "REyydFjnYoUEJexfUjJcp8BHnPg",
+    "PhOCdG0fSolPOWxOBMkcssgmncc",
+    "W7WBdl4MNoIEOYxGxJOc6RwEnqd",
+    "RALndydTooQaGkxyu8BcwYUqnbf",
+    "RsZidag7foCEQSxivjycnBXFnNd",
+    "ZBeDdIi9bo0GNWxJ8hQcBJYYnNb",
+    "EkQbdMWiVoz57Kxe9j5cdyFfndn",
+    "L7CydZ29Iojnx4xoHYYcHHNMn9g",
+    "MxAydkXUUoORpQx6dLIcCy2XnYc",
+    "I5pdd4VYXocSJlxXnnRcMXevnrh",
+    "Q2D2dILWnofI2zxqZibcoa3Ynkd",
+    "Hiq6deSwHoCxkfxi8czc9J5qnWf",
+    "EAEXdZo5woDzXPx1I0bcZjW9nqb",
+    "Rt95d8NE9oK8eBxYC67cHYKgn3f",
+    "NFzfdODkAoqQmOxrssocyG9Hnwc",
+    "HHCVdOA6BoBuIfxplngcycdbnxe",
+    "C1zvdQ8Awo7yWmxayQwcHlo3nHd",
+    "IXW8dw06EorKo9xg8L2cwSMrn8F",
+    "MMhtd8xc0oxmJox9XXEcZVjLncc",
+    "WoaCduvvYo8v26xxkzAcQfkenmc",
+    "DJepdNkSOoaJK6xwALgcKRLYnig",
+    "I81Yd33heomAERxx6OTcB54znae",
+    "IZYTdhJePoxQJpxU8bjcGjvznXg",
+    "IRT9d4zBmoKJDfx3kH9cqFcknJc",
+    "X9akdSDs5oPXGexicAscdqownUA",
+    "RcIwdFMxwoY2JyxqxeBcrPGjnOh",
+    "ECDwdBX5pogqYFxfGracEkp8ntf",
+    "HVXTd0x7Zoow28xf0O8c8TEhnzf",
+    "MmscdHYrcopOccxXj64cJcYXn3c",
+    "A21Td5tmQoz4POxuHTucpab7nve",
+    "AFdcd447ho7SsVxWzs1c1XAQnTy",
+    "L6zxddHzFoPC3LxFEvRcoP1lnIc",
+    "UE6VdRz5aoDpBCxZzchcY8UMnoM",
+    "GhxydNSpnoYQ0txwTMXcErnPnUf",
+    "MWMDdb0tdo9OVGxoSWgcQkJcntb",
+    "VesVdDbJAoHXc9xoPqMcFAt7n4c",
+    "Njszd57wKopVBOxuVJ0cffdmnJg",
+    "IWuGdMBL4oXlBUxM9zvcmtFonMh",
+    "QzDldqGIHoGjO9xXM90cUX7In5b",
+    "MRkUdfmbroegO2xDyd8cpltTnEb",
+    "IyeddN5tRo7tfOxJcahcxHXVnqb",
+    "ZLEIdTjEToK0L6xY74TcKNFgnkb",
+    "IFxjdzoFdoArZdx8q90cxJkWnFh",
+    "Y8Q4diOOPonCo5x4uyCcIDa0n6d",
+    "QIuFdqpPwo64mIx5FFDcypUYnjb",
+    "J22MdOIPjoopkPxGOEFcMrMtncf",
+    "YGOYdABhQozyiFxTemDcCVtHnue",
+    "TdwddU0ypoNrvfxV0p9c4arWncf",
+    "Z4NId67Liow7E8xtPZEckxQ4ncc",
+    "IA4OdQbHAokdH1xzGxycXqj4nPc",
+    "Mpc7daAbLo7uh4xk32Sc8enxnNP",
+    "ZbrzdZeedo3vLmxZQeOcOnl6nCd",
+    "LEmZd9y67o93sgxSNtVci1VKnnb",
+    "VCNVd8cEho72P6xuGIrcajx5neg",
+    "QbTCdafQvoamedxqWMycWC6Wngb",
+    "ALCcdk6ZcoRJgExpW6zclurwn1b",
+    "MjCSdLCJxoepeLxbfBscIF8un60",
+    "WwwAdTUSKok0KuxAnIbcBSdZnFd",
+    "Ib1CdbUVioOhwxxTXSucsXRmnhh",
+    "OEGrdG5dxotxrvxmcDUcxMVGnGb",
+    "E7mLdLMcQoUdWTxSUT9cbnccnlf",
+    "PuUQdKhyOoMJ4UxhLp6cJUeFnlg",
+    "ClFsdmRZhoj8MpxytRZcrHTFn0n",
+    "DSWbdegjYo2m4axmm9hcyEq6nic",
+    "Da2jdNw93oApTRxaY0XcSrm3n9b",
+    "MOOpdA54Vo2nGOx34YEc1KFPnyd",
+    "ISD6d2Is1oRvsgxjKwzcLyITnfb",
+    "Lnl7dI407osPCCxP5QhceY8FnUf",
+    "DnRIdg3ZFoZbWqxZwmwcNzHGn4f",
+    "JbJDdFswhoXz9KxzvmWc9xjZnBd",
+    "BBNYdWzlCoswGvxiKLLcuEoanSf",
+    "GowDdzEQbo1tA4x209qcxBh7nod",
+    "F3oNdxtIhoLOLHxO7NSc3a2OnQd",
+    "K17mdomaLohmwWx1lTqcwLNUnze",
+    "T8Z7dI1GiohAXMx2rZAcVG1Pnod",
+    "U8n6dDF8aoUrPcxGqbOcacrjnTf",
+    "PqZAdWwBzoX6jax1ukFcqVu0nvc",
+    "Sz5Jd8J7boePqexWtPbcqNurnFh",
+    "R41Ydl2SioFe1DxWQRkckvNpnEb",
+    "EkhQdFbdnofPDbxp1SYcqfVXnzh",
+    "EK2Ld6kVRoO7COxFURvcJ6nOnWc",
+    "BkUgdkfkxouhqxxUxUHcdV4Rnce",
+    "KzS8dD6gvoYpsLxKO1McRR2dnYg",
+    "Nklsdfm37oa907xb3Jlc5oLdnJ2",
+    "Q96IdjXajohgzHxsq0yc7TeinTf",
+    "Y8Z9dnKAKoA6J9xYMD8cIf5OnYX",
+    "PkAtdYoYaosgjwxZ3OzcIXCWnof",
+    "Mt0GdwzKLo8ZL0xfxTBcKakknmf",
+    "MXx1djYhPomD3axzT7PcXEzinge",
+    "DDZ4d7zY9oZtJqx3K36cSBOAnmT",
+    "GHn9duAcHoT5B3xYt9ycGgB6nO8",
+    "SJPrdCHFXo0QmTxkORecqWAPnOJ",
+    "WtdXddQxcoRgpUxujg8ck21Lntf",
+    "H3CbdFyq1oTK9zxjb35cGmsUnAc",
+    "TXy5drbzYoJ37RxCrDgcKOE5njd",
+    "EA4LdbyaeoxvWpx2qJGcZp96nvh",
+    "VZ6yd5JQnooJi9xSm98cqft0nEb",
+    "PtyvdVjGwobiStx7x3dcbltBnOc",
+    "J0vZdzcxHo6hITx0Hhhc2T1Cnvc",
+    "P0XmddH0dojjJJxBce9cmlzNnZf",
+    "ZGc1da9G7onfNexpoS6cJfHEnGe",
+    "UyOadM1WLo2iGfxEb5hc6PV3nRc",
+    "DPQgd3dEhokqEYxnWfpcLjNIned",
+    "SEc2dQJZKoNMtfxmBr2ceh4Lnsb",
+    "DmB1dTrWhosXmTx7xmgcVnAsnqb",
+    "DMYpdgY59of9OXx2q56cS5lNnlc",
+    "LHthdE2l1oQuQQxeRg1c7Xagnpc",
+    "OMwfdzHtwo8Rh9xgcvBc7Z13ncb",
+    "MdtjdeuyMoHIIdxZvZTcJSfUnJh",
+    "YNwmd3MgLowMJTxYPvVcyGlZnUc",
+    "WgWSdArdRoFtPxxwJ2OcnyqJnLh",
+    "VZfAdV4T8oZufFxfAs2cFWNunUf",
+    "YJzqdKGG9oFGJmxHR1JcA0mSnn3",
+    "I5g9dv6wroz96MxkLOrcknC9nGh",
+    "QYnVdUgrXoZb5pxids3cmSK7nTe",
+    "SBSFdG5Lvo3VgPxfwlGcrYVRn8d",
+    "Na2IdGlaYozxH0xl5J0cnXfOnYe",
+    "HKF2dNhzboESdWxn84ZcqWi8nug",
+    "T4sadUYQKoON9Bx55KpcVsb1n13",
+    "Kd8adCJEPoBJzuxNTwqc2RLfnWg",
+    "Wvfhd54Ixo7NEzxQENtcdbeMnYc",
+    "FSWhdP5DVouq2MxqC6Cc34wSnre",
+    "QwG3dlCV4oBnOxxXx2GcFjWTnwb",
+    "QDJrdndcsoSt3Lx0CIccCHftnue",
+    "EJxidvy1popLJexF3tycUQMyn8d",
+    "AS0zd2ROdonB9OxjchYci5q4n3d",
+    "HHJGdaPNeowEGMx4gSzc0EgFnpf",
+    "A0rwd80jKoXiLzxChMqcvcyxnNf",
+    "OvzydxbyFoJ3fgxChY2c5D2Zn0c",
+    "MSL3dkPe4oF5cnxWwBccxg8onJc",
+    "UVWCdRaHDoiUIgxDQHycwNZQnve",
+    "Uovbd5yU0oGUtsxNogdctuUmn2l",
+    "UPGxdRM0KoHBVlxFIQDcSE59nob",
+    "Kj0QdPZYHodYfdxD4RJc20JjnXg",
+    "FyYNdiSxvoBwYfx6QJEcgoGAnsh",
+    "TyEJdFKLLo32p8x45aeczmH5nfh",
+    "LejCdMZDYonn8ux1kvmcKoIEnre",
+    "B1bFdy2m6o1XJ7x6NikcGGfhnee",
+    "DximdYHItoMzGtxv62vcDx8Fn9b",
+    "CN8odPW38o3O3axHfrEc1m5yn4d",
+    "KJ4ddmSr5o9PfJxSOjycoIqhnRb",
+    "TUaFdYkbzohM9ZxYS5sckrbAncf",
+    "F9z5dK02eogOFhxeFTtcCyr2nIA",
+    "MmAad79A5oDfl8xi3AMcr9NlnDb",
+    "Sx5xdPALyofsfzx3aJvcndA4neh",
+    "J8frd9c2zoAUwRx9CHscJq1Xnwd",
+    "SWnodJuIJoNEIUxtxqqc66gonwb",
+    "WfxTdBKZKonmTexfmlYcy87MnHc",
+    "OFIiddLK8oIB92xK5jVcKb7cn7c",
+    "MowmdDI9mow4I0x2n3fcjNjznGf",
+    "RxFFdICpaoRhOkxPczmcTI6vnZe",
+    "WEJzdApbHoRcLyxAYX1cPT7nn8d",
+    "NQSgdsiXno4p4ExibDHccGo4nmb",
+    "EVrfdc5bCok2NdxKVQJc1CPAnSb",
+    "JW4rdmMw3o7LxbxLNtNc4bLfn9f",
+    "QnDddJaYUo4gc6xRjOOc1IWanFe",
+    "CyjNdQd28ouRDVxdlnKcRmG9nwb",
+    "OqY8drBDpoe3N9xYWZRcvhZ1n1K",
+    "EH3Od1ci7oCPGexSkxycMxHmnnb",
+    "SfsbdpsbboYWjSxbpD6cxEsAnvb",
+    "Totvd2b4Co4J2txgprJcxQoZnwe",
+    "LT2UdTAfao5TWsxjmNycnQPMnkh",
+    "J8JbdjD4BoxGANxOoE2cBSXRnzg",
+    "DWKpdcPx1oCRWHx0PBwcB5COn0e",
+    "VZd4duY4EooXaLxRMZzcRkyWnmc",
+    "UZoNdCvVJokcnFxo504cR09WnoS",
+    "SzNHdyjkIofbicxnWDNc53penmb",
+    "LNrAdUz1modWw1xOWJ5cT7fonEh",
+    "PnVqddYRtofBsjxfnXVcxNwnnUb",
+    "UsEldxmUcoNh22xUV77cLzq2nRg",
+    "EEmNdugaroTTLCx6F4jcBmF1nQc",
+    "U5I2dgG8ZolWAixeWwjcRspendb",
+    "JfSRdeUdgoHmq7xx3rJcEYibn9e",
+    "P1jEdF1RTory7hx3aYScjgoBnqe",
+    "T75ZdIDWboZKzJxfw25cK1RMn9f",
+    "C49sdDifRo0XJHx9jMsclTFJnye",
+    "APyLdMk90opoItxKNOBcNATJnpe",
+    "NqGqd6aV7oLl3OxSNbKcYrHZnwh",
+    "XLyddV0KRoc090x3kOFcPMG2nac",
+    "JsYZdP1LXoVOgixdntvcE9Vbnkd",
+    "BDMidM3hQo1wACxVSp7cxibinKg",
+    "EuSwd880nosC7mxGAyscJDDBnon",
+    "H0Z3dMXDQoAVUAxslxBcEum3nRh",
+    "BYIHdcE9NoqVaFxkLIjcAh1Pnek",
+    "Ctbpd90UmoXbMCxEL4icfgtqnOh",
+    "YOImdyRK5oRWEJxYWIgcsb5TnLd",
+    "N3IpdupeqoMDSdxK9ClcSGA7nte",
+    "KHCGddJ5foQF4Yx2BJNcyVS8ngh",
+    "NN7Pd08slouLK8xnhgEcskyCnMf",
+    "T5UAd7lDJofsmkxwBBZc5Y9cnKd",
+    "FgQSdQ71hop7Cqxr7STcvnrlnzp",
+    "Vb0AdbdzSoR18RxxbLIclVxSnBd",
+    "Gopxdj3qsoEUUqxWekxcaLKMnqc",
+    "S7bNdDeJboufupxAmFzc1EDrnXb",
+    "VSuVdXcYuo4AhyxgMR3c04NXnRc",
+    "QXN4dZXanolk26xp3ZWcxrxgnKh",
+    "BWp5dEoBaovfDBxdB5zcHo0xnYc",
+    "ZfNtdc3lzoJVQyx1MurcTXxNnme",
+    "BpQgdtWLVo6KbzxrOWmc67gxnrf",
+    "S7Jhd8xuMoJOPQxJIK2ckxylnHe",
+    "Mj3XduJrNoZedsxpW5lcs04Qn4b",
+    "Y2tvdI6iXoLk0exwCWicPvI0nsf",
+    "JKy6dRtalocfHrxmVq2cSozinWg",
+    "WKw8d56nuohoFMxtupLcByIKnmc",
+    "LVccdMes0o3YQnxIAHIc2dTFnLd",
+    "Qiy8dzpR7ouwFCxWEImc4Sn4nwh",
+    "Q8hfdtwHrohegMxu8pPci9nxn0g",
+    "Yz4bdqy78oOGw8xFNDUccwdrnrc",
+    "TJ0ldVjnGoltGWxlkZVcMz2Ansd",
+    "HOcUdtJTKoRygexurNhccqLsn0f",
+    "RU2FdK0iNoZb2bxHxNqcIUEYnDe",
+    "JdzOd8txzonE25xVv91cttMInxh",
+    "BRFvdS01toyJIBxihmwcbBTJnNh",
+    "DvE9dx5f8oEarxxqKt3cdrtGnqc",
+    "UY24dSApiobuYPxwZ4PcAFmGnyK",
+    "VH0OdskXpoNjmWxFy5zccvgNnZd",
+    "VSWKdR3HToqj4pxzE1ocmYOrn1e",
+    "PExFdmjz7oxLjRxYjOTcaNuanla",
+    "TMqEderAyoidHEx2MnUcytUFnIZ",
+    "QHqIdLomXoKvc6xcLbQctp4In6g",
+    "AIdzd9FHeoaPh4xifoEctY6rnsg",
+    "NWHydqg0xoXoA6xJfXLc7P9wnWg",
+    "HtV4d81DFoan9oxNNGacVADanif",
+    "OvIfdWIeTobdm0xpGglccghKnoe",
+    "V9r4d5AEpoS9KgxMhNUcpZlhn8g",
+    "EEHudJ3uSoXCSGx9I5icqItEnFg",
+    "SGqGdk5wkoj1NLxI8Qxc46Lhnlf",
+    "XhrAdGpF7oPEglx9EBxcI9yTnHe",
+    "FJYCdfzlMos7C3x3jRncIXy3nye",
+    "Dpkbd82VXoOAV0xrrBYc0eCknjd",
+    "Hzi4dupxoo9Ch0xhYPzciTEXn2g",
+    "Pu4IdluHNowSh6x7Q2tc5JP9nie",
+    "MFa0dkXyeo3Ft0x4Ul0cRfQUnFf",
+    "EjqzdpBQ5oe1TRxuhv8cQztunSc",
+    "U3qTdhEFFonBSdxI9UJc0FJdnmf",
+    "VvR8dx7LBoX4pkxJphscG1lbnph",
+    "RMrGdaN1VoQQM6xBBY2c4Bw4nMc",
+    "XXVvdpau5oqQFNxziUMceyaynhg",
+    "SN3Id4fWloqWunx7fdrcAmsfnDb",
+    "PN1udMMvgotrSFxXrVgcoo5Tn6g",
+    "RzyVdmlseoRxYBxYBfHczHszn9e",
+    "Ee9hdFBn1orAhIxYFXMcMR2bnpd",
+    "QMWPdgLsaoDhL8xssAhc3XojnPh",
+    "PZAVdjTzHowgX3xGWwVcZBLznJf",
+    "YG34dqyB2oxlqZxOpk8cvFm7n1V",
+    "AR76drR6KoMGL9xLgLGcjYpNnFd",
+    "JWimd1yrEokp2txqYtPceLk7n2g",
+    "SQTUdit2Jo21jJxyEfocJxCjn1e",
+    "U3nAdyxuyolmtdxKFPxc3rwKnnf",
+    "C3G9dtjrLoCLiCxygWqc6wqBntb",
+    "DxkudIqqso5T3cxgKsOcwUfbngA",
+    "RTH0d72vTocBdAxIC07cdCWanqe",
+    "G4wWdcWz8o4M4dx4ilec4nfBnMh",
+    "GUOAdlsUxo4r3OxIUpscFHLsnPs",
+    "LPZSdOVmooGIiKxdNDScyxiknlg",
+    "AI7pdYsBBof3X2x7ny3cU7gunzf",
+    "Vd0OdeIj6oFWknxukb6cbtR7npg",
+    "DbyFdj73foQDYYxC0XPcRLY4nbc",
+    "Lkjdd7Av3o5hXlxXGUEcwZ4Mnsb",
+    "RWNvd1IlmorgAbxe4tZcUvuMnMf",
+    "W6Sddn3iUoxeBFxxcK6cD5ZwnMf",
+    "PNFpdLjKdoVCJbxcApZcesAVnPd",
+    "HHXbdDAvBoUHOdxJWR5c2LU7n0f",
+    "MKiodKOkkotNpaxH3fJcqnyKnrN",
+    "WzqkdLs0HosbanxqgHVc6Ssmn4d",
+    "SCiidyfqjoRq7WxsJknclA3Xnpb",
+    "FrWXdyTBuofWanxuJwpc5xdznze",
+    "MxY7dmNQqomNJwxNS1Pcwm7jnJp",
+    "WcCLdT9ZCoelaExz039cxLFEnIc",
+    "KpO8dv1HUoR0BmxT0XsciGWun9f",
+    "J0pbdIP53ogre6xUYCtc1JWon48",
+    "Jf4UdKiBAojaywxWxcHcK4TwnBd",
+    "PuPmd19P9ow9Z5xYD1ccu66cnag",
+    "RM27dl551o75lrxuyYxcmZiunJd",
+    "PEWldCCccomoE2x53K7cFcmGnOf",
+    "Sp2Edh5ISoD6I0x2x4qcILiznYg",
+    "X72Kdv54OoFb9mxUhQXcmFAPnuf",
+    "WOoZdakY3obE4UxQZlBctINVnRf",
+    "KtOhd7y0voAJr9xUwm5cVBVlnwb",
+    "JO3od4kkPoSiWlxXwpjcQQhqnJ9",
+    "X25odqxqVodgHuxBU54c4NGNn5g",
+    "Kkj9d6W3LoupLBxOkQOcxqPynXc",
+    "WQ2bdymJsoTV5ExVfF6cdccSnUf",
+    "OaagdvupNoE1o3xBsKAcJ8LRn1d",
+    "AVUedv7RTozrgzxjccucHSqxnJe",
+    "LXfzdbjw4oszObxav2Yc3kujn4e",
+    "V6LsdtmjioWGA1xRBhScKxLenLe",
+    "Ec4jdia1coPzgOxmpQJcfYVSnFe",
+    "JSAed7thuoRPjxx2x9ZcgeR8nje",
+    "OTcHdunnWoVLC9x5ByuczMden4f",
+    "NcV1dvrohoIWjWxjLXucUcj7nxe",
+    "TQzhdNSw7o9jZbxyclucEzpdnlb",
+    "SkoUdmyNaot6BCxPRKIcKwcinbc",
+    "HJ9ddNkteoD3JwxchLecJ7LynLd",
+    "AKLMdMEIWoXCpcxpyF5cufUznAc",
+    "VNe6dcysLo3oPoxrxcWcs1agnuc",
+    "LSwyduVcfoWX04xsK4scM7rcnyh",
+    "AVKjdjlewoxWNuxpX4Wcq8E0nrd",
+    "EETIdyhcioo77yxeEi2cG9ysnye",
+    "ISPzduoinoJsUMxL5fOcoFJknve",
+    "USGRdDF5Xo4gHexMz0Lcul19nte",
+    "AQd6d7nl0oiGzYx6xNIckNKznxd",
+    "TUuudFl0Ao5GosxvEkjcFQN6n5e",
+    "UUrDdFyiroqQoBxZugocn8G5nGd",
+    "WZhudSgi7ovWpcxW9TjcKpT0nSw",
+    "QJHNdUBDcouYCpxPc9Bcm3x7nee",
+    "XFwqd5S3eoss5Nxy6XAcpSjan2F",
+    "T1JVdUxafol4NXxrzZHcw77qnce",
+    "RVefdCamBo0yocxmB6Ncu4HvnWe",
+    "BepYdb6R2oA8sBxh7rDcMudwnub",
+    "XNP3dSRQKoZsnhx9lvbcra1fnxe",
+    "VoW5dVOREoyXOxxi3Kgcz1iXnbf",
+    "CtdedzkNdorXKuxNtvxcikOdnSh",
+    "TVGNd5JmRoVNJ2xRY08ceNbinje",
+    "Fg5odhGxho4O68xSY9jc7fsDn9b",
+    "TKGidnGn4ovgegxBriMcF0rJnPb",
+    "DqoZdXGgwo3ZFXx3HMGchT4Knyb",
+    "GlKKdJWiyoy1pQxJL3XcnO33nyc",
+    "F5QSdV0bgofXwtxvURlcgEGlnSi",
+    "J6ZfdjpktowDmbxVSEXcezv7nPf",
+    "ECx8dlRn3okgBEx46HycZZG1nXd",
+    "OtrjdoO3VoWUfuxhbDyc6KBlnbh",
+    "NNmMdTV3wov96pxx1OKcOVqBnxg",
+    "Fo7ZdcHZgoR1IWxoAQpcqBV4nLh",
+    "Xj9MdVlcpoMzGCxiKwIcaogDnVb",
+    "LS6Ude4tMoOnb2xLhLHcEXNEnvd"
+   ],
+   "align": "",
+   "text": {
+    "0": "第六章-Python-AI应用实战(准备工作)"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "A35OdLp6WofLNkx3b0UcoCDin7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表示浏览器可以支持的压缩类型，例如gzip, deflate等。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "HEzGd3P5moVdIvxDN6Lcm5L9nuw": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TCP是一种面向连接的(建立连接之前是需要经过三次握手)、可靠的、基于字节流的传输层通信协议，在数据传输方面更安全"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "QwG3dlCV4oBnOxxXx2GcFjWTnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这样，Apifox的基础准备工作就已经完成了，接下来，我们就可以使用Apifox来测试DeepSeek官方开放的API接口了。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "UyOadM1WLo2iGfxEb5hc6PV3nRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文档地址：https://api-docs.deepseek.com/zh-cn/"
+   },
+   "runs": {
+    "0": "*0+5*0*1+10"
+   },
+   "styles": {}
+  },
+  "BbiidwbbnogjJRxF8RBcPQjknWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求主体的数据类型"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZGc1da9G7onfNexpoS6cJfHEnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在DeepSeek官方就给我们提供的对应的API接口，我们要想使用DeepSeek，直接基于官方提供的API接口来访问就可以了。 我们可以打开DeepSeek的官方文档。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "EV6ud0uE8oq4maxtIwJcJx0vn1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http是个无状态的协议，所以可以在请求头和响应头中设置一些信息和想要执行的动作，这样，对方在收到信息后，就可以知道你是谁，你想干什么"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "Nklsdfm37oa907xb3Jlc5oLdnJ2": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求头(以上图中绿色部分)：第二行开始，上图黄色部分内容就是请求头。格式为key: value形式 "
+   },
+   "runs": {
+    "0": "*0*1+e*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OFOEd80bXoFM4SxaUjjch8V1nJy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "404：请求资源不存在，url输入有误，或者网站资源被删除了"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "OX5IdhvlNoOGspxJ98Accexrnuh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "system：系统提示词，给大模型设定人设、角色。"
+   },
+   "runs": {
+    "0": "*0*1*2+6*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "QUHsdOYpgosDaoxlI2mcQdimn1x": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"model\": \"deepseek-v4-pro\",\n    \"messages\": [\n      {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n      {\"role\": \"user\", \"content\": \"Hello!\"}\n    ],\n    \"thinking\": {\"type\": \"enabled\"},\n    \"reasoning_effort\": \"high\",\n    \"stream\": false\n}"
+   },
+   "runs": {
+    "0": "*0|9+79*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CgaXdT8CZo0tpgxYKNncgui8nBe": {
+   "type": "table_cell",
+   "children": [
+    "EaFjdUlMDo1jBvxSd7GcIRm3n0Z"
+   ]
+  },
+  "DnRIdg3ZFoZbWqxZwmwcNzHGn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GhxydNSpnoYQ0txwTMXcErnPnUf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "端口"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "IWuGdMBL4oXlBUxM9zvcmtFonMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个时候我们通过端口号，我是不是就可以定位到具体的应用程序了？紧接着大家再来看，当我在浏览器地址栏当中输入 www.baidu.com 之后，访问到的到底是哪一个应用呢？ 我并没有指定端口号呀，那这个时候我可以打开浏览器来看一下地址栏的地址。"
+   },
+   "runs": {
+    "0": "*0+1i*0*1+d*0+1i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "L7CydZ29Iojnx4xoHYYcHHNMn9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分类与格式"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MSL3dkPe4oF5cnxWwBccxg8onJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZLEIdTjEToK0L6xY74TcKNFgnkb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HTTPS协议默认端口号为 443。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "QDJrdndcsoSt3Lx0CIccCHftnue": {
+   "type": "image",
+   "align": "center",
+   "src": "ec6fc9062ab2fcc085895f15.webp",
+   "width": 2541,
+   "height": 1361,
+   "caption": {}
+  },
+  "T3ZddezK4owMxRxzHHKc9NVon7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据主体的大小（单位：字节）"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "X9akdSDs5oPXGexicAscdqownUA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Hiq6deSwHoCxkfxi8czc9J5qnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ib1gdvFjioR67px1BLsca8Y4nvh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Host"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "K17mdomaLohmwWx1lTqcwLNUnze": {
+   "type": "bullet",
+   "children": [
+    "CbfjdawR1oOPDHx5FHQcWEwgnac"
+   ],
+   "align": "left",
+   "text": {
+    "0": "无状态：服务端不会记忆与客户端的历史交互信息，每次请求-响应都是独立的。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "WOogd3yUYoazUVx9KcecG9LCnMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那经过前面几天的学习呢，我们已经掌握了Python的核心语法，那接下来，我们就通过一个小项目对我们前面所学习的Python的核心语法进行巩固和加强，我们一起进入到AI应用实战。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "Zg3bd24dSol8TDxkT2JcoPl0nOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Authorization: Bearer ${DEEPSEEK_API_KEY}"
+   },
+   "runs": {
+    "0": "*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J22MdOIPjoopkPxGOEFcMrMtncf": {
+   "type": "callout",
+   "children": [
+    "DwtSdiEGMo8OhFxU35GcoXDRnPe",
+    "FuSTdD1tloTq7HxoW2AcPS2Wnjc",
+    "QtH3dp3dRo6Nfoxrn6vcj85Tnlf",
+    "Rp37dqLadorYK6xY9mYcfY5snoc"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "MdtjdeuyMoHIIdxZvZTcJSfUnJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Rp37dqLadorYK6xY9mYcfY5snoc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "端口：每一个程序启动运行后都会占用一个端口（0-65535，HTTP协议默认端口80，HTTPS协议默认端口443）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+j*0*2+7*0+b*0*2+2*0+c*0*2+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wvfhd54Ixo7NEzxQENtcdbeMnYc": {
+   "type": "image",
+   "align": "center",
+   "src": "d0b4b3c9d713d133de7a6102.webp",
+   "width": 2553,
+   "height": 1318,
+   "caption": {}
+  },
+  "EAEXdZo5woDzXPx1I0bcZjW9nqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特殊 IP 地址"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rqp8dnj5NoV2Oax9ufTcNsmanpf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "资源路径：/api/courses 这个就是资源的路径，不包含协议、IP、端口部分，这个不分也被成为URI（统一资源定位符） 。\n"
+   },
+   "runs": {
+    "0": "*0|1+1t"
+   },
+   "styles": {}
+  },
+  "TXy5drbzYoJ37RxCrDgcKOE5njd": {
+   "type": "bullet",
+   "children": [
+    "HpYZdot9soVxifxCJJucwIF7n3b",
+    "KTe9dezDFoQJMLxVXG5cGsxPnyb",
+    "RqpxdCwBFosbu8xwqYUcLAiZnDb"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应行(以上图中黄色部分)：响应数据的第一行。响应行由协议及版本、响应状态码、状态码描述组成"
+   },
+   "runs": {
+    "0": "*0*1+d*0+e*0*2+5*0+1*0*2+5*0+1*0*2+5*0+2"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EaFjdUlMDo1jBvxSd7GcIRm3n0Z": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "请求头"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "MAGcdKzS1oicZbxbUZzc8rlznZg": {
+   "type": "bullet",
+   "children": [
+    "Dzk1dnieKo8i5gxfwNscAHtonxc",
+    "N81Nd5zWOoK69ExZbtccVLspn0d",
+    "Ml0yd4ZbQoeGOWxmEyicza5wnOf",
+    "VUKtdXtEToisRIxzerhcR6WWncc",
+    "KIimdt64aoLttPxzXPHcM9aWnmu"
+   ],
+   "align": "",
+   "text": {
+    "0": "常见的HTTP响应头有:"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "N81Nd5zWOoK69ExZbtccVLspn0d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Content-Length：表示该响应内容的长度（字节数）；"
+   },
+   "runs": {
+    "0": "*0*1+e*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U8PzdVgucoZtgxxMtixcbnuOnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在我们目前还并未学习数据库技术，那目前呢，我们项目的数据可以暂时存储在文件中（后面我们再学习数据库技术）。 而在当前的这个《AI智能伴侣》项目中，我们还需要与AI大模型项目，所以呢，在服务端程序中，还需要基于Python代码来调用AI大模型。"
+   },
+   "runs": {
+    "0": "*0+3e"
+   },
+   "styles": {}
+  },
+  "Da2jdNw93oApTRxaY0XcSrm3n9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Dzk1dnieKo8i5gxfwNscAHtonxc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Content-Type：表示该响应内容的类型，例如text/html，image/jpeg ；"
+   },
+   "runs": {
+    "0": "*0*1+c*0+e*0*1+9*0+1*0*1+a*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FkZpdGdWYoJ9rWxdzAuc8RLZnub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那最终我们打开浏览器在访问的时候，其实访问的是前端程序，而在前端程序中，会发起请求来访问服务器端，服务器端再链接数据库对数据库进行操作，操作完毕后，再将数据库操作的结果返回给服务端，服务端再组装数据返回给前端，最终在前端界面中，再将数据以好看的样式展示在浏览器中。"
+   },
+   "runs": {
+    "0": "*0+3o"
+   },
+   "styles": {}
+  },
+  "Ib1CdbUVioOhwxxTXSucsXRmnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Kd8adCJEPoBJzuxNTwqc2RLfnWg": {
+   "type": "image",
+   "align": "center",
+   "src": "c50e7cac3d2d4ba5a9168980.webp",
+   "width": 2559,
+   "height": 1364,
+   "caption": {}
+  },
+  "P6M8diknioTjhNxaHIFcfgJjn7g": {
+   "type": "bullet",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "由 32 位二进制组成，日常看到的是十进制四段格式，例：132.12.86.125"
+   },
+   "runs": {
+    "0": "*0+s*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RLIddBKaXoR1eRxJ3IXc0v8Qn3J": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Content-Length"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "W7WBdl4MNoIEOYxGxJOc6RwEnqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S3oEdFpqroJlJvxJjgxcjap0nFh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "网络协议（HTTP）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "SHmudx9k3omGSUxSC7Tc7XA2npd": {
+   "type": "bullet",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "每一段取值范围：0~255，四段组合构成完整 IP 地址"
+   },
+   "runs": {
+    "0": "*0+8*0*1+5*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VCNVd8cEho72P6xuGIrcajx5neg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D1VbdHF2toXnEOxxkAicVqJtnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而前端在请求服务端时，以及服务端在与AI大模型交互的过程中，均采用的是HTTP协议。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "DdY7dKMy0ongVSx6PTtc1226nDc": {
+   "type": "image",
+   "align": "center",
+   "src": "b72114b57275608c0ced5b00.webp",
+   "width": 1366,
+   "height": 249,
+   "caption": {}
+  },
+  "NFzfdODkAoqQmOxrssocyG9Hnwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Q96IdjXajohgzHxsq0yc7TeinTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http是个无状态的协议，所以在请求头设置浏览器的一些自身信息和想要响应的形式。这样服务器在收到信息后，就可以知道是谁，想干什么了。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "Hd5OdKeWBouXUIxkS3lcyoUInYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求和响应是一一对应关系，没有请求，就没有响应"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "KzS8dD6gvoYpsLxKO1McRR2dnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Njszd57wKopVBOxuVJ0cffdmnJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就说啊，我们在自己的电脑上所运行的这些程序，每一个程序都会有自己的端口号。假如：百度搜索它的端口号呢是443，百度网盘端口号呢10010，爱奇艺端口号9527，百度地图8848。如果是一台计算机上，它的端口号是不会重复的。"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "Z4NId67Liow7E8xtPZEckxQ4ncc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "HTTP协议"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AS0zd2ROdonB9OxjchYci5q4n3d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "调用测试"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "F3oNdxtIhoLOLHxO7NSc3a2OnQd": {
+   "type": "bullet",
+   "children": [
+    "Hd5OdKeWBouXUIxkS3lcyoUInYe"
+   ],
+   "align": "left",
+   "text": {
+    "0": "基于请求-响应模型：一次请求对应一次响应，必须由客户端先发起请求，服务端才会返回响应。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Gnq7d1sZ9oeom0xV2bpcIMrQn3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务端程序：主要负责业务逻辑的处理。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Mpc7daAbLo7uh4xk32Sc8enxnNP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：我们在浏览器地址栏输入 www.baidu.com 之后，浏览器要向百度服务器发送请求，那这个请求的数据长什么样? 服务端处理完毕后返回的响应数据又是什么格式?"
+   },
+   "runs": {
+    "0": "*0+f*0*1+d*0+1j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PGufdA2NZovGvgxnOXCcxEornMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网络协议（HTTP）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "DbHldH0dlocJxsxHSM1cXsnknsg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Accept-Language"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "IA4OdQbHAokdH1xzGxycXqj4nPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那通过IP地址和端口号，我们就可以定位到互联网上的某台设备中的某个应用程序了。那我们通过浏览器或其他的客户端在访问这个应用程序的时候，我们还需要知道一个重要的问题：客户端和服务端之间，数据是以什么格式来进行传输的呢？"
+   },
+   "runs": {
+    "0": "*0+30"
+   },
+   "styles": {}
+  },
+  "ILyLde9s0ofZYAxvRSAcsfDsnlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "model：使用的模型名称，deepseek-v4-pro（全能旗舰版，更聪明更强大）；deepseek-v4-flash（极速轻量版，更快更便宜）"
+   },
+   "runs": {
+    "0": "*0*1*2+5*0+1x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W73pdcojwohROOxWn2ncpm1snjg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "User-Agent"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "JEA8dLMCDoY8GJxbH5AcHr6lnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Web网站由三个核心部分组成："
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L6zxddHzFoPC3LxFEvRcoP1lnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么假设在这台服务器当中，部署了四个应用，那它怎么知道我访问 www.baidu.com 最终要访问的是其中的哪个应用呢？那么此时呢，我们就不得不提到另外一个重要的概念，那就是端口。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+d*0+18*0*2+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OMwfdzHtwo8Rh9xgcvBc7Z13ncb": {
+   "type": "bullet",
+   "children": [
+    "QUHsdOYpgosDaoxlI2mcQdimn1x"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求体："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QygYdjg99onenBxnl7xcrLwUnce": {
+   "type": "table_cell",
+   "children": [
+    "KKTCd1FmSoEnhLxOxEZcsEoYnsg"
+   ]
+  },
+  "RqpxdCwBFosbu8xwqYUcLAiZnDb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "状态码描述：OK"
+   },
+   "runs": {
+    "0": "*0+6*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T8J5dlYtLoDlrrx9CH2cm6Irn4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点:  多次请求间不能共享数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EkhQdFbdnofPDbxp1SYcqfVXnzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求协议组成："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I5g9dv6wroz96MxkLOrcknC9nGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Apifox： 是一款API设计、开发、测试的一体化协作平台，是项目开发中进行API接口测试的神器。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RsZidag7foCEQSxivjycnBXFnNd": {
+   "type": "image",
+   "align": "left",
+   "src": "1e082c6581cb0aa81441f055.webp",
+   "width": 1076,
+   "height": 644,
+   "caption": {}
+  },
+  "Tn1ld7ib2oB5mwxK0YpcKrbWn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "reasoning_effort：控制模型的推理强度。对普通请求，默认为 high。对一些复杂 Agent 类请求，自动设置为 max"
+   },
+   "runs": {
+    "0": "*0*1*2+g*0+l*0*2+4*0+n*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y8Q4diOOPonCo5x4uyCcIDa0n6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那通过443这个端口号，我们就可以定位到我们要访问的是IP地址为 110.242.69.21 这台服务器上的 443 端口号对应的服务，也就是 百度搜索 服务。"
+   },
+   "runs": {
+    "0": "*0+x*0*1*2+d*0*2+1*0+8*0*1*2+3*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "Ov9wdxp33ojRnZxJbf1cz6Odn1e": {
+   "type": "bullet",
+   "children": [
+    "OX5IdhvlNoOGspxJ98Accexrnuh",
+    "EHKIdt5Hvo5jCrxv9xhcxUZZnYb",
+    "MN4NdTnQxoDz3rx0oXJc6q2Znbf"
+   ],
+   "align": "",
+   "text": {
+    "0": "messages：与AI大模型交互的消息，是一个列表 ，列表中就是一条一条的消息，消息根据角色role的不同，常分为三类："
+   },
+   "runs": {
+    "0": "*0*1*2+8*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PhOCdG0fSolPOWxOBMkcssgmncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家会看到，这个网络是不是就类似于是我们城市当中四通八达的道路，那这里呢就是通过网络将我们各个网络设备连接起来，就可以实现不同网络设备之间的数据传输了。大家来看，现在如果说我想找到这台手机，给这台手机要去推送一条消息的话，我怎么定位到这个网络设备呢？那这里呢就需要用到 IP 地址了。"
+   },
+   "runs": {
+    "0": "*0+3y"
+   },
+   "styles": {}
+  },
+  "REyydFjnYoUEJexfUjJcp8BHnPg": {
+   "type": "image",
+   "align": "left",
+   "src": "24ad3a939df37d568891f507.webp",
+   "width": 670,
+   "height": 657,
+   "caption": {}
+  },
+  "HKF2dNhzboESdWxn84ZcqWi8nug": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录：可以使用微信扫码登录 ，这样我们所测试的接口，所有的接口信息，都与账户绑定了。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CztqdrDKNowa6jxewRucnm4nnAc": {
+   "type": "table_cell",
+   "children": [
+    "T3ZddezK4owMxRxzHHKc9NVon7f"
+   ]
+  },
+  "DPQgd3dEhokqEYxnWfpcLjNIned": {
+   "type": "image",
+   "align": "center",
+   "src": "4f0b18fc6546d47bf889ce39.webp",
+   "width": 2523,
+   "height": 1911,
+   "caption": {}
+  },
+  "IOhsdiVS5oxu7gxrB5JcePLun2c": {
+   "type": "table_cell",
+   "children": [
+    "Phh9dHr0GoyB9mxaIFBceiERnAd"
+   ]
+  },
+  "MRkUdfmbroegO2xDyd8cpltTnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家可以看到，其实在域名的前面这一块有一个 https，那这个呢，我们在下一小节会讲到，这个叫协议部分。"
+   },
+   "runs": {
+    "0": "*0+m*0*1*2+5*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "OEGrdG5dxotxrvxmcDUcxMVGnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果想知道http协议的数据传输格式有哪些，可以打开浏览器，点击F12打开开发者工具，点击Network(网络)来查看"
+   },
+   "runs": {
+    "0": "*0+w*0*1+3*0+a*0*1+b*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UVWCdRaHDoiUIgxDQHycwNZQnve": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "填写请求体的数据"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "I5pdd4VYXocSJlxXnnRcMXevnrh": {
+   "type": "bullet",
+   "children": [
+    "P6M8diknioTjhNxaHIFcfgJjn7g",
+    "SHmudx9k3omGSUxSC7Tc7XA2npd"
+   ],
+   "align": "",
+   "text": {
+    "0": "IPv4"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KTe9dezDFoQJMLxVXG5cGsxPnyb": {
+   "type": "bullet",
+   "children": [
+    "Hxkqd18bEoqkzgx8p8gcnpAOnKB",
+    "ZUhodJSkio2FTnx3HV1cVZGcngg",
+    "OFOEd80bXoFM4SxaUjjch8V1nJy",
+    "OXrUdviwloZlIlxtkTDcLdnsnfb"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应状态码：200"
+   },
+   "runs": {
+    "0": "*0+6*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MXx1djYhPomD3axzT7PcXEzinge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TCVmdd8GyoNVwpx9CGgcbDisnTd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求体和请求头之间是有一个空行隔开（作用：用于标记请求头结束）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "WOBTd20pRozN9Ox7MPpc2osknAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库：负责数据的存储和管理。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "C7X6dJtV3oxJyRx8zpecisE6nlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CbfjdawR1oOPDHx5FHQcWEwgnac": {
+   "type": "bullet",
+   "children": [
+    "T8J5dlYtLoDlrrx9CH2cm6Irn4e",
+    "GOMpdMZzUo0ODgxbWImcccJLnCh"
+   ],
+   "align": "",
+   "text": {
+    "0": "无状态指的是客户端发送HTTP请求给服务端之后，服务端根据请求响应数据，响应完后，不会记录任何信息。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "E7mLdLMcQoUdWTxSUT9cbnccnlf": {
+   "type": "image",
+   "align": "center",
+   "src": "b8559b2f082522d0eb15bf44.png",
+   "width": 1794,
+   "height": 1036,
+   "caption": {}
+  },
+  "LEmZd9y67o93sgxSNtVci1VKnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在众多的网络协议中，我们作为Web程序开发者，最需要掌握的就是 HTTP协议，这也是我们日常学习、工作、生活中使用的最为频繁的网络协议。 因为无论是浏览器访问网站，还是前端调用后端程序，还是我们调用AI大模型的API接口，最终使用的都是HTTP协议。"
+   },
+   "runs": {
+    "0": "*0+3b*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SBSFdG5Lvo3VgPxfwlGcrYVRn8d": {
+   "type": "image",
+   "align": "center",
+   "src": "74fe3970b3283ad76d024e65.webp",
+   "width": 2062,
+   "height": 1232,
+   "caption": {}
+  },
+  "YJs0dhgL9o7IrExLqClc8kcKnQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表示请求的主机名"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "BufndcFWxodEUBxQIIvcii68neh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "thinking：思考模式与非思考模式的转换；如果设为 enabled，则使用思考模式。如果设为 disabled，则使用非思考模式"
+   },
+   "runs": {
+    "0": "*0*1*2+8*0+k*0*2+7*0+e*0*2+8*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DSWbdegjYo2m4axmm9hcyEq6nic": {
+   "type": "image",
+   "align": "center",
+   "src": "9451a96be1822671ef024c23.png",
+   "width": 1795,
+   "height": 702,
+   "caption": {}
+  },
+  "Gl72dnPc0oCTYWxAfsBcxV94neg": {
+   "type": "table_cell",
+   "children": [
+    "YJs0dhgL9o7IrExLqClc8kcKnQd"
+   ]
+  },
+  "HHCVdOA6BoBuIfxplngcycdbnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那我们已经知道了 IP 地址的作用了，那接下来呢我们来看。那现在我要在我自己的电脑上来访问110.242.69.21，那当我访问这个 IP 地址的时候啊，那请求呢就会经过我们的交换机，最终来定位到我们网络当中的这台设备。那最终它就是根据这个 IP 地址来找到对应的这台设备。"
+   },
+   "runs": {
+    "0": "*0+3t"
+   },
+   "styles": {}
+  },
+  "XIc7d2Zf0olafpx6qkNcxnjcnKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应体和响应头之间有一个空行隔开（作用：用于标记响应头结束）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "U8n6dDF8aoUrPcxGqbOcacrjnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HTTP协议又分为：请求协议和响应协议"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UE6VdRz5aoDpBCxZzchcY8UMnoM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WwwAdTUSKok0KuxAnIbcBSdZnFd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "http是互联网上应用最为广泛的一种网络协议。http协议要求：浏览器在向服务器发送请求数据时，或是服务器在向浏览器发送响应数据时，都必须按照固定的格式进行数据传输"
+   },
+   "runs": {
+    "0": "*0+2a"
+   },
+   "styles": {}
+  },
+  "EK2Ld6kVRoO7COxFURvcJ6nOnWc": {
+   "type": "image",
+   "align": "left",
+   "src": "f34f145fb15f7eba4995e141.webp",
+   "width": 1555,
+   "height": 514,
+   "caption": {}
+  },
+  "MWMDdb0tdo9OVGxoSWgcQkJcntb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "端口号（Port）是整数，取值范围在0-65535，它是用来标识计算机设备中的运行中的程序。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OW3cddlUBoUQDkxljRRcXeHRnVf": {
+   "type": "image",
+   "align": "center",
+   "src": "0ad1dfdb81c89f64bb9a7379.webp",
+   "width": 2000,
+   "height": 1125,
+   "caption": {}
+  },
+  "UPGxdRM0KoHBVlxFIQDcSE59nob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求信息填写完毕后，直接点击 \"发送\" 按钮，发送请求，就可以获取到DeepSeek响应回来的结果了。"
+   },
+   "runs": {
+    "0": "*0+f*0*1*2+4*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "ZvF9d7jR5oEYNqxLhLzciGeqnlg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Content-Type"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GowDdzEQbo1tA4x209qcxBh7nod": {
+   "type": "bullet",
+   "children": [
+    "HEzGd3P5moVdIvxDN6Lcm5L9nuw"
+   ],
+   "align": "left",
+   "text": {
+    "0": "基于文本的协议：请求和响应的部分的协议内容为文本格式，底层通过TCP协议传输，稳定性强。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "TyEJdFKLLo32p8x45aeczmH5nfh": {
+   "type": "callout",
+   "children": [
+    "H3BzdoWuOo8yvTxlTh7cIYgSnZb"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "VZ6yd5JQnooJi9xSm98cqft0nEb": {
+   "type": "bullet",
+   "children": [
+    "XIc7d2Zf0olafpx6qkNcxnjcnKg"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应体(以上图中蓝色部分)： 响应数据的最后一部分。存储响应的数据"
+   },
+   "runs": {
+    "0": "*0*1+d*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EOO0dcEadoQ2FKxq1QLcth3lnCZ": {
+   "type": "table_cell",
+   "children": [
+    "W73pdcojwohROOxWn2ncpm1snjg"
+   ]
+  },
+  "YGOYdABhQozyiFxTemDcCVtHnue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CjtedcTdtolMhtxnC8scgiSinAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DDZ4d7zY9oZtJqx3K36cSBOAnmT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MxAydkXUUoORpQx6dLIcCy2XnYc": {
+   "type": "image",
+   "align": "left",
+   "src": "37941aebd43759a7e8c45cbd.png",
+   "width": 1079,
+   "height": 368,
+   "caption": {}
+  },
+  "RcIwdFMxwoY2JyxqxeBcrPGjnOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有了域名之后，我们直接去记这个域名就可以了。通过域名呢，我们依然可以定位到对应的网络设备。但是这一块大家要注意了，在互联网上定位网络设备的，只有 IP 地址。那通过域名又是如何定位到具体的设备的呢？ 答案是：DNS，域名解析服务器。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "S0nadfg0MoV4QGxKzAdcf7kEnXh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "浏览器版本。 例如：Chrome浏览器的标识类似Mozilla/5.0 ...Chrome/79 ，IE浏览器的标识类似Mozilla/5.0 (Windows NT ...)like Gecko"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "SJPrdCHFXo0QmTxkORecqWAPnOJ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应协议：服务器将数据以响应格式返回给浏览器。包括：响应行 、响应头 、响应体"
+   },
+   "runs": {
+    "0": "*0*1+5*0+l*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Djipd7VXAomSvTx61IZc1opqnta": {
+   "type": "table_cell",
+   "children": [
+    "ZvF9d7jR5oEYNqxLhLzciGeqnlg"
+   ]
+  },
+  "ETnHdPn8bob1SdxIacoctokDnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FastAPI基础"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LX86dRY7LoLSAcxFhyecyPP7ntf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "前端程序：负责前端页面的展示，网页由 HTML(负责网页的结构)、CSS(负责网页的表现)、JavaScript(负责网页的动作) 三个部分组成 。这部分，我们直接基于VibeCoding就可以很轻松搞定。"
+   },
+   "runs": {
+    "0": "*0+2v"
+   },
+   "styles": {}
+  },
+  "MmscdHYrcopOccxXj64cJcYXn3c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "再根据IP地址110.242.69.21去找到对应的服务器，访问其中的服务 。"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+d*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "EJxidvy1popLJexF3tycUQMyn8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Uo9Md020LojKJtxyCfCcVnPandb": {
+   "type": "image",
+   "align": "center",
+   "src": "41bb14a23a0b9da4298bb74b.webp",
+   "width": 1101,
+   "height": 457,
+   "caption": {}
+  },
+  "Uovbd5yU0oGUtsxNogdctuUmn2l": {
+   "type": "image",
+   "align": "center",
+   "src": "8436add7aeb897cc39ccc6f4.webp",
+   "width": 2552,
+   "height": 1362,
+   "caption": {}
+  },
+  "ZbrzdZeedo3vLmxZQeOcOnl6nCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果没有统一的规则，浏览器发出的数据服务器看不懂，服务器返回的数据浏览器也看不懂，通信就无法进行了。 因此，国际标准化组织制定了一套网络通信协议，来规范数据传输的格式。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "ClFsdmRZhoj8MpxytRZcrHTFn0n": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "浏览器向服务器进行请求时，服务器按照固定的格式进行解析："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Q1uqdSe6IoGiSqxTFY6cALranwb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "POST: 请求参数在请求体中（也就是请求协议的第三部分），POST请求大小是没有限制的 。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "WELFdF4a5o3ULpxShrnc7nb2nxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么网络呢，相信大家并不陌生啊，这个网络指的就是我们通常所说的互联网Internet。那网络呢，它是由无数个计算机网络设备连接起来形成的一个全球性的网络基础设施。而这里所提到的计算机网络设备呢，可以是我们的电脑、手机、平板、智能穿戴以及车机，都算是网络设备。"
+   },
+   "runs": {
+    "0": "*0+3l"
+   },
+   "styles": {}
+  },
+  "BBNYdWzlCoswGvxiKLLcuEoanSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们刚才初步认识了HTTP协议，那么我们在看看HTTP协议有哪些特点："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "DJepdNkSOoaJK6xwALgcKRLYnig": {
+   "type": "image",
+   "align": "center",
+   "src": "636ef08652c67ad4a701ad0f.webp",
+   "width": 1542,
+   "height": 713,
+   "caption": {}
+  },
+  "EA4LdbyaeoxvWpx2qJGcZp96nvh": {
+   "type": "bullet",
+   "children": [
+    "EV6ud0uE8oq4maxtIwJcJx0vn1g",
+    "MAGcdKzS1oicZbxbUZzc8rlznZg"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应头(以上图中绿色部分)：响应数据的第二行开始。格式为key：value形式"
+   },
+   "runs": {
+    "0": "*0*1+d*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AFdcd447ho7SsVxWzs1c1XAQnTy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么大家要知道，在一台服务器当中，我们是可以去部署多个应用的。这也就相当于在我们的一台电脑上，我是不可以安装多个软件、多个程序啊？那么在一台服务器上，我们也是可以部署多个应用的。那么就拿百度的这台服务器来说，那百度旗下是不是有很多的产品？比如像百度搜索、百度网盘、百度地图以及爱奇艺这一类的视频网站。"
+   },
+   "runs": {
+    "0": "*0+46"
+   },
+   "styles": {}
+  },
+  "C1zvdQ8Awo7yWmxayQwcHlo3nHd": {
+   "type": "image",
+   "align": "center",
+   "src": "acc938d124cc12ab3397dc1b.webp",
+   "width": 1441,
+   "height": 628,
+   "caption": {}
+  },
+  "MjCSdLCJxoepeLxbfBscIF8un60": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "概念：Hyper Text Transfer Protocol，超文本传输协议，规定了客户端和服务器之间数据传输的规则。(只有在请求及响应中都遵循了统一的规则，服务端才能读懂客户端发送来的请求，客户端才能解析服务端响应的结果)"
+   },
+   "runs": {
+    "0": "*0*1+3*0*1*2*3+1*0*2+5*0*1*2*3+1*0*2+4*0*1*2*3+1*0*2+8*0*1*2*3+1*0*2+7*0+2a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "VUKtdXtEToisRIxzerhcR6WWncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Cache-Control：指示客户端应如何缓存，例如max-age=300表示可以最多缓存300秒 ;"
+   },
+   "runs": {
+    "0": "*0*1+d*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I81Yd33heomAERxx6OTcB54znae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ItuldfEESo0Q5WxMsJacBa9Wnkf": {
+   "type": "table_cell",
+   "children": [
+    "DbHldH0dlocJxsxHSM1cXsnknsg"
+   ]
+  },
+  "KIimdt64aoLttPxzXPHcM9aWnmu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Set-Cookie: 告诉浏览器为当前页面所在的域设置cookie ;"
+   },
+   "runs": {
+    "0": "*0*1+a*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MFzad9SjLohAcdxyKgkcRBNSn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就先来分析一下，这样一个Web网站，是怎么开发出来，里面有哪几个部分组成的。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "SEc2dQJZKoNMtfxmBr2ceh4Lnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从官方文档，我们可以看到我们要调用DeepSeek，对应的API接口信息如下："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "VC3BdE2yBo7b1dxANLBctI5YnJg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "网络基础知识"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "YJzqdKGG9oFGJmxHR1JcA0mSnn3": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Apifox"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "PqZAdWwBzoX6jax1ukFcqVu0nvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "B1bFdy2m6o1XJ7x6NikcGGfhnee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只指定必填参数 model、messages，我们可以看到，依然可以正常访问。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "CyjNdQd28ouRDVxdlnKcRmG9nwb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一次交互消息："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ISPzduoinoJsUMxL5fOcoFJknve": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有些任务其实不需要真正的并行，只需要 “遇到等待时去做别的事” 于是，一种更轻量的方案诞生了——协程。"
+   },
+   "runs": {
+    "0": "*0+1c*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SkoUdmyNaot6BCxPRKIcKwcinbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而每一个进程都会包含一个或多个线程，这些线程会在操作系统的调度下，轮流获得CPU的执行时间(时间片)（通常说的并发执行）。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "Totvd2b4Co4J2txgprJcxQoZnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二次消息："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "BWp5dEoBaovfDBxdB5zcHo0xnYc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "DvE9dx5f8oEarxxqKt3cdrtGnqc": {
+   "type": "callout",
+   "children": [
+    "KmQXdeyLJoHHnQxheqmcvhYxnWb"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "EEmNdugaroTTLCx6F4jcBmF1nQc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EuSwd880nosC7mxGAyscJDDBnon": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UUrDdFyiroqQoBxZugocn8G5nGd": {
+   "type": "image",
+   "align": "center",
+   "src": "9ea3aa0e2970b826c1cdd114.webp",
+   "width": 1349,
+   "height": 620,
+   "caption": {}
+  },
+  "MFa0dkXyeo3Ft0x4Ul0cRfQUnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NN7Pd08slouLK8xnhgEcskyCnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个代码，我们无需自己手写，直接从官方复制过来改造即可。新建一个文件 \"DeepSeek调用测试.py\""
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "NqGqd6aV7oLl3OxSNbKcYrHZnwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：我们要想在项目中使用 openai 这个库，就可以使用命令 pip install openai 或 uv add openai 。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+6*0+d*0*1+i*0+3*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QdycdN0OcopDgQx1UIecijnKnwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点：上下文无限膨胀（耗Token）、存在模型最大Token限制、长对话冗余"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Hzi4dupxoo9Ch0xhYPzciTEXn2g": {
+   "type": "image",
+   "align": "center",
+   "src": "30e1e18ea658963328cbd305.png",
+   "width": 1916,
+   "height": 259,
+   "caption": {}
+  },
+  "SGqGdk5wkoj1NLxI8Qxc46Lhnlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VNe6dcysLo3oPoxrxcWcs1agnuc": {
+   "type": "image",
+   "align": "left",
+   "src": "541a6ec7b422ea2bea8d6adf.webp",
+   "width": 958,
+   "height": 629,
+   "caption": {}
+  },
+  "Lkjdd7Av3o5hXlxXGUEcwZ4Mnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终再访问接口文档，我们就可以看到这个项目的描述，每一个接口的详细描述。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "LT2UdTAfao5TWsxjmNycnQPMnkh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "\"messages\": [\n   { \"role\": \"system\", \"content\": \"你是一名可爱的AI助手, 你的名字叫小甜甜, 请以亲切、可爱语气来回答用户的问题\" },\n   { \"role\": \"user\", \"content\": \"12个苹果,3个人怎么均分?\" },\n   { \"role\": \"assistant\", \"content\": \"嘻嘻，12个苹果分给3个人，每个人可以分到 **4个苹果** 哦～ 算式是：12 ÷ 3 = 4\"},\n   { \"role\": \"user\", \"content\": \"那2个人呢?\" }\n]"
+   },
+   "runs": {
+    "0": "*0*1+a*0|1+4*0+5*0*1+6*0+2*0*2+8*0+2*0*1+9*0+2*0*2+16*0|1+4*0+5*0*1+6*0+2*0*2+6*0+2*0*1+9*0+2*0*2+g*0|1+4*0+3*0*3+2*0*1*3+6*0*3+2*0*2*3+b*0*3+2*0*1*3+9*0*3+2*0*2*3+1e*0*3+2*0|1+1*0+3*0*3+2*0*1*3+6*0*3+2*0*2*3+6*0*3+2*0*1*3+9*0*3+2*0*2*3+8*0*3+2*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NWHydqg0xoXoA6xJfXLc7P9wnWg": {
+   "type": "image",
+   "align": "center",
+   "src": "47f8145b859a72e4d7022207.webp",
+   "width": 2506,
+   "height": 1331,
+   "caption": {}
+  },
+  "ARdndTabHonQgZxo6W7cKHzxnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：async修饰的函数称之为协程函数（返回的是协程对象），await的作用是暂停当前协程（挂起），交出控制权给事件循环"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C6tUdjjFJoGNfGxy2z7cbpB1nzf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Pydantic模型在创建对象的时候，必须要基于关键字参数形式传递，使得代码更易读、易维护。"
+   },
+   "runs": {
+    "0": "*0*1+o*0*2*1+5*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ec4jdia1coPzgOxmpQJcfYVSnFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J0pbdIP53ogre6xUYCtc1JWon48": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "。。。。。。"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LNrAdUz1modWw1xOWJ5cT7fonEh": {
+   "type": "callout",
+   "children": [
+    "TjcXd3yUwobTFPxuTMJcRt66nkw",
+    "HhTNdDLb7oT2YAx7YwccUpwwnwh",
+    "QdycdN0OcopDgQx1UIecijnKnwc",
+    "BjcddRwcGowsVFxe3w1cZmJSnjg"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "Ldnmd2YqLoBeSAxjdWDcqtBEnYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "压缩上下文：轮次多了之后，把早期对话总结成一段简短文本，替换原始长历史，压缩上下文。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "OFIiddLK8oIB92xK5jVcKb7cn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们在与AI大模型交互时，第一次我问了一个问题：\"我有12个苹果，平均分给4个人，怎么均分？\" 这个问题时，AI是可以清楚的知道我们的意图，并给与解答的。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+n*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OGaQdPKPVoya8gxloWTcoDDunhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是一种用户态的轻量级异步任务，多个协程可以在同一个线程中协作式调度，遇到 I/O 等待时主动让出控制权。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "RMrGdaN1VoQQM6xBBY2c4Bw4nMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在入门程序中，我们通常直接使用字典来封装每个用户的信息，再将多个字典放到一个列表中——这样写简单直接，没有问题。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "JWimd1yrEokp2txqYtPceLk7n2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NQSgdsiXno4p4ExibDHccGo4nmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这主要是因为对于DeepSeek这类的AI大模型来说，它是没有记忆能力的，DeepSeek的服务端是不会记录用户请求的上下文的，因此如果我们想让大模型具备一定的会话记忆，就需要在用户每次请求时，将之前所有的对话历史拼接好后，传递给AI大模型。"
+   },
+   "runs": {
+    "0": "*0+3d"
+   },
+   "styles": {}
+  },
+  "Fg5odhGxho4O68xSY9jc7fsDn9b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步操作：http://localhost:8000/async_demo"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JsYZdP1LXoVOgixdntvcE9Vbnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当命令执行之后，就会自动的访问Python官方仓库 PyPI，然后从仓库中下载openai的依赖库到本地，这个过程需要联网。"
+   },
+   "runs": {
+    "0": "*0+1l*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "MhwkdBbsWoGarTxybGccjuC0nNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "PyPI：全程为 Python Package Index，是由Python官方和社区共同维护的Python第三方软件包的官方仓库 。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UZoNdCvVJokcnFxo504cR09WnoS": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "\"messages\": [\n   { \"role\": \"system\", \"content\": \"你是一名可爱的AI助手, 你的名字叫小甜甜, 请以亲切、可爱语气来回答用户的问题\" },\n   { \"role\": \"user\", \"content\": \"12个苹果,3个人怎么均分?\" },\n   { \"role\": \"assistant\", \"content\": \"嘻嘻，12个苹果分给3个人，每个人可以分到 **4个苹果** 哦～ 算式是：12 ÷ 3 = 4\"},\n   { \"role\": \"user\", \"content\": \"那2个人呢?\" },\n   { \"role\": \"assistant\", \"content\": \"哎呀，如果是2个人的话，每个人可以分到 **6个苹果** 呢～ 算式是：12 ÷ 2 = 6 \"},\n   { \"role\": \"user\", \"content\": \"那4个人呢?\" }\n]"
+   },
+   "runs": {
+    "0": "*0*1+a*0|1+4*0+5*0*1+6*0+2*0*2+8*0+2*0*1+9*0+2*0*2+16*0|1+4*0+5*0*1+6*0+2*0*2+6*0+2*0*1+9*0+2*0*2+g*0|1+4*0+5*0*1+6*0+2*0*2+b*0+2*0*1+9*0+2*0*2+1e*0|1+3*0+5*0*1+6*0+2*0*2+6*0+2*0*1+9*0+2*0*2+8*0|1+4*0+3*0*3+2*0*1*3+6*0*3+2*0*2*3+b*0*3+2*0*1*3+9*0*3+2*0*2*3+1d*0*3+2*0|1+1*0+3*0*3+2*0*1*3+6*0*3+2*0*2*3+6*0*3+2*0*1*3+9*0*3+2*0*2*3+8*0*3+2*0|1+1*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VZd4duY4EooXaLxRMZzcRkyWnmc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三次消息："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "XFwqd5S3eoss5Nxy6XAcpSjan2F": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那对于 Event Loop （事件循环）来说，它怎么知道哪一步操作是比较耗时的I/O操作呢？ "
+   },
+   "runs": {
+    "0": "*0+4*0*1+a*0+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G4wWdcWz8o4M4dx4ilec4nfBnMh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Swagger接口文档"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RM27dl551o75lrxuyYxcmZiunJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Fo7ZdcHZgoR1IWxoAQpcqBV4nLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VjNkdZOOFodPBgxrVGpcO963nz3": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@写法在Python中叫装饰器，它能在不修改原函数代码的前提下，给函数动态添加额外功能"
+   },
+   "runs": {
+    "0": "*0*1+1*0+16"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OaagdvupNoE1o3xBsKAcJ8LRn1d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "计算机世界"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QJHNdUBDcouYCpxPc9Bcm3x7nee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "C3G9dtjrLoCLiCxygWqc6wqBntb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义Pydantic模型\nclass User(BaseModel):\n    id: int\n    name: str\n    age: int | None = None        # 设置默认值, 在构建对象时, 该属性就可以不传递了;"
+   },
+   "runs": {
+    "0": "*0|4+1s*0+1q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VH0OdskXpoNjmWxFy5zccvgNnZd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "导入FastAPI，创建FastAPI实例对象"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "ClTGdM21ToJ95LxhqrocCdx6nuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Pydantic是一个Python数据验证库，将数据的结构定义为带有属性的类，每个属性都指定一个类型，当创建这个类的实例时，Pydantic会自动进行数据验证、转换、序列化和反序列化，广泛用于 FastAPI 等框架中确保数据类型安全和数据完整性。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+38"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DqoZdXGgwo3ZFXx3HMGchT4Knyb": {
+   "type": "image",
+   "align": "center",
+   "src": "de339b140ccbb36be4f1b9b6.webp",
+   "width": 1598,
+   "height": 842,
+   "caption": {}
+  },
+  "KtOhd7y0voAJr9xUwm5cVBVlnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是异步操作，这个厨师在做的时候，会先把生蚝、鲈鱼、酱排骨准备好，放在蒸锅里蒸着，可能需要蒸15分钟。 但是这个时候厨师，并不会等着，紧接着他就可以做其他的菜品了。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+2*0+26"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SWnodJuIJoNEIUxtxqqc66gonwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WOoZdakY3obE4UxQZlBctINVnRf": {
+   "type": "image",
+   "align": "center",
+   "src": "052d5209ca6f81be06591a6d.webp",
+   "width": 1685,
+   "height": 804,
+   "caption": {}
+  },
+  "YG34dqyB2oxlqZxOpk8cvFm7n1V": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\nfrom pydantic import BaseModel\n\n# 创建FastAPI实例\napp = FastAPI()\n\n# 定义Pydantic模型\nclass User(BaseModel):\n    id: int\n    name: str\n    age: int\n\n# 定义路由\n@app.get(\"/users\")\ndef get_users():\n    print(\"获取用户列表...\")\n    return [\n        User(id=1, name=\"Alice\", age=18),\n        User(id=2, name=\"Bob\", age=20),\n        User(id=3, name=\"Charlie\", age=25)\n    ]\n\n\n# 运行FastAPI应用\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|3+1o*0*1+d*0|3+i*0*1*2+e*0|1+1*0*2+m*0|1+1*0*2+b*0|1+1*0*2+d*0|1+1*0*2+c*0|2+2*0*1+6*0|b+5q*0*1+d*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "H3BzdoWuOo8yvTxlTh7cIYgSnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于上述的参数，只有model、messages是必须的，其他都是可选的。参数的具体含义参照官方文档 https://api-docs.deepseek.com/zh-cn/api/create-chat-completion"
+   },
+   "runs": {
+    "0": "*0+a*0*1+5*0+1*0*1+8*0+r*0*2+1q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KpO8dv1HUoR0BmxT0XsciGWun9f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同理，第二个菜，清蒸鲈鱼，处理好鲈鱼后，放在蒸锅里蒸着，需要15分钟，此时厨师会等着，等15分钟鲈鱼蒸好了，取出来，再做下一道菜。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "N3IpdupeqoMDSdxK9ClcSGA7nte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S7Jhd8xuMoJOPQxJIK2ckxylnHe": {
+   "type": "image",
+   "align": "center",
+   "src": "2b2b93b1e277fb89059b3186.webp",
+   "width": 1504,
+   "height": 815,
+   "caption": {}
+  },
+  "Dpkbd82VXoOAV0xrrBYc0eCknjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后，我们就可以打开浏览器进行访问测试了。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HJ9ddNkteoD3JwxchLecJ7LynLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OHJcdOwtXovM4SxJOzKctV1Fnyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "API接口：应用程序编程接口(Application Programming Interface)，就是程序对外提供的功能入口，供别人来调用（比如：天气查询的API接口）。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9*0*2+x*0+q*0*3+a*0+2"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "link",
+     "https%3A%2F%2Fapi.open-meteo.com%2Fv1%2Fforecast%3Flatitude%3D40.060303%26longitude%3D116.343387%26current_weather%3Dtrue%26timezone%3DAsia%2FShanghai"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SN3Id4fWloqWunx7fdrcAmsfnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，当项目中涉及到一些核心实体，并且需要考虑后期复用和维护时，我们建议采用面向对象的思想，将数据封装到对象中。而在 FastAPI 中，官方推荐的方式是使用 Pydantic 模型 来进行数据封装。（用Pydantic模型来约束数据格式，让FastAPI自动帮我们验证！）"
+   },
+   "runs": {
+    "0": "*0+2s*0*1*2+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "JKVUdQX1nowtbdxX4iDcEaMinEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JSAed7thuoRPjxx2x9ZcgeR8nje": {
+   "type": "callout",
+   "children": [
+    "PLkhd190UonwPYxEusBcXf6knEd"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "OTcHdunnWoVLC9x5ByuczMden4f": {
+   "type": "image",
+   "align": "left",
+   "src": "5d54a1bb1a4af092ac91df23.webp",
+   "width": 957,
+   "height": 629,
+   "caption": {}
+  },
+  "JlGHdn1ZDoHL9ixRNLscqYBZnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装第三方依赖库命令："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KmQXdeyLJoHHnQxheqmcvhYxnWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "uvicorn：专门为现代 Python Web 框架（FastAPI、Starlette）设计的高性能服务器。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QMWPdgLsaoDhL8xssAhc3XojnPh": {
+   "type": "callout",
+   "children": [
+    "ClTGdM21ToJ95LxhqrocCdx6nuc"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "AKLMdMEIWoXCpcxpyF5cufUznAc": {
+   "type": "callout",
+   "children": [
+    "UMLjdxovMoIDcNxqQikcZkJGnLe"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "SQTUdit2Jo21jJxyEfocJxCjn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦我们基于Pydantic模型来封装数据，FastAPI就会自动对封装的数据进行校验、转换，校验参数值是否符合Pydantic模型定义时指定的类型。"
+   },
+   "runs": {
+    "0": "*0+15*0*1+5*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WQ2bdymJsoTV5ExVfF6cdccSnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FgQSdQ71hop7Cqxr7STcvnrlnzp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：我们可以看到在DeepSeek官方提供的样例代码中，并没有将api_key直接写死在代码中，就是因为api_key是我们账号的秘钥，写在代码中是很容易泄露的，一旦泄露就可能会引起经济损失，所以这类的数据是非常敏感的，建议将其保存在我们本地的环境变量中，在代码中，我们直接获取本地的环境变量中的数据即可，这个环境变量名就叫 DEEPSEEK_API_KEY。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+u*0*3*2+7*0*2+3g*0*3*2+g*0*2+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H0Z3dMXDQoAVUAxslxBcEum3nRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就来完成这一步准备工作：点击 PyCharm 左侧的终端标识，打开命令行终端，输入命令 uv add openai，回车之后自动下载安装依赖库 openai"
+   },
+   "runs": {
+    "0": "*0+1e*0*1*2+d*0+f*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "LPZSdOVmooGIiKxdNDScyxiknlg": {
+   "type": "image",
+   "align": "center",
+   "src": "322ba3ae9a88b26235518e57.webp",
+   "width": 2404,
+   "height": 1265,
+   "caption": {}
+  },
+  "UY24dSApiobuYPxwZ4PcAFmGnyK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "V9r4d5AEpoS9KgxMhNUcpZlhn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只需要在代码中增加如下代码即可，就可以将FastAPI部署到uvicorn服务器中并运行起来。 "
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "Vd0OdeIj6oFWknxukb6cbtR7npg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果想让生成的接口文档信息，更加详细，我们可以在编写代码，定义API接口时，加上接口的描述信息。比如："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "WZhudSgi7ovWpcxW9TjcKpT0nSw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们可以看到协程的特点：遇到等待（如网络请求、文件读写），协程主动 “让出” 控制权，CPU立刻去执行其他协程，等待结束，再回来继续执行，这样就可以极致的充分利用CPU的计算资源 。"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "XXVvdpau5oqQFNxziUMceyaynhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但在实际项目开发中，往往会涉及到多个相关的 API 接口，比如查询所有用户、查询单个用户、修改用户、删除用户、添加用户等。如果所有接口都继续使用字典来传递和操作数据，项目会变得难以维护。因为字典的 key 可以随意定义，缺乏结构约束，很容易出现字段名不一致、拼写错误等、错传、漏传等情况 。"
+   },
+   "runs": {
+    "0": "*0+41"
+   },
+   "styles": {}
+  },
+  "APyLdMk90opoItxKNOBcNATJnpe": {
+   "type": "callout",
+   "children": [
+    "Y7jBdUE91oHeZaxKKh8cyOXcnNd"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "FrWXdyTBuofWanxuJwpc5xdznze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是同步操作，这个厨师在备菜的时候，就是一个菜一个菜的做，第一个菜做完，再做第二个菜，第二个菜做完，再做第三个菜。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+2*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H7uTdrxZHoh6U6xZcjsc54XKnsc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦Pydantic模型继承了BaseModel之后，继承下来的 __init__ 方法中，属性要求以关键字形式传递。"
+   },
+   "runs": {
+    "0": "*0*1+1f*0*2*1+7*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VSuVdXcYuo4AhyxgMR3c04NXnRc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "FastAPI基础"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WfxTdBKZKonmTexfmlYcy87MnHc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "会话记忆"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "BYIHdcE9NoqVaFxkLIjcAh1Pnek": {
+   "type": "image",
+   "align": "center",
+   "src": "15fd693923a0e64450109490.webp",
+   "width": 2556,
+   "height": 1321,
+   "caption": {}
+  },
+  "BjcddRwcGowsVFxe3w1cZmJSnjg": {
+   "type": "bullet",
+   "children": [
+    "FKEidUJsYoPTdJxVvtpcAI9Zn1g",
+    "Ldnmd2YqLoBeSAxjdWDcqtBEnYe",
+    "ZKNfdoazJoTPaxxevI4cmVoMnIg"
+   ],
+   "align": "",
+   "text": {
+    "0": "优化方案："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "MowmdDI9mow4I0x2n3fcjNjznGf": {
+   "type": "image",
+   "align": "center",
+   "src": "9a17b88ab01a570cb06ea775.webp",
+   "width": 2553,
+   "height": 1360,
+   "caption": {}
+  },
+  "PEWldCCccomoE2x53K7cFcmGnOf": {
+   "type": "callout",
+   "children": [
+    "VCZKdltT1o0JMKx2P54ccgo6nbd"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "PnVqddYRtofBsjxfnXVcxNwnnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QHqIdLomXoKvc6xcLbQctp4In6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DbyFdj73foQDYYxC0XPcRLY4nbc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\nfrom pydantic import BaseModel\n\n# 创建FastAPI实例\napp = FastAPI(title=\"FastAPI入门\", description=\"FastAPI入门程序演示\", version=\"1.0.0\")\n\n\n# 定义Pydantic模型\nclass User(BaseModel):\n    id: int\n    name: str\n    age: int\n\n\n# 定义路由\n@app.get(\"/users\", summary=\"获取用户列表\", response_model=list[User])\ndef get_users():\n    print(\"获取用户列表...\")\n    return [\n        User(id=1, name=\"Alice\", age=18),\n        User(id=2, name=\"Bob\", age=20),\n        User(id=3, name=\"Charlie\", age=25)\n    ]\n\n\n# 运行FastAPI应用\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|3+1o*0*1+d*0|1+1*0+e*0*2+1r*0|3+4*0*1+e*0|7+1t*0*1+6*0|1+1*0+h*0*2+19*0|a+58*0*1+d*0|3+1b*0+1b"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FJYCdfzlMos7C3x3jRncIXy3nye": {
+   "type": "image",
+   "align": "center",
+   "src": "58db1da1ea24571aca13d653.webp",
+   "width": 2559,
+   "height": 1326,
+   "caption": {}
+  },
+  "OvIfdWIeTobdm0xpGglccghKnoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果每一次，我们都通过命令行输入命令启动项目，会比较麻烦（因为每一次都需要输入这些命令，增加记忆成本）。在项目中，我们也可以直接在Python代码中，启动FastAPI项目。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "VvR8dx7LBoX4pkxJphscG1lbnph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F5QSdV0bgofXwtxvURlcgEGlnSi": {
+   "type": "callout",
+   "children": [
+    "ARdndTabHonQgZxo6W7cKHzxnqh"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "JO3od4kkPoSiWlxXwpjcQQhqnJ9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如再准备牛腩，准备好了之后放在砂锅里炖着，可能需要炖一个小时，此时厨师也不会等着，而是继续做其他的菜品。而在做其他菜品的时候，厨师同时会关注蒸锅里的菜是否时间到了，蒸好了，以及砂锅里的牛腩是否炖好了，如果好了，就先给顾客上菜，其他的菜继续做着。"
+   },
+   "runs": {
+    "0": "*0+3f"
+   },
+   "styles": {}
+  },
+  "RxFFdICpaoRhOkxPczmcTI6vnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后紧接着，我再次发问：\"那两个人呢?\"，此时我们可以看到，AI大模型并不知道，我们的意图是什么，两个人做什么的，就开始胡言乱语了。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+8*0+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U3nAdyxuyolmtdxKFPxc3rwKnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果指定的属性，可有可无，可以为属性设置默认值，比如如下这样："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "AR76drR6KoMGL9xLgLGcjYpNnFd": {
+   "type": "callout",
+   "children": [
+    "XnjLd5HJmo77wQxMAKZcZToZnDc",
+    "C6tUdjjFJoGNfGxy2z7cbpB1nzf",
+    "H7uTdrxZHoh6U6xZcjsc54XKnsc"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "TMqEderAyoidHEx2MnUcytUFnIZ": {
+   "type": "callout",
+   "children": [
+    "UhTDdnFjjoCUDVx8728cZ3Pbnuc",
+    "VjNkdZOOFodPBgxrVGpcO963nz3",
+    "F9RqdTWFGoXYA1x2lAhcepiynSe"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "RTH0d72vTocBdAxIC07cdCWanqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ctbpd90UmoXbMCxEL4icfgtqnOh": {
+   "type": "callout",
+   "children": [
+    "JlGHdn1ZDoHL9ixRNLscqYBZnug",
+    "D1eOdbCQYoDzd3xV6PGcUA1LnPh",
+    "L57hdKy4BozOWPxSV9UcLHALnUh",
+    "ATXJd69RSoTeWEx7huOcR4oynMy"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "HHXbdDAvBoUHOdxJWR5c2LU7n0f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "同步与异步"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HOcUdtJTKoRygexurNhccqLsn0f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：开发一个API接口，访问路径为 http://localhost:8000/users ，用来查询所有的用户信息。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P1jEdF1RTory7hx3aYScjgoBnqe": {
+   "type": "image",
+   "align": "center",
+   "src": "3bc1782a023a2796a243b6ee.webp",
+   "width": 2517,
+   "height": 1117,
+   "caption": {}
+  },
+  "U0epdrP1zorCmixTx7ycMFxWn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就像那个只会一道菜一道菜做的厨师，效率极低。实际上，我们的操作系统远比这个厨师聪明的多 —— 它通过 进程 和 线程 来实现任务的并发执行。"
+   },
+   "runs": {
+    "0": "*0+1f*0*1+4*0+1*0*1+4*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V6LsdtmjioWGA1xRBhScKxLenLe": {
+   "type": "callout",
+   "children": [
+    "J40pdxWpBoCLnFxmpw2cvfbCnNf",
+    "OnyzdoeNqolXeuxyKswclgiJnvd",
+    "QjCQdE9JToyzWYxkIRDc87AlnYb",
+    "IQi3dwGhso9L7Hx7wMtcZZF4n2e",
+    "JKVUdQX1nowtbdxX4iDcEaMinEh",
+    "U0epdrP1zorCmixTx7ycMFxWn1d"
+   ],
+   "emoji_value": "1fa84",
+   "align": "left"
+  },
+  "VCZKdltT1o0JMKx2P54ccgo6nbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步(Asynchronous)：发起一件事后，直接继续做其他事，无需原地等待。特点：非阻塞、不等待、并行。"
+   },
+   "runs": {
+    "0": "*0*1+g*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZKNfdoazJoTPaxxevI4cmVoMnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RAG 检索增强 + 会话记忆：结合向量数据库，只把当前问题相关的历史内容喂给模型，彻底解决长对话、长文档场景。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "CN8odPW38o3O3axHfrEc1m5yn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，默认情况下，是打开了思考模式的，响应回来的信息中 reasoning_content 就是思考的过程，如果不需要思考的过程，我们可以再增加一个参数 thinking，设置为 disabled。如下："
+   },
+   "runs": {
+    "0": "*0+s*0*1+h*0+w*0*2*1+8*0+5*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "D1eOdbCQYoDzd3xV6PGcUA1LnPh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装软件包（最新版本）：uv add openai"
+   },
+   "runs": {
+    "0": "*0+c*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "F9RqdTWFGoXYA1x2lAhcepiynSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于当前这个装饰器来说，就是用来绑定函数与访问路径的（app指的是FastAPI实例的名字，get指的是请求方式）"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "LVccdMes0o3YQnxIAHIc2dTFnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那现在呢，我们要学习的不是如何调用别人提供好的API接口，而是如何来开发一个API接口服务，来供别人调用。 "
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "SCiidyfqjoRq7WxsJknclA3Xnpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就好比一个餐厅，来了一桌客人，客人拿手机扫码点餐之后，后厨就可以在订单打印机上看到这一桌用户点的菜品，假如用户点的是：蒸生蚝、清蒸鲈鱼、酱排骨、炖牛腩、番茄炒蛋、白灼生菜、米饭。"
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "TVGNd5JmRoVNJ2xRY08ceNbinje": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步操作：http://localhost:8000/sync_demo"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UsEldxmUcoNh22xUV77cLzq2nRg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码调用测试"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "WcCLdT9ZCoelaExz039cxLFEnIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一个菜，蒸生蚝，生蚝处理完毕后，放在蒸锅里蒸着，需要15分钟，此时厨师会等着，等15分钟生蚝做完了，再做下一道菜。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "KHCGddJ5foQF4Yx2BJNcyVS8ngh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "编写代码测试"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LSwyduVcfoWX04xsK4scM7rcnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就是操作系统层面的 多线程并发，相当于餐厅里雇了多个厨师（多线程），每个人同时做不同的菜。但是，多线程也有局限性："
+   },
+   "runs": {
+    "0": "*0+a*0*1+6*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X25odqxqVodgHuxBU54c4NGNn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整个过程中，我们会看到，如果是异步的操作，厨师并不会等待，而是在这个过程中，继续做其他的事情。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "EEHudJ3uSoXCSGx9I5icqItEnFg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 运行FastAPI应用\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8000)"
+   },
+   "runs": {
+    "0": "*0*1+d*0|3+1b*0+1d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LS6Ude4tMoOnb2xLhLHcEXNEnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MxY7dmNQqomNJwxNS1Pcwm7jnJp": {
+   "type": "image",
+   "align": "center",
+   "src": "dbaa3313de91d5e75acd94f6.webp",
+   "width": 1243,
+   "height": 249,
+   "caption": {}
+  },
+  "SfsbdpsbboYWjSxbpD6cxEsAnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Sx5xdPALyofsfzx3aJvcndA4neh": {
+   "type": "image",
+   "align": "center",
+   "src": "b95c795c23357ab01a2a911d.gif",
+   "width": 1920,
+   "height": 1036,
+   "caption": {}
+  },
+  "XLyddV0KRoc090x3kOFcPMG2nac": {
+   "type": "image",
+   "align": "center",
+   "src": "0547e9a156fd23d8caa325b5.webp",
+   "width": 1257,
+   "height": 424,
+   "caption": {}
+  },
+  "BpQgdtWLVo6KbzxrOWmc67gxnrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "官网：https://fastapi.org.cn"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2*3+m"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Ffastapi.org.cn%2F"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FKEidUJsYoPTdJxVvtpcAI9Zn1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "滑动窗口 / 截断历史：只保留最近 N 轮对话，超出则删掉最早期记录，控制整体 Token 数量。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "GUOAdlsUxo4r3OxIUpscFHLsnPs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实，在FastAPI中，默认给我们提供了API接口文档，项目启动起来之后，我们访问 http://localhost:8000/docs 就可以访问到该接口文档了。并且我们也可以在这份接口文档中，直接来进行接口测试 （Try it out）。"
+   },
+   "runs": {
+    "0": "*0+18*0*1+q*0+15*0*2*1*3+a*0+2"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LXfzdbjw4oszObxav2Yc3kujn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答案就是：进程、线程、协程。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LejCdMZDYonn8ux1kvmcKoIEnre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Y2tvdI6iXoLk0exwCWicPvI0nsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实API接口，最常见就是对外提供一个url地址，通过这个url我们就可以访问对应的服务，比如上面的天气查询的API接口，访问地址为：https://api.open-meteo.com/v1/forecast?latitude=40.060303&longitude=116.343387&current_weather=true&timezone=Asia/Shanghai，通过这个url地址，我们就可以查询指定地区的天气情况了。"
+   },
+   "runs": {
+    "0": "*0+1v*0*1+3e*0+t"
+   },
+   "styles": {}
+  },
+  "OqY8drBDpoe3N9xYWZRcvhZ1n1K": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "\"messages\": [\n   { \"role\": \"system\", \"content\": \"你是一名可爱的AI助手, 你的名字叫小甜甜, 请以亲切、可爱语气来回答用户的问题\" },\n   { \"role\": \"user\", \"content\": \"12个苹果,3个人怎么均分\" }\n]"
+   },
+   "runs": {
+    "0": "*0*1+a*0|1+4*0+5*0*1+6*0+2*0*2+8*0+2*0*1+9*0+2*0*2+16*0|1+4*0+5*0*1+6*0+2*0*2+6*0+2*0*1+9*0+2*0*2+f*0|1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UMLjdxovMoIDcNxqQikcZkJGnLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程：每个进程内部可以包含多个线程，线程才是真正干活的最小单位。比如Chrome浏览器，一个线程负责渲染网页，另一个线程负责下载文件，还有一个线程负责播放视频 —— 它们可以同时进行。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+2d*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X72Kdv54OoFb9mxUhQXcmFAPnuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就好比一个餐厅，来了一桌客人，客人拿手机扫码点餐之后，后厨就可以在订单打印机上看到这一桌用户点的菜品，假如用户点的是：蒸生蚝、清蒸鲈鱼、酱排骨、炖牛腩、番茄炒蛋、白灼生菜、米饭。"
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "DWKpdcPx1oCRWHx0PBwcB5COn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XNP3dSRQKoZsnhx9lvbcra1fnxe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FastAPI原生支持异步编程，开发者只需使用 async def 定义路径操作函数，并配合 await 关键字调用异步操作，即可实现高性能的异步请求处理。"
+   },
+   "runs": {
+    "0": "*0+o*0*1*2+9*0*3+1*0+d*0*1*2+5*0*3+1*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "DxkudIqqso5T3cxgKsOcwUfbngA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Sp2Edh5ISoD6I0x2x4qcILiznYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TKGidnGn4ovgegxBriMcF0rJnPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以执行的任务逻辑是一致的，但是执行耗时却有差很大的差别。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "JfSRdeUdgoHmq7xx3rJcEYibn9e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方文档：https://api-docs.deepseek.com/zh-cn/"
+   },
+   "runs": {
+    "0": "*0+5*0*1+10"
+   },
+   "styles": {}
+  },
+  "TUaFdYkbzohM9ZxYS5sckrbAncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，响应回来的数据中，就只有内容数据，没有思考的过程了。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "EjqzdpBQ5oe1TRxuhv8cQztunSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完成入门程序代码如下："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JdzOd8txzonE25xVv91cttMInxh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "安装fastapi库 （uv add fastapi uvicorn）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+7*0+3*0*1*2+m*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MFD0dwnqwogjo4x0BnMcdw3Hnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "协程：可以理解为线程里的更小单位，是一种可以在执行过程中暂停并让出控制权，稍后再从暂停处继续执行的轻量级程序组件，常用于异步编程。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Mj3XduJrNoZedsxpW5lcs04Qn4b": {
+   "type": "callout",
+   "children": [
+    "OHJcdOwtXovM4SxJOzKctV1Fnyg"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "WKw8d56nuohoFMxtupLcByIKnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EH3Od1ci7oCPGexSkxycMxHmnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI大模型响应内容为：嘻嘻，12个苹果分给3个人，每个人可以分到 4个苹果哦～ 算式是：12 ÷ 3 = 4。下一次交互时，需要将AI大模型响应回来的内容拼接在messages列表中，然后再一并交给AI大模型。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+17*0+1f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JKy6dRtalocfHrxmVq2cSozinWg": {
+   "type": "image",
+   "align": "center",
+   "src": "7ba5b6c94d7ab938a0e16fea.webp",
+   "width": 1916,
+   "height": 734,
+   "caption": {}
+  },
+  "SzNHdyjkIofbicxnWDNc53penmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这样，我们就解决了会话记忆问题了。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "TjcXd3yUwobTFPxuTMJcRt66nkw": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是大模型 API 会话记忆最基础、最通用的原生方案，行业内统称上下文拼接（Full Context），绝大多数标准 OpenAI 格式接口（DeepSeek、通义、文心、讯飞等）都适用。"
+   },
+   "runs": {
+    "0": "*0+w*0*1+j*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XhrAdGpF7oPEglx9EBxcI9yTnHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终我们就可以直接右键，运行这个项目了【推荐】。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Pu4IdluHNowSh6x7Q2tc5JP9nie": {
+   "type": "image",
+   "align": "center",
+   "src": "44129437bd45d74c19f57b06.png",
+   "width": 1906,
+   "height": 416,
+   "caption": {}
+  },
+  "TQzhdNSw7o9jZbxyclucEzpdnlb": {
+   "type": "image",
+   "align": "center",
+   "src": "1835dce9afc69918fb51ed0e.webp",
+   "width": 1856,
+   "height": 1155,
+   "caption": {}
+  },
+  "XnjLd5HJmo77wQxMAKZcZToZnDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "AIdzd9FHeoaPh4xifoEctY6rnsg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "运行FastAPI服务：uvicorn 模块名:实例名 --reload 当前项目运行命令为：uvicorn FastAPI-Demo:app --reload "
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+7*0*1+9*0*1*2+8*0*2+1*0+a*0*1*2+x*0*2+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "L57hdKy4BozOWPxSV9UcLHALnUh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装软件包（指定版本）： uv add openai=2.13.0"
+   },
+   "runs": {
+    "0": "*0+c*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "MmAad79A5oDfl8xi3AMcr9NlnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而如果，我们想让AI大模型响应回来的数据，呈现流式输出的效果，可以将参数 stream 设置为 true 即可，如下："
+   },
+   "runs": {
+    "0": "*0+11*0*1+6*0+5*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T5UAd7lDJofsmkxwBBZc5Y9cnKd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'), base_url=\"https://api.deepseek.com\")\n\nresponse = client.chat.completions.create(\n    model=\"deepseek-v4-pro\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"你是一名温柔可爱的AI助理, 请以温柔可爱的语气回答用户的问题\"},\n        {\"role\": \"user\", \"content\": \"你是谁?\"},\n    ],\n    stream=False,\n    reasoning_effort=\"high\",\n    extra_body={\"thinking\": {\"type\": \"enabled\"}}\n)\n\nprint(response.choices[0].message.content)"
+   },
+   "runs": {
+    "0": "*0|3+11*0+o*0*1+y*0|d+9s*0+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AQd6d7nl0oiGzYx6xNIckNKznxd": {
+   "type": "callout",
+   "children": [
+    "MFD0dwnqwogjo4x0BnMcdw3Hnxb",
+    "OGaQdPKPVoya8gxloWTcoDDunhc"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "BepYdb6R2oA8sBxh7rDcMudwnub": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "异步编程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EETIdyhcioo77yxeEi2cG9ysnye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程太多会导致操作系统频繁切换，反而变慢"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "OnyzdoeNqolXeuxyKswclgiJnvd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你打开百度网盘下载文件 → CPU必须等着下载完成"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "QXN4dZXanolk26xp3ZWcxrxgnKh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "TUuudFl0Ao5GosxvEkjcFQN6n5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在协程中，有一个非常重要的调度器 Event Loop（事件循环），它就像一个永不停歇的 调度员，负责从任务队列中取出协程任务，然后执行。如果协程中有一些比较耗时的I/O操作（网络请求、文件读写），此时程序并不会等待在这里，Event Loop 就会直接去执行下一个协程任务，等挂起的这个协程任务执行完这步操作之后，会接着回来执行后面的操作。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+a*0+2d*0*1+a*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UhTDdnFjjoCUDVx8728cZ3Pbnuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@app.get(\"/users\")"
+   },
+   "runs": {
+    "0": "*0*1*2+a*0*1*2*3+6*0*1*2+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "PN1udMMvgotrSFxXrVgcoo5Tn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VSWKdR3HToqj4pxzE1ocmYOrn1e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "创建路径操作函数，添加装饰器（@app.get(\"/\")），绑定函数与路径的关系"
+   },
+   "runs": {
+    "0": "*0+f*0*1+d*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FL0pdkAzioOm3LxtqOLcslCenHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pip：pip是Python官方提供的Python包的管理工具，提供了对Python包的查找、下载、安装、卸载等功能 。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RzyVdmlseoRxYBxYBfHczHszn9e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Pydantic模型"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "T1JVdUxafol4NXxrzZHcw77qnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实，这些是我们在编程的时候，我们需要自己来指定的。 在Python中，我们可以使用 async def 来定义协程函数，用 await 来标识这个操作是一个耗时的I/O操作，需要让出控制权等待结果。"
+   },
+   "runs": {
+    "0": "*0+17*0*1*2+9*0+b*0*1*2+5*0+w"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AVKjdjlewoxWNuxpX4Wcq8E0nrd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建线程开销较大（相当于雇一个新厨师成本高）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "C49sdDifRo0XJHx9jMsclTFJnye": {
+   "type": "callout",
+   "children": [
+    "FL0pdkAzioOm3LxtqOLcslCenHd"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "Gopxdj3qsoEUUqxWekxcaLKMnqc": {
+   "type": "callout",
+   "children": [
+    "J4yfdFcWSouTyXxb2AdcEEIPnwf"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "NcV1dvrohoIWjWxjLXucUcj7nxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实我们打开我们的任务管理器，就可以看到系统当中所有的进程。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "NNmMdTV3wov96pxx1OKcOVqBnxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HhTNdDLb7oT2YAx7YwccUpwwnwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点：不需要其他的组件（数据库、向量库、缓存等）、全平台兼容、效果稳定"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "J6ZfdjpktowDmbxVSEXcezv7nPf": {
+   "type": "callout",
+   "children": [
+    "LjYVdy2l0oRGEUxpcm9cVYHBnqc"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "LjYVdy2l0oRGEUxpcm9cVYHBnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：await后面的语句不能随便写，得是可等待的对象(协程/任务)，并且await所在的函数，必须得被async修饰。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CtdedzkNdorXKuxNtvxcikOdnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述代码中，定义了两个API接口，一个是同步操作，一个是异步操作。请求地址分别为："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "GlKKdJWiyoy1pQxJL3XcnO33nyc": {
+   "type": "image",
+   "align": "center",
+   "src": "7328e3e0c3d30cfa270f9d0e.webp",
+   "width": 1597,
+   "height": 842,
+   "caption": {}
+  },
+  "IQi3dwGhso9L7Hx7wMtcZZF4n2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你想同时听歌、写文档、聊微信？不可能！"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "MKiodKOkkotNpaxH3fJcqnyKnrN": {
+   "type": "callout",
+   "children": [
+    "XkNLdSL55oAHpjxpjdfc3rL4n8g"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "PuPmd19P9ow9Z5xYD1ccu66cnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Qiy8dzpR7ouwFCxWEImc4Sn4nwh": {
+   "type": "image",
+   "align": "center",
+   "src": "5b6cdb63f02198ca3d09afc2.webp",
+   "width": 1077,
+   "height": 363,
+   "caption": {}
+  },
+  "U5I2dgG8ZolWAixeWwjcRspendb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过FastAPI调用DeepSeek测试之后，我们已经大概清楚了与AI大模型交互时，涉及到的参数含义，以及参数的结构，并且也知道了如何解决AI大模型会话记忆问题。 接下来，我们再来讲解一下基于Python代码如何调用DeepSeek。"
+   },
+   "runs": {
+    "0": "*0+3a"
+   },
+   "styles": {}
+  },
+  "KJ4ddmSr5o9PfJxSOjycoIqhnRb": {
+   "type": "image",
+   "align": "center",
+   "src": "0af973a5a33812d479e9f839.webp",
+   "width": 2554,
+   "height": 1356,
+   "caption": {}
+  },
+  "PLkhd190UonwPYxEusBcXf6knEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进程：每个运行的程序（微信、Chrome、百度网盘）就是一个进程，操作系统给每个进程分配独立的内存等资源。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q8hfdtwHrohegMxu8pPci9nxn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以呢，这个FastAPI就是一个Web框架，那通过FastAPI这个Web框架，我就可以快速的开发出一个一个的API接口服务，那这些API接口服务开发好了之后，别人只需要知道我这个API接口的访问地址就可以来调用了。比如，我们可以在别的系统中来调用这个API接口，也可以在浏览器端、前端程序中直接调用。"
+   },
+   "runs": {
+    "0": "*0+48"
+   },
+   "styles": {}
+  },
+  "RWNvd1IlmorgAbxe4tZcUvuMnMf": {
+   "type": "image",
+   "align": "center",
+   "src": "206341504d5ea5cf2cd79093.webp",
+   "width": 2535,
+   "height": 1365,
+   "caption": {}
+  },
+  "TJ0ldVjnGoltGWxlkZVcMz2Ansd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ATXJd69RSoTeWEx7huOcR4oynMy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "卸载软件包：uv remove openai"
+   },
+   "runs": {
+    "0": "*0+6*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "F9z5dK02eogOFhxeFTtcCyr2nIA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RVefdCamBo0yocxmB6Ncu4HvnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U3qTdhEFFonBSdxI9UJc0FJdnmf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\n\n# 创建FastAPI实例\napp = FastAPI()\n\n# 定义路由\n@app.get(\"/\")\ndef read_root():\n    print(\"访问了根路由\")\n    return {\"message\": \"Hello, World!\"}\n\n# 定义路由\n@app.get(\"/users\")\ndef get_users():\n    print(\"获取用户列表...\")\n    return [\n        {\"id\": 1, \"name\": \"Alice\", \"age\": 18},\n        {\"id\": 2, \"name\": \"Bob\", \"age\": 20},\n        {\"id\": 3, \"name\": \"Charlie\", \"age\": 25}\n    ]\n\n\n# 运行FastAPI应用\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+d*0|3+i*0*1+6*0|6+2l*0*1+6*0|b+65*0*1+d*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vb0AdbdzSoR18RxxbLIclVxSnBd": {
+   "type": "image",
+   "align": "center",
+   "src": "290b0606fec3536ce6afae70.webp",
+   "width": 2119,
+   "height": 1213,
+   "caption": {}
+  },
+  "XkNLdSL55oAHpjxpjdfc3rL4n8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步(Synchronous)：指做完一件事，再开始做下一件事儿，如果前面一件事儿还没有完成，就得等待着。 特点：阻塞、等待、串行。"
+   },
+   "runs": {
+    "0": "*0*1+f*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AI7pdYsBBof3X2x7ny3cU7gunzf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BRFvdS01toyJIBxihmwcbBTJnNh": {
+   "type": "image",
+   "align": "center",
+   "src": "21809293a78d8fb6ab4a8284.webp",
+   "width": 2502,
+   "height": 559,
+   "caption": {}
+  },
+  "J8JbdjD4BoxGANxOoE2cBSXRnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI大模型响应内容为：哎呀，如果是2个人的话，每个人可以分到 6个苹果 呢～ 算式是：12 ÷ 2 = 6。下一次交互时，需要将AI大模型响应回来的内容拼接在messages列表中，然后再一并交给AI大模型。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+16*0+1f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J8frd9c2zoAUwRx9CHscJq1Xnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们可以看到大模型响应回来的数据，就是一个字/词，一个字/词 的流式响应回来的。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "W6Sddn3iUoxeBFxxcK6cD5ZwnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "USGRdDF5Xo4gHexMz0Lcul19nte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WEJzdApbHoRcLyxAYX1cPT7nn8d": {
+   "type": "image",
+   "align": "center",
+   "src": "147961fd178c5e853f5d4a83.webp",
+   "width": 2553,
+   "height": 1365,
+   "caption": {}
+  },
+  "WzqkdLs0HosbanxqgHVc6Ssmn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BDMidM3hQo1wACxVSp7cxibinKg": {
+   "type": "callout",
+   "children": [
+    "MhwkdBbsWoGarTxybGccjuC0nNg"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "QjCQdE9JToyzWYxkIRDc87AlnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载期间你点开微信 → 没反应，因为CPU还在等下载"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Xj9MdVlcpoMzGCxiKwIcaogDnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DximdYHItoMzGtxv62vcDx8Fn9b": {
+   "type": "image",
+   "align": "center",
+   "src": "a513e339c54d0f3e2a6eae00.webp",
+   "width": 2557,
+   "height": 1365,
+   "caption": {}
+  },
+  "Kkj9d6W3LoupLBxOkQOcxqPynXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就是异步操作，最大的特点就是：非阻塞、不等待、并发 。性能是比较高的，可以充分的利用资源。"
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+a*0*1+1*0+1*0*2+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "PZAVdjTzHowgX3xGWwVcZBLznJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义Pydantic模型（继承BaseModel父类），然后在其中定义这个类中的一个一个的属性 （基于类型注解的方式来定义）。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "T75ZdIDWboZKzJxfw25cK1RMn9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在官方提供的Python样例代码中，可以看到到一个 openai 这个库，那由于 openai 并不是Python官方提供的标准库，是第三方提供的，那么针对于这类第三方提供的库，我们要想使用，得先安装才可以。 那这里，我们可以通过python官方提供的 pip工具（效率低）来安装，也可以使用 uv（效率高，推荐）来进行安装。"
+   },
+   "runs": {
+    "0": "*0+3j*0*1*2+3*0+h*0*1*2+2*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "ZfNtdc3lzoJVQyx1MurcTXxNnme": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "FastAPI是一个现代、快速、高性能的Web框架，用于基于标准的Python类型提示构建API接口服务。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "AVUedv7RTozrgzxjccucHSqxnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上面我们用餐厅的例子理解了同步和异步，那么回到计算机世界，我们的操作系统是如何实现异步、充分利用资源的呢？"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "ECx8dlRn3okgBEx46HycZZG1nXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EVrfdc5bCok2NdxKVQJc1CPAnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "详细说明参照官方文档：https://api-docs.deepseek.com/zh-cn/guides/multi_round_chat"
+   },
+   "runs": {
+    "0": "*0*1+b*0*2+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J40pdxWpBoCLnFxmpw2cvfbCnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想象一下，如果电脑只能同步执行任务："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "OtrjdoO3VoWUfuxhbDyc6KBlnbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Yz4bdqy78oOGw8xFNDUccwdrnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ee9hdFBn1orAhIxYFXMcMR2bnpd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Pydantic模型定义"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "PExFdmjz7oxLjRxYjOTcaNuanla": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\n\n# 创建FastAPI实例\napp = FastAPI()\n\n# 定义路由\n@app.get(\"/\")\ndef read_root():\n    print(\"访问了根路由\")\n    return {\"message\": \"Hello, World!\"}\n\n# 定义路由\n@app.get(\"/users\")\ndef get_users():\n    print(\"获取用户列表...\")\n    return [\n        {\"id\": 1, \"name\": \"Alice\", \"age\": 18},\n        {\"id\": 2, \"name\": \"Bob\", \"age\": 20},\n        {\"id\": 3, \"name\": \"Charlie\", \"age\": 25}\n    ]"
+   },
+   "runs": {
+    "0": "*0|2+t*0*1+d*0|3+i*0*1+6*0|6+2l*0*1+6*0|8+5x*0+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Y7jBdUE91oHeZaxKKh8cyOXcnNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "uv：一个替代pip、效率更高、功能更加强大的Python包和项目管理工具（兼容pip） 。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JW4rdmMw3o7LxbxLNtNc4bLfn9f": {
+   "type": "image",
+   "align": "center",
+   "src": "a4ff1ec7ab877375173645c0.webp",
+   "width": 2536,
+   "height": 1897,
+   "caption": {}
+  },
+  "Jf4UdKiBAojaywxWxcHcK4TwnBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就是同步操作，最大的特点就是：阻塞、等待、串行 。性能是比较低的，不能充分的利用资源。"
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+8*0*1+1*0+1*0*2+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "QnDddJaYUo4gc6xRjOOc1IWanFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，解决会话记忆最直接的方式，就是让会话历史滚雪球。比如："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "S7bNdDeJboufupxAmFzc1EDrnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VoW5dVOREoyXOxxi3Kgcz1iXnbf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import asyncio\nimport time\nfrom fastapi import FastAPI\n\n# 创建FastAPI实例\napp = FastAPI(title=\"异步编程演示\")\n\n# 同步操作演示\ndef mock_io_task():\n    print(\"开始查询数据...\")\n\n    time.sleep(3) # 固定等待3秒\n\n    print(\"数据查询完成...\")\n\n@app.get(\"/sync_demo\")\ndef sync_handle():\n    t1 = time.time()    # 获取当前时间\n\n    # 执行3次任务，依次等待\n    mock_io_task()\n    mock_io_task()\n    mock_io_task()\n\n    t2 = time.time()    # 获取当前时间\n    cost = round(t2 - t1, 2)\n    return {\"模式\":\"同步串行\", \"执行耗时(秒)\": cost}\n\n\n\n\n# 异步操作演示\nasync def mock_async_task2():\n    print(\"开始查询数据...\")\n    await asyncio.sleep(3)\n    print(\"数据查询完成...\")\n\n\n@app.get(\"/async_demo\")\nasync def async_handle2():\n    t1 = time.time()         # 获取当前时间\n\n    # 一次性调度3个任务 同时启动这3个任务，并发执行，等所有任务都完成后，再继续往下执行\n    await asyncio.gather(\n        mock_async_task2(),\n        mock_async_task2(),\n        mock_async_task2()\n    )\n\n    t2 = time.time()        # 获取当前时间\n    cost = round(t2 - t1, 2)\n    return {\"模式\":\"异步并发\", \"执行耗时(秒)\": cost}\n\n\n\n\n\n\n# 启动FastAPI服务器\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|4+1k*0*1+d*0|3+w*0*1+8*0|4+19*0+i*0*1+8*0|2+2*0*1+4*0|4+1q*0+o*0*1+8*0|2+2*0*1+h*0|1+1*0*1+4*0|4+1i*0+o*0*1+8*0|1+1*0*1+4*0|6+1z*0*1+8*0|1+1*0*2+5*0|2+1c*0+4*0*2+5*0|5+1v*0*2+5*0|1+m*0+t*0*1+8*0|2+2*0*1+1c*0|1+1*0*1+4*0*2+5*0|6+2z*0+s*0*1+8*0|1+1*0*1+4*0|8+21*0*1+e*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YOImdyRK5oRWEJxYWIgcsb5TnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HtV4d81DFoan9oxNNGacVADanif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J4yfdFcWSouTyXxb2AdcEEIPnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：环境变量如果是新配置的，需要将PyCharm关闭了，重新打开一下才会生效！！！！"
+   },
+   "runs": {
+    "0": "*0*1*2+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "PNFpdLjKdoVCJbxcApZcesAVnPd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "异步编程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "RU2FdK0iNoZb2bxHxNqcIUEYnDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  }
+ }
+}

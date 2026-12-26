@@ -1,0 +1,3028 @@
+{
+ "page": "Tc1Ed5uGvow61KxbRUgcppdLnLh",
+ "blocks": {
+  "B9BZdcXATo8eNDx00r3cVHgLnxe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Neo4j 图数据库构建城市公交+地铁路网模型，节点 3 万+（站点）、关系 5 万+（线路），使用 Cypher shortestPath 结合换乘权重实现多模式出行规划，查询响应 < 150ms"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "Kf8Bdh2mxosTFExkT08cCFSMnHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构树形结构（Hutool TreeUtil）：仓库层级组织结构管理"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "MG5td9GSeoZWzmx7ZKScCQrnnFc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 Python AI 服务 + Java 业务服务的跨语言微服务架构，基于 FastAPI + LangChain Agent 实现风控智能体，通过 Feign 协议与 Java 业务系统无缝通信，风控决策延迟 P99 < 80ms"
+   },
+   "runs": {
+    "0": "*0+3a"
+   },
+   "styles": {}
+  },
+  "Pdl7dscOJoyjf0xyWymc8AP8nVc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 模板二：分布式路线规划平台"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "HrFXdoLt0oOSsDx6IaUcuIKVnWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XXL-JOB 分片调度 + Redis 分布式锁实现教师排课引擎，自动检测教师时间冲突、教室资源冲突，支持万人级并发选课的时段分配"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "MyDJdwPJ4ooGwHxBj6dcXhNKnDj": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 延误预测：配送超时风险预估"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "NA1edMqdqo9Bc3xWm1FcygtLnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "负责多业务线通用风控与内容安全系统的设计开发，为交易/登录/内容发布等场景提供实时风险决策。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "XYSHdzU9CoBa2qxDzV7caTx4n7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可直接复用的技术点："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EYRUd7Kgyoqx6dxYoeacOcRGnse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 AI 风控 Agent（LangChain）识别异常用户行为：刷课检测（播放速度/跳转模式）、刷礼物检测（频次/金额/账户关联），异常识别准确率 95%+"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "Puz3dCcSNoBHBzxh3wpcRv7inzf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 模型从训练到上线到迭代的完整闭环"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Wc4BduLGMozJ5pxHQe2cJ1KknJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主导基于图数据库 + 地理空间数据库的自研路线规划引擎，支撑亿级 POI 节点、日均千万级路径查询。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "LfOCdzhEKoGI6YxfnvlcDNSQnZp": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：BERT分类物品→置信度<0.9时走LLM兜底\n技术抽象：本地模型快速通路 + 云端大模型精准通路 + 阈值决策\n可迁移到：内容审核、风险检测、医疗分诊"
+   },
+   "runs": {
+    "0": "*0|2+1p*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NY83d3gFboX7FWxN9CicPQpnnGf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多模型协同：设计\"本地模型快速通路 + 大模型精准通路\"两级架构，95% 流量走本地模型（<30ms），5% 边界案例走 LLM 兜底，兼顾性能与准确率"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TjJZdE3hqouRq4xFVPZc0L1pnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可直接复用的技术点："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IZHfdxlBIoQuuax8Brbcq6Ujnod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术解决方案不变，业务置换。"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q1fddJaDroeYlBxBXLAcU9wLnMe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 写在最后"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PO45dmDLAoukNnxIaXocaEGVnkd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MCP 高德集成（IP定位+距离计算）：异地交易检测"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "CKTDdC8rkocjVGx4jW0cfitXnsf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双Token + 三验证：司机端/乘客端安全认证"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "CXuxdUjxgoJheuxraJkcg9emnvA": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 预测：预估到达时间（ETA）校正"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "Ebd9dihicocHOyx5Ow5cgJ1fnsb": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_eZuETw"
+  },
+  "Pf4kdG2eloq418xD5N5cNYcenJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "城市交通服务中台 | 核心开发 | 2024.02 - 2025.06"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ANnWdWGBKosDOExDBDpccEhmnNh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计置信度驱动的两级审核架构：BERT 置信度 ≥ 0.95 自动通过/拒绝，< 0.95 升级 LLM 审核，< 0.7 升级人工复审，人工审核量降低 85%"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "Kub5dS5wZo10zkxDKA0cqK7AnZe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跨语言微服务通信的工程方案"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "YrzBdGUKfoMceGx8IXCcQutlnzg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：物流路线最短路径/最低成本路径计算\n技术抽象：Neo4j + Cypher shortestPath / UNWIND聚合成本计算\n可迁移到：配送路径、地铁换乘、社交关系链、设备拓扑"
+   },
+   "runs": {
+    "0": "*0|2+1y*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZsBqdlP3bocBRxxK80scd9l4n9g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度引擎设计：基于 Redis ZSet 实现优先级队列调度，结合 Redisson 分布式锁保证并发安全，支持 5000 QPS 吞吐。基于 XXL-JOB 分片广播模式实现多实例并行调度，处理效率提升 6 倍"
+   },
+   "runs": {
+    "0": "*0*1+6*0+2s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GyqzdW3ZIocEO8xV5ugciePWnbf": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_JA6yb7"
+  },
+  "L4ekdUjsWoJuRex3Yl1cpTVdn7d": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_0fqruX"
+  },
+  "OBAHdOKihoYdRMxIOH7cUdxvnuc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XXL-JOB 分片调度 + RabbitMQ 实现市政车辆（洒水车/垃圾车/除雪车）的定时作业调度与任务状态追踪"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "QKzfdpOeVoV7l1xJmaJcAqDan9g": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_eyBG9H"
+  },
+  "Sg5hdVnUio1qIsxCX2ZcrQBwnzc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多模型两级架构：训练 BERT 文本/行为分类模型（训练样本 10 万+，F1=0.91），推理延迟 < 20ms。设计置信度驱动的两级决策：BERT 处理 95% 高置信度流量，LLM 兜底 5% 复杂边界案例，人工审核量降低 80%"
+   },
+   "runs": {
+    "0": "*0*1+7*0+33"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GQrIdlbR5o315xxW1i6cAGcznw7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计并实现了面向多租户、多业务线的统一计费引擎，支撑仓储费、运输费、增值服务费等 7 大类计费场景。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "J9dddP6uBoZX5kxplRDckH1DnMR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 LLM + Tool 架构实现自然语言搜商家（\"国贸附近人均 200 以内的日料\"），LLM 提取结构化参数 → Tool 调用 GeoJSON 搜索 + 价格筛选 → LLM 格式化推荐结果"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "OErId1rvwoEppbxUawDcOB7hnZd": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_msX5pl"
+  },
+  "P5mEdspgQo9zFhxPEfCcC2lUncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你在课程中掌握的每一行代码、每一个架构设计、每一次技术选型决策——这些都是真实的能力。迁移只是把\"物流\"这个外壳，换成面试官眼中更有差异化的行业场景。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "Tc1Ed5uGvow61KxbRUgcppdLnLh": {
+   "type": "page",
+   "children": [
+    "VRZsdNqMnoXXQTxCVZrcCj1EnWb",
+    "Tgtwdv4YDoK1NrxyLPrc8jO7nId",
+    "IZHfdxlBIoQuuax8Brbcq6Ujnod",
+    "P5mEdspgQo9zFhxPEfCcC2lUncc",
+    "VNKFdm0ciorTT6x7ncCccGkPnLg",
+    "ZThedJDKSoKX8pxhLHQcOa4xn5g",
+    "S6W2dRXqkocs9Dx1txHcnlB0nwd",
+    "Y6EPdoph2oXQ7Xx238Yc3VDwnhF",
+    "V3WGdczBlo2tP8xyiklcqLwInId",
+    "V8xHdvKAloLgC6xaxCCcRZQlnXc",
+    "IN06dlcV6oLrCaxMsAPcJrstnCf",
+    "IQoddaAbroDf8yxK3KlcFdWXnjg",
+    "LU3qdqhR6oYxPCxy7R2cUq3xnwc",
+    "GmxddpdP6o3HuRx70uUcTh77n3g",
+    "OErId1rvwoEppbxUawDcOB7hnZd",
+    "Q2lSdl7wzomcEfxo0pscXdkjnNc",
+    "HuZbdaewSojvXvxELbNc9Notndc",
+    "NpFXd2ohwo8wC8xdgaTcV6NUnBd",
+    "OA1RdF9wHoISUCxn3QMcrK5vn0G",
+    "JzTXdV5o7oy9jmxzGdGcdYPxnfh",
+    "NNMwdMiZrocjmnxUqJTceV7snxb",
+    "MHpWd7f3KoMypHxlidXcV5XPnDb",
+    "KYb5dzhPhoCEBwxJwN1cHDfdn3d",
+    "YrzBdGUKfoMceGx8IXCcQutlnzg",
+    "SJ1rdR8yoowJjfxSQuJcMWeEnKd",
+    "AdZKdJc6rolsDNxjqW1cYNNWn2Z",
+    "MSqWdElVbo7XboxBBFVc7Yk8n7b",
+    "GUgbdULOioyMjbxY0x1cZPHVnyf",
+    "KRobddxncoVUVwxxppPclNOmnae",
+    "LfOCdzhEKoGI6YxfnvlcDNSQnZp",
+    "VxARdDyUzokZ16xd9RjcBvCInle",
+    "OWx8dx0XtopVySxeqFFcXWYnnFe",
+    "PlLgdcAq9oGkVPxQIGUciwANnBc",
+    "LCmwdqfBGozjTMxu4BScCt98nJc",
+    "OHqrdlCi2or2tRx8uw3cNEG6nGe",
+    "HFcgdnTFooqXZyxsdXBc7ulnn4g",
+    "XYSHdzU9CoBa2qxDzV7caTx4n7g",
+    "RI6ydBgp8oyY4lxQNECcFcJtnBh",
+    "RliudDKnQoySYFx37qZc8YoEnMg",
+    "JqpBdCbOcoa51sxqeNOccNbhnPg",
+    "MyDJdwPJ4ooGwHxBj6dcXhNKnDj",
+    "LbUId11DZoXBgzxcfVsctQkanyd",
+    "Jaf7dn0R7oPmgWxSkQMcu0uunXb",
+    "AmQedSZwxoAGUVxcYPCcNkH1nOv",
+    "RvwSda02ZoGsm6xxSwBcBEcxnMj",
+    "B1Syde4W9oYKs3x9NxYc7FJAnWh",
+    "RJXhd8iYfo2tCoxFuFiccFs5nbd",
+    "LoGHdKXlpoMA4UxN6MpcO9qHnIf",
+    "OrQbd9zVPoGpPXxNW36cy0LrnBD",
+    "FtI6dr7MboJGN8xE7cCcpzy8ntd",
+    "QHeNdhXaPogqsAxSLjxc5lXOnXg",
+    "Adiodv3Lro9pGNxVU9ocTKWlnVh",
+    "TD1qdtDRsoJdvcx4TSnckQ6ynYf",
+    "J7wdd8gaFoYPKExNinncbIcPnoV",
+    "TjJZdE3hqouRq4xFVPZc0L1pnkh",
+    "DJXLdYSnmoXL11x3BBWcnSz6nNe",
+    "HrGAdrAUooS1HBx3FqtcKrh1n3i",
+    "ERL0dawq0oFlpExiOaHcn6QRnzd",
+    "CKTDdC8rkocjVGx4jW0cfitXnsf",
+    "UgNcdjC9fonAybxRSgYcN6eznss",
+    "CXuxdUjxgoJheuxraJkcg9emnvA",
+    "XnStdZSwcon1kHx52NccOvdinTc",
+    "CwH2dQZUTol1qPxqr7Pcy7tonSe",
+    "FU9adKri7o9yszxORmkcd0Ehnce",
+    "S0FGdYmXxoQhpnxuvqvcU0k5nmh",
+    "PwphdmuAaoCL3hx6BPVcTj0hnzd",
+    "Ooa7d03C9ozziYxF6vscSTEinqc",
+    "KbzbdDDdHoYBVIxRJmlcnul8nGe",
+    "I4ttdTV5CoEmPcxh0BgcVjdZn7e",
+    "GyqzdW3ZIocEO8xV5ugciePWnbf",
+    "EvUIdXa6zoXP5PxuIhDc2KWhnh6",
+    "J7t1dtlyzoO1O1x6hUkcQ3xAnyv",
+    "SfV4dCX5yoG28xx6SRocvbvenfg",
+    "KZxLd4KuIoVVgWxcGRCc3YJwnGb",
+    "QMFmdxJDPoE2S3xlTX2cxAYtnOd",
+    "Kf8Bdh2mxosTFExkT08cCFSMnHg",
+    "LpstdvVw2oiGs4xzX5PcKOUInNg",
+    "Q93Udf9H0oGoWBxJB4acIhtenug",
+    "CkOvdR1byoSi3ux4DXncMLfsnLf",
+    "ADtPd0QokouHuDxViZocrY0ynNe",
+    "ChS4dYwaOoCKcixtmkpc5pwanYM",
+    "EJXjdlTa5oD4CrxRwnhctPjlnLb",
+    "B8tkdmaOQozr0RxxINZcC32Bnyf",
+    "YjIKdIdKjopHrQxfoatcsvWCnpd",
+    "PyKdd7X44ofY9jxQg7UcGzDnnSf",
+    "F21advgNBoPszrxloJzcBG1sneh",
+    "Ebd9dihicocHOyx5Ow5cgJ1fnsb",
+    "DUXSd20NOomctnx32M7cLUp5nve",
+    "HK88dmdjGoDKuLxL52LcD1pNn3c",
+    "PO45dmDLAoukNnxIaXocaEGVnkd",
+    "Xx0Hdq7eWoE1mCxHnqHcD2T8nNd",
+    "U2KUdLLxxoG386xzNNmc5NMtn10",
+    "Ocsdduazwo39GdxjJi0c6PlunPb",
+    "GGT6dy9PSoOFN8xh0cpcmB3cn2g",
+    "DdStdncxVoEAtLxsGqMcRm7sncc",
+    "GHgYdGwXVouEEaxmLDScjJpcn3z",
+    "Mp9PdNGW4oZoZZxNCSwcEu6jnDc",
+    "MG5td9GSeoZWzmx7ZKScCQrnnFc",
+    "MTjmd2lVlowGPax5ZEjckmu2nXe",
+    "DmgzdvUVNo6JdExE3UWcwzWEn1c",
+    "PeuddbqHno7i9Ox5qmGcTcxWnZf",
+    "NktFdkBqjofbOGxwGnQcgrRfnRh",
+    "PBVydjjbAo0ofZxFC4Gcj0ZXnFf",
+    "IVGVd8zeCoHHtYxyzQIcZgNHnHh",
+    "XuCpdyUWPopG7WxcPZScOemynlI",
+    "T4IkdMdgmoiMkwxEDFncBR7vnCe",
+    "QVabdaVKcocXdDxCKm9cPq8knLg",
+    "CeYNd0UJLoJmznxOKTIcTGIYnIe",
+    "ANnWdWGBKosDOExDBDpccEhmnNh",
+    "VSiddNKKMou9UwxuLbWcgRROnHh",
+    "UBQ8dhc8WoVjVixENtzcpipNnbf",
+    "JRsOdZTQkoaXFqxdVuVcqP9Xnoe",
+    "JfA5ddqaRoWHxgxFkd2c6xtkngP",
+    "U68FdteoforeAWxReptcxf8Lnnd",
+    "FyZLdXMKVoN68UxDWx1cXIS9nNf",
+    "V0Vfd2qlpow6ULxaCNpc3TD9nth",
+    "GQrIdlbR5o315xxW1i6cAGcznw7",
+    "VzBSdJDIUoWympx4LelchuYsnXc",
+    "CdIAdkpffo931qx7rvLcTthvn5g",
+    "V0QfdKXAMoOFrkxEmUecytSenTb",
+    "Qf4iddP0Mowr5PxVtCpcfVHynFd",
+    "P48yd4ElBoO6lCxDlgGcWOBJnTg",
+    "JFLddFjhvoOplaxYU6hcSNDfnhd",
+    "KJeCd2MStoHVIaxyMUwcssddn3g",
+    "ICbAdwOlJo88BZx91SzcRz7pnbb",
+    "VvaUdHyTGoDzJSxujsacYkFxnOb",
+    "Xn5vd4i3Xo34bGx1i4FcoJX4n8c",
+    "ZBWhdM1lVoRas0xY17VcvdConsh",
+    "FIand5gbLoYXEsx99OvcxmWgnFD",
+    "OGP6dhSsCoKw92xsPATcjKCcnqg",
+    "Zvt9doPp6on80MxQ9vzclH7pnmd",
+    "Y5wHdPQAwodOlhxeIyicWQNtnNn",
+    "QKzfdpOeVoV7l1xJmaJcAqDan9g",
+    "O5cJdoY2sohX8mx1DD5cX3c0nwg",
+    "Pf4kdG2eloq418xD5N5cNYcenJe",
+    "HGKtdz8U3o9O1WxyT91cEPEnnme",
+    "B9BZdcXATo8eNDx00r3cVHgLnxe",
+    "XLY2dHfN9o33iAx8FLjcy96UnDh",
+    "R2jVdCeNkooehvxZckKcFkyWnJh",
+    "OBAHdOKihoYdRMxIOH7cUdxvnuc",
+    "JaMxdIKlIogYeKxB1CscJji0nxb",
+    "UpqedsXnSoqnvoxL3pQcT9t4nRc",
+    "Q6tNdA40Co4bz2xcAG3cAdXnnYf",
+    "GqUBdyP9GoRmMdxQ5OKcKASbnlh",
+    "GMWedOLnnobNtfxxGOQcguoPnn0",
+    "RvZrdvW0roeGRax8RdXcQepFnsd",
+    "ABmmd3gsKoZUBuxS54scTnYFn1G",
+    "AyGRdzPXLopvp1xzTNmcMh6TnSh",
+    "ScardzqPcoO8LAxMSxycZzjfnxg",
+    "Pn8MdQ8c4ofqdzxIMhAcoi7dndg",
+    "GruadB4hQoIHHMxwqwpcbtqFnBe",
+    "OiyNd0Kp9oCWLYxYCmyc7bJZnrh",
+    "L4ekdUjsWoJuRex3Yl1cpTVdn7d",
+    "QIp7dPhahoQDWkxx2licBnJHn0g",
+    "WQZGdq8wwodEIuxddnEcQTzGnud",
+    "D1eidBoQfoph8MxWDqScdRedncf",
+    "Qc5DdefGMoetpoxrNsBcOGM2ncb",
+    "HrFXdoLt0oOSsDx6IaUcuIKVnWd",
+    "EYRUd7Kgyoqx6dxYoeacOcRGnse",
+    "O8i5dfXMjo7AZLxcGtLcdXvJnYd",
+    "F2x6dqpAToPUk4xi5NrcVz5un8g",
+    "Ypw2dkzl2oxJUjxf49Bc2hNsnHi",
+    "MaC2dlDIVoleiux4E32cmnLQnMc",
+    "BWp3dHtdVoHTNxxbsbOchu2RnXb",
+    "XiOCdy65RowTdlxrReTcoeBcnzi",
+    "Q4JLdzor3oUDmexAIrNcYw4Pn9l",
+    "K0VBdbITQoAaTCxqWsGcWrbXnpf",
+    "DxGwdBMewoy9czx70S7cBgabnff",
+    "DH2LdwQ10oAHzJxjuPRcdOodndd",
+    "EKD2dTTJgo8eyBxwg1rcOjx4nHd",
+    "MmjidflYToqZbZxXivrcfhsknde",
+    "EtHfdW5HqoYZSgxtFSncRJ7GnRc",
+    "AeVddn9Lhov7Lbxp1pEcRKkRnle",
+    "J711dfQSpo3yOPxeMvTcTUBZnDb",
+    "QQLWd1kefo3I0zxowFWcoLOAnCd",
+    "AMezdljazoHsWyxWlKjcD5NDnEh",
+    "J9dddP6uBoZX5kxplRDckH1DnMR",
+    "GQWRdKhKnoroY9xD0iycDhfinCo",
+    "NvNPdAAG8onmWRxGJNncmLAEnDb",
+    "TGHIdPZMGoMTm5xwgvXc8NHhn0f",
+    "K8FQdJluoowqHBxT9ylcsYpnnve",
+    "ZsBqdlP3bocBRxxK80scd9l4n9g",
+    "X8G7dlsahor5LzxTwNFc6hmmnpe",
+    "KSTydtTaPoeDybxwDXXcNnqUncA",
+    "NY83d3gFboX7FWxN9CicPQpnnGf",
+    "Pdl7dscOJoyjf0xyWymc8AP8nVc",
+    "NRigdq5fgohFZtxnqIUcrQG0nub",
+    "Wc4BduLGMozJ5pxHQe2cJ1KknJd",
+    "J0OIdzr8SokQlnxOzYpcbDBMn3d",
+    "DlU4dfaQsoktFexMwqDccEM4nBe",
+    "LAMbdpDEoojnNOxGk7rcwt1OnEe",
+    "VdoXdE59TooMP6xrTaPcSrGwnmb",
+    "SBE9d9KikoJVTextv1ic3sninyU",
+    "N9ondzCygo5YTVxKok1c7Ncgn2e",
+    "NA1edMqdqo9Bc3xWm1FcygtLnGb",
+    "Sg5hdVnUio1qIsxCX2ZcrQBwnzc",
+    "ChyUd7UewoYv1qxOJ2rcpmUAnIJ",
+    "TLqVdBMhNo6aYAxueehclHlKnqg",
+    "A7SwdECWdoGJKfxLOh6c5mCBnrf",
+    "Ky4Mdxb1GoGoNLxDa3ecnQypnhg",
+    "Kg2MdnvHJom7dxx8yfQcfRvFnxh",
+    "UiFldO1Ovooyx1xUMPzcvB9dnac",
+    "WylfdJWRzoXbFWxD2VUcLis0nqg",
+    "IMEOdrHLuotzpBxrzThctxignwe",
+    "W4oUdhEqzokt87xXTDMcIh6EnV9",
+    "SVYLdCBWhoml1sxf6CEckIVvn6d",
+    "LJqvdUjpnoDbOqxiIc3cktkwnnd",
+    "JylMdM1Cbo36noxUYPHcwnPMn4f",
+    "Q1fddJaDroeYlBxBXLAcU9wLnMe",
+    "WKErdbep4oU7Ooxi98pcz7ccnOg",
+    "VWe5ddqbkoQuTXxgrSIcUtXBnUe",
+    "AIMpdTJM1oJ3JpxHcZfcIk03nf5",
+    "Puz3dCcSNoBHBzxh3wpcRv7inzf",
+    "Kub5dS5wZo10zkxDKA0cqK7AnZe",
+    "FwjRdMLXQogJalxuHAwc97qbnic",
+    "KDOXdKjFcoHHKfxEUOfcbyx0n4d"
+   ],
+   "align": "",
+   "text": {
+    "0": "简历项目迁移指南"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Ypw2dkzl2oxJUjxf49Bc2hNsnHi": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_ejdzK3"
+  },
+  "UpqedsXnSoqnvoxL3pQcT9t4nRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：7/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AmQedSZwxoAGUVxcYPCcNkH1nOv": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XXL-JOB 分片调度：定时将待分配订单按区域分片给不同调度实例"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "JzTXdV5o7oy9jmxzGdGcdYPxnfh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 六种可迁移技术模式"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Q4JLdzor3oUDmexAIrNcYw4Pn9l": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Neo4j 图数据库实现社交关系链存储与二度人脉推荐（Cypher 多跳查询 + PageRank 权重），支持 500 万+ 用户节点的关系图谱，好友推荐延迟 < 50ms"
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "VxARdDyUzokZ16xd9RjcBvCInle": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.6. 模式六：在线预测 + 离线训练闭环"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "ERL0dawq0oFlpExiOaHcn6QRnzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 风控 Agent：识别异常叫车行为（刷单、恶意取消）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "PBVydjjbAo0ofZxFC4Gcj0ZXnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：7/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SJ1rdR8yoowJjfxSQuJcMWeEnKd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.3. 模式三：优先级队列调度"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Zvt9doPp6on80MxQ9vzclH7pnmd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.8. 智慧城市/交通管理"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FwjRdMLXQogJalxuHAwc97qbnic": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"让 LLM 做它擅长的、让确定性系统做它擅长的\"的架构哲学"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "KbzbdDDdHoYBVIxRJmlcnul8nGe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 电商仓储 WMS"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "F21advgNBoPszrxloJzcBG1sneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：7/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Jaf7dn0R7oPmgWxSkQMcu0uunXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM + Tool：用户自然语言搜索\"附近的川菜，半小时内送到\""
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "PlLgdcAq9oGkVPxQIGUciwANnBc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 迁移示例 [12个行业方向]"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "T4IkdMdgmoiMkwxEDFncBR7vnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容安全审核平台 | 后端负责人 | 2024.04 - 2025.07"
+   },
+   "runs": {
+    "0": "*0*1+8*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HuZbdaewSojvXvxELbNc9Notndc": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_tX67PZ"
+  },
+  "NvNPdAAG8onmWRxGJNncmLAEnDb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 5模板一：AI 智能调度系统"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Y6EPdoph2oXQ7Xx238Yc3VDwnhF": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 核心技术能力总览"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CdIAdkpffo931qx7rvLcTthvn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 LangChain Agent 实现自然语言查价功能（\"从上海仓发往北京前置仓，500 件 T 恤的运费是多少？\"），LLM 提取关键参数 → Tool 调用计费引擎 → LLM 格式化输出，客服查询效率提升 10 倍"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "DUXSd20NOomctnx32M7cLUp5nve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可直接复用的技术点："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KZxLd4KuIoVVgWxcGRCc3YJwnGb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XXL-JOB 分片调度：定时波次切分任务"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LAMbdpDEoojnNOxGk7rcwt1OnEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangGraph 智能推荐：设计 5 步有向图推荐流水线（意图解析 → LBS召回 → 多维度评分 → Top-N排序 → 推荐理由生成），通过 LLM 生成个性化推荐文案，用户点击率提升 18%"
+   },
+   "runs": {
+    "0": "*0*1+e*0+2d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LCmwdqfBGozjTMxu4BScCt98nJc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 外卖配送平台"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "VRZsdNqMnoXXQTxCVZrcCj1EnWb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 为什么需要\"迁移\"项目"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "AyGRdzPXLopvp1xzTNmcMh6TnSh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 BERT + LLM 两级架构实现患者主诉智能分诊：BERT 快速分类常见症状（37 个科室类别，准确率 94%），LLM 兜底复杂主诉的多科室交叉判断，分诊准确率从人工的 78% 提升至 92%"
+   },
+   "runs": {
+    "0": "*0+2t"
+   },
+   "styles": {}
+  },
+  "CeYNd0UJLoJmznxOKTIcTGIYnIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "训练 BERT 文本分类模型覆盖 5 大类 30+ 细粒度违规类别（训练样本 12 万+，准确率 96.3%），推理延迟 < 15ms，支撑日均 500 万+ 文本审核"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "EJXjdlTa5oD4CrxRwnhctPjlnLb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 Redis ZSet + XXL-JOB 分片式波次调度算法，按订单相似度（同SKU/同区域）合并波次，调度效率相比单线程处理提升 6 倍"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "GGT6dy9PSoOFN8xh0cpcmB3cn2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "置信度阈值+LLM兜底：高风险交易自动升级人工审核"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "JylMdM1Cbo36noxUYPHcwnPMn4f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "模型闭环：准备好训练数据从哪里来、标签怎么回填、模型怎么灰度上线、怎么评估效果，展示完整的工程化闭环思维"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q2lSdl7wzomcEfxo0pscXdkjnNc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 工程素养层"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "UBQ8dhc8WoVjVixENtzcpipNnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 LangGraph 编排 5 步审核流水线（文本预处理→BERT初筛→LLM深度审核→结果聚合→风险报告生成），审核流程可视化可追溯"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "VSiddNKKMou9UwxuLbWcgRROnHh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Nacos 配置中心实现审核规则的实时热更新，运营人员修改 Prompt 后 30 秒生效，无需重启服务。基于 RabbitMQ 延迟队列实现审核超时告警与自动升级"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "Xx0Hdq7eWoE1mCxHnqHcD2T8nNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双Token三验证机制：金融级安全认证"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "D1eidBoQfoph8MxWDqScdRedncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "负责内容安全与智能排课模块的设计与实现。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "QIp7dPhahoQDWkxx2licBnJHn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TD1qdtDRsoJdvcx4TSnckQ6ynYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：8/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N9ondzCygo5YTVxKok1c7Ncgn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能安全与内容审核中台 | 核心开发 | 2024.01 - 2025.06"
+   },
+   "runs": {
+    "0": "*0*1+b*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QMFmdxJDPoE2S3xlTX2cxAYtnOd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 物品分类：商品自动打标、品类识别"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "AIMpdTJM1oJ3JpxHcZfcIk03nf5": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多数据库选型与组合使用的实战经验"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "GHgYdGwXVouEEaxmLDScjJpcn3z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "金融交易风控系统 | 核心开发 | 2023.08 - 2025.01"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GMWedOLnnobNtfxxGOQcguoPnn0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "互联网医疗服务平台 | 后端开发 | 2024.06 - 2025.07"
+   },
+   "runs": {
+    "0": "*0*1+9*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ICbAdwOlJo88BZx91SzcRz7pnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能工厂设备调度平台 | 后端负责人 | 2024.05 - 2025.08"
+   },
+   "runs": {
+    "0": "*0*1+a*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LoGHdKXlpoMA4UxN6MpcO9qHnIf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引入 Neo4j 图数据库构建骑手配送路径模型，基于 shortestPath 和 Dijkstra 算法实现多取餐点最优路径规划，路径查询耗时从 MySQL 递归查询的 2.3s 降至 80ms"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "NRigdq5fgohFZtxnqIUcrQG0nub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分布式路线规划与服务推荐平台 | 后端负责人 | 2023.11 - 2025.03"
+   },
+   "runs": {
+    "0": "*0*1+e*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZBWhdM1lVoRas0xY17VcvdConsh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Redis ZSet 实现设备任务优先级队列，结合 Redisson 公平锁保证同产线内设备调度的并发安全，支持 200 台设备并发的实时调度"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "HK88dmdjGoDKuLxL52LcD1pNn3c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 风控 Agent（规则+LLM综合判断）：交易风险评估"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "MSqWdElVbo7XboxBBFVc7Yk8n7b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.4. 模式四：LLM + Tool 智能查询"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "IN06dlcV6oLrCaxMsAPcJrstnCf": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_PeEAJh"
+  },
+  "K0VBdbITQoAaTCxqWsGcWrbXnpf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 MongoDB GeoJSON + 2dsphere 索引实现\"附近动态/LBS 圈子\"功能，支持按距离排序 + 多边形围栏筛选，日均 30 万+ LBS 查询"
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "P48yd4ElBoO6lCxDlgGcWOBJnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：9/10 — 最高匹配之一"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qf4iddP0Mowr5PxVtCpcfVHynFd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.7. 物联网/工业互联网"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "RvwSda02ZoGsm6xxSwBcBEcxnMj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例（3年以上）："
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U68FdteoforeAWxReptcxf8Lnnd": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_gaAiE5"
+  },
+  "VzBSdJDIUoWympx4LelchuYsnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计模板化定价模型，支持按量/按次/按周期 3 种计费维度 × 阶梯/固定/组合 3 种计价方式的灵活组合，通过泛型 + 策略模式实现计费规则的热插拔"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "AdZKdJc6rolsDNxjqW1cYNNWn2Z": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：运单按优先级分配车辆运力\n技术抽象：Redis ZSet 有序集合 + 批量拉取 + 回退机制\n可迁移到：任务分配、流量分发、抢单系统"
+   },
+   "runs": {
+    "0": "*0|2+1g*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FtI6dr7MboJGN8xE7cCcpzy8ntd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 BERT + LLM 两级架构实现商家菜品自动分类与合规审核，BERT 处理 90% 常见品类（推理 50ms），LLM 兜底长尾新品，日均处理 20 万+ 商品审核"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "YjIKdIdKjopHrQxfoatcsvWCnpd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 RabbitMQ 实现仓储全链路状态机驱动，入库→上架→拣货→复核→出库各环节异步解耦，支持乱序操作回溯"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "V3WGdczBlo2tP8xyiklcqLwInId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在开始迁移之前，先盘点你已掌握的内容。这些是你在任何项目中都可以\"带走的\"技术能力。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "XiOCdy65RowTdlxrReTcoeBcnzi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从零搭建了支持百万 DAU 的社区内容平台的后端基础架构与 AI 审核系统。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "AMezdljazoHsWyxWlKjcD5NDnEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 LangGraph 编排 5 步智能推荐流水线：用户意图解析 → LBS 候选召回 → 多维度评分（距离/评分/价格/优惠）→ Top-N 排序 → 推荐理由生成（LLM），推荐转化率提升 22%"
+   },
+   "runs": {
+    "0": "*0+2t"
+   },
+   "styles": {}
+  },
+  "FIand5gbLoYXEsx99OvcxmWgnFD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XGBoost 训练设备故障预测模型（温度、振动、电流等 18 维传感器特征，AUC 0.91），在 MongoDB 中沉淀 6 个月传感器数据作为训练样本，\"在线预测→MQ触发离线训练→灰度切换\"闭环，故障提前预警准确率达 85%"
+   },
+   "runs": {
+    "0": "*0+3b"
+   },
+   "styles": {}
+  },
+  "GUgbdULOioyMjbxY0x1cZPHVnyf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：自然语言算运费（\"从北京到上海5kg多少钱\"→精确计算）\n技术抽象：LLM负责语义理解→Tool负责确定性计算→LLM格式化输出\n可迁移到：智能客服、语音查询、自然语言搜商品/房源"
+   },
+   "runs": {
+    "0": "*0|2+1x*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VWe5ddqbkoQuTXxgrSIcUtXBnUe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一套完整的微服务架构设计方法"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "DmgzdvUVNo6JdExE3UWcwzWEn1c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XGBoost 训练交易欺诈分类模型（22 维特征，精确率 0.92，召回率 0.88），构建\"在线预测 → MongoDB 特征记录 → RabbitMQ 触发再训练 → 灰度模型切换\"的完整训练闭环"
+   },
+   "runs": {
+    "0": "*0+2w"
+   },
+   "styles": {}
+  },
+  "Q6tNdA40Co4bz2xcAG3cAdXnnYf": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_B0seQP"
+  },
+  "QVabdaVKcocXdDxCKm9cPq8knLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从零搭建支持多业务线（图文、视频、直播弹幕）的统一内容审核引擎。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "UiFldO1Ovooyx1xUMPzcvB9dnac": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.  面试官在\"项目深挖\"环节关注什么"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "XuCpdyUWPopG7WxcPZScOemynlI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IQoddaAbroDf8yxK3KlcFdWXnjg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 数据层"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Tgtwdv4YDoK1NrxyLPrc8jO7nId": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 迁移的本质"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "V8xHdvKAloLgC6xaxCCcRZQlnXc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 基础架构层"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "I4ttdTV5CoEmPcxh0BgcVjdZn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：9/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TLqVdBMhNo6aYAxueehclHlKnqg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "模型持续迭代闭环：设计\"在线推理 → 特征沉淀 → 标签回填 → 触发训练 → 灰度切换\"闭环体系，基于 RabbitMQ + MongoDB 实现训练数据自动回流，模型每月迭代 1 次，准确率持续提升"
+   },
+   "runs": {
+    "0": "*0*1+8*0+2l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CkOvdR1byoSi3ux4DXncMLfsnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能仓储管理系统 | 后端开发 | 2024.01 - 2025.04"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QQLWd1kefo3I0zxowFWcoLOAnCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 MongoDB GeoJSON + 2dsphere 实现商家地理搜索引擎，支持\"附近 N 公里内\"圆形搜索 + 自定义商圈多边形围栏搜索，配合 Redis GEO 做热门区域缓存，查询 P95 < 30ms"
+   },
+   "runs": {
+    "0": "*0+2z"
+   },
+   "styles": {}
+  },
+  "WKErdbep4oU7Ooxi98pcz7ccnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你在智链云途课程中学到的不是\"怎么做一个物流项目\"，而是："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "NpFXd2ohwo8wC8xdgaTcV6NUnBd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 业务→技术抽象"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "BWp3dHtdVoHTNxxbsbOchu2RnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "社区社交平台 | 后端负责人 | 2024.01 - 2025.03"
+   },
+   "runs": {
+    "0": "*0*1+6*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HFcgdnTFooqXZyxsdXBc7ulnn4g": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_sJs8qf"
+  },
+  "LbUId11DZoXBgzxcfVsctQkanyd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangGraph 工作流：骑手智能推荐（距离+评分+负载+预计时间）"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "NNMwdMiZrocjmnxUqJTceV7snxb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.1. 模式一：状态机 + 消息驱动"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Pn8MdQ8c4ofqdzxIMhAcoi7dndg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于双Token + AI风控实现医保账户安全认证，识别异常登录（异地/新设备/高频），触发二次验证或锁定"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "RliudDKnQoySYFx37qZc8YoEnMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MongoDB GeoJSON + 2dsphere：商家/用户位置查询、附近骑手搜索"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "TGHIdPZMGoMTm5xwgvXc8NHhn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 驱动的智能调度平台 | 核心研发 | 2023.08 - 2024.12"
+   },
+   "runs": {
+    "0": "*0*1+c*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DH2LdwQ10oAHzJxjuPRcdOodndd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.12. 房产/本地生活平台"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "SBE9d9KikoJVTextv1ic3sninyU": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 模板三：智能风控与内容审核系统"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "X8G7dlsahor5LzxTwNFc6hmmnpe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 预测集成：基于 XGBoost 训练预测模型，设计\"在线推理 → MongoDB 特征存储 → RabbitMQ 触发离线再训练 → 灰度模型切换\"的完整训练闭环，模型 AUC 从 0.82 提升至 0.91"
+   },
+   "runs": {
+    "0": "*0*1+7*0+2s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B8tkdmaOQozr0RxxINZcC32Bnyf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 BERT + LLM 两级架构实现商品自动分类，BERT 处理标准品类（9000+ SKU 训练，准确率 97%），LLM 兜底长尾商品识别，分类错误率从人工的 5% 降至 0.8%"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "RvZrdvW0roeGRax8RdXcQepFnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与设计并实现了在线问诊 + 上门护理的智能调度系统。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "ScardzqPcoO8LAxMSxycZzjfnxg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计基于 XGBoost 的急救车到达时间（ETA）预测模型，输入时段、天气、路段历史通行速度等 10 维特征，预测误差从 ±12 分钟降至 ±3 分钟"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "VvaUdHyTGoDzJSxujsacYkFxnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主导设计并实现了面向半导体产线的 AGV 调度与设备预测性维护系统，管理 200+ 台自动化设备。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "ChyUd7UewoYv1qxOJ2rcpmUAnIJ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 风控 Agent：基于 LangChain 开发 Python AI 智能体（FastAPI 部署），集成 MCP 协议对接第三方服务（IP 定位、距离计算、设备指纹），通过规则引擎 + LLM 综合判断实现多层次风险评级"
+   },
+   "runs": {
+    "0": "*0*1+b*0+2v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HrGAdrAUooS1HBx3FqtcKrh1n3i": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Neo4j 路线规划：接驾路线 + 多途经点最优规划"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LU3qdqhR6oYxPCxy7R2cUq3xnwc": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_Zx1DOI"
+  },
+  "SfV4dCX5yoG28xx6SRocvbvenfg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运单合并算法（Redis ZSet）：订单波次合并按 SKU 相似度分组"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "B1Syde4W9oYKs3x9NxYc7FJAnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能配送调度平台 | 核心开发 | 2024.03 - 2025.06"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GruadB4hQoIHHMxwqwpcbtqFnBe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.10. 在线教育/直播平台"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "OWx8dx0XtopVySxeqFFcXWYnnFe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：调度时预测延误→记录特征→完成后回填标签→再训练XGBoost\n技术抽象：在线推理 + MongoDB特征存储 + RabbitMQ触发训练 + 模型切换\n可迁移到：推荐系统、广告点击预测、故障预测"
+   },
+   "runs": {
+    "0": "*0|2+2a*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JFLddFjhvoOplaxYU6hcSNDfnhd": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_MWKg51"
+  },
+  "MTjmd2lVlowGPax5ZEjckmu2nXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成高德 MCP 实现交易地理位置风险判断，基于 IP 定位 + Haversine 距离计算，识别异地大额交易的异常模式，误报率从 15% 降至 3%"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "XnStdZSwcon1kHx52NccOvdinTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y5wHdPQAwodOlhxeIyicWQNtnNn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：9/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J711dfQSpo3yOPxeMvTcTUBZnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与建设 O2O 本地生活平台的商家发现与智能推荐系统。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "OiyNd0Kp9oCWLYxYCmyc7bJZnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：6/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V0Vfd2qlpow6ULxaCNpc3TD9nth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "供应链计费中台 | 核心开发 | 2023.06 - 2024.11"
+   },
+   "runs": {
+    "0": "*0*1+7*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WQZGdq8wwodEIuxddnEcQTzGnud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在线教育直播平台 | 后端开发 | 2024.03 - 2025.05"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F2x6dqpAToPUk4xi5NrcVz5un8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：6/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UgNcdjC9fonAybxRSgYcN6eznss": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangGraph 工作流：多维度司乘匹配评分"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DdStdncxVoEAtLxsGqMcRm7sncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FyZLdXMKVoN68UxDWx1cXIS9nNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XLY2dHfN9o33iAx8FLjcy96UnDh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 LLM + Tool 架构实现智能出行推荐：LLM 解析用户自然语言意图（\"明天早上 8 点到市政府，少换乘\"）→ Tool 调取 Neo4j 路径规划 + 实时公交数据 → LLM 生成出行方案建议"
+   },
+   "runs": {
+    "0": "*0+2v"
+   },
+   "styles": {}
+  },
+  "Xn5vd4i3Xo34bGx1i4FcoJX4n8c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Neo4j 图数据库构建工厂车间拓扑模型（设备节点 + 通道关系），使用 shortestPath + 实时拥堵权重动态计算 AGV 最优行驶路径，避障重算延迟 < 50ms，AGV 通行效率提升 35%"
+   },
+   "runs": {
+    "0": "*0+2x"
+   },
+   "styles": {}
+  },
+  "ADtPd0QokouHuDxViZocrY0ynNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与设计并实现了支持多仓多货主的 WMS 核心模块，覆盖入库→存储→拣货→出库全链路。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Adiodv3Lro9pGNxVU9ocTKWlnVh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 网约车出行平台"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "NktFdkBqjofbOGxwGnQcgrRfnRh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 内容审核平台"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OrQbd9zVPoGpPXxNW36cy0LrnBD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XGBoost 训练配送超时预测模型（10 维特征，AUC 0.89），在调度环节集成在线预测，将配送准时率从 91% 提升至 96%"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "J7t1dtlyzoO1O1x6hUkcQ3xAnyv": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Neo4j 最短路径：库内拣货路径规划（货架→打包台最优路线）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "Mp9PdNGW4oZoZZxNCSwcEu6jnDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主导设计并实现了支付交易实时风控平台，日均处理 300 万+ 交易风险评估。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "WylfdJWRzoXbFWxD2VUcLis0nqg": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_AYni5f"
+  },
+  "HGKtdz8U3o9O1WxyT91cEPEnnme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与建设城市级公共交通出行服务平台，覆盖 5 个城市、日均 200 万+ 路线查询请求。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "OA1RdF9wHoISUCxn3QMcrK5vn0G": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "迁移项目的关键是：先把物流业务抽象成通用的技术模式，再映射到新业务场景。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R2jVdCeNkooehvxZckKcFkyWnJh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 MongoDB GeoJSON + 2dsphere 索引实现城市设施\"附近搜索\"服务（公厕/停车场/充电桩/共享单车），支持多边形围栏范围筛选，日均 50 万+ 地理查询请求"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "DxGwdBMewoy9czx70S7cBgabnff": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "搭建 BERT + LLM 两级内容审核引擎，覆盖图文/评论/私信等多场景，BERT 处理 95% 流量，LLM 兜底 5% 边界案例，违规内容召回率 98.5%"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "O8i5dfXMjo7AZLxcGtLcdXvJnYd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.11. 社交/社区平台"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Ocsdduazwo39GdxjJi0c6PlunPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost 训练闭环：交易欺诈模型在线预测+离线迭代"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "U2KUdLLxxoG386xzNNmc5NMtn10": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 文本分类：贷款申请材料分类、虚假信息识别"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "GqUBdyP9GoRmMdxQ5OKcKASbnlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JaMxdIKlIogYeKxB1CscJji0nxb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.9. 医疗健康平台"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JqpBdCbOcoa51sxqeNOccNbhnPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis ZSet 优先级队列：订单按预计送达时间排序"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PeuddbqHno7i9Ox5qmGcTcxWnZf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 BERT + LLM 两级架构用于信贷申请文本审核，BERT 快速筛选低风险申请（<30ms），LLM 深度分析高风险文本，人工审核量降低 70%"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "QHeNdhXaPogqsAxSLjxc5lXOnXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Redis ZSet 实现订单优先级调度队列，结合 Redisson 分布式锁保证同商圈内骑手分配的并发安全，支持 5000 QPS 调度吞吐"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "VdoXdE59TooMP6xrTaPcSrGwnmb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM + Tool 架构：将 LLM 定位为\"翻译官\"而非\"计算器\"，LLM 解析用户自然语言意图，Tool 执行确定性计算（路径/距离/价格），输入层和输出层由 LLM 负责，执行层由 Tool 保证精度"
+   },
+   "runs": {
+    "0": "*0*1+d*0+2j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CwH2dQZUTol1qPxqr7Pcy7tonSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出行服务平台调度引擎 | 后端负责人 | 2023.10 - 2025.02"
+   },
+   "runs": {
+    "0": "*0*1+a*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MmjidflYToqZbZxXivrcfhsknde": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_TbfDBj"
+  },
+  "GQWRdKhKnoroY9xD0iycDhfinCo": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 简历项目描述模板 [3年以上经验]"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Qc5DdefGMoetpoxrNsBcOGM2ncb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "训练 BERT 文本分类模型用于直播弹幕实时审核（涉黄/涉政/辱骂/广告 4 大类），推理延迟 < 10ms，支持 10 万+ QPS 弹幕并发。低置信度内容升级 LLM 二次审核，总体拦截率 99.2%"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "RI6ydBgp8oyY4lxQNECcFcJtnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Neo4j 最短路径：骑手取餐→送餐最优路径"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IMEOdrHLuotzpBxrzThctxignwe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 准备 3 个\"技术深挖点\""
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "K8FQdJluoowqHBxT9ylcsYpnnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作为核心开发者，设计并实现了基于微服务架构 + AI 混合模型的智能调度系统，日均处理百万级订单调度。主要职责包括核心调度算法设计、AI 模型训练与集成、以及系统架构演进。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "Ky4Mdxb1GoGoNLxDa3ecnQypnhg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "规则热更新：基于 Nacos 配置中心实现审核规则 Prompt 的实时热更新，运营人员调整规则后 30s 全集群生效，无需重启服务"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ooa7d03C9ozziYxF6vscSTEinqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 XGBoost 构建 ETA 校正模型，输入道路拥堵、天气、时段等 12 维特征，将预估到达时间误差从 ±8 分钟降至 ±2.5 分钟"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "RJXhd8iYfo2tCoxFuFiccFs5nbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Spring Cloud Alibaba 微服务架构，设计并实现了日均百万级订单的智能配送系统。核心技术亮点："
+   },
+   "runs": {
+    "0": "*0+1f*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SVYLdCBWhoml1sxf6CEckIVvn6d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "数据库选型：准备好 Neo4j vs MySQL vs Elasticsearch 在路径/关系/地理场景的对比，用真实压测数据或复杂度分析支撑"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DJXLdYSnmoXL11x3BBWcnSz6nNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MongoDB GeoJSON：司机实时位置存储与附近空车查询"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "IVGVd8zeCoHHtYxyzQIcZgNHnHh": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_uZbFK0"
+  },
+  "J0OIdzr8SokQlnxOzYpcbDBMn3d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "图数据库建模：基于 Neo4j 构建大规模路网拓扑模型（10 万+ 节点、50 万+ 关系），使用 Cypher shortestPath + 自定义权重算法实现多策略路径规划，查询耗时从关系型数据库的 2.5s 降至 120ms"
+   },
+   "runs": {
+    "0": "*0*1+6*0+31"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZThedJDKSoKX8pxhLHQcOa4xn5g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 迁移的三个层次"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ChS4dYwaOoCKcixtmkpc5pwanYM": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Neo4j 图数据库构建仓库货架拓扑模型，将货架、通道、打包台抽象为图节点，使用 Cypher shortestPath 计算拣货最优路径，单次拣货行走距离减少 28%"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "GmxddpdP6o3HuRx70uUcTh77n3g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. AI 层"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OHqrdlCi2or2tRx8uw3cNEG6nGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：9/10 — 最高匹配"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ABmmd3gsKoZUBuxS54scTnYFn1G": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 MongoDB GeoJSON + Neo4j 双数据库架构实现护士上门智能派单：MongoDB 存储护士实时位置与排班，Neo4j 计算最优入户路径，派单耗时 < 150ms"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "O5cJdoY2sohX8mx1DD5cX3c0nwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V0QfdKXAMoOFrkxEmUecytSenTb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Redis 缓存 + Nacos 配置中心实现定价规则的热更新，规则变更后 10 秒内全集群生效，避免每次调价需重新发布的运维成本"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "J7wdd8gaFoYPKExNinncbIcPnoV": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_dGNqEb"
+  },
+  "JRsOdZTQkoaXFqxdVuVcqP9Xnoe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6. 供应链/ERP 计费引擎"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KJeCd2MStoHVIaxyMUwcssddn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KYb5dzhPhoCEBwxJwN1cHDfdn3d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2. 模式二：图路径规划"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "S6W2dRXqkocs9Dx1txHcnlB0nwd": {
+   "type": "sheet",
+   "sheet": "UaYMsXm75hPWE2tFsgwcsdhMnhg_OoFNUZ"
+  },
+  "Kg2MdnvHJom7dxx8yfQcfRvFnxh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 面试应对策略"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OGP6dhSsCoKw92xsPATcjKCcnqg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 RabbitMQ + XXL-JOB 分片调度实现设备全生命周期状态机（空闲→任务中→待维护→维护中），支持 50+ 种设备事件类型的异步处理与自动工单生成"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "Q93Udf9H0oGoWBxJB4acIhtenug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DlU4dfaQsoktFexMwqDccEM4nBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "地理空间查询引擎：基于 MongoDB GeoJSON + 2dsphere 索引实现多边形围栏范围内的 POI 搜索（支持 near 排序、geoWithin 筛选），配合 Redis GEO 分层缓存热点数据，P95 查询延迟 < 15ms"
+   },
+   "runs": {
+    "0": "*0*1+8*0+36"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MaC2dlDIVoleiux4E32cmnLQnMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EKD2dTTJgo8eyBxwg1rcOjx4nHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：6/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LJqvdUjpnoDbOqxiIc3cktkwnnd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 架构选型：准备好 BERT+XGBoost vs 纯 LLM 的成本/延迟/精度对比，展示你理解\"用合适的工具解决合适的问题\""
+   },
+   "runs": {
+    "0": "*0*1+7*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PwphdmuAaoCL3hx6BPVcTj0hnzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计 AI 风控模块（Python FastAPI + LangChain Agent），集成高德 MCP 实现 IP 定位与登录地点距离判断，识别异地登录和异常打车行为，异常拦截率提升 40%"
+   },
+   "runs": {
+    "0": "*0+2p"
+   },
+   "styles": {}
+  },
+  "S0FGdYmXxoQhpnxuvqvcU0k5nmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Neo4j + MongoDB GeoJSON 双数据库架构，MongoDB 存储实时司机位置（2dsphere 索引），Neo4j 计算接驾最优路径，端到端派单延迟控制在 200ms 以内"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "AeVddn9Lhov7Lbxp1pEcRKkRnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地生活服务中台 | 后端开发 | 2024.07 - 2025.08"
+   },
+   "runs": {
+    "0": "*0*1+8*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EvUIdXa6zoXP5PxuIhDc2KWhnh6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可直接复用的技术点："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KSTydtTaPoeDybxwDXXcNnqUncA": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跨语言微服务架构：基于 FastAPI + LangChain Agent 构建 Python AI 服务，通过 Feign 与 Java 业务系统通信，P99 延迟 < 80ms"
+   },
+   "runs": {
+    "0": "*0*1+8*0+2a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "A7SwdECWdoGJKfxLOh6c5mCBnrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安全认证体系：设计 AccessToken + RefreshToken 双 Token 认证，配合 AI 风控实现三验证流程（令牌校验 + 用户状态 + 风控评分），Token 刷新时自动触发地理位置和设备异常检测"
+   },
+   "runs": {
+    "0": "*0*1+6*0+2u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JfA5ddqaRoWHxgxFkd2c6xtkngP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术重合度：8/10"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W4oUdhEqzokt87xXTDMcIh6EnV9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试时主动引导面试官进入你准备好的领域："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "KDOXdKjFcoHHKfxEUOfcbyx0n4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "把这些能力带到任何一个行业，你都是一个合格的 3 年+ 经验的工程师。"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KRobddxncoVUVwxxppPclNOmnae": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.5. 模式五：模型预测 + 置信度兜底"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "LpstdvVw2oiGs4xzX5PcKOUInNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabitMQ 消息驱动：出入库状态机流转"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "VNKFdm0ciorTT6x7ncCccGkPnLg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "迁移前：智慧物流系统 → 运单调度、路线规划、运费计算\n迁移后：外卖配送平台 → 订单调度、骑手路径、配送费预估\n\n技术核心完全一样，业务描述完全不同。"
+   },
+   "runs": {
+    "0": "*0|3+1m*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EtHfdW5HqoYZSgxtFSncRJ7GnRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历段落示例："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FU9adKri7o9yszxORmkcd0Ehnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主导调度引擎重构，从单体规则引擎升级为微服务架构的 AI 驱动调度系统。日均处理 50 万+ 行程订单。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "MHpWd7f3KoMypHxlidXcV5XPnDb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "原场景：运单状态流转（下单→取件→运输→派件→签收）\n技术抽象：基于MQ的分布式状态机，每个节点消费消息、处理业务、发送下一状态消息\n可迁移到：订单生命周期、工单流转、审批流程"
+   },
+   "runs": {
+    "0": "*0|2+1v*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PyKdd7X44ofY9jxQg7UcGzDnnSf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 金融风控系统"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  }
+ }
+}

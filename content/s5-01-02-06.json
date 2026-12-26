@@ -1,0 +1,5813 @@
+{
+ "page": "BvGZdgTZio6Nd2xFXW7ci9TlnNb",
+ "blocks": {
+  "L8EJd4NFqoCfDxxtIJtcYpiknYg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "通过业务状态判断"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "FvOzdimy6oiwa4xNN16cBs1ing1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "降级是当遇到访问失败可以快速返回一些默认数据或者友好提示，避免长期等待服务提供方，提高系统的稳定性。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HbrMdHmaRoQhHexcD6dcfOyTn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OXDtdKscLoEoNIx3oApc7GtHn6g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "{spring.application.name}.yml "
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "UGIsdr9zgo7C4kxBF9NcOC5fnMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发布订阅模型可以实现一条消息发给多个队列，每个队列绑定到同一个交换机，最终实现了向多个消费者发送一条消息,这种模式称为“发布/订阅”模型。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "WMr0dYcfgobdDXxqdLmcDCBZncf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "发布订阅模型"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AzMadgLaYo1dIDxXzbEcMLlXn4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FdSNdU8RfoyXXXxw2b2cb2wenRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的RestTemplate、OpenFeign实现微服务之间的远程调用。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "O5a6dnLTEoTa7LxxtgQcj06OnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以百分百保证MQ的消息可靠性吗？"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OihpdseFJow1KOxFQMKcc7JznX8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "熔断和降级是两个概念："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Q6mgdIIV0oxMX3xkOZicwEdanlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还有微服务本地配置文件，有boostrap.yml、application.yaml、application-profile.yaml"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "CGIfdbmbnoPtY5xPpPpc49klnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在application.yaml和application-profile.yaml本地配置文件中配置了一些不经常改变的配置信息。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "I7T0dH5Q9oHa3cxChQIcZO0gnoc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "保证消费消息的可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Zaykd1zS6obfW6xpe74cyZLTnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "断路器包括三个状态："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "FMtZdRiPdosj3zxRKrpcGeFhnbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "业务判断就是基于业务本身的逻辑或状态来判断是否是重复的请求或消息，通过业务状态判断如果已经处理则不再重复处理。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "XlXydQJB6oxAlRxzwxxcvKaznXc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 你们Spring Cloud用的什么版本？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "ZnzGdhaZnoZwrExH9NvcezclnQe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 你的项目中熔断降级怎么实现的？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Bq5adviapo1zApxC77BcHj90nvh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在upstream 配置一组后端服务节点地址，并可以指定负载均衡的权重。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "NBVjd685RoT5x1x15DxcxskJnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发布订阅模型中通过交换机有不同的类型，完成将消息推送到队列："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "S5OKdWcvuo6CoPxIKwkcctVTnvc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "网关（Gateway）：Zuul或Spring Cloud Gateway是用于构建统一的API网关的组件，它可以实现请求的路由、过滤和转发等功能，提供了对外的统一的接入点，并可以对请求进行安全验证、限流和监控等。"
+   },
+   "runs": {
+    "0": "*0+2z"
+   },
+   "styles": {}
+  },
+  "TBWadpyTfobfOLx3MqocMEYCn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BDA9dgBwPoyL4RxN9GNcPPWPndg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "使用RestTemplate调用RESTful 接口。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "H34bdmnRlocYlzxQaaZc3ztNn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "批量处理：尽可能批量处理消息，减少每次处理的开销。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "OiYsdop49o92UIxnqYPcRchEnTh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "保证生产消息的可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "PuApd442UoX2igxXM7YcPUQcnfd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. day02 服务保护 分布式事务"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ITAldbLQzouHTcxBJeWcHo9un5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回滚的机制：在分支事务提交事务后生成undolog日志，根据undolog日志生成反向SQL，执行该反向SQL实现回滚。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "OWIjdHwFIo0ClSxXcr5cL3VBnZg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "前端携带token请求网关"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "K32gdpkZgoz4BkxKDFccGRY6nHe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先级队列：如果支持，可以使用优先级队列来保证重要的消息能够被优先处理。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "LgUxdw7AtoswIUxJEQGcAcUZnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Seata支持四种不同的分布式事务解决方案："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "NTTZdu0XMo1ylZxcJjOcZjGHnvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还有一些公用的配置文件，如数据库相关、redis相关、feign相关等，每个都是一个共用配置文件。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "OcLJdT2YzomzDsxhzgZcNa7FnCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "远程调用支持：Spring Cloud Alibaba 支持 Dubbo 作为 RPC 调用框架和Feign方式，Spring Cloud 默认不包含"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "StwrdAlbRoXFAAx6lYacccpJnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：更新订单状态为由未支付更新为已支付，可以在执行更新时判断订单状态是否是未支付，如果不是则证明订单已经被处理过，无需重复处理。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "CbbqdzAi9onPUqxs6A9czSKTnOP": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "解析token拿到用户信息，如果token合法则继续，否则拒绝访问"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "E6lZdjVlVoRhprxPjDecUYOAnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果令牌桶中没有令牌，则请求等待或丢弃"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "XafodV8ZWoyNO8xQo6OcKIbxnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 1）、SpringBoot是一个快速构建工程的框架，基于自动装配去实现，可以快速向项目中加入依赖的组件。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "Q5tWd6QoqoAx2UxZSj9cozQGndb": {
+   "type": "ordered",
+   "children": [
+    "GK9LdDxBoo0vaaxgDGMcuBnqnNb",
+    "SaUwdQ4tboLiUPx3ngNcu8SAn4c"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "解耦:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "QFATdouzYoBiMJxvS1DcJYpEnnd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 如果解决MQ消息堆积问题？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Yb5adSzosodaxoxa1EqcssGhnTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费时根据消息ID查询数据库或Redis判断是否已经消费，如果已经消费则不再消费。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Z78WdaLlSowDLPxteHRcOyv7nOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在开发中具体是这么做的："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "ACkXd1mHCohXEBxfdgzcxwOQnJd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XA"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LGafdhTcWotMGgxPd8PcFIVpnab": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 网关鉴权怎么实现的？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LkqydJNAhoGDKexNFw2cVMCsnld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以热更新，可以通过下边的方案实现："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Mer8dK7bSoz1jpx5Kqoc2o17nac": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 说一下你项目配置文件的加载顺序？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "UBHvdjSsZo5xNzxni0PcHnMLnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HBEZd02w3oBz8fxISmAcomTQnSf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Alibaba 遵循 Spring Cloud 的规范。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "IRD3dWe8GoDMe7xXAUDcQnbxnRd": {
+   "type": "ordered",
+   "children": [
+    "GZ18dbEYIo1sqgxFfpxc4c42npg",
+    "X1WWdh1o4oA1FJxmEHxcO3wMnLh"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "流量削峰"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "JtLrdyap9opT8HxDVCgczDxRn7s": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "工作队列模型"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Q901dVWdyoYrt8x0GHLc9gAMnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先在发送消息时可以开启重试机制，避免因为短暂的网络问题导致发送消息失败。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Dg3pdKGTcoToLJxT6UTcvMV9nhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的nacos作为配置中心，每个微服务在nacos对应一个或多个配置文件："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "I3rYdvihWoKV1KxycxVczJSSnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Alibaba 的组件可以与 Spring Cloud 的其他组件配合使用。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "DBJOdR0Qso8o3wxYtlRcTi9VnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列持久化：将队列的定义信息(元数据)持久化到RabbitMQ的数据库中"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "KJrKdyEyaoaWjsxiv4CcPqNYnHb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在服务调用方配置开启feign使用sentinel。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "KRdvdzH7bob8mVx1Jihc6sDznKL": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. day03 微服务网关与配置中心"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Si64dPuLdoccO1xxgYRcFNRoncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Topic：通配符类型（主题类型），与Direct类似，只不过RoutingKey可以使用通配符"
+   },
+   "runs": {
+    "0": "*0*1+5*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EYqfdEfopoyfa8xXuBNc5kEjnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Application 配置 ：(本地配置)"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "FNyIdFUH5o9Np3xYnipcXO8Unib": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "一种是通过@LoadBalanced注解标识RestTemplate，使用RestTemplate进行远程调用。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "NuwadoXD0oWLBWxzWNlcoEMMn6d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "application.yml"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "TE23dsYNOoYKRvx92QGcY11wnbe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5. 说几个Java远程调用的技术？你们项目用的什么技术？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "VaJudiA9coRjy0xoh8AccWBfnJd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "接口定义：开发者通过定义Java接口来描述服务间的通信协议，包括URL、请求方法、请求参数等。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CKRPdfU8aojRlqxWnsfcTR43nXg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "我们公司有一个架构组，他们负责对系统架构进行选型、封装等工作，我们项目的系统架构是由架构组的同事提供好的。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "CesVd4ZmGoptbtxsQqvcpU0ynUh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "客户端负载均衡（Ribbon/ Spring Cloud LoadBalancer）：是一个用于在客户端实现负载均衡的组件，它可以根据一定的策略选择合适的服务实例进行负载均衡，提高系统的可用性和性能。早期版本是Ribbon，Ribbon停更后改为 Spring Cloud LoadBalancer。"
+   },
+   "runs": {
+    "0": "*0+46"
+   },
+   "styles": {}
+  },
+  "VRcZdl2sgo6s82xvsmkc0D16ngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Headers：头匹配，基于MQ的消息头匹配，用的较少。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZKFNdcGr2oI0B5xnW0bckbJlnlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BIiBdqTHTokBnUxbF5XclQLKnk4": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多线程处理：消费者通过多线程接收消息并处理。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "BvGZdgTZio6Nd2xFXW7ci9TlnNb": {
+   "type": "page",
+   "children": [
+    "HSiYdCqjsog0nUx8asCc3gRrnzh",
+    "M2lDdNMTSojHiExQcJ3cfAJ3ngh",
+    "YkCAdDGTvo2A3zxQlziczy9inYd",
+    "RE5ld0hc4oKoZAx0Sb4cfz3En1c",
+    "CKRPdfU8aojRlqxWnsfcTR43nXg",
+    "Ymw8dcqyUobLIYxFZWOc1sjBn6b",
+    "XafodV8ZWoyNO8xQo6OcKIbxnkd",
+    "WIbJdfK2uoM74UxZ4NCcCeqonEf",
+    "XXVpdQK7KoZJSCx81cjcdzN3nuA",
+    "XSxtdfwQtoGe3OxRcFocX9LNn1d",
+    "QHdCdj8jjoohTGx9SuVcej5inle",
+    "Wg4WdWQ7eoycjhxmZwscnpdrnxc",
+    "T3mydpNr6oGdKpxT8GgcfrxNnJd",
+    "HBEZd02w3oBz8fxISmAcomTQnSf",
+    "I3rYdvihWoKV1KxycxVczJSSnJg",
+    "ZhMjdsszPoTbr0xmxc9cC1X1nme",
+    "IGh5d5yato5dzKxNkV3cDHkCnsh",
+    "SO2pdcoOhoH4YhxLpYLcUlvNnrc",
+    "EulZdhwzjoujCOxglhRcr825n5P",
+    "TfFWdKhNsoJDgvxegFUcUWY5nSc",
+    "OcLJdT2YzomzDsxhzgZcNa7FnCd",
+    "ZKFNdcGr2oI0B5xnW0bckbJlnlf",
+    "UBHvdjSsZo5xNzxni0PcHnMLnXg",
+    "XlXydQJB6oxAlRxzwxxcvKaznXc",
+    "W6QNd4uDNofmoJxkzpyctjvpn2d",
+    "Z6bad6RDeo6QgBx7A6McfBJ7ned",
+    "TE23dsYNOoYKRvx92QGcY11wnbe",
+    "JZV9dYW3Fo4EgpxSALkcx4G5n5K",
+    "BDA9dgBwPoyL4RxN9GNcPPWPndg",
+    "YkN8dykzJon0RwxwrYJc2aiRnnf",
+    "CnOldjXPUozzXIxAcfycYYPpnwc",
+    "PHmadqkUMoNz67x6J7jcX7r5nJg",
+    "Hw9vdmw5JohXzIxMXZpc9Uiznif",
+    "FdSNdU8RfoyXXXxw2b2cb2wenRe",
+    "MzfedHbifobA5nxUxBvcYChbnBe",
+    "ThtAd8rgBoM9YdxdPtFccO4NnKe",
+    "HLHsdQg8ooYtS1x972acocRmnAg",
+    "Bq5adviapo1zApxC77BcHj90nvh",
+    "SawHdjAaDoQZSnxSiTRcHCWOnGb",
+    "BfcLdUsTGoNtKrxGcw8cellbn04",
+    "OwAJdSo3roRG73xpoyacLSILnGh",
+    "XC8vduPBto5i8bxPjjncSPjMnqh",
+    "YAnsdx4icoZcafx9Tbwcmkk8nYb",
+    "JqzddKwg0oazl4xlMClcjkyknzc",
+    "PxpSdAqXnoLjnRx1GpecjdvUnHb",
+    "CRBoduWZEoiLqCxX4vFcrxGZnka",
+    "Ucgjd52yZoluEwxbu8RcR8KcnPd",
+    "GzwZdh7PxoGPTyxjCv4cyIxTnKb",
+    "YkZdd5wVOoLr7Fx1VRfc9gLQnzg",
+    "UlUadN7ScoqBHbxtNhwcWzcXnjg",
+    "HbrMdHmaRoQhHexcD6dcfOyTn4c",
+    "FV4FdpiS2otPRjxrJJvcqnvznSe",
+    "Lqm4dVlXeodFfqxfgcjc9V8hnGg",
+    "PpBBdmYVUocQXfxUog3cUzUtnse",
+    "YGtMd0A8loUgWTxoy27cxifZnph",
+    "KHAPd02dooIc2hx3aLzciovnn1g",
+    "LvWedCVDNol6I5x8NdJc9QkPnTc",
+    "U04hdckvXoVDSkxa0QrcBGfunXj",
+    "GYbAd4HXcoifMBxXFulcSldBn0W",
+    "Gtwcd80qdo5DcKx78DccDSlpnEh",
+    "FNyIdFUH5o9Np3xYnipcXO8Unib",
+    "FtYAdKMHWo3KwxxX31YcWfxlnSd",
+    "F0GsdA5tSoNcXDxRlAxcAmsFnqh",
+    "DiLedFlY9ovx6ix8mUycYu9Hnzf",
+    "Bch6duMQSob7k8xvZz4c7bctnsc",
+    "S1wydgf41oKIJUxKSxYceXDQnWd",
+    "VaJudiA9coRjy0xoh8AccWBfnJd",
+    "LpE1dU0OsoigxExT9EdcclIJnOl",
+    "GKTNdbU2JofvQkx2tttcULvHnJg",
+    "ATSDd4ZMdo4WStxi1z9cok5pnMg",
+    "XkK5dBxmtowRGzxRxuDcrHqRnEh",
+    "KOFcddYk8ofva4xiOJgc4wannDd",
+    "PuApd442UoX2igxXM7YcPUQcnfd",
+    "ZmP4dGR2ooVpQTxCJVncqKvXnCc",
+    "TcE1dGrRJowgozxX24dcohtAnLd",
+    "BBWXdnzYGozSbExf5uzcMsdmnwd",
+    "BHpZdtXNzoaLgVx7M3HckuD3nY2",
+    "ZnzGdhaZnoZwrExH9NvcezclnQe",
+    "Aq4idjg2foHUmDx8Wt4cxSzhnuh",
+    "OihpdseFJow1KOxFQMKcc7JznX8",
+    "SKWYdl7pIo3dutx61Anc3uZrnOf",
+    "FvOzdimy6oiwa4xNN16cBs1ing1",
+    "BcvqdnudDoHlyQx0T8gcSWUmnyf",
+    "Pzczd75qQo1BHKxDc5ncRXJsnlc",
+    "Zaykd1zS6obfW6xpe74cyZLTnCe",
+    "NHJjdNhqJowOv9xITivcLvy8nGe",
+    "GCNfdY2SIoPzraxv4KHc4JDLnfb",
+    "TBoxdvIaCodUrGxBWtic99UFnbf",
+    "Z78WdaLlSowDLPxteHRcOyv7nOe",
+    "JsHsdZ4wuoovB9xbvrncMNw4n0c",
+    "KJrKdyEyaoaWjsxiv4CcPqNYnHb",
+    "Xa0zdTR10ojxX0xxwONc0TPZnSd",
+    "QxjidqxdjoSq5nxZreucyKKSnSd",
+    "VLrcdAwB9oHnY5xzfIgczJmLnzh",
+    "Yc6qdUiBpomSKBxrPXCcS6k6n4d",
+    "XZBVdkqavouAjwxiukacQjJrnpf",
+    "OQDBdbalTouDxixOE6vcuBrEnmc",
+    "KrmydidKdoEl8mxidtTcz6sgnWZ",
+    "DHbbdU2SlouXGTxATQHccKxJn9b",
+    "OuDJdlH6RoUyKaxRdr0cUu3xnNd",
+    "WFIudTxAZoSQdexDiGucO2bonJq",
+    "DchwdBf1yohLFNxvGQTc4KFAnnc",
+    "E6lZdjVlVoRhprxPjDecUYOAnhc",
+    "RV40dG1KpoqDGHxQoVTce6HSnYg",
+    "TBWadpyTfobfOLx3MqocMEYCn3d",
+    "YQTOdsQaQo8fRVxszbncF3wdn6e",
+    "AuUBdcAnwogbj1xYXrWc06NYnCg",
+    "F5R7dmNQ6ocKGHxVOO3cRxTXnte",
+    "YiCSdTxzFocCpBxekKFcOXVsnOc",
+    "LgUxdw7AtoswIUxJEQGcAcUZnxf",
+    "ACkXd1mHCohXEBxfdgzcxwOQnJd",
+    "B9JkdsxdQowJxaxI9UecR8pGn0d",
+    "HMQHdOqE8osuUGxfTb1cYvTPnie",
+    "TnMedbfUuoUa0OxtMNCcru3AnXc",
+    "Udw7dRKfdopEzLxWsRtc5Mc0npg",
+    "B8L0dHl3KopQWsx2DA3cLzfunnc",
+    "GY0odt9XJokjMTx5thucdFlWnMc",
+    "FbFXd0zi7o4D8YxfJmucvUJgngc",
+    "BW9Zd2xbvoTbufx3KXGcIYo3nLc",
+    "XIK5djiCuox6xFxH5QicWQusndf",
+    "ITAldbLQzouHTcxBJeWcHo9un5d",
+    "KRdvdzH7bob8mVx1Jihc6sDznKL",
+    "MUgbdknGvoiJ0dxFnk8cNdwlnMf",
+    "U4o6d9tfPojCaQxnAlic1pzlnZ4",
+    "CesVd4ZmGoptbtxsQqvcpU0ynUh",
+    "UW4HdCgvZo5qVHxNDnUcJRn9nfc",
+    "C1yadK43kofRfex4oVuctIuBnef",
+    "S5OKdWcvuo6CoPxIKwkcctVTnvc",
+    "OHGBdeZupo3OC5xkE19ciZcPn1b",
+    "LJlRdDzP2o7xEXxs5Yicznaonsh",
+    "YntCdHFlNo8Tlcxq5iIcf22wn5d",
+    "XVSqdFDESobftzx1gmXcOnD8n2g",
+    "XRmydsaX5oytzRxR0H5cxyILnPb",
+    "UmtTdwG5xoaxeSxCuNNczGyZnHc",
+    "LGafdhTcWotMGgxPd8PcFIVpnab",
+    "XHVodpINAoCf4SxDLMocMqIdnYf",
+    "OWIjdHwFIo0ClSxXcr5cL3VBnZg",
+    "S84sdTvlVoOczoxrpiocDRtVnXd",
+    "CbbqdzAi9onPUqxs6A9czSKTnOP",
+    "ZAdJdaLmfoLog3xlTcdc72Q2nff",
+    "J2o4dEzymoxsP7xyH4VcW1Qjnle",
+    "RZ9zdwg9LoZ1rZx1z0tclBmOncd",
+    "Qgild3BcCozAAvxFVnicpEBinjf",
+    "Xvf1dL7tCofD6DxCDWcc2JiQncb",
+    "Mer8dK7bSoz1jpx5Kqoc2o17nac",
+    "Txzpdfm4EoWmfRxtH8CcrFJrnyY",
+    "Dg3pdKGTcoToLJxT6UTcvMV9nhh",
+    "P4bjdxNbpouqMextmpjcVanXnXg",
+    "NTTZdu0XMo1ylZxcJjOcZjGHnvh",
+    "Q6mgdIIV0oxMX3xkOZicwEdanlh",
+    "VdktddTsvopCnTx94fKc21HknNb",
+    "CGIfdbmbnoPtY5xPpPpc49klnZg",
+    "H6u7d3zQQosMROxJXNBckUwDn4f",
+    "JuuodA01vottTKxAeprchNxFn6g",
+    "LZZmdMNeKoO0JXxoildcDqxanNf",
+    "PwHdd92HVor6T1xKAkucqRXEnpb",
+    "EYqfdEfopoyfa8xXuBNc5kEjnGe",
+    "NuwadoXD0oWLBWxzWNlcoEMMn6d",
+    "HtcZdlxcboF9hSxdPbFcXL9unwf",
+    "VDEodhEVEoEBJzx8KrRcn1yYnBb",
+    "XgfddB2maoVDVxxHYSsccUD3nXB",
+    "Ah9idt3tEoFIgax4AgCcjRt5nFc",
+    "OXDtdKscLoEoNIx3oApc7GtHn6g",
+    "JB4PdiR6woQonMxccYhcQbDxn0f",
+    "JIYZdPSjfoDYfqx2mX4cTILznqe",
+    "LkqydJNAhoGDKexNFw2cVMCsnld",
+    "A8p3d94zZo7FrNxexz6ci4hOndd",
+    "Jmr3dKM3to0sSrx4jbocNdUknwb",
+    "Iv52dR1OCoJAqixGDXrc5QL5ncr",
+    "UJZGdxpPAowevixP6J1ct1I2n5c",
+    "Euvvdi7R9oKxgIxg0jycGTZend1",
+    "Q5tWd6QoqoAx2UxZSj9cozQGndb",
+    "IRD3dWe8GoDMe7xXAUDcQnbxnRd",
+    "AzMadgLaYo1dIDxXzbEcMLlXn4g",
+    "PjaBd4tdCoCIUKx0wGkcgv1Enmz",
+    "JtLrdyap9opT8HxDVCgczDxRn7s",
+    "C81UdCzuTogvdXxeziQcq9Vdn2d",
+    "VcqQdn6i3oSOvKxC00VcGRZsnGe",
+    "NIDEdLCGKoU1dBxWt1dcK5Prnce",
+    "WMr0dYcfgobdDXxqdLmcDCBZncf",
+    "UGIsdr9zgo7C4kxBF9NcOC5fnMc",
+    "NBVjd685RoT5x1x15DxcxskJnkc",
+    "MKeYdG68Fo91SQxc3PIcXJhUntj",
+    "NgxHd3fF0oAdnpxUBODcIBmJn8b",
+    "Si64dPuLdoccO1xxgYRcFNRoncb",
+    "VRcZdl2sgo6s82xvsmkc0D16ngd",
+    "NohndZyfHob7ZPxE0NXcWQSsnob",
+    "QFATdouzYoBiMJxvS1DcJYpEnnd",
+    "WyiEdCr8xoQR6cxFGdncX2Gmnob",
+    "Gj0ldtrdZo2poExaf5cc5GtGnmc",
+    "Nw8Vd5pvlodA1lxmXuacz72Jnvc",
+    "MBKAdgAA5om2e7xWoRccHw07nKg",
+    "BIiBdqTHTokBnUxbF5XclQLKnk4",
+    "H34bdmnRlocYlzxQaaZc3ztNn0c",
+    "PY0fde9hRoP6IHxquKLcPI65nIc",
+    "K32gdpkZgoz4BkxKDFccGRY6nHe",
+    "Q5scdGJPYoJHOExEJFycWAjpnSf",
+    "UuO9dNlmSokyd4xrAXjcCn3lnOc",
+    "XOGxdZ3TborG0KxFKckc8wOinkg",
+    "JMQkdOxYHognkmxpyPdcdgLmnQg",
+    "EvKudGy6doCA0wxOSzncSEzdnCd",
+    "OiYsdop49o92UIxnqYPcRchEnTh",
+    "Q901dVWdyoYrt8x0GHLc9gAMnRd",
+    "PnJsd4e1kovklDx9DGTc9hdanFd",
+    "Ib6wd3amOohW2bxO1YQck2Zvnqf",
+    "Qqjudd1yfof0f3xoIeKcvfvInEe",
+    "MFNPdg4lgo6kIaxlHlVcsH2Inhg",
+    "E78Gddwvso3Nntx4sW8cwFe6nng",
+    "Z3fPdjzBoo6eiExdCwBcY9een7e",
+    "DBJOdR0Qso8o3wxYtlRcTi9VnRd",
+    "KhfZdyLS1oVA6txkmtgcuT3Wnbh",
+    "I7T0dH5Q9oHa3cxChQIcZO0gnoc",
+    "Efk5d0ukio1NHixn9UrcTDmfnRb",
+    "SVAkdHtR0o0HWyx0vdqcL8wgn8e",
+    "COHrdSVdWo81Dfxxf6VclRpzn8f",
+    "OBCtdaw5ookXr6x4qC6cffwtnCh",
+    "Rvc5dOazFoUdNVxLj6ncvWtBnEb",
+    "EYSfdIb8podOVOxsn3Uc8SDjnsb",
+    "O5a6dnLTEoTa7LxxtgQcj06OnCg",
+    "Ef8KdmtsooRK3OxDw8oc3a1Vnog",
+    "LeN5dtIWgovx7BxzfuFcbCNZnOf",
+    "WZhadELVooLGy9xYGBocbPiVnkg",
+    "TRWmd8ydRompzoxbmRFcWOmPntd",
+    "Kvu3dbRWOoyEuqxmszqcsVQunew",
+    "MdAjdw6oiovJAbxQ262c5qninkf",
+    "BAIPdmrq3oa8ihxZn3Tc2dWKn1b",
+    "AJtBdMTadooDsCxZDM5chWR4n7e",
+    "Yb5adSzosodaxoxa1EqcssGhnTh",
+    "L8EJd4NFqoCfDxxtIJtcYpiknYg",
+    "FMtZdRiPdosj3zxRKrpcGeFhnbd",
+    "StwrdAlbRoXFAAx6lYacccpJnIg",
+    "IjmydW4RgoFrOAxWgUjclRV1nTf",
+    "HyuLdecmFoXRlIxvqS4cXhpLnWh",
+    "KbpLd4cMKo11cYxnQS6cE0ronhc",
+    "K3rcd3MXZoe0JLxXEEGca0DgnGg",
+    "KVFxdqVmMoJalqxAROjcbU94nEd",
+    "G3v6duxWoo8ezixLtNFcg2vInpf",
+    "PwGcdDAwmoCuNCxjXZtcjbfwn4e",
+    "ED0bdmJIIos7sxxEDT2c4sqcn8f",
+    "DuiWdsgIdoC7c9xvDQZcv0DQnzc",
+    "BbRmdENyhoKb7xxQE77cwYUsnhd",
+    "X3ogd3VoSoC6Hpx4aQDcGidtnZb",
+    "O9mVd5WWToK8KwxLAN7cfNVZnnb",
+    "WGyidV8o7ow9z8x41DCcsqVQn2l",
+    "O79WdoOoQopL3Ex3ljIc7P0Sn3d",
+    "H3aud3T4KoqLpLxHdf9c01m2nPh",
+    "S7Rld9oDxo18hBxo7AlcPhSqnUd",
+    "PY29dGIikoXTDFx2p8tc4Ejpnrd",
+    "IoU5dcN4aofbLvxlBzNcyDlRnOi",
+    "Jpkgd4xv4or31ZxUiTVcfG15ncc",
+    "XqGedWnHZoS79Xx4omMcEhbinXc",
+    "UokzdRtheoWYSoxNGtDcef7fn8d",
+    "IA4tdulZxoHvs9xmIwgcfyYbnJb",
+    "SUk5dEuwzoSlJWxuJqCcqbNGnoh",
+    "ITB8dzumVoMFESxzx6tcKSHBn9b",
+    "RF0AdhjYmoI792xBvE9cRz7xnjd",
+    "P60Adokyco9fAKxDpMFcEHJAnjb",
+    "NkCgdXiuUoq7Q0x78GYcmQyXnec",
+    "Sle7dz1aroS1mwxZoC5cRw0inB1",
+    "J7azdDeTioWV5jxX40Wc4uxGnQc",
+    "CzahdAVCtor8uYxnRuScpyI9nvh",
+    "WrxodmXHSoeNcgxqllVc4fyDnPf",
+    "VoYod5N6toTv9ixIJ5tcEGurnb4",
+    "UK7Fdz686oGchlxmtZhcibTbn7e",
+    "Kyiudz9WFog6cbxEROUc97Oxnmd",
+    "Vztpdiw6goVjwbx1X9AcBSDQnYc",
+    "FeyVdxDVhorcx0xAZZHc0k74nDe",
+    "XGiJdBQirobmxcxHAXicKwLWnig",
+    "OyJGdzunNoRAYwx0s8fcnTN1nye",
+    "PBAWdcKM0ouIxIxqOyRcF98ZnQh",
+    "FWN9dQvyPoLrkqxXtpEc2mdin5g",
+    "Bykwdk00boImcSxXXhncKJkmnPb",
+    "AMJ9dwPjVobjPnx0eJEcG04LnRj",
+    "FOWodrcWioWkAvx5KUPcuiVFnah",
+    "QZnrd3XnLoa5jdxR8necg1yynUc",
+    "BFZody73UoxrOfxuvdBcDER8n6e",
+    "RsxOd9XExoqnjdxlbqycapYNnig",
+    "KP3Sdq6TroswFZxPmSOcF4dhnUe",
+    "Uxeqdh5bEoeb09xkyarcMAEWnsh",
+    "CZWWdhYOjoMVMGxEL5NcX6a1nYd",
+    "WKcgdOVTmodlC4xB1mncvCaAnOR",
+    "W1VJdlkeZoxuJNxFkQncgOTXnMg",
+    "ToZDdLCItoYOLwx6YTTcntuAnOe",
+    "Gg9pdukhLoMgDaxYyFkcJh6Dnge",
+    "ZfCXdvpHNo9xkXxJpj2cfI2hnIb",
+    "QUVNdYH3To4zU5xAwa8cOIUxnWh",
+    "FumPd6X10oijTdxCzo1cotbTnYf",
+    "YX7MdtWogo9jpMxj5yOcO6L6nwb",
+    "BV7fd8Azeojt46xUgBlcLoFDn0g",
+    "XSVTdmwyFozkGfxdrXicGpMynJe",
+    "U67cdz8rgo86Q5xy7UfczRw4n1d",
+    "U2qodITLPoX3cSxoZTYca6rSnFb",
+    "HqrhdZBSOoQAbZxO1Q4cyKdxnJg",
+    "BsLAdydNjoSDCvxYgfjcIUtWnKh",
+    "VeECdxa5koIQL1xsloGcewmCnBc",
+    "EBvmd74uaoVVZkxFn7EcIpl2n6f",
+    "HhtmdvnpeoOwJ3xt6xWcoGndnKf",
+    "QbBOdcFAcocJSAx89RucemqdnYe",
+    "LkPEd8ijOoYM18xsXI3cyftEnuh",
+    "U6ugdYpZ5oC8APxQExZcgCtynFg",
+    "HmoDdUroVoO4hNxO04CcdUM0nfb",
+    "RXfJdTCbPog28Ex0sN4cQtPrnqc",
+    "ECz2dbgtWoMZN8xoStMc5aRbnbc",
+    "K9tQdfGpUoPOs5xgPXEc73Banhd",
+    "RnQUdJi0foG0zmxmKW9c2gc0nvf",
+    "LZxbdV5VxoUZiUxFkznc62YEnRj",
+    "Xlf4dllt2ouZBZxNNcNcAktZnLe",
+    "Fyn0dzaUSoQWcaxEGmNcUQpNnRd",
+    "MDz3dpOwqod3aZxJSQSc4pQlnRb",
+    "LeTtdwrProEVlnxA8wtcnINVnYb",
+    "QFHud0QazoYbP9xkfaAc6dWKn9g",
+    "M1v6dVWgLoBbmWxZHHwc5vUUn8e",
+    "Q4SAdPCjgodeXox3eUmcpwj5nph",
+    "YHEYdg6UfoaamOxlRHIc9Vqvnif",
+    "F9KVdJYhcoAgEPxU1dicAtACnRb",
+    "PRXXdIDzVoZF5cxH7WwcJmUpnsf",
+    "Mk7Ad2NBeosbRAxJbsacCE9nnwf",
+    "D1budQHyxoGKzexE8aTc42ignxv",
+    "RtwrdTWh2on7WbxRdEFcISn4nrb",
+    "Q9CpdRqUCom6N5x6tapcmntbnid",
+    "B4badR6BsoqOb9x2woRcFGGdnEg",
+    "OqdUdUJiMoPN7WxEanicFCglnHh",
+    "WtU1dioeMocAh0xkrdicyHPun9g",
+    "TSr3dQtNuosKAExZ57Xcb4AlnCe",
+    "BzpedGRdTooo3WxX1yvcDUf2nwK",
+    "DgchdLwWZolytYxKQUjcDHUinXf",
+    "CvwAd1qQpoqNcuxovWqcYy9gnRg",
+    "Tmezd6rBDo5mznxkvtbcnKtJnih",
+    "WaBTd2DSEoDh3HxIZDYc1qLanub",
+    "SMCpdYFu1ofv4Hxb6XpcBjO6nPf",
+    "Syyzd9NKro4MH1xPs5scxhIen1d",
+    "UTZPd2hpwo9dBpx63kecIckXnqe",
+    "EEkedXa7mogUAExDz0Pc9hYnnVb",
+    "ZEKLdkNnaoj1zRxUkg1cTgAvnwg",
+    "UY4pdFSMSoh3vuxTKPwcbxHhnDb",
+    "AG5udHMOxoDLuEx5vq4c9meWnmd",
+    "QCwidtaaIoooiCxZSgbchA7Inub",
+    "F18HdNshKot99kxcDGKcleFnn6Q",
+    "NquLdjIoooaS3fxm3iCcnDKrnTf",
+    "VHtBdV7ZToDDzRxWLFwcN7YknSZ",
+    "UdWbdZLXZoaSirxcSYgcc1cwnPh",
+    "X7xzdsItQoKBdxx51kNcmSHynCg",
+    "E91SdCiqHoPXGlxfeBycGuZpnTe",
+    "WDtfdHqJEoXVKhxsLLnc4af6n2g",
+    "BUsZdugi6oJQYRxobLCcleJ8nXe",
+    "E2LvduVx7oK8TYxik84cfc1dn3e",
+    "OxHidpHmWo99bKxMrzJcx3canXd",
+    "LJAhd8LsGoSkhyxDMj8c7ZU7nHc",
+    "PRp5dJZ02oDZblx9O67cED90n4c",
+    "WOY6dgoyho3N1WxqHqqc9Ej2n5b",
+    "GfPNdoOHQoCq9UxpaqPc7P9tnLc",
+    "VI4Ldb0QmoucZTxhvLMcFjG4n2d",
+    "T19hdxuk0oa3z8x4wgKcxZKFnRg",
+    "CkSld0h1MoS2MWxmfL9cWfW1nTb",
+    "T02hdrk1RofGqRxE65gc6UuBnVb",
+    "JtOFdz1VtowzA9xn127c5aHknif",
+    "T6K8dalOWolTb0x9PADcyZGmnVd",
+    "EkZ9dAXDEocN1Rx6YvgcJv6zntb",
+    "Hxo6dGOcbo4csHxjE64chMNgn5A",
+    "OVMldwQPXo0foWxb2GxcLNCGnHf",
+    "Yc59d9sAUo9gFlxJMqucdPD3nxe",
+    "KtdMdie2VoKLo0xk6IzchTGnn0f",
+    "OddZdPz7AoTvXkx404acCaNlnSe",
+    "AYMxdNehIosqoxx8VvPcWMSenCd",
+    "Tbw2dEoQ8oJU07xjyvScJT7QnSX",
+    "UnAWdrt6yoybK5x78RLc4sOonoO",
+    "T1Oydj6uPo7LYAxgxcKcUdd4nCe",
+    "ORemdmxRboEytjxDlYCcQp5gnqe",
+    "Mqa7d3thfoQqHsxMq0wc1P6CnBf",
+    "TJv6d4TsQoFRW7xKwI1cVOo0nIh",
+    "Yltxdir4LoBQdQxJZAYcSue8nTd",
+    "DalTdM4mtoFaXqxiQMcchnmrnId",
+    "XbtId2juNoDGUMxqs8Wcf7brnZd",
+    "RLzxdMmw1oXHYLxna3lcDLAnnkd",
+    "Wvz8dFfKNonwQlx1Mmoc6ZICnqF",
+    "S9endZeznoDzNPxyclVcjswnneb",
+    "XTSIdcmtUohULTxFc87cHrmynNg",
+    "W1fGdQZjFotAk9xYr9wcPxcen1d",
+    "TPChduGjAoznTpx1nclcOScHnBh",
+    "OTVndDnWPoMyvFxI6Dec3R1wnvB",
+    "LLhPdetRtoIHzfx009fc2NkEnme",
+    "EPJdduvYJoD2OExwXRnczRl1nfh",
+    "Qzn7dd8N8oic6ZxEhwFcjJB5nxf",
+    "DliPdOIAVouyWlx2f4pcAjfZnre",
+    "AxyfdMS0ZoN0qZxno4rc4Rg4nEg",
+    "KsDcdYuKso28z9xVwwvcSpK5nHf",
+    "XDUHdLihDoKI0pxtuBhcTq8Znre",
+    "WgiEdJsHEo71PDxelSacFDYDnBc",
+    "Rjk8dAT52oFRaQxDx56cjPHBncd",
+    "CdZjdEmuioc0slxDnKIc7PMxnxf",
+    "FgO2dw0mEo9RVxxUOkbcbV8Fnnf",
+    "MnR6dpHqAoRozCxRsu4c8V2OnNc",
+    "VT8tdEHmVoWFxkxSDIxc48pinxd",
+    "Oz5bdEtDvoGyiAxHbOLcQNfxnzb",
+    "HfqNdP2R0oXdzBxmJ0MctfErnPc",
+    "FYmcdFeJOo3LFhxZPKScTyi8nIf",
+    "BlkcdAGuaoTcpBxe7Omc6Hnrn2b",
+    "VEwjdHoa2o9uTkx4CVwcuiGGnse",
+    "J16YdbAEdomrpFxmM9icckydnwh",
+    "LP3odEkgdoiSzexyYRRclTIEnUb",
+    "RzacdoiFmozt52xbWaJcNsp1nwh",
+    "Htrhdfy8loG3nHxs0TZcbjh5nWg",
+    "Oc4Sdugkto0q97xjwXqcbo7dnCg",
+    "XvD0dcMEboAzl1xTHwec4KNbnHc",
+    "AbVWdJwMhoasjUxcXNNcHMqYnFb",
+    "FHC4dE5qrol2TxxIia0c6CeQnuh",
+    "XCpfdbRFYoSAqbxDNlBctExGn5e",
+    "UM1ddk0NYo0gVRxRwCQcn07pnSf",
+    "WWvBd7t7bovefyxcXwzcSm8wnYg",
+    "EfqSdhyjPoZvDRxdgfScf19InBf",
+    "MzIjdwByqocSlqxpv93ctMLSn9d",
+    "CWHldl1Qho5Vf9xFoIjcW3QCnLg",
+    "KJCwdsbmJoPqghxiZ0IcSqz1ncf",
+    "GY8nd7doGoHRaPxpAghcQETPnHg"
+   ],
+   "align": "",
+   "text": {
+    "0": "微服务阶段面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Xvf1dL7tCofD6DxCDWcc2JiQncb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用户的权限校验我们是在微服务中进行的，微服务通过Spring security进行权限判断，具体是在controller方法上添加@PreAuthorize注解，在注解中指定该方法对应的权限字符串，用户拥有此权限则继续访问该方法，否则拒绝访问此方法。"
+   },
+   "runs": {
+    "0": "*0+1t*0*1+d*0+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MzfedHbifobA5nxUxBvcYChbnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SawHdjAaDoQZSnxSiTRcHCWOnGb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在 server 块内，你可以在需要负载均衡的 location 中使用 proxy_pass 指令指向前面定义的 upstream。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+g*0*1+8*0+5*0*1+a*0+b*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Iv52dR1OCoJAqixGDXrc5QL5ncr": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. day04 MQ基础"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KHAPd02dooIc2hx3aLzciovnn1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用者向该实例发起远程调用"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Udw7dRKfdopEzLxWsRtc5Mc0npg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这四种方案可以满足CP和AP的需求，比如：XA可以实现CP即强一致性，AT可以实现AP最终一致性。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "DHbbdU2SlouXGTxATQHccKxJn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "令牌桶算法："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "FV4FdpiS2otPRjxrJJvcqnvznSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务注册与发现流程如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "PwHdd92HVor6T1xKAkucqRXEnpb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "bootstrap-{profile}.yml"
+   },
+   "runs": {
+    "0": "*0+b*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pzczd75qQo1BHKxDc5ncRXJsnlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SO2pdcoOhoH4YhxLpYLcUlvNnrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "断路器：Spring Cloud 原生支持 Hystrix，而 Spring Cloud Alibaba 推荐使用 Sentinel。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "T3mydpNr6oGdKpxT8GgcfrxNnJd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两者都是基于 Spring Boot 的微服务框架。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "WIbJdfK2uoM74UxZ4NCcCeqonEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 2）、SpringCloud是关注微服务开发，协调、治理的框架，它将SpringBoot开发的单体整合并管理起来。SpringCloud常用组件:网关、注册中心、配置中心、feign、熔断降级。"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "XHVodpINAoCf4SxDLMocMqIdnYf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户请求认证服务进行登录，认证成功向前端返回token"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "BcvqdnudDoHlyQx0T8gcSWUmnyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "熔断降级结合后是当线路断开后直接走降级线路避免再次去请求失败线路。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "IGh5d5yato5dzKxNkV3cDHkCnsh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务发现：Spring Cloud 使用的是 Netflix Eureka，而 Spring Cloud Alibaba 使用的是 Nacos。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "ZmP4dGR2ooVpQTxCJVncqKvXnCc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 你们是怎么做微服务保护的？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Rvc5dOazFoUdNVxLj6ncvWtBnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息队列无法百分百保证可靠性，一定要提供补偿机制，比如：支付通知消息发送失败，我们可以在业务层提供支付结果查询接口，由消息消费方调用接口去查询支付结果。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "UmtTdwG5xoaxeSxCuNNczGyZnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目使用Spring Cloud gateway实现网关。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "YkN8dykzJon0RwxwrYJc2aiRnnf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用Java提供RMI技术。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "GZ18dbEYIo1sqgxFfpxc4c42npg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：在许多互联网应用和服务中，尤其是那些具有明显周期性流量特征的应用（如电商平台、社交网络等），常常会遇到流量突增的情况。例如，在电商促销期间，大量的用户会在短时间内访问网站并提交订单，这种短时间内产生的巨大流量可能会导致服务器过载，影响用户体验甚至导致服务不可用。"
+   },
+   "runs": {
+    "0": "*0+3q"
+   },
+   "styles": {}
+  },
+  "KrmydidKdoEl8mxidtTcz6sgnWZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Z6bad6RDeo6QgBx7A6McfBJ7ned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F0GsdA5tSoNcXDxRlAxcAmsFnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目主要用的是OpenFeign。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "OBCtdaw5ookXr6x4qC6cffwtnCh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "消息队列无法百分百保证可靠性"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LJlRdDzP2o7xEXxs5Yicznaonsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关是前端请求后端服务的统一入口，通过网关实现下边的功能："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "C1yadK43kofRfex4oVuctIuBnef": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "熔断器（Hystrix/Sentinel）：Hystrix是一个用于实现服务容错和熔断的组件，它可以保护系统免受服务故障的影响，通过实现服务降级、熔断和隔离等机制，提高系统的稳定性和可靠性。我们项目用的阿里的Sentinel。"
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "Efk5d0ukio1NHixn9UrcTDmfnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ是通过消费者回执来确认消费者是否成功处理消息的：消费者获取消息后，应该向RabbitMQ发送ACK回执，表明自己已经处理完成消息，RabbitMQ收到ACK后删除消息，在处理失败后向MQ发送NACK那么消息会重新投递到消费者。"
+   },
+   "runs": {
+    "0": "*0+3d"
+   },
+   "styles": {}
+  },
+  "Ah9idt3tEoFIgax4AgCcjRt5nFc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "共享配置文件"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JqzddKwg0oazl4xlMClcjkyknzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OHGBdeZupo3OC5xkE19ciZcPn1b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 你们项目网关用什么实现，实现了什么功能？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "OwAJdSo3roRG73xpoyacLSILnGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A8p3d94zZo7FrNxexz6ci4hOndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.使用@Value注解+@RefreshScope"
+   },
+   "runs": {
+    "0": "*0+d*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ATSDd4ZMdo4WStxi1z9cok5pnMg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "负载均衡：OpenFeign集成了负载均衡组件（如Ribbon或Spring Cloud Loadbalancer），可以自动将请求发到不同的服务实例。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S84sdTvlVoOczoxrpiocDRtVnXd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "网关通过过滤器（GlobalFilter）拦截请求，获取token"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "U04hdckvXoVDSkxa0QrcBGfunXj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先使用Nacos实现服务注册中心，服务提供方将自己注册到服务注册中心，服务调用方通过客户端负载均衡器从服务注册中心选取一个目标服务地址进行远程调用。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "UuO9dNlmSokyd4xrAXjcCn3lnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YkZdd5wVOoLr7Fx1VRfc9gLQnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务提供者：服务接口提供方，请求注册中心将服务信息注册到注册中心。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Ef8KdmtsooRK3OxDw8oc3a1Vnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无法保证百分百消息可靠，所以使用MQ是针对那些对数据一致性要不是很高的场景。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "MFNPdg4lgo6kIaxlHlVcsH2Inhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在发送消息时给每个消息指定一个唯一ID，设置回调方法，如果Publisher Return失败或Publisher Confirm返回nack，我们在回调方法中解析失败消息，并记录到失败表由定时任务去异步重新发送。"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "Qqjudd1yfof0f3xoIeKcvfvInEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息投递成功但路由失败会返回异常信息。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "YntCdHFlNo8Tlcxq5iIcf22wn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.请求路由，根据请求路径将请求转发到不同的应用服务器。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BHpZdtXNzoaLgVx7M3HckuD3nY2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个远程调用接口我们会编写对应的降级方法，当接口异常或发生熔断会直接走降级逻辑，迅速响应给用户，避免长期等待造成系统阻塞。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "IjmydW4RgoFrOAxWgUjclRV1nTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U4o6d9tfPojCaQxnAlic1pzlnZ4": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "服务注册与发现（Eureka/Nacos）：Eureka是一个用于实现服务注册与发现的组件，提供了服务注册中心来管理服务实例的注册和发现，使得服务之间可以方便地进行通信和调用。我们项目用的Nacos。"
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "WZhadELVooLGy9xYGBocbPiVnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BBWXdnzYGozSbExf5uzcMsdmnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体我们使用Sentinel实现熔断降级，对高并发接口进行限流、线程隔离等。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "TBoxdvIaCodUrGxBWtic99UFnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "half-open：半开状态，放行一次请求，根据执行结果来判断接下来的操作。请求成功则切换到closed状态，请求失败则切换到open状态。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "Ib6wd3amOohW2bxO1YQck2Zvnqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息投递成功返回ack，投递失败返回nack。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "JZV9dYW3Fo4EgpxSALkcx4G5n5K": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Java中实现RPC远程调用的技术有很多，常用的有："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Jmr3dKM3to0sSrx4jbocNdUknwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.属性类使用@ConfigurationProperties"
+   },
+   "runs": {
+    "0": "*0+7*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SKWYdl7pIo3dutx61Anc3uZrnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务远程调用我们用的OpenFeign，它集成了Sentinel，在远程调用时由断路器统计服务调用的异常比例、慢请求比例，如果超出阈值则会熔断该服务。"
+   },
+   "runs": {
+    "0": "*0+15*0*1+3*0+q*0*1+2*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SaUwdQ4tboLiUPx3ngNcu8SAn4c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 单个组件的变化不会直接影响到其他组件，提高了系统的可维护性和可扩展性。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "VcqQdn6i3oSOvKxC00VcGRZsnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个队列可以绑定一个或多个消费者，多个消费者绑定到一个队列会共同消费队列中的消息，提高消费能力避免消息堆积。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "E78Gddwvso3Nntx4sW8cwFe6nng": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "设置消息持久化"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GYbAd4HXcoifMBxXFulcSldBn0W": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端负载均衡器早期用的Ribbon，现在使用的是Spring Cloud Loadbalancer。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "ZhMjdsszPoTbr0xmxc9cC1X1nme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "区别："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Gj0ldtrdZo2poExaf5cc5GtGnmc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增加消费者数量：通过增加更多的消费者实例来提高消费能力。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "LvWedCVDNol6I5x8NdJc9QkPnTc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.9. 微服务是怎么实现远程调用的？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UlUadN7ScoqBHbxtNhwcWzcXnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务调用者：远程调用的客户端，请求注册中心查询服务地址，通过负载均衡选取目标服务地址进行远程调用。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "VLrcdAwB9oHnY5xzfIgczJmLnzh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. Sentinel实现熔断、限流的底层原理是什么？"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "JsHsdZ4wuoovB9xbvrncMNw4n0c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "首先在服务调用方配置sentinel，引入sentinel的依赖，配置sentinel的地址"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "OuDJdlH6RoUyKaxRdr0cUu3xnNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心思想是一个桶中存储了一定数量的令牌，每当有请求到达时，就需要从桶中取出一个令牌。如果没有足够的令牌，则请求被延迟或拒绝。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "RZ9zdwg9LoZ1rZx1z0tclBmOncd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务在远程调用时通过Feign的拦截器将当前登录用户信息写入http头中"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "YQTOdsQaQo8fRVxszbncF3wdn6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "漏桶算法："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "LZZmdMNeKoO0JXxoildcDqxanNf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "bootstrap.yml"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "MdAjdw6oiovJAbxQ262c5qninkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置消息唯一ID，对已处理消息进行记录"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "RV40dG1KpoqDGHxQoVTce6HSnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在使用令牌桶算法时，可能会存在突发流量导致系统过载，所以尽量不要将令牌上限设定到服务能承受的QPS上限。而是预留一定的波动空间，这样我们才能应对突发流量。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "TcE1dGrRJowgozxX24dcohtAnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了避免微服务雪崩问题我们项目引入Sentinel实现微服务保护。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "UJZGdxpPAowevixP6J1ct1I2n5c": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. MQ有什么应用场景？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Ucgjd52yZoluEwxbu8RcR8KcnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三者的分工如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Euvvdi7R9oKxgIxg0jycGTZend1": {
+   "type": "ordered",
+   "children": [
+    "MzF8dwk0voawbbxT6MuchweUnab",
+    "PjSmd92m5ocg28xbxUdc2TNNnpc"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "异步处理:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "LeN5dtIWgovx7BxzfuFcbCNZnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当消息出现丢失允许暂时数据不一致最后通过补偿措施保证数据最终一致性即可。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Yc6qdUiBpomSKBxrPXCcS6k6n4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Sentinel提供多种流量 控制算法 ，包括：滑动窗口算法、令牌桶算法以及漏桶算法等。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "H6u7d3zQQosMROxJXNBckUwDn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加载顺序如下，后边加载的覆盖前边加载的配置："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "XOGxdZ3TborG0KxFKckc8wOinkg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. day05 MQ高级"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Kvu3dbRWOoyEuqxmszqcsVQunew": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 如何保证MQ幂等性？或 如何防止消息重复消费？"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PY0fde9hRoP6IHxquKLcPI65nIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "限流：限制消息发送速率，例如采用漏桶算法或令牌桶算法控制生产者发送速度。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "PxpSdAqXnoLjnRx1GpecjdvUnHb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.8. 说一下服务注册与发现流程？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "VdktddTsvopCnTx94fKc21HknNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在boostrap.yml中配置nacos注册中心和配置中心的信息"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "EYSfdIb8podOVOxsn3Uc8SDjnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EulZdhwzjoujCOxglhRcr825n5P": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置管理：Spring Cloud 使用 Spring Cloud Config Server，而 Spring Cloud Alibaba 使用 Nacos 作为配置中心。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "GK9LdDxBoo0vaaxgDGMcuBnqnNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 当一个系统由多个组件组成时，这些组件之间可以使用消息队列进行通信。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "NHJjdNhqJowOv9xITivcLvy8nGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "closed：关闭状态，断路器放行所有请求，并开始统计异常比例、慢请求比例、异常数。超过阈值则切换到open状态"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "X1WWdh1o4oA1FJxmEHxcO3wMnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处：当流量激增时，前端接收的请求会被暂时存储在消息队列中，而不是直接发送到后端服务进行处理。这样做可以避免后端服务因为短时间内处理大量请求而过载。后端服务可以从消息队列中按需拉取消息进行处理。这种异步处理机制可以有效地分散流量峰值，确保后端服务的稳定运行。"
+   },
+   "runs": {
+    "0": "*0+3l"
+   },
+   "styles": {}
+  },
+  "XC8vduPBto5i8bxPjjncSPjMnqh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7. Nginx是反向代理，为什么叫反向代理？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ZAdJdaLmfoLog3xlTcdc72Q2nff": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "网关将用户放在http头中向下传到微服务"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "P4bjdxNbpouqMextmpjcVanXnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置文件的命名规则是“服务名-profile.yml”"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "RE5ld0hc4oKoZAx0Sb4cfz3En1c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "我们这个项目在立项时就规划了几个版本，考虑项目的规模比较大，为了方便后期项目的扩展和维护，以及方便团队协作等方面使用了微服务架构。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "PnJsd4e1kovklDx9DGTc9hdanFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ还提供生产者确认机制保证发送消息到MQ的可靠性。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Txzpdfm4EoWmfRxtH8CcrFJrnyY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思路：先说明项目中配置文件有哪些，再说加载顺序。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "Qgild3BcCozAAvxFVnicpEBinjf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "以上是用户认证在网关校验身份合法性的过程"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "TRWmd8ydRompzoxbmRFcWOmPntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XIK5djiCuox6xFxH5QicWQusndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果存在一个失败一个成功的情况，会让成功的分支事务回滚。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "XkK5dBxmtowRGzxRxuDcrHqRnEh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "响应处理：目标服务处理完请求后，将响应返回给Feign客户端。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YGtMd0A8loUgWTxoy27cxifZnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用者作为客户端自己通过负载均衡算法挑选一个服务提供者实例进行远程调用，即客户端负载均衡"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Hw9vdmw5JohXzIxMXZpc9Uiznif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PpBBdmYVUocQXfxUog3cUzUtnse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用者可以从注册中心订阅想要的服务，获取服务对应的实例列表（1个服务可能多实例部署）"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "DiLedFlY9ovx6ix8mUycYu9Hnzf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.10. OpenFeign的工作原理？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "WFIudTxAZoSQdexDiGucO2bonJq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以固定的速率生成令牌，存入令牌桶中，如果令牌桶满了以后，多余令牌丢弃。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "B8L0dHl3KopQWsx2DA3cLzfunnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的AT模式，它的工作原理是："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "BAIPdmrq3oa8ihxZn3Tc2dWKn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送消息时给消息指定一个唯一的ID"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KhfZdyLS1oVA6txkmtgcuT3Wnbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息持久化：发送消息设置delivery_mode=2，消息进行持久化。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "XRmydsaX5oytzRxR0H5cxyILnPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.用户身份鉴权，校验用户身份及用户的权限。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PjaBd4tdCoCIUKx0wGkcgv1Enmz": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. RabbitMQ 的工作模型有哪些？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Q5scdGJPYoJHOExEJFycWAjpnSf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增加服务器资源：根据实际情况增加服务器的CPU、内存等硬件资源。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Z3fPdjzBoo6eiExdCwBcY9een7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置交换机持久化：将交换机的定义信息(元数据)持久化到RabbitMQ的数据库中"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "F5R7dmNQ6ocKGHxVOO3cRxTXnte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "就是请求到达后不是直接处理，而是先放入一个队列。而后以固定的速率从队列中取出并处理请求。之所以叫漏桶算法，就是把请求看做水，队列看做是一个漏了的桶。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "MBKAdgAA5om2e7xWoRccHw07nKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步处理：对于一些耗时的操作，考虑使用异步方式处理，以减少处理单条消息的时间。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "HMQHdOqE8osuUGxfTb1cYvTPnie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AT"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XZBVdkqavouAjwxiukacQjJrnpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "滑动窗口算法："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JuuodA01vottTKxAeprchNxFn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Bootstrap 配置：(本地配置)"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "TnMedbfUuoUa0OxtMNCcru3AnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SAGA"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XXVpdQK7KoZJSCx81cjcdzN3nuA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 3）、SpringBoot可以离开SpringCloud独立使用开发项目，但是SpringCloud离不开SpringBoot，属于依赖关系。 "
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "COHrdSVdWo81Dfxxf6VclRpzn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目使用自动ack模式，当消费消息失败会重试，重试3次如果还失败会将消息投递到固定的交换机，通过交换机将消息转发到失败消息队列，程序监听失败消息队列，接收到失败消息，将失败消息存入失败消息表，通过定时任务进行处理。"
+   },
+   "runs": {
+    "0": "*0+30"
+   },
+   "styles": {}
+  },
+  "CnOldjXPUozzXIxAcfycYYPpnwc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用Dubbo技术。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "MzF8dwk0voawbbxT6MuchweUnab": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 当应用程序需要执行耗时的操作（如发送电子邮件、文件上传或下载等）时，可以将这些任务发送到消息队列中，由专门的任务处理程序异步执行。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "OQDBdbalTouDxixOE6vcuBrEnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是一种用于统计单位时间内请求次数的方法，用来实现限流的目的。它将时间划分为多个小的时间窗口，并在每个小窗口内记录请求的数量。当新的请求到来时，系统会检查当前小窗口内的请求数量是否超过了预设的阈值，如果超过则拒绝请求。"
+   },
+   "runs": {
+    "0": "*0+30"
+   },
+   "styles": {}
+  },
+  "JB4PdiR6woQonMxccYhcQbDxn0f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "{spring.application.name}-{profile}.yml"
+   },
+   "runs": {
+    "0": "*0+r*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JIYZdPSjfoDYfqx2mX4cTILznqe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. nacos配置可以热更新吗？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "BW9Zd2xbvoTbufx3KXGcIYo3nLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Seata的TM请求每个分支事务提交事务，分支提交事务完成向TC报告事务提交结果。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "FtYAdKMHWo3KwxxX31YcWfxlnSd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "另一种是使用OpenFeign进行远程调用。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "M2lDdNMTSojHiExQcJ3cfAJ3ngh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 你们的项目为什么要用微服务架构？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "XVSqdFDESobftzx1gmXcOnD8n2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.负载均衡，通过负载均衡算法将请求转发到不同的应用服务器。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B9JkdsxdQowJxaxI9UecR8pGn0d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TCC"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CRBoduWZEoiLqCxX4vFcrxGZnka": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务注册与发现流程包括三个角色：服务注册中心、服务提供者、服务调用者。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "HLHsdQg8ooYtS1x972acocRmnAg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在nginx.conf 配置文件（/etc/nginx/nginx.conf）中配置upstream "
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LpE1dU0OsoigxExT9EdcclIJnOl": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "代理生成：在应用启动时，Feign接口会生成代理对象。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NgxHd3fF0oAdnpxUBODcIBmJn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Direct：直接类型，基于RoutingKey（路由key）发送给订阅了消息的队列"
+   },
+   "runs": {
+    "0": "*0*1+6*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W6QNd4uDNofmoJxkzpyctjvpn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的Spring Cloud 2021版以及Spring Boot 2.7.12版本，具体使用Spring Cloud Alibaba框架，具体使用了Nacos配置中心与注册中心、Spring Cloud Gateway网关、Spring Cloud LoadBalancer负载均衡、OpenFeign远程调用、Sentinel熔断降级限流等组件。"
+   },
+   "runs": {
+    "0": "*0+4z"
+   },
+   "styles": {}
+  },
+  "BfcLdUsTGoNtKrxGcw8cellbn04": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当请求该虚拟目录，通过upstream 实现负载均衡。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "C81UdCzuTogvdXxeziQcq9Vdn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者直接绑定到队列上。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "VDEodhEVEoEBJzx8KrRcn1yYnBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos配置:"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "YAnsdx4icoZcafx9Tbwcmkk8nYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nginx 作为反向代理服务器，其“反向”的概念主要体现在代理的方向上。传统的代理服务器（正向代理）是通过代理服务器访问外网服务器，而“反向”代理表示方向正好相反，是外网通过Nginx返回内部服务器。"
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "AuUBdcAnwogbj1xYXrWc06NYnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "漏桶算法与令牌桶相似，但在设计上更适合应对并发波动较大的场景，以解决令牌桶中的问题。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Nw8Vd5pvlodA1lxmXuacz72Jnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提高单个消费者的处理能力：优化业务逻辑，减少不必要的网络调用或数据库操作。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "PHmadqkUMoNz67x6J7jcX7r5nJg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在微服务中我们用Feign或OpenFeign实现远程调用。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "WyiEdCr8xoQR6cxFGdncX2Gmnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息队列（MQ）中的消息堆积问题通常是指消息发送速度远大于消息处理速度导致消息积压的情况。这可能导致消息延迟处理、资源耗尽等问题。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "XgfddB2maoVDVxxHYSsccUD3nXB": {
+   "type": "ordered",
+   "children": [],
+   "seq": "5",
+   "align": "",
+   "text": {
+    "0": "扩展配置文件"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "MKeYdG68Fo91SQxc3PIcXJhUntj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Fanout：广播类型，将消息交给所有绑定到交换机的队列。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MUgbdknGvoiJ0dxFnk8cNdwlnMf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 说说Spring Cloud五大组件？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "QxjidqxdjoSq5nxZreucyKKSnSd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过Sentinel控制台配置熔断策略，比如：异常比例、慢请求比例。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "AJtBdMTadooDsCxZDM5chWR4n7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费消息完成将消息ID记录在数据库或Redis中"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "ThtAd8rgBoM9YdxdPtFccO4NnKe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6. 如何使用nginx实现负载均衡？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Xa0zdTR10ojxX0xxwONc0TPZnSd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在服务调用方编写feign接口并编写降级逻辑。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Ymw8dcqyUobLIYxFZWOc1sjBn6b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. SpringBoot和SpringCloud,请你谈谈对他们的理解？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "Lqm4dVlXeodFfqxfgcjc9V8hnGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务启动时就会注册自己的服务信息（服务名、IP、端口）到注册中心"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "XSxtdfwQtoGe3OxRcFocX9LNn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UW4HdCgvZo5qVHxNDnUcJRn9nfc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务调用（Feign/OpenFeign）：Feign是一个声明式的服务调用组件，它基于注解和动态代理，可以让开发者使用简单的接口定义服务调用，而无需关注底层的具体实现，随着Netflix公司不再维护Feign，Spring Cloud在Feign基础上新建了一个开源项目OpenFeign。"
+   },
+   "runs": {
+    "0": "*0+42"
+   },
+   "styles": {}
+  },
+  "FbFXd0zi7o4D8YxfJmucvUJgngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在分布式事务开启的方法上使用@GlobalTransactional 开启全局事务，向TC报告开启全局事务。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+k*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JMQkdOxYHognkmxpyPdcdgLmnQg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 如何保证消息的可靠性？可以百分百保证MQ的消息可靠性吗？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "GzwZdh7PxoGPTyxjCv4cyIxTnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册中心：提供服务注册接口，接收服务注册请求，保存服务实例的信息。我们项目用的Nacos。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "KOFcddYk8ofva4xiOJgc4wannDd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "结果解析：OpenFeign会根据接口定义和注解，将HTTP响应解析为Java对象，并返回给调用者。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YkCAdDGTvo2A3zxQlziczy9inYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可从几个方面回答："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EvKudGy6doCA0wxOSzncSEzdnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证MQ消息的可靠性可从几个方面去处理。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "HtcZdlxcboF9hSxdPbFcXL9unwf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "application-{profile}.yml"
+   },
+   "runs": {
+    "0": "*0+d*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PjSmd92m5ocg28xbxUdc2TNNnpc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 减少了用户的等待时间，提高了用户体验。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "TfFWdKhNsoJDgvxegFUcUWY5nSc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "负载均衡：Spring Cloud LoadBalancer结合 Nacos实现负载均衡。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "DchwdBf1yohLFNxvGQTc4KFAnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求进入后，必须先尝试从桶中获取令牌，获取到令牌后才可以被处理"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "NIDEdLCGKoU1dBxWt1dcK5Prnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GKTNdbU2JofvQkx2tttcULvHnJg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "请求发送：当调用代理对象的方法时，Feign会根据方法的注解和参数生成HTTP请求，并发送给目标服务。Feign的底层使用的是第三方的OkHttp框架发起http请求。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+27"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QHdCdj8jjoohTGx9SuVcej5inle": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. Spring Cloud Alibaba与Spring Cloud区别和联系？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Wg4WdWQ7eoycjhxmZwscnpdrnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "联系："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "YiCSdTxzFocCpBxekKFcOXVsnOc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. seata是怎么进行分布式事务控制的？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "Aq4idjg2foHUmDx8Wt4cxSzhnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目使用的是Sentinel实现的熔断降级。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "GCNfdY2SIoPzraxv4KHc4JDLnfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "open：打开状态，服务调用被熔断，访问被熔断服务的请求会被拒绝，快速失败，直接走降级逻辑。Open状态5秒后会进入half-open状态"
+   },
+   "runs": {
+    "0": "*0+f*0*1+2*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HSiYdCqjsog0nUx8asCc3gRrnzh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 微服务服务注册与发现"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "J2o4dEzymoxsP7xyH4VcW1Qjnle": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务通过拦截器获取用户信息并写入Threadlocal中方便在service方法获取当前用户信息"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "S1wydgf41oKIJUxKSxYceXDQnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它的使用流程："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SVAkdHtR0o0HWyx0vdqcL8wgn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ提供三个确认模式：手动ack，自动ack、关闭ack"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "Bch6duMQSob7k8xvZz4c7bctnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OpenFeign是一个微服务之间调用的Http客户端，它集成了负载均衡组件自动将请求发到不同的服务实例，它是一个http通信模板，底层使用第三方框架OkHttp发送http请求并获取响应结果， 整个请求的过程实现了RPC远程方法调用，将请求和响应自动封装为Java 对象。"
+   },
+   "runs": {
+    "0": "*0+3t"
+   },
+   "styles": {}
+  },
+  "Gtwcd80qdo5DcKx78DccDSlpnEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体使用的有两种方式："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GY0odt9XJokjMTx5thucdFlWnMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Seata有一个TC事务协调器，负责控制所有分支事务。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "NohndZyfHob7ZPxE0NXcWQSsnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Htrhdfy8loG3nHxs0TZcbjh5nWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、热点数据永不过期。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IA4tdulZxoHvs9xmIwgcfyYbnJb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.1. Canal是怎么伪装成 MySQL slave？"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "IoU5dcN4aofbLvxlBzNcyDlRnOi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、虽然现在数据量不大考虑几年后的数据量增长问题，我们使用了Elasticsearch。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "TJv6d4TsQoFRW7xKwI1cVOo0nIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复杂性：实现相对复杂，需要考虑网络延迟、故障恢复等问题"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "TPChduGjAoznTpx1nclcOScHnBh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调用getLock方法获取分布式锁对象"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "XbtId2juNoDGUMxqs8Wcf7brnZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CZWWdhYOjoMVMGxEL5NcX6a1nYd": {
+   "type": "image",
+   "align": "",
+   "src": "5233ba9002ae4221d3e2a0db.webp",
+   "width": 1053,
+   "height": 372,
+   "caption": {}
+  },
+  "E2LvduVx7oK8TYxik84cfc1dn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导致双写不一致主要是因为多线程并发导致。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "OqdUdUJiMoPN7WxEanicFCglnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要实现根据element查询对应的score值，就必须实现element与score之间的键值映射。SortedSet底层是基于HashTable来实现的。"
+   },
+   "runs": {
+    "0": "*0+1s*0*1+9*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QZnrd3XnLoa5jdxR8necg1yynUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决方法："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UokzdRtheoWYSoxNGtDcef7fn8d": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. day07 Elasticsearch高级"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "FeyVdxDVhorcx0xAZZHc0k74nDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目使用了Canal+MQ的方式进行索引同步。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "HyuLdecmFoXRlIxvqS4cXhpLnWh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. day06 Elasticsearch基础"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JtOFdz1VtowzA9xn127c5aHknif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此类场景不适合用缓存，直接使用数据库即可。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Tmezd6rBDo5mznxkvtbcnKtJnih": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.5. Redis过期删除策略？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WaBTd2DSEoDh3HxIZDYc1qLanub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "惰性删除："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BzpedGRdTooo3WxX1yvcDUf2nwK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis7.0版本以后ZipList被替换为Listpack（紧凑列表）。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+4*0*2+8*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EfqSdhyjPoZvDRxdgfScf19InBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、使用锁进行控制"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GY8nd7doGoHRaPxpAghcQETPnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目对key设置不同的过期时间解决缓存雪崩问题。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ITB8dzumVoMFESxzx6tcKSHBn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、MySQL master 收到 dump 请求，开始推送 binary log 给 slave (即 canal )"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "OTVndDnWPoMyvFxI6Dec3R1wnvB": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过分布式锁对象获取锁，调用tryLock方法获取，这是一个非阻塞方法。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Oz5bdEtDvoGyiAxHbOLcQNfxnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布隆过滤器是适合处理大规模数据集，比如：海量数据去重、垃圾邮件过滤、避免缓存穿透等。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "XvD0dcMEboAzl1xTHwec4KNbnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4、降级处理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "FWN9dQvyPoLrkqxXtpEc2mdin5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KtdMdie2VoKLo0xk6IzchTGnn0f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用范围：synchronized 只能在单个 JVM 中起作用，适用于多线程环境中的同步问题。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QUVNdYH3To4zU5xAwa8cOIUxnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RDB是快照持久化方式：它是把内存中的所有数据周期性的记录到磁盘中，当Redis实例故障重启后，从磁盘读取快照文件，恢复数据。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "Qzn7dd8N8oic6ZxEhwFcjJB5nxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LP3odEkgdoiSzexyYRRclTIEnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决方案："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "RnQUdJi0foG0zmxmKW9c2gc0nvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S7Rld9oDxo18hBxo7AlcPhSqnUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、公司架构师在系统架构时考虑几年后的数据及对全文检索使用的需求使用了Elasticsearch."
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "VHtBdV7ZToDDzRxWLFwcN7YknSZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6）allkeys-random：随机移除某个key。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "VoYod5N6toTv9ixIJ5tcEGurnb4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果由于binlog日志被删除导致canal同步失败，可以将canal中的meta.dat清理，并且将master复位，重启canal。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "WDtfdHqJEoXVKhxsLLnc4af6n2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YHEYdg6UfoaamOxlRHIc9Vqvnif": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "配置读写分离,让java客户端将写请求发送到master节点，读请求发送到slave节点"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "PRp5dJZ02oDZblx9O67cED90n4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证强一致性需要使用分布式锁对缓存的读写加锁控制，这样会影响读缓存的性能。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "T1Oydj6uPo7LYAxgxcKcUdd4nCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分布式锁是一种在分布式系统中实现同步的机制。当应用程序分布在不同的机器上时，需要一种协调机制来确保多个节点之间的一致性。分布式锁已不属于某个虚拟机，而是分布式部署，由多个虚拟机所共享。"
+   },
+   "runs": {
+    "0": "*0+1o*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DalTdM4mtoFaXqxiQMcchnmrnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Hxo6dGOcbo4csHxjE64chMNgn5A": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.8. 分布式锁与syncronized锁的区别"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "J16YdbAEdomrpFxmM9icckydnwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存击穿发生在访问热点数据，大量请求访问同一个热点数据，当热点数据失效后同时去请求数据库，瞬间耗尽数据库资源，导致数据库无法使用。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "OVMldwQPXo0foWxb2GxcLNCGnHf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Synchronized锁"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ToZDdLCItoYOLwx6YTTcntuAnOe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.1. 说一下Redid的持久化机制"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "WWvBd7t7bovefyxcXwzcSm8wnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决方案："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "BbRmdENyhoKb7xxQE77cwYUsnhd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拿词条去倒排索引中查找，找到词对应的文档id"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "QFHud0QazoYbP9xkfaAc6dWKn9g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "引入redis的starter依赖(spring-boot-starter-data-redis)"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Yltxdir4LoBQdQxJZAYcSue8nTd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用场景：分布式锁则用于解决跨多个 JVM 或者跨多个服务实例的同步问题。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "BUsZdugi6oJQYRxobLCcleJ8nXe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.7. 你的项目是怎么保证缓存一致性的？或  说一下双写不一致的解决方案。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Jpkgd4xv4or31ZxUiTVcfG15ncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4、在项目中除了通过关键字搜索息，还有根据地理坐标进行搜索，使用Elasticsearch也考虑了这一点。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "NquLdjIoooaS3fxm3iCcnDKrnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）volatile-random：在设置了过期时间的key中，随机移除某个key。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "OxHidpHmWo99bKxMrzJcx3canXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证双写不一致包括两个方向："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UdWbdZLXZoaSirxcSYgcc1cwnPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7）allkeys-lru：移除最久未使用的key。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "CzahdAVCtor8uYxnRuScpyI9nvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看Canal日志： Canal会生成日志文件，其中包含了关于数据同步的详细信息。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K9tQdfGpUoPOs5xgPXEc73Banhd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "# AOF文件比上次文件 增长超过多少百分比则触发重写\nauto-aof-rewrite-percentage 100\n# AOF文件体积最小多大以上才触发重写 \nauto-aof-rewrite-min-size 64mb "
+   },
+   "runs": {
+    "0": "*0|3+2a*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Kyiudz9WFog6cbxEROUc97Oxnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Mk7Ad2NBeosbRAxJbsacCE9nnwf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.4. Redis的SortedSet底层的数据结构是怎样的？"
+   },
+   "runs": {
+    "0": "*0+b*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O9mVd5WWToK8KwxLAN7cfNVZnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RXfJdTCbPog28Ex0sN4cQtPrnqc": {
+   "type": "image",
+   "align": "",
+   "src": "327ed5bc30024b0e5d902d87.webp",
+   "width": 1002,
+   "height": 188,
+   "caption": {}
+  },
+  "X3ogd3VoSoC6Hpx4aQDcGidtnZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将所有匹配的文档id合并为结果集。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "AxyfdMS0ZoN0qZxno4rc4Rg4nEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存穿透是指请求一个不存在的数据，缓存层和数据库层都没有这个数据，这种请求会穿透缓存直接到数据库进行查询。它通常发生在一些恶意用户可能故意发起不存在的请求，试图让系统陷入这种情况，以耗尽数据库连接资源或者造成性能问题。"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "CvwAd1qQpoqNcuxovWqcYy9gnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FHC4dE5qrol2TxxIia0c6CeQnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目对热点数据定时预热，使用定时任务刷新缓存保证缓存永不过期，解决缓存穿透问题。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "KJCwdsbmJoPqghxiZ0IcSqz1ncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过定时任务，定时将数据库的数据同步到redis"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "T6K8dalOWolTb0x9PADcyZGmnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：在使用缓存时不论采用哪种方式如果没有特殊要求一定要对key加过期时间，即使一段时间缓存不一致当缓存过期后最终数据是一致的。"
+   },
+   "runs": {
+    "0": "*0*1+1s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X7xzdsItQoKBdxx51kNcmSHynCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8）allkeys-lfu：移除最近最少使用的key。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "BV7fd8Azeojt46xUgBlcLoFDn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FOWodrcWioWkAvx5KUPcuiVFnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在是要保证消费端如何按顺序消费队列中的消息。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Sle7dz1aroS1mwxZoC5cRw0inB1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "检查MySQL主从状态： 检查MySQL主从服务器的状态，确保主从服务器之间的连接正常，MySQL主库的binlog开启，Canal连接是否正常等。如果有网络故障、MySQL主从服务器之间的通信问题，或者Canal连接问题，都可能导致数据同步异常。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+34"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U2qodITLPoX3cSxoZTYca6rSnFb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对数据完整性的要求很高，那么可以采用AOF的持久化方式。    "
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "VeECdxa5koIQL1xsloGcewmCnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的是RDB加AOF结合的方式："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "ED0bdmJIIos7sxxEDT2c4sqcn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "搜索的过程是："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "FumPd6X10oijTdxCzo1cotbTnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "RF0AdhjYmoI792xBvE9cRz7xnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "。一旦连接建立成功，Canal会一直等待并监听来自MySQL主服务器的binlog事件流，当有新的数据库变更发生时MySQL master主服务器发送binlog事件流给Canal。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "WKcgdOVTmodlC4xB1mncvCaAnOR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YX7MdtWogo9jpMxj5yOcO6L6nwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF是追加日志持久化方式，这是将每个写操作以追加的方式记录到日志文件中。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "D1budQHyxoGKzexE8aTc42ignxv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答：SortedSet是有序集合，底层的存储的每个数据都包含element和score两个值。score是得分，element则是字符串值。SortedSet会根据每个element的score值排序，形成有序集合。"
+   },
+   "runs": {
+    "0": "*0*1+1*0+2z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Uxeqdh5bEoeb09xkyarcMAEWnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在监听队列的java代码中指定消费线程为1，如下图："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "XqGedWnHZoS79Xx4omMcEhbinXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OyJGdzunNoRAYwx0s8fcnTN1nye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步程序监听MQ，收到消息后根据消息内容请求ES同步索引数据。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "PY29dGIikoXTDFx2p8tc4Ejpnrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、对商品信息进行搜索使用的是全文检索方式，虽然MySQL也支持全文检索，但是MySQL全文检索的情况没有ES强，所以使用了ES。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "RLzxdMmw1oXHYLxna3lcDLAnnkd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.9. 分布式锁你们用什么实现的？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "T19hdxuk0oa3z8x4wgKcxZKFnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、对数据实时性要求不高"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "U67cdz8rgo86Q5xy7UfczRw4n1d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对数据完整性的要求不是那么高，那么可以采用RDB持久化的方式。  "
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "XDUHdLihDoKI0pxtuBhcTq8Znre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、对请求增加校验机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZfCXdvpHNo9xkXxJpj2cfI2hnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RDB："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "CkSld0h1MoS2MWxmfL9cWfW1nTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用定时任务的方式定时更新缓存。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "HqrhdZBSOoQAbZxO1Q4cyKdxnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果既要兼顾性能，又注重数据完整性，那么可以采用混合持久化的方式。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "NkCgdXiuUoq7Q0x78GYcmQyXnec": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2. Canal数据同步异常了怎么处理？"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "VT8tdEHmVoWFxkxSDIxc48pinxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布隆过滤器（Bloom Filter）是一种数据结构，用于快速判断一个元素是否属于一个集合中。它基于哈希函数实现，可以高效地判断一个元素是否在集合中，但不能精确地确定一个元素在集合中的位置。"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "P60Adokyco9fAKxDpMFcEHJAnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、Canal会及时接收并解析这些变更事件并解析 binary log "
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "BFZody73UoxrOfxuvdBcDER8n6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个jvm进程监听同一个队列保证只有消费者活跃，即只有一个消费者接收消息。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "EkZ9dAXDEocN1Rx6YvgcJv6zntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F18HdNshKot99kxcDGKcleFnn6Q": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）volatile-ttl： 在设置了过期时间的key中，移除准备过期的key。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "FgO2dw0mEo9RVxxUOkbcbV8Fnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KP3Sdq6TroswFZxPmSOcF4dhnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费队列中的数据使用单线程。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "MzIjdwByqocSlqxpv93ctMLSn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、对同一类型信息的key设置不同的过期时间"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "OddZdPz7AoTvXkx404acCaNlnSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现方式：通过 JVM 实现，利用了底层的操作系统互斥锁（mutex）。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Rjk8dAT52oFRaQxDx56cjPHBncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、使用布隆过滤器"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UM1ddk0NYo0gVRxRwCQcn07pnSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存雪崩是缓存中大量key失效后当高并发到来时导致大量请求到数据库，瞬间耗尽数据库资源，导致数据库无法使用。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "AG5udHMOxoDLuEx5vq4c9meWnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）volatile-lfu：在设置了过期时间的key中，移除最近最少使用的key。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "DliPdOIAVouyWlx2f4pcAjfZnre": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.10. 什么是缓存穿透？如何解决缓存穿透？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WgiEdJsHEo71PDxelSacFDYDnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2、缓存空值或特殊值"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "BlkcdAGuaoTcpBxe7Omc6Hnrn2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "G3v6duxWoo8ezixLtNFcg2vInpf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将每一个文档的数据利用分词算法根据语义拆分，得到一个个词条"
+   },
+   "runs": {
+    "0": "*0+b*0*1+4*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LZxbdV5VxoUZiUxFkznc62YEnRj": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.2. 你们用的是Redis单机还是Redis集群？Redis集群具体怎么做的？"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "MnR6dpHqAoRozCxRsu4c8V2OnNc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.11. 什么是布隆过滤器？如何使用布隆过滤器？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "PRXXdIDzVoZF5cxH7WwcJmUpnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UK7Fdz686oGchlxmtZhcibTbn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时为了防止数据不同步需要对表中的数据进行全量同步，可以批量执行update，触发canal读取update产生的binlog，最终保证当前数据是全部同步的。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "SUk5dEuwzoSlJWxuJqCcqbNGnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、Canal模拟 MySQL 从库的交互协议，伪装自己为 MySQL slave ，向 MySQL master 发送dump 协议"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "Bykwdk00boImcSxXXhncKJkmnPb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.4. 如何保证Canal+MQ同步消息的顺序性？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "H3aud3T4KoqLpLxHdf9c01m2nPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "平台上的商品数据是并不是很多，差不多2，3万条，之所以使用Elasticsearch是因为："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "HmoDdUroVoO4hNxO04CcdUM0nfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF共三种策略："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MDz3dpOwqod3aZxJSQSc4pQlnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分片集群的节点之间会互相通过ping的方式做心跳检测，超时未回应的节点会被标记为下线状态。当发现master下线时，会将这个master的某个slave提升为master。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "Mqa7d3thfoQqHsxMq0wc1P6CnBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现方式：通常依赖于外部的服务或中间件，如 Redis、Zookeeper、Etcd 等，通过一定的协议（如两阶段锁、心跳检测）来实现。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "ORemdmxRboEytjxDlYCcQp5gnqe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用范围：分布式锁跨越多个 JVM 或者多个服务实例，适用于分布式系统中的同步问题。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "RsxOd9XExoqnjdxlbqycapYNnig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列需要增加x-single-active-consumer参数，值为true，表示否启用单一活动消费者模式。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "U6ugdYpZ5oC8APxQExZcgCtynFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Vztpdiw6goVjwbx1X9AcBSDQnYc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.3. 项目中如何进行索引同步的？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "XCpfdbRFYoSAqbxDNlBctExGn5e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.13. 什么是缓存雪崩？如何解决缓存雪崩？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WGyidV8o7ow9z8x41DCcsqVQn2l": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 项目为什么要用Elasticsearch？数据很多吗？"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "EBvmd74uaoVVZkxFn7EcIpl2n6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置RDB定期生成快照文件，用于灾难恢复。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FYmcdFeJOo3LFhxZPKScTyi8nIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我知道的在redit中提供bitmap位图结构可以实现布隆过滤器，使用redisson也可以实现，使用google的Guava库可以实现。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "K3rcd3MXZoe0JLxXEEGca0DgnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "传统的索引是正向索引，从文档中找词，倒排索引是根据词找文章。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "KsDcdYuKso28z9xVwwvcSpK5nHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决缓存穿透的方法有很多，常用的有："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "TSr3dQtNuosKAExZ57Xcb4AlnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加分项：因为SortedSet底层需要用到两种数据结构，对内存占用比较高。因此Redis底层会对SortedSet中的元素大小做判断。如果元素大小小于128且每个元素都小于64字节，SortedSet底层会采用ZipList，也就是压缩列表来代替HashTable和SkipList"
+   },
+   "runs": {
+    "0": "*0+1x*0*1+9*0+1*0*1+b*0+f*0*1+7*0+4*0*1+3*0+4*0*1+9*0+1*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tbw2dEoQ8oJU07xjyvScJT7QnSX": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用场景：synchronized 主要用于解决同一 JVM 内多线程间的同步问题。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VEwjdHoa2o9uTkx4CVwcuiGGnse": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.12. 什么是缓存击穿？如何解决缓存击穿？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WtU1dioeMocAh0xkrdicyHPun9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要实现对score值排序，并且查询效率还高，就需要有一种高效的有序数据结构，SortedSet是基于跳表实现的。"
+   },
+   "runs": {
+    "0": "*0+1e*0*1+2*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xlf4dllt2ouZBZxNNcNcAktZnLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目中用的Redis分片集群，具体是3主3从，由我们公司的运维人员进行部署。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "Yc59d9sAUo9gFlxJMqucdPD3nxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Synchronized 是 Java 语言内置的关键字，提供了一种简单的方式来实现线程之间的互斥。它可以在方法或代码块级别上使用，保证了在同一时刻只有一个线程可以执行被 synchronized 修饰的方法或代码块。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+22*0*1+c*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LJAhd8LsGoSkhyxDMj8c7ZU7nHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证强一致性、保证最终一致性。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "RzacdoiFmozt52xbWaJcNsp1nwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、使用同步锁或分布式锁控制。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "W1fGdQZjFotAk9xYr9wcPxcen1d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "首先创建Redisson客户端"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "EEkedXa7mogUAExDz0Pc9hYnnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LLhPdetRtoIHzfx009fc2NkEnme": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "获取锁后执行业务逻辑代码，要使用try/finally将代码包裹，在finally中去释放锁。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "Oc4Sdugkto0q97xjwXqcbo7dnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、缓存预热，分为提前预热、定时预热"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Gg9pdukhLoMgDaxYyFkcJh6Dnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis使用两种持久化机制来保证数据的安全性：RDB和AOF。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "PBAWdcKM0ouIxIxqOyRcF98ZnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里最关键的问题是MQ的消息可靠性，我们是这样保证MQ的消息可靠性的。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "QbBOdcFAcocJSAx89RucemqdnYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RDB文件默认在redis容器根目录，可以在redis.conf中配置rdb文件的路径。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "SMCpdYFu1ofv4Hxb6XpcBjO6nPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当一个客户端尝试访问一个键时，Redis 会检查该键是否已经过期。如果过期，Redis 将删除该键，并返回一个表示键不存在的响应给客户端。这种方式确保了对内存的有效管理，但可能在高并发访问过期键的情况下导致性能下降。"
+   },
+   "runs": {
+    "0": "*0+30"
+   },
+   "styles": {}
+  },
+  "W1VJdlkeZoxuJNxFkQncgOTXnMg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8. day08 Redis高级"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Wvz8dFfKNonwQlx1Mmoc6ZICnqF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现分布式锁的技术方案有很多：数据库、通过Redis的SETNX、Redisson、zookeeper等。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "CdZjdEmuioc0slxDnKIc7PMxnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目使用的是缓存空值或特殊值的办法。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "DuiWdsgIdoC7c9xvDQZcv0DQnzc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对输入的关键字进行分词，得到一个一个的词条"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "ECz2dbgtWoMZN8xoStMc5aRbnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定期进行AOF重写以保持文件大小在可管理范围内，通过配置阈值控制去重写AOF文件的时机。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Syyzd9NKro4MH1xPs5scxhIen1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定期删除："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WOY6dgoyho3N1WxqHqqc9Ej2n5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目保证缓存的最终一致性，这里分场景说明："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "XSVTdmwyFozkGfxdrXicGpMynJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择RDB还是AOF？"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AMJ9dwPjVobjPnx0eJEcG04LnRj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Canal解析binlog日志信息按顺序发到MQ的队列中。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DgchdLwWZolytYxKQUjcDHUinXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "E91SdCiqHoPXGlxfeBycGuZpnTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HfqNdP2R0oXdzBxmJ0MctfErnPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用布隆过滤器需要提前将数据通过多个hash函数映射布隆过滤器中，从布隆过滤器查询的方法也是通过多hash函数进行映射找到具体的位置，如果找到一个位置的值为0则说明数据一定不存在，如果找到位置的值都是1则说明可能存在。"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "HhtmdvnpeoOwJ3xt6xWcoGndnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在redis.conf中配置：save 900 1，在900秒内有一个key修改进行RDB持久化。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "RtwrdTWh2on7WbxRdEFcISn4nrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它支持的操作很多，比如："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UTZPd2hpwo9dBpx63kecIckXnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis 还有一个后台线程，以一定的频率检查过期的键并删除它们。这个频率可以通过 server.hz 参数配置。server.hz 定义了 Redis 服务器每秒运行维护任务的次数，包括但不限于过期键的清理。默认情况下，server.hz 的值为 10，意味着每秒进行 10 次检查。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+9*0+6*0*1+9*0+19*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B4badR6BsoqOb9x2woRcFGGdnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照score值升序或降序查询element"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "J7azdDeTioWV5jxX40Wc4uxGnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "确认Canal配置： 检查Canal的配置文件，确保配置正确。特别是Canal的过滤规则等是否正确，即canal.instance.filter.regex的配置。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+20"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LkPEd8ijOoYM18xsXI3cyftEnuh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置AOF以everysec同步策略运行，确保数据的完整性。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+8*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UnAWdrt6yoybK5x78RLc4sOonoO": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "分布式锁"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VI4Ldb0QmoucZTxhvLMcFjG4n2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对数据实时性有一定要求即数据库数据更新需要近实时查询到最新的数据，针对这种情况可采用延迟双删、MQ异步同步的方式。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "ZEKLdkNnaoj1zRxUkg1cTgAvnwg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.6. Redis淘汰策略有哪几种？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "XTSIdcmtUohULTxFc87cHrmynNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用Redisson实现分布式锁的流程是："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "AYMxdNehIosqoxx8VvPcWMSenCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用简便：直接在代码层面使用，不需要额外的配置或依赖。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "KVFxdqVmMoJalqxAROjcbU94nEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引的建立过程是："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "M1v6dVWgLoBbmWxZHHwc5vUUn8e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在application.yml中配置分片集群地址"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "O79WdoOoQopL3Ex3ljIc7P0Sn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目使用Elasticsearch是商品搜索。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "QCwidtaaIoooiCxZSgbchA7Inub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）volatile-lru：在设置了过期时间的key中，移除最久未使用的key。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "WrxodmXHSoeNcgxqllVc4fyDnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过日志可以了解出现同步是成功的还是出了错误，如果同步错误在日志会显示读取哪个binlog文件出现了错误，然后通过show binary logs 查询是否存在该 binlog日志。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "XGiJdBQirobmxcxHAXicKwLWnig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Canal会定时读取数据库的binlog日志，解析出增加、修改及删除的数据内容并将其写入MQ。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "UY4pdFSMSoh3vuxTKPwcbxHhnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）noeviction： 不删除，直接返回报错信息。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "AbVWdJwMhoasjUxcXNNcHMqYnFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Fyn0dzaUSoQWcaxEGmNcUQpNnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分片集群将16384个插槽分配到不同的实例，当向redis操作key时根据key计算哈希值，对16384取余确定将数据写入哪个槽。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "KbpLd4cMKo11cYxnQS6cE0ronhc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 说下倒排索引？为什么叫倒排索引？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LeTtdwrProEVlnxA8wtcnINVnYb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8.3. Java程序如何访问Redis集群？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "PwGcdDAwmoCuNCxjXZtcjbfwn4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引记录每个词条对应的文档id"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Q4SAdPCjgodeXox3eUmcpwj5nph": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "spring:\n  redis:\n    cluster:\n      nodes:\n        - 192.168.150.101:7001\n        - 192.168.150.101:7002\n        - 192.168.150.101:7003\n        - 192.168.150.101:8001\n        - 192.168.150.101:8002\n        - 192.168.150.101:8003"
+   },
+   "runs": {
+    "0": "*0|9+5i*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "T02hdrk1RofGqRxE65gc6UuBnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、对数据实时性要求非常高"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BsLAdydNjoSDCvxYgfjcIUtWnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CWHldl1Qho5Vf9xFoIjcW3QCnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3、缓存预热"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "EPJdduvYJoD2OExwXRnczRl1nfh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Redisson还提供一个看门狗机制，可以对锁进行自动续期，避免锁到期被其它线程强占的问题。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "F9KVdJYhcoAgEPxU1dicAtACnRb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "@Bean\npublic LettuceClientConfigurationBuilderCustomizer clientConfigurationBuilderCustomizer(){\n//优先从slave节点读取，所有的slave都不可用才读取master\n    return clientConfigurationBuilder -> clientConfigurationBuilder.readFrom(ReadFrom.REPLICA_PREFERRED);\n}"
+   },
+   "runs": {
+    "0": "*0|4+6o*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GfPNdoOHQoCq9UxpaqPc7P9tnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1、对数据实时性有一定要求"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Q9CpdRqUCom6N5x6tapcmntbnid": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据element查询score值"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "S9endZeznoDzNPxyclVcjswnneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目用的Redisson实现。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  }
+ }
+}

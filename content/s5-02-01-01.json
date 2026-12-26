@@ -1,0 +1,4247 @@
+{
+ "page": "YgQGd9D2moQtWuxQIIfctke0nsh",
+ "blocks": {
+  "UrK4d2Dh9olpduxwd6IcwZ9pnKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "AeZbdHs5yoq8QdxuaKNc8EPLnWg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 权限管家"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EJ0Zdq7zxoa7lmxbedvcQ4QWnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是一个兼具 业务完整度、技术深度、工程实践与 AI 含金量 的真实项目课程。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+n*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XLrHdlk9MoLKBOx5KMmceNkEnXe": {
+   "type": "image",
+   "align": "",
+   "src": "b47fbb6151e3cde8158d1464.webp",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "DDwEdIIWBo04RMxTgSOcUHWwngD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos 配置驱动的多角色登录控制"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "IiaGdokOcomVa5xcWZLc7Thanfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据前面的分析，我们按照AI给出的方案A开始实现。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "WKVadOvoIoqZHgxrDbFcftVInTb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义 ManagerToken 过滤器实现 token 校验与角色鉴权"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "OHwGdWxoXoYA1GxjkMAcvnX1nwS": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 运行代码"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QUkIdxsY8oUoIUxmQQVcrDpLn5k": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解 Nginx 反向代理在开发环境中的作用"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "BZ8wdZX5HofdkpxMzJHcxJxSnpd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过浏览器访问地址，如：http://nacos.chain-cloud.com/nacos ，先通过本地系统的hosts文件找到映射的ip地址"
+   },
+   "runs": {
+    "0": "*0+c*0*1+y*0+a*0*2+5*0+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fnacos.chain-cloud.com%2Fnacos"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Sko0dk4CboUcaCxeQcgcZxzznxf": {
+   "type": "image",
+   "align": "",
+   "src": "a22d8e06e7108d6bac5f7e0f.webp",
+   "width": 2275,
+   "height": 650,
+   "caption": {}
+  },
+  "Mpzed8UC9olw6xx67q2cqNs8nXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录业务分别在四个终端都有涉及，这里的讲解以【管理端为例】，快递员端和司机端作为练习，由学生来完成。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+5*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DqgUdBAsxoV9MOx5sOachrLKnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EhJXdqmcconrOmxQHUTchKxJnox": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.2. 配置本机hosts"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "G5Opd96TloKjnzxxnnOcT8Xwnfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "G5qMdul53oMHmzxlx9DcPb4Mnoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://gitee.com/itheima-chain-cloud"
+   },
+   "runs": {
+    "0": "*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-chain-cloud"
+    ]
+   }
+  },
+  "IgsidjUPWof0I3xUV2ocpA5enwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 辅助开发的常见问题与解决技巧"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Kw2ddcb6Mo2GOxxeO27cgOfansf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. AI VibeCoding"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "M3pOdVCvjo6Df6xx59ic7O9inTb": {
+   "type": "image",
+   "align": "",
+   "src": "bbd18526fe354230317dc88b.png",
+   "width": 288,
+   "height": 320,
+   "caption": {}
+  },
+  "OFEVdDUivor24Zx9MUucgO1Jnge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于在101机器部署安装nginx服务并且占用的是80端口，请求就会进入nginx"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "PVOgdBAW4odTNdx6QyNcRdtuntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OpenCode的使用方式比较多，可以选择用桌面版，也可以是web版，这里我以web版为例进行使用，执行命令行来启动服务："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "AajNdvJ2Doix2qxiZ7Oceabtnzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LojjdnzGDowwTOxuLCfcbJvUned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MIUudBtRZoHVCQx8ZsEcBpMrn9I": {
+   "type": "image",
+   "align": "",
+   "src": "16b70051d960fcb565de9984.webp",
+   "width": 1024,
+   "height": 1536,
+   "caption": {}
+  },
+  "O9AGdbXiLo3UMexR4FjcVxNxnSg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "chain-cloud/\n├── chain-cloud-common/                       # 通用模块\n├── chain-cloud-ms-domain/                    # 实体模块，存放了各种DTO、枚举代码\n├── chain-cloud-ms-api/                       # API 层（Feign 接口）\n├── chain-cloud-mq/                           # 消息队列微服务\n├── chain-cloud-gateway/                      # API 网关微服务 (9527)\n├── chain-cloud-ms-auth-service/              # 认证微服务 (18100)\n├── chain-cloud-ms-base-service/              # 基础微服务 (18081)\n├── chain-cloud-ms-oms-service/               # 订单微服务 (18082)\n├── chain-cloud-ms-user-service/              # 用户微服务 (18084)\n├── chain-cloud-ms-work-service/              # 作业微服务 (18085)\n├── chain-cloud-ms-dispatch-service/          # 调度微服务 (18086)\n├── chain-cloud-ms-transport-info-service/    # 运输信息微服务 (18087)\n├── chain-cloud-ms-courier-service/           # 快递员微服务 (18088)\n├── chain-cloud-ms-service-scope-service/     # 服务范围微服务 (18089)\n├── chain-cloud-ms-trade-service/             # 交易微服务 (18079)\n├── chain-cloud-ms-carriage-service/          # 运费微服务 (18094)\n├── chain-cloud-ms-driver-service/            # 司机微服务 (18098)\n├── chain-cloud-ms-track-service/             # 轨迹微服务 (18097)\n├── chain-cloud-ms-sms-service/               # 短信微服务 (18095)\n├── chain-cloud-ms-search-service/            # 搜索微服务 (18099)\n├── chain-cloud-ms-transport-service/         # 运输微服务 (18096)\n├── chain-cloud-ms-aigc-service/              # AIGC 智能微服务 (18200)\n├── chain-cloud-ms-web-courier/               # 快递员端 Web (18090)\n├── chain-cloud-ms-web-customer/              # 客户端 Web (18091)\n├── chain-cloud-ms-web-driver/                # 司机端 Web (18092)\n└── chain-cloud-ms-web-manager/               # 管理端 Web (18093)"
+   },
+   "runs": {
+    "0": "*0|q+17r*0+1r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OVoGdQmMeokDFEx02ofchoQ3nsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照【方案A：通过 Feign 调用 auth-service】编写代码，不考虑验证码校验功能，仅实现登录功能。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "CgFJdwzM0oUaRmxLWWycHpDPnuh": {
+   "type": "image",
+   "align": "",
+   "src": "ed36d5a1c3af60c6919158de.webp",
+   "width": 977,
+   "height": 212,
+   "caption": {}
+  },
+  "MCcWdh8RQotGArxkTDncwDU5nvf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 解读网关模块代码结构"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RTEbdqEj2o3ueWxnzEVczu0ennc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目所需要的代码都发布到了gitee代码仓库中，地址：https://gitee.com/itheima-chain-cloud"
+   },
+   "runs": {
+    "0": "*0+r*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-chain-cloud"
+    ]
+   }
+  },
+  "STeLdQlycoZjTsxPo3ecmoDQnne": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ZieWdsmxxoNBe2xKzZkcEBcln8c": {
+   "type": "image",
+   "align": "",
+   "src": "f587f86112deba93a48b4b8c.webp",
+   "width": 675,
+   "height": 672,
+   "caption": {}
+  },
+  "NBgJdfncso0jCYxveMucYjsfnbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【实战延伸】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RgjsdPE23oAsMCxpliacsAiGnne": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 虚拟机环境"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "VE3tdV9NJoa4lYxJRisc3EGPn9d": {
+   "type": "image",
+   "align": "",
+   "src": "99a52a2942a99a1db84701db.webp",
+   "width": 1173,
+   "height": 500,
+   "caption": {}
+  },
+  "GikYdZKOyoD8HpxH5mFccoA2nX1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入虚拟机具体参考文档：智链云途 - 虚拟机环境手册"
+   },
+   "runs": {
+    "0": "*0+c*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FOG3xwzy4Si4yrRkt3ZLcikiynrd"
+    ]
+   }
+  },
+  "ImfAd6t32oSgKcxCRm2cAOyPnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天是智链云途项目的第一天。课程将带领学生全面了解智慧物流项目的业务场景与技术架构，完成开发环境搭建，并基于 AI 辅助开发的方式实现管理端登录业务与统一网关鉴权。"
+   },
+   "runs": {
+    "0": "*0+2a"
+   },
+   "styles": {}
+  },
+  "VHChdqYHlophvCxIC5hcUAPRnUK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解物流行业的核心业务流程（下单→取件→转运→派件→签收）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "CNUEdulbmoQUg8xTReicDXGXn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入到idea中，如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HEUbdfhJPoCiySxMmfkcZg9mnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们先不考虑验证码的校验功能，只实现登录即可。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LOt8d6wiRoW7YqxJLlVc0ReFnNw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你不仅可以学习："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "MSCWdtjjboKv6zxiiPwczvYOnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过上面的分析，可以知道，登录时会涉及到2个接口，一个是验证码，另一个是登录接口。实际上，验证码接口是已经写好的，可以看到正常的请求："
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "N9NEdQLDFoZ2wPx1QCDcmm4jndf": {
+   "type": "image",
+   "align": "",
+   "src": "4897c063d846df0f14911087.webp",
+   "width": 1096,
+   "height": 867,
+   "caption": {}
+  },
+  "XRhZdkTZeozOi1xehK9cLMinnYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IbCDdUQ4noV1k9xkBwpcn1YPnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "TypQd5DqCoMVURxOgMZcUhsZnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 高并发与高可用实践 "
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "T7p2d0JPqoypmmxS59ickXKXnnf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 系统架构"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UOhvdGAcOoryQYxFCiEcCDj9nTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "怎么实现呢？就需要我们来看下登录接口："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "CTD0djRxcoK3QDxMP56cKAZhnPd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握项目代码拉取、分支管理与微服务启动调试"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HGHwdUHULoVYcix2O1dcTwDFnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://code.claude.com/docs/zh-CN/overview"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fcode.claude.com%2Fdocs%2Fzh-CN%2Foverview"
+    ]
+   }
+  },
+  "JuaLdHQWhoBV9exy82cciW7insh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Claude Code 安装与 IDEA 插件配置"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "LFBIdcYpbo8IKhxwzLAcU5TXnuo": {
+   "type": "image",
+   "align": "",
+   "src": "44a07a2b722325c23cb9d304.png",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "RjJcddjNHonAkoxoFlbcYXa5nVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我现在开发后台系统的登录功能，需要帮我分析一下，这个功能该如何实现，先给出实现分析，不编写代码。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "Em48dPC7DoNrNixUGw4cQiAdnKg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "192.168.150.101 auth.chain-cloud.com\n192.168.150.101 rabbitmq.chain-cloud.com\n192.168.150.101 nacos.chain-cloud.com\n192.168.150.101 neo4j.chain-cloud.com\n192.168.150.101 xxl-job.chain-cloud.com\n192.168.150.101 eaglemap.chain-cloud.com\n192.168.150.101 seata.chain-cloud.com\n192.168.150.101 admin.chain-cloud.com"
+   },
+   "runs": {
+    "0": "*0|7+7l*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GluHdSbFtoAiS6xnZReclFQLnbY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在学习项目课程的过程中，我们会用到一个已经准备好的虚拟机。这个虚拟机里预装了支持项目运行所需的各种基础服务，比如MySQL、Nacos、RabbitMQ和Redis等，这样一来，您就可以更加专注于学习本身而无需担心环境配置的问题了。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "KX4ndLV57oUXPixlsQAcSMvanLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本套课程中使用的AI工具，主要是 Claude Code 和 OpenCode, 没有安装的同学，需要先安装一下环境，这里建议使用 OpenCode，因为它有免费的大模型额度可以使用，基本够开发使用。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+b*0+3*0*1+8*0+r*0*1+8*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KcrQdjAfAo4ZUCx8sThc3UdenJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以使用claude code按钮快速打开对话终端："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "QkvOdiH7rokUdGx3VMFcllJZnbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.4. 环境说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YESNd3n2aoOSayxW2Cbc1f98njf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机环境导入与服务清单"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ElIJdQ0f4oCKvvx9HTWcJnAYnPf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. jdk17"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "FC2udoaggoQh6AxtbbecfkB3ngc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "编译环境问题，比如：项目使用的jdk是17版本，而在系统环境变量中设置的jdk为11，AI就会拿着11去编译项目代码，可能会出错，这种情况可以忽略，或直接告诉AI使用JDK17的位置，或者让AI不要测试编译，只写代码就行"
+   },
+   "runs": {
+    "0": "*0+32"
+   },
+   "styles": {}
+  },
+  "FkR4dNxRZoOGOPxEjScc1PS1n6u": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择打开项目："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Il8JdMiGConQPixYppgcBzpinOf": {
+   "type": "image",
+   "align": "",
+   "src": "77a9729bd47905681e449e9a.webp",
+   "width": 1024,
+   "height": 859,
+   "caption": {}
+  },
+  "LJAzdoDaToKRMPx6MX2caZXWnpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI 开发】"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q3U5dWuZIoTyvGx2qNCcUQ8snvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由前面的分析可以知道，项目中的请求是需要经过网关，再转发给其他微服务的，也就是这样的架构："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "RaixdXwoZoBLIyxCRucc7R6Gnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WIPBdpQ6yoPIfixIh9Fc9sXTnje": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 登录业务"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GsXtdo2EnoS3yRxcpUpc5rDOnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务开发】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M6VedfxZRopZ4kxXnD7coHKJnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【工程能力】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RlM7dZVJHoQuhwxi5byc9J4znTb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录接口分析与 AI 辅助设计"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Vr5rdLR3xoNrWrxxDjncnH8tnSe": {
+   "type": "image",
+   "align": "",
+   "src": "d60196fd19b44a2c1dac94cf.webp",
+   "width": 989,
+   "height": 547,
+   "caption": {}
+  },
+  "FpTHdyAwVoTPVxxeXnIcszgvnJP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智链云途 AI 版 是一个基于 Spring Cloud Alibaba 微服务架构 打造的【生产级】智慧物流项目。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+7*0*1+q*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q1DhdqNxAofbbDxaywec6i9hnaf": {
+   "type": "image",
+   "align": "",
+   "src": "e67c75dad7deef2e2384bb59.webp",
+   "width": 800,
+   "height": 600,
+   "caption": {}
+  },
+  "C8LJdmI8rolmc9xsoYfc2djjn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关于权限管家的使用参考文档：权限管家使用说明"
+   },
+   "runs": {
+    "0": "*0+e*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FGK5ZwIgNAi46Q6kY3PAch5TCnJe"
+    ]
+   }
+  },
+  "GxiNdcNoNoJ130xpYIfcPbXKnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启 chain-cloud-ms-web-manager 和 chain-cloud-ms-auth-service 服务进行测试："
+   },
+   "runs": {
+    "0": "*0+3*0*1+q*0+3*0*1+r*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TdR7dxb26oARYzxWOsUct6L5npc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 业务分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "X6NmdWpt4obWewxKGpCcWnDTnkg": {
+   "type": "image",
+   "align": "",
+   "src": "7aef926054c5aeacb727d74b.webp",
+   "width": 1203,
+   "height": 232,
+   "caption": {}
+  },
+  "BNlhdNHCroS0rHxgJkTcvOTwnyd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "前端 → Gateway(9527) → /manager/login → chain-cloud-ms-web-manager → AuthController.login()"
+   },
+   "runs": {
+    "0": "*0+2h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CVJrdGxZwoFmqzxeg5wcJkzSngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用之前，需要先设置【授权】和【安装sdk】："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "S8ukd6shIorz4nxHxr8cV3FQnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还可以深入了解："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Z3C2dKaBdoAC1gxQyVUc0wfinxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，目前的状态，无论输入什么用户名和密码，都会提示错误，也就是该功能目前没有实现。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "CKRGdRCt8oPSNIxQteMcf2M3nVb": {
+   "type": "image",
+   "align": "",
+   "src": "83511ad33d4687581c6733d7.webp",
+   "width": 1001,
+   "height": 238,
+   "caption": {}
+  },
+  "JdrXdr0lhodDXWx6kmocgruHnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Maven统一使用阿里云仓库，Maven版本：3.6 +。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "SpNodXQ3KopL6DxM525cbnHcnJb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.1. 导入虚拟机"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "YgQGd9D2moQtWuxQIIfctke0nsh": {
+   "type": "page",
+   "children": [
+    "STeLdQlycoZjTsxPo3ecmoDQnne",
+    "EB00dkcWpojJ7QxXlwLcpCs3nUb",
+    "ZH6BdPXLBoNV5AxydBKcwQXPnEd",
+    "ZSBGdnPRIoAvhoxxumecWwB8ngb",
+    "CC1bdow4hoRBZwx1gYycqoaRnxd",
+    "JHc5d3pRSoqwGOxGAuHciW48nDh",
+    "RKlUd44sWoMDz3x3CTrcIP1rnzg",
+    "Zd23d2IACoBfKEx9fDqcEFHrn3e",
+    "ImfAd6t32oSgKcxCRm2cAOyPnYg",
+    "RaixdXwoZoBLIyxCRucc7R6Gnvd",
+    "LojjdnzGDowwTOxuLCfcbJvUned",
+    "VHChdqYHlophvCxIC5hcUAPRnUK",
+    "DB1Wd8oxJojivhxKSoBci7mAn5g",
+    "M6VedfxZRopZ4kxXnD7coHKJnGf",
+    "PM71dNoRioU85rxwh9Sc3n6gnch",
+    "CTD0djRxcoK3QDxMP56cKAZhnPd",
+    "QUkIdxsY8oUoIUxmQQVcrDpLn5k",
+    "LJAzdoDaToKRMPx6MX2caZXWnpe",
+    "VkiIdO8VDos9BbxkaEYcaQGsneb",
+    "MmxUdkDCDoWjbsxqrpoc3WGBndc",
+    "DKEcdUl5cofUBXxEOrwc2HJVnhc",
+    "GsXtdo2EnoS3yRxcpUpc5rDOnUg",
+    "Bacnd6ThUoa9C4xGKnXcfIO3nic",
+    "PuANdYiKBoEM0lx6iTtcilOVn3d",
+    "EVIAddSpLoFkOkxOH36cOBFCnvf",
+    "Eizndri89oRbiCx57p3craCknMf",
+    "NBgJdfncso0jCYxveMucYjsfnbg",
+    "ZYbIdqjh0oTqHRxKtDGceqT9n0b",
+    "Ibefd5E1hoPMQRx4Sfkc0nGjnpc",
+    "MI7Jds7L3oj8i4xIBjKcMCw2n8g",
+    "C04CdlD99o1q5QxsAyncyDAvnOc",
+    "FpTHdyAwVoTPVxxeXnIcszgvnJP",
+    "FgpOdcMTnoqFyXxV675c5iGrnMg",
+    "E24Td60fXoQw3ax9bmucaJWdnFc",
+    "LOt8d6wiRoW7YqxJLlVc0ReFnNw",
+    "JnsIdnr2UolNulxz90hcnFL0nzb",
+    "IFL5dkQvMo26N3xhB33c90ggnqc",
+    "Y01xdmmmMopj4zxpw8acrz9snGd",
+    "TypQd5DqCoMVURxOgMZcUhsZnvc",
+    "S8ukd6shIorz4nxHxr8cV3FQnFf",
+    "IUDFds8zOoi8CbxHwofc18nHnRd",
+    "CYutdR15kooknGx7volcP7yFnWg",
+    "NmHid9mi1o7r0vxZI4yczd5JnFc",
+    "DNh3dFBLVo3lFkxxkYncrwZknlf",
+    "EJ0Zdq7zxoa7lmxbedvcQ4QWnYf",
+    "GowrdHV9Jo8EnBxu1CScNCownUh",
+    "W5AqdC5uooYP5kx5kQHc5qYInOx",
+    "UrK4d2Dh9olpduxwd6IcwZ9pnKf",
+    "FVlFdi2pVoP5fWx3MZncs3fXnbb",
+    "UyoCdSLSkowaZLx2GT9ctK3NnRf",
+    "BiiBdfDVnok3nfx4Ot1cQpl2nNb",
+    "MQVzduE1boQKBKxAmuxcIOjunZe",
+    "V6JVd0aw5osinex0Is0cZagonXd",
+    "F72KdFkUSonhEix3XPicRf5wntd",
+    "T7p2d0JPqoypmmxS59ickXKXnnf",
+    "MIUudBtRZoHVCQx8ZsEcBpMrn9I",
+    "R7rMdUaR3ob0nzxlFlWcE1Wxn0f",
+    "GluHdSbFtoAiS6xnZReclFQLnbY",
+    "RgjsdPE23oAsMCxpliacsAiGnne",
+    "SpNodXQ3KopL6DxM525cbnHcnJb",
+    "GikYdZKOyoD8HpxH5mFccoA2nX1",
+    "QVn5dVafooIexax3V5pc1ndknzb",
+    "TKpdds9xZo1mJTxDetAcxFXnn3c",
+    "JvsOdjT0yotu0BxvBvAczXMpn9d",
+    "S0UNdLocRo8nLvxHeSVc6wUynMe",
+    "Pyoqd09GjoNDOKxO0aAcZ6Jhnne",
+    "EhJXdqmcconrOmxQHUTchKxJnox",
+    "Wicwd8GteoQjRNxYiA1chxhrntb",
+    "IrJoddIYDoWucJxrwJlc0drOn3c",
+    "WhJMdfLpFotBHExbVO2cRdZZnNc",
+    "X6NmdWpt4obWewxKGpCcWnDTnkg",
+    "Q1DhdqNxAofbbDxaywec6i9hnaf",
+    "IbCDdUQ4noV1k9xkBwpcn1YPnIc",
+    "Em48dPC7DoNrNixUGw4cQiAdnKg",
+    "Ao6XdKJFtoZuLlxZ9hxcBEKgnMb",
+    "XLrHdlk9MoLKBOx5KMmceNkEnXe",
+    "JddsdmdxVowFlixr1y4c2jR4nAf",
+    "R6xTdWAy3obEaHxdH4mcGDNdnwd",
+    "W4TrdkumPoBBIaxhJVCcktJDnlg",
+    "OV4mdsYkPoTLTCxOt94cVyDunWf",
+    "TuNPdpTnBobSrbxSHT6cBpTan6g",
+    "QkvOdiH7rokUdGx3VMFcllJZnbc",
+    "V2mmdlyTPoZbiJxGBRJcOc0wn7d",
+    "VIdGdAFbdohDkwxjHC7cgueWnWg",
+    "AMAZdH0XxoVStxxgAJ7cKXIan5b",
+    "BZ8wdZX5HofdkpxMzJHcxJxSnpd",
+    "ZEo0djGHpoHqFTxhYffcHSwDnBf",
+    "OFEVdDUivor24Zx9MUucgO1Jnge",
+    "DBpwdnlHaogYrQxG3jKca6DmnMh",
+    "M3txdFVzQoowyYxAD3Ic0nHsnvZ",
+    "MyOzdZIl8omX4sxzeKBcJiU4nve",
+    "RTEbdqEj2o3ueWxnzEVczu0ennc",
+    "G5qMdul53oMHmzxlx9DcPb4Mnoc",
+    "DJHUdeTg5o0GMAxaXVgcugHenSb",
+    "OFIFdNvQpoMTttxaZu3cEDpznxe",
+    "DDiDdiNHhoMavwxaRbxcI4NNn9g",
+    "XTu3diKGVo9urQxyx9DcMmdCnee",
+    "CNUEdulbmoQUg8xTReicDXGXn5g",
+    "AwKedt8nEogk6yx2xLNcDIu6nWf",
+    "IdtkdFEBZoLi1GxJ6Lrcmy1snbK",
+    "O9AGdbXiLo3UMexR4FjcVxNxnSg",
+    "FzRgdrMDeo0PLixpBCJce1Bpnig",
+    "ElIJdQ0f4oCKvvx9HTWcJnAYnPf",
+    "JcPad9TDNonNn7xYLCDcQVbTnOc",
+    "Il8JdMiGConQPixYppgcBzpinOf",
+    "ACsndbHlLoE18ox3xBpcCdIqncd",
+    "JdrXdr0lhodDXWx6kmocgruHnid",
+    "MeQcdNErIoCSlXxHjXpcOX0Cnjc",
+    "OHwGdWxoXoYA1GxjkMAcvnX1nwS",
+    "NTgadXW35o4RLbx00DQcDGt2nH4",
+    "KvpSdsx5hoYShAxhXsRcjql2nRf",
+    "WUwad3Q66olKgFxggwPcDXXsntY",
+    "SVAudF24goxxOixuPMdcOXLznFd",
+    "AdSad5nz8oasRkx6CZMcVGk1nMd",
+    "Kw2ddcb6Mo2GOxxeO27cgOfansf",
+    "DkE9d7XF3o080lxtBVjcWEpYnne",
+    "KX4ndLV57oUXPixlsQAcSMvanLh",
+    "HGHwdUHULoVYcix2O1dcTwDFnle",
+    "TSzzdWLSNoIFe8xXQDUc4VjcnCd",
+    "WGjZd69QVokaI6xK7MecR0Znnvd",
+    "DQVbdAQZuo5Km4x35eZcRAfKnoh",
+    "FlV1d5VW5otEWMxPls9cTJMAn5c",
+    "KcrQdjAfAo4ZUCx8sThc3UdenJb",
+    "B65MdpEltojJr1xkH2ucs07pnfc",
+    "AajNdvJ2Doix2qxiZ7Oceabtnzh",
+    "Aknhd9dEBo3PZoxqmLMcUUnEnzg",
+    "FrjqdTTxCoccSexO3b8cRqXRnlf",
+    "CVJrdGxZwoFmqzxeg5wcJkzSngg",
+    "Jh9gd9fdXoj5csx7TBCcVbaSnng",
+    "ZieWdsmxxoNBe2xKzZkcEBcln8c",
+    "OVcWddJNAoA2hXxjQ5zcyoD1nxg",
+    "PVOgdBAW4odTNdx6QyNcRdtuntf",
+    "CxFDdxKJbo0eMsx19bMcZQTnnog",
+    "UvuidUyzdorcraxjSu5cufZmniX",
+    "LeW3dknQUoeUYExmQUwcXLvVn8e",
+    "LFBIdcYpbo8IKhxwzLAcU5TXnuo",
+    "FkR4dNxRZoOGOPxEjScc1PS1n6u",
+    "LADAdau1joGGEQxKDyxcrOrAnqc",
+    "Q7wTduDw8o9Pm3xq5uDcy2Y5nMb",
+    "M3pOdVCvjo6Df6xx59ic7O9inTb",
+    "WIPBdpQ6yoPIfixIh9Fc9sXTnje",
+    "Mpzed8UC9olw6xx67q2cqNs8nXg",
+    "TdR7dxb26oARYzxWOsUct6L5npc",
+    "PXyXdtIp1oK52NxIkgDcRhUYnpc",
+    "RUw2dz0VXom1zNxQ1jWc1PNsn6d",
+    "Z3C2dKaBdoAC1gxQyVUc0wfinxf",
+    "Wii5d0ZEooC1k3xzq3XcwA5nnth",
+    "QxOYdg1r3o7gfbx0SXMch7i4n8g",
+    "UOhvdGAcOoryQYxFCiEcCDj9nTg",
+    "EkA6dj09JoawLFxlmU2czWxNnPd",
+    "BCxtdNzMMo6KSTxs1PNc2KoEnZe",
+    "WilQdUIk7oPQbuxnnlpcoHbRnwd",
+    "GA6wdTxeDok7CZxorrnc0Ylcnmh",
+    "RjJcddjNHonAkoxoFlbcYXa5nVe",
+    "S0cmdQJtwox4cAx8u1Wc3JX4npT",
+    "WRZ9dsP91ogs78xTDEFc9UKfn4g",
+    "GCQAdHCf2okFqexNXX1cGskbn8e",
+    "CgFJdwzM0oUaRmxLWWycHpDPnuh",
+    "FQ3UdyasuoM4NUxjl7TcJM3Rnlc",
+    "W5xnd0e90oP8iCx9rbscrxCWnUb",
+    "D9c2dr72IoLZsJxmk4qctJ2bnUb",
+    "XRhZdkTZeozOi1xehK9cLMinnYb",
+    "RSA9dOpr6oT9A4x81hNch6wpn5d",
+    "BNlhdNHCroS0rHxgJkTcvOTwnyd",
+    "SdEMdh6E3o1Wc8xO3ARcLAOKnfg",
+    "HSd0dhUcXodt1Dx1WtXcOz9qnqg",
+    "FRPndCjaKosOgOxnh0fcmgL0nDb",
+    "Y5addXuyboam2QxW835c7uL8nfb",
+    "DbvDdI43boXomBxEfJVc9czmn9f",
+    "LJ6AdHjGgoljlhxbC6AcLCV8n2c",
+    "GIEvdpNUBo8nb6xmmq8cjcRLn7f",
+    "MSCWdtjjboKv6zxiiPwczvYOnpg",
+    "QmEOdQ5EtoIxNNxmGqTcDjyvnOd",
+    "A4lsd4tiEojvEIx7iljceHywnth",
+    "HEUbdfhJPoCiySxMmfkcZg9mnah",
+    "YxVrdf0l5okEeox3T3ac9Gohnmd",
+    "IiaGdokOcomVa5xcWZLc7Thanfd",
+    "InP7duG4ToVBiyx11IwcBrHSnkc",
+    "Fdvwd69vbo9CJ9xAREuczETxnpp",
+    "OVoGdQmMeokDFEx02ofchoQ3nsg",
+    "BWQudadhYoSmZyx7RpzcDmqrnme",
+    "Ruy3dXR4BoGbdxxm5NvcfhSsngh",
+    "ZUG0dYzkmowJynx9Wj4c04wsn5e",
+    "WWDvd5EjMoZBAixnXcdclkjCnNg",
+    "LlbPd5IS8ojtsOxgZa3c7ylCnvf",
+    "FuF0drQ2Do2Su8xFiQJcANDMn9b",
+    "Q8npdr3LaoZbeEx5LaGcQzKdnNg",
+    "J9podDP5CoHw94x64uOcHmfXnqg",
+    "UhwYdue5qo7zmExeWopcYl1Jnrd",
+    "QAIKd03N0o7HDRx1hxfcKXwtnbd",
+    "FC2udoaggoQh6AxtbbecfkB3ngc",
+    "WZ5ud6NI0oLXqkx0WURcXXRMnBf",
+    "FvBWdhvNFoD3YTxciO1crSoPnxf",
+    "G5Opd96TloKjnzxxnnOcT8Xwnfb",
+    "CKRGdRCt8oPSNIxQteMcf2M3nVb",
+    "DqgUdBAsxoV9MOx5sOachrLKnIg",
+    "P9aTdR9J4oqYPyxKBWRcAdrzngc",
+    "GxiNdcNoNoJ130xpYIfcPbXKnye",
+    "UiImdYs8ZoMSKgxzQOIcL0KXnGb",
+    "M4AwdVDDaon3QKx68PhcTQ3jnqc",
+    "SIQ9dexlnoUeqVxu15zcuHlLnVw",
+    "F8phdDBKaoCmJ2xNHAccERIhnkd",
+    "LMuDdKZ3Eor4uNxHAz8cXLxPn5e",
+    "D2iddJnzfokKhFx2tYycePRynQ5",
+    "MUM1dwrVuoje23xfMXecTnmNnHb",
+    "Vr5rdLR3xoNrWrxxDjncnH8tnSe",
+    "RBl5d4cYVo5mi3xZeGKc4oLFnac",
+    "U6ukdqjgSootJfxlVpacDGXEn2g",
+    "Dw8kdkr5sozEouxnVrRcaVCGnkc",
+    "N9NEdQLDFoZ2wPx1QCDcmm4jndf",
+    "A9B8dROHYouoNRxBx1ZchwHyn5g",
+    "AeZbdHs5yoq8QdxuaKNc8EPLnWg",
+    "C8LJdmI8rolmc9xsoYfc2djjn5e",
+    "KCtedFlF7o4lu2xzT6zcaceLnMf",
+    "VE3tdV9NJoa4lYxJRisc3EGPn9d",
+    "FUgjdZijJoQdw7xBeRQc8X01nyc",
+    "DRygduuadoC4Rhxv1jVcPYD9nQ9",
+    "Q3U5dWuZIoTyvGx2qNCcUQ8snvg",
+    "Sko0dk4CboUcaCxeQcgcZxzznxf",
+    "UbYxdYCyYoZTCMxl2vxcPOIHnVc",
+    "IQs4dU89BoafuxxB9gPc6aianyH",
+    "Cj9cdyU3RoYytOxOb19cV7aynKe",
+    "FNfYd9ISqoWz4WxjM1ncTy3zn8d",
+    "QrKMd61sfo7DCOxgTZPcTfrtnqc",
+    "XyKFdGKIkoXXpTxbvTKcoJpCn5c",
+    "GPHRddlcHomoFmxUuHZcFYuNnkc",
+    "Md2ed0v2ooeJmAxfkEMcD3N0n1d",
+    "Cq1Yd7osKoB7Lqx4B31cgTFanKf",
+    "R9NydosXVoXpU7xQjLJcV5ktnUc",
+    "TGTYdkmGPoBmPYx25nNcXMafn0g",
+    "Ufaedn5NYoRe7QxPdl7cRHKanZf",
+    "OwzHdcpsToEa81xYkcEc43YInJe",
+    "AsVsdnAAyoSr4IxzZR6cTyLtn8b",
+    "MXSmdlVEvoSDluxkJjKcPSeon2d",
+    "KW5bdgwgMoScVrxI5QUc7mDYn7f",
+    "AJuidBfLZo3MwjxbyLwc6hLYnDb",
+    "PRurdkEr7oQs2MxjvjLcT2HWnfe",
+    "Yvw0dC9EgotsI0xeNRTcMOrWnMb",
+    "KT45dH4NIoYcdrxdLT5clhHwn2d",
+    "UBuJd2ZZdoPy0JxYCNfcpkQlnec",
+    "Lv1kd5m2joUDVTxSTmdcGyZenUh",
+    "ACdAdU56ToIgv0xa59YczgT5nke",
+    "Jfbgd21JloEaLxxTMNrcstvmnQc",
+    "KYuodzQXxo7WxCxkvmccXkaBnSe",
+    "Vp4EdBPAzo6uF8xDN2ecJqeWnIc",
+    "EDv0dsfG1oVitjxACPvcCDQ4nHb",
+    "GSoEdkFm1oCxZmxuw3kcMononAb",
+    "FJLcdwDBeoIkhexBgAycJZ3xnWb",
+    "MWRsd4D49oDtyOxC7EKcf516nql",
+    "Vf67d0t4yoxB54xvRDOcVRIQnid",
+    "SOeMdq0qso0Yd1xdlD2cTBU0nOb",
+    "H6czdGSeloAwQSxJWTucOU48nUh",
+    "Lv81dRtufogn0cx0NRwcWFrMnsc",
+    "OKSfdFc6GouLHbx80zRcsVqSnnL",
+    "M4Mfdz8AToCxNNxopilca0qbnkd",
+    "Fgs8dxnF6ocFYKxjc78cECdYnBc",
+    "EJiKddBzroBnP7xjRX2ckuVlnUh",
+    "R9IHdS2DQoTWZFxtJPeceDB3nkd",
+    "Tqn4dObflohd8bxNPlUcU7opncf",
+    "X8Z1d2hDnovHX2xArDxcnIuLnje",
+    "S5RcduYEWob3BrxiQFIcEvDvn7b",
+    "ICendZ8Y6oOLLtxDicWcdkSlnCb",
+    "E7l1d9FPFoIvwex8CiGcyoUJnWc",
+    "FqmIdiOk4oL5TgxvZkucc9MfnTb",
+    "LGPedZoMsoIv1zxDqpFcNVH9nwe",
+    "X8DqdgKV3omIRpxVsuScuLhJnPc",
+    "RD2ldr7Uao6EGrxMl2IcADblnqb",
+    "YNn9dKpYMoPROzxMLvFcmoE7nEc",
+    "O512d4rdaolFHGxPGNEcn4FSnZe",
+    "H23Ydpyg2ojGSMxEeLkcNq5xn1b",
+    "UrDBdByBzowQX4xqJygcovOVnKe",
+    "BIGLd0qTgooyU1xCiebcCiEBnjc",
+    "NV3Vd0xANok7VcxMxPYcrhMbnIb",
+    "Exrgder2goRRABxZq6RcxvLgnhh",
+    "Bxj7ddlZroDJ4XxO6dCcyt0enfb",
+    "WHFzdajYbo4OtnxS9m0cVPknnne",
+    "P7yrdTIJyoRu02xoCkBca5ygnGh",
+    "DrAhdPHKooANs4xzIqCcMu0kncg",
+    "Ev8zdghhko3wAkxi9Tecg7YknKX",
+    "Ql3mddOPconwnRxigGHcT0eYn2b",
+    "PNxodEPkkoBcGRxy8F5cCssCnyd",
+    "BCAedx6XpoRY2MxWZPPcUtESnHb",
+    "X0T1dJl8focbPcxpoUMcVihLnge",
+    "LihXd3XlDoZeb3x7Fw9c3hE5nXc",
+    "Ej4xdFSE7opAOQxc2DtcVJ7qnLc",
+    "KHR9dJAMyoLZ96xKFw4ceCWtnvb",
+    "HRyTdbBQwoWka3xitQ9ciFuanGg",
+    "UDUGdUFifoqWBGxuHWTcJSJdnrB",
+    "Flc0d1Jdro3ke6xZP6OcLN4vndI",
+    "DXPbdeSiKoCjHPxMvEqcjigbnmb",
+    "QhfZdmlptoYO3JxarjUccfgInzc",
+    "JIlQdWIa7oydLWxr8Oxce66DnYb",
+    "B7padfeQEouSYBxOVYQc6SxOnUe",
+    "KJcCd40R7ozeIUxvgdTc5fwGnlf",
+    "X3S0dtAbPooylexm73scMLpTnvh",
+    "Ps7PdNmWIoV17yx1HGvc5DOnnFc"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap01-项目基建：环境搭建与登录业务"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "CxFDdxKJbo0eMsx19bMcZQTnnog": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "# 启动opencode的服务端并且指定端口\nopencode serve --port 13811\n\n# 可选：更新\nopencode upgrade"
+   },
+   "runs": {
+    "0": "*0|4+1o*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DkE9d7XF3o080lxtBVjcWEpYnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智链云途项目的开发也是要基于AI VibeCoding的方式，对于AI工具的使用，我们不做强制要求，学生可根据自己的使用习惯来选择。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+d*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ibefd5E1hoPMQRx4Sfkc0nGjnpc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够回答物流项目相关的常见面试问题"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "InP7duG4ToVBiyx11IwcBrHSnkc": {
+   "type": "image",
+   "align": "",
+   "src": "a5536305e1ce5f6917f6e3aa.webp",
+   "width": 734,
+   "height": 312,
+   "caption": {}
+  },
+  "MQVzduE1boQKBKxAmuxcIOjunZe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快件到达营业网点后，司机开始运输，将快件交由【转运中心】进行一系列的转运"
+   },
+   "runs": {
+    "0": "*0+n*0*1+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V2mmdlyTPoZbiJxGBRJcOc0wn7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过上面的测试，可以通过域名访问各种服务了，访问过程是怎么样的呢？其实，在101机器中安装了nginx，通过反向代理功能访问到各种对应的服务。如下："
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "OVcWddJNAoA2hXxjQ5zcyoD1nxg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.2. OpenCode"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "RhuLddo2domVEPxwdQSc1Bt6n4c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关路由设计与终端路径区分"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "D9c2dr72IoLZsJxmk4qctJ2bnUb": {
+   "type": "image",
+   "align": "",
+   "src": "9a0f4e5fc4e5761a244a5b94.webp",
+   "width": 3072,
+   "height": 7057,
+   "caption": {}
+  },
+  "FuF0drQ2Do2Su8xFiQJcANDMn9b": {
+   "type": "image",
+   "align": "",
+   "src": "e3c49e1eba031c85ee6bf870.webp",
+   "width": 990,
+   "height": 679,
+   "caption": {}
+  },
+  "IrJoddIYDoWucJxrwJlc0drOn3c": {
+   "type": "image",
+   "align": "",
+   "src": "e974fdca2ba021c713d985c4.webp",
+   "width": 1168,
+   "height": 330,
+   "caption": {}
+  },
+  "UiImdYs8ZoMSKgxzQOIcL0KXnGb": {
+   "type": "image",
+   "align": "",
+   "src": "d110b0ea41c5ff0b8958e81e.png",
+   "width": 1202,
+   "height": 558,
+   "caption": {}
+  },
+  "Wgj6dVzTioboZ7xaVr1cibvenYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "系统架构与技术架构全景图"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "DDiDdiNHhoMavwxaRbxcI4NNn9g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "master 主分支，包含了完整的代码"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Dw8kdkr5sozEouxnVrRcaVCGnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面是代码实现："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "GowrdHV9Jo8EnBxu1CScNCownUh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 基本业务流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FSx6d91MKoKq3WxB1j6coGaWnkv": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码拉取与分支管理（master / stu）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "FVlFdi2pVoP5fWx3MZncs3fXnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户在【智链云途微信小程序】中填写收、发件人地址，以及物品信息，提交订单"
+   },
+   "runs": {
+    "0": "*0+4*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MUM1dwrVuoje23xfMXecTnmNnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于前端测试目前只能测试登录接口，在登录成功后还无法正常进入后台首页，原因是在com.itheima.ms.web.manager.config.ManagerWebConfig中配置了com.itheima.chaincloud.common.interceptor.UserInterceptor拦截器，这个拦截器是对请求是否来源于网关的校验，而目前网关的代码还不完善，没有对请求进行校验和添加请求头，所以暂时先不测试成功跳转首页。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+1e*0+4*0*1+1l*0+1w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WbF9drqyQo4u6zxsaulcFmwpnbd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限管家架构与接入方式"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ACsndbHlLoE18ox3xBpcCdIqncd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. Maven配置"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "KCtedFlF7o4lu2xzT6zcaceLnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整登录的架构："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "TKpdds9xZo1mJTxDetAcxFXnn3c": {
+   "type": "image",
+   "align": "",
+   "src": "4c7dc2ae1f5eab3147ed9f63.webp",
+   "width": 1397,
+   "height": 304,
+   "caption": {}
+  },
+  "E24Td60fXoQw3ax9bmucaJWdnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在传统微服务体系基础上，项目进一步将 AI 技术与物流业务深度融合，引入大模型、智能调度、智能风控、机器学习预测等能力，打造更贴近未来企业需求的智能物流系统。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+e*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IdtkdFEBZoLi1GxJ6Lrcmy1snbK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目代码目录说明："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "JddsdmdxVowFlixr1y4c2jR4nAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看到这个页面就说明hosts已经生效。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XTu3diKGVo9urQxyx9DcMmdCnee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "stu 分支，删除了部分代码，配合课程学习（学习阶段，统一使用该分支）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y01xdmmmMopj4zxpw8acrz9snGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 物流调度核心业务 "
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "E3JDdPTAQoluvbxEJRicfY6rnch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试连环问梳理"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GA6wdTxeDok7CZxorrnc0Ylcnmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI提示词："
+   },
+   "runs": {
+    "0": "*0+3*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JvsOdjT0yotu0BxvBvAczXMpn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过dps命令可以查询上述列表，dps是自定义命令。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "W4TrdkumPoBBIaxhJVCcktJDnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在虚拟机中提供了一些基础服务，具体如下："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "WUwad3Q66olKgFxggwPcDXXsntY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动成功后，会nacos中注册服务："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AdSad5nz8oasRkx6CZMcVGk1nMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样就证明了，服务启动成功了。其他的微服务也类似，需要注意的是，stu分支的代码不全，有些微服务是启动不了的。"
+   },
+   "runs": {
+    "0": "*0+w*0*1*2+3*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FRPndCjaKosOgOxnh0fcmgL0nDb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 登录\n     *\n     * @param login 用户登录信息\n     * @return 登录结果\n     */\n    @Override\n    public R<LoginDTO> login(LoginParamDTO login) {\n        return R.error(\"用户名或密码错误\");\n    }"
+   },
+   "runs": {
+    "0": "*0|9+52*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MrkDdoOr6oEb3gxOBsockXnjn1c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK17 + Maven 配置与微服务启动验证"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "SdEMdh6E3o1Wc8xO3ARcLAOKnfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "就可以找到对应的代码："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FXKcdUy4PoZr3PxbV2mchC3JnWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每日作业：独立完成司机端与快递员端登录"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "JnsIdnr2UolNulxz90hcnFL0nzb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 企业级微服务架构设计 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "MyOzdZIl8omX4sxzeKBcJiU4nve": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 拉取代码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "R7rMdUaR3ob0nzxlFlWcE1Wxn0f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 项目环境搭建"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WZ5ud6NI0oLXqkx0WURcXXRMnBf": {
+   "type": "image",
+   "align": "",
+   "src": "a64938de9b2cfe415d8217d2.webp",
+   "width": 1001,
+   "height": 720,
+   "caption": {}
+  },
+  "ZYbIdqjh0oTqHRxKtDGceqT9n0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立参考管理端逻辑，完成司机端与快递员端的登录实现"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "AwKedt8nEogk6yx2xLNcDIu6nWf": {
+   "type": "image",
+   "align": "left",
+   "src": "5e7dea2ed4a157655bdc9d59.png",
+   "width": 432,
+   "height": 843,
+   "caption": {}
+  },
+  "EkA6dj09JoawLFxlmU2czWxNnPd": {
+   "type": "image",
+   "align": "",
+   "src": "7c54884315f86c60ed75922a.webp",
+   "width": 876,
+   "height": 393,
+   "caption": {}
+  },
+  "LMuDdKZ3Eor4uNxHAz8cXLxPn5e": {
+   "type": "image",
+   "align": "",
+   "src": "e43a60a6af9a967ca6b653f4.webp",
+   "width": 1919,
+   "height": 945,
+   "caption": {}
+  },
+  "MmxUdkDCDoWjbsxqrpoc3WGBndc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够通过 AI 辅助进行接口分析、代码生成与代码优化"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "QmEOdQ5EtoIxNNxmGqTcDjyvnOd": {
+   "type": "image",
+   "align": "",
+   "src": "a5652c0349ee93e6f5b992ce.webp",
+   "width": 1264,
+   "height": 379,
+   "caption": {}
+  },
+  "BiiBdfDVnok3nfx4Ot1cQpl2nNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员取件成功后，会将快件送回到【营业网点】"
+   },
+   "runs": {
+    "0": "*0+h*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Eizndri89oRbiCx57p3craCknMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "培养中台化服务思想，理解微服务间的调用链路"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PM71dNoRioU85rxwh9Sc3n6gnch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立完成虚拟机环境导入与基础服务验证"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "A4lsd4tiEojvEIx7iljceHywnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只是，这样验证码没有显示出来，为什么没显示呢？是因为，在后台系统登录时，正常情况下是不需要验证码的，只有登录逻辑中认为此次登录有风险，才需要验证码。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "EVIAddSpLoFkOkxOH36cOBFCnvf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握网关自定义过滤器的编写，实现 token 校验与角色鉴权"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "FlV1d5VW5otEWMxPls9cTJMAn5c": {
+   "type": "image",
+   "align": "",
+   "src": "8de323a081702fe232b57528.webp",
+   "width": 982,
+   "height": 733,
+   "caption": {}
+  },
+  "Jh9gd9fdXoj5csx7TBCcVbaSnng": {
+   "type": "image",
+   "align": "",
+   "src": "193828b100a6098dfd73b887.webp",
+   "width": 675,
+   "height": 595,
+   "caption": {}
+  },
+  "UvuidUyzdorcraxjSu5cufZmniX": {
+   "type": "image",
+   "align": "",
+   "src": "c24e73fcfa0db8f765e60151.png",
+   "width": 608,
+   "height": 80,
+   "caption": {}
+  },
+  "UyoCdSLSkowaZLx2GT9ctK3NnRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单成功后，【快递员上门取件】，并要求用户进行【在线支付】"
+   },
+   "runs": {
+    "0": "*0+7*0*1+7*0+a*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W5AqdC5uooYP5kx5kQHc5qYInOx": {
+   "type": "image",
+   "align": "",
+   "src": "3784d0b03caec1878e30c301.webp",
+   "width": 1716,
+   "height": 917,
+   "caption": {}
+  },
+  "QxOYdg1r3o7gfbx0SXMch7i4n8g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 接口分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AMAZdH0XxoVStxxgAJ7cKXIan5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "GNvOdQtOKoZfMbxrQ0ec9baqn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OpenCode 服务端部署与 Web 端使用"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "IFL5dkQvMo26N3xhB33c90ggnqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 分布式系统开发与治理 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "LJ6AdHjGgoljlhxbC6AcLCV8n2c": {
+   "type": "image",
+   "align": "center",
+   "src": "d3de765acc07a24e50ab8a87.webp",
+   "width": 1277,
+   "height": 755,
+   "caption": {}
+  },
+  "NmHid9mi1o7r0vxZI4yczd5JnFc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " XGBoost 智能预测 "
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "OFIFdNvQpoMTttxaZu3cEDpznxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 📌 代码分支说明："
+   },
+   "runs": {
+    "0": "*0*1+1*0+2*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Pyoqd09GjoNDOKxO0aAcZ6Jhnne": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "vim ~/.bashrc\n\n#增加如下内容\nalias dps='docker ps --format \"table{{.ID}}\\t{{.Names}}\\t{{.Status}}\\t{{.Ports}}\"'\n#保存退出\n\n#生效\nsource ~/.bashrc"
+   },
+   "runs": {
+    "0": "*0|7+39*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "W5xnd0e90oP8iCx9rbscrxCWnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果截图"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WWDvd5EjMoZBAixnXcdclkjCnNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 📌 在与AI对话生成代码时，可能会出现以下的问题，需要注意一下。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "DBpwdnlHaogYrQxG3jKca6DmnMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nginx会根据不同的域名将请求转发到不同的服务，例如：nacos.chain-cloud.com -> nacos:8848 （nacos是指docker容器的名称）\n通过vim /cc/chain-cloud-vm-env/docker-compose/shared/nginx/nginx.conf命令查看nginx的配置文件："
+   },
+   "runs": {
+    "0": "*0|1+2d*0+2*0*1+1t*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J9podDP5CoHw94x64uOcHmfXnqg": {
+   "type": "image",
+   "align": "",
+   "src": "7728562a93d177a63ab722e4.webp",
+   "width": 1001,
+   "height": 478,
+   "caption": {}
+  },
+  "JHc5d3pRSoqwGOxGAuHciW48nDh": {
+   "type": "bullet",
+   "children": [
+    "RhuLddo2domVEPxwdQSc1Bt6n4c",
+    "MCcWdh8RQotGArxkTDncwDU5nvf",
+    "WKVadOvoIoqZHgxrDbFcftVInTb",
+    "DDwEdIIWBo04RMxTgSOcUHWwngD"
+   ],
+   "align": "",
+   "text": {
+    "0": "统一网关鉴权"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LeW3dknQUoeUYExmQUwcXLvVn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在浏览器中打开地址：http://127.0.0.1:13811/"
+   },
+   "runs": {
+    "0": "*0+a*0*1+n"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F127.0.0.1%3A13811%2F"
+    ]
+   }
+  },
+  "QAIKd03N0o7HDRx1hxfcKXwtnbd": {
+   "type": "image",
+   "align": "",
+   "src": "9178adcce9a659d23051ce07.webp",
+   "width": 977,
+   "height": 493,
+   "caption": {}
+  },
+  "VIdGdAFbdohDkwxjHC7cgueWnWg": {
+   "type": "image",
+   "align": "",
+   "src": "53050cdac5382bf151768603.webp",
+   "width": 1399,
+   "height": 689,
+   "caption": {}
+  },
+  "ZSBGdnPRIoAvhoxxumecWwB8ngb": {
+   "type": "bullet",
+   "children": [
+    "JuaLdHQWhoBV9exy82cciW7insh",
+    "GNvOdQtOKoZfMbxrQ0ec9baqn5g",
+    "IgsidjUPWof0I3xUV2ocpA5enwc"
+   ],
+   "align": "",
+   "text": {
+    "0": "AI VibeCoding 工具链"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "C04CdlD99o1q5QxsAyncyDAvnOc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 概述"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "DbvDdI43boXomBxEfJVc9czmn9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "顺手，可以让AI把前面的分析生成 PlantUML格式的 登录流程图："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "RKlUd44sWoMDz3x3CTrcIP1rnzg": {
+   "type": "bullet",
+   "children": [
+    "FXKcdUy4PoZr3PxbV2mchC3JnWf",
+    "E3JDdPTAQoluvbxEJRicfY6rnch"
+   ],
+   "align": "",
+   "text": {
+    "0": "实战与总结"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ZEo0djGHpoHqFTxhYffcHSwDnBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，就会访问到虚拟机环境，由于请求没有加端口号，默认访问80端口"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "CYutdR15kooknGx7volcP7yFnWg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " LLM 智能体调用 "
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DQVbdAQZuo5Km4x35eZcRAfKnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对应Claude Code的使用，我们建议不仅使用 cli 客户端，还要在Idea中安装2个插件："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FzRgdrMDeo0PLixpBCJce1Bpnig": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 运行代码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GIEvdpNUBo8nb6xmmq8cjcRLn7f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 代码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TuNPdpTnBobSrbxSHT6cBpTan6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 🔖 需要注意的是在本机配置hosts映射才能访问。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "LlbPd5IS8ojtsOxgZa3c7ylCnvf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "AI解析代码时，如果类是引入外部的jar包，会进行反编译jar包，非常的耗时与低下，这时可以停止对话，补充相关的代码到对话中，提升效率"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "ZUG0dYzkmowJynx9Wj4c04wsn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，已经实现了基本的代码功能。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "FUgjdZijJoQdw7xBeRQc8X01nyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由上图可以看出，快递员端、司机端、PC端的登录最终都会接入权限管家中。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "P9aTdR9J4oqYPyxKBWRcAdrzngc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 功能测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RBl5d4cYVo5mi3xZeGKc4oLFnac": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.3. 代码解读"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "VCoddWZe5oDu2Dx8kbdcb5RInCc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于 Feign 调用 auth-service 实现登录"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "VkiIdO8VDos9BbxkaEYcaQGsneb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Claude Code / OpenCode 等 AI 编程工具的安装与使用"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Cffsdb3AZovG7dxXsj5czZVXnGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智链云途项目概述与业务定位"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "D2iddJnzfokKhFx2tYycePRynQ5": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📌 说明："
+   },
+   "runs": {
+    "0": "*0+2*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DJHUdeTg5o0GMAxaXVgcugHenSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面拉取后端代码，git地址：https://gitee.com/itheima-chain-cloud/chain-cloud.git"
+   },
+   "runs": {
+    "0": "*0+f*0*1+1h"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-chain-cloud%2Fchain-cloud.git"
+    ]
+   }
+  },
+  "F8phdDBKaoCmJ2xNHAccERIhnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了通过前端测试，也可以基于接口测试，访问地址：http://localhost:18100/doc.html"
+   },
+   "runs": {
+    "0": "*0+o*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18100%2Fdoc.html"
+    ]
+   }
+  },
+  "WilQdUIk7oPQbuxnnlpcoHbRnwd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. AI分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YaK6dLz5loqqMXxrb9WcwEPanNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "物流核心业务流程解析（寄件→取件→运输→派件→签收）"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "A9B8dROHYouoNRxBx1ZchwHyn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看出，最底层的登录实现是调用了【权限管家】的接口服务。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DKEcdUl5cofUBXxEOrwc2HJVnhc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具备与 AI 高效协作的能力（补充上下文、纠正偏差、迭代优化）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "M3txdFVzQoowyYxAD3Ic0nHsnvZ": {
+   "type": "image",
+   "align": "",
+   "src": "4d9aba2b9d59551d7188e636.webp",
+   "width": 765,
+   "height": 410,
+   "caption": {}
+  },
+  "SIQ9dexlnoUeqVxu15zcuHlLnVw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，登录接口已经测试通了。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "U6ukdqjgSootJfxlVpacDGXEn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从上面的调用链路来看，chain-cloud-ms-web-manager 调用了 chain-cloud-ms-auth-service 的登录方法，auth-service服务是如何实现的呢？"
+   },
+   "runs": {
+    "0": "*0+b*0*1+q*0+5*0*1+r*0+7*0*1+c*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WhJMdfLpFotBHExbVO2cRdZZnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般不建议直接对该文件修改，推荐使用 uTools 工具中的hosts插件修改：（uTools安装包在资料中有提供）"
+   },
+   "runs": {
+    "0": "*0+j*0*1+6*0+5*0*2+5*0+5*0*3+i"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.u.tools%2F"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "Wicwd8GteoQjRNxYiA1chxhrntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改本机的hosts文件："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DRygduuadoC4Rhxv1jVcPYD9nQ9": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 统一网关"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "YxVrdf0l5okEeox3T3ac9Gohnmd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 实现登录"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Aknhd9dEBo3PZoxqmLMcUUnEnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CC GUI是可视化插件，基于 claude code sdk 实现："
+   },
+   "runs": {
+    "0": "*0+g*0*1+f*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DNh3dFBLVo3lFkxxkYncrwZknlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " AI 风控与智能决策 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ZH6BdPXLBoNV5AxydBKcwQXPnEd": {
+   "type": "bullet",
+   "children": [
+    "YESNd3n2aoOSayxW2Cbc1f98njf",
+    "FA4pd2xKEoKUN3x3qACcWoD9nbh",
+    "FSx6d91MKoKq3WxB1j6coGaWnkv",
+    "MrkDdoOr6oEb3gxOBsockXnjn1c"
+   ],
+   "align": "",
+   "text": {
+    "0": "开发环境搭建"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Zd23d2IACoBfKEx9fDqcEFHrn3e": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "FQ3UdyasuoM4NUxjl7TcJM3Rnlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI的分析结果：https://opncd.ai/share/2fR6onpB"
+   },
+   "runs": {
+    "0": "*0+8*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F2fR6onpB"
+    ]
+   }
+  },
+  "FgpOdcMTnoqFyXxV675c5iGrnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目完整覆盖物流核心业务，包括运单、仓储、运输、调度、配送等核心场景，真实还原企业级物流系统的业务复杂度与微服务架构设计，让你真正理解大型分布式系统是如何开发与运行的。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "QVn5dVafooIexax3V5pc1ndknzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：只要按照文档导入虚拟机即可，其他软件无需自己安装，都已经安装了，并且开机自启。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "BCxtdNzMMo6KSTxs1PNc2KoEnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看出，这个接口返回了【用户名或密码错误】信息，也就是实现了这个接口，登录功能就实现了。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "DB1Wd8oxJojivhxKSoBci7mAn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解智链云途项目的系统架构、技术架构与微服务模块划分"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "IUDFds8zOoi8CbxHwofc18nHnRd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " AI + 业务融合落地 "
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JcPad9TDNonNn7xYLCDcQVbTnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目运行需要使用jdk17："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "S0UNdLocRo8nLvxHeSVc6wUynMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义命令方法如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "S0cmdQJtwox4cAx8u1Wc3JX4npT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "功能测试接口：http://192.168.150.1:9527/manager/login"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "BWQudadhYoSmZyx7RpzcDmqrnme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面是AI完成的代码："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CC1bdow4hoRBZwx1gYycqoaRnxd": {
+   "type": "bullet",
+   "children": [
+    "RlM7dZVJHoQuhwxi5byc9J4znTb",
+    "VCoddWZe5oDu2Dx8kbdcb5RInCc",
+    "WbF9drqyQo4u6zxsaulcFmwpnbd"
+   ],
+   "align": "",
+   "text": {
+    "0": "登录业务实现（管理端）"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "MI7Jds7L3oj8i4xIBjKcMCw2n8g": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 项目介绍"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "WRZ9dsP91ogs78xTDEFc9UKfn4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "LADAdau1joGGEQxKDyxcrOrAnqc": {
+   "type": "image",
+   "align": "",
+   "src": "3313d32cddf64cb04c807cbc.webp",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "PuANdYiKBoEM0lx6iTtcilOVn3d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于 Feign 调用认证服务完成登录业务开发"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Q7wTduDw8o9Pm3xq5uDcy2Y5nMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前OpenCode提供的免费模型有："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "V6JVd0aw5osinex0Is0cZagonXd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后，快件会到达收件人所在的【营业网点】，再由【快递员】进行【派件】操作"
+   },
+   "runs": {
+    "0": "*0+f*0*1+4*0+5*0*1+3*0+4*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F72KdFkUSonhEix3XPicRf5wntd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "收件人可以进行【签收】或【拒收】操作"
+   },
+   "runs": {
+    "0": "*0+8*0*1+2*0+3*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NTgadXW35o4RLbx00DQcDGt2nH4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里以 chain-cloud-ms-base-service 为例运行："
+   },
+   "runs": {
+    "0": "*0+4*0*1+r*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OV4mdsYkPoTLTCxOt94cVyDunWf": {
+   "type": "sheet",
+   "sheet": "RxKZsLwFVhvVKMtCGUsc4TdVn8e_LuAqfP"
+  },
+  "SVAudF24goxxOixuPMdcOXLznFd": {
+   "type": "image",
+   "align": "",
+   "src": "619fc3f43890f1659e901b3f.webp",
+   "width": 1171,
+   "height": 499,
+   "caption": {}
+  },
+  "Y5addXuyboam2QxW835c7uL8nfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是只需要在service中实现login方法即可。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "R6xTdWAy3obEaHxdH4mcGDNdnwd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1.3. 服务列表"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RUw2dz0VXom1zNxQ1jWc1PNsn6d": {
+   "type": "image",
+   "align": "",
+   "src": "eafc8e62a8ff37affc0c8432.webp",
+   "width": 1112,
+   "height": 747,
+   "caption": {}
+  },
+  "FrjqdTTxCoccSexO3b8cRqXRnlf": {
+   "type": "image",
+   "align": "",
+   "src": "a964931678ef2dda3ef58947.webp",
+   "width": 709,
+   "height": 961,
+   "caption": {}
+  },
+  "KvpSdsx5hoYShAxhXsRcjql2nRf": {
+   "type": "image",
+   "align": "left",
+   "src": "4ed9d9c51ae5cf8ae88c7446.png",
+   "width": 325,
+   "height": 442,
+   "caption": {}
+  },
+  "PXyXdtIp1oK52NxIkgDcRhUYnpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问后台系统，进行功能测试，http://admin.chain-cloud.com/"
+   },
+   "runs": {
+    "0": "*0+e*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fadmin.chain-cloud.com%2F"
+    ]
+   }
+  },
+  "TSzzdWLSNoIFe8xXQDUc4VjcnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://opencode.ai/"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopencode.ai%2F"
+    ]
+   }
+  },
+  "Ao6XdKJFtoZuLlxZ9hxcBEKgnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开浏览器测试：http://admin.chain-cloud.com/"
+   },
+   "runs": {
+    "0": "*0+8*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fadmin.chain-cloud.com%2F"
+    ]
+   }
+  },
+  "MeQcdNErIoCSlXxHjXpcOX0Cnjc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<settings\n        xmlns=\"http://maven.apache.org/SETTINGS/1.0.0\"\n        xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n        xsi:schemaLocation=\"http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd\">\n\n    <!-- 本地仓库  这里要改成你自己的本地仓库位置 -->\n    <localRepository>F:\\maven\\repository</localRepository>\n\n    <!-- 使用阿里云maven镜像 -->\n    <mirrors>\n        <mirror>\n            <id>mirror</id>\n            <mirrorOf>*</mirrorOf>\n            <name>mirror</name>\n            <url>https://maven.aliyun.com/repository/public</url>\n        </mirror>\n    </mirrors>\n\n</settings>"
+   },
+   "runs": {
+    "0": "*0|j+hi*0+b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FvBWdhvNFoD3YTxciO1crSoPnxf": {
+   "type": "image",
+   "align": "center",
+   "src": "37d9588fd1ea1edc6bf6a804.webp",
+   "width": 1001,
+   "height": 596,
+   "caption": {}
+  },
+  "GCQAdHCf2okFqexNXX1cGskbn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "{\"code\":1,\"msg\":\"用户名或密码错误\",\"data\":null}"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "FA4pd2xKEoKUN3x3qACcWoD9nbh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地 hosts 配置与 Nginx 反向代理原理"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "HSd0dhUcXodt1Dx1WtXcOz9qnqg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 管理端登录\n     *\n     * @param login 登录信息\n     * @return 用户信息\n     */\n    @PostMapping(value = \"/login\")\n    @ApiOperation(value = \"登录\", notes = \"登录\")\n    public R<LoginDTO> login(@RequestBody LoginParamDTO login) {\n        return this.authService.login(login);\n    }"
+   },
+   "runs": {
+    "0": "*0|a+7l*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "M4AwdVDDaon3QKx68PhcTQ3jnqc": {
+   "type": "image",
+   "align": "",
+   "src": "412c32b01c2e72156aa2805b.webp",
+   "width": 877,
+   "height": 336,
+   "caption": {}
+  },
+  "WGjZd69QVokaI6xK7MecR0Znnvd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.1. Claude Code"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "B65MdpEltojJr1xkH2ucs07pnfc": {
+   "type": "image",
+   "align": "",
+   "src": "5093213e227fbd105b0cf84e.webp",
+   "width": 1010,
+   "height": 569,
+   "caption": {}
+  },
+  "Bacnd6ThUoa9C4xGKnXcfIO3nic": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解权限管家的架构定位与接入方式"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EB00dkcWpojJ7QxXlwLcpCs3nUb": {
+   "type": "bullet",
+   "children": [
+    "Cffsdb3AZovG7dxXsj5czZVXnGh",
+    "YaK6dLz5loqqMXxrb9WcwEPanNg",
+    "Wgj6dVzTioboZ7xaVr1cibvenYe"
+   ],
+   "align": "",
+   "text": {
+    "0": "项目认知"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Q8npdr3LaoZbeEx5LaGcQzKdnNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ruy3dXR4BoGbdxxm5NvcfhSsngh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 登录\n     *\n     * @param login 用户登录信息\n     * @return 登录结果\n     */\n    @Override\n    public R<LoginDTO> login(LoginParamDTO login) {\n        LoginDTO loginDTO = authFeign.login(\n                login.getAccount(),\n                login.getPassword(),\n                1,\n                \"\",\n                \"\"\n        );\n        if (ObjectUtil.isNotEmpty(loginDTO)) {\n            return R.success(loginDTO);\n        }\n        return R.error(\"用户名或密码错误\");\n    }"
+   },
+   "runs": {
+    "0": "*0|j+cy*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UhwYdue5qo7zmExeWopcYl1Jnrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wii5d0ZEooC1k3xzq3XcwA5nnth": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 实现分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Fdvwd69vbo9CJ9xAREuczETxnpp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🤖 AI提示词："
+   },
+   "runs": {
+    "0": "*0+3*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RSA9dOpr6oT9A4x81hNch6wpn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过AI分析已经是很清楚了，请求链路是："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "X0T1dJl8focbPcxpoUMcVihLnge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机端web工程：chain-cloud-ms-web-driver"
+   },
+   "runs": {
+    "0": "*0+9*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X3S0dtAbPooylexm73scMLpTnvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你负责了哪个端的登录业务的开发？具体聊聊是怎么做的。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Ev8zdghhko3wAkxi9Tecg7YknKX": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 作业一：实现【司机端】和【快递员端】的登录功能"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "IQs4dU89BoafuxxB9gPc6aianyH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "● 快递员端：/courier/**"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Lv81dRtufogn0cx0NRwcWFrMnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在nacos的配置文件中，可以看到网关有配置多个："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "QrKMd61sfo7DCOxgTZPcTfrtnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "● 管理端：/manager/**"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WHFzdajYbo4OtnxS9m0cVPknnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI一般第一次生成的代码虽然可以运行，但没有经过优化的，建议换一个模型或Agent来优化代码，优化后的代码：（参考）"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "HRyTdbBQwoWka3xitQ9ciFuanGg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 作业二：使用AI编写网关README文件"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Ps7PdNmWIoV17yx1HGvc5DOnnFc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说说统一网关中是如何进行认证与鉴权工作的？在网关中如何自定义过滤器？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "S5RcduYEWob3BrxiQFIcEvDvn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成的代码，还稍微有点问题，请求头携带token的名称AI的判断是："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "X8Z1d2hDnovHX2xArDxcnIuLnje": {
+   "type": "image",
+   "align": "",
+   "src": "66c749b4368a9d715a3edf45.png",
+   "width": 1009,
+   "height": 159,
+   "caption": {}
+  },
+  "ACdAdU56ToIgv0xa59YczgT5nke": {
+   "type": "image",
+   "align": "",
+   "src": "eda3b2210418833614ece241.webp",
+   "width": 1195,
+   "height": 724,
+   "caption": {}
+  },
+  "Md2ed0v2ooeJmAxfkEMcD3N0n1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关的模块是【chain-cloud-gateway】，让AI解读下网关的代码，以便能够快速的了解网关模块的设计。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "NV3Vd0xANok7VcxMxPYcrhMbnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，已经正常请求到login之后的接口数据了，同时也可以正常登录到后台系统了："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "QhfZdmlptoYO3JxarjUccfgInzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Cq1Yd7osKoB7Lqx4B31cgTFanKf": {
+   "type": "image",
+   "align": "",
+   "src": "4adb696e53ee7c47e5e29770.webp",
+   "width": 1000,
+   "height": 162,
+   "caption": {}
+  },
+  "PNxodEPkkoBcGRxy8F5cCssCnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：参考管理端的登录逻辑，实现【司机端】和【快递员端】的登录业务功能，已完成登录测试，能够正常通过网关登录到各个终端。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UbYxdYCyYoZTCMxl2vxcPOIHnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，不同终端的请求都会进入网关，并且会通过不同的路径区分来自不同的终端的请求。请求路径如下："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "YNn9dKpYMoPROzxMLvFcmoE7nEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终代码如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "EJiKddBzroBnP7xjRX2ckuVlnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，AI看懂了，代码也改对了，并且还给了优化建议："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "FJLcdwDBeoIkhexBgAycJZ3xnWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主要补充的是，com.itheima.auth.sdk.dto.AuthUserInfoDTO 和 com.itheima.auth.sdk.ops.impl.RoleOperationsImpl 源码："
+   },
+   "runs": {
+    "0": "*0+7*0*1+14*0+3*0*1+1c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KT45dH4NIoYcdrxdLT5clhHwn2d": {
+   "type": "image",
+   "align": "",
+   "src": "f23aeb3d6e782a46386f5395.webp",
+   "width": 987,
+   "height": 236,
+   "caption": {}
+  },
+  "PRurdkEr7oQs2MxjvjLcT2HWnfe": {
+   "type": "image",
+   "align": "",
+   "src": "2d4377596bdde804112a61a4.webp",
+   "width": 1005,
+   "height": 261,
+   "caption": {}
+  },
+  "RD2ldr7Uao6EGrxMl2IcADblnqb": {
+   "type": "image",
+   "align": "",
+   "src": "f13761de937b22187efb6987.png",
+   "width": 995,
+   "height": 150,
+   "caption": {}
+  },
+  "KHR9dJAMyoLZ96xKFw4ceCWtnvb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考文档 前端部署文档 运行快递员端 和 司机端"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FHsaOwbp6Tik922klrKscJoIBnzT"
+    ]
+   }
+  },
+  "LihXd3XlDoZeb3x7Fw9c3hE5nXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员端web工程：chain-cloud-ms-web-courier"
+   },
+   "runs": {
+    "0": "*0+a*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Lv1kd5m2joUDVTxSTmdcGyZenUh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "我们自己来看源码，发现com.itheima.auth.sdk.service.TokenCheckService#parserToken的确是返回AuthUserInfoDTO对象，和推断的一样："
+   },
+   "runs": {
+    "0": "*0+b*0*1+1m*0+5*0*1+f*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UrDBdByBzowQX4xqJygcovOVnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启网关服务进行功能测试："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UDUGdUFifoqWBGxuHWTcJSJdnrB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★☆☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AJuidBfLZo3MwjxbyLwc6hLYnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到AI的分析是非常正确的："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "E7l1d9FPFoIvwex8CiGcyoUJnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实际上是（Authorization）："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GSoEdkFm1oCxZmxuw3kcMononAb": {
+   "type": "image",
+   "align": "",
+   "src": "a515a40dcc257baf4c8c938a.webp",
+   "width": 995,
+   "height": 305,
+   "caption": {}
+  },
+  "JIlQdWIa7oydLWxr8Oxce66DnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简单介绍下你做的物流项目。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Ql3mddOPconwnRxigGHcT0eYn2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AsVsdnAAyoSr4IxzZR6cTyLtn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面将通过AI来完成管理端的校验token的逻辑："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Cj9cdyU3RoYytOxOb19cV7aynKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "● 用户端：/customer/**"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Tqn4dObflohd8bxNPlUcU7opncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们就先不优化了，直接开始让AI修改代码："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "X8DqdgKV3omIRpxVsuScuLhJnPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再次让AI修改代码："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Exrgder2goRRABxZq6RcxvLgnhh": {
+   "type": "image",
+   "align": "",
+   "src": "bb301f1dd5314dd3912c57d7.webp",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "FNfYd9ISqoWz4WxjM1ncTy3zn8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "● 司机端：/driver/**"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "R9IHdS2DQoTWZFxtJPeceDB3nkd": {
+   "type": "image",
+   "align": "",
+   "src": "20b04a2b0318752830c755f5.webp",
+   "width": 1007,
+   "height": 207,
+   "caption": {}
+  },
+  "SOeMdq0qso0Yd1xdlD2cTBU0nOb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.gateway.filter;\n\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.util.StrUtil;\nimport com.itheima.auth.factory.AuthTemplateFactory;\nimport com.itheima.auth.sdk.AuthTemplate;\nimport com.itheima.auth.sdk.common.Result;\nimport com.itheima.auth.sdk.dto.AuthUserInfoDTO;\nimport com.itheima.auth.sdk.service.TokenCheckService;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.gateway.config.MyConfig;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.cloud.gateway.filter.GatewayFilter;\nimport org.springframework.cloud.gateway.filter.factory.AbstractGatewayFilterFactory;\nimport org.springframework.stereotype.Component;\n\nimport javax.annotation.Resource;\nimport java.util.List;\n\n/**\n * 管理端 token 校验过滤器工厂\n * <p>\n * 继承 AbstractGatewayFilterFactory 以支持在路由配置中通过 - ManagerToken 引用；\n * 实现 AuthFilter 接口，为 TokenGatewayFilter 提供 token 校验与权限鉴定回调。\n * <p>\n * 执行链路：\n * 配置文件启用 - ManagerToken 过滤器 →\n * {@link #apply(Object)} 创建 {@link TokenGatewayFilter} →\n * {@link TokenGatewayFilter#filter} 编排：白名单放行 → check() 校验 token\n * → auth() 鉴权 → 注入 userInfo/token 请求头 → 转发至下游服务\n */\n@Slf4j\n@Component\npublic class ManagerTokenGatewayFilterFactory\n        extends AbstractGatewayFilterFactory<Object> implements AuthFilter {\n\n    @Resource\n    private MyConfig myConfig;\n\n    @Resource\n    private TokenCheckService tokenCheckService;\n\n    @Value(\"${role.manager}\")\n    private String managerRoleId;\n\n    /**\n     * 创建网关过滤器实例\n     * <p>\n     * 将当前工厂作为 AuthFilter 回调传入 TokenGatewayFilter，\n     * 由 TokenGatewayFilter 执行统一的鉴权编排流程：\n     * 白名单匹配 → 获取 token → 校验 → 鉴权 → 传递用户信息\n     */\n    @Override\n    public GatewayFilter apply(Object config) {\n        return new TokenGatewayFilter(myConfig, this);\n    }\n\n    /**\n     * 指定 token 在 HTTP 请求头中的名称\n     * <p>\n     * 下游 web-manager 模块的 TokenInterceptor 从 \"token\" 请求头读取 token，\n     * 因此返回 Constants.GATEWAY.TOKEN（即 \"token\"），\n     * 覆盖 AuthFilter 默认的 \"Authorization\"。\n     */\n    @Override\n    public String tokenHeaderName() {\n        return Constants.GATEWAY.TOKEN;\n    }\n\n    /**\n     * 校验 token 并提取用户信息\n     * <p>\n     * 委托 TokenCheckService.parserToken() 解析 JWT 格式的 token，\n     * 返回 AuthUserInfoDTO，其字段与 JWT payload 的声明对应：\n     * <ul>\n     *   <li>userId（JWT sub 声明）</li>\n     *   <li>account</li>\n     *   <li>name</li>\n     *   <li>orgId（JWT orgid 声明）</li>\n     *   <li>stationId（JWT stationid 声明）</li>\n     *   <li>administrator</li>\n     * </ul>\n     *\n     * @param token 请求头中携带的 JWT token\n     * @return 解析成功返回用户信息 DTO，解析失败返回 null\n     */\n    @Override\n    public AuthUserInfoDTO check(String token) {\n        return tokenCheckService.parserToken(token);\n    }\n\n    /**\n     * 鉴权：校验用户是否拥有管理员角色\n     * <p>\n     * AuthUserInfoDTO 不包含角色信息，需要通过用户 ID 查询角色列表：\n     * <ol>\n     *   <li>从 authUserInfo 获取 userId</li>\n     *   <li>通过 AuthTemplateFactory.get(token) 创建认证上下文</li>\n     *   <li>调用 opsForRole().findRoleByUserId() 查询用户角色 ID 列表</li>\n     *   <li>判断列表是否包含配置的管理员角色 ID（${role.manager}）</li>\n     * </ol>\n     *\n     * @param token         原始 JWT token\n     * @param authUserInfo  check() 解析出的用户信息\n     * @param path          当前请求路径（保留扩展，当前未使用）\n     * @return true 表示鉴权通过，false 表示拒绝访问\n     */\n    @Override\n    public Boolean auth(String token, AuthUserInfoDTO authUserInfo, String path) {\n        if (authUserInfo == null) {\n            log.warn(\"用户信息为空，拒绝访问\");\n            return false;\n        }\n\n        Long userId = authUserInfo.getUserId();\n        if (userId == null) {\n            log.warn(\"token 中未包含用户 ID，拒绝访问\");\n            return false;\n        }\n\n        // 创建认证上下文，内部已携带 token 信息\n        AuthTemplate authTemplate = AuthTemplateFactory.get(token);\n\n        // 查询用户拥有的角色 ID 列表\n        Result<List<Long>> roleResult = authTemplate.opsForRole().findRoleByUserId(userId);\n\n        if (roleResult == null || roleResult.getCode() != 0 || roleResult.getData() == null) {\n            log.warn(\"查询用户角色失败, userId: {}\", userId);\n            return false;\n        }\n\n        // 将配置的管理员角色 ID（String）转为 Long 后比较\n        Long managerId = Convert.toLong(managerRoleId);\n        if (managerId == null) {\n            log.error(\"管理员角色 ID 配置错误: {}\", managerRoleId);\n            return false;\n        }\n\n        boolean isManager = roleResult.getData().contains(managerId);\n        if (!isManager) {\n            log.warn(\"用户无管理员权限, userId: {}, roles: {}\", userId, roleResult.getData());\n        }\n        return isManager;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|41+3gd*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TGTYdkmGPoBmPYx25nNcXMafn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果截图"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XyKFdGKIkoXXpTxbvTKcoJpCn5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实际上，在网关中除了需要对token是否有效进行校验外，还需要对用户的是否有权限进行校验，比如说：司机不能登录到快递员端，快递员不能登录到司机端等。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "BIGLd0qTgooyU1xCiebcCiEBnjc": {
+   "type": "image",
+   "align": "",
+   "src": "b8029b22c1613aa556188bcc.webp",
+   "width": 1054,
+   "height": 196,
+   "caption": {}
+  },
+  "Bxj7ddlZroDJ4XxO6dCcyt0enfb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 代码优化"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "H23Ydpyg2ojGSMxEeLkcNq5xn1b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 功能测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Jfbgd21JloEaLxxTMNrcstvmnQc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "由于AI没有获取到AuthUserInfoDTO的代码，所以不确定类中的属性，这个是正常的，AI推断是可能AuthUserInfoDTO会返回角色列表，实际上并没有返回，而是需要通过权限管家的API来获取，所以这个就需要给AI补充知识了，否则代码写不对"
+   },
+   "runs": {
+    "0": "*0+9*0*1+f*0+t*0*1+f*0+1m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KYuodzQXxo7WxCxkvmccXkaBnSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再次给AI补充内容："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Ej4xdFSE7opAOQxc2DtcVJ7qnLc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机端和快递员端的登录测试先基于swagger测试，再整合网关进行APP端测试"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "KJcCd40R7ozeIUxvgdTc5fwGnlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "聊聊你们项目中的权限管家，它有什么用？为什么要这么做？"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "R9NydosXVoXpU7xQjLJcV5ktnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI分析的结果：https://opncd.ai/share/dm6XzZ08"
+   },
+   "runs": {
+    "0": "*0+8*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2Fdm6XzZ08"
+    ]
+   }
+  },
+  "Yvw0dC9EgotsI0xeNRTcMOrWnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI在编写代码时，有些不确定的，是需要向人工确认的，如："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "GPHRddlcHomoFmxUuHZcFYuNnkc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. AI解读代码"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "H6czdGSeloAwQSxJWTucOU48nUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从生成的代码来看，会发现一个问题，就是managerRoleId是注入的，并且是一个值，这个显然是不正确的，因为不仅是一种角色可以登录后台，比如，运营人员、客服也是可以登录的，所以必然是多个。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+d*0+1s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MXSmdlVEvoSDluxkJjKcPSeon2d": {
+   "type": "image",
+   "align": "",
+   "src": "f980e72ffdd824eeb3056c72.webp",
+   "width": 1001,
+   "height": 176,
+   "caption": {}
+  },
+  "OKSfdFc6GouLHbx80zRcsVqSnnL": {
+   "type": "image",
+   "align": "",
+   "src": "777500c085e23868d4aef5c7.webp",
+   "width": 936,
+   "height": 639,
+   "caption": {}
+  },
+  "Vf67d0t4yoxB54xvRDOcVRIQnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面的代码是AI生成的："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "DXPbdeSiKoCjHPxMvEqcjigbnmb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "KW5bdgwgMoScVrxI5QUc7mDYn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI回复的结果：https://opncd.ai/share/dm6XzZ08"
+   },
+   "runs": {
+    "0": "*0+8*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2Fdm6XzZ08"
+    ]
+   }
+  },
+  "LGPedZoMsoIv1zxDqpFcNVH9nwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，保持默认就可以了。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "O512d4rdaolFHGxPGNEcn4FSnZe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.gateway.filter;\n\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.util.StrUtil;\nimport com.itheima.auth.factory.AuthTemplateFactory;\nimport com.itheima.auth.sdk.AuthTemplate;\nimport com.itheima.auth.sdk.common.Result;\nimport com.itheima.auth.sdk.dto.AuthUserInfoDTO;\nimport com.itheima.auth.sdk.service.TokenCheckService;\nimport com.itheima.gateway.config.MyConfig;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.cloud.gateway.filter.GatewayFilter;\nimport org.springframework.cloud.gateway.filter.factory.AbstractGatewayFilterFactory;\nimport org.springframework.stereotype.Component;\n\nimport javax.annotation.Resource;\nimport java.util.List;\nimport java.util.Objects;\nimport java.util.stream.Collectors;\n\n/**\n * 管理端 token 校验过滤器工厂\n * <p>\n * 继承 AbstractGatewayFilterFactory 以支持在路由配置中通过 - ManagerToken 引用；\n * 实现 AuthFilter 接口，为 TokenGatewayFilter 提供 token 校验与权限鉴定回调。\n * <p>\n * 执行链路：\n * 配置文件启用 - ManagerToken 过滤器 →\n * {@link #apply(Object)} 创建 {@link TokenGatewayFilter} →\n * {@link TokenGatewayFilter#filter} 编排：白名单放行 → check() 校验 token\n * → auth() 鉴权 → 注入 userInfo/token 请求头 → 转发至下游服务\n */\n@Slf4j\n@Component\npublic class ManagerTokenGatewayFilterFactory\n        extends AbstractGatewayFilterFactory<Object> implements AuthFilter {\n\n    @Resource\n    private MyConfig myConfig;\n\n    @Resource\n    private TokenCheckService tokenCheckService;\n\n    @Value(\"${role.manager}\")\n    private String managerRoleIds;\n\n    /**\n     * 创建网关过滤器实例\n     * <p>\n     * 将当前工厂作为 AuthFilter 回调传入 TokenGatewayFilter，\n     * 由 TokenGatewayFilter 执行统一的鉴权编排流程：\n     * 白名单匹配 → 获取 token → 校验 → 鉴权 → 传递用户信息\n     */\n    @Override\n    public GatewayFilter apply(Object config) {\n        return new TokenGatewayFilter(myConfig, this);\n    }\n\n    /**\n     * 校验 token 并提取用户信息\n     * <p>\n     * 委托 TokenCheckService.parserToken() 解析 JWT 格式的 token，\n     * 返回 AuthUserInfoDTO，其字段与 JWT payload 的声明对应：\n     * <ul>\n     *   <li>userId（JWT sub 声明）</li>\n     *   <li>account</li>\n     *   <li>name</li>\n     *   <li>orgId（JWT orgid 声明）</li>\n     *   <li>stationId（JWT stationid 声明）</li>\n     *   <li>administrator</li>\n     * </ul>\n     *\n     * @param token 请求头中携带的 JWT token\n     * @return 解析成功返回用户信息 DTO，解析失败返回 null\n     */\n    @Override\n    public AuthUserInfoDTO check(String token) {\n        return tokenCheckService.parserToken(token);\n    }\n\n    /**\n     * 鉴权：校验用户是否拥有管理员角色\n     * <p>\n     * AuthUserInfoDTO 不包含角色信息，需要通过用户 ID 查询角色列表：\n     * <ol>\n     *   <li>从 authUserInfo 获取 userId</li>\n     *   <li>通过 AuthTemplateFactory.get(token) 创建认证上下文</li>\n     *   <li>调用 opsForRole().findRoleByUserId() 查询用户角色 ID 列表</li>\n     *   <li>判断列表是否与 Nacos 配置的管理员角色 ID 存在交集</li>\n     * </ol>\n     *\n     * @param token         原始 JWT token\n     * @param authUserInfo  check() 解析出的用户信息\n     * @param path          当前请求路径（保留扩展，当前未使用）\n     * @return true 表示鉴权通过，false 表示拒绝访问\n     */\n    @Override\n    public Boolean auth(String token, AuthUserInfoDTO authUserInfo, String path) {\n        if (authUserInfo == null) {\n            log.warn(\"用户信息为空，拒绝访问\");\n            return false;\n        }\n\n        Long userId = authUserInfo.getUserId();\n        if (userId == null) {\n            log.warn(\"token 中未包含用户 ID，拒绝访问\");\n            return false;\n        }\n\n        // 解析 Nacos 配置的管理员角色 ID 列表（逗号分隔，如 \"986227712144197857,989278284569131905\"）\n        List<Long> allowedRoleIds = StrUtil.split(managerRoleIds, \",\")\n                .stream()\n                .map(s -> Convert.toLong(s.trim()))\n                .filter(Objects::nonNull)\n                .collect(Collectors.toList());\n\n        if (allowedRoleIds.isEmpty()) {\n            log.error(\"管理员角色 ID 配置为空: {}\", managerRoleIds);\n            return false;\n        }\n\n        // 创建认证上下文，内部已携带 token 信息\n        AuthTemplate authTemplate = AuthTemplateFactory.get(token);\n\n        // 查询用户拥有的角色 ID 列表\n        Result<List<Long>> roleResult = authTemplate.opsForRole().findRoleByUserId(userId);\n\n        if (roleResult == null || roleResult.getCode() != 0 || roleResult.getData() == null) {\n            log.warn(\"查询用户角色失败, userId: {}\", userId);\n            return false;\n        }\n\n        // 用户角色列表与管理员角色列表存在交集即通过\n        boolean isManager = roleResult.getData().stream().anyMatch(allowedRoleIds::contains);\n        if (!isManager) {\n            log.warn(\"用户无管理员权限, userId: {}, userRoles: {}, allowedRoles: {}\",\n                    userId, roleResult.getData(), allowedRoleIds);\n        }\n        return isManager;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3x+3ha*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OwzHdcpsToEa81xYkcEc43YInJe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 实现管理端token校验"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Ufaedn5NYoRe7QxPdl7cRHKanZf": {
+   "type": "image",
+   "align": "",
+   "src": "9d46bccff26f2a32a2b02e6b.webp",
+   "width": 3072,
+   "height": 8647,
+   "caption": {}
+  },
+  "B7padfeQEouSYBxOVYQc6SxOnUe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目开发过程中采用AI VibeCoding的方式吗？使用了什么工具？使用过程中有没有遇到什么问题？你是怎么解决的？"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "DrAhdPHKooANs4xzIqCcMu0kncg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "EDv0dsfG1oVitjxACPvcCDQ4nHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "补充之后，AI依然需要补充，说明补充的资料还不够："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Fgs8dxnF6ocFYKxjc78cECdYnBc": {
+   "type": "image",
+   "align": "",
+   "src": "9d956c0f531801993117a04e.webp",
+   "width": 993,
+   "height": 181,
+   "caption": {}
+  },
+  "Flc0d1Jdro3ke6xZP6OcLN4vndI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：使用AI编写网关README文件，目的是让AI或其他人能够快速的了解网关是如何设计的，如果以后要再加入新的终端该如何添加？"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BCAedx6XpoRY2MxWZPPcUtESnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FqmIdiOk4oL5TgxvZkucc9MfnTb": {
+   "type": "image",
+   "align": "",
+   "src": "c72f86081cb6a2bb00f624a7.webp",
+   "width": 1216,
+   "height": 519,
+   "caption": {}
+  },
+  "M4Mfdz8AToCxNNxopilca0qbnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以这个信息也得给AI："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "P7yrdTIJyoRu02xoCkBca5ygnGh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.gateway.filter;\n\nimport com.itheima.auth.factory.AuthTemplateFactory;\nimport com.itheima.auth.sdk.dto.AuthUserInfoDTO;\nimport com.itheima.auth.sdk.service.TokenCheckService;\nimport com.itheima.gateway.config.MyConfig;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.cloud.gateway.filter.GatewayFilter;\nimport org.springframework.cloud.gateway.filter.factory.AbstractGatewayFilterFactory;\nimport org.springframework.stereotype.Component;\n\nimport javax.annotation.Resource;\nimport java.util.List;\n\n/**\n * 管理端 token 校验过滤器工厂\n * <p>\n * 继承 AbstractGatewayFilterFactory 以支持在路由配置中通过 - ManagerToken 引用；\n * 实现 AuthFilter 接口，为 TokenGatewayFilter 提供 token 校验与权限鉴定回调。\n * <p>\n * 执行链路：\n * 配置文件启用 - ManagerToken 过滤器 →\n * {@link #apply(Object)} 创建 {@link TokenGatewayFilter} →\n * {@link TokenGatewayFilter#filter} 编排：白名单放行 → check() 校验 token\n * → auth() 鉴权 → 注入 userInfo/token 请求头 → 转发至下游服务\n */\n@Slf4j\n@Component\npublic class ManagerTokenGatewayFilterFactory\n        extends AbstractGatewayFilterFactory<Object> implements AuthFilter {\n\n    /** 白名单路径配置 */\n    @Resource\n    private MyConfig myConfig;\n\n    /** Token 校验服务 */\n    @Resource\n    private TokenCheckService tokenCheckService;\n\n    /**\n     * 管理员角色 ID 列表\n     * <p>\n     * Spring Boot 自动将逗号分隔的配置值转换为 List<Long>\n     * 配置示例：role.manager: 986227712144197857,989278284569131905\n     */\n    @Value(\"${role.manager}\")\n    private List<Long> managerRoleIds;\n\n    /**\n     * 创建网关过滤器实例\n     * <p>\n     * 将当前工厂作为 AuthFilter 回调传入 TokenGatewayFilter，\n     * 由 TokenGatewayFilter 执行统一的鉴权编排流程：\n     * 白名单匹配 → 获取 token → 校验 → 鉴权 → 传递用户信息\n     */\n    @Override\n    public GatewayFilter apply(Object config) {\n        return new TokenGatewayFilter(myConfig, this);\n    }\n\n    /**\n     * 校验 token 并提取用户信息\n     * <p>\n     * 委托 TokenCheckService.parserToken() 解析 JWT 格式的 token，\n     * 返回 AuthUserInfoDTO，其字段与 JWT payload 的声明对应：\n     * <ul>\n     *   <li>userId（JWT sub 声明）</li>\n     *   <li>account</li>\n     *   <li>name</li>\n     *   <li>orgId（JWT orgid 声明）</li>\n     *   <li>stationId（JWT stationid 声明）</li>\n     *   <li>administrator</li>\n     * </ul>\n     *\n     * @param token 请求头中携带的 JWT token\n     * @return 解析成功返回用户信息 DTO，解析失败返回 null\n     */\n    @Override\n    public AuthUserInfoDTO check(String token) {\n        return tokenCheckService.parserToken(token);\n    }\n\n    /**\n     * 鉴权：校验用户是否拥有管理员角色\n     * <p>\n     * AuthUserInfoDTO 不包含角色信息，需要通过用户 ID 查询角色列表：\n     * <ol>\n     *   <li>从 authUserInfo 获取 userId</li>\n     *   <li>通过 AuthTemplateFactory.get(token) 创建认证上下文</li>\n     *   <li>调用 opsForRole().findRoleByUserId() 查询用户角色 ID 列表</li>\n     *   <li>判断列表是否与配置的管理员角色 ID 存在交集</li>\n     * </ol>\n     *\n     * @param token         原始 JWT token\n     * @param authUserInfo  check() 解析出的用户信息\n     * @param path          当前请求路径（保留扩展，当前未使用）\n     * @return true 表示鉴权通过，false 表示拒绝访问\n     */\n    @Override\n    public Boolean auth(String token, AuthUserInfoDTO authUserInfo, String path) {\n        // 校验用户信息完整性\n        if (authUserInfo == null || authUserInfo.getUserId() == null) {\n            log.warn(\"用户信息或用户ID为空，拒绝访问\");\n            return false;\n        }\n\n        // 校验管理员角色配置是否有效\n        if (managerRoleIds.isEmpty()) {\n            log.error(\"管理员角色 ID 配置为空\");\n            return false;\n        }\n\n        // 创建认证上下文并查询用户角色列表\n        var authTemplate = AuthTemplateFactory.get(token);\n        var roleResult = authTemplate.opsForRole().findRoleByUserId(authUserInfo.getUserId());\n\n        // 校验角色查询结果\n        if (roleResult == null || roleResult.getCode() != 0 || roleResult.getData() == null) {\n            log.warn(\"查询用户角色失败, userId: {}\", authUserInfo.getUserId());\n            return false;\n        }\n\n        // 判断用户角色是否与管理员角色存在交集\n        var isManager = roleResult.getData().stream().anyMatch(managerRoleIds::contains);\n        if (!isManager) {\n            log.warn(\"用户无管理员权限, userId: {}, userRoles: {}, allowedRoles: {}\",\n                    authUserInfo.getUserId(), roleResult.getData(), managerRoleIds);\n        }\n        return isManager;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3n+356*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vp4EdBPAzo6uF8xDN2ecJqeWnIc": {
+   "type": "image",
+   "align": "",
+   "src": "9a9473741d7666d795c6527b.webp",
+   "width": 1028,
+   "height": 304,
+   "caption": {}
+  },
+  "ICendZ8Y6oOLLtxDicWcdkSlnCb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 指定 token 在 HTTP 请求头中的名称\n     * <p>\n     * 下游 web-manager 模块的 TokenInterceptor 从 \"token\" 请求头读取 token，\n     * 因此返回 Constants.GATEWAY.TOKEN（即 \"token\"），\n     * 覆盖 AuthFilter 默认的 \"Authorization\"。\n     */\n    @Override\n    public String tokenHeaderName() {\n        return Constants.GATEWAY.TOKEN;\n    }"
+   },
+   "runs": {
+    "0": "*0|a+8i*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MWRsd4D49oDtyOxC7EKcf516nql": {
+   "type": "image",
+   "align": "",
+   "src": "3e890724047c4f81b26850be.webp",
+   "width": 1016,
+   "height": 317,
+   "caption": {}
+  },
+  "UBuJd2ZZdoPy0JxYCNfcpkQlnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们来确认这几个问题："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  }
+ }
+}

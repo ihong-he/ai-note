@@ -1,0 +1,6631 @@
+{
+ "page": "BPO9d69BZoh3oqxW7xDcvPSynqd",
+ "blocks": {
+  "JlXSd7l9Oo90j9xhZgkcQS7lnRf": {
+   "type": "bullet",
+   "children": [
+    "DhiZdIZGHow6vUxKIC4cRDQln6b"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "M4OGddXmWorXbyxoUEAcz6CKn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将基于AI来实现，提示词："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WgDJdNLqIo6qkMxmOq1ca8KYnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而我们要解决的，恰恰是多个节点之间对同一个订单的并发访问问题，所以必须要用分布式锁。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+6*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UNBgdJqXzo8XfFxprotcAkq2nLd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当主节点宕机后，可以将从节点提升为主节点(slaveof no one)，继续对外提供服务。 并且当原先的主节点重启后，使用slaveof命令将其设置为新主节点的从节点，即可完成数据同步。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+e*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ul3ndsmSxoqMWFxgbpfczhWNnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里举个例子，订单服务的并发操作："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "XnGTdjdvCo8hr6xlT0mcYNQMnUh": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_Vp0wWL"
+  },
+  "BmxDdvVJCoJAWNx760Scq7GQnYd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 主从复制集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DyHedQZhfovLqDxT2paca0lYnbf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 分布式锁"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "G420dNaEgoFyN8xzubqcxXpInTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关于布隆过滤器的使用，建议使用Google的Guava 或 Redisson基于Redis实现，前者是在单体架构下比较适合，后者更适合在分布式场景下，便于多个服务节点之间共享。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "KVWZdBiyTorJj4xry9VchAEpnab": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握Redis高可扩（Redis Cluster数据分片）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+3*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LzdddisitoP7ofxSDHic8v4NnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想象一下这样的场景：用户在电商平台对某个订单点击了\"立即支付\"，由于网络延迟，前端一直没有收到支付成功的回调结果，用户以为没点中，于是又点了一次\"立即支付\"。这样一来，系统可能会针对同一个订单生成2笔支付交易单，造成重复支付（或者重复扣库存、重复发券等问题），这显然是不允许的。"
+   },
+   "runs": {
+    "0": "*0+3v"
+   },
+   "styles": {}
+  },
+  "BKXUdfx0MobwqfxujudcNYoCnFe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    @Transactional\n    public void tryPayOrderByBalance(PayOrderFormDTO payOrderFormDTO) {\n        // 查询支付订单\n        var po = getById(payOrderFormDTO.getId());\n        if(!PayStatus.WAIT_BUYER_PAY.equalsValue(po.getStatus())){\n            throw new BizIllegalException(\"交易已支付或关闭！\");\n        }\n\n        // 扣除用户余额\n        userClient.deductMoney(payOrderFormDTO.getPw(), po.getAmount());\n\n        // 修改支付成功状态\n        boolean success = markPayOrderSuccess(payOrderFormDTO.getId(), LocalDateTime.now());\n        if (!success) {\n            throw new BizIllegalException(\"交易已支付或关闭！\");\n        }\n\n        // 标记订单支付成功\n        tradeClient.markOrderPaySuccess(po.getBizOrderNo());\n\n        // 发送支付成功消息\n        rabbitTemplate.convertAndSend(\n                MqConstants.EXCHANGE_DIRECT,\n                MqConstants.ROUTING_KEY_PAY_SUCCESS,\n                po.getBizOrderNo());\n    }"
+   },
+   "runs": {
+    "0": "*0|q+og*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FcVFdZ6d1oAmoCxJvoNcdVOznVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在slave节点可以查询到数据："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KwNTdsIKdonFD9xECjGcyIpen5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面，我们将使用分布式锁来解决这个问题。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "SSZrdso5HoOqA1xyqWZcHTUanvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看到这里，你一定会有这样的疑问，不同的数据经过哈希算法计算，可能会得到相同的值，也就是，【张三】和【王五】可能会得到相同的hash值，会在同一个位置标记为1，这样的话，1个位置可能会代表多个数据，也就是会出现误判，没错，这个就是布隆过滤器最大的一个缺点，也是不可避免的特性。正因为这个特性，所以布隆过滤器基本是不能做删除动作的。"
+   },
+   "runs": {
+    "0": "*0+4k"
+   },
+   "styles": {}
+  },
+  "XLxldX4U6oDmhaxI2OtcTozknbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主从架构的优点包括提高系统的读取性能、提供数据冗余和故障恢复能力。然而，需要注意的是主从架构并不能提供自动的故障转移和故障恢复，需要配合其他技术（如哨兵或集群）来实现完整的高可用性解决方案。"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "BC6Vdj0NuoJ7SXxz6lUcqmFMnAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "redis-slave01和redis-slave02: 这是两个从服务器的定义。它们也使用Redis 7.0.4镜像，并且指定了容器的名称、启动命令和端口映射。在启动命令中，使用了--slaveof参数来指定这两个从服务器应该连接到的主服务器。"
+   },
+   "runs": {
+    "0": "*0*1+d*0+1*0*1+d*0+1s*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FH0WdCEL0oRFZ3x3Q4fcqPU8niF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结下布隆过滤器的优缺点："
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FKkRdSlrcoWLOsxQ0b7cXBoSnog": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.3. 布隆过滤器"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HqbVdJVYBo843Yxgc3IcGMF0nSd": {
+   "type": "bullet",
+   "children": [
+    "UOLwdldCModPjRx3xjScNu5ynsb",
+    "DqTIdZHGJoe9LkxIrSIcexXUnJf",
+    "TKvKd9MBqofA2yxe8W6cC5L8njd",
+    "VCeqdGmp0o4Hs1xAJyyc4eaKniq"
+   ],
+   "align": "",
+   "text": {
+    "0": "情况2的解决方案"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "UJ2rdrnhSoIurVxaC10cX9s8nBH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对缓存穿透，一般有两种解决方案，分别是："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LA8Zdd8beoBrrVx3KdAcQ2k5n0g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.hmall.pay.service;\n\nimport com.hmall.common.utils.UserContext;\nimport com.hmall.pay.domain.dto.PayOrderFormDTO;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@SpringBootTest\nclass PayOrderServiceTest {\n\n    @Resource\n    private IPayOrderService payOrderService;\n\n    @Test\n    void tryPayOrderByBalance() {\n        //多线程模拟并发\n        var dto = PayOrderFormDTO.builder()\n                .id(1659160218174607363L) // 设置数据表中的数据id\n                .pw(\"123\") // 用户密码\n                .build();\n\n        for (int i = 0; i < 3; i++) {\n            new Thread(() -> {\n                UserContext.setUser(1L); // 设置用户id，模拟传递当前登录用户id\n                payOrderService.tryPayOrderByBalance(dto);\n                System.out.println(\"线程id = \" + Thread.currentThread().getId());\n            }).start();\n        }\n\n        //睡眠20秒，等待所有子线程的完成\n        try {\n            Thread.sleep(20000);\n        } catch (InterruptedException e) {\n            throw new RuntimeException(e);\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|12+tq*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YMPmdpeVyo5mcyxBXsRc2UYInld": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "热数据不设置过期时间"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AjqKdNPWhoPu29x4UHicSnupnSb": {
+   "type": "callout",
+   "children": [
+    "PXjyddnxPoKqrVx0HrbcNyeOn7b",
+    "UEdUdtkbfoUSrDxiTUjcIHvtnhf",
+    "F5TWdlV3FoQeCpxjfnacrdghnmh"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "DheddFdWPo9wg8xa9xZcEEDJnce": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2. 解决方案"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RdEsd1PpxoMbI0xzLUEcEgIynjf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 业务功能"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Sb3xdwABHolch5xZZB2choC6nre": {
+   "type": "image",
+   "align": "left",
+   "src": "64768cef819810d0d25a9767.webp",
+   "width": 561,
+   "height": 279,
+   "caption": {}
+  },
+  "TqCKdfnkVo1Dyzxy9z5cAvGBnac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，在slave节点不能写入数据，是只读的："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "BPO9d69BZoh3oqxW7xDcvPSynqd": {
+   "type": "page",
+   "children": [
+    "F1gTd43HgojJPqxzbjLcfWqBn7g",
+    "HQNMdkaf4oPodxxKFtPc7jv0nbh",
+    "GUKLdXk07oSmZ7xnQEEcunqPnGg",
+    "Hpi7dBOEOokBc9xHcu8c1Wg3nAd",
+    "AJZVdgahMotrZYxiaOLcYVtGnQb",
+    "KVWZdBiyTorJj4xry9VchAEpnab",
+    "ApR0d9yZEofk10xbySXcfwONn2e",
+    "VNsGd0IeYorJVxx01aUcPgLQned",
+    "MidzdVCU4o091yx1aHJcdaYJnDf",
+    "U93Xd81jSo3XGHxyDwicxSPvnIc",
+    "YfYxd3tJWoc2Otx4GKIc8YdDnhc",
+    "RDe5dgrbYopBRXxTz6nck5Mknmf",
+    "CuGSdRR9noSVHSx3v5Qcq5vAnzb",
+    "XSBxdY7cAoxhRRx6tdsc4jvXnmf",
+    "TPNidJE3Co7J6Zx1BJHcTqlQnyd",
+    "BIuGd9y7Poq9FjxtIojcbYV3nEd",
+    "InmYdQzEPoFSA1xFD3kcHQyhnte",
+    "OP4DdKJ8KotySfxoXULcZ0X4nwc",
+    "RyZZdsdAuogFrNxf87Tc0JlQnce",
+    "TtZ2dTqfaos8FVxHGfScdbTInGn",
+    "CQyCdjvGJoyvtux2vcJc7vNbn8b",
+    "WqcwdpXPPok6xIxwxcCcI1Umn7c",
+    "AgE6daSPuoLRxzxMuh1cZ903n7c",
+    "WnmZdeoT8o6l6NxnlTMcNpncnyx",
+    "JKoRdtaaAoHRHux1yA9cpV0Kndb",
+    "SDEpdAcKmoVYkFxc5txciD7Jnhg",
+    "TGEhd8qDtoAGWCxZLQXcDYM0nOb",
+    "I41odxLAIodoVWxAoticlX4mndh",
+    "F0mvdaVOBoGgxKxceNQc3AeNn4e",
+    "Wvehdc2jxoTEVcxjzIdcpShKnqd",
+    "EcutdVv8Voo02JxQWcZcgaUtnde",
+    "EyvZdMRPJo84PuxLSKycDw2Lnne",
+    "J5erdlBAaoWOILxM5jnc64LWn6K",
+    "Sb3xdwABHolch5xZZB2choC6nre",
+    "XJH0dROJNoH97Ixlfk4cBRienlh",
+    "SbLkdCMuyoYjKBxqQqAc8zzlnih",
+    "EBxedQl9WoUgK3xhjwpcx02cnEe",
+    "IL1DdlDreo48hnxcKnocnIZrndf",
+    "MAxgdJi90oinUcx757QcqL1DnSb",
+    "RHcpd7G91owdpfxpcWtcyom4njf",
+    "AmbqdsFJVoYkOKxaTa7cC236ntf",
+    "U8jSdienvoFYKGxImQEcOylQnDe",
+    "Cpcddcmzco4fNvxIw9McYJRcnff",
+    "AjqKdNPWhoPu29x4UHicSnupnSb",
+    "FGREdWnl6oyRaPxM8hWchlZOnng",
+    "KL1kd5RCboSgzdxWEeecsrhLneh",
+    "DyHedQZhfovLqDxT2paca0lYnbf",
+    "HV7vdwzZTo1boAxF0XQcjnDvnWf",
+    "LzdddisitoP7ofxSDHic8v4NnPf",
+    "RXtgdvAx8oJtsrxreT2chUxanZc",
+    "D9cEdHyg0oDHRvx72lRc89yQnic",
+    "WgDJdNLqIo6qkMxmOq1ca8KYnLc",
+    "P8sFdjt7soVUdzxD3RZcqhdVnpg",
+    "UW30dAaYwodtWvxMhVHckNeXnph",
+    "C6gOdB2umodqH3x2dzicxiQyn9I",
+    "X6B1dZbhkoRCksxCBsJcz59QnOh",
+    "Ul3ndsmSxoqMWFxgbpfczhWNnWd",
+    "LPfod772ao3sLexkaX1c5qWFnjd",
+    "RdEsd1PpxoMbI0xzLUEcEgIynjf",
+    "HTPAdkesTo5rldxhqwMcjeb1nMh",
+    "BKXUdfx0MobwqfxujudcNYoCnFe",
+    "IklbdOVC1oq5RyxVIldcbB8lnOe",
+    "LA8Zdd8beoBrrVx3KdAcQ2k5n0g",
+    "RNjTdvn4qoT3mkx3JM4c9wT1nQc",
+    "D5Gkdit6Ko7iLhxTo90c5vOdnGc",
+    "RS3IduCbXopAgTxQnoJcz50aneg",
+    "FLhTdz18HoFvfBxXBvecGrEJnMf",
+    "KwNTdsIKdonFD9xECjGcyIpen5b",
+    "DSEddLpd0onB8OxvWckcjgKkn2b",
+    "TDOLdDMUMo1JvnxR551cNZs9nsd",
+    "NzqodcYwFojoTPxkUGocS1dHnmd",
+    "UgModNpP3ojmyUxj9l8c7m5gn2d",
+    "HOKndQVJ2obLS0xUKDXcp2Hqn2j",
+    "BViOdrq2ioM2kRx9YJWcPLVrnyc",
+    "SQlKdQdWQoWGY2xKBmxcnYIunSd",
+    "H4w8d261do8y5txz8VAcwlR1nse",
+    "GEEidyetboKMpQxJtnecnErgnod",
+    "SXRVdQt3BofzRnxGWhLcDpkMnic",
+    "SQa0d1WrKoBscJxsNj3cOckJntb",
+    "KlfZd5Fqfo7kaLxo043cf7dOnve",
+    "IOEZdWa1aojbPrxGyLlc1cxCnJc",
+    "N10kde0kQouzCsxrXoscjxponGc",
+    "Pd14dBj2JoJ1tlxLN0mc2s7Rnwc",
+    "Qsvmd8FTRocBSox3IEWcbfMLnQe",
+    "ArTBd434ioqneCxmTWEcjkj6nrg",
+    "Jgk4dkWthon1tYxrz1bcuRqPnwO",
+    "PP4BdBFPfoi5zqx1Wkrc76x5nde",
+    "Kn7NdPxppoWYf4x8AYTc7Anunmc",
+    "GY2odMKifo9ZAVxBJG2cB6KZnFc",
+    "Y2kIdEtXIogmWPxFdqTcLUnHnlq",
+    "CYNEdn2SYorON4xIdyEcpHiVnuh",
+    "UnHGdDoOwoGSloxnBqfcos3cnAe",
+    "LppndhOgxo0yECxmh7WcLzPMnrd",
+    "SlKOdP5kzoKmRdxfTWachZDvndh",
+    "QqEwdMXOuoBgMtxILPbcNehInzc",
+    "WIRQdiHu6oD0wnxIXNMcCuY1nng",
+    "KRk8dq6pWoBYfqxx7X0cJo41nzd",
+    "DQQ0dYskgozuSfxRgdPcz1d5nph",
+    "C7NGdTg9poR2JCxtmyUcA8kMnif",
+    "NTcFdiQoOotRfsxqnApcm25nnqX",
+    "W0lLdKpdUomDxaxWyVCcNOjbnfd",
+    "MpNfdEMcPowkuCxER6ZctTWAnGg",
+    "FwbEd8q1JoG1CkxmKgLcSrAfn0f",
+    "ChH1dm2x6oI0HDx35G5c4wUtnCh",
+    "RpRkd1J14oYU8MxLXxJcfs8xn17",
+    "Zt0Gd0IMIomGZXxzYTAcS29lnVe",
+    "CIWrdWwFWoXCaMxTe25cOxnInFh",
+    "D3bQd75lXoOJ3Kx9LXmcckRinOb",
+    "P7eedYE00ozD4lxDPsNccMk2nTd",
+    "TKfvdH4xtoMZ8WxMc45cKKminRG",
+    "DheddFdWPo9wg8xa9xZcEEDJnce",
+    "QbcBd4ax1o9Bp0xJa7OcstXinYb",
+    "YMPmdpeVyo5mcyxBXsRc2UYInld",
+    "Q88edqAr1od3MhxXZ6wcvFqcnef",
+    "Cw4XdACEkotzrvx4hpocH3wtnpb",
+    "PRs8del3Ro9CrBxvqeOcJguannb",
+    "KMZ9du625o05efxO7RGcuyD1nEg",
+    "YPRZdaqoyoOFZyxE9t7cxIgUnCm",
+    "CFvGdBFeBop3OtxN5UkcKH6Lnlh",
+    "EI8rdcZ5goVqryxzqYpcaAIOnec",
+    "C3w7dBzLzoBr2ExSp4YcVgWMnAb",
+    "MAF9dfPdmoVKiyxZoAoceDsEnhb",
+    "Xfqad2ixWoYKpvxJHOacLeq1n7e",
+    "HqbVdJVYBo843Yxgc3IcGMF0nSd",
+    "DE0Xd42Ntob6WlxMrErcz1OJnOb",
+    "DrJyd7v0yoA5VYx7Up1c7ug7nIe",
+    "FVtAdQnxvognwHxLL1ncm07en6c",
+    "WObfdjiYwovdPEx0nt4cxTAYnGd",
+    "F9V9dsFhnodfTcxyasxcqHIwnkh",
+    "HkEad7cpfoOsGixolK9cxQZFnJh",
+    "Qal9du6SEomlbFxPWe2chFARnKd",
+    "UJ2rdrnhSoIurVxaC10cX9s8nBH",
+    "PrZydZW2JoInVExURyycz38inec",
+    "FikkdJbtdoiw3jx1dF1crS1gnEg",
+    "FKkRdSlrcoWLOsxQ0b7cXBoSnog",
+    "R7ujdT98xoNnYExr5lScsBVNnbe",
+    "PFU2d70tMo0eXPxQtCQcurp5nsg",
+    "JyvAdWblVoNHQxxL75vckvdTnDb",
+    "I3xNd4V8FomElDxk3KxcMtAanRe",
+    "OjwEdfEAJoiufZxnTM1c5Kzon8g",
+    "MxxhdsbEGoHqVax5JtLcmIxsnZc",
+    "Ur4ldQ5MkoWttzxjv0FcoK31nrg",
+    "AlN8dFnFqonZBixcToMc4WnWnMf",
+    "Hz3JdKOCKoVy4OxJ1ckc7Rv9ndw",
+    "Lxj3dr8s4otkrIxXhy4cDnO8n9d",
+    "Sd5WdRQZ3owzvQx7HhGcYZEjnBf",
+    "Tahhd50GKogY2ixRztGc4TCZnYe",
+    "CAYMds7CGogDCoxa5khcoxMZnEj",
+    "KizEda7QeoS3yvxzPC9cLTQOn0g",
+    "ZgwpdVReYoaN6BxeV7OcYkHFnZc",
+    "G420dNaEgoFyN8xzubqcxXpInTg",
+    "PsSIdVFB4oYXNdxWgbVcJlppnmb",
+    "M4OGddXmWorXbyxoUEAcz6CKn2g",
+    "HvPlddBBsoy0Myxj1zDcSnTenVf",
+    "WS5sdqa4poiDBPxEyLWcs1EmnMd",
+    "DqlYdLw2lo7o4oxrTXDcYNecnNh",
+    "BmxDdvVJCoJAWNx760Scq7GQnYd",
+    "RfyMdULUAo3RECxxiRBcUeY1nig",
+    "Q02bdw9vhonPYoxRwcicSTAgndh",
+    "PnYsdf6Nuo8Xhzx3sBacVqbrndd",
+    "Zqi9dczProdRMlxHBY6cyKfWn3A",
+    "KLqkdvQDJow9KKxmmnOc96f8nfg",
+    "RvWEdzDuioBAqOxCJlkcdKNmnBT",
+    "Ggk6dWOIPoYPQpxpUZcca61OnQg",
+    "GZpwdRW5rodJVNxRzfdcQWFVn6g",
+    "BiLMd0j9wo48qoxwmUMcPi3Bnqd",
+    "YegidXVN8ox9TYxqEwXcVSgwnxe",
+    "XLxldX4U6oDmhaxI2OtcTozknbd",
+    "A8BcdhEehoqPK9xWvq7cXcIZnMX",
+    "XnGTdjdvCo8hr6xlT0mcYNQMnUh",
+    "CYEQdZN4no2IH9xamVJch1sRnvk",
+    "Gb93ddq7EoRqFDxaqzQc61MdnAj",
+    "WexjdcnQ0o3SN6xPAM7cSPbinI3",
+    "X0UjdGs3zo6mzzxFr8bc4EsLnwe",
+    "W9Cyd4gM5oPdJRxP2k1cGW7Rneb",
+    "BC6Vdj0NuoJ7SXxz6lUcqmFMnAh",
+    "TzbPdFAbHoTipSxIFhwcoMvjnmk",
+    "KkADdtLfmoDDZexjoGPcyvICnJe",
+    "XH4fdLJdvoTfYGxDI5Yc3tmGnRg",
+    "DotpdGRhPoT7RQxrw0Rcvhr1nmd",
+    "ZcymdLL8VoKqTMxe8vRcjYnOnSe",
+    "R3hjdnadTolCfTxFoxmcUaB1nq8",
+    "XWptd4ifkoUjm2xFUTXc1PabnHW",
+    "OeIwdgCyko83n5xTcLgcjxrVnyf",
+    "SPRidd2A1ovtTIxYMXSckL6tnKg",
+    "RJQndrSVFoc996xq1M6cFF53nNe",
+    "FcVFdZ6d1oAmoCxJvoNcdVOznVg",
+    "PHMhdRf7po0haYxZRqac5cy6nOg",
+    "TqCKdfnkVo1Dyzxy9z5cAvGBnac",
+    "KTDsdWvTioYWGTx0De0cRaqpnTe",
+    "HDwcdH85Aoa2auxbm6Oc9hKOnBc",
+    "Wmqzd2XQEoLcDcxzkFIc3A6mnsN",
+    "Cyevdxe9Bo4IyHxZ70DcEjWbnlg",
+    "UNBgdJqXzo8XfFxprotcAkq2nLd",
+    "Ix94dzf5Io7kAbxLh4kcPwH0nZb",
+    "FCGfd0th7o6FFaxSV5EcpTqXnud",
+    "GqzOdZ7pLolA4sxDi9bclFYJnpj",
+    "PgsQdOsPbojWK9xYRpvcl5CknGh",
+    "UehKd3LvxoGyakxpur8c8Jmrnub",
+    "JyXMdIKfmoSsFsx44Vtc0zDEnuc",
+    "D5g7dXgxAotDGFxkFVLc6KNCnYc",
+    "PbSFdnO7PorpJCxYXhYcQVGXnVg",
+    "AgOvdWrZpoA6tex4T1hcBE4gnAe",
+    "JsDId6CWiotRjmxjELScFdAInAf",
+    "ZvLvdIZNYoi5nnxvqMMc25tTnNc",
+    "QoE9dggjAoxKLuxbfJnc76sVnVf",
+    "U2Yudna9KoD9vMx6zyoc9r2Vn1c",
+    "HzfBdQjtSo3v01xx433cuesonab",
+    "V0cbdB8QDo6icexXarAcDkMhnUe",
+    "QSuqdktzLoYUXOxS08mcdd52ngg",
+    "D081dg6ydogWilxFtWocoIxKntb",
+    "GGyGddJO5ojSJxxiLPpcUc2Qnmc",
+    "Xdhid92tmoUr0sxmsvjcsU88nNb",
+    "IXFfdlG6VoiabPxsYf8cMHzvndf",
+    "W9pPdna0qoK8dyxrlrRco8aTn4e",
+    "DYogdSkREoMOkjx64LacGOgHnXd",
+    "OpQfdb1yrocYYgx9i5Kcdow6nhg",
+    "ZUIzdskTGo5oa0xPL3ZcZ7z9n9c",
+    "NA1qdeFcyo7e4VxyfoYcdri4nVe",
+    "B6pvdwyK9o0KacxyKjwc9IT5nth",
+    "J3PZdIZbkoF8X4xetsVcLwxGnKc",
+    "VI8pd08dzoMUr8xaRbfclyFmn5d",
+    "NsOndaIuBoQIigx1cgwcL7XInss",
+    "AqAKdlmSLoRDORxnPSCcIlqwnKb",
+    "BF3PdDnEAoFdK2x6ysuc28nWnsh",
+    "XRsudeG1Jo1P7axoxDIcBxW2nG9",
+    "OCdbdin1zoYsynxr47ScnOh8nWf",
+    "GSwtdgyDaoQdYpxTLbhctkACn1c",
+    "GyeZdtpKzoTSgZxxwMaccm0lnug",
+    "S6EJdt3yWoy3tfxpLnKcD6gQn5d",
+    "DIQddwNAYoGbEoxo1PtcMuusnZc",
+    "GlvEdbs3Ao0lgkxHQcdcYRV6n3t",
+    "U78wdhH82oEBjVxTp4CcK3fEnGv",
+    "VMHSdBezCoMdYjxaCpbcCPfdnoM",
+    "KBzIdEQLgomWELxX73Vchorvn4f",
+    "NGf7dGzJQozrypx5tFGcqm6QnPe",
+    "PUbSdvfuToThLMxD4KKccQnxnQd",
+    "EzVtdHIsqoTlpTxSsyBc5SxCnpc",
+    "AT3kdGZ5po4fHixh7FEc0R3nn4f",
+    "GdIwdUyRbopEQex4OhHcl0OOn6f",
+    "VWJvdz0QwoS0oNxgAivcivhon4g",
+    "OKSkdT2Jqoo3TExLDspcbADfnZe",
+    "KkeSdOZfXoPtihxO92CcoKkcn8f",
+    "ZnsMdjd6loA5k0x5P4xc3CFFnvc",
+    "D6mAd2NYeoNOt5xBQf7cMHwWnbb",
+    "Xvhadjnl2oWWYtxb1ZrcN2jsnhe",
+    "LRi6dkzTAoZOxSxoNVVcRDnUnye",
+    "Fs7Yd6AyMoqUVmxcYEFcLXvInKc",
+    "GsYRdTmTxoW9dvxXE8zclb7Hnqd",
+    "PpWadFiANoHJ1XxXDbScAiRynzd",
+    "Bb4ldGlEBoY2nIx0v4ecSAzsnMd",
+    "QVi1dLcjSoEwx6xllBJceULznZd",
+    "Wsc2dFBxvoTSBhxIxIGc8x6xnVb",
+    "M9nFdEINooJXtMxvOdnccWOtnvc",
+    "U0fCda3Eko2kbBxywohcbSdxnLd",
+    "DVfXd7vu5ooIhkxZWGocKjD8nVw",
+    "EpIad18WyoVxcWxrsxrcrxAJngh",
+    "XNvHdUIqcoEhXhx4I0Ic6fNVnrh",
+    "L1fidkdxYoX6Sex904scq5Usnte",
+    "EUn7dKCaRoIHbExdcM1ci3uXnVg",
+    "HHiRdBD1DoF86ZxcswDczxU7nlb",
+    "YWPxdNM6loj81nxhI9xcvrFInk3",
+    "WAr6d4ypGoVpm5xIrVrcIBaUnGf",
+    "JsA0dml3LonVzHx931xchiEInsb",
+    "QUmBdf7MMoNplKxoFeLceE9qnfh",
+    "Nfq9dTlJJoFn3GxCcvlc4thhnXc",
+    "UK0PdcUFwoLlkrxnI93cHy1GnIf",
+    "R1kgdrsJBo3bDLxzO4pchqbSnvc",
+    "GvahdDMw1oJCbvxWCi9cBUminVh",
+    "LO98d62XUo0EE6xEJpicYTUPnQO",
+    "RkQfd76asovKhWxtiYDcFnDAnQd",
+    "W3ARd09qDoGpEDxcVekcjzHonOi",
+    "LVQ6d9TZXoH6k3xDzZucgDOQnhg",
+    "GybcdiSb8ojOV1xOJrHcuaQHnDh",
+    "CPs9dfSCUoNzHSxW2DUc4uVNnvc",
+    "B1qTddXfVoadjCxN0RZcCWHqnic",
+    "O17YdobWuo6qxFxiyUtcda0KnSe",
+    "QDudd7KhCoyJLNxUmZNcKSeFnyg",
+    "QDgFdXNnrovw6Hxy1tncmHnJnOb",
+    "Qq5zdHGDAoCcP5x7YlAcqhTOnUc",
+    "QH2bdW9i9oZoGqxSSGUcxra7nbg",
+    "Own6dkW4foBBI3xNnpTcI5Xinge",
+    "Br2BdZCybozfbUxQqwick610nHd",
+    "Qg3wd09UpoB9FXxzFbPc9WWWnoc",
+    "Ua9WdrQjLoZY7axAgDucZfNynNg",
+    "KTYfdvXHRo8qMYx6873cEJ6Anae",
+    "I3SwdKurio5Lc0x6ChRcPz4rnQd",
+    "D2STdC3HjohWIfxp4NycftaBn0f",
+    "ZzM2dMpGmoWkC2xVO9Vce3utnTg",
+    "PpWSdfbkConsvExkmePcF9FunOe",
+    "Yfn0dEN4YoYSs5xAimacQaT5ngf",
+    "V0rAdg8ZkoKBWXxrQ1OcpkvUnqb",
+    "GnQtdKDyJo7ONbxySH9cZN80nFf",
+    "EWWBdgaOAomwDrxzL1DchOXansd",
+    "MS20dws8goYjTxxxIiXcAm91nXc",
+    "HCWddiG3jozAOmxdYqxcYtN4ngc",
+    "SNCLdqaU6oaHOQxBP9hcRY9CnUf",
+    "DYqEdwiano74H0xSmzxczY0Tngf",
+    "EIPUdEWvjoyZFexvcH0cG5PDnje",
+    "I56rdHpelozP0zx5ZS1cNC7injb",
+    "TjWodrZMio0ik1xloWzc2i4Pnwh",
+    "IemOdEGL8ou72Kxgy8jcRkwDnfh",
+    "KzeidYaeoo1R2vxdAMvcFFnMnBh",
+    "H4HLd4rsGoTVJpxepq4cDpFUnCe",
+    "Ms5QdT4b7oTfW3xu7gWcnX4Tnld",
+    "KQHbdGoIZo7lxfxpTtGcDUjxnSd",
+    "EGWhd4ix7owJKgx3CQ5cTcjPnzb",
+    "UHWUdcIJfor538x8jFdcI7gNnCf",
+    "M9iudrm28ojg1PxbkIFc6BGunpH",
+    "FckAdOIi0oMakPxCqxYcxMmhnlc",
+    "D8nOdlQ9DoY066xBVfXcawDqnNb",
+    "BlicdcfDKooTpXxnXLxcKVxCnZd",
+    "Glrod9waZoUGHmx7oRtcW9aynMf",
+    "WmvXdajVvoQtJixdSJbcvGZRnGg",
+    "PA6Bd9PQKoDJAox6DCQcnbWGnEb",
+    "SRRMdqz4soDdLXxdv9wcivuhncd",
+    "I3I4d1FH1o0Gd7xK0t3cLD35nwW",
+    "MZ07diRluoIp37xh8w5cmVfpnFc",
+    "OVyhdncVho6cA6xtqPncBWCmnEc",
+    "H1jwddO9co54rMxG7MocWah7nGf",
+    "AwBMdtFEHo5gbtx3uoqckRQ7nzh",
+    "IupQdDoRZob7uxxiRezciEZgnUg",
+    "OWkJdX285o9KVjxk3VBcornDn3g",
+    "GSmldlGBIoKlQSxVEmJcVXD3n9g",
+    "AyYUd0qito5wxixSztzcUzJgnNu",
+    "Z0YMdkCl4ouRkqxSuXkc5YEgnbc",
+    "FlAad2PMYo5oMKxjx06cXFHQnwc",
+    "LpjfdwCPbo6rHdxR5oHcjod0nig",
+    "DrsUd27mHoa9IoxA9bHcessLnug",
+    "X9YCdIOrVowV20xKZkPc6PeSnWf",
+    "Y3cCdnE5wotssnxHk2xcaEqYnzg",
+    "J8CXduIDGoqYjwxvE2wcosqgnjb",
+    "Zs32dLWvMo76QLx0b9GcNERenpc",
+    "L1ccdOTTWo2ULrxVeYUcCC8VnNb",
+    "ZcwGdMSo1oNUaBxzYjWcigchnab",
+    "XlZ1d4rNFofSHwxPNL6cTojBnih",
+    "JzeKd0dryowe81xpj94cpKhbnZc",
+    "NlOtdDbGPoqsR0xpYsNc8E6VnzP",
+    "AJhsdph3poIBPHxwk1TcKbbTnKP",
+    "THGpdogKqoT0QLxDdNmc37panKl",
+    "H7tbd0STPo1XRCxGhrlc8nbknvc",
+    "DhIKdFY49ohdMgxI7fCcbjdnnqc",
+    "EdA6dLHNqoDmnmxRjj7clRz4n7f",
+    "RkhgdzZ4uoqUuOxTVZccuQ13nCd",
+    "WAPodWbAnobBduxaamycpt6enAc",
+    "UAEwdkbUiobmyhxd8ZrcusvWnah",
+    "WASfdnD32oRLeixSUQ2ceopEnEf",
+    "On9WdJTJIoie4AxvXIycInrZnfc",
+    "QRS1dGfWpoakwoxD5wAcpUXkn3f",
+    "Igdwd9z3RovFeGxehAxcFu18nZf",
+    "K0ttdn4n5o6OJaxkWREcliU8nNb",
+    "Cg4IdmypxoAosLx2bRucc7AdnTQ",
+    "JnuVdvAsJoY2x8x5OKJcINDjnCP",
+    "L5pddzQfZoLtvDxuEIuc0ntqnvh",
+    "CLuSdWeXDoyNhRxMCJmcmBkZn6f",
+    "G4GidD4OmoGC0Rx2I00cozHEnwd",
+    "SSh0dRxKWoBqCVxe8yEcvGBen7c",
+    "Kw8ydKE0BoBfQZxnysLcyhxRnSe",
+    "KfT2dGaDQoB396x6WHGcZfAFnsg",
+    "Jz5Zd2Hyqo8L4WxSKWDcAZYznSg",
+    "VEnEdHmq2ortlfxdBYGcWEJWnWg",
+    "IZdmdWrCbobrPlxPeUwc57jfnvb",
+    "LmmrdY3qAo3Jfdx9RyHclGeFnCe",
+    "EVSOdtVfioGzalxRlPmccFF8nKh",
+    "EkS8dSH17oo6BmxGBvfcd3m6nvd",
+    "EXLqdM7ZEoq4ESxwMNOcQ35zndg",
+    "BdeSd8SeAoGeb0xz8Krc1lNsnZg",
+    "S29UdoT6zowXqSxOuBVclA85nIg",
+    "ZiyhdTUz1oetiUx0kotcmg7znNe",
+    "OUV1dZyneoo9rQx8V9ac1JBRnRh",
+    "FKq0dYzrvooq0jxbTyHcbUaAneg",
+    "NSWjdrSbFoo8Wtx54cucKwnlnkb",
+    "WLY9dpSXTozwJbxb7PSc85n1nGe",
+    "JKimdg2QXofJ5GxkJ70ce7LVnhb",
+    "XhLcdPNBqoiiUWx3M1yc2AkCnTd",
+    "BAaQdZDJJofcAbxU8YdcpfVznpb",
+    "DgHGdbxWMo2goExFn6WcecFbnED",
+    "BF6hdKI8GoDAKmxAtKocncmSnLc",
+    "VXiZdH8GxoiZDkxm9j7cxDbwnKd",
+    "L0erddELoo2HpqxGKWCcpckXnqb",
+    "V5qHd1XwwouqJpxOXRrc6h1ined",
+    "PlajdjWd6olSeyxaV5rcCJyIn3r",
+    "W3AGdy4VnowTLoxA5fHcug32nXe",
+    "LL2Rd7dFaoAlXyxDzX4czBdtnle",
+    "CPn4ddUPkok5UcxqgOzcccl8nVg",
+    "SK0RdC95ZoxJxgxFMdEcoXiLnId",
+    "YqZmdo2peoDN9LxkhtHcAYDUnne",
+    "Mlb1dEvnboRYeOxRnyichtISnPe",
+    "MgLrdhLBcoKrR6x0xxhc2eO7n7e",
+    "PkvVdA17poS3RExhYm6cXcOUnub",
+    "Ulvidp6ueoMAjkxLfBncKtGCn6s",
+    "LOZdd9vhUoQJ9xxCmXRcRGlxnah",
+    "QWiydUl9Jo41VAx2kQCc9Bkwn8e",
+    "WGxedAHWtoFPZpxv59vcZTxlnVd",
+    "V5ERdumcGoAcduxJdE6c7VAyn6N",
+    "QlMidWiiuotZCVxnvczcNEeNnAe",
+    "ABM9dFAkSoJXJ7xBFJVcXcTVnjg",
+    "S8GDdhpiNoL5vzxRRzxcdCFonKd",
+    "OqK7dtezOoAWnyxaEoich6P7nje",
+    "PuARdOf3foQrBIxQd7Xcadoynoe",
+    "GcRYdC70moxkgJxqJMicrao3n3d",
+    "YnO7dUJCuoC7Ftx7Rotcnw9hnab"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap08-Redis高级"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "K4nhdRC1coy2glxRl0QcUERknaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库宕机后，数据恢复的效率要更高；"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "KTDsdWvTioYWGTx0De0cRaqpnTe": {
+   "type": "image",
+   "align": "left",
+   "src": "ef7b944385f33af31acf79dc.png",
+   "width": 462,
+   "height": 71,
+   "caption": {}
+  },
+  "MAF9dfPdmoVKiyxZoAoceDsEnhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对于雪崩问题，可以分情况进行解决："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "QqEwdMXOuoBgMtxILPbcNehInzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，如果在获取锁时指定了leaseTime参数，看门狗程序是不会生效的，如下："
+   },
+   "runs": {
+    "0": "*0+h*0*1+9*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xfqad2ixWoYKpvxJHOacLeq1n7e": {
+   "type": "bullet",
+   "children": [
+    "LagPdvBadouPtLxH0DKcXzDIn4c",
+    "DN35dw6EEo0V17xVOBiciTuDnWc"
+   ],
+   "align": "",
+   "text": {
+    "0": "情况1的解决方案"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "TDOLdDMUMo1JvnxR551cNZs9nsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redisson是一个在Redis的基础上实现的Java驻内存数据网格（In-Memory Data Grid）。它不仅提供了一系列的分布式的Java常用对象，还提供了许多分布式服务，其中就包含了各种分布式锁的实现。"
+   },
+   "runs": {
+    "0": "*0+30"
+   },
+   "styles": {}
+  },
+  "DhiZdIZGHow6vUxKIC4cRDQln6b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能导致数据丢失。因为RDB是每隔一段时间写入数据，所以系统一旦在定时持久化之前出现宕机现象，此前没有来得及写入磁盘的数据都将丢失。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "EBxedQl9WoUgK3xhjwpcx02cnEe": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_KgsycW"
+  },
+  "Ggk6dWOIPoYPQpxpUZcca61OnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis的主从架构是一种常见的数据复制和高可用性解决方案。在Redis主从架构中，一个Redis服务器充当主服务器（master），而其他Redis服务器则作为从服务器（slave）。"
+   },
+   "runs": {
+    "0": "*0+2l"
+   },
+   "styles": {}
+  },
+  "PbSFdnO7PorpJCxYXhYcQVGXnVg": {
+   "type": "image",
+   "align": "left",
+   "src": "36bad03e4fe31f291b2354d7.png",
+   "width": 331,
+   "height": 64,
+   "caption": {}
+  },
+  "UgModNpP3ojmyUxj9l8c7m5gn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官网地址： "
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "XJH0dROJNoH97Ixlfk4cBRienlh": {
+   "type": "image",
+   "align": "left",
+   "src": "eb70577a834246536fbc5fa0.webp",
+   "width": 564,
+   "height": 260,
+   "caption": {}
+  },
+  "BiLMd0j9wo48qoxwmUMcPi3Bnqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主服务器负责处理客户端的写操作和更新数据，而从服务器则负责复制主服务器的数据，并且可以处理读操作。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "DrJyd7v0yoA5VYx7Up1c7ug7nIe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 说明"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "F0mvdaVOBoGgxKxceNQc3AeNn4e": {
+   "type": "callout",
+   "children": [
+    "JlXSd7l9Oo90j9xhZgkcQS7lnRf",
+    "T0hKdmqqCovSA4xHLSIcDqSyn2g"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "MxxhdsbEGoHqVax5JtLcmIxsnZc": {
+   "type": "callout",
+   "children": [
+    "N2DbdYzAfoVu0KxhfB1cncV7ndd"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "NuEidvuvFoMND0xydPUcDogPnBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：可以看到，【hello】值经过3个哈希算法（实际不止3个）会计算出3个值，分别以这些值为坐标，标记数据为1，当判断值存在时，同样要经过这3个哈希算法计算3个哈希值，对应的都为1说明数据可能存在，如果其中有一个为0，就说明数据一定不存在。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+3a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H4w8d261do8y5txz8VAcwlR1nse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入依赖："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Ix94dzf5Io7kAbxLh4kcPwH0nZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试主节点宕机："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "RDe5dgrbYopBRXxTz6nck5Mknmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置文件路径：/itheima/itheima-micro-service-vm-env/docker-compose/shared/redis/conf/redis.conf"
+   },
+   "runs": {
+    "0": "*0+7*0*1+29"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "C7NGdTg9poR2JCxtmyUcA8kMnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redisson实现分布式锁的原理并非直接采用SETNX命令实现，而是采用Lua脚本实现，主要是确保redis操作的原子性操作。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+f*0*1+5*0+9*0*1+3*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CuGSdRR9noSVHSx3v5Qcq5vAnzb": {
+   "type": "image",
+   "align": "left",
+   "src": "7e7d42e34cf53c6ef69210a6.png",
+   "width": 607,
+   "height": 88,
+   "caption": {}
+  },
+  "D5g7dXgxAotDGFxkFVLc6KNCnYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在16380节点写入数据："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "F1gTd43HgojJPqxzbjLcfWqBn7g": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "FVtAdQnxvognwHxLL1ncm07en6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存穿透是指，如果一个 key 在缓存和数据库都不存在，那么访问这个 key 每次都会进入数据库"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "W9Cyd4gM5oPdJRxP2k1cGW7Rneb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "redis-master: 这是主服务器的定义。它使用Redis 7.0.4镜像，并且指定了容器的名称、启动命令和端口映射。"
+   },
+   "runs": {
+    "0": "*0*1+d*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WS5sdqa4poiDBPxEyLWcs1EmnMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI完整对话：https://opncd.ai/share/k1nVORa9  （可参考代码内容）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v*0+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2Fk1nVORa9"
+    ]
+   }
+  },
+  "RpRkd1J14oYU8MxLXxJcfs8xn17": {
+   "type": "image",
+   "align": "",
+   "src": "de9289a1526d7fe77e3556a5.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "AgOvdWrZpoA6tex4T1hcBE4gnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，16380节点有两条数据："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KL1kd5RCboSgzdxWEeecsrhLneh": {
+   "type": "image",
+   "align": "",
+   "src": "9f68c7f63b7eaaa5e09095e5.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "SQlKdQdWQoWGY2xKBmxcnYIunSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://github.com/redisson/redisson"
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgithub.com%2Fredisson%2Fredisson"
+    ]
+   }
+  },
+  "WObfdjiYwovdPEx0nt4cxTAYnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "很可能被恶意请求利用"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "FCGfd0th7o6FFaxSV5EcpTqXnud": {
+   "type": "image",
+   "align": "left",
+   "src": "9ae5350a14f0d0155bf328a0.png",
+   "width": 761,
+   "height": 101,
+   "caption": {}
+  },
+  "HkEad7cpfoOsGixolK9cxQZFnJh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存雪崩与缓存击穿都能自然恢复，但缓存穿透则不能"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "InmYdQzEPoFSA1xFD3kcHQyhnte": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 什么是Redis的持久化"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "RXtgdvAx8oJtsrxreT2chUxanZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们需要在处理支付请求、生成交易单时，先对该订单进行加锁：如果成功获取到锁，才允许继续执行生成交易单的逻辑；如果获取不到锁，说明该订单正在被处理，直接抛出异常或返回提示，拒绝本次重复请求。"
+   },
+   "runs": {
+    "0": "*0+2o"
+   },
+   "styles": {}
+  },
+  "SPRidd2A1ovtTIxYMXSckL6tnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在master节点写入数据："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IOEZdWa1aojbPrxGyLlc1cxCnJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中使用："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "CtLHdrt5wo00oxxtC82cVzafn0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除困难，因为一个位置可能会代表多个值，不能做删除。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "FGREdWnl6oyRaPxM8hWchlZOnng": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RyZZdsdAuogFrNxf87Tc0JlQnce": {
+   "type": "image",
+   "align": "left",
+   "src": "7d434dadf3a3d846bba92e51.webp",
+   "width": 560,
+   "height": 232,
+   "caption": {}
+  },
+  "TKvKd9MBqofA2yxe8W6cC5L8njd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "熔断：通过监控一旦雪崩出现，暂停缓存访问待实例恢复，返回预定义信息（有损方案）"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "Cu7UdDbyeo3z2HxQMq2cTYbwnvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "插入和查询速度非常快，因为是基于数组下标的，类似HashMap，其时间复杂度是O（K），其中k是指哈希算法个数。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "HvPlddBBsoy0Myxj1zDcSnTenVf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@hmall-micro\\item-service\\ 根据id查询商品的接口中，添加基于 Redisson 实现的 布隆过滤器，Redisson 的配置参考 支付微服务的写法\n\n要求实现：\n1. 根据id查询商品的接口，首先添加基于redis的缓存实现\n2. 将现有商品id初始化到布隆过滤器中\n3. 实现查询商品时，如果id不存在，直接返回，如果存在，查询redis，redis不存在，再查询数据库"
+   },
+   "runs": {
+    "0": "*0|5+44*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I41odxLAIodoVWxAoticlX4mndh": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_Uhwi5z"
+  },
+  "PFU2d70tMo0eXPxQtCQcurp5nsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以把它看作是这样的："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "B6UkdAT62orFXcxKMX9cZdpBndf": {
+   "type": "bullet",
+   "children": [
+    "S1xgdcnAaoZZ3VxmjFAcffkRneh",
+    "Cu7UdDbyeo3z2HxQMq2cTYbwnvg"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "FLhTdz18HoFvfBxXBvecGrEJnMf": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "线程 A: getById(1) → status=1 (WAIT_BUYER_PAY)\n线程 B: getById(1) → status=1 (WAIT_BUYER_PAY)  ← 同时读到 status=1\n\n线程 A: userClient.deductMoney() → ✅ 扣款成功（user-service 独立事务，已提交）\n线程 A: markPayOrderSuccess(1) → UPDATE ... WHERE id=1 AND status IN (0,1) → 成功（1行影响）status→3\n线程 A: ✅ 事务提交\n\n线程 B: userClient.deductMoney() → ✅ 又扣了一次！\n线程 B: markPayOrderSuccess(1) → UPDATE ... WHERE id=1 AND status IN (0,1) → 失败（0行，status已=3）\n线程 B: ❌ 抛异常 → 本地事务回滚，但 user-service 的扣款无法撤销！"
+   },
+   "runs": {
+    "0": "*0|9+bf*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IL1DdlDreo48hnxcKnocnIZrndf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2. AOF持久化机制配置"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "LPfod772ao3sLexkaX1c5qWFnjd": {
+   "type": "image",
+   "align": "center",
+   "src": "9f6e6c197b66d2bd689d41ca.webp",
+   "width": 915,
+   "height": 912,
+   "caption": {}
+  },
+  "QbcBd4ax1o9Bp0xJa7OcstXinYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对于缓存击穿这种情况，常见的解决方案有两种："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "U93Xd81jSo3XGHxyDwicxSPvnIc": {
+   "type": "callout",
+   "children": [
+    "ULLYder6nowh29xkZ2acdfVnnic",
+    "GBl1dmQZsoLT9SxKRdVcUuK3nCb",
+    "R5nDdOkMnoriXDxKB1qcJk5PnTg"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "Cw4XdACEkotzrvx4hpocH3wtnpb": {
+   "type": "image",
+   "align": "",
+   "src": "2280e5c14d106b111d0d0a96.webp",
+   "width": 808,
+   "height": 549,
+   "caption": {}
+  },
+  "P8sFdjt7soVUdzxD3RZcqhdVnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那分布式锁具体怎么实现呢？我们接下来一起来学习。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "PP4BdBFPfoi5zqx1Wkrc76x5nde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明： 多条线程并发查询到订单状态未支付，但余额支付时只有第一条线程成功更新订单状态（status → 3），后续线程再次检查发现订单已支付，抛出 BizIllegalException(\"交易已支付或关闭！\")。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TKfvdH4xtoMZ8WxMc45cKKminRG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存击穿是指，某一热点数据存储到redis中，该数据处于高并发场景下，如果此时该key过期失效，这样就会有大量的并发请求进入到数据库，对数据库产生大的压力，甚至会压垮数据库。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "Cyevdxe9Bo4IyHxZ70DcEjWbnlg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当从节点宕机重启后，主节点会自动的将数据同步到从节点上。所以不会出现数据丢失。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "HQNMdkaf4oPodxxKFtPc7jv0nbh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解Redis持久化"
+   },
+   "runs": {
+    "0": "*0+7*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y2kIdEtXIogmWPxFdqTcLUnHnlq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实，在程序中我们并没有指定存储到Redis中锁的有效期时间，而是Redisson的默认存储时间，默认时间是30秒。如果程序的执行时间超出30秒，锁是自动删除吗？是不会的，Redisson一旦加锁成功就会启动一个watch dog【看门狗】，当时间每过期1/3时，就检查一下，如果当前线程还继续持有锁，就会重新刷新到30秒，直到最后的锁释放。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+5*0+b*0*1+8*0+d*0*1+3*0+c*0*1+3*0+e*0*1+8*0+c*0*1+e*0+7*0*1+3*0+s*0*1+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Zqi9dczProdRMlxHBY6cyKfWn3A": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样就需要当一台服务器中数据更新后，可以自动的将更新的数据同步到其他服务器上， 这就是所谓的复制。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Sd5WdRQZ3owzvQx7HhGcYZEjnBf": {
+   "type": "image",
+   "align": "",
+   "src": "9be10385b4c79278ff546d46.webp",
+   "width": 1022,
+   "height": 560,
+   "caption": {}
+  },
+  "WexjdcnQ0o3SN6xPAM7cSPbinI3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述脚本说明："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CYEQdZN4no2IH9xamVJch1sRnvk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们通过docker Compose方式搭建，具体脚本如下："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "GUKLdXk07oSmZ7xnQEEcunqPnGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握Redis分布式锁"
+   },
+   "runs": {
+    "0": "*0+7*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qgh2dhMpPoel34xJd8ecOf7xngd": {
+   "type": "bullet",
+   "children": [
+    "U10cdC4LKoQ6p2xdgIFc92gynWe",
+    "CtLHdrt5wo00oxxtC82cVzafn0g"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "FikkdJbtdoiw3jx1dF1crS1gnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "采用BloomFilter（布隆过滤器）解决，基本思路就是将存在数据的哈希值存储到一个足够大的Bitmap（Bit为单位存储数据，可以大大节省存储空间）中，在查询redis时，先查询布隆过滤器，如果数据不存在直接返回即可，如果存在的话，再执行缓存中命中、数据库查询等操作。"
+   },
+   "runs": {
+    "0": "*0+3s"
+   },
+   "styles": {}
+  },
+  "GZpwdRW5rodJVNxRzfdcQWFVn6g": {
+   "type": "image",
+   "align": "",
+   "src": "7e9988feb193641902ee573c.webp",
+   "width": 1379,
+   "height": 613,
+   "caption": {}
+  },
+  "J5erdlBAaoWOILxM5jnc64LWn6K": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当redis重启时，会通过重新执行文件中保存的写命令，在内存中重建整个数据库的内容。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "P7eedYE00ozD4lxDPsNccMk2nTd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.1. 说明"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CQyCdjvGJoyvtux2vcJc7vNbn8b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. RDB方式"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "DN35dw6EEo0V17xVOBiciTuDnWc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务降级：暂停非核心数据查询缓存，返回预定义信息（错误页面，空值等）"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "Lxj3dr8s4otkrIxXhy4cDnO8n9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布隆过滤器虽然不能完全避免误判，但是可以降低误判率，如何降低误判率呢？就是增加多个哈希算法，计算多个hash值，因为不同的值，经过多个哈希算法计算得到相同值的概率要低一些。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "WxJ9dFyp2oadWixrXvOcbgzkncg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果锁名存在，就需要判断是否是当前线程加的锁，如果是，加锁次数+1，并且重置过期时间"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "PRs8del3Ro9CrBxvqeOcJguannb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 缓存雪崩"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RS3IduCbXopAgTxQnoJcz50aneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，在并发场景下，对用户的扣款会是重复的。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "RfyMdULUAo3RECxxiRBcUeY1nig": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 问题概述"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UehKd3LvxoGyakxpur8c8Jmrnub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将16380从节点升级为主节点："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WnmZdeoT8o6l6NxnlTMcNpncnyx": {
+   "type": "image",
+   "align": "left",
+   "src": "2eeef631d5c7fbf8402e6e84.webp",
+   "width": 562,
+   "height": 212,
+   "caption": {}
+  },
+  "TGEhd8qDtoAGWCxZLQXcDYM0nOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述的配置解释如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AgE6daSPuoLRxzxMuh1cZ903n7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快照：当前内存中数据的状态。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MpNfdEMcPowkuCxER6ZctTWAnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其具体核心源码中，加锁的核心lua脚本如下："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Q88edqAr1od3MhxXZ6wcvFqcnef": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用互斥锁，可以使用redisson的分布式锁实现，就是从redis中查询不到数据时，不要立刻去查数据库，而是先获取锁，获取到锁后再去查询数据库，而其他未获取到锁的请求进行重试，这样就可以确保只有一个查询数据库并且更新缓存的请求。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+8*0+2p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WqcwdpXPPok6xIxwxcCcI1Umn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RDB是默认的持久化方式。这种方式就是将内存中数据以快照的方式写入到二进制文件中，默认的文件名为：dump.rdb。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1a*0*2+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AlN8dFnFqonZBixcToMc4WnWnMf": {
+   "type": "callout",
+   "children": [
+    "SSZrdso5HoOqA1xyqWZcHTUanvc"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "HTPAdkesTo5rldxhqwMcjeb1nMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们在【尝试用户余额支付】功能在并发场景下的问题来分析，目前的代码如下："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "OjwEdfEAJoiufZxnTM1c5Kzon8g": {
+   "type": "image",
+   "align": "left",
+   "src": "b183e28cfca2d52b485cf019.webp",
+   "width": 1022,
+   "height": 514,
+   "caption": {}
+  },
+  "XSBxdY7cAoxhRRx6tdsc4jvXnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据目录：/itheima/itheima-micro-service-vm-env/docker-compose/shared/redis/data"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YfYxd3tJWoc2Otx4GKIc8YdDnhc": {
+   "type": "image",
+   "align": "left",
+   "src": "4913dd9adfc55b75ff50eec8.png",
+   "width": 256,
+   "height": 327,
+   "caption": {}
+  },
+  "DSEddLpd0onB8OxvWckcjgKkn2b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 基于Redisson实现分布式锁"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LagPdvBadouPtLxH0DKcXzDIn4c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "错开过期时间：在过期时间上加上随机值（比如 1~5 分钟）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Tahhd50GKogY2ixRztGc4TCZnYe": {
+   "type": "callout",
+   "children": [
+    "NuEidvuvFoMND0xydPUcDogPnBd",
+    "Kln2da12UoTG72xkwFicDrVHnuY"
+   ],
+   "emoji_value": "1f305",
+   "align": "left"
+  },
+  "Ur4ldQ5MkoWttzxjv0FcoK31nrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如何判断数据存在或者不存在呢？和存储道理一样，假设判断【java】数据是否存在，首先通过哈希算法计算哈希值，通过下标判断值是0还是1，如果是0就不存在，1就存在。"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "Wmqzd2XQEoLcDcxzkFIc3A6mnsN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在主从复制的架构下，无非要么主节点宕机，要么从节点宕机。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Vwrud9OqTopkrFxmONDctJy6nae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加锁流程总结："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ApR0d9yZEofk10xbySXcfwONn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CIWrdWwFWoXCaMxTe25cOxnInFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在使用Redis时，高并发场景下会出现一些问题，常见的问题有：缓存击穿、缓存雪崩、缓存穿透，这三个问题也是面试时的高频问题。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0+1i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GqzOdZ7pLolA4sxDi9bclFYJnpj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在从节点查询信息："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MAxgdJi90oinUcx757QcqL1DnSb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2.1. 开启AOF持久化"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "R3hjdnadTolCfTxFoxmcUaB1nq8": {
+   "type": "image",
+   "align": "left",
+   "src": "9a1799407e7b22d4693dfaf2.png",
+   "width": 237,
+   "height": 89,
+   "caption": {}
+  },
+  "CAYMds7CGogDCoxa5khcoxMZnEj": {
+   "type": "callout",
+   "children": [
+    "FH0WdCEL0oRFZ3x3Q4fcqPU8niF",
+    "B6UkdAT62orFXcxKMX9cZdpBndf",
+    "Qgh2dhMpPoel34xJd8ecOf7xngd"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "D9cEdHyg0oDHRvx72lRc89yQnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里具体要用什么锁呢？答案是分布式锁，而不是本地锁（比如 Java 里的 synchronized 或 ReentrantLock）。为什么呢？因为我们的电商系统在生产环境下，订单服务一般都是以集群的方式部署的，也就是说同一个下单请求，可能被负载均衡分发到节点A，也可能被分发到节点B。如果用本地锁，它只能锁住\"当前这一个节点\"，没办法保证节点A和节点B之间也互相感知到对方的锁状态——也就是说，本地锁锁不住\"跨节点\"的并发请求。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+4*0+j*0*2+c*0+3*0*2+d*0+w*0*1+2*0+38"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pd14dBj2JoJ1tlxLN0mc2s7Rnwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在就能解决并发问题了："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "HOKndQVJ2obLS0xUKDXcp2Hqn2j": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://redisson.org"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fredisson.org"
+    ]
+   }
+  },
+  "JKoRdtaaAoHRHux1yA9cpV0Kndb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面配置的是RDB方式数据持久化时机，Redis默认已经开启了RDB，可以通过 save \"\"的配置来禁用："
+   },
+   "runs": {
+    "0": "*0+v*0*1+3*0+6*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NzqodcYwFojoTPxkUGocS1dHnmd": {
+   "type": "image",
+   "align": "left",
+   "src": "b088f6ae6f1b425ba2b7e316.webp",
+   "width": 713,
+   "height": 303,
+   "caption": {}
+  },
+  "TtZ2dTqfaos8FVxHGfScdbTInGn": {
+   "type": "callout",
+   "children": [
+    "BmindS8UVoVL3QxTC8sc954EnLh",
+    "VkfWduHZbos46qxgZAXcPHo1n1g",
+    "KgJzduUWvoH3U2xYkDMcSCbxn9d"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "Hpi7dBOEOokBc9xHcu8c1Wg3nAd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解Redis缓存问题（缓存三兄弟）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RNjTdvn4qoT3mkx3JM4c9wT1nQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UnHGdDoOwoGSloxnBqfcos3cnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，通过watch dog机制确保不会在业务程序结束之前存储到Redis的锁过期。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+9*0+i*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DQQ0dYskgozuSfxRgdPcz1d5nph": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6. 加锁的实现原理"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GiOvdCYrno7uO4xCEKsclrtWnJb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过锁名进行判断，如果不存在直接加锁，并且<uuid>:<threadId>作为小key，value为1存储数据，就表示成功获取到锁"
+   },
+   "runs": {
+    "0": "*0+l*0*1+h*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PnYsdf6Nuo8Xhzx3sBacVqbrndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那我们想一下，现在所有持久化数据只是保存在一台服务器上，能不能让它们同时保存在多台服务器上，这样即使一台服务器出现问题，仍然可以从其他服务器同步数据。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "ZcymdLL8VoKqTMxe8vRcjYnOnSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分别连接到这三个redis服务进行测试，通过RESP工具连接："
+   },
+   "runs": {
+    "0": "*0+m*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Hz3JdKOCKoVy4OxJ1ckc7Rv9ndw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里可以得出一个结论，使用布隆过滤器能够判断一定不存在，而不能用来判断一定存在。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "W0lLdKpdUomDxaxWyVCcNOjbnfd": {
+   "type": "image",
+   "align": "",
+   "src": "5bc8f8da7f032b81234a12f8.webp",
+   "width": 1133,
+   "height": 176,
+   "caption": {}
+  },
+  "VNsGd0IeYorJVxx01aUcPgLQned": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis服务环境"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EyvZdMRPJo84PuxLSKycDw2Lnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF指的是Append only file,使用AOF持久化方式时，Redis会将每一个收到的写命令都通过write函数追加到文件中(默认是appendonly.aof)。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+3*0*1+g*0+3*0*1+3*0+7*0*1+5*0+8*0*2*3+3*0+3*0*1+5*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "FwbEd8q1JoG1CkxmKgLcSrAfn0f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    <T> RFuture<T> tryLockInnerAsync(long waitTime, long leaseTime, TimeUnit unit, long threadId, RedisStrictCommand<T> command) {\n                //keys[1]:为锁名，即redissonClient.getFairLock(\"myLock\")中的myLock\n              //ARGV[1]:锁时间，即lock.tryLock(5L, 10L, TimeUnit.SECONDS)，10*60s，默认internalLockLeaseTime=30s\n                //ARGV[2]:锁的唯一标识，<uuid>:<threadId>\n        return evalWriteAsync(getRawName(), LongCodec.INSTANCE, command,\n                                //1.若key不存在，则进行加锁，返回nil，即null\n                \"if (redis.call('exists', KEYS[1]) == 0) then \" +\n                                                //1.1对key加锁，并设置加锁次数为1\n                        \"redis.call('hincrby', KEYS[1], ARGV[2], 1); \" +\n                                                //1.2设置key的过期时间，单位为毫秒\n                        \"redis.call('pexpire', KEYS[1], ARGV[1]); \" +\n                        \"return nil; \" +\n                        \"end; \" +\n\n                                                          \n                                                //2.通过 大key + 小key的方式判断锁是否存在，如果存在，获取锁的数量次数+1，重新设置时间，返回nil，即null\n                        \"if (redis.call('hexists', KEYS[1], ARGV[2]) == 1) then \" +\n                                                //2.1 加锁次数+1\n                        \"redis.call('hincrby', KEYS[1], ARGV[2], 1); \" +\n                                                //2.2 重置过期时间\n                        \"redis.call('pexpire', KEYS[1], ARGV[1]); \" +\n                        \"return nil; \" +\n                        \"end; \" +\n\n                                                          \n                                            //3.兜底处理，锁获取不成功，也就是被其它线程已占用，返回锁的剩余时间\n                        \"return redis.call('pttl', KEYS[1]);\",\n                Collections.singletonList(getRawName()), unit.toMillis(leaseTime), getLockName(threadId));\n    }"
+   },
+   "runs": {
+    "0": "*0|s+1es*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GBl1dmQZsoLT9SxKRdVcUuK3nCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "端口：6379"
+   },
+   "runs": {
+    "0": "*0*1+3*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R5nDdOkMnoriXDxKB1qcJk5PnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "密码：123321"
+   },
+   "runs": {
+    "0": "*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T0hKdmqqCovSA4xHLSIcDqSyn2g": {
+   "type": "bullet",
+   "children": [
+    "BTOKdKbVUoq19yxV32zcOTKNnNb",
+    "K4nhdRC1coy2glxRl0QcUERknaf"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "OP4DdKJ8KotySfxoXULcZ0X4nwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis是一个内存存储的数据库，内存必须在通电的情况下才能够对数据进行存储，如果在使用Redis的过程中突然发生断电等异常情况，数据就会丢失，为了防止数据丢失，Redis提供了数据持久化的支持。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+13*0*1+5*0+w*0*1+5*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KizEda7QeoS3yvxzPC9cLTQOn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "牢记结论：布隆过滤器能够判断一定不存在，而不能用来判断一定存在。"
+   },
+   "runs": {
+    "0": "*0*1+5*0*2+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "XWptd4ifkoUjm2xFUTXc1PabnHW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在16379节点查看集群信息（使用INFO replication命令）："
+   },
+   "runs": {
+    "0": "*0+h*0*1+g*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A8BcdhEehoqPK9xWvq7cXcIZnMX": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 搭建主从复制集群"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "F9V9dsFhnodfTcxyasxcqHIwnkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存雪崩与缓存击穿都是数据库中有，但缓存暂时缺失"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JyvAdWblVoNHQxxL75vckvdTnDb": {
+   "type": "image",
+   "align": "",
+   "src": "70aa89fe42c1882810273850.jpeg",
+   "width": 1022,
+   "height": 138,
+   "caption": {}
+  },
+  "SbLkdCMuyoYjKBxqQqAc8zzlnih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF包含一个格式清晰、易于理解的日志文件用于记录所有的修改操作。也可以通过该文件完成数据的重建。该机制可以带来更高的数据安全性，所有的操作都是异步完成的。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+23"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XH4fdLJdvoTfYGxDI5Yc3tmGnRg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#创建目录\nmkdir /itheima/redis/ms -p\n\n#进入操作目录\ncd /itheima/redis/ms\n\n#创建脚本文件\nvi docker-compose.yml\n#将上述的脚本内容写入，保存退出\n\n#执行命令，启动容器\ndocker compose up -d"
+   },
+   "runs": {
+    "0": "*0|b+3f*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DE0Xd42Ntob6WlxMrErcz1OJnOb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 缓存穿透"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PrZydZW2JoInVExURyycz38inec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果数据库没有，也将此不存在的 key 关联 null 值放入缓存，缺点是这样的 key 没有任何业务作用，白占空间"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "UW30dAaYwodtWvxMhVHckNeXnph": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 核心思想"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VCeqdGmp0o4Hs1xAJyyc4eaKniq": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "限流：通过监控一旦发现数据库访问量超过阈值，限制访问数据库的请求数（有损方案）"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "SDEpdAcKmoVYkFxc5txciD7Jnhg": {
+   "type": "image",
+   "align": "",
+   "src": "9c194fbcfc957cdea4b60ffd.webp",
+   "width": 847,
+   "height": 257,
+   "caption": {}
+  },
+  "UOLwdldCModPjRx3xjScNu5ynsb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "事前预防：搭建高可用集群"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "VkfWduHZbos46qxgZAXcPHo1n1g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "RDB：Redis DataBase 默认的持久化方式，以二进制的方式将数据写入文件中。每隔一段时间写入一次。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MidzdVCU4o091yx1aHJcdaYJnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在提供的虚拟机中，已经安装好了Redis服务，信息如下："
+   },
+   "runs": {
+    "0": "*0+f*0*1+5*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SlKOdP5kzoKmRdxfTWachZDvndh": {
+   "type": "image",
+   "align": "",
+   "src": "9e9bbc2a5e563f1e19ffa283.webp",
+   "width": 2002,
+   "height": 1124,
+   "caption": {}
+  },
+  "Zt0Gd0IMIomGZXxzYTAcS29lnVe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. Redis的缓存问题"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RJQndrSVFoc996xq1M6cFF53nNe": {
+   "type": "image",
+   "align": "left",
+   "src": "27ae4b9bc72ff00999e8ca62.png",
+   "width": 280,
+   "height": 71,
+   "caption": {}
+  },
+  "YPRZdaqoyoOFZyxE9t7cxIgUnCm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存雪崩的情况往往是由两种情况产生："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AmbqdsFJVoYkOKxaTa7cC236ntf": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_2ovGEa"
+  },
+  "Jgk4dkWthon1tYxrz1bcuRqPnwO": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "HikariPool-1 - Starting...\nHikariPool-1 - Start completed.\n\nSELECT * FROM pay_order WHERE id = ?\nUPDATE pay_order SET status = ?, pay_success_time = ? WHERE id = ? AND status IN (?,?)\n-- 更新成功，影响 1 行\n\nException in thread \"Thread-21\": 交易已支付或关闭！\n        at PayOrderServiceImpl.payOrderByBalance(PayOrderServiceImpl.java:76)\n\nException in thread \"Thread-20\": 交易已支付或关闭！\n        at PayOrderServiceImpl.payOrderByBalance(PayOrderServiceImpl.java:76)"
+   },
+   "runs": {
+    "0": "*0|b+a5*0+25"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JyXMdIKfmoSsFsx44Vtc0zDEnuc": {
+   "type": "image",
+   "align": "left",
+   "src": "40c2c549648b80204cb9147b.png",
+   "width": 293,
+   "height": 62,
+   "caption": {}
+  },
+  "R7ujdT98xoNnYExr5lScsBVNnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布隆过滤器（Bloom Filter）是1970年由布隆提出的，它实际上是一个很长的二进制向量和一系列随机映射函数，既然是二进制，那存储的数据不是0就是1，默认是0。"
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "RHcpd7G91owdpfxpcWtcyom4njf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOF默认是关闭的，首先需要开启AOF模式"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "F5TWdlV3FoQeCpxjfnacrdghnmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "no：完全依赖操作系统，性能最好，持久化无法保证。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N10kde0kQouzCsxrXoscjxponGc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private final RedissonClient redissonClient;\n\n        @Override\n    public void tryPayOrderByBalance(PayOrderFormDTO payOrderFormDTO) {\n        var lockName = Convert.toStr(payOrderFormDTO.getId());\n        var lock = redissonClient.getFairLock(lockName);\n        try {\n            var isLocked = lock.tryLock(5L, TimeUnit.SECONDS);\n            if (!isLocked) {\n                throw new BizIllegalException(\"支付订单繁忙，请稍后重试\");\n            }\n            this.payOrderByBalance(payOrderFormDTO);\n        } catch (InterruptedException e) {\n            throw new BizIllegalException(\"支付订单繁忙，请稍后重试\");\n        } finally {\n            if (lock.isHeldByCurrentThread()) {\n                lock.unlock();\n            }\n        }\n    }\n\n    @Transactional\n    public void payOrderByBalance(PayOrderFormDTO payOrderFormDTO) {\n        // 查询支付订单\n        var po = getById(payOrderFormDTO.getId());\n        if (!PayStatus.WAIT_BUYER_PAY.equalsValue(po.getStatus())) {\n            throw new BizIllegalException(\"交易已支付或关闭！\");\n        }\n\n        // 扣除用户余额\n        userClient.deductMoney(payOrderFormDTO.getPw(), po.getAmount());\n\n        // 修改支付成功状态\n        boolean success = markPayOrderSuccess(payOrderFormDTO.getId(), LocalDateTime.now());\n        if (!success) {\n            throw new BizIllegalException(\"交易已支付或关闭！\");\n        }\n\n        // 标记订单支付成功\n        tradeClient.markOrderPaySuccess(po.getBizOrderNo());\n\n        // 发送支付成功消息\n        rabbitTemplate.convertAndSend(\n                MqConstants.EXCHANGE_DIRECT,\n                MqConstants.ROUTING_KEY_PAY_SUCCESS,\n                po.getBizOrderNo());\n    }"
+   },
+   "runs": {
+    "0": "*0|1a+189*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SQa0d1WrKoBscJxsNj3cOckJntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "X6B1dZbhkoRCksxCBsJcz59QnOh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "192.168.150.88:0>SETNX abc 123\n\"1\"  ---设置成功\n192.168.150.88:0>SETNX abc 123\n\"0\"  ---设置失败\n192.168.150.88:0>SETNX abc 123\n\"0\"  ---设置失败\n192.168.150.88:0>get abc\n\"123\"  ---可以正常查询值"
+   },
+   "runs": {
+    "0": "*0|7+4d*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JG4CdXUReojuQGxKrvWcxQq5ntu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "已经判断都没有满足，说明此次加锁失败，返回锁剩余的有效期时间。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "TPNidJE3Co7J6Zx1BJHcTqlQnyd": {
+   "type": "image",
+   "align": "left",
+   "src": "97fb76c3980508c2eb761f4a.png",
+   "width": 621,
+   "height": 105,
+   "caption": {}
+  },
+  "CFvGdBFeBop3OtxN5UkcKH6Lnlh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "情况1：由于大量 key 设置了相同的过期时间（数据在缓存和数据库都存在），一旦到达过期时间点，这些 key 集体失效，造成访问这些 key 的请求全部进入数据库。"
+   },
+   "runs": {
+    "0": "*0+2a"
+   },
+   "styles": {}
+  },
+  "CYNEdn2SYorON4xIdyEcpHiVnuh": {
+   "type": "image",
+   "align": "",
+   "src": "f922834f614083c8283fe61f.webp",
+   "width": 1143,
+   "height": 200,
+   "caption": {}
+  },
+  "D3bQd75lXoOJ3Kx9LXmcckRinOb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 缓存击穿"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "D5Gkdit6Ko7iLhxTo90c5vOdnGc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "11:19:30:024  INFO 15624 --- [io-8084-exec-10] c.h.user.service.impl.UserServiceImpl    : 开始扣款\n11:19:30:024  INFO 15624 --- [nio-8084-exec-1] c.h.user.service.impl.UserServiceImpl    : 开始扣款\n11:19:30:024  INFO 15624 --- [nio-8084-exec-3] c.h.user.service.impl.UserServiceImpl    : 开始扣款\n11:19:30:026 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?\n11:19:30:026 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?\n11:19:30:026 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?\n11:19:30:026 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)\n11:19:30:027 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)\n11:19:30:027 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)\n11:19:30:029 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1\n11:19:30:029 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1\n11:19:30:029 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1\n11:19:30:122 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - ? where id = ? and balance>=?\n11:19:30:122 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 156000(Integer), 1(Long), 156000(Integer)\n11:19:30:125 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - ? where id = ? and balance>=?\n11:19:30:126 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 156000(Integer), 1(Long), 156000(Integer)\n11:19:30:126 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - ? where id = ? and balance>=?\n11:19:30:126 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 156000(Integer), 1(Long), 156000(Integer)\n11:19:30:129 DEBUG 15624 --- [nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1\n11:19:30:130  INFO 15624 --- [nio-8084-exec-3] c.h.user.service.impl.UserServiceImpl    : 扣款成功\n11:19:30:131 DEBUG 15624 --- [nio-8084-exec-1] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1\n11:19:30:131  INFO 15624 --- [nio-8084-exec-1] c.h.user.service.impl.UserServiceImpl    : 扣款成功\n11:19:30:133 DEBUG 15624 --- [io-8084-exec-10] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1\n11:19:30:133  INFO 15624 --- [io-8084-exec-10] c.h.user.service.impl.UserServiceImpl    : 扣款成功"
+   },
+   "runs": {
+    "0": "*0|n+2c1*0+2m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GEEidyetboKMpQxJtnecnErgnod": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<dependency>\n                <groupId>org.springframework.boot</groupId>\n                <artifactId>spring-boot-starter-data-redis</artifactId>\n</dependency>\n<dependency>\n                <groupId>org.redisson</groupId>\n                <artifactId>redisson</artifactId>\n                <version>3.17.7</version>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|8+8o*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PXjyddnxPoKqrVx0HrbcNyeOn7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "everysec：每秒钟写入磁盘一次，在性能和持久化方面做了很好的折中。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C3w7dBzLzoBr2ExSp4YcVgWMnAb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. 解决方案"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OeIwdgCyko83n5xTcLgcjxrVnyf": {
+   "type": "image",
+   "align": "left",
+   "src": "603cc643e6a55c1410e04a72.webp",
+   "width": 667,
+   "height": 391,
+   "caption": {}
+  },
+  "PgsQdOsPbojWK9xYRpvcl5CknGh": {
+   "type": "image",
+   "align": "left",
+   "src": "7242fa91148f197d6867fbbc.png",
+   "width": 563,
+   "height": 473,
+   "caption": {}
+  },
+  "Qsvmd8FTRocBSox3IEWcbfMLnQe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "Thread A: 获取锁(成功) → this.payOrderByBalance() [TX开始→扣款→markSuccess→MQ→TX提交] → 释放锁\nThread B: 获取锁(等待A释放) → 获取锁(成功) → getById(读到status=3) → 抛\"交易已支付或关闭\"\nThread C: 获取锁(等待A释放) → 获取锁(成功) → getById(读到status=3) → 抛\"交易已支付或关闭\""
+   },
+   "runs": {
+    "0": "*0|2+44*0+1u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SXRVdQt3BofzRnxGWhLcDpkMnic": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  redis:\n    host: 192.168.150.88\n    port: 6379\n    password: 123321\n    timeout: 5000"
+   },
+   "runs": {
+    "0": "*0|5+26*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EcutdVv8Voo02JxQWcZcgaUtnde": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.1. 简介"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "U10cdC4LKoQ6p2xdgIFc92gynWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存在误判，可以通过增加哈希算法个数降低误判率，不能完全避免误判。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ULLYder6nowh29xkZ2acdfVnnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ip：192.168.150.88"
+   },
+   "runs": {
+    "0": "*0*1+3*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WIRQdiHu6oD0wnxIXNMcCuY1nng": {
+   "type": "image",
+   "align": "",
+   "src": "357af97b5a39d63e68ef62b7.webp",
+   "width": 1072,
+   "height": 206,
+   "caption": {}
+  },
+  "BViOdrq2ioM2kRx9YJWcPLVrnyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GitHub地址： "
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "DotpdGRhPoT7RQxrw0Rcvhr1nmd": {
+   "type": "image",
+   "align": "",
+   "src": "119285df538670c426163ce6.webp",
+   "width": 1673,
+   "height": 151,
+   "caption": {}
+  },
+  "DqlYdLw2lo7o4oxrTXDcYNecnNh": {
+   "type": "image",
+   "align": "left",
+   "src": "43183ddb57708ff9cea62568.png",
+   "width": 421,
+   "height": 306,
+   "caption": {}
+  },
+  "GY2odMKifo9ZAVxBJG2cB6KZnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在使用Redisson分布式锁时，我们有没有指定存储到Redis中锁的有效期时间？如果有的话是多久？如果程序执行时间超出这个时间会怎么样？"
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+g*0*1+5*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KkADdtLfmoDDZexjoGPcyvICnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体操作如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ZgwpdVReYoaN6BxeV7OcYkHFnZc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.4. AI编码实现"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RvWEdzDuioBAqOxCJlkcdKNmnBT": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 架构说明"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ArTBd434ioqneCxmTWEcjkj6nrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HV7vdwzZTo1boAxF0XQcjnDvnWf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 分布式锁"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KMZ9du625o05efxO7RGcuyD1nEg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 说明"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "N2DbdYzAfoVu0KxhfB1cncV7ndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：数据hello通过哈希算法计算哈希值，假设得到的值为8，这个值就是存储到布隆过滤器下标值。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "NTcFdiQoOotRfsxqnApcm25nnqX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原理是，获取名为myLock的锁，其存储的是hash结构的数据，大key是myLock，小key是<uuid>:<threadId>，value是获取锁的次数，类似结构如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+6*0+n*0*1+6*0+6*0*1+h*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ChH1dm2x6oI0HDx35G5c4wUtnCh": {
+   "type": "callout",
+   "children": [
+    "Vwrud9OqTopkrFxmONDctJy6nae",
+    "GiOvdCYrno7uO4xCEKsclrtWnJb",
+    "WxJ9dFyp2oadWixrXvOcbgzkncg",
+    "JG4CdXUReojuQGxKrvWcxQq5ntu"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "KRk8dq6pWoBYfqxx7X0cJo41nzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述的配置，锁的有效期时间为10秒，10秒后锁会自动释放，不会续期。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "Kn7NdPxppoWYf4x8AYTc7Anunmc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 看门狗机制"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "UEdUdtkbfoUSrDxiTUjcIHvtnhf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "always：收到写命令就立即写入磁盘，最慢，但是保证完全的持久化。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BIuGd9y7Poq9FjxtIojcbYV3nEd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. Redis持久化"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DqTIdZHGJoe9LkxIrSIcexXUnJf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构建多级缓存，实现成本稍高"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KgJzduUWvoH3U2xYkDMcSCbxn9d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AOF：Append Only File 以文本文件的方式记录用户的每次操作，数据还原时候，读取AOF文件，模拟用户的操作，将数据还原。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q02bdw9vhonPYoxRwcicSTAgndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然Redis支持持久化，实际上，无论是RDB还是AOF，都并不能百分百的避免数据丢失。关键是现在只有一台服务器，持久化数据都是保存在这台服务器的磁盘上，假设这台服务器的磁盘损坏，数据仍然会全部丢失。 那这个问题该怎么解决呢？"
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "EI8rdcZ5goVqryxzqYpcaAIOnec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "情况2：Redis 实例宕机，大量请求进入数据库"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "KLqkdvQDJow9KKxmmnOc96f8nfg": {
+   "type": "image",
+   "align": "",
+   "src": "cd4a4d384a3e8ee6cc9046e6.webp",
+   "width": 575,
+   "height": 262,
+   "caption": {}
+  },
+  "Qal9du6SEomlbFxPWe2chFARnKd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 解决方案"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "C6gOdB2umodqH3x2dzicxiQyn9I": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现分布式锁，可以借助redis的SETNX命令完成，该命令设置值时，如果key不存在，为key设置指定的值，返回1，如果存在返回0，也就意味着相同的key只能设置成功一次，假设有多个线程同时设置值，只能有一个设置成功，这样就得到互斥的效果，也就可以达到锁的效果。"
+   },
+   "runs": {
+    "0": "*0+3o"
+   },
+   "styles": {}
+  },
+  "KlfZd5Fqfo7kaLxo043cf7dOnve": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.hmall.pay.config;\n\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.util.StrUtil;\nimport lombok.Data;\nimport org.redisson.Redisson;\nimport org.redisson.api.RedissonClient;\nimport org.redisson.config.Config;\nimport org.redisson.config.SingleServerConfig;\nimport org.springframework.boot.autoconfigure.data.redis.RedisProperties;\nimport org.springframework.boot.context.properties.EnableConfigurationProperties;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\nimport javax.annotation.Resource;\n\n@Data\n@Configuration\n@EnableConfigurationProperties(RedisProperties.class)\npublic class RedissonConfiguration {\n\n    @Resource\n    private RedisProperties redisProperties;\n\n    @Bean\n    public RedissonClient redissonSingle() {\n        var config = new Config();\n        var address = StrUtil.format(\"redis://{}:{}\", redisProperties.getHost(), redisProperties.getPort());\n        var serverConfig = config.useSingleServer().setAddress(address);\n        if (null != (redisProperties.getTimeout())) {\n            //设置持有时间\n            serverConfig.setTimeout(1000 * Convert.toInt(redisProperties.getTimeout().getSeconds()));\n        }\n        if (StrUtil.isNotEmpty(redisProperties.getPassword())) {\n            //设置密码\n            serverConfig.setPassword(redisProperties.getPassword());\n        }\n        //创建RedissonClient\n        return Redisson.create(config);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|15+14c*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U8jSdienvoFYKGxImQEcOylQnDe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2.2. AOF持久化时机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Wvehdc2jxoTEVcxjzIdcpShKnqd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. AOF方式"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "YegidXVN8ox9TYxqEwXcVSgwnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当主服务器接收到写操作时，它会将更新的数据同步到所有从服务器上，从而实现数据的复制。这样即使主服务器发生故障，从服务器仍然可以继续提供读操作，从而保证了系统的高可用性。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "BTOKdKbVUoq19yxV32zcOTKNnNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "持久化效率高,持久化的是内存中的数据"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Cpcddcmzco4fNvxIw9McYJRcnff": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_7QNmH4"
+  },
+  "Gb93ddq7EoRqFDxaqzQc61MdnAj": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  redis-master:\n    container_name: redis-master\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\"]\n    ports:\n      - \"16379:6379\"\n    environment:\n      - TZ=Asia/Shanghai\n    networks:\n      - redis-net\n\n  redis-slave1:\n    container_name: redis-slave01\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--slaveof\", \"redis-master\", \"6379\"]\n    ports:\n      - \"16380:6379\"\n    environment:\n      - TZ=Asia/Shanghai\n    networks:\n      - redis-net\n    depends_on:\n      - redis-master\n\n  redis-slave2:\n    container_name: redis-slave02\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--slaveof\", \"redis-master\", \"6379\"]\n    ports:\n      - \"16381:6379\"\n    environment:\n      - TZ=Asia/Shanghai\n    networks:\n      - redis-net\n    depends_on:\n      - redis-master\n\nnetworks:\n  redis-net:\n    driver: bridge"
+   },
+   "runs": {
+    "0": "*0|14+rx*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I3xNd4V8FomElDxk3KxcMtAanRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要将数据存入布隆过滤器中，才能判断是否存在，存入时要通过哈希算法计算数据的哈希值，通过哈希值确定存储到哪个位置。如下："
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "Kln2da12UoTG72xkwFicDrVHnuY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这里也能看出布隆过滤器的另外一个特性，哈希算法越多，误判率越低，但是所占用的空间越多，查询效率将越低。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "AJZVdgahMotrZYxiaOLcYVtGnQb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握Redis高可用（主从复制、哨兵模式）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+3*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LppndhOgxo0yECxmh7WcLzPMnrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以在Redisson的Config对象中设置锁的默认存时间：config.setLockWatchdogTimeout(10 * 1000);"
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+1*0*1+6*0+d*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PsSIdVFB4oYXNdxWgbVcJlppnmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redisson基于Redis，使用string类型数据，生成二进制数组进行存储，最大可用长度为：4294967294。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "S1xgdcnAaoZZ3VxmjFAcffkRneh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存储的二进制数据，1或0，不存储真实数据，空间占用比较小且安全。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "TzbPdFAbHoTipSxIFhwcoMvjnmk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "networks: 这是定义网络的部分。创建了一个名为redis-net的网络，用于连接主Redis容器。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+19"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BmindS8UVoVL3QxTC8sc954EnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis是一个支持持久化的内存数据库，支持两种持久化方式："
+   },
+   "runs": {
+    "0": "*0*1+5*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HDwcdH85Aoa2auxbm6Oc9hKOnBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 宕机测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "IklbdOVC1oq5RyxVIldcbB8lnOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用多线程模拟并发测试："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "PHMhdRf7po0haYxZRqac5cy6nOg": {
+   "type": "image",
+   "align": "left",
+   "src": "10e96d252979948309778089.png",
+   "width": 278,
+   "height": 65,
+   "caption": {}
+  },
+  "X0UjdGs3zo6mzzxFr8bc4EsLnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "services: 这是定义各个服务的部分。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MS20dws8goYjTxxxIiXcAm91nXc": {
+   "type": "bullet",
+   "children": [
+    "WcVodXEVXo61jLxVbR1cjtXxnPe",
+    "TbBodAuSHo7fasxGcuMcPMq8nbd"
+   ],
+   "align": "",
+   "text": {
+    "0": "Sentinel如何判断一个redis实例是否健康？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Zs32dLWvMo76QLx0b9GcNERenpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "计算key的插槽值："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "WcVodXEVXo61jLxVbR1cjtXxnPe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每隔1秒发送一次ping命令，如果超过一定时间没有响应则认为是主观下线"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "PkvVdA17poS3RExhYm6cXcOUnub": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.10. 总结"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "WGxedAHWtoFPZpxv59vcZTxlnVd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高可扩"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "PUbSdvfuToThLMxD4KKccQnxnQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis单节点上的内存占用不要太大，减少RDB导致的过多磁盘IO。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "SSh0dRxKWoBqCVxe8yEcvGBen7c": {
+   "type": "ordered",
+   "children": [
+    "LOPjdLCUMou4fExUFFzc0yYanze",
+    "StHxdMmRJov8AixTFd6cPu7In5f",
+    "XWY5dwXn3oTAipxuuZXcSR45nFh",
+    "BrbIdFJUnoM5ajxjnWqcQCnvn5e",
+    "VDT2dstUiojLfyxLMaWcmwAdnLg"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "将这个节点上的所有插槽转移到其他节点上"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Bb4ldGlEBoY2nIx0v4ecSAzsnMd": {
+   "type": "image",
+   "align": "",
+   "src": "10c323f1d2bea572e6c3d638.webp",
+   "width": 819,
+   "height": 616,
+   "caption": {}
+  },
+  "JnuVdvAsJoY2x8x5OKJcINDjnCP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再次查看集群信息："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VXiZdH8GxoiZDkxm9j7cxDbwnKd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "### 开始组建3m3s集群\nroot@itheima:/data# redis-cli --cluster create --cluster-replicas 1 192.168.150.88:7001 192.168.150.88:7002 192.168.150.88:7003 192.168.150.88:7004 192.168.150.88:7005 192.168.150.88:7006\n>>> Performing hash slots allocation on 6 nodes...\n\n#这里显示出有3个master\nMaster[0] -> Slots 0 - 5460 \nMaster[1] -> Slots 5461 - 10922\nMaster[2] -> Slots 10923 - 16383\n\n#下面显示出，每个master都有一个slave\nAdding replica 192.168.150.88:7005 to 192.168.150.88:7001\nAdding replica 192.168.150.88:7006 to 192.168.150.88:7002\nAdding replica 192.168.150.88:7004 to 192.168.150.88:7003\n>>> Trying to optimize slaves allocation for anti-affinity\n[WARNING] Some slaves are in the same host as their master\nM: 5aa1c529c5c0a678f9485231bdfa5adf4c4e6725 192.168.150.88:7001\n   slots:[0-5460] (5461 slots) master\nM: fabf507eb9a5d56ddea7178949e615ad08e129fd 192.168.150.88:7002\n   slots:[5461-10922] (5462 slots) master\nM: 9f7f8dc0e5ebec323aa74054812e55a925dd3ec1 192.168.150.88:7003\n   slots:[10923-16383] (5461 slots) master\nS: 1b03fbd9a6dd1a56a42b78d89cbe20a879ba452c 192.168.150.88:7004\n   replicates 5aa1c529c5c0a678f9485231bdfa5adf4c4e6725\nS: 7300b3def5f84a11824f50947c293375db093134 192.168.150.88:7005\n   replicates fabf507eb9a5d56ddea7178949e615ad08e129fd\nS: e7da8edb63bcd470de69f9088e4582b3efd7223f 192.168.150.88:7006\n   replicates 9f7f8dc0e5ebec323aa74054812e55a925dd3ec1\nCan I set the above configuration? (type 'yes' to accept): yes  ###这里输入yes，继续\n>>> Nodes configuration updated\n>>> Assign a different config epoch to each node\n>>> Sending CLUSTER MEET messages to join the cluster\nWaiting for the cluster to join\n.\n>>> Performing Cluster Check (using node 192.168.150.88:7001)\nM: 5aa1c529c5c0a678f9485231bdfa5adf4c4e6725 192.168.150.88:7001\n   slots:[0-5460] (5461 slots) master\n   1 additional replica(s)\nM: fabf507eb9a5d56ddea7178949e615ad08e129fd 192.168.150.88:7002\n   slots:[5461-10922] (5462 slots) master\n   1 additional replica(s)\nS: 7300b3def5f84a11824f50947c293375db093134 192.168.150.88:7005\n   slots: (0 slots) slave\n   replicates fabf507eb9a5d56ddea7178949e615ad08e129fd\nS: 1b03fbd9a6dd1a56a42b78d89cbe20a879ba452c 192.168.150.88:7004\n   slots: (0 slots) slave\n   replicates 5aa1c529c5c0a678f9485231bdfa5adf4c4e6725\nS: e7da8edb63bcd470de69f9088e4582b3efd7223f 192.168.150.88:7006\n   slots: (0 slots) slave\n   replicates 9f7f8dc0e5ebec323aa74054812e55a925dd3ec1\nM: 9f7f8dc0e5ebec323aa74054812e55a925dd3ec1 192.168.150.88:7003\n   slots:[10923-16383] (5461 slots) master\n   1 additional replica(s)\n[OK] All nodes agree about slots configuration.\n>>> Check for open slots...\n>>> Check slots coverage...\n[OK] All 16384 slots covered.  #插槽分配完成，集群搭建完成\n\n###查看集群信息，可以看到3m有插槽，3s没有分配插槽\n\nroot@itheima:/data# redis-cli -p 7001\n127.0.0.1:7001> CLUSTER NODES\nfabf507eb9a5d56ddea7178949e615ad08e129fd 192.168.150.88:7002@17002 master - 0 1706364876549 2 connected 5461-10922\n7300b3def5f84a11824f50947c293375db093134 192.168.150.88:7005@17005 slave fabf507eb9a5d56ddea7178949e615ad08e129fd 0 1706364874504 2 connected\n1b03fbd9a6dd1a56a42b78d89cbe20a879ba452c 192.168.150.88:7004@17004 slave 5aa1c529c5c0a678f9485231bdfa5adf4c4e6725 0 1706364875527 1 connected\ne7da8edb63bcd470de69f9088e4582b3efd7223f 192.168.150.88:7006@17006 slave 9f7f8dc0e5ebec323aa74054812e55a925dd3ec1 0 1706364874000 3 connected\n9f7f8dc0e5ebec323aa74054812e55a925dd3ec1 192.168.150.88:7003@17003 master - 0 1706364875000 3 connected 10923-16383\n5aa1c529c5c0a678f9485231bdfa5adf4c4e6725 192.168.150.88:7001@17001 myself,master - 0 1706364872000 1 connected 0-5460\n127.0.0.1:7001>\n\n\n###测试集群是否可用\nroot@itheima:/data# redis-cli -p 7001 -c\n127.0.0.1:7001> set abc 123\n-> Redirected to slot [7638] located at 192.168.150.88:7002\nOK\n192.168.150.88:7002> get abc\n\"123\"\n192.168.150.88:7002> "
+   },
+   "runs": {
+    "0": "*0|25+2v8*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "D9dfdq10FomM6UxPloIc8TTNnPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当从节点断线或者延迟较大时，主节点会将数据保存在复制积压区中，以便在从节点重新连接后能够进行部分重同步。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "EGWhd4ix7owJKgx3CQ5cTcjPnzb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述配置文件中的--cluster-enabled参数表示开启cluster集群功能"
+   },
+   "runs": {
+    "0": "*0+8*0*1+h*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W9pPdna0qoK8dyxrlrRco8aTn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在可能有人在想，那要是主节点和从节点同时宕机了呢？ 数据这不还是会丢吗？  首先服务器宕机的问题本身出现的几率就非常低，并且采用合理的部署方式，如异地部署。 主节点和从节点同时宕机的几率更是微乎其微的。"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "CLuSdWeXDoyNhRxMCJmcmBkZn6f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6. 删除集群节点"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QH2bdW9i9oZoGqxSSGUcxra7nbg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel monitor mymaster 172.27.0.2 6379 2: Sentinel实例监视名为mymaster的Redis主服务器。172.27.0.2是主服务器的IP地址，6379是主服务器的端口号，2表示在主服务器不可用时，需要多少个Sentinel同意主服务器不可用才能进行故障转移。"
+   },
+   "runs": {
+    "0": "*0*1*2+17*0+36"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UPafdN6jgo6SkZxn9QUcUJdBnff": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "故障转移"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WAPodWbAnobBduxaamycpt6enAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体操作："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "KTYfdvXHRo8qMYx6873cEJ6Anae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dir \"/usr/local/sentinel\": 指定了Redis Sentinel实例的工作目录，即Redis Sentinel将在/usr/local/sentinel目录下存储持久化数据和日志文件。"
+   },
+   "runs": {
+    "0": "*0*1*2+p*0+27"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S8GDdhpiNoL5vzxRRzxcdCFonKd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分片集群： 为了解决单机Redis容量有限的问题，将数据按一定的规则分配到多台机器，内存/QPS不受限于单机，提高并发量。 "
+   },
+   "runs": {
+    "0": "*0+1p*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IemOdEGL8ou72Kxgy8jcRkwDnfh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 搭建集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EdA6dLHNqoDmnmxRjj7clRz4n7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步：创建新的redis节点，名为redis04，端口为7011："
+   },
+   "runs": {
+    "0": "*0+i*0*1+7*0+4*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GvahdDMw1oJCbvxWCi9cBUminVh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4. 搭建哨兵集群"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Xvhadjnl2oWWYtxb1ZrcN2jsnhe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "EIPUdEWvjoyZFexvcH0cG5PDnje": {
+   "type": "bullet",
+   "children": [
+    "KRR6dhwPDo7dxrxdibJcnrDHnMh",
+    "DAGLdo4cXoxF76xIMRzclq3onUd"
+   ],
+   "align": "",
+   "text": {
+    "0": "主从和哨兵可以解决高可用、高并发读的问题。但是依然有两个问题没有解决："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "JzeKd0dryowe81xpj94cpKhbnZc": {
+   "type": "bullet",
+   "children": [
+    "W6WedokdToF92axSWTzcXRChnNC"
+   ],
+   "align": "",
+   "text": {
+    "0": "如果不满足上一条情况，整个key都是有效部分；"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "V0cbdB8QDo6icexXarAcDkMhnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，发现16381节点的数据已经同步，是2条数据了："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "HCWddiG3jozAOmxdYqxcYtN4ngc": {
+   "type": "bullet",
+   "children": [
+    "BiyKdClcjopXfHxLglQcZ4SxnZe",
+    "QIlLdX6YyoY7kGxoTHKcwwxlnyd",
+    "XgL8diAFMoc0tHxP8JmcpzdgnQS"
+   ],
+   "align": "",
+   "text": {
+    "0": "故障转移步骤有哪些？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "H4HLd4rsGoTVJpxepq4cDpFUnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依然使用docker-compose搭建，具体的文件内容如下："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "LmmrdY3qAo3Jfdx9RyHclGeFnCe": {
+   "type": "image",
+   "align": "",
+   "src": "6a471c9eaa52a6caa669e4e4.webp",
+   "width": 1889,
+   "height": 243,
+   "caption": {}
+  },
+  "QUmBdf7MMoNplKxoFeLceE9qnfh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel给备选的slave1节点发送slaveof no one命令，让该节点成为master"
+   },
+   "runs": {
+    "0": "*0*1+8*0+e*0*1+e*0+9*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S6EJdt3yWoy3tfxpLnKcD6gQn5d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "slave执行接收到的命令，保持与master之间的同步"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "SRRMdqz4soDdLXxdv9wcivuhncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试集群："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "W3AGdy4VnowTLoxA5fHcug32nXe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.8.3. 测试master节点宕机"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "WLY9dpSXTozwJbxb7PSc85n1nGe": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /itheima/redis/cluster/3m/redis04\ndocker-compose down\n\ncd /itheima/redis/cluster/3m\ndocker-compose down\n\n#目前已经有容器运行了\n[root@itheima 3m]# docker ps\nCONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES\n[root@itheima 3m]# "
+   },
+   "runs": {
+    "0": "*0|9+64*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "D081dg6ydogWilxFtWocoIxKntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "16381节点依然不能写入数据："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XgL8diAFMoc0tHxP8JmcpzdgnQS": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改故障节点配置，添加slaveof 新master"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Fs7Yd6AyMoqUVmxcYEFcLXvInKc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "监控：Sentinel 会不断检查您的master和slave是否按预期工作"
+   },
+   "runs": {
+    "0": "*0*1+3*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QDgFdXNnrovw6Hxy1tncmHnJnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Qq5zdHGDAoCcP5x7YlAcqhTOnUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "port 26379: 指定了Redis Sentinel实例监听的端口号。"
+   },
+   "runs": {
+    "0": "*0*1*2+a*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RkQfd76asovKhWxtiYDcFnDAnQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先将一主两从Redis集群启动起来："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Z0YMdkCl4ouRkqxSuXkc5YEgnbc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "接收命令set abc 123"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "BlicdcfDKooTpXxnXLxcKVxCnZd": {
+   "type": "image",
+   "align": "",
+   "src": "100106715726d19d3974a203.webp",
+   "width": 1558,
+   "height": 270,
+   "caption": {}
+  },
+  "NGk3dPCs5oT881xXV6Vcr2ISnFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "执行命令redis-cli --cluster del-node 192.168.150.88:7001 {节点id}"
+   },
+   "runs": {
+    "0": "*0+4*0*1+1j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OKSkdT2Jqoo3TExLDspcbADfnZe": {
+   "type": "bullet",
+   "children": [
+    "Hkj0d9bLfoSuV2xUpeacZXU5nae",
+    "XWc6dcOPMoJLhCxnDVhcmDrInef"
+   ],
+   "align": "",
+   "text": {
+    "0": "简述全量同步和增量同步区别？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Own6dkW4foBBI3xNnpTcI5Xinge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel down-after-milliseconds mymaster 30000: 指定了在多少毫秒内没有从主服务器收到心跳时，Sentinel将主服务器标记为不可用。"
+   },
+   "runs": {
+    "0": "*0*1*2+1b*0+18"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XlZ1d4rNFofSHwxPNL6cTojBnih": {
+   "type": "bullet",
+   "children": [
+    "LViBdVmDtoWVJ4xrTB5c5Fj7nkh"
+   ],
+   "align": "",
+   "text": {
+    "0": "如果key中包含了{符号，且在{符号后存在}符号，并且{和}之间至少有一个字符，则有效部分是指{和}之间的部分；"
+   },
+   "runs": {
+    "0": "*0+9*0*1+1*0+5*0*1+1*0+5*0*1+1*0+5*0*1+1*0+1*0*1+1*0+h*0*1+1*0+1*0*1+1*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AqAKdlmSLoRDORxnPSCcIlqwnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全量同步的流程："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "GGyGddJO5ojSJxxiLPpcUc2Qnmc": {
+   "type": "image",
+   "align": "left",
+   "src": "1260f9c3723a32b2b26e2153.png",
+   "width": 463,
+   "height": 69,
+   "caption": {}
+  },
+  "IupQdDoRZob7uxxiRezciEZgnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过cluster nodes命令可以查看当前集群的信息："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "SXprdkRsBoHHUaxWhMCcSBvJnuc": {
+   "type": "image",
+   "align": "left",
+   "src": "e935d0f7b2bb3c1175d27320.webp",
+   "width": 1875,
+   "height": 196,
+   "caption": {}
+  },
+  "XwyBd30fko1bKsxUgBocV9a3nlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "slave节点第一次连接master节点时"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FckAdOIi0oMakPxCqxYcxMmhnlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的操作："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Iz21d1xAFojW4BxK6ptcfCGBnGl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "故障机制："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MgLrdhLBcoKrR6x0xxhc2eO7n7e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "集群中的节点只能使用0号数据库，如果执行SELECT切换数据库会提示错误。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "U2Yudna9KoD9vMx6zyoc9r2Vn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在将16381的主节点设置成16380节点："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "ZiyhdTUz1oetiUx0kotcmg7znNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis的集群+主从架构如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "GnQtdKDyJo7ONbxySH9cZN80nFf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KRR6dhwPDo7dxrxdibJcnrDHnMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "海量数据存储问题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "VoaKdjIeqoNEltxry7Zcshsan9f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通知"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "IZdmdWrCbobrPlxPeUwc57jfnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看集群信息，发现7002的节点断开连接："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "DAGLdo4cXoxF76xIMRzclq3onUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高并发写的问题"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "EUn7dKCaRoIHbExdcM1ci3uXnVg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后判断slave节点的slave-priority值，越小优先级越高，如果是0则永不参与选举"
+   },
+   "runs": {
+    "0": "*0+4*0*1+5*0+3*0*1+e*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EzVtdHIsqoTlpTxSsyBc5SxCnpc": {
+   "type": "bullet",
+   "children": [
+    "KXcqdabcBo0l5JxQAzhcw03unTh",
+    "D9dfdq10FomM6UxPloIc8TTNnPg"
+   ],
+   "align": "",
+   "text": {
+    "0": "适当提高repl_baklog的大小，发现slave宕机时尽快实现故障恢复，尽可能避免全量同步。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+b*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GybcdiSb8ojOV1xOJrHcuaQHnDh": {
+   "type": "image",
+   "align": "",
+   "src": "fb02530a31925723dc99bd40.webp",
+   "width": 1483,
+   "height": 616,
+   "caption": {}
+  },
+  "MZ07diRluoIp37xh8w5cmVfpnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么情况？？(error) MOVED 7638 192.168.150.88:7002"
+   },
+   "runs": {
+    "0": "*0+6*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OCdbdin1zoYsynxr47ScnOh8nWf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "master将完整内存数据生成RDB，发送RDB到slave"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "VSirduFdBoYF46x7TlEc38YjnTe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "也就是集群+主从复制架构，来解决容量问题和高可用问题"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Br2BdZCybozfbUxQqwick610nHd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel parallel-syncs mymaster 1: 指定了在进行故障转移时，可以向新的主服务器并行同步的从服务器数量。"
+   },
+   "runs": {
+    "0": "*0*1*2+y*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M9nFdEINooJXtMxvOdnccWOtnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主观下线：如果某sentinel节点发现某实例未在规定时间响应，则认为该实例主观下线。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QWiydUl9Jo41VAx2kQCc9Bkwn8e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高可用"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ulvidp6ueoMAjkxLfBncKtGCn6s": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分片解决了什么问题："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "W6WedokdToF92axSWTzcXRChnNC": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "key=hello_itcast的有效部分是全部"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "WAr6d4ypGoVpm5xIrVrcIBaUnGf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 实现故障转移"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Yfn0dEN4YoYSs5xAimacQaT5ngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "恢复master服务，可以看到原来的master变成了slave："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Jz5Zd2Hyqo8L4WxSKWDcAZYznSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果集群中的某一节点宕机会出现什么状况？我们这里假设7002宕机。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "OVyhdncVho6cA6xtqPncBWCmnEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为abc的hash槽信息是在7002上，现在使用redis-cli连接的7001，无法完成set操作，需要客户端跟踪重定向。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+3*0+1*0*1+4*0+5*0*1+4*0+i*0*1+4*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U78wdhH82oEBjVxTp4CcK3fEnGv": {
+   "type": "image",
+   "align": "",
+   "src": "b1a6eb6475328702840cd72c.webp",
+   "width": 1176,
+   "height": 490,
+   "caption": {}
+  },
+  "GdIwdUyRbopEQex4OhHcl0OOn6f": {
+   "type": "image",
+   "align": "",
+   "src": "f82157c19ccfa21e2ee1fc42.webp",
+   "width": 1425,
+   "height": 400,
+   "caption": {}
+  },
+  "JsDId6CWiotRjmxjELScFdAInAf": {
+   "type": "image",
+   "align": "left",
+   "src": "8736b6636c0d7e6589331ed3.png",
+   "width": 250,
+   "height": 121,
+   "caption": {}
+  },
+  "NGf7dGzJQozrypx5tFGcqm6QnPe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在master中配置repl-diskless-sync yes启用无磁盘复制，可以直接从主节点的内存中读取数据，避免全量同步时的磁盘IO。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+m*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RkhgdzZ4uoqUuOxTVZccuQ13nCd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  redis04:\n    container_name: redis04\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7011\", \"--cluster-enabled\", \"yes\"]\n    network_mode: \"host\"\n    environment:\n      - TZ=Asia/Shanghai"
+   },
+   "runs": {
+    "0": "*0|7+73*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V5qHd1XwwouqJpxOXRrc6h1ined": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群中的slave节点宕机，集群可以正常使用吗？下面，一起来测试一下："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "YqZmdo2peoDN9LxkhtHcAYDUnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用集群需要注意的事项："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GSmldlGBIoKlQSxVEmJcVXD3n9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该信息反映出了集群中的每个节点的id、身份、连接数、插槽数等。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "PpWSdfbkConsvExkmePcF9FunOe": {
+   "type": "image",
+   "align": "",
+   "src": "82272bcbd2b8bbaf68e9f4f3.webp",
+   "width": 885,
+   "height": 372,
+   "caption": {}
+  },
+  "VDT2dstUiojLfyxLMaWcmwAdnLg": {
+   "type": "image",
+   "align": "",
+   "src": "9736bf2f61271590157ed142.webp",
+   "width": 1899,
+   "height": 249,
+   "caption": {}
+  },
+  "BdeSd8SeAoGeb0xz8Krc1lNsnZg": {
+   "type": "callout",
+   "children": [
+    "Iz21d1xAFojW4BxK6ptcfCGBnGl",
+    "WvKxdABEKorRtzxnqkfcLGFmnZf",
+    "CqLddvE0eo7XasxxauScpwoAnfz",
+    "I6B3dV2r4om0hzx43gAccnZ3nzc",
+    "J4J3dwh08ow8j4xQmlYctgDcned",
+    "Og8LdhLefoHKUXxgMCqcPO7KnWf"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "BiyKdClcjopXfHxLglQcZ4SxnZe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先选定一个slave作为新的master，执行slaveof no one"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Ms5QdT4b7oTfW3xu7gWcnX4Tnld": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  redis01:\n    container_name: redis01\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7001\", \"--cluster-enabled\", \"yes\"]\n    network_mode: \"host\"\n    environment:\n      - TZ=Asia/Shanghai\n  redis02:\n    container_name: redis02\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7002\", \"--cluster-enabled\", \"yes\"]\n    network_mode: \"host\"\n    environment:\n      - TZ=Asia/Shanghai\n  redis03:\n    container_name: redis03\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7003\", \"--cluster-enabled\", \"yes\"]\n    network_mode: \"host\"\n    environment:\n      - TZ=Asia/Shanghai"
+   },
+   "runs": {
+    "0": "*0|l+m3*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UK0PdcUFwoLlkrxnI93cHy1GnIf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后，sentinel将故障节点标记为slave，当故障节点恢复后会自动成为新的master的slave节点"
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+8*0*1+5*0+g*0*1+6*0+1*0*1+5*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XRsudeG1Jo1P7axoxDIcBxW2nG9": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "master节点判断replid，发现不一致，拒绝增量同步"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "BF6hdKI8GoDAKmxAtKocncmSnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行记录如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Xdhid92tmoUr0sxmsvjcsU88nNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在16380节点查询主从信息，发现只有1个从节点："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Ua9WdrQjLoZY7axAgDucZfNynNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel deny-scripts-reconfig yes: 这个配置参数指示Sentinel是否允许通过脚本修改配置。将其设置为yes可以增加安全性，避免在运行时动态修改配置。"
+   },
+   "runs": {
+    "0": "*0*1*2+y*0+1o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mlb1dEvnboRYeOxRnyichtISnPe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "多键的命令操作（如MGET、MSET），如果每个键都位于同一个节点，则可以正常支持，否则会提示错误。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "NSWjdrSbFoo8Wtx54cucKwnlnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先将上面搭建的redis节点删除："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "CAC6daLMMoh74FxIBfScSBG2nEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群中有多个master，每个master保存不同数据"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "G4GidD4OmoGC0Rx2I00cozHEnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想要删除集群节点中的某一个节点，需要严格执行2步："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Glrod9waZoUGHmx7oRtcW9aynMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "开始搭建集群："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QDudd7KhCoyJLNxUmZNcKSeFnyg": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "port 26379\nsentinel monitor mymaster 172.27.0.2 6379 2\nsentinel down-after-milliseconds mymaster 30000\nsentinel parallel-syncs mymaster 1\nsentinel failover-timeout mymaster 180000\nsentinel deny-scripts-reconfig yes\ndir \"/usr/local/sentinel\""
+   },
+   "runs": {
+    "0": "*0|6+5z*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XWY5dwXn3oTAipxuuZXcSR45nFh": {
+   "type": "image",
+   "align": "",
+   "src": "55fe2b6d66dd5b264df182cf.webp",
+   "width": 1276,
+   "height": 702,
+   "caption": {}
+  },
+  "ZcwGdMSo1oNUaBxzYjWcigchnab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是有效部分？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "DYogdSkREoMOkjx64LacGOgHnXd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 数据同步原理"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "H1jwddO9co54rMxG7MocWah7nGf": {
+   "type": "image",
+   "align": "left",
+   "src": "2971fb89c23733247a56fdd8.webp",
+   "width": 715,
+   "height": 144,
+   "caption": {}
+  },
+  "HnQ5dhjPpoJCu5xjq1LcST0gnog": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群把所有的物理节点映射到[0-16383] slot（插槽）上，cluster 负责维护 node <-> slot <-> value  "
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "Iz5UdwNYZorqaExJIcMcnCxsneg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "查看集群信息，发现已经没有7011这个节点了"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "L0erddELoo2HpqxGKWCcpckXnqb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.8.2. 测试slave节点宕机"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "QlMidWiiuotZCVxnvczcNEeNnAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主从模式：读写分离，负载均衡，一个Master可以有多个Slaves"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "UHWUdcIJfor538x8jFdcI7gNnCf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过network_mode参数指定容器使用host网络模式，目的是可以通过宿主机的ip地址进行搭建集群，宿主机的ip地址为：192.168.150.88"
+   },
+   "runs": {
+    "0": "*0+2*0*1+c*0+8*0*1+4*0+1f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CPn4ddUPkok5UcxqgOzcccl8nVg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "### 停止redis02节点\n\n[root@itheima 3m3s]# docker stop redis02 \nredis02\n[root@itheima 3m3s]# docker compose ps\nNAME      IMAGE                                                   COMMAND                   SERVICE   CREATED          STATUS              PORTS\nredis01   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis01   15 minutes ago   Up 15 minutes       \nredis03   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis03   15 minutes ago   Up 15 minutes       \nredis04   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis04   15 minutes ago   Up 15 minutes       \nredis05   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis05   15 minutes ago   Up 15 minutes       \nredis06   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis06   15 minutes ago   Up About a minute\n\n\n###进入容器查看集群信息\n[root@itheima 3m3s]# docker exec -it redis01 bash\nroot@itheima:/data# redis-cli -p 7001 -c\n127.0.0.1:7001> CLUSTER NODES\nf056e0324e98d121861f7eea92002003f1458995 192.168.150.88:7003@17003 master - 0 1782570198760 3 connected 10923-16383\n2c1a5e97a2aa962dc0488dcca61872e0608236ab 192.168.150.88:7006@17006 slave a7af0aec6575cdf146362cb691954b881f93c146 0 1782570199766 1 connected\n28520a117f7fc3d9171ac5ccd58a09e4885583cb 192.168.150.88:7004@17004 master - 0 1782570199000 7 connected 5461-10922\n1394a7bf5084b5f259382df9ddcb88cd90d93d3d 192.168.150.88:7005@17005 slave f056e0324e98d121861f7eea92002003f1458995 0 1782570198000 3 connected\n06710a919b17b49c167c9a40676190d15e5b3eec 192.168.150.88:7002@17002 master,fail - 1782570060800 1782570057782 2 disconnected\na7af0aec6575cdf146362cb691954b881f93c146 192.168.150.88:7001@17001 myself,master - 0 1782570197000 1 connected 0-5460\n\n\n### 可以看到，原7002的节点处于fail状态，不可用，原来7004为slave，现在升级为master，并且分配了5461-10922插槽\n\n### 下面测试集群是否可用，发现集群依然可用，说明此集群处于高可用状态\n127.0.0.1:7001> get abc\n-> Redirected to slot [7638] located at 192.168.150.88:7004\n\"123\"\n192.168.150.88:7004> get aa\n-> Redirected to slot [1180] located at 192.168.150.88:7001\n\"11\"\n192.168.150.88:7001> \n\n\n### 将redis02恢复，进行测试\n[root@itheima 3m3s]# docker start redis02\n\n[root@itheima 3m3s]# docker compose ps\nNAME      IMAGE                                                   COMMAND                   SERVICE   CREATED          STATUS          PORTS\nredis01   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis01   19 minutes ago   Up 19 minutes   \nredis02   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis02   19 minutes ago   Up 4 seconds    \nredis03   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis03   19 minutes ago   Up 19 minutes   \nredis04   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis04   19 minutes ago   Up 19 minutes   \nredis05   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis05   19 minutes ago   Up 19 minutes   \nredis06   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis06   19 minutes ago   Up 5 minutes\n\n###进入容器查看集群信息\n[root@itheima 3m3s]# docker exec -it redis01 bash\nroot@itheima:/data# redis-cli -p 7001 -c\n127.0.0.1:7001> CLUSTER NODES\nf056e0324e98d121861f7eea92002003f1458995 192.168.150.88:7003@17003 master - 0 1782570345000 3 connected 10923-16383\n2c1a5e97a2aa962dc0488dcca61872e0608236ab 192.168.150.88:7006@17006 slave a7af0aec6575cdf146362cb691954b881f93c146 0 1782570344000 1 connected\n28520a117f7fc3d9171ac5ccd58a09e4885583cb 192.168.150.88:7004@17004 master - 0 1782570346726 7 connected 5461-10922\n1394a7bf5084b5f259382df9ddcb88cd90d93d3d 192.168.150.88:7005@17005 slave f056e0324e98d121861f7eea92002003f1458995 0 1782570344000 3 connected\n06710a919b17b49c167c9a40676190d15e5b3eec 192.168.150.88:7002@17002 slave 28520a117f7fc3d9171ac5ccd58a09e4885583cb 0 1782570346000 7 connected\na7af0aec6575cdf146362cb691954b881f93c146 192.168.150.88:7001@17001 myself,master - 0 1782570342000 1 connected 0-5460\n\n127.0.0.1:7001>\n\n### 可以看到，原7002节点由master变为slave，7004依然是master，所有的节点恢复正常状态"
+   },
+   "runs": {
+    "0": "*0|1q+36v*0+1k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NlOtdDbGPoqsR0xpYsNc8E6VnzP": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5. 新增集群节点"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "D6mAd2NYeoNOt5xBQf7cMHwWnbb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 哨兵模式"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "J3PZdIZbkoF8X4xetsVcLwxGnKc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "offset：偏移量，随着记录在repl_baklog中的数据增多而逐渐增大。slave完成同步时也会记录当前同步的offset。如果slave的offset小于master的offset，说明slave数据落后于master，需要更新。"
+   },
+   "runs": {
+    "0": "*0*1*2+6*0+35"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PSqtdcDsSoiffsxGDEEc0MFsnle": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个master都可以有多个slave节点"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Cg4IdmypxoAosLx2bRucc7AdnTQ": {
+   "type": "image",
+   "align": "",
+   "src": "3ad02a2ee17e06a32549763a.webp",
+   "width": 1230,
+   "height": 342,
+   "caption": {}
+  },
+  "HgYFdt7nOogFpvx86EjcyLPznug": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当该节点（master）宕机后，集群会将该节点的从数据库（slave）转变为（master）继续完成集群服务；"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "JKimdg2QXofJ5GxkJ70ce7LVnhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依然使用docker-compose搭建集群："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "VWJvdz0QwoS0oNxgAivcivhon4g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "X9YCdIOrVowV20xKZkPc6PeSnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群将16384个插槽平均分配给了N个节点。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "B1qTddXfVoadjCxN0RZcCWHqnic": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  redis-sentinel1:\n    container_name: redis-sentinel1\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-sentinel\", \"/usr/local/sentinel/sentinel.conf\"]\n    ports:\n      - \"26379:26379\"\n    environment:\n      - TZ=Asia/Shanghai\n    volumes:\n      - /itheima/redis/sentinel/s1:/usr/local/sentinel\n\n  redis-sentinel2:\n    container_name: redis-sentinel2\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-sentinel\", \"/usr/local/sentinel/sentinel.conf\"]\n    ports:\n      - \"26380:26380\"\n    environment:\n      - TZ=Asia/Shanghai\n    volumes:\n      - /itheima/redis/sentinel/s2:/usr/local/sentinel\n\n  redis-sentinel3:\n    container_name: redis-sentinel3\n    image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n    command: [\"redis-sentinel\", \"/usr/local/sentinel/sentinel.conf\"]\n    ports:\n      - \"26381:26381\"\n    environment:\n      - TZ=Asia/Shanghai\n    volumes:\n      - /itheima/redis/sentinel/s3:/usr/local/sentinel\nnetworks:\n  default:\n    external:\n      name: ms_redis-net"
+   },
+   "runs": {
+    "0": "*0|10+sz*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZnsMdjd6loA5k0x5P4xc3CFFnvc": {
+   "type": "bullet",
+   "children": [
+    "Ai30doskRobn9TxOSKecNdG5nfh"
+   ],
+   "align": "",
+   "text": {
+    "0": "什么时候执行增量同步？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZvLvdIZNYoi5nnxvqMMc25tTnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，16381节点只有一条数据："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "R1Prda66po9YZ1x2jxsczv4ynxd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "slave节点断开时间太久，repl_baklog中的offset已经被覆盖时"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "QIlLdX6YyoY7kGxoTHKcwwxlnyd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后让所有节点都执行slaveof 新master"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "BF3PdDnEAoFdK2x6ysuc28nWnsh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "slave节点请求增量同步"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "H7tbd0STPo1XRCxGhrlc8nbknvc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "将该节点加入到集群中"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "QoE9dggjAoxKLuxbfJnc76sVnVf": {
+   "type": "image",
+   "align": "left",
+   "src": "40cc5b822803a599d03fbfc3.png",
+   "width": 214,
+   "height": 131,
+   "caption": {}
+  },
+  "XNvHdUIqcoEhXhx4I0Ic6fNVnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦发现master故障，sentinel需要在slave中选择一个作为新的master，选择依据是这样的："
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+3*0*1+8*0+h*0*1+6*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "L5pddzQfZoLtvDxuEIuc0ntqnvh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "root@itheima:/data# redis-cli -p 7001\n127.0.0.1:7001> CLUSTER NODES\nd4552cab58710688ff0f42ed231c579a06e190db 192.168.150.88:7011@17011 master - 0 1782568571000 4 connected 0-199\n6e40454311e6718f2ebc0c1a429161121ea44145 192.168.150.88:7002@17002 master - 0 1782568571165 2 connected 5461-10922\neeec58d3d0ad2c15b84b257ee811b444494d31eb 192.168.150.88:7003@17003 master - 0 1782568572171 3 connected 10923-16383\n64248641a8b5da12e99b4b6a594c0c7b77090bea 192.168.150.88:7001@17001 myself,master - 0 1782568570000 1 connected 200-5460\n127.0.0.1:7001>\n\n#可以看到，7011节点分配了200个插槽"
+   },
+   "runs": {
+    "0": "*0|8+f6*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U0fCda3Eko2kbBxywohcbSdxnLd": {
+   "type": "image",
+   "align": "",
+   "src": "717ed30503171ed2042e6fcc.webp",
+   "width": 796,
+   "height": 512,
+   "caption": {}
+  },
+  "S29UdoT6zowXqSxOuBVclA85nIg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.8. 高可用集群架构"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "L1fidkdxYoX6Sex904scq5Usnte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先会判断slave节点与master节点断开时间长短，如果超过指定值（down-after-milliseconds * 10）则会排除该slave节点"
+   },
+   "runs": {
+    "0": "*0+5*0*1+5*0+3*0*1+6*0+g*0*1+u*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H1UhduKD2oEn6fxhR1hcTPv8ncd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "监控"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "I56rdHpelozP0zx5ZS1cNC7injb": {
+   "type": "bullet",
+   "children": [
+    "CAC6daLMMoh74FxIBfScSBG2nEc",
+    "PSqtdcDsSoiffsxGDEEc0MFsnle",
+    "Wzd7dWQETomFQfxgtCJcOVGFnwc",
+    "YYaBdHPZnowOhJxYOLec6VDIn4f",
+    "HnQ5dhjPpoJCu5xjq1LcST0gnog"
+   ],
+   "align": "",
+   "text": {
+    "0": "使用分片集群可以解决上述问题，分片集群特征："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "I6B3dV2r4om0hzx43gAccnZ3nzc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当集群中的节点超过半数认为该目标节点疑似下线，那么该节点就会被标记为下线；"
+   },
+   "runs": {
+    "0": "*0+v*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SNCLdqaU6oaHOQxBP9hcRY9CnUf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. Redis Cluster分片集群"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "ZUIzdskTGo5oa0xPL3ZcZ7z9n9c": {
+   "type": "image",
+   "align": "",
+   "src": "3164c53d8cf89b2b5c6b5671.webp",
+   "width": 1395,
+   "height": 673,
+   "caption": {}
+  },
+  "GyeZdtpKzoTSgZxxwMaccm0lnug": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "master将RDB期间的命令记录在repl_baklog，并持续将log中的命令发送给slave"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "JsA0dml3LonVzHx931xchiEInsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当选中了其中一个slave为新的master后（例如slave1），故障的转移的步骤如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+5*0+3*0*1+6*0+4*0*1+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KQHbdGoIZo7lxfxpTtGcDUjxnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KkeSdOZfXoPtihxO92CcoKkcn8f": {
+   "type": "bullet",
+   "children": [
+    "XwyBd30fko1bKsxUgBocV9a3nlf",
+    "R1Prda66po9YZ1x2jxsczv4ynxd"
+   ],
+   "align": "",
+   "text": {
+    "0": "什么时候执行全量同步？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "LO98d62XUo0EE6xEJpicYTUPnQO": {
+   "type": "sheet",
+   "sheet": "Fl6XsmfrKhGjkVtVZ86cvJBdnkb_84e0XJ"
+  },
+  "CqLddvE0eo7XasxxauScpwoAnfz": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果一定时间内目标节点都没有响应，那么该节点就认为目标节点疑似下线；"
+   },
+   "runs": {
+    "0": "*0+t*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PpWadFiANoHJ1XxXDbScAiRynzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通知：Sentinel充当Redis客户端的服务发现来源，当集群发生故障转移时，会将最新信息推送给Redis的客户端"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GlvEdbs3Ao0lgkxHQcdcYRV6n3t": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主从第一次同步是全量，如果slave重启后，后面就会进行增量同步。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Igdwd9z3RovFeGxehAxcFu18nZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步，为7011分配插槽范围，将7001的一部分插槽分配给7011节点，命令：redis-cli --cluster reshard 192.168.150.88:7001"
+   },
+   "runs": {
+    "0": "*0+14*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LVQ6d9TZXoH6k3xDzZucgDOQnhg": {
+   "type": "image",
+   "align": "",
+   "src": "ba9a2b5a7606df8e301f3d68.webp",
+   "width": 1557,
+   "height": 282,
+   "caption": {}
+  },
+  "Nfq9dTlJJoFn3GxCcvlc4thhnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel给所有其它slave发送slaveof 192.168.150.88 16380命令，让这些slave成为新master的从节点，开始从新的master上同步数据。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+c*0*1+s*0+e*0*1+6*0+a*0*1+6*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "On9WdJTJIoie4AxvXIycInrZnfc": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#进入redis容器进行操作\ndocker exec -it redis01 bash\n\n#7011节点加入集群\nredis-cli --cluster add-node 192.168.150.88:7011 192.168.150.88:7001\n\n#加入成功后，查看集群信息，发现7011节点并没有分配插槽范围\nredis-cli -p 7001\nCLUSTER NODES\n\n127.0.0.1:7001> CLUSTER NODES\na3700b8c7366cb0eb286cd8a40bc588406270d26 192.168.150.88:7011@17011 master - 0 1706360421000 0 connected\ndd8d064b1dc971fa90ba0985a7e6c480bf7e2671 192.168.150.88:7001@17001 myself,master - 0 1706360418000 1 connected 0-5460\n946dc4396c0bf7bd489ee85f52675637825ac2ac 192.168.150.88:7003@17003 master - 0 1706360421444 3 connected 10923-16383\n930191319f93bfbc04327703e87516058d11a7b3 192.168.150.88:7002@17002 master - 0 1706360420430 2 connected 5461-10922"
+   },
+   "runs": {
+    "0": "*0|e+fk*0+36"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PA6Bd9PQKoDJAox6DCQcnbWGnEb": {
+   "type": "image",
+   "align": "",
+   "src": "bff9b7eff42080b40dd8ba0e.webp",
+   "width": 1287,
+   "height": 584,
+   "caption": {}
+  },
+  "QSuqdktzLoYUXOxS08mcdd52ngg": {
+   "type": "image",
+   "align": "left",
+   "src": "475e6dc218edec3380a7ed89.png",
+   "width": 270,
+   "height": 155,
+   "caption": {}
+  },
+  "Wzd7dWQETomFQfxgtCJcOVGFnwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "master之间通过ping监测彼此健康状态"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "YWPxdNM6loj81nxhI9xcvrFInk3": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后是判断slave节点的运行id大小，越小优先级越高。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+5*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LL2Rd7dFaoAlXyxDzX4czBdtnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群中的master宕机会影响集群的使用吗？假设7002节点宕机，进行测试："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "LpjfdwCPbo6rHdxR5oHcjod0nig": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "重定向到该节点执行命令"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "StHxdMmRJov8AixTFd6cPu7In5f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "进入容器执行命令：redis-cli --cluster reshard 192.168.150.88:7001"
+   },
+   "runs": {
+    "0": "*0+9*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V0rAdg8ZkoKBWXxrQ1OcpkvUnqb": {
+   "type": "image",
+   "align": "",
+   "src": "56a37e5b4cbe825feaabbc6c.png",
+   "width": 910,
+   "height": 423,
+   "caption": {}
+  },
+  "AT3kdGZ5po4fHixh7FEc0R3nn4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "限制一个master上的slave节点数量，如果实在是太多slave，则可以采用主-从-从链式结构，减少master压力。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "KBzIdEQLgomWELxX73Vchorvn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以从以下几个方面来优化Redis主从集群："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "KzeidYaeoo1R2vxdAMvcFFnMnBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将搭建三个master节点组成的集群，端口分别为7001、7002、7003。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "WmvXdajVvoQtJixdSJbcvGZRnGg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#集群任一节点容器\ndocker exec -it redis01 bash\n\n#执行如下命令，开始搭建集群\n#\nredis-cli --cluster create --cluster-replicas 0 192.168.150.88:7001 192.168.150.88:7002 192.168.150.88:7003"
+   },
+   "runs": {
+    "0": "*0|5+1l*0+2z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "D2STdC3HjohWIfxp4NycftaBn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试，将master停止：（docker logs -f redis-sentinel1）"
+   },
+   "runs": {
+    "0": "*0+e*0*1+u*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LOZdd9vhUoQJ9xxCmXRcRGlxnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "海量数据存储"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "NA1qdeFcyo7e4VxyfoYcdri4nVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "master如何判断slave是不是第一次来同步数据？这里会用到两个很重要的概念："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "UAEwdkbUiobmyhxd8ZrcusvWnah": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /itheima/redis/cluster/3m\nmkdir redis04\ncd redis04\n\n#将上述文件内容写入，并且保存退出\nvi docker-compose.yml\n\n#启动容器\ndocker compose up -d\n\n#查看容器\ndocker ps\n\n[root@itheima redis04]# docker ps\nCONTAINER ID   IMAGE         COMMAND                  CREATED          STATUS          PORTS     NAMES\nc4c8656c645b   redis:7.0.4   \"docker-entrypoint.s…\"   27 seconds ago   Up 26 seconds             redis04\naf504e4153ca   redis:7.0.4   \"docker-entrypoint.s…\"   22 hours ago     Up 7 minutes              redis03\naae25c936ea6   redis:7.0.4   \"docker-entrypoint.s…\"   22 hours ago     Up 7 minutes              redis02\nac17ab9da5d9   redis:7.0.4   \"docker-entrypoint.s…\"   22 hours ago     Up 7 minutes              redis01"
+   },
+   "runs": {
+    "0": "*0|i+gh*0+2w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FKq0dYzrvooq0jxbTyHcbUaAneg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.8.1. 搭建3m3s集群"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "THGpdogKqoT0QLxDdNmc37panKl": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建新的redis节点"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "VMHSdBezCoMdYjxaCpbcCPfdnoM": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.3. 优化建议"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "J4J3dwh08ow8j4xQmlYctgDcned": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当集群中的任何一个节点下线，就会导致插槽区有空档，不完整，那么该集群将不可用；"
+   },
+   "runs": {
+    "0": "*0*1+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qg3wd09UpoB9FXxzFbPc9WWWnoc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel failover-timeout mymaster 180000: 指定了进行故障转移所需的最大时间，如果超过这个时间仍未完成故障转移，则放弃故障转移。"
+   },
+   "runs": {
+    "0": "*0*1*2+15*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y3cCdnE5wotssnxHk2xcaEqYnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：如果插槽数有部分是没有指定到节点的，那么这部分插槽所对应的key将不能使用。"
+   },
+   "runs": {
+    "0": "*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I3I4d1FH1o0Gd7xK0t3cLD35nwW": {
+   "type": "image",
+   "align": "left",
+   "src": "ad9541d955a8801121d7d55b.png",
+   "width": 422,
+   "height": 82,
+   "caption": {}
+  },
+  "DVfXd7vu5ooIhkxZWGocKjD8nVw": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客观下线：若超过指定数量（quorum）的sentinel都认为该实例主观下线，则该实例客观下线。quorum值最好超过Sentinel实例数量的一半。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FlAad2PMYo5oMKxjx06cXFHQnwc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过key（abc）计算出插槽值，然后根据插槽值找到对应的节点。（abc的插槽值为：7638）"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "SK0RdC95ZoxJxgxFMdEcoXiLnId": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.9. 注意事项"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BrbIdFJUnoM5ajxjnWqcQCnvn5e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "查看集群信息"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "WASfdnD32oRLeixSUQ2ceopEnEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步：将redis04节点加入到集群中："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "QonhdChbQocTYexud7Gc8ZOln1m": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果需要停止7011这个容器，执行docker stop redis04命令"
+   },
+   "runs": {
+    "0": "*0+h*0*1+j*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DgHGdbxWMo2goExFn6WcecFbnED": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /itheima/redis/cluster\nmkdir 3m3s\ncd 3m3s\n\n#将上述文件内容写入，并且保存退出\nvi docker-compose.yml\n\n#启动集群\ndocker compose up -d\n\n#查看容器\n[root@itheima 3m3s]# docker compose ps\nNAME      IMAGE                                                   COMMAND                   SERVICE   CREATED          STATUS          PORTS\nredis01   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis01   20 seconds ago   Up 18 seconds   \nredis02   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis02   20 seconds ago   Up 18 seconds   \nredis03   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis03   20 seconds ago   Up 18 seconds   \nredis04   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis04   20 seconds ago   Up 18 seconds   \nredis05   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis05   20 seconds ago   Up 18 seconds   \nredis06   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis06   20 seconds ago   Up 18 seconds\n\n#进入重启组件集群\ndocker exec -it redis01 bash\n\n#创建集群，设置副本数为1，前3个节点是master，后3个节点是slave\nredis-cli --cluster create --cluster-replicas 1 192.168.150.88:7001 192.168.150.88:7002 192.168.150.88:7003 192.168.150.88:7004 192.168.150.88:7005 192.168.150.88:7006"
+   },
+   "runs": {
+    "0": "*0|o+x0*0+4n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LRi6dkzTAoZOxSxoNVVcRDnUnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis提供了哨兵（Sentinel）机制来实现主从集群的自动故障恢复。哨兵的结构和作用如下："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "PlajdjWd6olSeyxaV5rcCJyIn3r": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "### 停止redis06容器\n[root@itheima 3m3s]# docker stop redis06 \nredis06\n[root@itheima 3m3s]# docker compose ps\nNAME      IMAGE                                                   COMMAND                   SERVICE   CREATED         STATUS         PORTS\nredis01   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis01   2 minutes ago   Up 2 minutes   \nredis02   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis02   2 minutes ago   Up 2 minutes   \nredis03   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis03   2 minutes ago   Up 2 minutes   \nredis04   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis04   2 minutes ago   Up 2 minutes   \nredis05   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis05   2 minutes ago   Up 2 minutes \n\n### 进入容器查看集群信息，发现7006节点处于fail状态，不可用\n[root@itheima 3m3s]# docker exec -it redis01 bash\nroot@itheima:/data# redis-cli -p 7001 -c\n127.0.0.1:7001> CLUSTER NODES\nf056e0324e98d121861f7eea92002003f1458995 192.168.150.88:7003@17003 master - 0 1782569936071 3 connected 10923-16383\n2c1a5e97a2aa962dc0488dcca61872e0608236ab 192.168.150.88:7006@17006 slave,fail a7af0aec6575cdf146362cb691954b881f93c146 1782569274907 1782569271000 1 disconnected\n28520a117f7fc3d9171ac5ccd58a09e4885583cb 192.168.150.88:7004@17004 slave 06710a919b17b49c167c9a40676190d15e5b3eec 0 1782569936000 2 connected\n1394a7bf5084b5f259382df9ddcb88cd90d93d3d 192.168.150.88:7005@17005 slave f056e0324e98d121861f7eea92002003f1458995 0 1782569937075 3 connected\n06710a919b17b49c167c9a40676190d15e5b3eec 192.168.150.88:7002@17002 master - 0 1782569935000 2 connected 5461-10922\na7af0aec6575cdf146362cb691954b881f93c146 192.168.150.88:7001@17001 myself,master - 0 1782569937000 1 connected 0-5460\n127.0.0.1:7001> \n\n### 测试集群是否可用，发现集群可以正常使用，说明slave宕机不会影响集群的正常使用\n127.0.0.1:7001> get abc\n-> Redirected to slot [7638] located at 192.168.150.88:7002\n\"123\"\n192.168.150.88:7002> set aa 11\n-> Redirected to slot [1180] located at 192.168.150.88:7001\nOK\n192.168.150.88:7001> \n\n\n### 将redis06节点恢复\n[root@itheima 3m3s]# docker start redis06 \nredis06\n[root@itheima 3m3s]# docker compose ps\nNAME      IMAGE                                                   COMMAND                   SERVICE   CREATED          STATUS          PORTS\nredis01   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis01   14 minutes ago   Up 14 minutes   \nredis02   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis02   14 minutes ago   Up 14 minutes   \nredis03   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis03   14 minutes ago   Up 14 minutes   \nredis04   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis04   14 minutes ago   Up 14 minutes   \nredis05   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis05   14 minutes ago   Up 14 minutes   \nredis06   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4   \"docker-entrypoint.s…\"   redis06   14 minutes ago   Up 9 seconds \n[root@itheima 3m3s]#\n\n### 进入容器进行查看集群信息，可以看到7006节点已经恢复可用状态\n[root@itheima 3m3s]# docker exec -it redis01 bash\nroot@itheima:/data# redis-cli -p 7001 -c\n127.0.0.1:7001> CLUSTER NODES\nf056e0324e98d121861f7eea92002003f1458995 192.168.150.88:7003@17003 master - 0 1782570029000 3 connected 10923-16383\n2c1a5e97a2aa962dc0488dcca61872e0608236ab 192.168.150.88:7006@17006 slave a7af0aec6575cdf146362cb691954b881f93c146 0 1782570029646 1 connected\n28520a117f7fc3d9171ac5ccd58a09e4885583cb 192.168.150.88:7004@17004 slave 06710a919b17b49c167c9a40676190d15e5b3eec 0 1782570029000 2 connected\n1394a7bf5084b5f259382df9ddcb88cd90d93d3d 192.168.150.88:7005@17005 slave f056e0324e98d121861f7eea92002003f1458995 0 1782570030650 3 connected\n06710a919b17b49c167c9a40676190d15e5b3eec 192.168.150.88:7002@17002 master - 0 1782570028000 2 connected 5461-10922\na7af0aec6575cdf146362cb691954b881f93c146 192.168.150.88:7001@17001 myself,master - 0 1782570027000 1 connected 0-5460\n127.0.0.1:7001>"
+   },
+   "runs": {
+    "0": "*0|1k+370*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CPs9dfSCUoNzHSxW2DUc4uVNnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "搭建sentinel集群，一共是三个节点："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "DhIKdFY49ohdMgxI7fCcbjdnnqc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "为该节点分配插槽值"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GSwtdgyDaoQdYpxTLbhctkACn1c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "slave清空本地数据，加载master的RDB"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "I3SwdKurio5Lc0x6ChRcPz4rnQd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "#创建sentinel目录并且进入\nmkdir /itheima/redis/sentinel\ncd /itheima/redis/sentinel\n\n#将上面的配置内容写入，保存退出\n#注意：sentinel monitor mymaster 172.27.0.2 6379 2 这个配中的ip地址要改为上面查找到的master的ip地址\nvi sentinel.conf\n\n#创建三个目录\nmkdir s1 s2 s3\n\n#将sentinel.conf配置文件分别拷贝到这三个目录中\ncp sentinel.conf s1/sentinel.conf\ncp sentinel.conf s2/sentinel.conf\ncp sentinel.conf s3/sentinel.conf\n\n#分别修改下面的三个文件，将port分别改为26380、26381\nvi s2/sentinel.conf \nvi s3/sentinel.conf\n\n#启动sentinel集群\ndocker compose up -d\n\n#测试完成后，可以删除集群\ndocker compose down"
+   },
+   "runs": {
+    "0": "*0|o+d5*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OUV1dZyneoo9rQx8V9ac1JBRnRh": {
+   "type": "image",
+   "align": "left",
+   "src": "b7a5656f257558b84c11d589.webp",
+   "width": 649,
+   "height": 631,
+   "caption": {}
+  },
+  "DIQddwNAYoGbEoxo1PtcMuusnZc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.2. 增量同步"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OqK7dtezOoAWnyxaEoich6P7nje": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  redis:\n    cluster:\n      nodes:\n        - 192.168.150.88:7001\n        - 192.168.150.88:7002\n        - 192.168.150.88:7003\n        - 192.168.150.88:7004\n        - 192.168.150.88:7005\n        - 192.168.150.88:7006"
+   },
+   "runs": {
+    "0": "*0|9+5d*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XWc6dcOPMoJLhCxnDVhcmDrInef": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量同步：slave提交自己的offset到master，master获取repl_baklog中从offset之后的命令给slave"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "XhLcdPNBqoiiUWx3M1yc2AkCnTd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "  services:\n    redis01:\n      container_name: redis01\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7001\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai\n    redis02:\n      container_name: redis02\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7002\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai\n    redis03:\n      container_name: redis03\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7003\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai\n    redis04:\n      container_name: redis04\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7004\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai\n    redis05:\n      container_name: redis05\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7005\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai\n    redis06:\n      container_name: redis06\n      image: registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4\n      command: [\"redis-server\", \"--appendonly\", \"yes\", \"--port\", \"7006\", \"--cluster-enabled\", \"yes\"]\n      network_mode: \"host\"\n      environment:\n        - TZ=Asia/Shanghai"
+   },
+   "runs": {
+    "0": "*0|16+1ax*0+q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AxjHdomoboXfhhxqewucBxiWnVe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在Redis集群中可以使用主从模式实现某一个节点的高可用"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "VI8pd08dzoMUr8xaRbfclyFmn5d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此slave做数据同步，必须向master声明自己的replication id 和offset，master才可以判断到底需要同步哪些数据"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "Kw8ydKE0BoBfQZxnysLcyhxRnSe": {
+   "type": "ordered",
+   "children": [
+    "NGk3dPCs5oT881xXV6Vcr2ISnFb",
+    "ORMadu2KEogYHixt8yvcE2hEnob",
+    "Iz5UdwNYZorqaExJIcMcnCxsneg",
+    "SXprdkRsBoHHUaxWhMCcSBvJnuc",
+    "QonhdChbQocTYexud7Gc8ZOln1m"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "删除节点"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EVSOdtVfioGzalxRlPmccFF8nKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们尝试执行set命令，结果发现无法执行："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "KXcqdabcBo0l5JxQAzhcw03unTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "repl_baklog是指复制积压区，主节点用来保存最近传输给从节点的数据的缓冲区。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "D8nOdlQ9DoY066xBVfXcawDqnNb": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "mkdir -p /itheima/redis/cluster/3m\ncd /itheima/redis/cluster/3m\n\n#将上述配置文件内容写入，保存退出\nvi docker-compose.yml\n\n#启动容器\ndocker compose up -d"
+   },
+   "runs": {
+    "0": "*0|7+34*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZzM2dMpGmoWkC2xVO9Vce3utnTg": {
+   "type": "image",
+   "align": "",
+   "src": "29754121810329a68d330343.webp",
+   "width": 1556,
+   "height": 510,
+   "caption": {}
+  },
+  "O17YdobWuo6qxFxiyUtcda0KnSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sentinel对应的配置文件："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EWWBdgaOAomwDrxzL1DchOXansd": {
+   "type": "bullet",
+   "children": [
+    "H1UhduKD2oEn6fxhR1hcTPv8ncd",
+    "UPafdN6jgo6SkZxn9QUcUJdBnff",
+    "VoaKdjIeqoNEltxry7Zcshsan9f"
+   ],
+   "align": "",
+   "text": {
+    "0": "Sentinel的三个作用是什么？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "EkS8dSH17oo6BmxGBvfcd3m6nvd": {
+   "type": "image",
+   "align": "",
+   "src": "3ae1fbb98ecd94b757c65887.webp",
+   "width": 835,
+   "height": 179,
+   "caption": {}
+  },
+  "Og8LdhLefoHKUXxgMCqcPO7KnWf": {
+   "type": "ordered",
+   "children": [
+    "AxjHdomoboXfhhxqewucBxiWnVe",
+    "HgYFdt7nOogFpvx86EjcyLPznug",
+    "VSirduFdBoYF46x7TlEc38YjnTe"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如何解决上述问题？"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "R1kgdrsJBo3bDLxzO4pchqbSnvc": {
+   "type": "image",
+   "align": "",
+   "src": "cee8d361041f903f23dff05e.webp",
+   "width": 859,
+   "height": 574,
+   "caption": {}
+  },
+  "AJhsdph3poIBPHxwk1TcKbbTnKP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果需要向集群中增加节点，也就是扩容，需要三步完成："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "ORMadu2KEogYHixt8yvcE2hEnob": {
+   "type": "image",
+   "align": "",
+   "src": "aa664d4f843e99483666b7b6.webp",
+   "width": 1874,
+   "height": 346,
+   "caption": {}
+  },
+  "BAaQdZDJJofcAbxU8YdcpfVznpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体操作如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KfT2dGaDQoB396x6WHGcZfAFnsg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.7. 故障转移"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HHiRdBD1DoF86ZxcswDczxU7nlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果slave-priority一样，则判断slave节点的offset值，越大说明数据越新，优先级越高"
+   },
+   "runs": {
+    "0": "*0+2*0*1+e*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LViBdVmDtoWVJ4xrTB5c5Fj7nkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "key={hello}_itcast的有效部分是hello"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "OpQfdb1yrocYYgx9i5Kcdow6nhg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.1. 全量同步"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TjWodrZMio0ik1xloWzc2i4Pnwh": {
+   "type": "image",
+   "align": "",
+   "src": "f55a3469d9625aedc7e71f06.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "W3ARd09qDoGpEDxcVekcjzHonOi": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /itheima/redis/ms\n\n#启动\ndocker compose up -d\n\n#查看master的ip地址，后面配置sentinel要用到\ndocker inspect redis-master "
+   },
+   "runs": {
+    "0": "*0|6+27*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WvKxdABEKorRtzxnqkfcLGFmnZf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "集群中的每个节点都会定期（默认是10秒）的向其它节点发送PING命令，并且通过有没有收到回复判断目标节点是否下线；"
+   },
+   "runs": {
+    "0": "*0+s*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "K0ttdn4n5o6OJaxkWREcliU8nNb": {
+   "type": "image",
+   "align": "",
+   "src": "f96901e8039284713edeb018.webp",
+   "width": 1539,
+   "height": 746,
+   "caption": {}
+  },
+  "OWkJdX285o9KVjxk3VBcornDn3g": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "192.168.150.88:7002> CLUSTER nodes\neeec58d3d0ad2c15b84b257ee811b444494d31eb 192.168.150.88:7003@17003 master - 0 1782568128084 3 connected 10923-16383\n6e40454311e6718f2ebc0c1a429161121ea44145 192.168.150.88:7002@17002 myself,master - 0 1782568127000 2 connected 5461-10922\n64248641a8b5da12e99b4b6a594c0c7b77090bea 192.168.150.88:7001@17001 master - 0 1782568127079 1 connected 0-5460"
+   },
+   "runs": {
+    "0": "*0|3+7l*0+32"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QRS1dGfWpoakwoxD5wAcpUXkn3f": {
+   "type": "image",
+   "align": "",
+   "src": "4c708bda33d4f236813751c2.webp",
+   "width": 895,
+   "height": 369,
+   "caption": {}
+  },
+  "Hkj0d9bLfoSuV2xUpeacZXU5nae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全量同步：master将完整内存数据生成RDB，发送RDB到slave。后续命令则记录在repl_baklog，逐个发送给slave。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "AyYUd0qito5wxixSztzcUzJgnNu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们执行set abc 123命令时，redis是如何将数据保存到集群中的呢？执行步骤："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "DrsUd27mHoa9IoxA9bHcessLnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整个Redis提供了16384个插槽，也就是说集群中的每个节点分得的插槽数总和为16384。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "IXFfdlG6VoiabPxsYf8cMHzvndf": {
+   "type": "image",
+   "align": "left",
+   "src": "b3a8eaad3d363c0070e481ac.png",
+   "width": 509,
+   "height": 264,
+   "caption": {}
+  },
+  "M9iudrm28ojg1PxbkIFc6BGunpH": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TZ=Asia/Shanghai 是指定时区"
+   },
+   "runs": {
+    "0": "*0*1+g*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V5ERdumcGoAcduxJdE6c7VAyn6N": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高可用架构总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "VEnEdHmq2ortlfxdBYGcWEJWnWg": {
+   "type": "image",
+   "align": "",
+   "src": "cf2b766f60fe9f9601519511.webp",
+   "width": 1590,
+   "height": 216,
+   "caption": {}
+  },
+  "Wsc2dFBxvoTSBhxIxIGc8x6xnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Sentinel基于心跳机制监测服务状态，每隔1秒向集群的每个实例发送ping命令："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "ABM9dFAkSoJXJ7xBFJVcXcTVnjg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "哨兵sentinel：监控，自动转移，哨兵发现主服务器挂了后，就会从slave中重新选举一个主服务器"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "AwBMdtFEHo5gbtx3uoqckRQ7nzh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 插槽的分配"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "GsYRdTmTxoW9dvxXE8zclb7Hnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自动故障恢复：如果master故障，Sentinel会将一个slave提升为master。当故障实例恢复后也以新的master为主"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LOPjdLCUMou4fExUFFzc0yYanze": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "假设我们想要删除7011这个节点，将7011上的所有插槽转移到7002上"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Ai30doskRobn9TxOSKecNdG5nfh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "slave节点断开又恢复，并且在repl_baklog中能找到offset时"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "EpIad18WyoVxcWxrsxrcrxAJngh": {
+   "type": "image",
+   "align": "",
+   "src": "ef34b38fb63c043de6d9ece2.webp",
+   "width": 794,
+   "height": 508,
+   "caption": {}
+  },
+  "L1ccdOTTWo2ULrxVeYUcCC8VnNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "key的有效部分使用CRC16算法计算出哈希值，再将哈希值对16384取余，得到插槽值。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+7*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NsOndaIuBoQIigx1cgwcL7XInss": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YYaBdHPZnowOhJxYOLec6VDIn4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端请求可以访问集群任意节点，最终都会被转发到正确节点"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "DYqEdwiano74H0xSmzxczY0Tngf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 分片集群结构"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EXLqdM7ZEoq4ESxwMNOcQ35zndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为插槽不完整了，所以集群无法正常使用了。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HzfBdQjtSo3v01xx433cuesonab": {
+   "type": "image",
+   "align": "left",
+   "src": "d6cf91a9d6782db225a6eefa.png",
+   "width": 398,
+   "height": 67,
+   "caption": {}
+  },
+  "J8CXduIDGoqYjwxvE2wcosqgnjb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. 插槽和key的关系"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QVi1dLcjSoEwx6xllBJceULznZd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 服务状态监控"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TbBodAuSHo7fasxGcuMcPMq8nbd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果大多数sentinel都认为实例主观下线，则判定服务下线"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "B6pvdwyK9o0KacxyKjwc9IT5nth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Replication Id：简称replid，是数据集的标记，id一致则说明是同一数据集。每一个master都有唯一的replid，slave则会继承master节点的replid"
+   },
+   "runs": {
+    "0": "*0*1*2+e*0+25"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PuARdOf3foQrBIxQd7Xcadoynoe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "YnO7dUJCuoC7Ftx7Rotcnw9hnab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GcRYdC70moxkgJxqJMicrao3n3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis有些内容是需要自学的，自行参考文档完成：Redis自学内容"
+   },
+   "runs": {
+    "0": "*0+p*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FXpj8w1etqiDuTjkHRt1cuOkEnWg%3FfromScene%3DspaceOverview"
+    ]
+   }
+  }
+ }
+}

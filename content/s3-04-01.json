@@ -1,0 +1,3840 @@
+{
+ "page": "QpLZdmVOoog9W7x0Vy0cGmv2nae",
+ "blocks": {
+  "doxcnmGZr2G4O5Ho4t6S1bjAZsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoU2qT15u26ToNSzQ94ZYZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，在文档中有这样一段调用对话的API示例："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnilek0eyjGsJl1LiHjJZJJf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "维护困难"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOYuBJ5OafJwtAosR6EkDpe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "创建API_KEY"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnZH1wkKgMtnXTq7vqRziHhf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://bailian.console.aliyun.com"
+   },
+   "runs": {
+    "0": "*0*1+y"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fbailian.console.aliyun.com%2F"
+    ]
+   }
+  },
+  "doxcnzTWkllqaEXUc721YFxYNWc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZVH3OwsvNTQNKZbQ1tlBHd"
+   ]
+  },
+  "doxcn6ScA7Rtgv83fFoCYYMAILc": {
+   "type": "image",
+   "align": "center",
+   "src": "ecf29f0dfa90f4c9bf0c5c75.webp",
+   "width": 1121,
+   "height": 669,
+   "caption": {}
+  },
+  "doxcnBbq7kC4a2mohSRIGQLi2Zg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这段信息就描述了调用DeepSeek大模型的API要求："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnZzuem5p83175dX7x8zeoce": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://siliconflow.cn/zh-cn/siliconcloud"
+   },
+   "runs": {
+    "0": "*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fsiliconflow.cn%2Fzh-cn%2Fsiliconcloud"
+    ]
+   }
+  },
+  "doxcnsvzXP7BWGuk4tF5UUXluwf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ollama控制台是一个封装好的AI对话产品，与ChatGPT类似，具备会话记忆功能。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnuacJL4IU4tnob6jcTdkZF8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyeDlsoSfaogujzVc2Dex6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击API Keys选项卡，进入对应页面。第一次进入应该没有API key，可以点击创建API key:"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+8*0+y*0*3+7*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn7IbmEmkg9WB3he6iOk6iDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没有部署和维护成本，按调用收费"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnQqHh6Ygy7TF4RQ3AkGYHGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据完全自主掌控，安全性高"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnXCEkUCiycl8EYar9JhXuYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Ollama是一个模型管理工具，有点像Docker，而且命令也很像，比如："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnaYeAmj8tc9ULRyUhmXOhjh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "阿里巴巴"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcneQmrRDL1ySGujd4KFz5H4f": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "阿里云登录 - 欢迎登录阿里云，安全稳定的云计算服务平台",
+    "url": "https://account.aliyun.com/"
+   }
+  },
+  "doxcnflzP80kaEXE4enFR2JeNKd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUvgkKzUT8ueez76VK4Ezke"
+   ]
+  },
+  "doxcnSgYECFOvpHDq60mqrJHeXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，企业开发大模型应用，首先需要有一个可访问的大模型，通常有两种选择："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnHkc3URzpxujj6cmqSWziQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们以阿里云百炼平台为例。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnqC71QjYPXMe1tmDDEbs9pc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "新建一个notebooks目录，然后右键 notebooks目录 → New → Jupyter Notebook，命名为 hello.ipynb"
+   },
+   "runs": {
+    "0": "*0+4*0*1+9*0+8*0*1+9*0+w*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnthVba9LilWvdk8Q7EXRwHe": {
+   "type": "bullet",
+   "children": [
+    "doxcnyzSH6AML9HZtwUa9NUwAwd"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求体：json格式，稍后解释"
+   },
+   "runs": {
+    "0": "*0*1+3*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnwnv8wYEn7yIcbQtbIiEnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFqay3McGPK0K0HlpyLY07e": {
+   "type": "image",
+   "align": "center",
+   "src": "60841b2afef678442a490715.webp",
+   "width": 2479,
+   "height": 1178,
+   "caption": {}
+  },
+  "doxcnWisWqzdbU7cvonViKFGs2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0b5tRRt3ai5HJ3wyLxAodL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问百炼平台，点击模型："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnW8LNmN9vc3o9OmzgRWAaEf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本阶段课程我们主要采用 PyCharm 作为主力开发工具。我们还需要对接DeepSeek、阿里云百炼这样的大模型平台，还会在本地使用Ollama部署本地模型。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "doxcna6ig2AtDzJh1UcGWwM8huu": {
+   "type": "table_cell",
+   "children": [
+    "doxcneS4w6pNWx4FZUX3pfY095d"
+   ]
+  },
+  "doxcnTEMZDXnAtMQqlEoSDWCbTh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnld8fDdDhMFXs2HDUqUQwef"
+   ]
+  },
+  "doxcnq7laVcZtcuXwqEyvTHm7Jg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://www.volcengine.com/product/ark"
+   },
+   "runs": {
+    "0": "*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.volcengine.com%2Fproduct%2Fark"
+    ]
+   }
+  },
+  "doxcn2Hl2j29w6Ajyqm7zuYJ3ch": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "百度"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnPqQ3G8leBdMX8V7nIOfanh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "千帆平台"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn1JvLdUozd8qBBMRWOt0ZWf": {
+   "type": "image",
+   "align": "center",
+   "src": "aaaf588c30c22e168a236d58.webp",
+   "width": 1733,
+   "height": 858,
+   "caption": {}
+  },
+  "doxcnkRAPsxqlm4a31NsodIIh1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnv4lbuzSIZQ9MkBtaH1TEeb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4IjDEiYzU4WOx67PZBYktd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMUXFFENub3ApOxyAWJaece": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn60jITSDI0yBSGBOSljRJke": {
+   "type": "bullet",
+   "children": [
+    "doxcnmQq78UOj53MUqqlwKF9d7b",
+    "doxcnLLCQ9bAdWbUmAhILu5s69e"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求头："
+   },
+   "runs": {
+    "0": "*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn8v0YmM8qKa56QjsHHb1Puh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击确定，即可生成一个新的API-KEY："
+   },
+   "runs": {
+    "0": "*0+d*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnetABNaEZN2wYS6nlnWzUMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnimGmyjVL4W95hIt9PeWF7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们需要注册一个阿里云账号："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnld8fDdDhMFXs2HDUqUQwef": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "火山方舟-火山引擎"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnnAFIpzEAJKnCArN6Yfribd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnL37Nc4IRYaTeeQFbLZhNDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击API参考即可进入API文档页面："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnOrEex0LRvwqS8lPVQMw9kh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：账号需要进行个人实名认证，否则后续会有警告~"
+   },
+   "runs": {
+    "0": "*0*1+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnS8GDrSNlcidv9EQtbomF5g": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "地址"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnX2dkTc7vS7rCtZ1IYe24ve": {
+   "type": "image",
+   "align": "center",
+   "src": "60be82d57f0fc80702bb4693.webp",
+   "width": 1368,
+   "height": 764,
+   "caption": {}
+  },
+  "doxcnjzS56tRM8sL9fBzu2xRiie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据存储在第三方，有隐私和安全问题"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnoTJqiKFm3IPqm7XAWNUclg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwjlJqGZnxxIIaP4AeZrXod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择自己合适的模型后，ollama会给出运行模型的命令："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "QpLZdmVOoog9W7x0Vy0cGmv2nae": {
+   "type": "page",
+   "children": [
+    "doxcnW8LNmN9vc3o9OmzgRWAaEf",
+    "doxcnq9v4n9es2k0aFRf1mATAK4",
+    "doxcn0MjTZT5oeNnNvDoG0Gysze",
+    "doxcng09osPq1J1Md0aCcTGRd3e",
+    "doxcn4IjDEiYzU4WOx67PZBYktd",
+    "doxcn4E60nUYyDs0lsb3XFXujef",
+    "doxcnVl4ei9JQmMSBEtGYSYP6Qh",
+    "doxcnc5Uf7y18gfp6uXAe1M5hrh",
+    "doxcnSgYECFOvpHDq60mqrJHeXf",
+    "doxcn1qiKwKqrPL0vtJ1bTJnIZf",
+    "doxcnBP83xlbKJfOP4EqJ1Jwglo",
+    "doxcnMUXFFENub3ApOxyAWJaece",
+    "doxcn8LFqZ4LZIAMdoyJ30QlpNd",
+    "doxcnA61hS5uC5B7bH2ATVWNe2g",
+    "doxcnbfJq7YGW1WmevfHQuBJnff",
+    "doxcnkRAPsxqlm4a31NsodIIh1c",
+    "doxcnAcQWnJrNPjeQqVJO5a0h8d",
+    "doxcnn3BNS8YiciZeTHRwY75R0Z",
+    "doxcnUbN4znTBZpAphbqvBA5hsh",
+    "doxcnKRCAeuenRQE8SXHWQ0Mxte",
+    "doxcn82esBTaRkUvRbEYZvbedkh",
+    "doxcnEM09d4BD6ZO24CY2IlUXLd",
+    "doxcnjIhndx7791B4s9l9TvD7cg",
+    "doxcnpBBdO2QNSSoDLriD8smK0e",
+    "doxcnrVLYHZEI5fcIS5y4xSttPg",
+    "doxcnl2zj7jFsAdLTmFlhkXpbLb",
+    "doxcnJJ0sOJVsorCLNvSPzjeVwb",
+    "doxcnvqdMFIoiMSozXuIJ88gMRb",
+    "doxcnx8a0BDMLsrvqrYwMQLWfsf",
+    "doxcnr1VJxIw1evBEYILEY4dhqf",
+    "doxcnXmIulPOpen2ysJ3mBAnyWx",
+    "doxcn2DbRg6YKUM0J7xjzCc93V8",
+    "doxcnQ9yqhFjsiLux2FKD6xR1Te",
+    "doxcnizYsx8B7x1ejWjFW98Mfih",
+    "doxcnq5XRDqCOBdkmhtLnCwYh6b",
+    "doxcnOSNhDQ31UFhS6ZiKEFLARZ",
+    "doxcnOvzUtJBPhGjQmhoEMaqFWM",
+    "doxcnJGyhdubUTE89gqsNzPd0of",
+    "doxcnjriDOctPtGroYYZMPzA0nb",
+    "doxcnI2oBA1VvasT1VLVmbGi5ah",
+    "doxcnQ4eJLvbZM8d9iHZN7IuPcf",
+    "doxcnSMxbj4RqB09KPDJnjRKAec",
+    "doxcneUZrWZnKqvRMSuxPmf8j0f",
+    "doxcnEQsFP64h52LZUF4l1LO3Sh",
+    "doxcnRhqkhMDC3SNgCCw3Eph09g",
+    "doxcnOYuBJ5OafJwtAosR6EkDpe",
+    "doxcnowY1TWgQnqMkYWFMZbmhhh",
+    "doxcnfpYV8ZDfwZScngO39nSKhb",
+    "doxcnyeDlsoSfaogujzVc2Dex6e",
+    "doxcn1JvLdUozd8qBBMRWOt0ZWf",
+    "doxcnpwHNOI69Z1TwfpN4jY4EPg",
+    "doxcnlSJZNtxrlGk99SzHmZMpbV",
+    "doxcn4lKfQD1s720eeuQmBVfPAb",
+    "doxcnYaYcF4wVe9EWps7hTNq6Vc",
+    "doxcnzwqphSqmTEiW2zvFrMBNFf",
+    "doxcn2z1WxRDZ2pxkdgMeWkPGMd",
+    "doxcnfxO29HSBfDHICFxxcty01f",
+    "doxcn96lPrWdNYI7QZO9W4biWWg",
+    "doxcnUByIF5KOt3kF1yqXseuIEf",
+    "doxcnoU2qT15u26ToNSzQ94ZYZe",
+    "doxcnSGcSIfnACzTJGRi4HPTnpb",
+    "doxcnBbq7kC4a2mohSRIGQLi2Zg",
+    "doxcnY8yIkiq40s9jLGh7TWNDt7",
+    "doxcn60jITSDI0yBSGBOSljRJke",
+    "doxcnthVba9LilWvdk8Q7EXRwHe",
+    "doxcn3qBAofcRAxREHPNasDGCYb",
+    "doxcnwnv8wYEn7yIcbQtbIiEnFh",
+    "doxcnCLtuhbOETawlMMWiRad16b",
+    "doxcn1lWYD9kG5XTWNRkMKUJlce",
+    "doxcn6ScA7Rtgv83fFoCYYMAILc",
+    "doxcnSbpOI4McqKH7DeLvYish0e",
+    "doxcnrNtiJWjzHByMOcErDbwied",
+    "doxcneg2YhsptjfQ1BZqqa3PoIc",
+    "doxcnuPzgxE2LrunW1eKpG8p6Wt",
+    "doxcnoTJqiKFm3IPqm7XAWNUclg",
+    "doxcn2LKSSN9mY5I3EPxUPswLed",
+    "doxcnA0BZR31TcBuih6i0iGkrDb",
+    "doxcnuacJL4IU4tnob6jcTdkZF8",
+    "doxcnHkc3URzpxujj6cmqSWziQc",
+    "doxcnhcNkxVqXDm0pmsfDpbnVng",
+    "doxcnimGmyjVL4W95hIt9PeWF7g",
+    "doxcneQmrRDL1ySGujd4KFz5H4f",
+    "doxcnVrzx3WEQK6Haw7UXfpgtef",
+    "doxcnbBzwpI026hxHzyulJukAKb",
+    "doxcnZ102qE3w0OVEWLh9QMLErd",
+    "doxcnMv9a36qL7Elrydr8Z3lzCe",
+    "doxcnraySf2Vm8qorR6zGhcPBee",
+    "doxcnJ7fiYLR4Y5vteFRbCdgkcd",
+    "doxcnlqNg1gAAJZoWK4NusxJleb",
+    "doxcnn1WugLj6HisStbSC8aWjFg",
+    "doxcncdFpQW7Kl9v1LKsdY01krb",
+    "doxcnuVuJ9XQxv6AYhQz6ZWE8Bd",
+    "doxcnQ3DznTIaGIifs7sWFyzDEg",
+    "doxcnekeYAl3ofQPxyWjtdyNCRb",
+    "doxcnbjemJrDN0Y1LCoCmTdp85R",
+    "doxcnDA8eWzfsYj0ToTVLhpBD03",
+    "doxcnWisWqzdbU7cvonViKFGs2g",
+    "doxcnyGqXdMYcXq4bhXf8vm9Sic",
+    "doxcnvLODMsEEEh9Q85VOncl4qc",
+    "doxcnetABNaEZN2wYS6nlnWzUMb",
+    "doxcneouzpgbjRE3U87SUPuOu63",
+    "doxcnn69jGeUHDASHRNJMVYE6Of",
+    "doxcnBzT3Cht8Flp3lKoP8CrvKc",
+    "doxcnTPhUTGkvW0fxwBKC6ZzHNf",
+    "doxcnhJs3hcDuwITwItYksjcQIb",
+    "doxcnfUlNmqYsTf9R5Db1FNwYit",
+    "doxcnXqGJEiU4pdyW4Q0AjGbyqh",
+    "doxcnqKVOzwcqjJ3Sk6flFEX5AP",
+    "doxcn4vhE43QWSWg06YP6Drhn5d",
+    "doxcnMO2HhGf7k7KyW3OXJg77Bh",
+    "doxcnznx6SRcdnukKPjVgbZC1ZL",
+    "doxcn8v0YmM8qKa56QjsHHb1Puh",
+    "doxcnNHU6rqsRVjKaxFJIEpHBFf",
+    "doxcnq6lIbItXCg2p4aHEZRvaKF",
+    "doxcntEPXbWItsbjsGCVDJFLzqc",
+    "doxcn9gzr0AagKYNFa3FFvEZg5f",
+    "doxcn0b5tRRt3ai5HJ3wyLxAodL",
+    "doxcnWAjysS7ZbUQDPhOsgbYCp8",
+    "doxcnGnEyF0S2viiXmKtToPuRNb",
+    "doxcnP9SqxKXbeIUwx5ut275aKd",
+    "doxcnZB24iK00LBnaR4LUWTH8ub",
+    "doxcnHy2TfFS77kSm6IKv0Tqp7e",
+    "doxcnL37Nc4IRYaTeeQFbLZhNDh",
+    "doxcnFqay3McGPK0K0HlpyLY07e",
+    "doxcntbMYENUoNYVd72toUTUrBR",
+    "doxcnNDqkgktnc0A5WjAIa7uPlB",
+    "doxcnroVJEVz4wYigMcxExRi1Ob",
+    "doxcnjWCx7F78kttHgFLRzl7dpd",
+    "doxcnCQYTxHV2JnoBXsfFqObAxg",
+    "doxcnsfPT1QpO0pz54YoLdFRhAc",
+    "doxcnGZo40MvrucXSRpnicBuFiH",
+    "doxcntP5FDMqEIaoz0yEhw4vwQh",
+    "doxcnIEoRpmoRbEccElchHOJFBh",
+    "doxcn7cmFVlwFKV5KveZlO2jVoe",
+    "doxcn7qLoewhxShaTAbiDrM7TQb",
+    "doxcnnAFIpzEAJKnCArN6Yfribd",
+    "doxcnBGRLem2wfeMBBYWJWMRfrc",
+    "doxcnj9w0mnC8HfmgLlunKSoTbb",
+    "doxcnrUj2uYLC48EqgUwiccu3ke",
+    "doxcnX2dkTc7vS7rCtZ1IYe24ve",
+    "doxcnJUyudlchq1Cw2F9aKpJ8Uc",
+    "doxcnEF7e0bgZ1csFfgT4x5nnKd",
+    "doxcnbmrzmbh050dFcylPxG11ng",
+    "doxcnMmlZjOllUt54rRJE9jezPd",
+    "doxcn7lzw1Hc98yXmtOIEbTkQJc",
+    "doxcnHUN9fFt1t46MXcQTmMuZpd",
+    "doxcn2nhGdqPLWlPis35Q2sj3Vb",
+    "doxcnREjg56ButlbTvViu9gNfGc",
+    "doxcnwsyHqLEfkJSo8E8r3oEyp4",
+    "doxcn3RMa7FmnkuEdl5TyVyIa3b",
+    "doxcn4xzqaloMNXqGCrBD0abziC",
+    "doxcnJjbGi7vwxiGvIvIHnUYQRc",
+    "doxcnHjUBYCulH9BdanWzmJkxac",
+    "doxcnwjlJqGZnxxIIaP4AeZrXod",
+    "doxcnAzk4kQzSeK8xKRFBJyFWEh",
+    "doxcng0pz6mZeLrJJam1GXVig9f",
+    "doxcnebmlwDymC3W1QMOeblbIQc",
+    "doxcnmGZr2G4O5Ho4t6S1bjAZsh",
+    "doxcnjBFs3mET8Fk8AYzimEEY1f",
+    "doxcndPDTYMnwSMGmbCw7OW6HMb",
+    "doxcnXCEkUCiycl8EYar9JhXuYc",
+    "doxcnDUU0zyVqTc2h4Ot7Kq2A2g",
+    "doxcnv4lbuzSIZQ9MkBtaH1TEeb",
+    "doxcnLKSSXF0zF77RVJnlyw9HRh",
+    "doxcnnK9mE527EISOy59NSiSP1g",
+    "doxcnDHwXe1LHeJ2ogBJGLBFuVe",
+    "doxcn9kZj0kUOPSy6TomPeGshtf",
+    "doxcnj0iGmRLlsBkLXLH4ae1Qrg",
+    "doxcnTeSiuLAt0yros2Nd9R98vg",
+    "doxcndyMxhy5HKNLZCSWKSa3nBh",
+    "doxcnEqTn1hmW0vNrwwwZO7uORh",
+    "doxcnsWLCzmlCPtwwr97DnPTRbs",
+    "doxcnbMgFCdtixtLt8fLSduq3Bf",
+    "doxcnrVi94JTfCBc8gNGSfKDyYg",
+    "doxcnyIQ3hExC4qCtNbCrc5H7af",
+    "doxcnj6zh8cBt4XqG8N3YcvvHRc",
+    "doxcnqC71QjYPXMe1tmDDEbs9pc",
+    "doxcnvpZhE2rJgkrN5VGP6cPeWb",
+    "doxcnk5vcjh5wt8JiXfRTxnN0Vt",
+    "doxcn7p8Dsnh3XFf3AG65BhqSze",
+    "doxcnC3CC6p6Dpo4304MCwiq5Zf",
+    "doxcn5JV5OJY9kSQ4YlvvpO1PXd",
+    "doxcnjOnOY9Raso4t5vI8xR64ve",
+    "doxcnoGMSeb7dJCDiJMzEPKrn1B",
+    "doxcnTE8dW9m4PRNK8gHdlZJKzc",
+    "doxcnKtqDjP6aXnHYcFKkFyaP8f",
+    "doxcnlXKgYQ7qzyVb7UXZikfixe",
+    "doxcncvQoyKdozXpA9W9JM5DAyf",
+    "doxcnsCwSU7p0rvX9l7AqEKg8Dc",
+    "doxcnpFSXQu8mt45LE0W4YmrJpg",
+    "doxcnX3jCr6qwEDCcQ2KzC05eVc",
+    "doxcnUceabpFxSuTYS9ZwVXmAtb",
+    "doxcnmsMrtLS8Jmz9ZE94kTFTGd",
+    "doxcnKQked4j7HMwUze8eVSwOlh",
+    "doxcnBlsJXCHoVj6JzwQcyFFHAf",
+    "doxcnzhgVkLad6lR2sKUqxVXRvg",
+    "doxcn4XdnVWuiEA7zJ8oHtbOhzh",
+    "doxcn1uJSxD8l7XRwMoxc6WfVIh",
+    "doxcnqScPMD01FkyInLS2NJQwAf",
+    "doxcnrznIDpAR32ybqAPeWp1R6D",
+    "doxcnkorhFWaJzcJEaqen14AVGh",
+    "doxcnRzKQ6VIxn1jglchJGdIa0f",
+    "doxcnK2MEcAtQrVOX4FCfXam9lc",
+    "doxcnZOj2oD9rwZ707JmqdVlHOd",
+    "doxcnPTTQt5piO7sx272yxnuvfg",
+    "doxcnCxYzMq6IcU9XtWOVcBWa8e",
+    "doxcneqlyyphyRETXY2Wy2hna5f",
+    "doxcnMqfEMT1UjvfukX963Xk8Kb",
+    "doxcnaCsoXtOBpMLVtKZUu5Qixe",
+    "doxcnGM7CaHVS4mFoBJyCprFiIb",
+    "doxcnyd9ebSYlruJUiwS1w0TjZI",
+    "doxcnzQp7gvL0KWlGxc9ULxbKcf",
+    "doxcn9SAGdhn8ww3RqY1JMEGvXb",
+    "doxcn3j7zxfC7AjGv9ANaP3uATe",
+    "doxcn5v5WpRKyyt5R1joJj3P8Fe",
+    "doxcnwMfSDQ95OmfCfK75lEg1jg",
+    "doxcnEvD31e0gnbn9UgxWtTv0ob",
+    "doxcn55qQwO9u2sb2CzCFr6Ur6b",
+    "doxcnko5p62kSVnvj0KxNqupHhf",
+    "doxcnpj6JCaaYkEuQwdEpWP4Jbe",
+    "doxcnZJnUh8FSF8wKHan9Nin6Ib",
+    "doxcnz5Ywpw7u6X7BbRptKDZhxd",
+    "doxcnpAtr1iwKmIHW8pV7FEIJGg",
+    "doxcnwMauoeH3NNpQimUIEQrRqe",
+    "doxcnTrr14IYUJ5hkyc4kHF2eHg",
+    "doxcnWLEFBxRjCzt676uo9maCwf"
+   ],
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnbBzwpI026hxHzyulJukAKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkvP6By18pwz5uLsWiiMvX2": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZH1wkKgMtnXTq7vqRziHhf"
+   ]
+  },
+  "doxcnDZO5wgdttByzJEaeQrQMkc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZzuem5p83175dX7x8zeoce"
+   ]
+  },
+  "doxcnHjUBYCulH9BdanWzmJkxac": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "运行模型"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnrNtiJWjzHByMOcErDbwied": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：需要在请求头中添加刚刚我们注册时准备的API_KEY："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnxc8lumTB6d7DQgvIhvYlig": {
+   "type": "table_cell",
+   "children": [
+    "doxcnoYEnGLmqFt0Le5OzoiVrzd"
+   ]
+  },
+  "doxcnHUN9fFt1t46MXcQTmMuZpd": {
+   "type": "image",
+   "align": "center",
+   "src": "0cd12c6c020a12d32475b619.webp",
+   "width": 1597,
+   "height": 770,
+   "caption": {}
+  },
+  "doxcnREjg56ButlbTvViu9gNfGc": {
+   "type": "image",
+   "align": "center",
+   "src": "9506c714efc2eea5aa16d64a.webp",
+   "width": 1212,
+   "height": 1226,
+   "caption": {}
+  },
+  "doxcnfpYV8ZDfwZScngO39nSKhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhPcVqYzJGTdSbrB0NMxitb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "云平台"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoYEnGLmqFt0Le5OzoiVrzd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://cloud.tencent.com/product/ti"
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fcloud.tencent.com%2Fproduct%2Fti"
+    ]
+   }
+  },
+  "doxcnroVJEVz4wYigMcxExRi1Ob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用Http客户端来调试（不要忘了设置API_KEY）："
+   },
+   "runs": {
+    "0": "*0+f*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnwKA2CX19Qjge1j5z5bbbXh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不依赖外部环境"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn2nhGdqPLWlPis35Q2sj3Vb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击进入qwen3.5页面，会发现有很多版本："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn4xzqaloMNXqGCrBD0abziC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如，我的电脑内存32G，显存是12G，我选择部署的是0.8b的模型，当然9b也是可以的，差别不大，都是可以流畅运行的。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcn9gzr0AagKYNFa3FFvEZg5f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "体验模型"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnEM09d4BD6ZO24CY2IlUXLd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "公共大模型"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnebmlwDymC3W1QMOeblbIQc": {
+   "type": "image",
+   "align": "center",
+   "src": "9dd1dd13d4a86e990b2256f3.webp",
+   "width": 1643,
+   "height": 487,
+   "caption": {}
+  },
+  "doxcng0pz6mZeLrJJam1GXVig9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复制这个命令，然后打开一个cmd命令行，运行命令即可，然后你就可以跟本地模型聊天了："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcn7qLoewhxShaTAbiDrM7TQb": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "Ollama",
+    "url": "https://ollama.com/"
+   }
+  },
+  "doxcnBP83xlbKJfOP4EqJ1Jwglo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部署私有大模型"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnMmlZjOllUt54rRJE9jezPd": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "Ollama Search",
+    "url": "https://ollama.com/search"
+   }
+  },
+  "doxcnZ102qE3w0OVEWLh9QMLErd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后访问百炼平台，开通服务："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnpwHNOI69Z1TwfpN4jY4EPg": {
+   "type": "callout",
+   "children": [
+    "doxcnuHRmANwJ9OvwFLoBrM5CGf"
+   ],
+   "emoji_value": "2757",
+   "align": "left"
+  },
+  "doxcn5NJDxxVmDuHElHGajDy3Xe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://www.deepseek.com"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnA61hS5uC5B7bH2ATVWNe2g": {
+   "type": "bullet",
+   "children": [
+    "doxcn7IbmEmkg9WB3he6iOk6iDe"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnP9SqxKXbeIUwx5ut275aKd": {
+   "type": "image",
+   "align": "center",
+   "src": "3692273bcd1d2f0261de0915.webp",
+   "width": 2109,
+   "height": 947,
+   "caption": {}
+  },
+  "doxcnQ3DznTIaGIifs7sWFyzDEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首次开通应该会赠送百万token的使用权，包括DeepSeek-R1模型、qwen模型等等，有效期是3~9个月不等。大家可以在《模型控制台》-> 《模型用量》查看到你的免费额度使用情况："
+   },
+   "runs": {
+    "0": "*0+2l"
+   },
+   "styles": {}
+  },
+  "doxcnc5Uf7y18gfp6uXAe1M5hrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhcNkxVqXDm0pmsfDpbnVng": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "注册账号"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyGqXdMYcXq4bhXf8vm9Sic": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "申请API_KEY"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn4E60nUYyDs0lsb3XFXujef": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "大模型服务"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnAcQWnJrNPjeQqVJO5a0h8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部署私有模型："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnq6lIbItXCg2p4aHEZRvaKF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后续开发中就需要用到这个API-KEY了，一定要记牢。而且要保密，不能告诉别人。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnZVH3OwsvNTQNKZbQ1tlBHd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "阿里百炼"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnq5XRDqCOBdkmhtLnCwYh6b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "注册"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnrVLYHZEI5fcIS5y4xSttPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通常发布大模型的官方、大多数的云平台都会提供开放的、公共的大模型服务。大模型官方前面讲过，我们不再赘述，这里我们看一些国内提供大模型服务的云平台："
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnCQYTxHV2JnoBXsfFqObAxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSbpOI4McqKH7DeLvYish0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnekeYAl3ofQPxyWjtdyNCRb": {
+   "type": "image",
+   "align": "center",
+   "src": "2ffb2ef27a396d02aa8fff2d.webp",
+   "width": 2450,
+   "height": 1201,
+   "caption": {}
+  },
+  "doxcn4vhE43QWSWg06YP6Drhn5d": {
+   "type": "image",
+   "align": "center",
+   "src": "827942ce28e4be9df879ccba.webp",
+   "width": 1932,
+   "height": 961,
+   "caption": {}
+  },
+  "doxcn8LFqZ4LZIAMdoyJ30QlpNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用开放大模型API的优缺点如下："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnOSNhDQ31UFhS6ZiKEFLARZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首次访问，必须注册："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnbMgFCdtixtLt8fLSduq3Bf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Jupyter Notebook"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnjWCx7F78kttHgFLRzl7dpd": {
+   "type": "image",
+   "align": "center",
+   "src": "2b640d36e799513793583539.webp",
+   "width": 1192,
+   "height": 701,
+   "caption": {}
+  },
+  "doxcnBxxN5qcKa5ch3Dt9U1Dnfh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "字节跳动"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnXmIulPOpen2ysJ3mBAnyWx": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "DeepSeek模型服务"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcneS4w6pNWx4FZUX3pfY095d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "DeepSeek"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnl2zj7jFsAdLTmFlhkXpbLb": {
+   "type": "table",
+   "columns_id": [
+    "col2269ae72-5c89-4325-9f1d-574f1a5bdbf2",
+    "colfda5b01c-7ff5-42e3-a69f-0ea0fc6be910",
+    "colf5b26fe1-aee5-4d7b-a739-0de97ebca40e"
+   ],
+   "rows_id": [
+    "rowfed75518-5648-42e5-bca3-e7a740952306",
+    "rowcd64de54-3a73-400e-a87f-7abcbcd9e293",
+    "row068df13e-cefe-45a1-80ae-c89626dfa64c",
+    "rowc2fd4384-ad66-4bc5-957b-f11a44d8cb7b",
+    "row961d84ce-1534-416f-adef-3def1ccd4adc",
+    "row1c988dc6-370c-4fec-867d-e4ceeb3b179b",
+    "row7f4540ac-86ce-47db-ba9e-d915260b7576"
+   ],
+   "cell_set": {
+    "row7f4540ac-86ce-47db-ba9e-d915260b7576col2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnTEMZDXnAtMQqlEoSDWCbTh"
+    },
+    "row7f4540ac-86ce-47db-ba9e-d915260b7576colf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnisUIJZkQBmhr9af405WXpe"
+    },
+    "row961d84ce-1534-416f-adef-3def1ccd4adccol2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnEn1KXPd6lXpb99ZOe0E83f"
+    },
+    "rowfed75518-5648-42e5-bca3-e7a740952306colf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnd8WOXFBlHJ5fTOjGcAQiyd"
+    },
+    "row1c988dc6-370c-4fec-867d-e4ceeb3b179bcolfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnlOXVWLQZ6oVMcHeykZveXb"
+    },
+    "row068df13e-cefe-45a1-80ae-c89626dfa64ccolf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnkvP6By18pwz5uLsWiiMvX2"
+    },
+    "row1c988dc6-370c-4fec-867d-e4ceeb3b179bcol2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnxLT7a4nhP5ljimt0nBgNKg"
+    },
+    "rowc2fd4384-ad66-4bc5-957b-f11a44d8cb7bcol2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnAvKDSdc5S5d6o9LP1TjIld"
+    },
+    "rowc2fd4384-ad66-4bc5-957b-f11a44d8cb7bcolfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnaUwljP1bKpH8CSqqe36cTh"
+    },
+    "rowfed75518-5648-42e5-bca3-e7a740952306col2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn0L48pP4HrSaGBFdWrMXKid"
+    },
+    "rowfed75518-5648-42e5-bca3-e7a740952306colfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnM7FVYp9UDv4x62mOHS1AVd"
+    },
+    "row068df13e-cefe-45a1-80ae-c89626dfa64ccol2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnzTWkllqaEXUc721YFxYNWc"
+    },
+    "row961d84ce-1534-416f-adef-3def1ccd4adccolf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnflzP80kaEXE4enFR2JeNKd"
+    },
+    "rowcd64de54-3a73-400e-a87f-7abcbcd9e293col2269ae72-5c89-4325-9f1d-574f1a5bdbf2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcna6ig2AtDzJh1UcGWwM8huu"
+    },
+    "rowcd64de54-3a73-400e-a87f-7abcbcd9e293colf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwaSdjJpw4AEFDrHep9NLCe"
+    },
+    "row7f4540ac-86ce-47db-ba9e-d915260b7576colfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnUc1IZEDfQtsacTxWfzUj6d"
+    },
+    "row1c988dc6-370c-4fec-867d-e4ceeb3b179bcolf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDZO5wgdttByzJEaeQrQMkc"
+    },
+    "row961d84ce-1534-416f-adef-3def1ccd4adccolfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwEKIqFSadiEqvLZIOCVozf"
+    },
+    "rowc2fd4384-ad66-4bc5-957b-f11a44d8cb7bcolf5b26fe1-aee5-4d7b-a739-0de97ebca40e": {
+     "block_id": "doxcnxc8lumTB6d7DQgvIhvYlig",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowcd64de54-3a73-400e-a87f-7abcbcd9e293colfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZGPdTjh3EkCSEKRaTcQ9cf"
+    },
+    "row068df13e-cefe-45a1-80ae-c89626dfa64ccolfda5b01c-7ff5-42e3-a69f-0ea0fc6be910": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnpwlbtZLItgCGgUBeXR853c"
+    }
+   }
+  },
+  "doxcnwEKIqFSadiEqvLZIOCVozf": {
+   "type": "table_cell",
+   "children": [
+    "doxcn2Hl2j29w6Ajyqm7zuYJ3ch"
+   ]
+  },
+  "doxcnRhqkhMDC3SNgCCw3Eph09g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZGPdTjh3EkCSEKRaTcQ9cf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGRmpr4jvmQYESp2n3hb1mg"
+   ]
+  },
+  "doxcnfxO29HSBfDHICFxxcty01f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们一起学习DeepSeek的官方API文档。地址如下："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnlSJZNtxrlGk99SzHmZMpbV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnn1WugLj6HisStbSC8aWjFg": {
+   "type": "image",
+   "align": "center",
+   "src": "6d08bdce31a5d37a52c9c506.webp",
+   "width": 1290,
+   "height": 444,
+   "caption": {}
+  },
+  "doxcnUByIF5KOt3kF1yqXseuIEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnd8WOXFBlHJ5fTOjGcAQiyd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnS8GDrSNlcidv9EQtbomF5g"
+   ]
+  },
+  "doxcnhJs3hcDuwITwItYksjcQIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在阿里云百炼平台的左侧菜单的最下方，有一个《密钥管理》选项："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnq9v4n9es2k0aFRf1mATAK4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7lzw1Hc98yXmtOIEbTkQJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图，搜索qwen3:"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnJ7fiYLR4Y5vteFRbCdgkcd": {
+   "type": "image",
+   "align": "center",
+   "src": "c93d0a06c3622b5e1de9dcad.webp",
+   "width": 586,
+   "height": 205,
+   "caption": {}
+  },
+  "doxcnUbN4znTBZpAphbqvBA5hsh": {
+   "type": "bullet",
+   "children": [
+    "doxcn4a5be9bBqNCavXrurKeoNd",
+    "doxcnilek0eyjGsJl1LiHjJZJJf"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnWAjysS7ZbUQDPhOsgbYCp8": {
+   "type": "image",
+   "align": "center",
+   "src": "861165aacc17300bf627e60d.webp",
+   "width": 1609,
+   "height": 772,
+   "caption": {}
+  },
+  "doxcnj6zh8cBt4XqG8N3YcvvHRc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建第一个 Notebook"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcntEPXbWItsbjsGCVDJFLzqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuPzgxE2LrunW1eKpG8p6Wt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4lKfQD1s720eeuQmBVfPAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OK，准备工作完成。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnJJ0sOJVsorCLNvSPzjeVwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这些开放平台并不是免费，而是按照调用时消耗的token来付费，每百万token通常在几毛~几元钱，而且平台通常都会赠送新用户百万token的免费使用权。（token可以简单理解成你与大模型交互时发送和响应的文字，通常一个汉字2个token左右）"
+   },
+   "runs": {
+    "0": "*0+3e"
+   },
+   "styles": {}
+  },
+  "doxcnKRCAeuenRQE8SXHWQ0Mxte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZB24iK00LBnaR4LUWTH8ub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBzT3Cht8Flp3lKoP8CrvKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVrzx3WEQK6Haw7UXfpgtef": {
+   "type": "callout",
+   "children": [
+    "doxcnOrEex0LRvwqS8lPVQMw9kh"
+   ],
+   "emoji_value": "203c-fe0f",
+   "align": "left"
+  },
+  "doxcnYaYcF4wVe9EWps7hTNq6Vc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "API文档"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpwlbtZLItgCGgUBeXR853c": {
+   "type": "table_cell",
+   "children": [
+    "doxcnaYeAmj8tc9ULRyUhmXOhjh"
+   ]
+  },
+  "doxcnvLODMsEEEh9Q85VOncl4qc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册账号以后还需要申请一个API_KEY才能访问百炼平台的大模型。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnGRmpr4jvmQYESp2n3hb1mg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "DeepSeek"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcncezVe1H7ZVCZvE73YPnLlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首次运行命令需要下载模型，根据模型大小不同下载时长在5分钟~1小时不等，请耐心等待下载完成。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcn0L48pP4HrSaGBFdWrMXKid": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhPcVqYzJGTdSbrB0NMxitb"
+   ]
+  },
+  "doxcn3RMa7FmnkuEdl5TyVyIa3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn82esBTaRkUvRbEYZvbedkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们给大家演示下两种部署方式："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnMO2HhGf7k7KyW3OXJg77Bh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择创建API-KEY后，会弹出表单，只有一个选项，勾选后点击确定即可："
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXqGJEiU4pdyW4Q0AjGbyqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfUlNmqYsTf9R5Db1FNwYit": {
+   "type": "image",
+   "align": "center",
+   "src": "33fff086e8910d7de7b00e2d.webp",
+   "width": 2323,
+   "height": 1321,
+   "caption": {}
+  },
+  "doxcnmGZaemLmBEWJGdJVjzIdMb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "腾讯TI平台"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnEQsFP64h52LZUF4l1LO3Sh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择合适的价格充值后，即可使用DeepSeek的官方API服务。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnk5vcjh5wt8JiXfRTxnN0Vt": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnnK9mE527EISOy59NSiSP1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Ollama在本地部署时，会自动提供模型对应的Http接口，访问地址是：http://localhost:11434/api/chat"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnXlFPhQnmfRL5ve3XacdUsh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "公司"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcng09osPq1J1Md0aCcTGRd3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzwqphSqmTEiW2zvFrMBNFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问公共大模型都是通过API的形式，不同模型的API标准略有差异，但基本都兼容OpenAI规范。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnBGRLem2wfeMBBYWJWMRfrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装后，需要设置一下模型下载的目录，不然默认下载到C盘："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnIEoRpmoRbEccElchHOJFBh": {
+   "type": "image",
+   "align": "center",
+   "src": "ae0c27380a3c2a0e0f9912bb.webp",
+   "width": 1280,
+   "height": 476,
+   "caption": {}
+  },
+  "doxcnUc1IZEDfQtsacTxWfzUj6d": {
+   "type": "table_cell",
+   "children": [
+    "doxcnBxxN5qcKa5ch3Dt9U1Dnfh"
+   ]
+  },
+  "doxcnY8yIkiq40s9jLGh7TWNDt7": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求URL：https://api.deepseek.com/chat/completions"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1*0*2*3+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncdFpQW7Kl9v1LKsdY01krb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击去认证，申请个人认证即可，此处略过。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnj0iGmRLlsBkLXLH4ae1Qrg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "下载Embedding模型"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnznx6SRcdnukKPjVgbZC1ZL": {
+   "type": "image",
+   "align": "center",
+   "src": "b8b9255b7e6fe7dc87995c8e.webp",
+   "width": 1061,
+   "height": 848,
+   "caption": {}
+  },
+  "doxcnEn1KXPd6lXpb99ZOe0E83f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnPqQ3G8leBdMX8V7nIOfanh"
+   ]
+  },
+  "doxcnRGGZnlipEOJQDocW9pHNhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "长期使用成本较高"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnbmrzmbh050dFcylPxG11ng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ollama是一个模型管理工具和平台，它提供了很多国内外常见的模型，我们可以在其官网上搜索自己需要的模型："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnjBFs3mET8Fk8AYzimEEY1f": {
+   "type": "callout",
+   "children": [
+    "doxcnXnpj2T82PxSdui8niCuzvo",
+    "doxcncezVe1H7ZVCZvE73YPnLlf",
+    "doxcnsvzXP7BWGuk4tF5UUXluwf"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "doxcnwsyHqLEfkJSo8E8r3oEyp4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这些就是模型的参数大小，越大推理能力就越强，需要的算力也越高。大家根据自己的显存大小来选择。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcn3qBAofcRAxREHPNasDGCYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：虽然没说，但是由于带请求体，所以这里用POST方式"
+   },
+   "runs": {
+    "0": "*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnj9w0mnC8HfmgLlunKSoTbb": {
+   "type": "image",
+   "align": "center",
+   "src": "faf5ab441b5e409006664e2c.webp",
+   "width": 1402,
+   "height": 764,
+   "caption": {}
+  },
+  "doxcnQ4eJLvbZM8d9iHZN7IuPcf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneg2YhsptjfQ1BZqqa3PoIc": {
+   "type": "image",
+   "align": "center",
+   "src": "3a2114c2e4b8f8702579b56d.webp",
+   "width": 1120,
+   "height": 475,
+   "caption": {}
+  },
+  "doxcnSGcSIfnACzTJGRi4HPTnpb": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "curl https://api.deepseek.com/chat/completions \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer <DeepSeek API Key>\" \\\n  -d '{\n        \"model\": \"deepseek-chat\",\n        \"messages\": [\n          {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n          {\"role\": \"user\", \"content\": \"Hello!\"}\n        ],\n        \"stream\": false\n      }'"
+   },
+   "runs": {
+    "0": "*0|a+9z*0+8"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnn3BNS8YiciZeTHRwY75R0Z": {
+   "type": "bullet",
+   "children": [
+    "doxcnQqHh6Ygy7TF4RQ3AkGYHGg",
+    "doxcnwKA2CX19Qjge1j5z5bbbXh",
+    "doxcnknqlw1qUZ989uhQbTN725g"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnvpZhE2rJgkrN5VGP6cPeWb": {
+   "type": "image",
+   "align": "center",
+   "src": "92f5f61e2453a3e24a9c67f1.webp",
+   "width": 730,
+   "height": 370,
+   "caption": {}
+  },
+  "doxcnvqdMFIoiMSozXuIJ88gMRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9b5kpoS0Tk1h0Qpj6TZXmh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "SiliconCloud"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnA0BZR31TcBuih6i0iGkrDb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "阿里巴巴百炼模型服务"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnNDqkgktnc0A5WjAIa7uPlB": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnOvzUtJBPhGjQmhoEMaqFWM": {
+   "type": "image",
+   "align": "center",
+   "src": "8d5a2ab2b51e3a5176535c8b.webp",
+   "width": 1658,
+   "height": 989,
+   "caption": {}
+  },
+  "doxcnUvgkKzUT8ueez76VK4Ezke": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "https://console.bce.baidu.com/qianfan/overview"
+   },
+   "runs": {
+    "0": "*0*1+1a"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fconsole.bce.baidu.com%2Fqianfan%2Foverview"
+    ]
+   }
+  },
+  "doxcnbjemJrDN0Y1LCoCmTdp85R": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnraySf2Vm8qorR6zGhcPBee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首次访问会弹出窗口，询问是否同意开通百炼服务："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnn69jGeUHDASHRNJMVYE6Of": {
+   "type": "image",
+   "align": "center",
+   "src": "861165aacc17300bf627e60d.webp",
+   "width": 1609,
+   "height": 772,
+   "caption": {}
+  },
+  "doxcn1lWYD9kG5XTWNRkMKUJlce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以使用任意的Http客户端来测试API："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn2DbRg6YKUM0J7xjzCc93V8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndyMxhy5HKNLZCSWKSa3nBh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "ollama pull qwen3-embedding:0.6b"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnjriDOctPtGroYYZMPzA0nb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "充值"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnowY1TWgQnqMkYWFMZbmhhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于是收费服务，为了防止别人盗用你的账号，DeepSeek的所有API都有权限校验功能。我们需要创建一个鉴权用的API_KEY可以。"
+   },
+   "runs": {
+    "0": "*0+1k*0*1+7*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqKVOzwcqjJ3Sk6flFEX5AP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击后，进入《密钥管理》页面，点击创建API-KEY："
+   },
+   "runs": {
+    "0": "*0+j*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnsfPT1QpO0pz54YoLdFRhAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0MjTZT5oeNnNvDoG0Gysze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMGY4bDXduEFHiLdmdaekMb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "硅基流动"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnHy2TfFS77kSm6IKv0Tqp7e": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "API文档"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcndPDTYMnwSMGmbCw7OW6HMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuVuJ9XQxv6AYhQz6ZWE8Bd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJUyudlchq1Cw2F9aKpJ8Uc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQ9yqhFjsiLux2FKD6xR1Te": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方平台地址："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn7cmFVlwFKV5KveZlO2jVoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "手动部署最简单的方式就是使用Ollama，这是一个帮助你部署和运行大模型的工具。官网如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnLLCQ9bAdWbUmAhILu5s69e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Authorization: Bearer <DeepSeek API Key>，上一节创建的API_KEY"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnXnpj2T82PxSdui8niCuzvo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn96lPrWdNYI7QZO9W4biWWg": {
+   "type": "iframe",
+   "align": ""
+  },
+  "doxcnJGyhdubUTE89gqsNzPd0of": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneouzpgbjRE3U87SUPuOu63": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册成功后进入阿里云百炼首页，点击模型："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn2LKSSN9mY5I3EPxUPswLed": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCLtuhbOETawlMMWiRad16b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnDA8eWzfsYj0ToTVLhpBD03": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于阿里爸爸免费赠送了额度，所以我们就跳过充值的过程了。😊"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnaUwljP1bKpH8CSqqe36cTh": {
+   "type": "table_cell",
+   "children": [
+    "doxcngp0UtgeV5RQ2Y8KLlTmfMd"
+   ]
+  },
+  "doxcnxLT7a4nhP5ljimt0nBgNKg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn9b5kpoS0Tk1h0Qpj6TZXmh"
+   ]
+  },
+  "doxcnJjbGi7vwxiGvIvIHnUYQRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAvKDSdc5S5d6o9LP1TjIld": {
+   "type": "table_cell",
+   "children": [
+    "doxcnmGZaemLmBEWJGdJVjzIdMb"
+   ]
+  },
+  "doxcnEqTn1hmW0vNrwwwZO7uORh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTPhUTGkvW0fxwBKC6ZzHNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuHRmANwJ9OvwFLoBrM5CGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：API key只有在创建时可以查看，以后都无法查看了。所以需要在创建时妥善保管自己的API key"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4a5be9bBqNCavXrurKeoNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初期部署成本高"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn9kZj0kUOPSy6TomPeGshtf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAzk4kQzSeK8xKRFBJyFWEh": {
+   "type": "image",
+   "align": "center",
+   "src": "23828e30967b1e032f8bf0d6.webp",
+   "width": 1284,
+   "height": 502,
+   "caption": {}
+  },
+  "doxcnDHwXe1LHeJ2ogBJGLBFuVe": {
+   "type": "image",
+   "align": "center",
+   "src": "a9b744852c3a1a8a6ed10405.webp",
+   "width": 1280,
+   "height": 627,
+   "caption": {}
+  },
+  "doxcnSMxbj4RqB09KPDJnjRKAec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册成功后即可进入平台管理页面，点击充值选项，进入充值页面："
+   },
+   "runs": {
+    "0": "*0+i*0*1+2*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcneUZrWZnKqvRMSuxPmf8j0f": {
+   "type": "image",
+   "align": "center",
+   "src": "eb87834e82ecab968e705842.webp",
+   "width": 1450,
+   "height": 1044,
+   "caption": {}
+  },
+  "doxcnr1VJxIw1evBEYILEY4dhqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyIQ3hExC4qCtNbCrc5H7af": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1qiKwKqrPL0vtJ1bTJnIZf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用开放大模型"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnDUU0zyVqTc2h4Ot7Kq2A2g": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "  ollama serve      # Start ollama\n  ollama create     # Create a model from a Modelfile\n  ollama show       # Show information for a model\n  ollama run        # Run a model\n  ollama stop       # Stop a running model\n  ollama pull       # Pull a model from a registry\n  ollama push       # Push a model to a registry\n  ollama list       # List models\n  ollama ps         # List running models\n  ollama cp         # Copy a model\n  ollama rm         # Remove a model\n  ollama help       # Help about any command"
+   },
+   "runs": {
+    "0": "*0|b+cx*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLKSSXF0zF77RVJnlyw9HRh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "测试API"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnyzSH6AML9HZtwUa9NUwAwd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"model\": \"deepseek-chat\",\n    \"messages\": [\n      {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n      {\"role\": \"user\", \"content\": \"Hello!\"}\n    ],\n    \"stream\": false\n}"
+   },
+   "runs": {
+    "0": "*0|7+5a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnI2oBA1VvasT1VLVmbGi5ah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DeepSeek官方对外提供的大模型API服务是需要收费的，因此我们必须注册账号，充值少量金额（1元也行）。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnM7FVYp9UDv4x62mOHS1AVd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXlFPhQnmfRL5ve3XacdUsh"
+   ]
+  },
+  "doxcnrVi94JTfCBc8gNGSfKDyYg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Jupyter Notebook 是一个基于 Web 的交互式开发环境，文件后缀为 .ipynb。它的核心特点是可以将代码、运行结果、Markdown 文档混合编排在同一个文件中，非常适合学习记录和数据分析场景。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+7*0+7*0*2+6*0+b*0*1+j*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwaSdjJpw4AEFDrHep9NLCe": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5NJDxxVmDuHElHGajDy3Xe"
+   ]
+  },
+  "doxcnGnEyF0S2viiXmKtToPuRNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即可进入模型广场："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnNHU6rqsRVjKaxFJIEpHBFf": {
+   "type": "image",
+   "align": "center",
+   "src": "f8c17d83aad92cf2a5c28c6d.webp",
+   "width": 1661,
+   "height": 226,
+   "caption": {}
+  },
+  "doxcnVl4ei9JQmMSBEtGYSYP6Qh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面说过：大模型应用开发并不是在浏览器中跟AI聊天。而是通过访问模型对外暴露的API接口，实现与大模型的交互。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnknqlw1qUZ989uhQbTN725g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然短期投入大，但长期来看成本会更低"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnlOXVWLQZ6oVMcHeykZveXb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMGY4bDXduEFHiLdmdaekMb"
+   ]
+  },
+  "doxcnGZo40MvrucXSRpnicBuFiH": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "本地部署"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnMv9a36qL7Elrydr8Z3lzCe": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "大模型服务平台百炼控制台",
+    "url": "https://bailian.console.aliyun.com/"
+   }
+  },
+  "doxcnjIhndx7791B4s9l9TvD7cg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "私有大模型（在本机演示，将来在服务器也是类似的）"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcngp0UtgeV5RQ2Y8KLlTmfMd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "腾讯"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnz6ZgQ2PIv1ZE99oTVhFUwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依赖平台方，稳定性差"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnEF7e0bgZ1csFfgT4x5nnKd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "搜索模型"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnizYsx8B7x1ejWjFW98Mfih": {
+   "type": "bookmark",
+   "align": "",
+   "bookmark": {
+    "title": "DeepSeek Platform",
+    "url": "https://platform.deepseek.com/"
+   }
+  },
+  "doxcnpBBdO2QNSSoDLriD8smK0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnx8a0BDMLsrvqrYwMQLWfsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们分别讲解DeepSeek和阿里巴巴的百炼平台。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn2z1WxRDZ2pxkdgMeWkPGMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbfJq7YGW1WmevfHQuBJnff": {
+   "type": "bullet",
+   "children": [
+    "doxcnz6ZgQ2PIv1ZE99oTVhFUwc",
+    "doxcnRGGZnlipEOJQDocW9pHNhh",
+    "doxcnjzS56tRM8sL9fBzu2xRiie"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnisUIJZkQBmhr9af405WXpe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnq7laVcZtcuXwqEyvTHm7Jg"
+   ]
+  },
+  "doxcnlqNg1gAAJZoWK4NusxJleb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击确认开通后，如果未进行实名认证，会提醒账户异常："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnsWLCzmlCPtwwr97DnPTRbs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntP5FDMqEIaoz0yEhw4vwQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "很多云平台都提供了一键部署大模型的功能，这里不再赘述。我们重点讲讲如何手动部署大模型。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcntbMYENUoNYVd72toUTUrBR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTeSiuLAt0yros2Nd9R98vg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里建议大家下载一个Embedding模型，后面要用："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnmQq78UOj53MUqqlwKF9d7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Content-Type: application/json，请求参数的格式，必须是application/json"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnrUj2uYLC48EqgUwiccu3ke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置模型保存目录："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnGM7CaHVS4mFoBJyCprFiIb": {
+   "type": "image",
+   "align": "center",
+   "src": "fe860ae7d7973559e7da5715.webp",
+   "width": 782,
+   "height": 444,
+   "caption": {}
+  },
+  "doxcnK2MEcAtQrVOX4FCfXam9lc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在默认的Code Cell，写入以下代码："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnKQked4j7HMwUze8eVSwOlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "把鼠标悬停在这个cell靠上的部位，会弹出一个悬浮窗："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnRzKQ6VIxn1jglchJGdIa0f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Code Cell"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnTE8dW9m4PRNK8gHdlZJKzc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Notebook 的基本用法"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnUceabpFxSuTYS9ZwVXmAtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新建的notebook有一个默认的code cell，我们不管它。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnqScPMD01FkyInLS2NJQwAf": {
+   "type": "image",
+   "align": "center",
+   "src": "9533a9dbc6d04554e0659811.webp",
+   "width": 799,
+   "height": 420,
+   "caption": {}
+  },
+  "doxcn5v5WpRKyyt5R1joJj3P8Fe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "查看Jupyter变量"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnBlsJXCHoVj6JzwQcyFFHAf": {
+   "type": "image",
+   "align": "center",
+   "src": "6e74a7f0204a83b0a7971fbe.webp",
+   "width": 794,
+   "height": 327,
+   "caption": {}
+  },
+  "doxcnWLEFBxRjCzt676uo9maCwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnX3jCr6qwEDCcQ2KzC05eVc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Markdown Cell"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcneqlyyphyRETXY2Wy2hna5f": {
+   "type": "callout",
+   "children": [
+    "doxcnLnlJgEcyC7WeeYdQOPYVNe",
+    "doxcn1QezFUYmdoy6HgblBa43jf",
+    "doxcn8X2NFin5ho4CIw6sw0suDd"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnjOnOY9Raso4t5vI8xR64ve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkorhFWaJzcJEaqen14AVGh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnmsMrtLS8Jmz9ZE94kTFTGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5JV5OJY9kSQ4YlvvpO1PXd": {
+   "type": "image",
+   "align": "center",
+   "src": "694333465f674b02ed05b3b4.webp",
+   "width": 1374,
+   "height": 762,
+   "caption": {}
+  },
+  "doxcnZOj2oD9rwZ707JmqdVlHOd": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "msg = \"Hello World!\"\n\nprint(msg)"
+   },
+   "runs": {
+    "0": "*0|2+m*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnaCsoXtOBpMLVtKZUu5Qixe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码执行结果会直接显示在 Cell 下方："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnko5p62kSVnvj0KxNqupHhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsCwSU7p0rvX9l7AqEKg8Dc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "下面通过几个简单的 Cell 来了解 Notebook 的工作方式。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnzhgVkLad6lR2sKUqxVXRvg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "点击Markdown，即可新建一个 Markdown Cell，写入以下内容："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnEvD31e0gnbn9UgxWtTv0ob": {
+   "type": "image",
+   "align": "center",
+   "src": "e20fd79b431366b77c68cbfb.webp",
+   "width": 1977,
+   "height": 1021,
+   "caption": {}
+  },
+  "doxcnLnlJgEcyC7WeeYdQOPYVNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnMqfEMT1UjvfukX963Xk8Kb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPTTQt5piO7sx272yxnuvfg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "点击 Cell 左侧的运行按钮（▶）即可运行："
+   },
+   "runs": {
+    "0": "*0+g*0*1+1*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcn7p8Dsnh3XFf3AG65BhqSze": {
+   "type": "image",
+   "align": "center",
+   "src": "2016fe17ade2af2f59063b4d.png",
+   "width": 632,
+   "height": 290,
+   "caption": {}
+  },
+  "doxcnCxYzMq6IcU9XtWOVcBWa8e": {
+   "type": "image",
+   "align": "center",
+   "src": "b620c8ec8053e3b630753085.webp",
+   "width": 792,
+   "height": 480,
+   "caption": {}
+  },
+  "doxcncvQoyKdozXpA9W9JM5DAyf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Markdown Cell：编写格式化文档，支持标题、列表、代码块等Markdown语法"
+   },
+   "runs": {
+    "0": "*0*1+d*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnlXKgYQ7qzyVb7UXZikfixe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Code Cell：编写并运行代码，结果直接展示在下方"
+   },
+   "runs": {
+    "0": "*0*1+9*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpFSXQu8mt45LE0W4YmrJpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnz5Ywpw7u6X7BbRptKDZhxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzQp7gvL0KWlGxc9ULxbKcf": {
+   "type": "callout",
+   "children": [
+    "doxcnUP5yd2ITaqn1Omrzq2eEPe"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcn55qQwO9u2sb2CzCFr6Ur6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9SAGdhn8ww3RqY1JMEGvXb": {
+   "type": "image",
+   "align": "center",
+   "src": "afa8ab07558e04e922525dd1.webp",
+   "width": 781,
+   "height": 480,
+   "caption": {}
+  },
+  "doxcn3j7zxfC7AjGv9ANaP3uATe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4XdnVWuiEA7zJ8oHtbOhzh": {
+   "type": "code",
+   "children": [],
+   "language": "markdown",
+   "align": "",
+   "text": {
+    "0": "# Hello Jupyter\n\n这是一个 **Jupyter Notebook** 示例，用于学习 LangChain 开发。"
+   },
+   "runs": {
+    "0": "*0|2+h*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn8X2NFin5ho4CIw6sw0suDd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了点击运行，可以在光标聚焦在Code Cell的时候，使用快捷键SHIFT + ENTER运行。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+6*0+2*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKtqDjP6aXnHYcFKkFyaP8f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "一个 Notebook 由多个 Cell（单元格） 组成，主要有两种类型："
+   },
+   "runs": {
+    "0": "*0+g*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpAtr1iwKmIHW8pV7FEIJGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击Notebook顶部工具栏中的restart按钮即可："
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpj6JCaaYkEuQwdEpWP4Jbe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "重新加载"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyd9ebSYlruJUiwS1w0TjZI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1uJSxD8l7XRwMoxc6WfVIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保存后效果是这样的："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnC3CC6p6Dpo4304MCwiq5Zf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开 hello.ipynb，PyCharm 会自动识别为 Jupyter Notebook 文件，进入交互式编辑模式："
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTrr14IYUJ5hkyc4kHF2eHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUP5yd2ITaqn1Omrzq2eEPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：Jupyter Notebook的各个Code Cell之间是可以互相访问的。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnZJnUh8FSF8wKHan9Nin6Ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于Jupyter Notebook有缓存机制，如果引入了新的依赖或环境变量，并不会立刻生效。需要我们手动重启Jupyter的kernel，才能加载最新的代码和环境变量。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+2*0+16*0*1+5*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoGMSeb7dJCDiJMzEPKrn1B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrznIDpAR32ybqAPeWp1R6D": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成功渲染出了Markdown的样式。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnwMauoeH3NNpQimUIEQrRqe": {
+   "type": "image",
+   "align": "center",
+   "src": "1d71ab30355a1cc5a7fbadd6.webp",
+   "width": 1259,
+   "height": 869,
+   "caption": {}
+  },
+  "doxcn1QezFUYmdoy6HgblBa43jf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初次运行pycharm会安装Jupyter Notebook的依赖，并启动Notebook服务，需要等待一段时间"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnwMfSDQ95OmfCfK75lEg1jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pycharm提供了查看Jupyter变量功能，方便我们查看多个Cell中定义的不同变量信息"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  }
+ }
+}

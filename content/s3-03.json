@@ -1,0 +1,9056 @@
+{
+ "page": "UJFLdDYAUoH5R5xKWUOcgcg2n1e",
+ "blocks": {
+  "doxcndIvsyvSoVnD0WEAGGOT3pc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcneBFtijWzaPkXjwSfpUiJlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjQCGgBT5GZUwZMHpKgF1Ke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果要升级MySQL版本，需要销毁旧容器，那么数据岂不是跟着被销毁了？"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnp16qixj9gfpwuEQebidRmh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn7oX5jpYvKSAAQl406RTnQf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "快速入门"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnFvor7ADC61bqfe0EZsxYPT": {
+   "type": "table_cell",
+   "children": [
+    "doxcnp89tS0GmPsbyDNqONCvT1b"
+   ]
+  },
+  "doxcnNp3R0zsfKD0EY3Xkuu2Fih": {
+   "type": "image",
+   "align": "center",
+   "src": "a3775d427408cd85b4fdfef5.webp",
+   "width": 1225,
+   "height": 544,
+   "caption": {}
+  },
+  "doxcnd4AAaUM7Ltin8y7Wu1VYfd": {
+   "type": "quote_container",
+   "children": [
+    "doxcn8GwDpVZvvrrN0aAr7PUJLb"
+   ]
+  },
+  "doxcnrqF5X5yFqRTDM2q0nyoshe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxeWZYUQqUcULbgyUmYE2ph": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker images"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnYrH2MfITFL3VLu6dWqSDwe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker logs"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnaEV4ZjLbL73NuTmNah1OBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndcrbjEQGYrLcgBxG8qouGZ": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkphj0z3IOgHhGKjVhFvLgf"
+   ]
+  },
+  "doxcnGvBOHhvLVGNZS1Whx21ZJb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLeliPXiXS6YFv1CW1uzGqe"
+   ]
+  },
+  "doxcnkZe0RJgL1qLSgjquXoVyqg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker exec"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnt0mO0Pbv7dKSBe1Hh0iJ0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLeliPXiXS6YFv1CW1uzGqe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "保存镜像到本地压缩文件"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnX3iRZU8SA1LDtW0fvSk1Rg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXij9l7Er5KYHfSeuTYHrtc"
+   ]
+  },
+  "doxcnnRkRPTGQPZ3DnGdTQmZQNh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker inspect"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Finspect%2F"
+    ]
+   }
+  },
+  "doxcnw4JyVnifPBy4nJsACICgNc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnjGJCWAoFZAQDPzgtCxAjAd"
+   ]
+  },
+  "doxcnl8iHWwZWwQs4nRNfuMVMIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnlaIcS25ZJP10Kf5vXk4aJb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnIPV3Du36me1Tc7Ip388Y2d"
+   ]
+  },
+  "doxcnu1AuyzoWwAVTgVWhn9PFQh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式： -p 宿主机端口:容器内端口，示例中就是将宿主机的3307映射到容器内的3306端口"
+   },
+   "runs": {
+    "0": "*0+4*0*1+e*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnzjB6DbdkLZV0fHDl4FcCxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，为了方便大家访问，Docker已经安好，但是需要大家先关闭防火墙，并重启Docker服务："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcn8KoJeQqvcxVd4NlfpDThIb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNy1IvWqz9Erol9YiXBOAAh"
+   ]
+  },
+  "doxcni9KyEVvTSYt5nCYp57SpNh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnnRkRPTGQPZ3DnGdTQmZQNh"
+   ]
+  },
+  "doxcnstQSXAuWRjbpN3tGa5m9Pd": {
+   "type": "table_cell",
+   "children": [
+    "doxcngdcfWvNC16wzsVjQ03hF2d"
+   ]
+  },
+  "doxcnyBjCkaSx8THslj9lVSLT3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在昨天的课程中，我们学习了Linux操作系统的常见命令，在Linux上安装软件，以及如何在Linux上部署一个单体项目。大家想一想自己最大的感受是什么？"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "doxcnDZMOuFyoh3KWlAMsrkEp8c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而数据卷conf和html分别指向了宿主机的/var/lib/docker/volumes/conf/_data目录和/var/lib/docker/volumes/html/_data目录。"
+   },
+   "runs": {
+    "0": "*0+m*0*1*2+y*0+3*0*1*2+y*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnaSfWkv8k9tslsVOVhrIS13": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解Docker数据卷的基本作用"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnp89tS0GmPsbyDNqONCvT1b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "文档地址"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnuDkTlQJDSNSHbYQCvFfUMh": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# Docker开机自启\nsystemctl enable docker\n\n# Docker容器开机自启\ndocker update --restart=always [容器名/容器id]"
+   },
+   "runs": {
+    "0": "*0|1+d*0*1+n*0|3+h*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn6LN7tt2wawqWcTvonVYRUL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nginx容器内部的conf目录和html目录分别与两个数据卷关联。"
+   },
+   "runs": {
+    "0": "*0+a*0*1*2+4*0+3*0*1*2+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnaT8cmDy2NY6fIWylLrJvag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnubd8MD3S2A1bnK5LCa6dDc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzocGGbnYKQ8m2IO1abdecc"
+   ]
+  },
+  "doxcnfkluxmNr4SDsiv8lOTCUnd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker load"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fload%2F"
+    ]
+   }
+  },
+  "doxcnynLbK05q38JHX3nVxL2fnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLITzyDVpunVAU0y5dAXAVg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxeWZYUQqUcULbgyUmYE2ph"
+   ]
+  },
+  "doxcnMiv8qLcqbBkhnkxPD0k5Ql": {
+   "type": "table_cell",
+   "children": [
+    "doxcnp16qixj9gfpwuEQebidRmh"
+   ]
+  },
+  "doxcnmTdC9F1wfELJFMr5uYe8Gh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHtNsHDKe7LBoXGAfG6pNBh"
+   ]
+  },
+  "doxcnEZjnqZ5fbp61RomYoZKF6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "--name mysql  : 给容器起个名字叫mysql，你可以叫别的"
+   },
+   "runs": {
+    "0": "*0*1+d*0+8*0+2*0+1*0*1+5*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnValnsoVUGvTn5mkJCTGKFe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker rmi"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Frmi%2F"
+    ]
+   }
+  },
+  "doxcncz06QEBKQ3jtKgvTBBi3Qd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker load"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnzqg3XoVH69BoHyeN2kAG6f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "演示"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnRS2mi7YOQN2IV1woCwEuhg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "conf：放置配置文件"
+   },
+   "runs": {
+    "0": "*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXpazgVfqiAVKEWpYyhz8De": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "搜索并下载MySQL安装包"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnedWNqHIQ1VviWdzZdngVuc": {
+   "type": "table_cell",
+   "children": [
+    "doxcngH0ewBOdFD61ThY0sVKmEf"
+   ]
+  },
+  "doxcnssc2Sg2zBVDICDiChw5eRf": {
+   "type": "bullet",
+   "children": [
+    "doxcnhXCHNRYrLteTAUv0VCLCjb",
+    "doxcnO0JjiwzMohORbwaL7Ieuxd",
+    "doxcn6r4tPpnIdBw2cKk9miBAcf"
+   ],
+   "align": "",
+   "text": {
+    "0": "-e TZ=Asia/Shanghai : 配置容器内进程运行时的一些参数"
+   },
+   "runs": {
+    "0": "*0*1+j*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0KttPozgBr4UPd7KtwKnph": {
+   "type": "image",
+   "align": "center",
+   "src": "14426de4d0f2fb23e54192b7.webp",
+   "width": 1402,
+   "height": 590,
+   "caption": {}
+  },
+  "doxcn7wGDPxNQRX3TGKTnfqXzxb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYrH2MfITFL3VLu6dWqSDwe"
+   ]
+  },
+  "doxcnGDSiXeSYLgDv0XA9Duol9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHTzFOUvuKXIUamTdaGDo3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "软件安装包名字复杂，不知道去哪里找"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnJEIDUxmSMx0Y9xfEP9iROg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuTXMJ8Abc9CxZE0Cajj1Cb"
+   ]
+  },
+  "doxcnWcbJm8qOs2ItqeOvK4f4Zc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们利用Docker来安装一个MySQL软件，大家可以对比一下之前传统的安装方式，看看哪个效率更高一些。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcngfSHQcdBBcxSA1z2ydmfYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装和部署步骤复杂，容易出错"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnUNrQcKt0hYpgHIFhYhOkJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsaK7VArflwbzcEz6IdxYxh": {
+   "type": "image",
+   "align": "center",
+   "src": "2fb135211d6e27b8f1423269.webp",
+   "width": 1153,
+   "height": 523,
+   "caption": {}
+  },
+  "doxcnpkJmQrNKfLjJf8uWLtqxoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8lnNfCU86XJErUH1Uy9Ace": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkZe0RJgL1qLSgjquXoVyqg"
+   ]
+  },
+  "doxcnGu2PDQpJnMFo11sNAWMuUZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSo6c48fZpAQ6qsnO9FtN2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbTZsPfc5ahDKz02Lurn6Vd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAqRk5sUx6eqOwnEvppMS5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接去DockerRegistry下载"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnDv3wQ2kmaQ4S23Z5vy52Eh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看本地镜像"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnESM5ew5jEANRiY7LjbRfmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总之，镜像的来源有两种："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnLPDY2Hqnhic3HlOKEiwcng": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker start"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn1ksq1ph4x1zxabWNqMopkb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpJ4CZ23B0FvPYS6etHZAwc"
+   ]
+  },
+  "doxcn2hjTRFTPK1p5JTMH3knpyu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnASqjmulv7eMiswyoy6Henb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLPDY2Hqnhic3HlOKEiwcng"
+   ]
+  },
+  "doxcnV5PIW8VZvYtobD9Qx1VXLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像：英文是image"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn7z3tstlkBgWsVwXCm7sJjh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：REPOSITORY:TAG，例如mysql:8.0，其中REPOSITORY可以理解为镜像名，TAG是版本号"
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+3*0*1+9*0+3*0*1+a*0+9*0*1+3*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn8WFT7WQIdz5mOvOT82vecc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看容器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn6tAVzuCXAUQRWfWk3Q1onb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Docker本身包含一个后台服务，我们可以利用Docker命令告诉Docker服务，帮助我们快速部署指定的应用。Docker服务部署应用时，首先要去搜索并下载应用对应的镜像，然后根据镜像创建并允许容器，应用就部署完成了。"
+   },
+   "runs": {
+    "0": "*0+32"
+   },
+   "styles": {}
+  },
+  "doxcnHpVuJvR7HL1mqWEm30H9yh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "补充："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntfwXwrxf6UiWryuVHy1ied": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "拉取镜像"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcntAhMs97RS3bs5aebPZshlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "容器：英文是container"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnzRlmeM7qBjGmdrSeeZheVg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn8WFT7WQIdz5mOvOT82vecc"
+   ]
+  },
+  "doxcnVyFJFnpN98WRq8OW5jTQSc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "启动指定容器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnfObtQkG5SgcW23WZt2Q5rc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngu3EtFJUv4yBsBtvtsJWP3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngvjPGeOXnnvSzSFYXWXu0b": {
+   "type": "table_cell",
+   "children": [
+    "doxcneljGk9n3JcojU9BulfFRJ2"
+   ]
+  },
+  "doxcnD5GNZHqy1sYxfTa6UZWKZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过今天的学习，大家要能够达成下面的学习目标："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnfb1h6Z7ENBh2MokwpMhF7g": {
+   "type": "table_cell",
+   "children": [
+    "doxcngdzmWXPfcaabMzbo7AaOHh"
+   ]
+  },
+  "doxcnyPNUhG2ER0eKXI4A84WZTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhbSMmFkRfIvbG2pkWHNSkb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker images"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fimages%2F"
+    ]
+   }
+  },
+  "doxcnn9gq2Xt2nHQVYkbjP4OYub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命令太多了，记不住"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnqzlh1DeqelxGlucSxg3Kxc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "systemctl stop firewalld\nsystemctl disable firewalld\n\n# 重启\nsystemctl restart docker"
+   },
+   "runs": {
+    "0": "*0|4+1n*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnuTXMJ8Abc9CxZE0Cajj1Cb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker pull"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fpull%2F"
+    ]
+   }
+  },
+  "doxcnYIboU5Fj5ZNTVR05tnrkbc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSphQIST99HRvoJCdKyYXEg"
+   ]
+  },
+  "doxcngwLo7ubODVbNjeeJgCk63b": {
+   "type": "table_cell",
+   "children": [
+    "doxcn0t9UBmK90oyHjZIh2edIPX"
+   ]
+  },
+  "doxcniNYVunLbnMl5lP4ZF5xSie": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker run"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Frun%2F"
+    ]
+   }
+  },
+  "doxcnydNtX7plqEpAjIZ4Xgt4Pf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而且，这种安装方式你完全不用考虑运行的操作系统环境，它不仅仅在CentOS系统是这样，在Ubuntu系统、macOS系统、甚至是装了WSL的Windows下，都可以使用这条命令来安装MySQL 。"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "doxcnVa4L0HZeyi1ecm20HNmV6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnd5dXIN5aADmIw79TjqbB1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么，有没有一种技术能够避免部署对服务器环境的依赖，减少复杂的部署流程呢？"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcndGgGG5yLJMlG7gOoJRohHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是利用传统方式部署MySQL，大概的步骤有："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnA5roKmvbn6DiBXzjfqC8ee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压和配置环境"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnewxcqp60Wxv88YXT6p3cwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而使用Docker，这些完全不用考虑。就是因为Docker会自动搜索并下载MySQL。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnPDYaRZdxQ4wikUePcjhvAh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnExYCTsTsRpepKCtQ3zbfvc"
+   ]
+  },
+  "doxcnY0gKu1ZrWI2VN4hnaVNbBo": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDv3wQ2kmaQ4S23Z5vy52Eh"
+   ]
+  },
+  "doxcngbb35j4GTeuOjFQXZtjpsg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker restart"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Frestart%2F"
+    ]
+   }
+  },
+  "doxcnqgphcwXYMUHeWaV94U8tlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Docker官方提供了一个专门管理、存储镜像的网站，并对外开放了镜像上传、下载的权利。Docker官方提供了一些基础镜像，然后各大软件公司又在基础镜像基础上，制作了自家软件的镜像，全部都存放在这个网站。这个网站就成了Docker镜像交流的社区：https://hub.docker.com"
+   },
+   "runs": {
+    "0": "*0+40"
+   },
+   "styles": {}
+  },
+  "doxcnE8ahAzmew1LYhEVmGCPZ3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOAmCOVFQlnHl2FjTwZ2j1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MySQL安装完毕！通过任意客户端工具即可连接到MySQL。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnqaixROI3AHRlhlf4LuuNjh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLjiZbXZLoo6P3QX0ng9Rzb"
+   ]
+  },
+  "doxcnuWHyYvuZdu06LWLHS7Pegp": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docs.docker.com"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Frm%2F"
+    ]
+   }
+  },
+  "doxcnGR6eO24aWxdpPMlUMkpoze": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们创建了两个数据卷：conf、html。"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+4*0+1*0*1*2+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnKRzeKCbH2S0QyU1Tknpjwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Docker会根据命令中的镜像名称自动搜索并下载镜像，那么问题来了，它是去哪里搜索和下载镜像的呢？这些镜像又是谁制作的呢？"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnUoNid2d40sl8cfsPP1GBic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnaJetu8ad5oGroTwozPV7nd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHzk57VTCRJaEfqH3aKG2AQ"
+   ]
+  },
+  "doxcn9BoGfMqNSNTNJwmgM3LfMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上传至Linux环境"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcngysSr967j9urked2MUYfpg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn4wOt9jmvLOwxot2rIx7TCe"
+   ]
+  },
+  "doxcnmjKvJlPSINOSrAFQzzLeph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用一幅图表示如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnB7cIR7PYL6TDdwajnxaZqc": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n  --name mysql \\\n  -p 3307:3306 \\\n  -e TZ=Asia/Shanghai \\\n  -e MYSQL_ROOT_PASSWORD=123 \\\n  mysql:8.0"
+   },
+   "runs": {
+    "0": "*0|5+2x*0+b"
+   },
+   "styles": {}
+  },
+  "doxcngk4KxmJ8Erir4Z9QUvFWgg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方仓库在国外，下载速度较慢，一般我们都会使用第三方仓库提供的镜像加速功能，提高下载速度。而企业内部的机密项目，往往会采用私有镜像仓库。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "doxcnLRgGOoAz7AYbv0zMmkIGVe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "部署MySQL"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnSphQIST99HRvoJCdKyYXEg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker stop"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcndCM8GZrGUqnf35nB4vrzde": {
+   "type": "callout",
+   "children": [
+    "doxcnD5GNZHqy1sYxfTa6UZWKZf",
+    "doxcnGGKuEvUKn0QOEGdu3nvfZe",
+    "doxcnRdPZkbBLPbhcywfit1TObc",
+    "doxcnaSfWkv8k9tslsVOVhrIS13",
+    "doxcnQaHOOiHsTMqXCh9SiBB75e"
+   ],
+   "align": "left"
+  },
+  "doxcngdzmWXPfcaabMzbo7AaOHh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker restart"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnO0JjiwzMohORbwaL7Ieuxd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例中，TZ=Asia/Shanghai是设置时区；MYSQL_ROOT_PASSWORD=123是设置MySQL默认密码"
+   },
+   "runs": {
+    "0": "*0+4*0*1+g*0+6*0*1+n*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQyqfjdhI55DIOndDsUSDfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnROAhdQy1bsxdGayvQvb3tg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果大家需要自己在别的机器上安装Docker环境，可以参照最后的 附录中的：Docker安装文档"
+   },
+   "runs": {
+    "0": "*0+x*0*1*2*3+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fdocx%2FUJFLdDYAUoH5R5xKWUOcgcg2n1e%23doxcn63KjT2av3fpppXN7l3F8qe"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnl1ZpqQS0P3KssZpgHIDwbG": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker push"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnmjHfVwYkLP6RaVCDIQt1Sg": {
+   "type": "table",
+   "columns_id": [
+    "col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9",
+    "colc145969c-5a5c-4944-b7a8-0565f2cec4c8",
+    "col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c"
+   ],
+   "rows_id": [
+    "row81391269-2865-4ec7-a027-cd23ce22bd55",
+    "rowb3362588-60d2-4674-839c-2be17db20db0",
+    "rowa7757145-7ef7-495c-9981-bb40d12e335b",
+    "row001a11db-8c78-4c20-9d1f-eabccf936bb6",
+    "rowb211b50c-c81f-4d73-b506-b4c13c10cf30",
+    "row6e2b137f-7ed1-4c74-98bc-92b27a911439",
+    "row929e8030-0968-468d-b3ed-5167da5779e1",
+    "rowd2a1b359-e115-4b22-8d18-fc834ecffdef",
+    "row3f1e61d5-8426-4d41-bf22-4a0ac404b761",
+    "row4874fa39-125a-4116-801b-0c2164696a11",
+    "row3ffcc1bc-ad3e-4745-aa17-f946ba4024a2",
+    "row5cf67510-4956-4092-8a36-1a43e1f2a047",
+    "row1e104d82-adbb-4a39-ba25-ad5d45809fa3",
+    "row7470f681-c119-46e5-a116-4dd0a446de68",
+    "rowd8abafe8-35e2-4821-abb4-3d4097bd5a98",
+    "row919ec0fe-6b1b-466b-b38a-618d50041248"
+   ],
+   "cell_set": {
+    "row001a11db-8c78-4c20-9d1f-eabccf936bb6col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnh3taXVznfe2UsgIzkwD8ic"
+    },
+    "row1e104d82-adbb-4a39-ba25-ad5d45809fa3col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "block_id": "doxcn8lnNfCU86XJErUH1Uy9Ace",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "row1e104d82-adbb-4a39-ba25-ad5d45809fa3col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcngvjPGeOXnnvSzSFYXWXu0b"
+    },
+    "row3ffcc1bc-ad3e-4745-aa17-f946ba4024a2col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnw4JyVnifPBy4nJsACICgNc"
+    },
+    "rowb211b50c-c81f-4d73-b506-b4c13c10cf30col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnpHsb9hMFqae0r80YJ9pOrf"
+    },
+    "rowb3362588-60d2-4674-839c-2be17db20db0col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnedWNqHIQ1VviWdzZdngVuc"
+    },
+    "row3f1e61d5-8426-4d41-bf22-4a0ac404b761col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn9BFkZkwyCVKuct68Bjtwsg"
+    },
+    "row3f1e61d5-8426-4d41-bf22-4a0ac404b761colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnvTl0A2CD2KURUKYzUa3Kkg"
+    },
+    "row4874fa39-125a-4116-801b-0c2164696a11col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmn03UCkm6WzDbuoAI0rDKg"
+    },
+    "row4874fa39-125a-4116-801b-0c2164696a11colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnqaixROI3AHRlhlf4LuuNjh"
+    },
+    "row919ec0fe-6b1b-466b-b38a-618d50041248col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnlaIcS25ZJP10Kf5vXk4aJb"
+    },
+    "row929e8030-0968-468d-b3ed-5167da5779e1colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1ksq1ph4x1zxabWNqMopkb"
+    },
+    "rowb211b50c-c81f-4d73-b506-b4c13c10cf30col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnUGFGhYCEXE4qhqmc1Ppzob"
+    },
+    "rowd8abafe8-35e2-4821-abb4-3d4097bd5a98col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLGbdJ7wRe8J5HFGJUOeCYf"
+    },
+    "rowd8abafe8-35e2-4821-abb4-3d4097bd5a98colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnX3iRZU8SA1LDtW0fvSk1Rg"
+    },
+    "row3f1e61d5-8426-4d41-bf22-4a0ac404b761col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfb1h6Z7ENBh2MokwpMhF7g"
+    },
+    "row3ffcc1bc-ad3e-4745-aa17-f946ba4024a2colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnzRlmeM7qBjGmdrSeeZheVg"
+    },
+    "row5cf67510-4956-4092-8a36-1a43e1f2a047col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn7wGDPxNQRX3TGKTnfqXzxb"
+    },
+    "row5cf67510-4956-4092-8a36-1a43e1f2a047col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnstQSXAuWRjbpN3tGa5m9Pd"
+    },
+    "row81391269-2865-4ec7-a027-cd23ce22bd55col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPDYaRZdxQ4wikUePcjhvAh"
+    },
+    "row929e8030-0968-468d-b3ed-5167da5779e1col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnYIboU5Fj5ZNTVR05tnrkbc"
+    },
+    "rowb3362588-60d2-4674-839c-2be17db20db0colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfsLt1mhymdi6woAuuWSdHe"
+    },
+    "row3ffcc1bc-ad3e-4745-aa17-f946ba4024a2col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnKxYfFiePiqtY97s6fVieBc"
+    },
+    "row7470f681-c119-46e5-a116-4dd0a446de68col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPKJPIxl5ocnHIyh1ABty87"
+    },
+    "row7470f681-c119-46e5-a116-4dd0a446de68colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGvBOHhvLVGNZS1Whx21ZJb"
+    },
+    "row919ec0fe-6b1b-466b-b38a-618d50041248col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcni9KyEVvTSYt5nCYp57SpNh"
+    },
+    "row919ec0fe-6b1b-466b-b38a-618d50041248colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcngysSr967j9urked2MUYfpg"
+    },
+    "row929e8030-0968-468d-b3ed-5167da5779e1col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQmcF8VJihQFoRhDz7c9CSe"
+    },
+    "row001a11db-8c78-4c20-9d1f-eabccf936bb6col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLITzyDVpunVAU0y5dAXAVg"
+    },
+    "row81391269-2865-4ec7-a027-cd23ce22bd55colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnMiv8qLcqbBkhnkxPD0k5Ql"
+    },
+    "rowa7757145-7ef7-495c-9981-bb40d12e335bcol17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1ose9RujW2QeLGkyxBsqVv"
+    },
+    "rowb211b50c-c81f-4d73-b506-b4c13c10cf30colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcncCbgVpl0KH653FuZXEEVle"
+    },
+    "row81391269-2865-4ec7-a027-cd23ce22bd55col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFvor7ADC61bqfe0EZsxYPT"
+    },
+    "rowd2a1b359-e115-4b22-8d18-fc834ecffdefcolc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnZ0msVK5aeCYTuVBnmBr4Qe"
+    },
+    "row001a11db-8c78-4c20-9d1f-eabccf936bb6colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "block_id": "doxcnY0gKu1ZrWI2VN4hnaVNbBo",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1e104d82-adbb-4a39-ba25-ad5d45809fa3colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnaJetu8ad5oGroTwozPV7nd"
+    },
+    "row4874fa39-125a-4116-801b-0c2164696a11col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnQB8UGW33cOGYcW7f774Aad"
+    },
+    "row6e2b137f-7ed1-4c74-98bc-92b27a911439col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn4chR5TVKBhWnvCwgC8iS3d"
+    },
+    "rowd2a1b359-e115-4b22-8d18-fc834ecffdefcol17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnASqjmulv7eMiswyoy6Henb"
+    },
+    "rowd2a1b359-e115-4b22-8d18-fc834ecffdefcol2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLvdqdiEpdyq0UtQ8FVk8Rf"
+    },
+    "rowd8abafe8-35e2-4821-abb4-3d4097bd5a98col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcneBnIEGDQelI0RoZbZd0zRf"
+    },
+    "row5cf67510-4956-4092-8a36-1a43e1f2a047colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "block_id": "doxcngwLo7ubODVbNjeeJgCk63b",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row6e2b137f-7ed1-4c74-98bc-92b27a911439col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndcrbjEQGYrLcgBxG8qouGZ"
+    },
+    "row6e2b137f-7ed1-4c74-98bc-92b27a911439colc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmTdC9F1wfELJFMr5uYe8Gh"
+    },
+    "row7470f681-c119-46e5-a116-4dd0a446de68col17667fb2-5a55-4e24-b6ab-8eed9a0e12c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPUxVWNiYHzmFJs1ticV3Ad"
+    },
+    "rowa7757145-7ef7-495c-9981-bb40d12e335bcol2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn8KoJeQqvcxVd4NlfpDThIb"
+    },
+    "rowa7757145-7ef7-495c-9981-bb40d12e335bcolc145969c-5a5c-4944-b7a8-0565f2cec4c8": {
+     "block_id": "doxcnubd8MD3S2A1bnK5LCa6dDc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowb3362588-60d2-4674-839c-2be17db20db0col2f7bf18f-cd2b-4ebb-8b75-014cd26cde5c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnJEIDUxmSMx0Y9xfEP9iROg"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnD7NpANJ36AVhOPqWXEasQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答案是肯定的，这就是我们今天要学习的Docker技术。你会发现，有了Docker以后项目的部署如丝般顺滑，大大减少了运维工作量。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+6*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnExYCTsTsRpepKCtQ3zbfvc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "命令"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnFiPwc0qJ7xXCfFxBDK3Gyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "容器是隔离环境，容器内程序的文件、配置、运行时产生的数据都在容器内部，我们要读写容器内的文件非常不方便。大家思考几个问题："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnZZ3vrEzTW5SyS0m0QSDkpY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们以Nginx为例给大家演示上述命令。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnn4xBDDixxwMVlAz81dHEve": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker rm"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn0t9UBmK90oyHjZIh2edIPX": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看容器运行日志"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn3THzaliiKqLjWNwbD2RKrP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中，比较常见的命令有："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnA5LdLQ20ESxppeIt4dgPjd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初始化和配置"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnjYR0yotvIk0xm218r8SYoh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker rmi"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnPF3ZOtU4CwdhDZ1nrobWbg": {
+   "type": "callout",
+   "children": [
+    "doxcnpsLrNvZFVl4YHyMFHawqAb",
+    "doxcn6tAVzuCXAUQRWfWk3Q1onb"
+   ],
+   "align": "left"
+  },
+  "doxcnZ0msVK5aeCYTuVBnmBr4Qe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVyFJFnpN98WRq8OW5jTQSc"
+   ]
+  },
+  "doxcnmn03UCkm6WzDbuoAI0rDKg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuWHyYvuZdu06LWLHS7Pegp"
+   ]
+  },
+  "doxcn8GwDpVZvvrrN0aAr7PUJLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，Docker安装软件的过程，就是自动搜索下载镜像，然后创建并运行容器的过程。"
+   },
+   "runs": {
+    "0": "*0+x*0+4*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnGGKuEvUKn0QOEGdu3nvfZe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能利用Docker部署常见软件"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnHzk57VTCRJaEfqH3aKG2AQ": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "进入容器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnLjiZbXZLoo6P3QX0ng9Rzb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "删除指定容器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnmBTShsYBaB3bAr9YcRHTFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoiBizIws91UUhRQ9SrPLLh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "数据卷"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn4wOt9jmvLOwxot2rIx7TCe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看容器详细信息"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnWoPWtPOImt54ybaak1WTMc": {
+   "type": "image",
+   "align": "center",
+   "src": "d8c7ddb28babfe51cff99f87.png",
+   "width": 1552,
+   "height": 371,
+   "caption": {}
+  },
+  "doxcngdcfWvNC16wzsVjQ03hF2d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker logs"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Flogs%2F"
+    ]
+   }
+  },
+  "doxcnkphj0z3IOgHhGKjVhFvLgf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker run"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn5MYT76bfu90yogF75ty8Cd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "命令解读"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnRdPZkbBLPbhcywfit1TObc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能利用Docker打包并部署Python应用"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnhzg6u6q00nYOhKtQyMuO8f": {
+   "type": "quote_container",
+   "children": [
+    "doxcnGCMLTVzeaIrT7IWS0yKVXc",
+    "doxcnqZjYbtue5R6xJSnBZNOdPR",
+    "doxcnrqF5X5yFqRTDM2q0nyoshe",
+    "doxcnEZjnqZ5fbp61RomYoZKF6f",
+    "doxcnGu2PDQpJnMFo11sNAWMuUZ",
+    "doxcntQGiB5pH2csxEgrbZWdx4Q",
+    "doxcnssc2Sg2zBVDICDiChw5eRf",
+    "doxcnJgG421kpkdkAb8nCQRzr1g"
+   ]
+  },
+  "doxcnoDjroKvLekFWEVU7akL4Zd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker save"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn5Se2kAtWrpu4lRVnrVW14d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "html：放置一些静态资源"
+   },
+   "runs": {
+    "0": "*0*1+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJgG421kpkdkAb8nCQRzr1g": {
+   "type": "bullet",
+   "children": [
+    "doxcn7z3tstlkBgWsVwXCm7sJjh",
+    "doxcn0b7S1FDZnUAjzDXt5q9qGg"
+   ],
+   "align": "",
+   "text": {
+    "0": "mysql:8 : 设置镜像名称，Docker会根据这个名字搜索并下载镜像"
+   },
+   "runs": {
+    "0": "*0*1+7*0+5*0*2+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKxYfFiePiqtY97s6fVieBc": {
+   "type": "table_cell",
+   "children": [
+    "doxcntfkWgsbKMnZVuN71Rc0voh"
+   ]
+  },
+  "doxcnNy1IvWqz9Erol9YiXBOAAh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker push"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fpush%2F"
+    ]
+   }
+  },
+  "doxcnzaLh8BJnhJifNFPrI70lMb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnAYPYkI6u2o832QtCGM227g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "利用Docker快速的安装了MySQL，非常的方便，不过我们执行的命令到底是什么意思呢？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcncCbgVpl0KH653FuZXEEVle": {
+   "type": "table_cell",
+   "children": [
+    "doxcni9W2VNjvftqLeSA3Udsj7b"
+   ]
+  },
+  "doxcnpHsb9hMFqae0r80YJ9pOrf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnjYR0yotvIk0xm218r8SYoh"
+   ]
+  },
+  "doxcnutH8DudLO8bqVBZvvFWCaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而使用Docker安装，仅仅需要一步即可，在命令行输入下面的命令（建议采用CV大法）："
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn1ose9RujW2QeLGkyxBsqVv": {
+   "type": "table_cell",
+   "children": [
+    "doxcnl1ZpqQS0P3KssZpgHIDwbG"
+   ]
+  },
+  "doxcnyK6qm3sr2oCeU8ps9JrWVc": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n  --name mysql \\\n  -p 3307:3306 \\\n  -e TZ=Asia/Shanghai \\\n  -e MYSQL_ROOT_PASSWORD=123 \\\n  mysql:8.0"
+   },
+   "runs": {
+    "0": "*0|5+2x*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnPKJPIxl5ocnHIyh1ABty87": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6SqsBonq3w8JpAUgQdtQFg"
+   ]
+  },
+  "doxcnQmcF8VJihQFoRhDz7c9CSe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJiyJTbmX9NECWn4AXt00ie"
+   ]
+  },
+  "doxcnu1xnjeWUunAXaInALMCyIK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以Nginx为例，我们知道Nginx中有两个关键的目录："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnzocGGbnYKQ8m2IO1abdecc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "推送镜像到DockerRegistry"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnHtNsHDKe7LBoXGAfG6pNBh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "创建并运行容器（不能重复创建）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcne2SLYZq1IzjhkjULfAm6Rf": {
+   "type": "callout",
+   "children": [
+    "doxcnd4AAaUM7Ltin8y7Wu1VYfd"
+   ],
+   "align": "left"
+  },
+  "doxcnsprEhgRrfNQQWiUVwuFZqV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，容器提供程序的运行环境，但是 程序运行产生的数据、程序运行依赖的配置都应该与容器解耦。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+r*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4chR5TVKBhWnvCwgC8iS3d": {
+   "type": "table_cell",
+   "children": [
+    "doxcniNYVunLbnMl5lP4ZF5xSie"
+   ]
+  },
+  "doxcn4whDw8niy7hUF5rcj96mtf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngH0ewBOdFD61ThY0sVKmEf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker pull"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnyiQfWN5eQ0k2nYBpBAmmQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "容器内端口往往是由容器内的进程决定，例如MySQL进程默认端口是3306，因此容器内端口一定是3306；而宿主机端口则可以任意指定，一般与容器内保持一致。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "doxcn5XT9JJUoxonNinv98hDlIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认情况下，每次重启虚拟机我们都需要手动启动Docker和Docker中的容器。通过命令可以实现开机自启："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcneaTJxNjVAAG0Lwb4OWfgbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngXGr9TVjn2YPqNgaYMA6Vb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们要安装其它软件，也可以到DockerRegistry中寻找对应的镜像名称和版本，阅读相关配置即可。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnhXCHNRYrLteTAUv0VCLCjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：-e KEY=VALUE，KEY和VALUE都由容器内进程决定"
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6r4tPpnIdBw2cKk9miBAcf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBE3if8soHyaHJfPe4349Ud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特别是我们即将进入项目阶段的学习，项目动辄就是十几台、几十台、甚至上百台服务需要部署，有些大型项目甚至达到成千上万台服务。而由于每台服务器的运行环境不同，你写好的安装流程、部署脚本并不一定在每个服务器都能正常运行，经常会出错。这就给系统的部署运维带来了很多困难 。"
+   },
+   "runs": {
+    "0": "*0+1q*0*1+18*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnLvdqdiEpdyq0UtQ8FVk8Rf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHF3M0taYJcF8sQW2ClShNe"
+   ]
+  },
+  "doxcnjtq3FPBEBkOhQZxGFmiall": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 第1步，去DockerHub查看nginx镜像仓库及相关信息\n\n# 第2步，拉取Nginx镜像 (本地已经有了，不要拉取了)\ndocker pull nginx:alpine\n\n# 第3步，查看镜像\ndocker images\n\n# 第4步，创建并允许Nginx容器\ndocker run -d --name nginx -p 80:80 nginx:alpine\n\n# 第5步，查看运行中容器\ndocker ps\n\n# 也可以加格式化方式访问，格式会更加清爽\ndocker ps --format \"table {{.ID}}\\t{{.Image}}\\t{{.Ports}}\\t{{.Status}}\\t{{.Names}}\"\n\n# 第6步，访问网页，地址：http://虚拟机地址\n\n# 第7步，停止容器\ndocker stop nginx\n\n# 第8步，查看所有容器\ndocker ps -a\n\n# 第9步，再次启动nginx容器\ndocker start nginx\n\n# 第10步，再次查看容器\ndocker ps\n\n# 第11步，查看容器详细信息，容器的一些配置信息\ndocker inspect nginx\n\n# 第12步，进入容器,查看容器内目录\ndocker exec -it nginx sh\n\n# 第13步，删除容器\ndocker rm nginx\n\n# 发现无法删除，因为容器运行中，强制删除容器\ndocker rm -f nginx"
+   },
+   "runs": {
+    "0": "*0|3+1t*0*1*2+o*0|3+d*0*2+d*0|3+l*0*2+1c*0|3+g*0*2+9*0|3+o*0*2+2b*0|5+15*0*2+h*0|3+f*0*2+c*0|3+k*0*2+i*0|3+g*0*2+9*0|3+s*0*2+k*0|3+m*0*2+o*0|3+e*0*2+f*0|3+q*0*2+i"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn0Q22WO1izB92ja7Lcxwd0t": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即便你对Linux不熟悉，你也能轻松部署各种常见软件、项目。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGCMLTVzeaIrT7IWS0yKVXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解读："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjydX6tPmcIYokaezQA6ipc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行效果如图（在给大家提供的资料中，已经下载好了mysql 8.0 版本的镜像）："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnLGbdJ7wRe8J5HFGJUOeCYf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfkluxmNr4SDsiv8lOTCUnd"
+   ]
+  },
+  "doxcnis8ulBexxe2IgUc6Uc8V2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvDSKk50nUrNTeX1pTEc2Lg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvTl0A2CD2KURUKYzUa3Kkg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnaDLa3z6eUj0LwrtzrXy7Se"
+   ]
+  },
+  "doxcntOqWqjv63lIVTnzfhQ09Sg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MySQL、Nginx容器运行后，如果我要修改其中的某些配置该怎么办？"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "UJFLdDYAUoH5R5xKWUOcgcg2n1e": {
+   "type": "page",
+   "children": [
+    "doxcnyBjCkaSx8THslj9lVSLT3e",
+    "doxcnJYuuQnvJVtzogzuEKyux4d",
+    "doxcnn9gq2Xt2nHQVYkbjP4OYub",
+    "doxcnHTzFOUvuKXIUamTdaGDo3b",
+    "doxcngfSHQcdBBcxSA1z2ydmfYb",
+    "doxcnUNrQcKt0hYpgHIFhYhOkJg",
+    "doxcn2xAUiK6bhSDDjGByAn9pqg",
+    "doxcnBE3if8soHyaHJfPe4349Ud",
+    "doxcnd5dXIN5aADmIw79TjqbB1c",
+    "doxcnD7NpANJ36AVhOPqWXEasQd",
+    "doxcn0Q22WO1izB92ja7Lcxwd0t",
+    "doxcndCM8GZrGUqnf35nB4vrzde",
+    "doxcnaEV4ZjLbL73NuTmNah1OBd",
+    "doxcnE8ahAzmew1LYhEVmGCPZ3c",
+    "doxcnzjB6DbdkLZV0fHDl4FcCxc",
+    "doxcnqzlh1DeqelxGlucSxg3Kxc",
+    "doxcnGDSiXeSYLgDv0XA9Duol9g",
+    "doxcnbTZsPfc5ahDKz02Lurn6Vd",
+    "doxcn7oX5jpYvKSAAQl406RTnQf",
+    "doxcnxquW9OIZGVPYGOSuo7owNL",
+    "doxcnUoNid2d40sl8cfsPP1GBic",
+    "doxcnROAhdQy1bsxdGayvQvb3tg",
+    "doxcnis8ulBexxe2IgUc6Uc8V2c",
+    "doxcnLRgGOoAz7AYbv0zMmkIGVe",
+    "doxcnWcbJm8qOs2ItqeOvK4f4Zc",
+    "doxcndGgGG5yLJMlG7gOoJRohHh",
+    "doxcnXpazgVfqiAVKEWpYyhz8De",
+    "doxcn9BoGfMqNSNTNJwmgM3LfMf",
+    "doxcnA5roKmvbn6DiBXzjfqC8ee",
+    "doxcndIvsyvSoVnD0WEAGGOT3pc",
+    "doxcnA5LdLQ20ESxppeIt4dgPjd",
+    "doxcnfObtQkG5SgcW23WZt2Q5rc",
+    "doxcnutH8DudLO8bqVBZvvFWCaf",
+    "doxcnB7cIR7PYL6TDdwajnxaZqc",
+    "doxcnjydX6tPmcIYokaezQA6ipc",
+    "doxcnWoPWtPOImt54ybaak1WTMc",
+    "doxcnOAmCOVFQlnHl2FjTwZ2j1e",
+    "doxcnynLbK05q38JHX3nVxL2fnb",
+    "doxcn2hjTRFTPK1p5JTMH3knpyu",
+    "doxcniXkxJ6d3u0om9T4t6mTMPb",
+    "doxcnydNtX7plqEpAjIZ4Xgt4Pf",
+    "doxcn0dtlN6erbgMKmKL4zEoMyg",
+    "doxcnewxcqp60Wxv88YXT6p3cwd",
+    "doxcneaTJxNjVAAG0Lwb4OWfgbh",
+    "doxcnl8iHWwZWwQs4nRNfuMVMIg",
+    "doxcnK8WiP1HFZRjiZhC6Q20EIf",
+    "doxcnaT8cmDy2NY6fIWylLrJvag",
+    "doxcnV5PIW8VZvYtobD9Qx1VXLf",
+    "doxcntAhMs97RS3bs5aebPZshlc",
+    "doxcnmBTShsYBaB3bAr9YcRHTFg",
+    "doxcne2SLYZq1IzjhkjULfAm6Rf",
+    "doxcnKRzeKCbH2S0QyU1Tknpjwd",
+    "doxcnqgphcwXYMUHeWaV94U8tlg",
+    "doxcnYtMFKQhvcTZ3cmmAPJuoec",
+    "doxcneBFtijWzaPkXjwSfpUiJlh",
+    "doxcn4LjPMc6tcrLHy4uiKJW7mc",
+    "doxcngk4KxmJ8Erir4Z9QUvFWgg",
+    "doxcnESM5ew5jEANRiY7LjbRfmc",
+    "doxcnxEdyPSTQxW90p2EmM9T5Ib",
+    "doxcnAqRk5sUx6eqOwnEvppMS5f",
+    "doxcnPF3ZOtU4CwdhDZ1nrobWbg",
+    "doxcnVa4L0HZeyi1ecm20HNmV6d",
+    "doxcnmjKvJlPSINOSrAFQzzLeph",
+    "doxcn0KttPozgBr4UPd7KtwKnph",
+    "doxcnpkJmQrNKfLjJf8uWLtqxoh",
+    "doxcn5MYT76bfu90yogF75ty8Cd",
+    "doxcnAYPYkI6u2o832QtCGM227g",
+    "doxcnyK6qm3sr2oCeU8ps9JrWVc",
+    "doxcnilGruinMmQ6jYkyn2X45hd",
+    "doxcnvDSKk50nUrNTeX1pTEc2Lg",
+    "doxcnBVKlpMXK9thL96bwHXGSgh",
+    "doxcngXGr9TVjn2YPqNgaYMA6Vb",
+    "doxcnQyqfjdhI55DIOndDsUSDfg",
+    "doxcn1edkOsnFg0BZenbc9GEZDe",
+    "doxcnAEY3KJeXDvPdEtz0Swc3dd",
+    "doxcn2aZFzhKjzs7P58Zb9hDYcc",
+    "doxcnQgf5MRtSA8l3vh4vtsJ8ke",
+    "doxcn3THzaliiKqLjWNwbD2RKrP",
+    "doxcnmjHfVwYkLP6RaVCDIQt1Sg",
+    "doxcnGVylZ2Lx0cN2hw8rHwcqIc",
+    "doxcnsaK7VArflwbzcEz6IdxYxh",
+    "doxcnyPNUhG2ER0eKXI4A84WZTd",
+    "doxcnHpVuJvR7HL1mqWEm30H9yh",
+    "doxcn5XT9JJUoxonNinv98hDlIb",
+    "doxcnuDkTlQJDSNSHbYQCvFfUMh",
+    "doxcnt0mO0Pbv7dKSBe1Hh0iJ0g",
+    "doxcnzqg3XoVH69BoHyeN2kAG6f",
+    "doxcnZZ3vrEzTW5SyS0m0QSDkpY",
+    "doxcnjtq3FPBEBkOhQZxGFmiall",
+    "doxcn4dE9G83Cz3H9kuGMhXgZbg",
+    "doxcntwy2XREZWlvHqAuNKQ6Ndc",
+    "doxcnoiBizIws91UUhRQ9SrPLLh",
+    "doxcnFiPwc0qJ7xXCfFxBDK3Gyg",
+    "doxcnjQCGgBT5GZUwZMHpKgF1Ke",
+    "doxcntOqWqjv63lIVTnzfhQ09Sg",
+    "doxcnk5DpcYdOCDfqW3IpsGjwwb",
+    "doxcngu3EtFJUv4yBsBtvtsJWP3",
+    "doxcnsprEhgRrfNQQWiUVwuFZqV",
+    "doxcn4whDw8niy7hUF5rcj96mtf",
+    "doxcnzaLh8BJnhJifNFPrI70lMb",
+    "doxcnULQIffBX5rJO13CbYUmG3f",
+    "doxcnu1xnjeWUunAXaInALMCyIK",
+    "doxcn5Se2kAtWrpu4lRVnrVW14d",
+    "doxcnRS2mi7YOQN2IV1woCwEuhg",
+    "doxcni0NLE8kgd4jQEEPycThTph",
+    "doxcnUQQwgOgNtHHF3DFSvqHUDg",
+    "doxcn4XTb7UBriSBRO7HSLsQufc",
+    "doxcnMy1m5allBwTc6jMomop32c",
+    "doxcnNp3R0zsfKD0EY3Xkuu2Fih",
+    "doxcnqXdUlqm1x5KKjjvwuzE1od",
+    "doxcnj9s3VNNCtjj41Ljl2CiQIb",
+    "doxcnGR6eO24aWxdpPMlUMkpoze",
+    "doxcn6LN7tt2wawqWcTvonVYRUL",
+    "doxcnDZMOuFyoh3KWlAMsrkEp8c",
+    "doxcnSo6c48fZpAQ6qsnO9FtN2f",
+    "doxcnpAGsxUYZiPHMLZvIzltTDc",
+    "doxcnoyITUYIZOSD5O09lc5zBrf",
+    "doxcnYtUXsUFJHum9iwskey0oHh",
+    "doxcneJkL8J0enQJkygi1gvfFMe",
+    "doxcnArCdpeMfZ6zmuS7NdUqODh",
+    "doxcnFlgdXBW0XDcJE6AFkvdoMe",
+    "doxcnaG6e72n5WMd0Y6u1kiRtnb",
+    "doxcnr3YsjHh0d21VIpY4oAuBqf",
+    "doxcnVcazCO7ELUG8ttVPLMpMef",
+    "doxcnIZwNxzCpRecuOXHqVh1Lfh",
+    "doxcniMJxFMgQ8zw957SJu5xvif",
+    "doxcnPGq1kIn6qb9VnqN2vTxe7f",
+    "doxcnIhFcYAcXTn6PXwRe3hStdb",
+    "doxcn6AfL3SJGLCUyKfp6xKyKKe",
+    "doxcn6bWeud5cAkoNSnkUM3SHYb",
+    "doxcnakLtUM4vPGlx1ojkuMRERb",
+    "doxcnGiqhGGFEp2MkrGl6XbM9rf",
+    "doxcnL1Za4SVbvUVYWBrUYEpb4c",
+    "doxcnhjraMIOtSKIAKtUeeKgeyX",
+    "doxcnI8qLNhgPxU84031uh5l8Ah",
+    "doxcnOFaTk7BOJHHTKMF0LYWcic",
+    "doxcn9mdaty4e3NqNLSZlrTXGog",
+    "doxcncThKGTBP9NFD92RBK7ndPg",
+    "doxcnqe4cBZXM8ljVnK2lQt1ehb",
+    "doxcnU4axKrVKQrYFlPV2AQ2pSh",
+    "doxcn9jea6N9rkeaQv1hPJpuoac",
+    "doxcnsVboi9lXnkIhnzPzkCCxrI",
+    "doxcnpUYsIXgyepS8O3WxvPHaje",
+    "doxcn8o1FPyYcahOHRNW64Vbsyz",
+    "doxcn6hz9bmnwYisVTw68ua1qsb",
+    "doxcnuVhcZCVZ0LqJPrUOmgcIoF",
+    "doxcnJBhRUq2MdrOuyYVaZNDvfb",
+    "doxcnsG9xil73xNfAiTxRyQdiZe",
+    "doxcnwMHtInea6QtjXCSyTd93Ce",
+    "doxcnwDzzLYCIGEG90HXNiZd682",
+    "doxcnP6tDvmRCbgdbtlguJSw0BE",
+    "doxcnCi1XWxlVbNhwniQaet0BJe",
+    "doxcnyxUDgzfHaZe6h3Js5OTRUc",
+    "doxcnOpW8zrRl8UOjaCAbA6Qc1g",
+    "doxcnMdMlvqjlJ3sK77JnaOBvIf",
+    "doxcnE2F4PglIBSMneRuJE58LXd",
+    "doxcn8wSDRGoXjjFbS8tQtcIIQd",
+    "doxcnKzAMgcrSoG8OwwRzY5PMXd",
+    "doxcnaKuwjILzolmZ4PukKe4NwZ",
+    "doxcnU06a8X7Tjdlo01TdRIvXVg",
+    "doxcnCUlADwKjPIG62gsZScO1c4",
+    "doxcnSKymV5YsyAB60cNsO7GiLc",
+    "doxcnqwN6O410cLrsXB3x0xJnob",
+    "doxcnX7Q31EEXdo0tOyS2VH4Egg",
+    "doxcnx3mKgrhTC9IYskDJ6ltwZe",
+    "doxcn8CpHJmHeM7DKzvrWv87Mbd",
+    "doxcnWCKQXKQhh3n4p7Trws7CKb",
+    "doxcnjMxyo4zzYIiPfUIlPrEgUc",
+    "doxcni2UqCzurDu4DiJVK3Id0Fg",
+    "doxcnSKuMQprJQqZwNfY3OhYgWd",
+    "doxcnkO2e8KRNhv6itq2fZg9gic",
+    "doxcnssdYNlfzphVF0iP4bqNXHd",
+    "doxcni9G0MmsQuMk7KRkkaBYmxf",
+    "doxcnucvCfne3IAHRJm0srFnDIe",
+    "doxcnqylVq2aAU3QKQGJLRMQkrW",
+    "doxcnoNGMzZgiR0nk4p45GfQ4ne",
+    "doxcnW6vBBscBhVGfb0egSiRb0c",
+    "doxcnw0ZgseNqVcTLvdZmFRyOje",
+    "doxcn01QJ9M1Ptmn1U8cl8LCZzd",
+    "doxcnJAcMTqY1h0PxaGNEeOeFJg",
+    "doxcnRdURNqi7z0uCIT3zSqkelb",
+    "doxcn4bfy5gs4miaPA0kgpuIpCb",
+    "doxcnGafKk1gmYoqW1mLad7Kgoe",
+    "doxcnDN5UNDKEPBNDh4ahXYNmcc",
+    "doxcngHauxJCeEz8sacyWVMoHIe",
+    "doxcnm4XzmlmyYhStVEdd81cc7d",
+    "doxcnOfmojwdXKw2db0I4VsC5Ge",
+    "doxcn4GTKw11jcgC2ZioHYv1iRe",
+    "doxcnhTSZxo5IH2am8pS1VZhvxc",
+    "doxcnFwmYaNhUIUsOPEfQAngDYd",
+    "doxcntZQXT6rQbajeix3Llvjl4e",
+    "doxcnLjvUuWARidPdFR9ETZHy4z",
+    "doxcnCm7cFEjJznDR0PGAfRObXf",
+    "doxcnPEZgFpAinzStIg9CY3AASh",
+    "doxcnyjUvlE0TO5QMUVZgPf8y9c",
+    "doxcn7D30j580TIiMpBHuJoUBff",
+    "doxcnj1rBGef176osbwtvqvAAqg",
+    "doxcnGc3umPzkGwwuCK5kXC1Ksb",
+    "doxcnRiPOCPqMOv0YoO2X6Jztue",
+    "doxcnOIcP4uaQBs1Q6dUKVUJOhd",
+    "doxcnIZL6b7zk3yVpplUuFluR7j",
+    "doxcnGH90oZF84Ce7ToH3JlLBTb",
+    "doxcnr5GHb44nTVKRQ6OCI54Bug",
+    "doxcnwusBDJDlg7BkwaCw5bO4cd",
+    "doxcnRd9POYj9XP1URolq1BLZgd",
+    "doxcn9htjdjH13GmKckB2juyoXf",
+    "doxcnJuw7qTXWuxQGyhG1NYlFLh",
+    "doxcnngIYk3UVSlrTzzLLLRL7Td",
+    "doxcnwModPda8JlGwjTCQ6W4olf",
+    "doxcniZ5Dq1xOKvjjS5yMnON6Ah",
+    "doxcnNDso5werVNa2hDO9Zk03od",
+    "doxcnSOe5uLOrW4Mo5cr7QxVTBe",
+    "doxcnyQsWdfyDnkOGHav4KwimJb",
+    "doxcnT3E2czMPRbXij9CYhPiL8b",
+    "doxcnZ0uIIuqkWORqgcUmqJzpCg",
+    "doxcn9rEyXh06ENrsaGFaPpX6th",
+    "doxcnPNvGkuDNhB9KJx9TgXX9Kd",
+    "doxcnzwbXmDhvkIJsCm838XUYQe",
+    "doxcnS4QW7LQItitnDSJM5ns0Rh",
+    "doxcnnjuc6AIRheGxWUbNmqyYEb",
+    "doxcnKPL9B2B5JqDCOxi4zk0iEc",
+    "doxcnLLfitAsrZyEEalk8S9UIJb",
+    "doxcnoKY5WVRpNcPvvQUN6pyVVh",
+    "doxcnwTbzkwWHit6Zk2Q0eJXdfg",
+    "doxcndsQBLvKthCtfcEcstMbXEe",
+    "doxcnW41fmwV7adV98yJ5KRsdnc",
+    "doxcnMoD1YIyy497Zfn1YKJ6Ijd",
+    "doxcnjkrQQI1QIen0jeu1PbHIAh",
+    "doxcngCXWivB2dsKf6PjUdpmWld",
+    "doxcnh9ZarpnCQGGALiuYz31OOd",
+    "doxcnu3DI9MShJ4X8bYWsFbrykf",
+    "doxcnsiiHfsvbXxU6NvfdbXMFMp",
+    "doxcnTvSr8TrBPj0gOQQhnJUaIh",
+    "doxcnHq60CYvzA551Mm7yDyPMYs",
+    "doxcnSXxSIgzhI4uTWby8Ly0sac",
+    "doxcnW08l5Mzen2vOBJegkT4Cbc",
+    "doxcn7J3zqkXbfyMLaiK5kijL2e",
+    "doxcnQji5NRYhjpMvaiMZ4mgABd",
+    "doxcnefyjFTOpVBaK957SpW6uqd",
+    "doxcnning1bZkVZuspjzhnlGZ1d",
+    "doxcnL2FoZJDnAPuOzv6alMlEbg",
+    "doxcnwnbPN8FG0kyzYfd7ZyYdbd",
+    "doxcn3jYyitE9AJydyWI7moEZdc",
+    "doxcnVshik4iXuZvhQHqdlzUdcc",
+    "doxcn1GhhVqGS7UToEcQirVlKge",
+    "doxcnYygvFjXUu4SFcSGZZ5Rg1e",
+    "doxcnBnwYzIk2UMVChwDHoNMeca",
+    "doxcncoq93aRRc88BlmgIeIKtab",
+    "doxcnpSN55Oyu0VUgLHq375T5Jg",
+    "doxcnDlRLIhqLzTBYjiEd77fI4e",
+    "doxcnclKExk2CDlYrG8lt2FouAe",
+    "doxcn7CgXkS58eDxfhbaFEv6jke",
+    "doxcnhhSrbFwwopDehqNuAoPNpg",
+    "doxcnsJDNDdsBbN3h0Hv9u1bg8u",
+    "doxcnctsnUtPySIy6MTV4CoVWjh",
+    "doxcnthq4ofKhoBrAiI27NW7g8c",
+    "doxcnVzfDeHd3mviv7bFBsBEqEr",
+    "doxcn25jYqlbdIyRU4Q3NHvyT5f",
+    "doxcnhDEc7c9EB8I5Vrn73i8pFf",
+    "doxcnuFxY6mxjP0GrEYE8GNUFwe",
+    "doxcnYZsZ2mPlVBeqchkuJv27od",
+    "doxcn28ZaPlyBq4Rm5HdOJOMDQj",
+    "doxcnEO8WjqCkGNqP9q5IBQdzXf",
+    "doxcne21CitqgiodXqT3HR2blVd",
+    "doxcn3zbVjup979yui6AquJSFlc",
+    "doxcnEqTH0yK3kfPcOmpwmUAEnc",
+    "doxcnFXvjMVwCwyCdJ0YWubLqvg",
+    "doxcnd5v8dKiYumdAYK3mIs7YBd",
+    "doxcnWASNh4LFCSzAtJLhgaR3Ih",
+    "doxcnuCg8bJbeF2XcbxdHomYnqh",
+    "doxcnMdDaDPlJRvafpFJ0yLGijd",
+    "doxcnFUzT4bPAGeaMof4LnHddub",
+    "doxcnokISIukBGpC1RpALKyRMGg",
+    "doxcnsDsciGoRWagsnzW8c3dzHh",
+    "doxcnlMO9WSwTiDgrCPeEZtbz8d",
+    "doxcn0evwp8pBnkCXIaEJE4JBLf",
+    "doxcn6JAom7PFLQIjP88ZuuFnCf",
+    "doxcnqPfTDrV5dTrMUREWO48C6V",
+    "doxcnWTIoJIm1wc12wzF6ReELEf",
+    "doxcnl59uBljjijngTE2k6fJZ8c",
+    "doxcntjqhAN3K1TVNiNYPtKo5he",
+    "doxcnvTJqKLoku59pYrOIz0Qjof",
+    "doxcnTayvu7lQfXAfrai3s4KHBf",
+    "doxcns6uCYHjay0fMJUqY7bVa1c",
+    "doxcnjLv9CRpuHwCqpkfmecv7gg",
+    "doxcnEwvLC83QF1oU9TJFebFPqg",
+    "doxcnjPs094VuzZEZkMDZ0QID2d",
+    "doxcnLTIGkQ2M69OCn22L0RCRgh",
+    "doxcnBWiphpga5t11X4SXA9uc9f",
+    "doxcnuA3QnGyJ2UyOY1VIkkCj0g",
+    "doxcniVLuhpC81sX5Mq2dZKSaBe",
+    "doxcn9PKh0XAUTN5CiX6YyqHxsh",
+    "doxcnJKJxogzq6C3i0j97dSCqNd",
+    "doxcnHvhvbrFf2zGV9CMDjFCGEd",
+    "doxcnU6kqEPO4j8QxMiqgy0v8Ig"
+   ],
+   "align": "",
+   "text": {
+    "0": "Day02. 项目前置课-Docker"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnHF3M0taYJcF8sQW2ClShNe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker start"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fstart%2F"
+    ]
+   }
+  },
+  "doxcnPUxVWNiYHzmFJs1ticV3Ad": {
+   "type": "table_cell",
+   "children": [
+    "doxcnoDjroKvLekFWEVU7akL4Zd"
+   ]
+  },
+  "doxcni9W2VNjvftqLeSA3Udsj7b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "删除本地镜像"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnjGJCWAoFZAQDPzgtCxAjAd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker ps"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fps%2F"
+    ]
+   }
+  },
+  "doxcn4LjPMc6tcrLHy4uiKJW7mc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "像这种提供存储、管理Docker镜像的服务器，被称为DockerRegistry，可以翻译为镜像仓库。DockerHub网站是官方仓库，阿里云、华为云会提供一些第三方仓库，我们也可以自己搭建私有的镜像仓库。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+e*0+6*0*1+4*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnQB8UGW33cOGYcW7f774Aad": {
+   "type": "table_cell",
+   "children": [
+    "doxcnn4xBDDixxwMVlAz81dHEve"
+   ]
+  },
+  "doxcnaDLa3z6eUj0LwrtzrXy7Se": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "重新启动容器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcni0NLE8kgd4jQEEPycThTph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们要让Nginx代理我们的静态资源，最好是放到html目录；如果我们要修改Nginx的配置，最好是找到conf下的nginx.conf文件。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+4*0+o*0*1+4*0+2*0*1+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0b7S1FDZnUAjzDXt5q9qGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在未指定TAG的情况下，默认是最新版本，也就是mysql:latest"
+   },
+   "runs": {
+    "0": "*0+4*0*1+3*0+g*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniXkxJ6d3u0om9T4t6mTMPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实，当我们执行命令后，Docker做的第一件事情，是去自动搜索并下载了MySQL，然后会自动运行MySQL，我们完全不用插手，是非常方便的 。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcnxquW9OIZGVPYGOSuo7owNL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要想让Docker帮我们安装和部署软件，肯定要保证你的机器上有Docker。由于大家的操作系统各不相同，安装方式也不同。为了便于大家学习，我们统一在之前提供给大家的CentOS的虚拟机中已经安装了Docker，统一学习环境。"
+   },
+   "runs": {
+    "0": "*0+2l*0*1*2+b*0+8"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn0dtlN6erbgMKmKL4zEoMyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要知道，不同操作系统下其安装包、运行环境是都不相同的！如果是手动安装，必须手动解决安装包不同、环境不同的、配置不同的问题！"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcn2xAUiK6bhSDDjGByAn9pqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实上述问题不仅仅是新手，即便是运维在安装、部署的时候一样会觉得麻烦、容易出错 。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnfsLt1mhymdi6woAuuWSdHe": {
+   "type": "table_cell",
+   "children": [
+    "doxcntfwXwrxf6UiWryuVHy1ied"
+   ]
+  },
+  "doxcnBVKlpMXK9thL96bwHXGSgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像的名称不是随意的，而是要到DockerRegistry中寻找，镜像运行时的配置也不是随意的，要参考镜像的帮助文档，这些在DockerHub网站或者软件的官方网站中都能找到。"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {}
+  },
+  "doxcnilGruinMmQ6jYkyn2X45hd": {
+   "type": "callout",
+   "children": [
+    "doxcnhzg6u6q00nYOhKtQyMuO8f"
+   ],
+   "align": "left"
+  },
+  "doxcnh3taXVznfe2UsgIzkwD8ic": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhbSMmFkRfIvbG2pkWHNSkb"
+   ]
+  },
+  "doxcnIPV3Du36me1Tc7Ip388Y2d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker inspect"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnJYuuQnvJVtzogzuEKyux4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我相信，除了个别天赋异禀的同学以外，大多数同学都会有相同的感受，那就是麻烦。核心体现在三点："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnMy1m5allBwTc6jMomop32c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUQQwgOgNtHHF3DFSvqHUDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但遗憾的是，容器运行的Nginx所有的文件都在容器内部。所以我们必须利用数据卷将两个目录与宿主机目录关联，方便我们操作。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcnXij9l7Er5KYHfSeuTYHrtc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "加载本地压缩文件到镜像"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcneljGk9n3JcojU9BulfFRJ2": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker exec"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fexec%2F"
+    ]
+   }
+  },
+  "doxcnk5DpcYdOCDfqW3IpsGjwwb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我想要让Nginx代理我的静态资源怎么办？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn2aZFzhKjzs7P58Zb9hDYcc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "常见命令"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn6SqsBonq3w8JpAUgQdtQFg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker save"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fsave%2F"
+    ]
+   }
+  },
+  "doxcnK8WiP1HFZRjiZhC6Q20EIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里下载的不是安装包，而是镜像(Image)。镜像中不仅包含了MySQL本身，还包含了其运行所需要的环境、配置、系统级函数库。因此它在运行时就有自己独立的环境，就可以跨系统运行，也不需要手动再次配置环境了。这套独立运行的隔离环境我们称为容器。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+a*0+2n*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnULQIffBX5rJO13CbYUmG3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据卷（volume）是一个虚拟目录，是容器内目录与宿主机目录之间映射的桥梁。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+8*0+1*0*1+5*0+1*0*1+5*0+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn9BFkZkwyCVKuct68Bjtwsg": {
+   "type": "table_cell",
+   "children": [
+    "doxcngbb35j4GTeuOjFQXZtjpsg"
+   ]
+  },
+  "doxcnqXdUlqm1x5KKjjvwuzE1od": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntQGiB5pH2csxEgrbZWdx4Q": {
+   "type": "bullet",
+   "children": [
+    "doxcnULO3mVrsWzXKx64Oo2nulf",
+    "doxcnyiQfWN5eQ0k2nYBpBAmmQd",
+    "doxcnu1AuyzoWwAVTgVWhn9PFQh",
+    "doxcnMXfkEHoOinx7MkxSFN4wJe"
+   ],
+   "align": "",
+   "text": {
+    "0": "-p 3307:3306 : 设置端口映射。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnAEY3KJeXDvPdEtz0Swc3dd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们一起来学习Docker使用的一些基础知识，为将来部署项目打下基础。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnYtMFKQhvcTZ3cmmAPJuoec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本上我们常用的各种软件都能在这个网站上找到，我们甚至可以自己制作镜像上传上去。【但是该网站，目前国内上不去了】"
+   },
+   "runs": {
+    "0": "*0+15*0*1*2+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnqZjYbtue5R6xJSnBZNOdPR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "docker run -d ：创建并运行一个容器，-d则是让容器以后台进程运行"
+   },
+   "runs": {
+    "0": "*0*1+d*0+c*0*1+2*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnxEdyPSTQxW90p2EmM9T5Ib": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于官方基础镜像自己制作"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnUGFGhYCEXE4qhqmc1Ppzob": {
+   "type": "table_cell",
+   "children": [
+    "doxcnValnsoVUGvTn5mkJCTGKFe"
+   ]
+  },
+  "doxcneBnIEGDQelI0RoZbZd0zRf": {
+   "type": "table_cell",
+   "children": [
+    "doxcncz06QEBKQ3jtKgvTBBi3Qd"
+   ]
+  },
+  "doxcntfkWgsbKMnZVuN71Rc0voh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker ps"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcntwy2XREZWlvHqAuNKQ6Ndc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4XTb7UBriSBRO7HSLsQufc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGVylZ2Lx0cN2hw8rHwcqIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用一副图来表示这些命令的关系："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnJiyJTbmX9NECWn4AXt00ie": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker stop"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fstop%2F"
+    ]
+   }
+  },
+  "doxcnQaHOOiHsTMqXCh9SiBB75e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能看懂DockerCompose文件"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnpsLrNvZFVl4YHyMFHawqAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结一下："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1edkOsnFg0BZenbc9GEZDe": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Docker基础"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnMXfkEHoOinx7MkxSFN4wJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQgf5MRtSA8l3vh4vtsJ8ke": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "命令介绍"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnULO3mVrsWzXKx64Oo2nulf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "容器是隔离环境，外界不可访问。但是可以将宿主机端口映射容器内到端口，当访问宿主机指定端口时，就是在访问容器内的端口了。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+c*0*1+e*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4dE9G83Cz3H9kuGMhXgZbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnj9s3VNNCtjj41Ljl2CiQIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上图中："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpJ4CZ23B0FvPYS6etHZAwc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "停止指定容器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnL2FoZJDnAPuOzv6alMlEbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常见命令有："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnW41fmwV7adV98yJ5KRsdnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看镜像列表，构建成功了："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnbgjB1J6bWy2CEBWYfmey3e": {
+   "type": "table_cell",
+   "children": [
+    "doxcnKpUEGmSvbqK2GaPzqvM44f"
+   ]
+  },
+  "doxcngJDaJ4wurd8JKtEOYFhnzh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnIY8xhoybRlxQpxEuGUYfr9"
+   ]
+  },
+  "doxcnkO2e8KRNhv6itq2fZg9gic": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "镜像结构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnqQTKMLIcZH5DxImKS7clBd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "创建一个网络"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnyxUDgzfHaZe6h3Js5OTRUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKPL9B2B5JqDCOxi4zk0iEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们以昨天上传的backend项目为例，其中已经准备好了一个dockerfile文件，我们直接执行命令："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnSOe5uLOrW4Mo5cr7QxVTBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，要基于python:3.12-slim 镜像来构建一个Python应用，其Dockerfile内容如下："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnr5GHb44nTVKRQ6OCI54Bug": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "python官方镜像：python:3.12-slim"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnucvCfne3IAHRJm0srFnDIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，自定义镜像本质就是依次准备好程序运行的基础环境、依赖、应用本身、运行配置等文件，并且打包而成。"
+   },
+   "runs": {
+    "0": "*0+3*0+1a*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnvYS3FFn8DFxuNgCgDTtswg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "FROM"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn6hz9bmnwYisVTw68ua1qsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：每一个不同的镜像，将来创建容器后内部有哪些目录可以挂载，可以参考DockerHub对应的页面 。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcn9jea6N9rkeaQv1hPJpuoac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfVgdYhhKb9O4blL33pgOVd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume create"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnmR1EAwgT6OpQyGYYzsMJAd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnCkMBt1yq4beNYQkhRHzNXf"
+   ]
+  },
+  "doxcnssdYNlfzphVF0iP4bqNXHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要想自己构建镜像，必须先了解镜像的结构。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnvZ2wJn86y3YUEc8qSPA6zd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhy1DDcnoJUwZ1te0d6pYib"
+   ]
+  },
+  "doxcnzwbXmDhvkIJsCm838XUYQe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ".  ：是指定Dockerfile所在目录，如果就在当前目录，则指定为\".\""
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcn3lnW377qXvZpR7d1unLKgh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ENV key value"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnYtUXsUFJHum9iwskey0oHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqe4cBZXM8ljVnK2lQt1ehb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Destination : 容器内的目录"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnvqbgwL5IRolvvjlwXf7wnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnE2F4PglIBSMneRuJE58LXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "教学演示，删除并重新创建mysql容器，并完成本地目录挂载："
+   },
+   "runs": {
+    "0": "*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnHq60CYvzA551Mm7yDyPMYs": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 1.用基本命令，寻找Networks.bridge.IPAddress属性\ndocker inspect mysql\n\n# 也可以使用format过滤结果\ndocker inspect --format='{{range .NetworkSettings.Networks}}{{println .IPAddress}}{{end}}' mysql\n\n# 得到IP地址如下：\n172.17.0.2\n\n# 2.然后通过命令进入\ndocker exec -it nginx sh\n\n# 3.在容器内，通过ping命令测试网络\nping 172.17.0.2\n\n# 结果\nPING 172.17.0.2 (172.17.0.2) 56(84) bytes of data.\n64 bytes from 172.17.0.2: icmp_seq=1 ttl=64 time=0.053 ms\n64 bytes from 172.17.0.2: icmp_seq=2 ttl=64 time=0.059 ms\n64 bytes from 172.17.0.2: icmp_seq=3 ttl=64 time=0.058 ms"
+   },
+   "runs": {
+    "0": "*0|f+7s*0*1*2+4*0|1+1*0*1*2+1e*0|1+1*0*1*2+1l*0|1+1*0*1*2+1l*0|1+1*0*1*2+1l"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   }
+  },
+  "doxcncgLGGUpC524LEgiXtgJ6vd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume create"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fvolume_create%2F"
+    ]
+   }
+  },
+  "doxcnpUYsIXgyepS8O3WxvPHaje": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "ls -l /var/lib/docker/volumes/29524ff09715d3688eae3f99803a2796558dbd00ca584a25a4bbc193ca82459f/_data"
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "doxcnNw4Obd1dBTNJHeD9UJ1Yxf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFRCtPHdFzwrhl4WqwSuY4d"
+   ]
+  },
+  "doxcndYUnw2amD17RkSyP8wpH8c": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFgeIN6uNdS6kfu4l18WObe"
+   ]
+  },
+  "doxcn01QJ9M1Ptmn1U8cl8LCZzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装uv"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnDN5UNDKEPBNDh4ahXYNmcc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "准备Linux运行环境（并不需要完整的操作系统，仅仅是基础运行环境即可）"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnckhtwXyPm9iaTsr1nkxWsb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDdm1HxwOGqYnOkWWGqDote"
+   ]
+  },
+  "doxcnkK1RnCjCWYrtvmPA5ZSqog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/var/lib/docker/volumes这个目录就是默认的存放所有容器数据卷的目录，其下再根据数据卷名称创建新目录，格式为/数据卷名/_data。"
+   },
+   "runs": {
+    "0": "*0*1*2+n*0+15*0*1*2+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnu3DI9MShJ4X8bYWsFbrykf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "网络互联"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnx0WEytGhFWbbR2mT20ZVVe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "删除指定数据卷"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnXrQAqdrzqAWvrUIb8uTdr0": {
+   "type": "table_cell",
+   "children": [
+    "doxcnwFg6hebFe33WoUijG3OJ9e"
+   ]
+  },
+  "doxcnj1rBGef176osbwtvqvAAqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnIZwNxzCpRecuOXHqVh1Lfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOIcP4uaQBs1Q6dUKVUJOhd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnrkGxOHVFQ0iBjO3QNNshHb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDU6wObNLYt0ex8wasbu0mb"
+   ]
+  },
+  "doxcnMdMlvqjlJ3sK77JnaOBvIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPX0MuNplu4fhG7m0F5Jxhd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFa91k30G97kZFLcaakmrUc"
+   ]
+  },
+  "doxcnr3YsjHh0d21VIpY4oAuBqf": {
+   "type": "table",
+   "columns_id": [
+    "cola7c1ee48-3ab8-4222-a9dd-e297f06975ea",
+    "col59c6f096-f55f-42bc-9de2-f5cc786ef15a",
+    "cole31c2b7d-6a8d-48ec-8654-858decfdc2e7"
+   ],
+   "rows_id": [
+    "row7133e145-0b21-492c-a1f5-62797a57911d",
+    "row50dbf332-3f56-43b6-ab44-990eda4c9717",
+    "row84c2d92f-dcbf-4b84-8f37-ba3054525ed2",
+    "row76703f0a-f73f-4ab9-9a92-b09fc45cd429",
+    "rowf186830d-10a0-4a19-b7d6-eb69c44fba2f",
+    "row6981a923-8d89-4d5a-988b-ba9fc9c6dd9c"
+   ],
+   "cell_set": {
+    "row7133e145-0b21-492c-a1f5-62797a57911dcola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQHJdiKvuEdg7ML0xhgvrlc"
+    },
+    "row84c2d92f-dcbf-4b84-8f37-ba3054525ed2cole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnNw4Obd1dBTNJHeD9UJ1Yxf"
+    },
+    "row50dbf332-3f56-43b6-ab44-990eda4c9717cola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndKvIM275JmBZPoUQDnFAPg"
+    },
+    "row7133e145-0b21-492c-a1f5-62797a57911dcol59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnbgjB1J6bWy2CEBWYfmey3e"
+    },
+    "row7133e145-0b21-492c-a1f5-62797a57911dcole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn0PZkfci2hgFzNMuUVJOOjd"
+    },
+    "row76703f0a-f73f-4ab9-9a92-b09fc45cd429cola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnO9NhdnIlZEYp31BZjyauHe"
+    },
+    "row76703f0a-f73f-4ab9-9a92-b09fc45cd429cole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn6JlSStlpxbK7pCQgAYQgPe"
+    },
+    "rowf186830d-10a0-4a19-b7d6-eb69c44fba2fcola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLigYwXgVsEFhQKPHXvlxMc"
+    },
+    "row50dbf332-3f56-43b6-ab44-990eda4c9717col59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfKMxnqJXb7lpha985ChTIc"
+    },
+    "row6981a923-8d89-4d5a-988b-ba9fc9c6dd9ccola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsBSkiEDDIYUiy4silMgrQc"
+    },
+    "rowf186830d-10a0-4a19-b7d6-eb69c44fba2fcol59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcngCiIibHASJGnkB6QQDae7d"
+    },
+    "row6981a923-8d89-4d5a-988b-ba9fc9c6dd9ccol59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCQzeBt4PiQe3EqATefGQug"
+    },
+    "row76703f0a-f73f-4ab9-9a92-b09fc45cd429col59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnhdxCfoOoFxfG8qgQSCZkxe"
+    },
+    "row84c2d92f-dcbf-4b84-8f37-ba3054525ed2col59c6f096-f55f-42bc-9de2-f5cc786ef15a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn3ux8z31aBhlC5xyscHcpAg"
+    },
+    "row84c2d92f-dcbf-4b84-8f37-ba3054525ed2cola7c1ee48-3ab8-4222-a9dd-e297f06975ea": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnYAMdw0wi3WxwCQAGUBpHXH"
+    },
+    "rowf186830d-10a0-4a19-b7d6-eb69c44fba2fcole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1kxCK1coXX9c7KSeDx7r8e"
+    },
+    "row50dbf332-3f56-43b6-ab44-990eda4c9717cole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbr9knzDuKu4NP5Tlj68b8Q"
+    },
+    "row6981a923-8d89-4d5a-988b-ba9fc9c6dd9ccole31c2b7d-6a8d-48ec-8654-858decfdc2e7": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCbmQ8HIfHOjhz0VOAuxAic"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnFa91k30G97kZFLcaakmrUc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "设置环境变量，可在后面指令使用"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnJuw7qTXWuxQGyhG1NYlFLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于制作镜像的过程中，需要逐层处理和打包，比较复杂，所以Docker就提供了自动打包镜像的功能。我们只需要将打包的过程，每一层要做的事情用固定的语法写下来，交给Docker去执行即可。而这种记录镜像结构的文件就称为Dockerfile。"
+   },
+   "runs": {
+    "0": "*0+2n*0*1+9*0+3*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKpUEGmSvbqK2GaPzqvM44f": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnOfmojwdXKw2db0I4VsC5Ge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上传Python源码"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnQji5NRYhjpMvaiMZ4mgABd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhdxCfoOoFxfG8qgQSCZkxe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx0WEytGhFWbbR2mT20ZVVe"
+   ]
+  },
+  "doxcnnIpIsh55toLF9iMUITC2Eh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfdSUHusCpib7OIDTHyvyYf"
+   ]
+  },
+  "doxcn9J6BMWCTTgW1y1Da4XJR5g": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume prune"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnDKhnZXkCzjLxexAudfeUEe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnKLA9UtdOA0NuNbOhWaMMEB"
+   ]
+  },
+  "doxcnS4QW7LQItitnDSJM5ns0Rh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnhy1DDcnoJUwZ1te0d6pYib": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "删除指定网络"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnGiqhGGFEp2MkrGl6XbM9rf": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "{\n  \"Config\": {\n    // ... 略\n    \"Volumes\": {\n      \"/var/lib/mysql\": {}\n    }\n    // ... 略\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|8+2o*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnIZL6b7zk3yVpplUuFluR7j": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRd9POYj9XP1URolq1BLZgd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTebyNxkhECokJ1TUVgw96b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network create"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnngIYk3UVSlrTzzLLLRL7Td": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnE7qMFw88VHNHsJ3w2nxfyf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnesR1tg6OnS3a8p4Mr6dMTh"
+   ]
+  },
+  "doxcncThKGTBP9NFD92RBK7ndPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Source：宿主机目录"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnjMxyo4zzYIiPfUIlPrEgUc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义镜像"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnX7Q31EEXdo0tOyS2VH4Egg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终执行的指令如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnwnbPN8FG0kyzYfd7ZyYdbd": {
+   "type": "table",
+   "columns_id": [
+    "col138968b0-1982-44d0-90c0-66c668c5f4ff",
+    "col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5"
+   ],
+   "rows_id": [
+    "row2823f73c-f9fc-4398-befb-3933eb9606c0",
+    "row54b9b3ca-4d7d-4c34-a5fb-c72bc39805d1",
+    "row49923b5d-28eb-4225-b5fe-c5355d92c0da",
+    "row3767f869-96ca-473f-a009-6055696a5fe2",
+    "rowb9627cfc-cf6b-4579-8b17-2833ccb3073c",
+    "row01627995-ce38-4207-b57e-131ad1c39197",
+    "row139c2dc1-4029-4b03-b91e-d115bd2baebb",
+    "rowda4e2c1a-9b15-46de-8b89-5f64ea39fc00"
+   ],
+   "cell_set": {
+    "row49923b5d-28eb-4225-b5fe-c5355d92c0dacol138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcna3YAQSRdzG8bpM7tCEpzcg"
+    },
+    "row54b9b3ca-4d7d-4c34-a5fb-c72bc39805d1col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn0ZU4MZcAx0ChdP8aRsK9gc"
+    },
+    "row2823f73c-f9fc-4398-befb-3933eb9606c0col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndYUnw2amD17RkSyP8wpH8c"
+    },
+    "row3767f869-96ca-473f-a009-6055696a5fe2col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "block_id": "doxcnvZ2wJn86y3YUEc8qSPA6zd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowb9627cfc-cf6b-4579-8b17-2833ccb3073ccol138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnXrQAqdrzqAWvrUIb8uTdr0"
+    },
+    "rowb9627cfc-cf6b-4579-8b17-2833ccb3073ccol24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnyGQYhFrqrNhwVm3wcOdNVh"
+    },
+    "rowda4e2c1a-9b15-46de-8b89-5f64ea39fc00col138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGlAuTw8CEnayaQPxfw7d5b"
+    },
+    "row139c2dc1-4029-4b03-b91e-d115bd2baebbcol24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnBHK0RWRVSh08z54rvLe16e"
+    },
+    "row01627995-ce38-4207-b57e-131ad1c39197col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQolPyUWTsdOvQZ8b5xUeXb"
+    },
+    "row2823f73c-f9fc-4398-befb-3933eb9606c0col138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "block_id": "doxcngJDaJ4wurd8JKtEOYFhnzh",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "rowda4e2c1a-9b15-46de-8b89-5f64ea39fc00col24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnJekQkeXlEuKEYUBPaSj3bh"
+    },
+    "row01627995-ce38-4207-b57e-131ad1c39197col138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfWy8B05K6A6OKU9XX318kd"
+    },
+    "row3767f869-96ca-473f-a009-6055696a5fe2col138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWadgzpeO6Fzo5imdSpMhvh"
+    },
+    "row49923b5d-28eb-4225-b5fe-c5355d92c0dacol24a9a668-cfc1-4e73-b081-3ee9b95f9cf5": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnckhtwXyPm9iaTsr1nkxWsb"
+    },
+    "row54b9b3ca-4d7d-4c34-a5fb-c72bc39805d1col138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnHPgGgVajhCOdU5GZDGscPh"
+    },
+    "row139c2dc1-4029-4b03-b91e-d115bd2baebbcol138968b0-1982-44d0-90c0-66c668c5f4ff": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnq2Dh1vu2Z4ukUE6ocHvJpf"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnGc3umPzkGwwuCK5kXC1Ksb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python环境应用很多，就有官方提供了现成的Python基础镜像"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnHPgGgVajhCOdU5GZDGscPh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTebyNxkhECokJ1TUVgw96b"
+   ]
+  },
+  "doxcnnrpAV4Hs6BtCmC3RcqEgud": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnwDzzLYCIGEG90HXNiZd682": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 挂载本地目录\n-v 本地目录:容器内目录\n\n# 挂载本地文件\n-v 本地文件:容器内文件"
+   },
+   "runs": {
+    "0": "*0|1+9*0*1+d*0|3+b*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnVRfwF9Weo8T4cQvaSJRkqf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYWByafOEFuStWeDkI5o6xe"
+   ]
+  },
+  "doxcniZ5Dq1xOKvjjS5yMnON6Ah": {
+   "type": "table",
+   "columns_id": [
+    "col33bfa986-4437-4ff4-9253-864e39493afb",
+    "col77579c81-9e1e-46d2-9ad1-21ca46924700",
+    "cole7c96825-ffb9-4d47-b261-a44d623e0087"
+   ],
+   "rows_id": [
+    "row71727b78-8fcf-41c7-a196-e00aabeee6a8",
+    "row548834a1-e901-404b-8f9f-bdd74a305cee",
+    "row35efb0c9-fca1-4703-b13e-4d7b3cffa9e9",
+    "rowa19a292d-da38-446b-9e49-3f08224c18d2",
+    "rowceb7104f-7991-4868-bc5e-03aa118d6ec5",
+    "row683320aa-a589-45f5-be32-4be9a23490d1",
+    "row1e1a9667-22ce-4dfc-875a-c9918c70484f"
+   ],
+   "cell_set": {
+    "rowceb7104f-7991-4868-bc5e-03aa118d6ec5col33bfa986-4437-4ff4-9253-864e39493afb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnnIpIsh55toLF9iMUITC2Eh"
+    },
+    "row1e1a9667-22ce-4dfc-875a-c9918c70484fcol33bfa986-4437-4ff4-9253-864e39493afb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmR1EAwgT6OpQyGYYzsMJAd"
+    },
+    "row35efb0c9-fca1-4703-b13e-4d7b3cffa9e9col33bfa986-4437-4ff4-9253-864e39493afb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnKyVec9VprD6dvFjrxnF6zd"
+    },
+    "row683320aa-a589-45f5-be32-4be9a23490d1col33bfa986-4437-4ff4-9253-864e39493afb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnqVjeiD1HraBd5JQMFAu9Jh"
+    },
+    "row683320aa-a589-45f5-be32-4be9a23490d1col77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnE7qMFw88VHNHsJ3w2nxfyf"
+    },
+    "row71727b78-8fcf-41c7-a196-e00aabeee6a8col33bfa986-4437-4ff4-9253-864e39493afb": {
+     "block_id": "doxcnDKhnZXkCzjLxexAudfeUEe",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowa19a292d-da38-446b-9e49-3f08224c18d2col77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZ7wgKcQIntNupiv4XcB0pf"
+    },
+    "rowa19a292d-da38-446b-9e49-3f08224c18d2cole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnjfxxiGas0xzESpX0Jnptte"
+    },
+    "rowceb7104f-7991-4868-bc5e-03aa118d6ec5col77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnEqhDNyKzZP65KjIQMdKA5e"
+    },
+    "row35efb0c9-fca1-4703-b13e-4d7b3cffa9e9col77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnPX0MuNplu4fhG7m0F5Jxhd"
+    },
+    "row548834a1-e901-404b-8f9f-bdd74a305ceecol77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnVRfwF9Weo8T4cQvaSJRkqf"
+    },
+    "rowceb7104f-7991-4868-bc5e-03aa118d6ec5cole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnfBVT6X4HSvlUyCWrHs712d"
+    },
+    "row71727b78-8fcf-41c7-a196-e00aabeee6a8cole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "block_id": "doxcnHSj1ttcfhE9EZqmJQjAggs",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1e1a9667-22ce-4dfc-875a-c9918c70484fcol77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "block_id": "doxcnUt33PvovhC8vErX5hP3oCf",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "row548834a1-e901-404b-8f9f-bdd74a305ceecole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnrkGxOHVFQ0iBjO3QNNshHb"
+    },
+    "row548834a1-e901-404b-8f9f-bdd74a305ceecol33bfa986-4437-4ff4-9253-864e39493afb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnlwwHj8VYnoEKesuO46A8dc"
+    },
+    "row683320aa-a589-45f5-be32-4be9a23490d1cole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnRSGnzCrmP0qPrQRZ3zwGXb"
+    },
+    "row71727b78-8fcf-41c7-a196-e00aabeee6a8col77579c81-9e1e-46d2-9ad1-21ca46924700": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnsKBI23lEUl1os61jWybGW5"
+    },
+    "rowa19a292d-da38-446b-9e49-3f08224c18d2col33bfa986-4437-4ff4-9253-864e39493afb": {
+     "block_id": "doxcn8jhGPGuJLZksr0pHMgmI0S",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1e1a9667-22ce-4dfc-875a-c9918c70484fcole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnE7ggHjtfLRfVvgC2nVWCrc"
+    },
+    "row35efb0c9-fca1-4703-b13e-4d7b3cffa9e9cole7c96825-ffb9-4d47-b261-a44d623e0087": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndZ3epZRuIQQuhJ3aXG5L3g"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnU4axKrVKQrYFlPV2AQ2pSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述配置是将容器内的/var/lib/mysql这个目录，与数据卷29524ff09715d3688eae3f99803a2796558dbd00ca584a25a4bbc193ca82459f挂载。于是在宿主机中就有了/var/lib/docker/volumes/29524ff09715d3688eae3f99803a2796558dbd00ca584a25a4bbc193ca82459f/_data这个目录。这就是匿名数据卷对应的目录，其使用方式与普通数据卷没有差别。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+e*0+9*0*1+1s*0+d*0*1+2m*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuVhcZCVZ0LqJPrUOmgcIoF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn8o1FPyYcahOHRNW64Vbsyz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCi1XWxlVbNhwniQaet0BJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHSj1ttcfhE9EZqmJQjAggs": {
+   "type": "table_cell",
+   "children": [
+    "doxcnQ0hUeWmjOffWyIVi5dUrne"
+   ]
+  },
+  "doxcnW08l5Mzen2vOBJegkT4Cbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbr9knzDuKu4NP5Tlj68b8Q": {
+   "type": "table_cell",
+   "children": [
+    "doxcncgLGGUpC524LEgiXtgJ6vd"
+   ]
+  },
+  "doxcnsVboi9lXnkIhnzPzkCCxrI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，可以查看该目录下的MySQL的data文件："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnsiiHfsvbXxU6NvfdbXMFMp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上节课我们创建了一个Python项目的容器，而Python项目往往需要访问其它各种中间件，例如MySQL、Redis等。现在，我们的容器之间能否互相访问呢？我们来测试一下"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "doxcnyGQYhFrqrNhwVm3wcOdNVh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGqXCyNESQIIE4DSm8Raybf"
+   ]
+  },
+  "doxcn4bfy5gs4miaPA0kgpuIpCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDdm1HxwOGqYnOkWWGqDote": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看所有网络"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnRdURNqi7z0uCIT3zSqkelb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnYAMdw0wi3WxwCQAGUBpHXH": {
+   "type": "table_cell",
+   "children": [
+    "doxcn7BlHeo93OMlCgQHIvioykc"
+   ]
+  },
+  "doxcnZ0uIIuqkWORqgcUmqJzpCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Dockerfile文件编写好了之后，就可以使用如下命令来构建镜像了。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnqwN6O410cLrsXB3x0xJnob": {
+   "type": "image",
+   "align": "center",
+   "src": "b586fe42beb14b850f48b0f2.webp",
+   "width": 1880,
+   "height": 743,
+   "caption": {}
+  },
+  "doxcnGafKk1gmYoqW1mLad7Kgoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那因此，我们打包镜像也是分成这么几步："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnOpm41dYfyqThAbGYm64gKd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "拷贝本地文件到镜像的指定目录"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnE7ggHjtfLRfVvgC2nVWCrc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOQzb5VMqP8PFV9ByiZR7Sf"
+   ]
+  },
+  "doxcnOFaTk7BOJHHTKMF0LYWcic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现，其中有几个关键属性："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnOpW8zrRl8UOjaCAbA6Qc1g": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "-v mysql:/var/lib/mysql # 会被识别为一个数据卷叫mysql，运行时会自动创建这个数据卷\n\n-v ./mysql:/var/lib/mysql # 会被识别为当前目录下的mysql目录，运行时如果不存在会创建目录"
+   },
+   "runs": {
+    "0": "*0*1+n*0|2+z*0*1+p*0+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnP6tDvmRCbgdbtlguJSw0BE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：本地目录或文件必须以 / 或 ./开头，如果直接以名字开头，会被识别为数据卷名而非本地目录名。"
+   },
+   "runs": {
+    "0": "*0*1*2+2*0*2+c*0*3*2+1*0*2+3*0*3*2+2*0*2+u"
+   },
+   "styles": {
+    "3": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnfaS6p4oLUfpgzOfJwgcEGv": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network rm"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnFlgdXBW0XDcJE6AFkvdoMe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "命令"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnIr2WiuUyCkwmaQFz7xLy3f": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "COPY ./hm.tar   /tmp"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnfBVT6X4HSvlUyCWrHs712d": {
+   "type": "table_cell",
+   "children": [
+    "doxcnEDyS2uq4kAFxfPzWadwYyc"
+   ]
+  },
+  "doxcnfdSUHusCpib7OIDTHyvyYf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "RUN"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcngCXWivB2dsKf6PjUdpmWld": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run --name rb -p 8000:8000 --env-file .env.prod  -d backend"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhIBV5nFdr3gGKFHxt3jJIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，我们通过由于数据卷目录比较深，不好寻找，通常我们也允许让容器直接与宿主机目录挂载而不使用数据卷，具体参考2.2.3小节。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+m*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnwFg6hebFe33WoUijG3OJ9e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network prune"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn6JlSStlpxbK7pCQgAYQgPe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDVwT24BDmIgVvVdTekTXNf"
+   ]
+  },
+  "doxcn8wSDRGoXjjFbS8tQtcIIQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "挂载/root/mysql/data到容器内的/var/lib/mysql目录"
+   },
+   "runs": {
+    "0": "*0+2*0*1+g*0+5*0*1+e*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFwmYaNhUIUsOPEfQAngDYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述步骤中的每一次操作其实都是在生产一些文件（系统运行环境、函数库、配置最终都是磁盘文件），所以镜像就是一堆文件的集合。"
+   },
+   "runs": {
+    "0": "*0+n*0+d*0+c*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnW6vBBscBhVGfb0egSiRb0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "准备一个linux服务（CentOS或者Ubuntu均可）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnfKMxnqJXb7lpha985ChTIc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6Vf1q73Px3t0NULxFl8C5b"
+   ]
+  },
+  "doxcnyjUvlE0TO5QMUVZgPf8y9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCUlADwKjPIG62gsZScO1c4": {
+   "type": "image",
+   "align": "center",
+   "src": "d93f32fd572d1562e9a19839.webp",
+   "width": 882,
+   "height": 414,
+   "caption": {}
+  },
+  "doxcnJBhRUq2MdrOuyYVaZNDvfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKzAMgcrSoG8OwwRzY5PMXd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "挂载/root/mysql/init到容器内的/docker-entrypoint-initdb.d目录（初始化的SQL脚本目录）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+g*0+5*0*1+r*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn0ZU4MZcAx0ChdP8aRsK9gc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnqQTKMLIcZH5DxImKS7clBd"
+   ]
+  },
+  "doxcn6bWeud5cAkoNSnkUM3SHYb": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 1.查看MySQL容器详细信息\ndocker inspect mysql\n\n# 关注其中.Config.Volumes部分和.Mounts部分"
+   },
+   "runs": {
+    "0": "*0|3+14*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnlwwHj8VYnoEKesuO46A8dc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnvYS3FFn8DFxuNgCgDTtswg"
+   ]
+  },
+  "doxcnxY4LEHlWsHYeQx74tOGonh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "文档地址"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnCQzeBt4PiQe3EqATefGQug": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDT6mDtrH32bNJCe2cbRyNb"
+   ]
+  },
+  "doxcnPEZgFpAinzStIg9CY3AASh": {
+   "type": "image",
+   "align": "center",
+   "src": "44d939fcbc8e67a2a340a054.webp",
+   "width": 2305,
+   "height": 1259,
+   "caption": {}
+  },
+  "doxcnH86Nn8VkGqN3kdBt7LnsXF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLLfitAsrZyEEalk8S9UIJb": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker build -t backend ."
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNdsJVMmAraVSDG3ZaA4I4d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "使指定容器连接加入某网络"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnArCdpeMfZ6zmuS7NdUqODh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjfxxiGas0xzESpX0Jnptte": {
+   "type": "table_cell",
+   "children": [
+    "doxcnIr2WiuUyCkwmaQFz7xLy3f"
+   ]
+  },
+  "doxcnyhnF8OQy7fOpcJHGhDfR1R": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume rm"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnOQzb5VMqP8PFV9ByiZR7Sf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ENTRYPOINT uv  run xxx"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnakLtUM4vPGlx1ojkuMRERb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们关注两部分内容，第一是.Config.Volumes部分："
+   },
+   "runs": {
+    "0": "*0+d*0*1+f*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndKvIM275JmBZPoUQDnFAPg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfVgdYhhKb9O4blL33pgOVd"
+   ]
+  },
+  "doxcnwusBDJDlg7BkwaCw5bO4cd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dhi.io镜像：dhi.io/python"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnCbmQ8HIfHOjhz0VOAuxAic": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkyWUWIZsMu0rtEoAHzuZMh"
+   ]
+  },
+  "doxcnI8qLNhgPxU84031uh5l8Ah": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "{\n  \"Mounts\": [\n    {\n      \"Type\": \"volume\",\n      \"Name\": \"29524ff09715d3688eae3f99803a2796558dbd00ca584a25a4bbc193ca82459f\",\n      \"Source\": \"/var/lib/docker/volumes/29524ff09715d3688eae3f99803a2796558dbd00ca584a25a4bbc193ca82459f/_data\",\n      \"Destination\": \"/var/lib/mysql\",\n      \"Driver\": \"local\",\n    }\n  ]\n}"
+   },
+   "runs": {
+    "0": "*0|a+8s*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnq2Dh1vu2Z4ukUE6ocHvJpf": {
+   "type": "table_cell",
+   "children": [
+    "doxcn8j6EZHOEkO2PKZAdwwypSh"
+   ]
+  },
+  "doxcn3ux8z31aBhlC5xyscHcpAg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkLLyoiwT6Rn1ywFdbsQgSe"
+   ]
+  },
+  "doxcn8jhGPGuJLZksr0pHMgmI0S": {
+   "type": "table_cell",
+   "children": [
+    "doxcnt927nKGgTkPH7r4lyzcVkh"
+   ]
+  },
+  "doxcnFRCtPHdFzwrhl4WqwSuY4d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docs.docker.com"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fvolume_ls%2F"
+    ]
+   }
+  },
+  "doxcnWCKQXKQhh3n4p7Trws7CKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZ7wgKcQIntNupiv4XcB0pf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOpm41dYfyqThAbGYm64gKd"
+   ]
+  },
+  "doxcnefyjFTOpVBaK957SpW6uqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们要学Docker网络知识，给我们容器设定网络参数。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnqylVq2aAU3QKQGJLRMQkrW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDVwT24BDmIgVvVdTekTXNf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docs.docker.com"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fvolume_prune%2F"
+    ]
+   }
+  },
+  "doxcnQ0hUeWmjOffWyIVi5dUrne": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "示例"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngCiIibHASJGnkB6QQDae7d": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6j5V69PintK26AXcS4ldxc"
+   ]
+  },
+  "doxcnGH90oZF84Ce7ToH3JlLBTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中，Python最常见的基础镜像："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcndsQBLvKthCtfcEcstMbXEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkLLyoiwT6Rn1ywFdbsQgSe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看所有数据卷"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnesR1tg6OnS3a8p4Mr6dMTh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "指定容器运行时监听的端口，是给镜像使用者看的"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnqVjeiD1HraBd5JQMFAu9Jh": {
+   "type": "table_cell",
+   "children": [
+    "doxcn8wn9LsxgJ4VtFFAMhHBdyg"
+   ]
+  },
+  "doxcn7J3zqkXbfyMLaiK5kijL2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，容器的网络IP其实是一个虚拟的IP，其值并不固定与某一个容器绑定，如果我们在开发时写死某个IP，而在部署时很可能MySQL容器的IP会发生变化，连接会失败。"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "doxcnEDyS2uq4kAFxfPzWadwYyc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "RUN tar -xvf   /tmp/hm.tar &&  pip install uv && uv sync"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnO9NhdnIlZEYp31BZjyauHe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnyhnF8OQy7fOpcJHGhDfR1R"
+   ]
+  },
+  "doxcna3YAQSRdzG8bpM7tCEpzcg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAo5HkNJuJytHQW3C1rcG1M"
+   ]
+  },
+  "doxcngHauxJCeEz8sacyWVMoHIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装python"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnning1bZkVZuspjzhnlGZ1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1kxCK1coXX9c7KSeDx7r8e": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSQwCuU4kbE9liUMPAvPv0c"
+   ]
+  },
+  "doxcn9htjdjH13GmKckB2juyoXf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Dockerfile"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnUt33PvovhC8vErX5hP3oCf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLtVnD1VmHuJfHygtzzvKKc"
+   ]
+  },
+  "doxcndZ3epZRuIQQuhJ3aXG5L3g": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3lnW377qXvZpR7d1unLKgh"
+   ]
+  },
+  "doxcnKyVec9VprD6dvFjrxnF6zd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn1N2mqduZ1MN1uNx8MCzOQg"
+   ]
+  },
+  "doxcnLjvUuWARidPdFR9ETZHy4z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSXxSIgzhI4uTWby8Ly0sac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现可以互联，没有问题。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnfn3IVAOHFkpQxzp2asE1oh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "小提示："
+   },
+   "runs": {
+    "0": "*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntZQXT6rQbajeix3Llvjl4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但需要注意的是，镜像文件不是随意堆放的，而是按照操作的步骤分层叠加而成，每一层形成的文件都会单独打包并标记一个唯一id，称为Layer（层）。这样，如果我们构建时用到的某些层其他人已经制作过，就可以直接拷贝使用这些层，而不用重复制作。"
+   },
+   "runs": {
+    "0": "*0+8*0+r*0+r*0*1+5*0+1*0*1+1*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnx3mKgrhTC9IYskDJ6ltwZe": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n--name mysql \\\n-p 3306:3306 \\\n-e MYSQL_ROOT_PASSWORD=123 \\\n-e TZ=Asia/Shanghai \\\n-v /root/mysql/data:/var/lib/mysql \\\n-v /root/mysql/init:/docker-entrypoint-initdb.d \\\n-v /root/mysql/conf:/etc/mysql/conf.d \\\nmysql:8.0"
+   },
+   "runs": {
+    "0": "*0|8+68*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn9mdaty4e3NqNLSZlrTXGog": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Name：数据卷名称。由于定义容器未设置容器名，这里的就是匿名卷自动生成的名字，一串hash值。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnToGHW3azHL7t7gZVFeyFEf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "执行Linux的shell命令，一般是安装过程的命令"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnm4XzmlmyYhStVEdd81cc7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装uv"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnsG9xil73xNfAiTxRyQdiZe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "挂载本地目录或文件"
+   },
+   "runs": {
+    "0": "*0+2*0+4*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnt927nKGgTkPH7r4lyzcVkh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "COPY"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcny8zOIzdL5xnHeTmIXTykph": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume inspect"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnNDso5werVNa2hDO9Zk03od": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnU06a8X7Tjdlo01TdRIvXVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在课前资料中已经准备好了mysql 的init目录、conf目录、data目录:"
+   },
+   "runs": {
+    "0": "*0+j*0*1+4*0+3*0*1+4*0+3*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpAGsxUYZiPHMLZvIzltTDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样以来，容器内的conf和html目录就 与宿主机的conf和html目录关联起来，我们称为挂载。"
+   },
+   "runs": {
+    "0": "*0+9*0*1*2+4*0+1*0*1*2+4*0+9*0*1*2+4*0+1*0*1*2+4*0+b*0*3+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "3": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn1N2mqduZ1MN1uNx8MCzOQg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ENV"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn7D30j580TIiMpBHuJoUBff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，我们并不一定要从基础的Linux系统作为基础镜像，理论上我们可以把任何其它镜像作为基础，在其之上进行开发。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnIY8xhoybRlxQpxEuGUYfr9": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "命令"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPGq1kIn6qb9VnqN2vTxe7f": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 1.首先创建容器并指定数据卷，注意通过 -v 参数来指定数据卷\ndocker run -d --name nginx -p 80:80 -v html:/usr/share/nginx/html nginx:alpine\n\n# 2.然后查看数据卷\ndocker volume ls\n\n\n# 3.查看数据卷详情\ndocker volume inspect html\n\n\n# 4.查看/var/lib/docker/volumes/html/_data目录\nll /var/lib/docker/volumes/html/_data\n\n\n# 5.进入该目录，并随意修改index.html内容\ncd /var/lib/docker/volumes/html/_data\nvi index.html\n\n# 6.打开页面，查看效果\n\n# 7.进入容器内部，查看/usr/share/nginx/html目录内的文件是否变化\ndocker exec -it nginx sh"
+   },
+   "runs": {
+    "0": "*0|m+be*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnSKuMQprJQqZwNfY3OhYgWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLtVnD1VmHuJfHygtzzvKKc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "镜像中应用的启动命令，容器运行时调用"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnSQwCuU4kbE9liUMPAvPv0c": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docs.docker.com"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fvolume_inspect%2F"
+    ]
+   }
+  },
+  "doxcnsBSkiEDDIYUiy4silMgrQc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn9J6BMWCTTgW1y1Da4XJR5g"
+   ]
+  },
+  "doxcnfs04QahKEStS50A37nCafe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为直接指向宿主机目录就与宿主机强耦合了，如果切换了环境，宿主机目录就可能发生改变了。由于容器一旦创建，目录挂载就无法修改，这样容器就无法正常工作了。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "doxcn4GTKw11jcgC2ZioHYv1iRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnCkMBt1yq4beNYQkhRHzNXf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ENTRYPOINT"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnDU6wObNLYt0ex8wasbu0mb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "FROM   centos:7"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUG7KJ4uNMANqyiMqOoOnlf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network connect"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn9rEyXh06ENrsaGFaPpX6th": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "docker build -t 镜像名 ."
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnaG6e72n5WMd0Y6u1kiRtnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据卷的相关命令有："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnnjuc6AIRheGxWUbNmqyYEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示:"
+   },
+   "runs": {
+    "0": "*0*1+2*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnIhFcYAcXTn6PXwRe3hStdb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLigYwXgVsEFhQKPHXvlxMc": {
+   "type": "table_cell",
+   "children": [
+    "doxcny8zOIzdL5xnHeTmIXTykph"
+   ]
+  },
+  "doxcnMoD1YIyy497Zfn1YKJ6Ijd": {
+   "type": "image",
+   "align": "center",
+   "src": "0c083aba9bbde4ae2fd9b634.png",
+   "width": 686,
+   "height": 158,
+   "caption": {}
+  },
+  "doxcnhTSZxo5IH2am8pS1VZhvxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFgeIN6uNdS6kfu4l18WObe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnT3E2czMPRbXij9CYhPiL8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsKBI23lEUl1os61jWybGW5": {
+   "type": "table_cell",
+   "children": [
+    "doxcnnrpAV4Hs6BtCmC3RcqEgud"
+   ]
+  },
+  "doxcnwModPda8JlGwjTCQ6W4olf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中的语法比较多，比较常用的有："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn6Vf1q73Px3t0NULxFl8C5b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "创建数据卷"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnhOlTh65w2OICpsZyiB73wU": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "EXPOSE 8000"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn6j5V69PintK26AXcS4ldxc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看某个数据卷的详情"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnXcppPH3r5ac0t4dVCh473f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么不让容器目录直接指向宿主机目录呢？"
+   },
+   "runs": {
+    "0": "*0*1+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnkyWUWIZsMu0rtEoAHzuZMh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume prune"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fdocs.docker.com%2Fengine%2Freference%2Fcommandline%2Fvolume_prune%2F"
+    ]
+   }
+  },
+  "doxcnyQsWdfyDnkOGHav4KwimJb": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 使用 python:3.12-slim 作为基础镜像\nFROM python:3.12-slim\n\n# 设定应用目录\nWORKDIR /app\n\n# 安装 uv\nCOPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv\n\n# 拷贝依赖管理文件\nCOPY pyproject.toml ./\n\n# 安装依赖\nRUN uv sync --no-dev\n\n# 拷贝源码\nCOPY src/ ./src/\n\n# 暴露端口\nEXPOSE 8000\n\n# 运行命令\nENTRYPOINT [\"uv\", \"run\", \"uvicorn\", \"src.main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n"
+   },
+   "runs": {
+    "0": "*0*1+s*0|3+o*0*1+8*0|3+f*0*1+7*0|3+1s*0*1+a*0|3+p*0*1+6*0|3+n*0*1+6*0|3+j*0*1+6*0|3+e*0*1+6*0|1+1*0*2+b*0|1+28"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   }
+  },
+  "doxcnEqhDNyKzZP65KjIQMdKA5e": {
+   "type": "table_cell",
+   "children": [
+    "doxcnToGHW3azHL7t7gZVFeyFEf"
+   ]
+  },
+  "doxcnhjraMIOtSKIAKtUeeKgeyX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后，我们再看结果中的.Mounts部分："
+   },
+   "runs": {
+    "0": "*0+b*0*1+7*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcni9G0MmsQuMk7KRkkaBYmxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前我们说过，镜像之所以能让我们快速跨操作系统部署应用而忽略其运行环境、配置，就是因为镜像中包含了程序运行需要的系统函数库、环境、配置、依赖。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "doxcnw0ZgseNqVcTLvdZmFRyOje": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装python"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn6AfL3SJGLCUyKfp6xKyKKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "教学演示环节：演示一下MySQL的匿名数据卷"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+5*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAo5HkNJuJytHQW3C1rcG1M": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network ls"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnCm7cFEjJznDR0PGAfRObXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，第一步中需要的Linux运行环境，通用性就很强，所以Docker官方就制作了这样的只包含Linux运行环境的镜像。我们在制作项目镜像时，就无需重复制作，直接使用Docker官方提供的CentOS或Ubuntu镜像作为基础镜像。然后再搭建其它层即可，这样逐层搭建，最终整个项目的镜像结构如图所示："
+   },
+   "runs": {
+    "0": "*0+46"
+   },
+   "styles": {}
+  },
+  "doxcnL2YlHOI8Ie57mhzAs5Tcpc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "命令"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoNGMzZgiR0nk4p45GfQ4ne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举个例子，我们要从0部署一个Python应用，大概流程是这样："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnDT6mDtrH32bNJCe2cbRyNb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "清除未使用的数据卷"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnWadgzpeO6Fzo5imdSpMhvh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfaS6p4oLUfpgzOfJwgcEGv"
+   ]
+  },
+  "doxcnaKuwjILzolmZ4PukKe4NwZ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "挂载/root/mysql/conf到容器内的/etc/mysql/conf.d目录（这个是MySQL配置文件目录）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+g*0+5*0*1+h*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRSGnzCrmP0qPrQRZ3zwGXb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhOlTh65w2OICpsZyiB73wU"
+   ]
+  },
+  "doxcnRiPOCPqMOv0YoO2X6Jztue": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java环境应用很多，就有官方提供了现成的Java基础镜像"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnSKymV5YsyAB60cNsO7GiLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以直接将其上传到Linux服务器中的 /root/mysql 目录下。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+b*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcneJkL8J0enQJkygi1gvfFMe": {
+   "type": "callout",
+   "children": [
+    "doxcnfn3IVAOHFkpQxzp2asE1oh",
+    "doxcnkK1RnCjCWYrtvmPA5ZSqog",
+    "doxcnH86Nn8VkGqN3kdBt7LnsXF",
+    "doxcnXcppPH3r5ac0t4dVCh473f",
+    "doxcnfs04QahKEStS50A37nCafe",
+    "doxcn86ozQRbsypdBe17UepZ6Rc",
+    "doxcnvqbgwL5IRolvvjlwXf7wnc",
+    "doxcnhIBV5nFdr3gGKFHxt3jJIc"
+   ],
+   "align": "left"
+  },
+  "doxcniMJxFMgQ8zw957SJu5xvif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "教学演示环节：演示一下nginx的html目录挂载"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoKY5WVRpNcPvvQUN6pyVVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoyITUYIZOSD5O09lc5zBrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们操作宿主机的/var/lib/docker/volumes/html/_data就是在操作容器内。的/usr/share/nginx/html/_data目录。只要我们将静态资源放入宿主机对应目录，就可以被Nginx代理了。"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+y*0+a*0*1*2+r*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnL1Za4SVbvUVYWBrUYEpb4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现这个容器声明了一个本地目录，需要挂载数据卷，但是数据卷未定义。这就是匿名卷。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+6*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPNvGkuDNhB9KJx9TgXX9Kd": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "-t ：是给镜像起名，格式依然是repository:tag的格式，不指定tag时，默认为latest"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcn8wn9LsxgJ4VtFFAMhHBdyg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "EXPOSE"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnKLA9UtdOA0NuNbOhWaMMEB": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "指令"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnVcazCO7ELUG8ttVPLMpMef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：容器与数据卷的挂载要在创建容器时配置，对于创建好的容器，是不能设置数据卷的。而且创建容器的过程中，如果数据卷不存在，会自动创建。"
+   },
+   "runs": {
+    "0": "*0+17*0*1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnfWy8B05K6A6OKU9XX318kd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUG7KJ4uNMANqyiMqOoOnlf"
+   ]
+  },
+  "doxcnh9ZarpnCQGGALiuYz31OOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGqXCyNESQIIE4DSm8Raybf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "清除未使用的网络"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn0PZkfci2hgFzNMuUVJOOjd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxY4LEHlWsHYeQx74tOGonh"
+   ]
+  },
+  "doxcn8j6EZHOEkO2PKZAdwwypSh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network disconnect"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnJAcMTqY1h0PxaGNEeOeFJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上传python项目"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnYWByafOEFuStWeDkI5o6xe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "指定基础镜像"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn86ozQRbsypdBe17UepZ6Rc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是容器指向数据卷，一个逻辑名称，而数据卷再指向宿主机目录，就不存在强耦合。如果宿主机目录发生改变，只要改变数据卷与宿主机目录之间的映射关系即可。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnQHJdiKvuEdg7ML0xhgvrlc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnL2YlHOI8Ie57mhzAs5Tcpc"
+   ]
+  },
+  "doxcnjkrQQI1QIen0jeu1PbHIAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动试试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnwMHtInea6QtjXCSyTd93Ce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现，数据卷的目录结构较深，如果我们去操作数据卷目录会不太方便。在很多情况下，我们会直接将容器目录与宿主机指定目录挂载。挂载语法与数据卷类似："
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnwTbzkwWHit6Zk2Q0eJXdfg": {
+   "type": "image",
+   "align": "center",
+   "src": "25acbd8a86984f819c48a442.png",
+   "width": 1227,
+   "height": 440,
+   "caption": {}
+  },
+  "doxcn7BlHeo93OMlCgQHIvioykc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker volume ls"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnQolPyUWTsdOvQZ8b5xUeXb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNdsJVMmAraVSDG3ZaA4I4d"
+   ]
+  },
+  "doxcni2UqCzurDu4DiJVK3Id0Fg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们一直在使用别人准备好的镜像，那如果我要部署一个Python项目，把它打包为一个镜像该怎么做呢？ 那接下来，我们就来介绍一下如何自定义镜像。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcn8CpHJmHeM7DKzvrWv87Mbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTvSr8TrBPj0gOQQhnJUaIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们查看下MySQL容器的详细信息，重点关注其中的网络IP地址："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnbey3UnGJERZ2n9Bv9xUjme": {
+   "type": "table_cell",
+   "children": [
+    "doxcndxMIBJ5qb18RxoZMYl5nff"
+   ]
+  },
+  "doxcnhdyLKkSRDy4jz4RYdxySVl": {
+   "type": "table_cell",
+   "children": [
+    "doxcnlc6FNsEc8FTB1A4G7v2YLf"
+   ]
+  },
+  "doxcn4qSh3eB9fBMry0c267VAmh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnD6LMI39pFuNm6oSdeb4gOh": {
+   "type": "table_cell",
+   "children": [
+    "doxcna4DZkuk1Enr6weOYbQiC1f"
+   ]
+  },
+  "doxcnnNFdmbo62TqJy2eOFsKc7c": {
+   "type": "table_cell",
+   "children": [
+    "doxcncA63PFycBn50DEdRVM257d"
+   ]
+  },
+  "doxcnQB0oNncjKPSDu7sSyrwp6L": {
+   "type": "table_cell",
+   "children": [
+    "doxcn7kkhYLFNJHxyERXCFRNqIe"
+   ]
+  },
+  "doxcnViXMsDlVw7YCis8mRGQeCf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ps"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnG3B798S9kcBrNxluX2fDRf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "exec"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnQPUjQL0NKbrNcQivUVvy5b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker run 参数"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTk4xnDmyA5qeWFx7NIa0of": {
+   "type": "table_cell",
+   "children": [
+    "doxcnWcAjMQeioSP4JtjRKRXkVc"
+   ]
+  },
+  "doxcnax6SLr8QKH60wQkYf76vZb": {
+   "type": "table_cell",
+   "children": [
+    "doxcn4qSh3eB9fBMry0c267VAmh"
+   ]
+  },
+  "doxcncoq93aRRc88BlmgIeIKtab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OK，现在无需记住IP地址也可以实现容器互联了。"
+   },
+   "runs": {
+    "0": "*0+3*0+k*0+1"
+   },
+   "styles": {}
+  },
+  "doxcngxcCk3Q0MZY2rieZUHYV5b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "stop"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5fKIrMTIKnxa4rLyEw5Wbb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "--network"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnFUzT4bPAGeaMof4LnHddub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnokISIukBGpC1RpALKyRMGg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基础命令"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnfr3sTQxbeMm8sexb82wRbH": {
+   "type": "table_cell",
+   "children": [
+    "doxcnnJMmNUQ4no4BYQEniiO8TN"
+   ]
+  },
+  "doxcngR4LtIUBwG0P6lLo1rpxud": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "--name"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnJKJxogzq6C3i0j97dSCqNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目启动完毕之后，就可以启动服务器测试喽 。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnR0IgVDWRorjcZWdmfwPZkO": {
+   "type": "table_cell",
+   "children": [
+    "doxcnP3xGGW6CbH3KU7kyaOrjSb"
+   ]
+  },
+  "doxcnLgB5WMRju0IHgzfN5aW9tf": {
+   "type": "table_cell",
+   "children": [
+    "doxcn7371Bz3W5Ly7C2e4IV0wPd"
+   ]
+  },
+  "doxcnWTIoJIm1wc12wzF6ReELEf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "操作演示"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnd5v8dKiYumdAYK3mIs7YBd": {
+   "type": "table",
+   "columns_id": [
+    "colecd8f83d-4493-4e00-9fee-6ffec84885c3",
+    "colc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9",
+    "col90d3329a-4810-4b73-9ec9-4c99c65e0c1c"
+   ],
+   "rows_id": [
+    "row9e0b078e-c0a8-4497-a1ae-d9bc7a3be64e",
+    "rowb06996e1-637f-49d8-b8f7-d2aa8b9fc149",
+    "row0e95fbd4-f012-48fa-9d46-f30e77de555b",
+    "rowc2e975e5-9488-414b-a64b-7b4a2a76bbd1",
+    "row416803e1-d1e4-440d-9fbb-078745973830",
+    "row9b9c3519-00de-4a03-b11e-08bbb67d3bc3"
+   ],
+   "cell_set": {
+    "row9e0b078e-c0a8-4497-a1ae-d9bc7a3be64ecolecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnHVpJyOnZEvz8sKXn8t7qhc"
+    },
+    "rowb06996e1-637f-49d8-b8f7-d2aa8b9fc149colc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnV5IWhLqv5zN8KdwapeUnZd"
+    },
+    "row416803e1-d1e4-440d-9fbb-078745973830colc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcniadgtcKIUUydVkPuwMe5tf"
+    },
+    "row9e0b078e-c0a8-4497-a1ae-d9bc7a3be64ecolc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "block_id": "doxcnlUy02HfDQZHnT7DugLKd9G",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row416803e1-d1e4-440d-9fbb-078745973830col90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfr3sTQxbeMm8sexb82wRbH"
+    },
+    "row0e95fbd4-f012-48fa-9d46-f30e77de555bcolc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwTfirFEoQq9ousSurrijVf"
+    },
+    "row0e95fbd4-f012-48fa-9d46-f30e77de555bcolecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsS803v8h4WdNwnxVC87gKg"
+    },
+    "row416803e1-d1e4-440d-9fbb-078745973830colecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnzbjirQopYi5h4e7g8CewYc"
+    },
+    "row9b9c3519-00de-4a03-b11e-08bbb67d3bc3col90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIYbaXrqjhazJMcaRrD96zc"
+    },
+    "row9b9c3519-00de-4a03-b11e-08bbb67d3bc3colc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnyNQm30qhPFWCqkj1btM4cb"
+    },
+    "rowb06996e1-637f-49d8-b8f7-d2aa8b9fc149col90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWgA3DXavTbQJAey88kvC4d"
+    },
+    "rowb06996e1-637f-49d8-b8f7-d2aa8b9fc149colecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGG44pSsVnVT62rSNhNlaod"
+    },
+    "row0e95fbd4-f012-48fa-9d46-f30e77de555bcol90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnSprNUYYGw8MX7T8mg9P2Gh"
+    },
+    "rowc2e975e5-9488-414b-a64b-7b4a2a76bbd1colc0dbb17a-bcf9-4e7f-81b4-bc17ea6bb3c9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLdb0tTWZq3KU0IkG4BqwXb"
+    },
+    "rowc2e975e5-9488-414b-a64b-7b4a2a76bbd1colecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn43HUI35ERdo1KZehWYKCjc"
+    },
+    "rowc2e975e5-9488-414b-a64b-7b4a2a76bbd1col90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnARwh30cV7yA7wdYyJKnK3e"
+    },
+    "row9e0b078e-c0a8-4497-a1ae-d9bc7a3be64ecol90d3329a-4810-4b73-9ec9-4c99c65e0c1c": {
+     "block_id": "doxcngk1Hc7NAiAUuHaHytMQe7f",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9b9c3519-00de-4a03-b11e-08bbb67d3bc3colecd8f83d-4493-4e00-9fee-6ffec84885c3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGUkmzqJkzb8MRSa4qVUmuc"
+    }
+   },
+   "header_row": true
+  },
+  "doxcne2d4ZOOtmkn9Daw8TUEFAe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnwlWVNdK1K7c7iUfmIu7zYf"
+   ]
+  },
+  "doxcnePuzLJUUntNzeEKv7teVGm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/usr/local/nginx/sbin/nginx -s stop"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnl59uBljjijngTE2k6fJZ8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 进入 Linux 服务器的 /usr/local 目录下"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2+a*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn43HUI35ERdo1KZehWYKCjc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOIxbxuPks95DRiEOWV9l4d"
+   ]
+  },
+  "doxcnHvhvbrFf2zGV9CMDjFCGEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxDsDQRU9NB4Y56NF61VSRd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnvfDee5MB74AgHjmjwyCWCd"
+   ]
+  },
+  "doxcnzitNXq7UMZDIfaBVxyARpg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "端口映射"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWASNh4LFCSzAtJLhgaR3Ih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuA3QnGyJ2UyOY1VIkkCj0g": {
+   "type": "callout",
+   "children": [
+    "doxcnpfRsjCYVwJyCCJleE6DAyk",
+    "doxcnz7Knax7qqts487Po9gbxAe",
+    "doxcnfqn3WJ8L8bJjlDdUqi78Yd",
+    "doxcn0cDhi5XPmGLRbjNe1YcjqZ",
+    "doxcnePuzLJUUntNzeEKv7teVGm"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "doxcnMdDaDPlJRvafpFJ0yLGijd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  mysql:\n    image: mysql:8.0\n    container_name: chatbot-mysql\n    environment:\n      MYSQL_ROOT_PASSWORD: MySQL123\n      MYSQL_DATABASE: robot\n    ports:\n      - \"3306:3306\"\n    volumes:\n      - mysql_data:/var/lib/mysql\n    healthcheck:\n      test: [\"CMD\", \"mysqladmin\", \"ping\", \"-h\", \"localhost\"]\n      interval: 10s\n      timeout: 5s\n      retries: 5\n\n  backend:\n    build: ./backend\n    container_name: chatbot-backend\n    ports:\n      - \"8000:8000\"\n    env_file:\n      - .env.prod\n    depends_on:\n      mysql:\n        condition: service_healthy\n\n  frontend:\n    image: nginx:alpine\n    container_name: chatbot-frontend\n    ports:\n      - \"80:80\"\n    volumes:\n      - ./frontend/nginx.conf:/etc/nginx/conf.d/default.conf:ro\n      - ./frontend/public:/usr/share/nginx/html:ro\n    depends_on:\n      - backend\n\nvolumes:\n  mysql_data:"
+   },
+   "runs": {
+    "0": "*0|14+n5*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnO0yweiC8NSKslKZdGJxEOe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "logs"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn3zbVjup979yui6AquJSFlc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "services:\n  frontend:\n    image: \"nginx:alpine\"\n    container_name: chatbot-frontend\n    ports:\n      - \"80:80\"\n    volumes:\n      - \"/root/robot/frontend/public:/usr/share/nginx/html\"\n      - \"/root/robot/frontend/nginx.conf:/etc/nginx/nginx.conf\"\n    networks:\n      - itheima\nnetworks:\n  itheima:\n    name: itheima"
+   },
+   "runs": {
+    "0": "*0|7+3h*0+10*0*1+2*0|6+3t*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnLTIGkQ2M69OCn22L0RCRgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 进入robot目录，执行如下指令，基于DockerCompose部署项目 "
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnsJDNDdsBbN3h0Hv9u1bg8u": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个大型项目往往需要数十个、上百个不同的服务，如果全部手动管理太复杂了。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnzC6Eeq56fcupKcZ53dxbrf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "-f"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn59YjZIg2GXoakKWpon8XOg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看指定容器的日志"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnHVpJyOnZEvz8sKXn8t7qhc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnQPUjQL0NKbrNcQivUVvy5b"
+   ]
+  },
+  "doxcnQu3cfbkdL7ewnQSyC98WQe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnG3B798S9kcBrNxluX2fDRf"
+   ]
+  },
+  "doxcnuCg8bJbeF2XcbxdHomYnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "明白了其中的对应关系，相信编写docker-compose文件应该难不倒大家。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+e*0+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5Y1K01SueDonMZE9XqPzGh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "networks"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnOIxbxuPks95DRiEOWV9l4d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "-e"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnXB6OvxC164Lo79uzjB8Rjh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker network inspect"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnfq0RVOTuPRSgWeD0kfrEoe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "启动容器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnpV853y3k76uN2MP4UXVgOc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "volumes"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnARwh30cV7yA7wdYyJKnK3e": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNuzUBqMljfyvydina4Fq9c"
+   ]
+  },
+  "doxcnWaTXL4WUu3hA2I5sShIqwS": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "创建并启动所有service容器"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn3jYyitE9AJydyWI7moEZdc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7371Bz3W5Ly7C2e4IV0wPd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Options"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn9d9jWoPio4QTrZxenDaxeg": {
+   "type": "table_cell",
+   "children": [
+    "doxcns288C8PpZ127XoQv6DBKyZ"
+   ]
+  },
+  "doxcnAxHwmIjGgHKh7nxehS9nKc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTFd43mqoeJuVxovL8DxELd",
+    "doxcntScfCAMjySnb73U2oDpwqg"
+   ]
+  },
+  "doxcnP3xGGW6CbH3KU7kyaOrjSb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "类型"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUNUnLqI38BGzyXhrJBsvJc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0evwp8pBnkCXIaEJE4JBLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中，OPTIONS和COMMAND都是可选参数，比较常见的有："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn28ZaPlyBq4Rm5HdOJOMDQj": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run -d \\\n --name chatbot-frontend\\\n -v /root/robot/frontend/public:/usr/share/nginx/html \\\n -v /root/robot/frontend/nginx.conf:/etc/nginx/nginx.conf \\\n --network itheima \\\n -p 80:80 \\\nnginx:alpine"
+   },
+   "runs": {
+    "0": "*0+f*0*1|1+1*0+p*0*1|1+1*0+1j*0*1|1+1*0+1n*0*1|1+1*0+k*0*1|1+1*0+b*0*1|1+1*0+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngk1Hc7NAiAUuHaHytMQe7f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGnIdWBPA99d0TXrIPxQ62e"
+   ]
+  },
+  "doxcnWcAjMQeioSP4JtjRKRXkVc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看运行的进程"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcncA63PFycBn50DEdRVM257d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "up"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnZUWn2ryCIpaA4BW723orue": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZBCidSVke0NGjtK6VNArgy"
+   ]
+  },
+  "doxcns6uCYHjay0fMJUqY7bVa1c": {
+   "type": "image",
+   "align": "center",
+   "src": "45ff9d8613cef6c46d8f8746.webp",
+   "width": 1095,
+   "height": 438,
+   "caption": {}
+  },
+  "doxcnvfDee5MB74AgHjmjwyCWCd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEO8WjqCkGNqP9q5IBQdzXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVshik4iXuZvhQHqdlzUdcc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在自定义网络中，容器可以用容器名互联"
+   },
+   "runs": {
+    "0": "*0+8*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnBWiphpga5t11X4SXA9uc9f": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "docker compose up -d"
+   },
+   "runs": {
+    "0": "*0+i*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnhDEc7c9EB8I5Vrn73i8pFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "docker-compose文件中可以定义多个相互关联的应用容器，每一个应用容器被称为一个服务（service）。由于service就是在定义某个应用的运行时参数，因此与docker run参数非常相似。"
+   },
+   "runs": {
+    "0": "*0+2d*0*1+a*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnzbjirQopYi5h4e7g8CewYc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnY3wPQQTlJtI7UAE96muILd"
+   ]
+  },
+  "doxcnTNntxKcZZJmyTn1O2wujlb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpbq44GVsY7b47At7W50j7e"
+   ]
+  },
+  "doxcnbkMlW4159TKraZ6f7j9Dcb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOjPmiimV2Lf0yoBbeQQ5ah"
+   ]
+  },
+  "doxcnZBCidSVke0NGjtK6VNArgy": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "down"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcndxMIBJ5qb18RxoZMYl5nff": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "start"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnDlRLIhqLzTBYjiEd77fI4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，就可以让rb也加入网络了："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnLux9TSN39DASiZNqF58fIb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7kkhYLFNJHxyERXCFRNqIe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGUkmzqJkzb8MRSa4qVUmuc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5fKIrMTIKnxa4rLyEw5Wbb"
+   ]
+  },
+  "doxcnL3WkJPOw4phcLWRA27q2gb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "-p"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnOjPmiimV2Lf0yoBbeQQ5ah": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "参数或指令"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnP89CshGuRUDcQoM5tPQqYf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzC6Eeq56fcupKcZ53dxbrf"
+   ]
+  },
+  "doxcnVzfDeHd3mviv7bFBsBEqEr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4zxCTSDLtlLc4iswZy90Nd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3hWgZhd0ybn1BgYOfNdcif"
+   ]
+  },
+  "doxcn7CgXkS58eDxfhbaFEv6jke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnJMmNUQ4no4BYQEniiO8TN": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "数据卷配置"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnuFxY6mxjP0GrEYE8GNUFwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfI8TuXNT4N6ucDOGmpywBe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxsTbbXEPPd50wNcEvP2Msb"
+   ]
+  },
+  "doxcngvQq6eOkoee4tNInwlwWnM": {
+   "type": "table_cell",
+   "children": [
+    "doxcngxcCk3Q0MZY2rieZUHYV5b"
+   ]
+  },
+  "doxcnpfRsjCYVwJyCCJleE6DAyk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，启动前一定要先停掉本机的MySQL、Nginx、robot-api服务，避免端口冲突"
+   },
+   "runs": {
+    "0": "*0*1*2+2*0*2+1*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnwTfirFEoQq9ousSurrijVf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnBwhfvfJ9T1jy7wu7UjD37g"
+   ]
+  },
+  "doxcnU6kqEPO4j8QxMiqgy0v8Ig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpbq44GVsY7b47At7W50j7e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "停止容器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcndh37w9H5PgutlCDSmuZj0f": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "网络"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnsS803v8h4WdNwnxVC87gKg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnL3WkJPOw4phcLWRA27q2gb"
+   ]
+  },
+  "doxcntScfCAMjySnb73U2oDpwqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxL7WCrvKJw0J3Ig6b4sFSf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "查看网络详细信息"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn56NUyE8WSAXujwgMD5Epfb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "容器名称"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnGG44pSsVnVT62rSNhNlaod": {
+   "type": "table_cell",
+   "children": [
+    "doxcngR4LtIUBwG0P6lLo1rpxud"
+   ]
+  },
+  "doxcnsDsciGoRWagsnzW8c3dzHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写好docker-compose.yml文件，就可以部署项目了。语法如下："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnthq4ofKhoBrAiI27NW7g8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Docker Compose就可以帮助我们实现多个相互关联的Docker容器的快速部署。它允许用户通过一个单独的 docker-compose.yml 模板文件（YAML 格式）来定义一组相关联的应用容器。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+k*0+1o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3hWgZhd0ybn1BgYOfNdcif": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGnIdWBPA99d0TXrIPxQ62e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcniadgtcKIUUydVkPuwMe5tf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpV853y3k76uN2MP4UXVgOc"
+   ]
+  },
+  "doxcnjPs094VuzZEZkMDZ0QID2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnNuzUBqMljfyvydina4Fq9c": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "环境变量"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnaD2iUZNIroccxUA45IrCIQ": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvcJy8gXyeO9BeGYv94GDkb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVGywBGaDxMxGdp21AmiYlf"
+   ]
+  },
+  "doxcnMUALbxHLdl3JSNnMHnTllf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "在指定的运行中容器中执行命令"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnlMO9WSwTiDgrCPeEZtbz8d": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "docker compose [OPTIONS] [COMMAND]"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpPEw4TVbcKWhDdBGlgDeYb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "top"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnxsTbbXEPPd50wNcEvP2Msb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "列出所有启动的容器"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnclKExk2CDlYrG8lt2FouAe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 先删除旧容器\ndocker rm rb\n\n# 再重新创建rb，并且加入网络\ndocker run --name rb -p 8000:8000 --env-file .env.prod --network itheima -d backend"
+   },
+   "runs": {
+    "0": "*0|4+14*0+2b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcne21CitqgiodXqT3HR2blVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果用docker-compose.yml文件来定义，就是这样："
+   },
+   "runs": {
+    "0": "*0+3*0*1+i*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniS6Q6FCDXMV9cQ7TpIhX1e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "使指定容器连接离开某网络"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcniVLuhpC81sX5Mq2dZKSaBe": {
+   "type": "image",
+   "align": "center",
+   "src": "7f58b34c12d03cd2b23d0cb4.png",
+   "width": 1233,
+   "height": 745,
+   "caption": {}
+  },
+  "doxcnwlWVNdK1K7c7iUfmIu7zYf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1GhhVqGS7UToEcQirVlKge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTFd43mqoeJuVxovL8DxELd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Commands"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnY3wPQQTlJtI7UAE96muILd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "-v"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnYygvFjXUu4SFcSGZZ5Rg1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "教学演示：自定义网络"
+   },
+   "runs": {
+    "0": "*0*1+5*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcndxuu4wg0krBHZiqm0a5zre": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6l1yxCrJuBtl2PndG7oV5r"
+   ]
+  },
+  "doxcnhhSrbFwwopDehqNuAoPNpg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "DockerCompose"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnlUy02HfDQZHnT7DugLKd9G": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpiQZ2doYvWauH6qiG3M9zh"
+   ]
+  },
+  "doxcnpSN55Oyu0VUgLHq375T5Jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0cDhi5XPmGLRbjNe1YcjqZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "systemctl stop robot-api"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn9PKh0XAUTN5CiX6YyqHxsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpiQZ2doYvWauH6qiG3M9zh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "docker compose 指令"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnvqVMJefrh0stzwVOQug47g": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfq0RVOTuPRSgWeD0kfrEoe"
+   ]
+  },
+  "doxcnctsnUtPySIy6MTV4CoVWjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnv30hpG1xNTqtwvMDgbc3Me": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLux9TSN39DASiZNqF58fIb"
+   ]
+  },
+  "doxcn3RU7pNd9pWYk6MJTMO4Rvc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "container_name"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnFsJfgSi1tir4npZqlL2kNc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMUALbxHLdl3JSNnMHnTllf"
+   ]
+  },
+  "doxcnbIEufMztuMOSew0K98brTd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnw7GSsnpzRyKFs69LetVT4e"
+   ]
+  },
+  "doxcnz7Knax7qqts487Po9gbxAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn25jYqlbdIyRU4Q3NHvyT5f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本语法"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnEqTH0yK3kfPcOmpwmUAEnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGlAuTw8CEnayaQPxfw7d5b": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXB6OvxC164Lo79uzjB8Rjh"
+   ]
+  },
+  "doxcnIYbaXrqjhazJMcaRrD96zc": {
+   "type": "table_cell",
+   "children": [
+    "doxcndh37w9H5PgutlCDSmuZj0f"
+   ]
+  },
+  "doxcnSprNUYYGw8MX7T8mg9P2Gh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzitNXq7UMZDIfaBVxyARpg"
+   ]
+  },
+  "doxcnWgA3DXavTbQJAey88kvC4d": {
+   "type": "table_cell",
+   "children": [
+    "doxcn56NUyE8WSAXujwgMD5Epfb"
+   ]
+  },
+  "doxcnWr8swzuVySLCeUKRO8dpEg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpPEw4TVbcKWhDdBGlgDeYb"
+   ]
+  },
+  "doxcnYZsZ2mPlVBeqchkuJv27od": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例来说，用docker run部署Nginx的命令如下："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnEwvLC83QF1oU9TJFebFPqg": {
+   "type": "callout",
+   "children": [
+    "doxcnLGYOXquYmiKPvCWTXZmeyg"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "doxcnFXvjMVwCwyCdJ0YWubLqvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对比如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnlc6FNsEc8FTB1A4G7v2YLf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "重启容器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnfqn3WJ8L8bJjlDdUqi78Yd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "systemctl stop mysqld"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnkjWyyiC1eOupAme1a2I75c": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUNUnLqI38BGzyXhrJBsvJc"
+   ]
+  },
+  "doxcnJseT9DWWR39cNDbQi8DhGe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLGYOXquYmiKPvCWTXZmeyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，robot目录中提供的.env.prod文件中的DEEPSEEK_API_KEY需要替换成自己的。"
+   },
+   "runs": {
+    "0": "*0*1*2+2*0*2+1*0+b*0*3+9*0+4*0*3+g*0+9"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnV14BJxDjIq7dC8kaYgerfh": {
+   "type": "table_cell",
+   "children": [
+    "doxcn59YjZIg2GXoakKWpon8XOg"
+   ]
+  },
+  "doxcn6l1yxCrJuBtl2PndG7oV5r": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "restart"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn8g3aPVhQSeEtyUKIiXxcce": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTFsT5pwq2okQWu2sQfUm7b"
+   ]
+  },
+  "doxcnBwhfvfJ9T1jy7wu7UjD37g": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "ports"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnItkCDsuOVxQah15ioV1mEc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnaD2iUZNIroccxUA45IrCIQ"
+   ]
+  },
+  "doxcnVGywBGaDxMxGdp21AmiYlf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "停止并移除所有容器、网络"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcntjqhAN3K1TVNiNYPtKo5he": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "cd /usr/local"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2jL7AVaJMMjHK6gQ8JNAfb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "environment"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnBnwYzIk2UMVChwDHoNMeca": {
+   "type": "code",
+   "children": [],
+   "language": "PowerShell",
+   "align": "",
+   "text": {
+    "0": "# 1.首先通过命令创建一个网络\ndocker network create itheima\n\n# 2.然后查看网络\ndocker network ls\n\n# 结果：\nNETWORK ID     NAME      DRIVER    SCOPE\n639bc44d0a87   bridge    bridge    local\n403f16ec62a2   itheima     bridge    local\n0dc0f72a0fbb   host      host      local\ncd8d3e8df47b   none      null      local\n# 其中，除了itheima以外，其它都是默认的网络\n\n\n# 3.让 rb 和 mysql 都加入该网络\n# 3.1.mysql容器，加入 itheima 网络\ndocker network connect itheima mysql\n\n# 3.2.nginx容器, 加入 itheima 网络\ndocker network connect itheima nginx\n\n\n\n# 4.进入dd容器，尝试利用别名访问db\n# 4.1.进入容器\ndocker exec -it nginx sh\n\n# 4.2.用容器名访问\nping mysql\n\n# 结果：\nPING mysql (172.18.0.2) 56(84) bytes of data.\n64 bytes from mysql.itheima (172.18.0.2): icmp_seq=1 ttl=64 time=0.044 ms\n64 bytes from mysql.itheima (172.18.0.2): icmp_seq=2 ttl=64 time=0.054 ms"
+   },
+   "runs": {
+    "0": "*0|7+2c*0*1*2+14*0|1+1*0*1*2+14*0|1+1*0*1*2+16*0|1+1*0*1*2+14*0|1+1*0*1*2+14*0|l+7r*0*1*2+19*0|1+1*0*1*2+21*0|1+1*0*1*2+21"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   }
+  },
+  "doxcnqPfTDrV5dTrMUREWO48C6V": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcns288C8PpZ127XoQv6DBKyZ": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "指定compose文件的路径和名称"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnvTJqKLoku59pYrOIz0Qjof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnw7GSsnpzRyKFs69LetVT4e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "指定project名称。project就是当前compose文件中设置的多个service的集合，是逻辑概念"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcn0IbrFC7heCXUE3mowxIEdc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnO0yweiC8NSKslKZdGJxEOe"
+   ]
+  },
+  "doxcn6zaqSp6UZMwWM8mQKBXkpe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnViXMsDlVw7YCis8mRGQeCf"
+   ]
+  },
+  "doxcnV5IWhLqv5zN8KdwapeUnZd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3RU7pNd9pWYk6MJTMO4Rvc"
+   ]
+  },
+  "doxcnyNQm30qhPFWCqkj1btM4cb": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5Y1K01SueDonMZE9XqPzGh"
+   ]
+  },
+  "doxcnBHK0RWRVSh08z54rvLe16e": {
+   "type": "table_cell",
+   "children": [
+    "doxcniS6Q6FCDXMV9cQ7TpIhX1e"
+   ]
+  },
+  "doxcnCULxCkTdVxsUMab93U9yth": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJseT9DWWR39cNDbQi8DhGe"
+   ]
+  },
+  "doxcnJekQkeXlEuKEYUBPaSj3bh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxL7WCrvKJw0J3Ig6b4sFSf"
+   ]
+  },
+  "doxcnLdb0tTWZq3KU0IkG4BqwXb": {
+   "type": "table_cell",
+   "children": [
+    "doxcn2jL7AVaJMMjHK6gQ8JNAfb"
+   ]
+  },
+  "doxcnTFsT5pwq2okQWu2sQfUm7b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "-p"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnTayvu7lQfXAfrai3s4KHBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 上传资料中提供的 资料\\04.课前代码 中的robot文件夹到 /usr/local/ 目录中，如下所示："
+   },
+   "runs": {
+    "0": "*0+d*0*1*2+a*0*1*3+1*0+2*0*1*2+5*0+5*0*1*2+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcna4DZkuk1Enr6weOYbQiC1f": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjLv9CRpuHwCqpkfmecv7gg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn59m19pEH3zFMJkVvw9yGdd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnWaTXL4WUu3hA2I5sShIqwS"
+   ]
+  },
+  "doxcn6JAom7PFLQIjP88ZuuFnCf": {
+   "type": "table",
+   "columns_id": [
+    "colfae68608-8153-4393-9041-7a908bac7deb",
+    "col069226f0-ddc6-4b34-ab6f-ae8c59b84770",
+    "cold1b15be1-d30c-4acf-8e7b-6422a5b1c592"
+   ],
+   "rows_id": [
+    "row249af74c-267a-4934-b980-fd786be36db2",
+    "row98c01471-a5ed-40a7-8698-a033b8399c6c",
+    "row0fd3fa8e-e60b-4149-a346-8fbb6458e485",
+    "row6617704a-ca23-4803-b627-02681c19547f",
+    "rowc2c9f064-ad3a-44be-9c37-63c44a5462a2",
+    "row3bf82e0a-74a3-486c-8ee4-75eed58e425e",
+    "row938db024-2e12-495d-9c50-26c0e03d9856",
+    "row48353e33-e299-4f64-bda2-ecbb6deb189d",
+    "rowcf266508-ccbe-4d1f-bfde-d40bacac5f2f",
+    "row516a3e9b-7913-4428-a32c-b9b9ccbcb007",
+    "rowee755aea-c5cd-4c86-b286-859795c8ab49",
+    "rowe7c779b5-9686-4ca0-b0b3-bc707dbce9c9"
+   ],
+   "cell_set": {
+    "rowc2c9f064-ad3a-44be-9c37-63c44a5462a2cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnvcJy8gXyeO9BeGYv94GDkb"
+    },
+    "rowe7c779b5-9686-4ca0-b0b3-bc707dbce9c9col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "block_id": "doxcnQu3cfbkdL7ewnQSyC98WQe",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row48353e33-e299-4f64-bda2-ecbb6deb189dcolfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnItkCDsuOVxQah15ioV1mEc"
+    },
+    "row516a3e9b-7913-4428-a32c-b9b9ccbcb007col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndxuu4wg0krBHZiqm0a5zre"
+    },
+    "row938db024-2e12-495d-9c50-26c0e03d9856col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn0IbrFC7heCXUE3mowxIEdc"
+    },
+    "row98c01471-a5ed-40a7-8698-a033b8399c6ccol069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnP89CshGuRUDcQoM5tPQqYf"
+    },
+    "rowcf266508-ccbe-4d1f-bfde-d40bacac5f2fcold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnvqVMJefrh0stzwVOQug47g"
+    },
+    "row0fd3fa8e-e60b-4149-a346-8fbb6458e485cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbIEufMztuMOSew0K98brTd"
+    },
+    "row3bf82e0a-74a3-486c-8ee4-75eed58e425ecolfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnkjWyyiC1eOupAme1a2I75c"
+    },
+    "row516a3e9b-7913-4428-a32c-b9b9ccbcb007cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnhdyLKkSRDy4jz4RYdxySVl"
+    },
+    "rowcf266508-ccbe-4d1f-bfde-d40bacac5f2fcolfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnv30hpG1xNTqtwvMDgbc3Me"
+    },
+    "rowe7c779b5-9686-4ca0-b0b3-bc707dbce9c9colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnxDsDQRU9NB4Y56NF61VSRd"
+    },
+    "rowee755aea-c5cd-4c86-b286-859795c8ab49col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWr8swzuVySLCeUKRO8dpEg"
+    },
+    "row0fd3fa8e-e60b-4149-a346-8fbb6458e485col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn8g3aPVhQSeEtyUKIiXxcce"
+    },
+    "row3bf82e0a-74a3-486c-8ee4-75eed58e425ecold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfI8TuXNT4N6ucDOGmpywBe"
+    },
+    "row938db024-2e12-495d-9c50-26c0e03d9856cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnV14BJxDjIq7dC8kaYgerfh"
+    },
+    "rowc2c9f064-ad3a-44be-9c37-63c44a5462a2colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcne2d4ZOOtmkn9Daw8TUEFAe"
+    },
+    "rowe7c779b5-9686-4ca0-b0b3-bc707dbce9c9cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFsJfgSi1tir4npZqlL2kNc"
+    },
+    "row249af74c-267a-4934-b980-fd786be36db2cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnax6SLr8QKH60wQkYf76vZb"
+    },
+    "row6617704a-ca23-4803-b627-02681c19547fcol069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnnNFdmbo62TqJy2eOFsKc7c"
+    },
+    "row6617704a-ca23-4803-b627-02681c19547fcold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn59m19pEH3zFMJkVvw9yGdd"
+    },
+    "row938db024-2e12-495d-9c50-26c0e03d9856colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnQB0oNncjKPSDu7sSyrwp6L"
+    },
+    "rowcf266508-ccbe-4d1f-bfde-d40bacac5f2fcol069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbey3UnGJERZ2n9Bv9xUjme"
+    },
+    "rowee755aea-c5cd-4c86-b286-859795c8ab49colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnD6LMI39pFuNm6oSdeb4gOh"
+    },
+    "row48353e33-e299-4f64-bda2-ecbb6deb189dcold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnTNntxKcZZJmyTn1O2wujlb"
+    },
+    "row516a3e9b-7913-4428-a32c-b9b9ccbcb007colfae68608-8153-4393-9041-7a908bac7deb": {
+     "block_id": "doxcn4zxCTSDLtlLc4iswZy90Nd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row98c01471-a5ed-40a7-8698-a033b8399c6ccold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn9d9jWoPio4QTrZxenDaxeg"
+    },
+    "row98c01471-a5ed-40a7-8698-a033b8399c6ccolfae68608-8153-4393-9041-7a908bac7deb": {
+     "block_id": "doxcnLgB5WMRju0IHgzfN5aW9tf",
+     "merge_info": {
+      "row_span": 2,
+      "col_span": 1
+     }
+    },
+    "rowee755aea-c5cd-4c86-b286-859795c8ab49cold1b15be1-d30c-4acf-8e7b-6422a5b1c592": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnTk4xnDmyA5qeWFx7NIa0of"
+    },
+    "row0fd3fa8e-e60b-4149-a346-8fbb6458e485colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCULxCkTdVxsUMab93U9yth"
+    },
+    "row249af74c-267a-4934-b980-fd786be36db2colfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnR0IgVDWRorjcZWdmfwPZkO"
+    },
+    "row48353e33-e299-4f64-bda2-ecbb6deb189dcol069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcngvQq6eOkoee4tNInwlwWnM"
+    },
+    "rowc2c9f064-ad3a-44be-9c37-63c44a5462a2col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnZUWn2ryCIpaA4BW723orue"
+    },
+    "row249af74c-267a-4934-b980-fd786be36db2col069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbkMlW4159TKraZ6f7j9Dcb"
+    },
+    "row3bf82e0a-74a3-486c-8ee4-75eed58e425ecol069226f0-ddc6-4b34-ab6f-ae8c59b84770": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn6zaqSp6UZMwWM8mQKBXkpe"
+    },
+    "row6617704a-ca23-4803-b627-02681c19547fcolfae68608-8153-4393-9041-7a908bac7deb": {
+     "merge_info": {
+      "row_span": 9,
+      "col_span": 1
+     },
+     "block_id": "doxcnAxHwmIjGgHKh7nxehS9nKc"
+    }
+   },
+   "header_row": true
+  }
+ }
+}

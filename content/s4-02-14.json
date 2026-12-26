@@ -1,0 +1,3762 @@
+{
+ "page": "UCl3dutx2ot2C6x8tl8cVNuEnrv",
+ "blocks": {
+  "doxcn2ulVRUwcQ12JldDForVJYc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）使用自定义注解标注切点"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnR0ZH4Ch2AxOSDZOWb8G0gd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "需求分析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnU3qPUtFpWPSF3mY5VMiABb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新启动SpringBoot服务，打开浏览器访问部门管理的功能进行测试，可以看到，在控制台中输出了方法的执行耗时"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcntBd6mfNFLdpHfE0jvFo7Nf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "首页数据概览"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnw5Hg73s86I5p6HF8XLI7BG": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "待分配线索数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn6z6po7zJIdeLmcczy37k9d": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVjCKMK3kPKElHD17wbbtjd"
+   ]
+  },
+  "doxcnD8BINjjHVyJshEPmhzz89d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "独立完成首页概览相关的业务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnJKNTjsVdAvPO8cIjvDo1ig": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.aspect.anno.LogOperation;\nimport com.itheima.common.PageResult;\nimport com.itheima.common.Result;\nimport com.itheima.entity.Dept;\nimport com.itheima.service.DeptService;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.*;\n\nimport java.util.List;\n\n/**\n * 部门管理\n */\n@RestController\n@Slf4j\npublic class DeptController {\n\n    @Autowired\n    private DeptService deptService;\n\n    /**\n     * 新增部门\n     *\n     * @param dept 部门信息\n     * @return 操作结果\n     */\n    @LogOperation\n    @PostMapping(\"/depts\") //对应前端提交时用到的请求方式\n    //当前端使用POST和PUT的请求体提交json根式的参数时,后端需要使用  @RequestBody 类对象   的方式接收\n    public Result addDept(@RequestBody Dept dept) {\n        log.info(\"新增部门,参数:{}\", dept);\n        deptService.addDept(dept);\n        return Result.success();\n    }\n\n    /**\n     * 条件分页查询部门\n     *\n     * @param name     部门名称\n     * @param status   状态\n     * @param page     页码\n     * @param pageSize 每页记录数\n     * @return 分页查询结果\n     */\n    @GetMapping(\"/depts\") //接收前端发送的GET请求\n    // 当前端使用(?参数)方式提交请求参数时, 后端需要使用@RequestParam注解(可以省略)接收参数\n    // @RequestParam注解的defaultValue属性可以设置默认值\n    public Result listDepts(String name, Integer status,\n                            @RequestParam(defaultValue = \"1\") Integer page,\n                            @RequestParam(defaultValue = \"10\") Integer pageSize) {\n        log.info(\"分页查询部门, 参数: name={}, status={}, page={}, pageSize={}\", name, status, page, pageSize);\n        PageResult<Dept> pageResult = deptService.findDeptsByPage(name, status, page, pageSize);\n        return Result.success(pageResult);\n    }\n\n    /**\n     * 根据ID查询部门\n     *\n     * @param id 部门ID\n     * @return 查询结果\n     */\n    @GetMapping(\"/depts/{id}\")\n    // 当前端使用(路径/)方式提交请求参数时, 后端需要使用@PathVariable注解接收参数\n    public Result findById(@PathVariable Integer id) {\n        log.info(\"查询部门ID为{}的部门信息\", id);\n        Dept dept = deptService.findById(id);\n        return Result.success(dept);\n    }\n\n    /**\n     * 修改部门\n     *\n     * @param dept 部门信息\n     * @return 统一响应结果\n     */\n    @LogOperation\n    @PutMapping(\"/depts\")\n    public Result updateDept(@RequestBody Dept dept) {\n        log.info(\"修改部门信息：{}\", dept);\n        deptService.updateById(dept);\n        return Result.success();\n    }\n\n    /**\n     * 删除部门\n     *\n     * @param id 部门ID\n     * @return 统一响应结果\n     */\n    @LogOperation\n    @DeleteMapping(\"/depts/{id}\")\n    public Result deleteDept(@PathVariable(\"id\") Integer id) {\n        log.info(\"删除部门：{}\", id);\n        deptService.deleteById(id);\n        return Result.success();\n    }\n\n    /**\n     * 查询所有正常状态的部门\n     *\n     * @return 查询结果\n     */\n    @GetMapping(\"/depts/list\")\n    public Result findActiveDepts() {\n        log.info(\"查询所有正常状态的部门\");\n        List<Dept> depts = deptService.findActiveDepts();\n        return Result.success(depts);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|t+gk*0+4*0*1+d*0|1d+15i*0+3*0*1+e*0|e+7o*0+4*0*1+d*0|j+d5*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVG4SWlnVO3BoRjgiFiEOcg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么接下来，我们就需要来定义实体类，来封装给前端响应的数据。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnuxt8Gweh7RGsNCejlW89fd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "待跟进商机数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn1VL1zvktG54xPQ17sOtnah": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.qk.service.impl;\n\nimport com.qk.mapper.BusinessMapper;\nimport com.qk.mapper.ClueMapper;\nimport com.qk.service.ReportService;\nimport com.qk.vo.OverviewVO;\nimport org.springframework.beans.BeanUtils;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.stereotype.Service;\n\n@Service\npublic class ReportServiceImpl implements ReportService {\n\n    @Autowired\n    private ClueMapper clueMapper;\n    @Autowired\n    private BusinessMapper businessMapper;\n\n    @Override\n    public OverviewVO getOverview() {\n        //1. 获取线索概览数据\n        OverviewVO clueOverviewVO = clueMapper.getClueOverviewData();\n\n        //2. 获取商机概览数据\n        OverviewVO businessOverviewVO = businessMapper.getBusinessOverviewData();\n\n        //3. 合并数据返回\n        BeanUtils.copyProperties(businessOverviewVO, clueOverviewVO, \"clueTotal\", \"clueWaitAllot\", \"clueWaitFollow\", \"clueFollowing\", \"clueFalse\", \"clueConvertBusiness\");\n        return clueOverviewVO;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|k+fa*0+8*0*1+d*0|1+1*0*1+8*0|2+1r*0+8*0*1+d*0|1+1*0*1+8*0|2+23*0+8*0*1+b*0|1+1*0*1+8*0+a*0*1+e*0|3+4w*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2LFengnJciE0lrf1aEHZlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改切面类中切面的定义方式，改为使用自定义注解方式声明切点"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn5wwda0tDEvXd6AAxW7TESe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切点表达式的作用是用来挑选出切点，主要有两种书写方式："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnXQYkIYDj2R3tIcisO2MBFf": {
+   "type": "image",
+   "align": "left",
+   "src": "db9596e8479e6bea7ead527c.png",
+   "width": 565,
+   "height": 851,
+   "caption": {}
+  },
+  "doxcnrImhJvxx4jZG9q5eW2bbUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回收商机数"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnLDvFAqTOGiEP2Hhk4WpjzW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 查询所有的线索, 并且显示出线索的状态要求, 显示状态的中文"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcn77QvaUWfmPOJ4qNlSFVoZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "③ 在 qk-management 模块编写切面类，在切面类中完成计算时间的操作"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKobzoA00jsfTJmWkOi4vld": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"clueTotal\": 9,\n        \"clueWaitAllot\": 3,\n        \"clueWaitFollow\": 3,\n        \"clueFollowing\": 1,\n        \"clueFalse\": 0,\n        \"clueConvertBusiness\": 2,\n        \"businessTotal\": 2,\n        \"businessWaitAllot\": 2,\n        \"businessWaitFollow\": 0,\n        \"businessFollowing\": 0,\n        \"businessFalse\": 0,\n        \"businessConvertCustomer\": 0\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|h+bk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMztuANvGvyOj8w8NmU5nkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作日志信息包含：操作人、操作类、操作方法、请求参数、返回值、方法执行时长"
+   },
+   "runs": {
+    "0": "*0+9*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcndIKL09OE7eSe63ff7z9r2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切面描述的是通知与切入点的对应关系，也就是说切面描述了通知逻辑在切入点的什么位置执行"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnqgYWz30H1cuL7pGsv7eggd": {
+   "type": "grid_column",
+   "children": [
+    "doxcnXQYkIYDj2R3tIcisO2MBFf"
+   ]
+  },
+  "doxcnsVORpgEEfvPxcLoo5hLTnM": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "use qk;\n-- 操作日志表\ncreate table operate_log(\n    id              int unsigned auto_increment comment 'ID' primary key,\n    operate_user_id int unsigned comment '操作用户ID',\n    operate_time    datetime comment '操作时间',\n    class_name      varchar(100) comment '操作的类名',\n    method_name     varchar(100) comment '操作的方法名',\n    method_params   varchar(1000) comment '方法参数',\n    return_value    varchar(2000) comment '返回值',\n    cost_time       bigint comment '方法执行耗时, 单位:ms'\n) comment '操作日志表';"
+   },
+   "runs": {
+    "0": "*0+7*0*1|1+1*0+8*0*1|1+1*0+p*0*1|1+1*0+21*0*1|1+1*0+1e*0*1|1+1*0+18*0*1|1+1*0+1d*0*1|1+1*0+1e*0*1|1+1*0+1d*0*1|1+1*0+1c*0*1|1+1*0+1e*0*1|1+1*0+i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBGbj9QUMSDG7TkDcm7TQab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 查询用户,性别是1显示\"男\", 0显示\"女\""
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnKyVJkHs5h7kwWBE5U2476c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "转客户商机数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnW6w05CXwnRPRhxPPr8tsie": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZC4K44843fCcY6CR2plq6g"
+   ]
+  },
+  "doxcnn3yFbXGiTCK0XGAdkp9K9A": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.aspect;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.aspectj.lang.ProceedingJoinPoint;\nimport org.aspectj.lang.annotation.Around;\nimport org.aspectj.lang.annotation.Aspect;\nimport org.springframework.stereotype.Component;\n\n@Component\n@Aspect //当前类为切面类\n@Slf4j\npublic class RecordTimeAspect {\n\n    //指定为com.itheima.controller包下所有类中的所有方法添加逻辑\n    //*  表示匹配一个单词\n    //.. 表示匹配任意多个单词\n    @Around(\"execution(* com.itheima.controller.*.*(..))\")\n    public Object recordTime(ProceedingJoinPoint pjp) throws Throwable {\n        //记录方法执行开始时间\n        long begin = System.currentTimeMillis();\n\n        //执行原始方法\n        Object result = pjp.proceed();\n\n        //记录方法执行结束时间\n        long end = System.currentTimeMillis();\n\n        //计算方法执行耗时\n        log.info(\"方法执行耗时: {}毫秒\",end-begin);\n        return result;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|9+73*0+8*0*1+9*0|4+15*0+4*0*1+16*0|1+1*0*1+h*0|1+1*0*1+j*0|1+1*0*1+4*0|2+3k*0+8*0*1+c*0|1+1*0*1+8*0+k*0*1+h*0|2+5*0+8*0*1+8*0|1+1*0*1+8*0|2+w*0+8*0*1+c*0|1+1*0*1+8*0+i*0*1+h*0|2+5*0+8*0*1+a*0|1+1*0*1+b*0|3+1q*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqpjOqAnJLRATps7kmD3Heg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxcCLQFSDT1AMUcqxq0ZCOf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 切点表达式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn5jBMFJxGgz1LDq6NiA5VGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Spring中用JoinPoint抽象了切入点，用它可以获得方法执行时的相关信息，如目标类名、方法名、方法参数等"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnGkuCJJL7ZXBdEzy12mkbMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够利用AOP完成对项目的增删改追加日志记录的动作"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnIc17tVNFZIICCiJxjtO3gg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Component\n@Aspect //当前类为切面类\n@Slf4j\npublic class TimeAspect {\n\n    @Around(\"execution(* com.itheima.service.impl.DeptServiceImpl.*(..))\")\n    public Object recordTime(ProceedingJoinPoint pjp) throws Throwable {\n        //记录方法执行开始时间\n        long begin = System.currentTimeMillis();\n        //执行原始方法\n        Object result = pjp.proceed();\n        //记录方法执行结束时间\n        long end = System.currentTimeMillis();\n        //计算方法执行耗时\n        log.info(\"方法执行耗时: {}毫秒\",end-begin);\n        return result;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+1r*0+4*0*1+1y*0|4+40*0+8*0*1+8*0|1+1*0*1+12*0|7+4h*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnKau54aJek7J3y1w65j06xe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最直观的思路就是在每一个业务方法运行之前和完成之后分别记录时间，然后做差不就是这个方法的执行耗时吗"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnWjSrvnIBXESwXQaEDTZ54c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总线索数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWtDTPOB4225av48RX7mO4b": {
+   "type": "grid_column",
+   "children": [
+    "doxcnyLPtkHxwiW10ER78PxFnTb"
+   ]
+  },
+  "doxcnvsB9M3AsgRbz0zmQo9mNSf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）AOP方式实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn27fznTd35W6dyI4VsVw3xg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要完成这个功能，就需要在所有controller方法中添加代码，这是非常麻烦的"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnm3PLdAOvLH4aT28yCefZvf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select clue.name,\n       clue.status,\n       (case\n            when status = 1 then '待分配'\n            when status = 2 then '待跟进'\n            when status = 3 then '跟进中'\n            when status = 4 then '伪线索'\n            when status = 5 then '转商机'\n            else '未知'\n           end\n           )\nfrom clue"
+   },
+   "runs": {
+    "0": "*0|2+12*0+7*0*1+5*0|1+1*0*1+12*0|1+1*0*1+12*0|1+1*0*1+12*0|1+1*0*1+12*0|1+1*0*1+12*0|1+1*0*1+l*0|1+1*0*1+e*0|1+1*0*1+c*0|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsdtqbQGUZbjxfae2SPKXCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在原始的实现方式中，我们需要在部门管理的Controller的每个方法中添加如下的代码来计算方法的执行时长"
+   },
+   "runs": {
+    "0": "*0+f*0*1+4*0+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAN5I4C6l7hObyiCPPvzmVK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: ifnull(列名, 默认值);   "
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnOz4hBlvLjmbPbLdOFDziJf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFlniyW8odv80l4jMBGCmAg"
+   ]
+  },
+  "doxcnTu1e7aSwU80UzgzwBmZSBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如有一个项目中开发了很多的业务功能，然而有一些业务功能执行效率比较低、耗时较长，我们要针对于这些业务方法进行优化"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnaiMOUTwSNHB3pZ3RZSzPhZ": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " AOP案例"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnoxyWZycGNqEo3Lzs4Qik3g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 切入点"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn2lPrrAyuG6pTBkpPCIFH7g": {
+   "type": "image",
+   "align": "left",
+   "src": "3e83f3653a96514f4992c87d.png",
+   "width": 1445,
+   "height": 87,
+   "caption": {}
+  },
+  "doxcn7Sc7b760kFJGjeRzLuWUgc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "操作日志"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnadARNSapnUO4bSU33tCUlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnd5GDYGxedDSXonmJCjxeRf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Around"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn7hv0c1MZdaAJXaJIM8WYUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "环绕通知，此注解标注的通知方法在目标方法前、后都被执行"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnIHBEY0XojAPrLp5Cih97Td": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 新增部门\n *\n * @param dept 部门信息\n * @return 操作结果\n */\n@PostMapping(\"/depts\") //对应前端提交时用到的请求方式\n//当前端使用POST和PUT的请求体提交json根式的参数时,后端需要使用  @RequestBody 类对象   的方式接收\npublic Result addDept(@RequestBody Dept dept) {\n    log.info(\"新增部门,参数:{}\", dept);\n    deptService.addDept(dept);\n    return Result.success();\n}\n\n/**\n * 条件分页查询部门\n *\n * @param name     部门名称\n * @param status   状态\n * @param page     页码\n * @param pageSize 每页记录数\n * @return 分页查询结果\n */\n@GetMapping(\"/depts\") //接收前端发送的GET请求\n// 当前端使用(?参数)方式提交请求参数时, 后端需要使用@RequestParam注解(可以省略)接收参数\n// @RequestParam注解的defaultValue属性可以设置默认值\npublic Result listDepts(String name, Integer status,\n                        @RequestParam(defaultValue = \"1\") Integer page,\n                        @RequestParam(defaultValue = \"10\") Integer pageSize) {\n    log.info(\"分页查询部门, 参数: name={}, status={}, page={}, pageSize={}\", name, status, page, pageSize);\n    PageResult<Dept> pageResult = deptService.findDeptsByPage(name, status, page, pageSize);\n    return Result.success(pageResult);\n}"
+   },
+   "runs": {
+    "0": "*0|w+s1*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnmkKjMVl8pKEzaAeX2wbFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-entity 模块下的 com.qk.vo 包中定义一个实体类 OverviewVO"
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+6*0*1+9*0+b*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYDcICYUIZD2v3L1SCkGned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注释掉RecordTimeAspect代码，重新启动SpringBoot服务，进行测试，观察效果"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g*0+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnc4KGAdSnDrAYQXSuuhRPjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: datediff(大时间, 小时间) 算出时间间隔天数"
+   },
+   "runs": {
+    "0": "*0+4*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcniLYf1tpe2mlJTA328NXoje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那要想解决这个问题呢，就要使用到Spring框架中一个非常核心的设计---AOP"
+   },
+   "runs": {
+    "0": "*0+11*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnxreMI1eFzx4yBnRSnZD7hb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）自定义注解类"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn4z5CUwi872HlYcZI4HJnte": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 什么是AOP"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnQkU3wHInIHQ63zRRpq5yEr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:  按照user_id查询用户个数, 而我们观察user_id很多null, 聚合函数对null无效, 我们现在需要有效就可以使用这个函数解决"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "doxcnjTXvQ0x13Gd5RvcNLL9QOc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）切面（Aspect）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnfgecS6JFJ5E9lDSlX4ptgc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在使用通知时的注意事项："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnxOrQ0diwzbTKaGmAXx0aDf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "execution：主要根据方法的返回值、包名、类名、方法名、方法参数等信息来匹配，语法为："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnUcYuBcQH42IWyh0C3qwnlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Around环绕通知需要自己调用 ProceedingJoinPoint.proceed() 来让原始方法执行，其他通知不需要考虑目标方法执行"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcndt0xdWu6tqbXq53H3kcgzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnij3dIFX5bMLSCL8kj8ETfe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " AOP进阶"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnOfjIwNsMZljpMgdBj06Tne": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）创建数据库表结构"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnvqxa7xNNLUEko7Oxe68CJg": {
+   "type": "grid",
+   "children": [
+    "doxcnWtDTPOB4225av48RX7mO4b",
+    "doxcnqgYWz30H1cuL7pGsv7eggd"
+   ]
+  },
+  "doxcnACAsbSOFZUQjryGXjkhXuf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 入门案例"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnFngTXbL0J9xshebjrYJV5c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@annotation(……) ：根据某个方法上标注的注解匹配"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnVi3Lwzw31qNRsWk8FAfU1g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.qk.vo;\n\nimport lombok.Data;\n\n/**\n * 线索和商机统计信息实体类\n */\n@Data\npublic class OverviewVO {\n    private Integer clueTotal; // 总线索数\n    private Integer clueWaitAllot; // 待分配线索数量\n    private Integer clueWaitFollow; // 待跟进线索数量\n    private Integer clueFollowing; // 跟进中线索数量\n    private Integer clueFalse; // 伪线索数量\n    private Integer clueConvertBusiness; // 转商机线索数量\n\n    private Integer businessTotal; // 总商机数\n    private Integer businessWaitAllot; // 待分配商机数量\n    private Integer businessWaitFollow; // 待跟进商机数量\n    private Integer businessFollowing; // 跟进中商机数量\n    private Integer businessFalse; // 回收商机数量\n    private Integer businessConvertCustomer; // 转客户商机数量\n}"
+   },
+   "runs": {
+    "0": "*0|4+15*0*1+3*0|1+1*0*1+f*0|1+1*0*1+3*0|3+x*0+v*0*1+7*0|1+1*0*1+4*0+v*0*1+a*0|1+1*0*1+4*0+w*0*1+a*0|1+1*0*1+4*0+v*0*1+a*0|1+1*0*1+4*0+r*0*1+8*0|1+1*0*1+4*0+11*0*1+a*0|2+2*0*1+4*0+v*0*1+7*0|1+1*0*1+4*0+z*0*1+a*0|1+1*0*1+4*0+10*0*1+a*0|1+1*0*1+4*0+z*0*1+a*0|1+1*0*1+4*0+v*0*1+9*0|1+1*0*1+4*0+15*0*1+a*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrE3nwBNlAn6kiAftMhLlzf": {
+   "type": "image",
+   "align": "left",
+   "src": "81034f90791fe389d1367dc5.png",
+   "width": 1136,
+   "height": 1085,
+   "caption": {}
+  },
+  "doxcnFlniyW8odv80l4jMBGCmAg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Before"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnG0Kc1J6kJTK9FK7DJZXaKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnY3q0vhRT0bf7esQivOx8wg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4). ClueMapper"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnYN3TWGilAJ2F5S5IOQtRPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们接下来完成一个很重要的功能，记录操作日志，也就是将哪个用户在什么时间对系统具体做了什么操作记录下来"
+   },
+   "runs": {
+    "0": "*0+n*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcndUYeGbYXMjtTbMNN4F6XJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "② 在 qk-management 模块的pom.xml 文件中导入依赖"
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnhMeJvgbcQz0lquhPI6Y17b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 ClueMapper.xml 配置文件中，增加如下配置："
+   },
+   "runs": {
+    "0": "*0+2*0*1+e*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuLRWUBRPV4k0T3cc0NUPPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 新建 ReportServiceImpl "
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnzZCmU0l1QlSb5Llo4CzXge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在入门程序当中，我们已经使用了一种功能最为强大的通知类型：Around环绕通知，它允许我们使用编程的方式在切点指定位置插入一些代码"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcn1oXZxssFvsAywYYjnvhW7g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "取出时间某一部分"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnCATtGTstLSgIIamzxZdvle": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）原始方式实现"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGp6vKWQkrxshSb1aZXwehh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们会看到，在数据库表中，就清晰的记录了谁、什么时间点、调用了哪个类的哪个方法、传入了什么参数、返回了什么数据，都清晰的记录在数据库中了。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "doxcn3hIwC8TpMsEtxo7J04AOkb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）通知（Advice）"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnJwdQqlKPqhBaGgAEnBUfrk": {
+   "type": "image",
+   "align": "left",
+   "src": "a07a48cdb3030627c9eb56db.png",
+   "width": 1813,
+   "height": 1181,
+   "caption": {}
+  },
+  "doxcnZC4K44843fCcY6CR2plq6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后置通知，此注解标注的通知方法在目标方法后被执行，无论是否有异常都会执行"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnhvd4TY1jEFyqlmnLfsMokh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 获取线索总览数据\n * @return 线索总览数据\n */\nOverviewVO getClueOverviewData();"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+b*0|1+1*0*1+h*0|1+1*0*1+3*0|1+1*0+x"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpi1OGgxysiXukVC5e8dYxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBnfMeUv8Dlk31MLQAmfekg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "事务管理：前面所讲解的Spring事务管理，底层其实也是通过AOP来实现的"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnTRgQUAGq5mUUP1lEuCpMyh": {
+   "type": "image",
+   "align": "left",
+   "src": "df61b6430468426e5d1220c0.webp",
+   "width": 893,
+   "height": 470,
+   "caption": {}
+  },
+  "doxcnVBEONhlJQiF61sSoxvN3nn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: 他的索引从1开始,截取字符串"
+   },
+   "runs": {
+    "0": "*0+4*0*1*2+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnnr3gcvpBGfnqR7jnohrHwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.qk.service 包下定义 ReportService，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+e*0+6*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnCPULrtS7qK6K9XKvB2EpQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了简化类似代码，Spring提供了@PointCut注解，该注解的作用是将公共的切入点表达式抽取出来，需要用到时引用该切入点表达式即可"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2+9*0+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnLKkrqStdJAPmaRs7r3F5Xe": {
+   "type": "bullet",
+   "children": [
+    "doxcnhfPFzKEqRaVxv5ZxkNyjjb",
+    "doxcnq3WCGf289raZjXH7XC4zIf",
+    "doxcnuxt8Gweh7RGsNCejlW89fd",
+    "doxcnbsqMsDpkA8TKmM8HX5w7wR",
+    "doxcnrImhJvxx4jZG9q5eW2bbUc",
+    "doxcnKyVJkHs5h7kwWBE5U2476c"
+   ],
+   "align": "",
+   "text": {
+    "0": "商机概览数据包含："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnTpTodK7kVxxDTK9Z0mwTb9": {
+   "type": "image",
+   "align": "left",
+   "src": "1dc1597f8b7823e75d5cc4f5.webp",
+   "width": 888,
+   "height": 466,
+   "caption": {}
+  },
+  "doxcnaJBnyaIdnEp6ks3OiALStf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "黄色这一列的值是动态的, 根据status值的不同不同"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcndlXsi5odGKPliCRL7Oz79g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 查询包含\"开\"字的部门"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcneAUBh1yddWYMhGDof67iIg": {
+   "type": "table",
+   "columns_id": [
+    "cole257aaaf-9b49-4612-8ba1-8f5aec9f10ca",
+    "colf982f83a-f072-4945-af96-71310ee26805"
+   ],
+   "rows_id": [
+    "row0165a430-a090-4d28-87fb-09dadcdbfa82",
+    "rowc5267d5c-fc24-4c1c-a6b6-6f91be0b9020",
+    "row5464f402-9325-4043-88bd-8cf5ea042e10",
+    "row28a263cb-4e5b-474e-a448-9013802fb95f",
+    "row01c9eca0-ffeb-4b38-b933-8847594675b4"
+   ],
+   "cell_set": {
+    "row28a263cb-4e5b-474e-a448-9013802fb95fcole257aaaf-9b49-4612-8ba1-8f5aec9f10ca": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZ8XzOu67RNDBRaNY9kxRKu"
+    },
+    "row28a263cb-4e5b-474e-a448-9013802fb95fcolf982f83a-f072-4945-af96-71310ee26805": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnhKqjL3iL1hY4tJdmosLPoc"
+    },
+    "row5464f402-9325-4043-88bd-8cf5ea042e10cole257aaaf-9b49-4612-8ba1-8f5aec9f10ca": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnRVEHyqclZKZbv03jZ59Ugc"
+    },
+    "row0165a430-a090-4d28-87fb-09dadcdbfa82colf982f83a-f072-4945-af96-71310ee26805": {
+     "block_id": "doxcn6Vbg6oSZl1iZlngpU3r9hc",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "row01c9eca0-ffeb-4b38-b933-8847594675b4cole257aaaf-9b49-4612-8ba1-8f5aec9f10ca": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn6z6po7zJIdeLmcczy37k9d"
+    },
+    "row5464f402-9325-4043-88bd-8cf5ea042e10colf982f83a-f072-4945-af96-71310ee26805": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnW6w05CXwnRPRhxPPr8tsie"
+    },
+    "rowc5267d5c-fc24-4c1c-a6b6-6f91be0b9020cole257aaaf-9b49-4612-8ba1-8f5aec9f10ca": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnOz4hBlvLjmbPbLdOFDziJf"
+    },
+    "rowc5267d5c-fc24-4c1c-a6b6-6f91be0b9020colf982f83a-f072-4945-af96-71310ee26805": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwjm8X6J2tRBe9qVSY3haeg"
+    },
+    "row0165a430-a090-4d28-87fb-09dadcdbfa82cole257aaaf-9b49-4612-8ba1-8f5aec9f10ca": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnAwot1ypx2rsSKIcwYehObh"
+    },
+    "row01c9eca0-ffeb-4b38-b933-8847594675b4colf982f83a-f072-4945-af96-71310ee26805": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn9rvxuDzUhm2z0PpmIi7PTb"
+    }
+   }
+  },
+  "doxcnfdpn6qxE4hWrxSjXUAvFxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 准备数据封装的实体类"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngI0IFfLzqi1GprmGoI1C4c": {
+   "type": "bullet",
+   "children": [
+    "doxcnWjSrvnIBXESwXQaEDTZ54c",
+    "doxcnw5Hg73s86I5p6HF8XLI7BG",
+    "doxcnVsfG40lfu1t1Qij07lXmjb",
+    "doxcnmO77OzQFVd1xAGIkkfYOQc",
+    "doxcnHi0TWaCpHVBl5I8Gp2umSb",
+    "doxcnEzhTFLPvpF0Oa42cuc5wxc"
+   ],
+   "align": "",
+   "text": {
+    "0": "线索概览数据包含："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnj7dwh1ewsRBrg0TrTMkk7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启SpringBoot服务，针对于员工的数据、部门的数据进行增删改之后，测试操作日志记录功能"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnx2ldHe7V22NXyBeKcWP8tD": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "编写自定义注解类LogOperation"
+   },
+   "runs": {
+    "0": "*0+8*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnz6Ac61qch9eVxlTpG5MxZg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）创建Mapper接口"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnrhfUbjJU9TZw6QqOH84Eqh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立的编写切面类, 和理解@Around环绕通知的使用步骤"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnzVfleMocJhkfdf35JbPaEg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 统计线索的数据: 统计出 总线索数、待分配线索数、待跟进线索数、跟进中线索数、伪线索数、转商机线索数\nselect\n    count(1) as clue_total,\n    count(if(status = 1, 1, null)) as clue_wait_allot,\n    count(if(status = 2, 1, null)) as clue_wait_follow,\n    count(if(status = 3, 1, null)) as clue_following,\n    count(if(status = 4, 1, null)) as clue_false,\n    count(if(status = 5, 1, null)) as clue_convert_business\nfrom clue;"
+   },
+   "runs": {
+    "0": "*0*1+1h*0|2+8*0+4*0*1+5*0|1+j*0+4*0*1+5*0+1*0*1+2*0|1+17*0+4*0*1+5*0+1*0*1+2*0|1+18*0+4*0*1+5*0+1*0*1+2*0|1+16*0+4*0*1+5*0+1*0*1+2*0|1+12*0+4*0*1+5*0+1*0*1+2*0|1+1c*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn7OgV5WpSKJudTGM5BQePId": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "日期有关的小函数"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnOYshZQG6wC0ZQHtLoqquwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Around环绕通知方法的返回值，必须指定为Object，来接收原始方法的返回值，否则原始方法执行完毕，是获取不到返回值的"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcn6eiCRbb8ybPlkgGFRiHDPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回后通知，此注解标注的通知方法在目标方法后被执行，有异常不会执行"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnK1yBAqJsTvgtWCkQ6HohZw": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@After"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkv5rRGL5DYo5SIU5LrFRRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解AOP的作用以及相关的概念"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnCrfwGGqaZpJwlZ1NNPGyrj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 求出用户入职的天数"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnYetTaVqBDtPdUD6ziZkA0c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "在需要称为切点的方法上添加自定义注解"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnm1TvMBsXHRarffrMUcveWe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn9rvxuDzUhm2z0PpmIi7PTb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnvE9xY2r2dZtv20YBXxyjWg"
+   ]
+  },
+  "doxcnC2LvlsAlKLrMpbFyzeBEwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOP：Aspect Oriented Programming（面向切面编程），我们举个例子来说明它的设计思想"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnCen9HrXX5Jk1PsUrSPZDBd": {
+   "type": "image",
+   "align": "left",
+   "src": "5be2e73b3122af3b23dce675.webp",
+   "width": 1084,
+   "height": 494,
+   "caption": {}
+  },
+  "doxcnKUgliNwdi6968cemilxaOn": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）创建定义切面类"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnTd0AQ7OVjIrR8qPVwJVf3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：统计部门管理各个业务层方法执行耗时。"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpCsDFIeTTTRIF7Urb4Pcue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那第一步就需要定位出执行耗时比较长的业务方法，那如何实现呢？"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcn48LDStv6h9eE8Q3tsXfQVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 准备SQL语句"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn6Vbg6oSZl1iZlngpU3r9hc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn7hv0c1MZdaAJXaJIM8WYUg"
+   ]
+  },
+  "doxcnVEBIanXfBGcZeUtpH179sb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.qk.controller;\n\nimport com.qk.common.Result;\nimport com.qk.service.ReportService;\nimport com.qk.vo.OverviewVO;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@RequestMapping(\"/report\")\npublic class ReportController {\n\n    @Autowired\n    private ReportService reportService;\n\n    /**\n     * 获取首页概览数据 - /report/overview\n     */\n    @GetMapping(\"/overview\")\n    public Result getOverview() {\n        log.info(\"获取首页概览数据\");\n        OverviewVO overview = reportService.getOverview();\n        return Result.success(overview);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|j+f6*0+4*0*1+3*0|1+1*0*1+y*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1n*0+8*0*1+3*0|2+26*0+m*0*1+7*0|3+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvgDgYtDrRlNmzjgxUwlugd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOP的基础知识学习完之后，下面我们对AOP当中的各个细节进行详细的学习"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnAwot1ypx2rsSKIcwYehObh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnd5GDYGxedDSXonmJCjxeRf"
+   ]
+  },
+  "doxcnMdRFUdmetDD9suiKpUTjr2": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 通知类型"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnNlMBp1tkPAjZBUmlNWfiVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景: 适合多条件的情况"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnPsOXPdOg1EeQ3p9g1IRE3g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "功能实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnYqXZp6XRKOM6EmQ8IEy3sc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义切面类，在类中使用自定义注解方式声明切点"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnaRitzQaq6zhyEHn3vplS6d": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "统计常用的sql函数"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnbsqMsDpkA8TKmM8HX5w7wR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跟进中商机数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn8W3pNXW0OQky10bKIFT9Yb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.OperateLog;\nimport org.apache.ibatis.annotations.Mapper;\n\n/**\n * 操作日志管理Mapper\n */\n@Mapper\npublic interface OperateLogMapper extends BaseMapper<OperateLog> {\n}"
+   },
+   "runs": {
+    "0": "*0|6+4p*0*1+3*0|1+1*0*1+f*0|1+1*0*1+3*0|3+24*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBeg75zT6u72btcPaGx0Bpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切入点其实就是要进行功能增强的方法，也就是说要对类中那个方法进行功能增强，哪个方法就是切入点"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcntMzMhzuBxyH0EkRQxdk3Pg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握切点描述的二种模式"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnvsMaYYzbGZU5DQ9QVUoc8f": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）定义AOP记录日志的切面类"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnCvekTGBtmhhdfolwIFuAC3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们发现，每一个注解里面都指定了切入点表达式，而且这些切入点表达式都一模一样，假如此时切入点表达式需要变动，就需要挨个修改"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnHONkRy8qiQatb0yv4EBELf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前置通知，此注解标注的通知方法在目标方法前被执行"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnxivq2xuEPf2rjglglJJkxT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了环绕通知之外，SpringAOP还支持如下的通知类型"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcn8Zt432QsH6wPK6gN8PcIpb": {
+   "type": "image",
+   "align": "center",
+   "src": "c5e072f577b1cf0a68cf9120.webp",
+   "width": 2537,
+   "height": 1371,
+   "caption": {}
+  },
+  "doxcnJWk88rXzFQVIyx8XHXZmzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过SpringAOP的快速入门，感受了一下AOP面向切面编程的开发方式，下面我们再来学习AOP当中涉及到的一些核心概念"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcntTvDK21UZJ9VI7we8Xf2Gb": {
+   "type": "callout",
+   "children": [
+    "doxcnmxQbjkb8sCE5ZRzB2Y5Gpg"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "doxcntkIDYtbymTHQ57e0ttiiOf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.qk.service;\n\nimport com.qk.vo.OverviewVO;\n\npublic interface ReportService {\n\n    /**\n     * 获取总览数据\n     */\n    public OverviewVO getOverview();\n\n}\n"
+   },
+   "runs": {
+    "0": "*0|6+2h*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+7*0|1+1*0*1+4*0|3+10"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn8pK8wRcE5VocpRrGeF3dw4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种方式确实可行，但是需要对每个方法都去添加固定的代码，是非常冗余和繁琐的，这个时候就需要AOP出场了"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnCYft3mR1N6HdfsTfMCfmYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: date(时间列) , year(时间列), month(列) ....."
+   },
+   "runs": {
+    "0": "*0+4*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnp1UuE1YwLPBXMG1LlSDUqd": {
+   "type": "callout",
+   "children": [
+    "doxcn9SJ0ebcJgpqGuAdLABgeYe",
+    "doxcnz58RCD4qCOXJP76ZcfX4Yf"
+   ],
+   "emoji_value": "1f34f",
+   "align": "left"
+  },
+  "doxcntgvlm6FDxLfVovfZgpYydd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 按照年分组求出每年用户的个数"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnvfOc3Wvpv3eF4weOBaGZQb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select if(gender = 1, '男', '女')\nfrom user;"
+   },
+   "runs": {
+    "0": "*0+7*0*1+2*0|1+n*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnEiNEFqdnj1VPc08CJrIw6d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "字符串拼接"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnb6FAIELEfK0I0eNCeXGL6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndSAB6FrTZ56b2M1SS1LRwb": {
+   "type": "text",
+   "children": [
+    "doxcnaRitzQaq6zhyEHn3vplS6d",
+    "doxcnKR6mbC4a1oId7mgZVucJNO",
+    "doxcnEiNEFqdnj1VPc08CJrIw6d",
+    "doxcnsIaGbsLJ9vDJTzegmELeyf",
+    "doxcndlXsi5odGKPliCRL7Oz79g",
+    "doxcnJkM1vYLCDmUgS1Xu0aHNKd",
+    "doxcn96F8xzhbbHEzLRD215LKbc",
+    "doxcn23w1WxMMzMIR3sCIZuijjf",
+    "doxcnVBEONhlJQiF61sSoxvN3nn",
+    "doxcnMcYCQythbWSf22x5za4HQe",
+    "doxcnhizXoYmOYzZcof1pMycbXb",
+    "doxcn7OgV5WpSKJudTGM5BQePId",
+    "doxcn1oXZxssFvsAywYYjnvhW7g",
+    "doxcnCYft3mR1N6HdfsTfMCfmYf",
+    "doxcntgvlm6FDxLfVovfZgpYydd",
+    "doxcnOvFtpNgnFmwRhrYiFGI1ph",
+    "doxcnFeK1C8I88nKtEbbmq1a1Ah",
+    "doxcnc4KGAdSnDrAYQXSuuhRPjc",
+    "doxcnCrfwGGqaZpJwlZ1NNPGyrj",
+    "doxcnyDtBUSmWeMM4MsRov6kHdf",
+    "doxcnjENzVOdnBUg8dxbKhObSLd",
+    "doxcnB3rAwKEARGXz8p0fx4v8zb",
+    "doxcnAN5I4C6l7hObyiCPPvzmVK",
+    "doxcnzY6OsW12RcObv7xWsc3ETd",
+    "doxcnQkU3wHInIHQ63zRRpq5yEr",
+    "doxcnm2rpxIjY2wALbZJP3urX5d",
+    "doxcnWwTQbkxroAIODUVrHTro3d",
+    "doxcnS5akZqsphmuplPTIZz5udb",
+    "doxcnwL22PhxQ0lwZvXgCkzRM0d",
+    "doxcnBGbj9QUMSDG7TkDcm7TQab",
+    "doxcnvfOc3Wvpv3eF4weOBaGZQb",
+    "doxcnSkT99bc0laW6wcuCxg0zpe",
+    "doxcnG0Kc1J6kJTK9FK7DJZXaKb",
+    "doxcntTvDK21UZJ9VI7we8Xf2Gb",
+    "doxcnNlMBp1tkPAjZBUmlNWfiVc",
+    "doxcnLDvFAqTOGiEP2Hhk4WpjzW",
+    "doxcnm3PLdAOvLH4aT28yCefZvf",
+    "doxcnaJBnyaIdnEp6ks3OiALStf"
+   ],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcno6adanGprdThC496P2Y7VY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "① 将DeptController代码还原到没有记录日志的状态"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnz58RCD4qCOXJP76ZcfX4Yf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "if(条件表达式, val1, val2) ：当前条件表达式为true，取值val1，否则就取val2。"
+   },
+   "runs": {
+    "0": "*0*1+m*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6GwETCbGPDxLZcrWxxk6xb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKR6mbC4a1oId7mgZVucJNO": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "字符串的小函数:"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnRVEHyqclZKZbv03jZ59Ugc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnK1yBAqJsTvgtWCkQ6HohZw"
+   ]
+  },
+  "doxcngTFNOlDxN4KzIdZhCCtdEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "记录系统的操作日志"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnhfPFzKEqRaVxv5ZxkNyjjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总商机数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn2qAKol8C1JKLIrwwM7KK3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "就是当访问部门管理和员工管理当中的增、删、改相关功能接口时，需要详细的操作日志，并保存在数据表中，便于后期数据追踪"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcn8aBWGMJoJdDpGeyYVXOytR": {
+   "type": "callout",
+   "children": [
+    "doxcnfgecS6JFJ5E9lDSlX4ptgc",
+    "doxcnUcYuBcQH42IWyh0C3qwnlb",
+    "doxcnOYshZQG6wC0ZQHtLoqquwe"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "doxcnFeK1C8I88nKtEbbmq1a1Ah": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "获取两段时间的间隔"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnLwV2vdGaw3VJ3ffuL9qvgc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnxhjuMhwKh784dRWLmibCkf": {
+   "type": "image",
+   "align": "left",
+   "src": "2b995a62eda2d8462d9955c1.webp",
+   "width": 929,
+   "height": 468,
+   "caption": {}
+  },
+  "doxcnOrTUGC3OTJHs886jt6AgCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们经常会使用切点表达式或者自定义注解的方式来挑选切入点，具体内容会在下个小节讲到"
+   },
+   "runs": {
+    "0": "*0+7*0*1+5*0+2*0*1+5*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhizXoYmOYzZcof1pMycbXb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select substr(name, 2) from clue;"
+   },
+   "runs": {
+    "0": "*0+7*0*1+6*0+7*0*2+1*0+c"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyDtBUSmWeMM4MsRov6kHdf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select \n    user.name, \n    user.create_time, \n    datediff(now(), create_time)\nfrom user;"
+   },
+   "runs": {
+    "0": "*0|3+1b*0+4*0*1*2+8*0*2+1*0*1*2+3*0*2+g*0|1+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn591ORnmpQQutTimvyd5Drf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.aspect;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.aspectj.lang.JoinPoint;\nimport org.aspectj.lang.annotation.*;\nimport org.springframework.stereotype.Component;\n\n@Slf4j\n@Component\n@Aspect\npublic class MyAspect1 {\n\n    //切入点方法（公共的切入点表达式）\n    @Pointcut(\"execution(* com.itheima.controller.*.*(..))\")\n    private void pt(){}\n    \n    \n    //前置通知: 此方法的代码在目标方法执行之前执行\n    @Before(\"pt()\")\n    public void before(JoinPoint joinPoint) {\n        log.info(\"before ...\");\n    }\n\n    //后置通知: 此方法的代码在目标方法执行之后执行，无论目标方法是否发生异常\n    @After(\"pt()\")\n    public void after(JoinPoint joinPoint) {\n        log.info(\"after ...\");\n    }\n\n    //返回后通知：此方法的代码在目标方法正常执行之后执行\n    @AfterReturning(\"pt()\")\n    public void afterReturning(JoinPoint joinPoint) {\n        log.info(\"afterReturning ...\");\n    }\n\n    //异常通知：此方法的代码在目标方法发生异常时执行\n    @AfterThrowing(\"pt()\")\n    public void afterThrowing(JoinPoint joinPoint) {\n        log.info(\"afterThrowing ...\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|c+6m*0*1+4*0*2*1+i*0|1+1*0*2*1+4*0*1+1k*0|1+1*0*1+n*0|3+b*0+4*0*2+p*0|1+1*0*2+4*0*1+f*0|2+1b*0+8*0*2+3*0|3+s*0+4*0*2+12*0|1+1*0*2+4*0*1+e*0|2+1a*0+8*0*2+3*0|3+r*0+4*0*2+r*0|1+1*0*2+4*0*1+n*0|2+1j*0+8*0*2+3*0|3+10*0+4*0*2+p*0|1+1*0*2+4*0*1+m*0|2+1i*0+8*0*2+3*0|2+y*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpLr58uZe20Q2y4v8LCZtMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在需要记录的日志的Controller层的增、删、改方法上，加上注解 @LogOperation"
+   },
+   "runs": {
+    "0": "*0+z*0*1*2+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcn6GnLrslr95swGtDmN2eFFb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）创建实体类"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnLCPHIUxRpMsnQVYPm1x00b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " AOP基础"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnhdgclj2goRb9brMhKnw8yh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们访问轻客管家项目时，登录完成之后，就会自动进入轻客管家项目，默认访问的就是首页。而在首页中，要展示出线索概览数据 和 商机概览数据。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "doxcnmO77OzQFVd1xAGIkkfYOQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跟进中线索数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnmgC7iWcagSTSjZlzEvjsMf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "接口说明"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnntFTpwMvs45p8Bah72dxad": {
+   "type": "image",
+   "align": "left",
+   "src": "c066402709982020e750a0a0.png",
+   "width": 607,
+   "height": 538,
+   "caption": {}
+  },
+  "doxcnq3WCGf289raZjXH7XC4zIf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "待分配商机数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnM3J5TCdChAK2SkLKA9msD0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们通过代码演示，来加深对于不同通知类型的理解："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnWwTQbkxroAIODUVrHTro3d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "双条件的时候使用"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnZ8XzOu67RNDBRaNY9kxRKu": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLl5f5GWygyd73SrGRKWong"
+   ]
+  },
+  "doxcnjF5BIU9Uay92VDo1l2NJWv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.qk.controller 包下定义 ReportController，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+h*0+6*0*1+g*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpYKnMemoHTT7TOetpEP6Md": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于其他四种通知，获取连接点信息只能使用JoinPoint类型"
+   },
+   "runs": {
+    "0": "*0*1+k*0*1*2+9*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncVThy87i0Rw0GIxqIylnzX": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//前置通知: 此方法的代码在目标方法执行之前执行\n@Before(\"execution(* com.itheima.controller.*.*(..))\")\n \n//后置通知: 此方法的代码在目标方法执行之后执行，无论目标方法是否发生异常\n@After(\"execution(* com.itheima.controller.*.*(..))\")\n\n//返回后通知：此方法的代码在目标方法正常执行之后执行\n@AfterReturning(\"execution(* com.itheima.controller.*.*(..))\")\n\n//异常通知：此方法的代码在目标方法发生异常时执行\n@AfterThrowing(\"execution(* com.itheima.controller.*.*(..))\")"
+   },
+   "runs": {
+    "0": "*0*1+p*0|3+1m*0*1+12*0|3+1k*0*1+r*0|3+1t*0*1+p*0|1+1*0+1p"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2eltnzcwNuQQtfXDoSI5Fc": {
+   "type": "image",
+   "align": "center",
+   "src": "91023cd43883260611966add.png",
+   "width": 2553,
+   "height": 1264,
+   "caption": {}
+  },
+  "doxcnAtaGPjZeiZ7XjizFJTt0Ec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握AOP的使用步骤"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnEDfDN61Bu5HwVTIOCds4Ib": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.aspect.anno;\n\nimport java.lang.annotation.ElementType;\nimport java.lang.annotation.Retention;\nimport java.lang.annotation.RetentionPolicy;\nimport java.lang.annotation.Target;\n\n//自定义注解\n@Target(ElementType.METHOD) //声明当前这个注解可以标注的位置 METHOD:代表此注解可以标注在方法上\n@Retention(RetentionPolicy.RUNTIME) //声明当前这个注解在哪个阶段生效 RUNTIME:代表此注解在运行时阶段还保留\npublic @interface LogOperation{\n}"
+   },
+   "runs": {
+    "0": "*0|7+5g*0*1+7*0|1+1*0+k*0*1+6*0+2*0*1+12*0|1+1*0+r*0*1+7*0+2*0*1+14*0|2+x*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "LogOperation\n"
+   }
+  },
+  "doxcnVjCKMK3kPKElHD17wbbtjd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@AfterThrowing"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {}
+  },
+  "doxcnosAjp8vomsiSQiowvvHlog": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）在切点上添加注解"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnMLeSxDlLTitu33my5708ql": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n@Data\n@TableName(\"operate_log\")\npublic class OperateLog {\n    @TableId\n    private Integer id; //ID\n    private Integer operateUserId; //操作用户ID\n    private LocalDateTime operateTime; //操作时间\n    private String className; //类名称\n    private String methodName; //方法名称\n    private String methodParams; //方法参数\n    private String returnValue; //返回值\n    private Long costTime; //耗时\n}"
+   },
+   "runs": {
+    "0": "*0|b+77*0+o*0*1+4*0|1+1*0*1+4*0+v*0*1+8*0|1+1*0*1+4*0+z*0*1+6*0|1+1*0*1+4*0+q*0*1+5*0|1+1*0*1+4*0+r*0*1+6*0|1+1*0*1+4*0+t*0*1+6*0|1+1*0*1+4*0+s*0*1+5*0|1+1*0*1+4*0+n*0*1+4*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAFucZIktaBCuPIC4yh3I0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启SpringBoot服务，测试查询所有部门数据，查看控制台日志："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnEzhTFLPvpF0Oa42cuc5wxc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "转商机线索数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcngBeFnDZAMNIuJjhxnAXZzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOP是一种思想，而在Spring框架中，对这种思想进行了实现，那我们要学习的就是Spring AOP。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcniKGwQA3SAsHAVRCesjj9Lh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.aspect;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.aspectj.lang.JoinPoint;\nimport org.aspectj.lang.annotation.*;\nimport org.springframework.stereotype.Component;\n\n@Slf4j\n@Component\n@Aspect\npublic class MyAspect1 {\n    //前置通知: 此方法的代码在目标方法执行之前执行\n    @Before(\"execution(* com.itheima.controller.*.*(..))\")\n    public void before(JoinPoint joinPoint) {\n        log.info(\"before ...\");\n    }\n\n    //后置通知: 此方法的代码在目标方法执行之后执行，无论目标方法是否发生异常\n    @After(\"execution(* com.itheima.controller.*.*(..))\")\n    public void after(JoinPoint joinPoint) {\n        log.info(\"after ...\");\n    }\n\n    //返回后通知：此方法的代码在目标方法正常执行之后执行\n    @AfterReturning(\"execution(* com.itheima.controller.*.*(..))\")\n    public void afterReturning(JoinPoint joinPoint) {\n        log.info(\"afterReturning ...\");\n    }\n\n    //异常通知：此方法的代码在目标方法发生异常时执行\n    @AfterThrowing(\"execution(* com.itheima.controller.*.*(..))\")\n    public void afterThrowing(JoinPoint joinPoint) {\n        log.info(\"afterThrowing ...\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|y+rh*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn306ihzyPbPDQyT3JdTeg0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启服务，访问部门的新增和列表方法，查看日志"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnmxQbjkb8sCE5ZRzB2Y5Gpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "case\n    when 条件1 then 值1\n    when 条件2 then 值2\n    ...\n    else 值n\nend"
+   },
+   "runs": {
+    "0": "*0*1+4*0|1+1*0*1+k*0|1+1*0*1+k*0|1+1*0*1+7*0|1+1*0*1+b*0|1+1*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnyLPtkHxwiW10ER78PxFnTb": {
+   "type": "image",
+   "align": "left",
+   "src": "162da87c16bc87ef9307a153.webp",
+   "width": 481,
+   "height": 481,
+   "caption": {}
+  },
+  "doxcnOvFtpNgnFmwRhrYiFGI1ph": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select year(create_time), count(*)\nfrom user\ngroup by year(create_time);"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+4*0*2+d*0+2*0*1+5*0+1*0*1+1*0|2+c*0+9*0*1*2+4*0*2+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1hYQ8Ed3lOCrJYmmFDxThe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AOP就可以在不改变原有方法代码的基础上，动态的为它们添加指定的功能，这样一来，既减少了重复代码，又方便了代码维护，还能做到代码无侵入"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcn7F7V0rsVCz0OgtMaImJFmg": {
+   "type": "image",
+   "align": "left",
+   "src": "b998bd6a1575f94184eeb90b.webp",
+   "width": 1082,
+   "height": 417,
+   "caption": {}
+  },
+  "doxcnaJiLhYnC5JmnfFEMUlAulb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.aspect;\n\nimport com.itheima.entity.OperateLog;\nimport com.itheima.mapper.OperateLogMapper;\nimport com.itheima.util.UserHoler;\nimport org.aspectj.lang.ProceedingJoinPoint;\nimport org.aspectj.lang.annotation.Around;\nimport org.aspectj.lang.annotation.Aspect;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.stereotype.Component;\n\nimport java.time.LocalDateTime;\nimport java.util.Arrays;\n\n@Aspect\n@Component\npublic class LogAspect {\n\n    @Autowired\n    private OperateLogMapper operateLogMapper;\n\n    @Around(\"@annotation(com.itheima.aspect.anno.LogOperation)\")\n    public Object aroundAdvice(ProceedingJoinPoint joinPoint) throws Throwable {\n        long startTime = System.currentTimeMillis();\n        \n        // 记录请求参数\n        Object[] args = joinPoint.getArgs();\n        String methodParams = Arrays.toString( args);\n\n        // 执行目标方法\n        Object result = joinPoint.proceed();\n\n        // 计算耗时\n        long costTime = System.currentTimeMillis() - startTime;\n\n        // 保存日志\n        OperateLog log = new OperateLog();\n        log.setOperateUserId(UserHoler.getCurrentUser()); //操作用户\n        log.setOperateTime(LocalDateTime.now()); // 操作时间\n        log.setClassName(joinPoint.getTarget().getClass().getName()); // 类名\n        log.setMethodName(joinPoint.getSignature().getName()); // 方法名\n        log.setMethodParams(methodParams); // 参数\n        log.setReturnValue(result.toString()); // 返回值\n        log.setCostTime(costTime); // 耗时\n            \n        operateLogMapper.insert(log);\n        return result;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|n+ji*0+w*0*1+h*0|2+d*0+8*0*1+9*0|1+1*0*1+8*0|1+11*0+11*0*1+8*0|2+a*0+8*0*1+9*0|1+1*0*1+8*0|2+12*0+8*0*1+7*0|1+1*0*1+8*0+n*0*1+h*0|2+h*0+8*0*1+7*0|1+1*0*1+8*0|1+z*0+13*0*1+e*0+5*0*1+6*0|1+1*0*1+8*0+x*0*1+3*0+5*0*1+7*0|1+1*0*1+8*0+1q*0*1+5*0|1+1*0*1+8*0+1j*0*1+6*0|1+1*0*1+8*0+z*0*1+5*0|1+1*0*1+8*0+13*0*1+6*0|1+1*0*1+8*0+r*0*1+5*0|1+1*0*1+c*0|1+1*0*1+8*0|3+1n*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzY6OsW12RcObv7xWsc3ETd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "效果: 如果当前列的值为null, 使用默认值替换"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn9SJ0ebcJgpqGuAdLABgeYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "if 函数: "
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnJKlT7QlW4K9V8H1WVE6Ieg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 新建 ReportService 接口"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnMDKrsC85uWU8ccCJY7SQMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 新建 ReportController"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnwL22PhxQ0lwZvXgCkzRM0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景: 适合情况只有两种的时候可以使用"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnTbqvACS3zCYrJw9UNKYmdh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握SQL的常见的小函数解决问题"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnvE9xY2r2dZtv20YBXxyjWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常后通知，此注解标注的通知方法发生异常后执行"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnMcYCQythbWSf22x5za4HQe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:  查询线索名字不要姓"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnUtzqMYzYsqbQASVlyVRVCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "五种常见的通知类型，我们已经测试完毕了，此时我们再来看一下刚才所编写的代码，有什么问题吗？"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnhKqjL3iL1hY4tJdmosLPoc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6eiCRbb8ybPlkgGFRiHDPh"
+   ]
+  },
+  "doxcnAPwP0izLbz2adI0Wkd12Uh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "left",
+   "text": {
+    "0": "execution(访问修饰符?  返回值  包名.类名.方法名(方法参数) throws 异常?)    //?部分可以省略"
+   },
+   "runs": {
+    "0": "*0*1+a*0*2+5*0+3*0*2+3*0+2*0*2+2*0+1*0*2+2*0+1*0*3+3*0+1*0*3+4*0+c*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHnNoIypDzwqf1Ubtkq9d5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于@Around通知，获取连接点信息只能使用ProceedingJoinPoint类型"
+   },
+   "runs": {
+    "0": "*0*1+2*0*1*2+7*0*1+e*0*1*2+j*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcngSY27ruqI9bSuE8kscDr6j": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）切入点（PointCut）"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnm5HmterH1faGRwZHQVzgVf": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<dependency>\n    <groupId>org.springframework.boot</groupId>\n    <artifactId>spring-boot-starter-aop</artifactId>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|3+36*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncW4yYtyGk4aorxfbyjCk2e": {
+   "type": "callout",
+   "children": [
+    "doxcngBeFnDZAMNIuJjhxnAXZzh"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "doxcnjIxTLge5tasdcULrA01ilg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.qk.service.impl 包下定义 ReportServiceImpl，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+6*0*1+h*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnm2rpxIjY2wALbZJP3urX5d": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select count(ifnull(clue.user_id, 0))\nfrom clue;"
+   },
+   "runs": {
+    "0": "*0+7*0*1+5*0+1*0*1*2+6*0*2+h*0|1+2*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn23w1WxMMzMIR3sCIZuijjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: substr(字符串列, 开始的索引, 结束的索引) "
+   },
+   "runs": {
+    "0": "*0+4*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn3ftJZgQnym8gCmGqQU1Jef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档，我们可以看到最终要给前端响应的数据格式如下："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnTrM6gSEyLJmdU9JQtE7Wth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYg0WGbxJ1iw0GXw2TVBtjb": {
+   "type": "image",
+   "align": "left",
+   "src": "84f38bdee24535061738fa6c.png",
+   "width": 1125,
+   "height": 81,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbC0pVwpLlxBFOwHvfNDm0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只要添加@Transactional注解之后，AOP程序自动会在原始方法运行前先来开启事务，在原始方法运行完毕之后提交或回滚事务"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnjENzVOdnBUg8dxbKhObSLd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "条件判断有关的小函数"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn4xErktXYglTHwKdhv9FRie": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 统计商机数据: 统计出 总商机数、待分配商机数、待跟进商机数、跟进中商机数、回收商机数、转客户商机数\nselect\n    count(1) as business_total,\n    count(if(status = 1, 1, null)) as business_wait_allot,\n    count(if(status = 2, 1, null)) as business_wait_follow,\n    count(if(status = 3, 1, null)) as business_following,\n    count(if(status = 4, 1, null)) as business_false,\n    count(if(status = 5, 1, null)) as business_convert_customer\nfrom business;"
+   },
+   "runs": {
+    "0": "*0*1+1h*0|2+8*0+4*0*1+5*0|1+n*0+4*0*1+5*0+1*0*1+2*0|1+1b*0+4*0*1+5*0+1*0*1+2*0|1+1c*0+4*0*1+5*0+1*0*1+2*0|1+1a*0+4*0*1+5*0+1*0*1+2*0|1+16*0+4*0*1+5*0+1*0*1+2*0|1+1g*0+e"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6XUQeVVE1YcyFxSANkFEsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在了解了什么是AOP后，我们下面通过一个快速入门程序，体验下AOP的开发，并掌握Spring中AOP的开发步骤"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcn96F8xzhbbHEzLRD215LKbc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "字符串截取"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnlK0oglPT8Kdp1uSUfQKZwb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 核心概念"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmiF8MMqFPcqaEfumSWYlf1": {
+   "type": "image",
+   "align": "left",
+   "src": "79e88971445411e7c6093b89.png",
+   "width": 1712,
+   "height": 1351,
+   "caption": {}
+  },
+  "doxcnCOrCZWBTMAxCNcPEqbgf8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首页数据概览的接口文档，请参考：  中 首页概览 接口。"
+   },
+   "runs": {
+    "0": "*0+h*0*1*2+1*0+2*0*3+5*0+3"
+   },
+   "styles": {
+    "3": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnS5akZqsphmuplPTIZz5udb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: if(条件, 值1, 值2); 类似于java的三元运算符"
+   },
+   "runs": {
+    "0": "*0+4*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnSgTirnCVxF0GWaTyiopiwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将案例（轻客管家）中增、删、改相关接口的操作日志记录到数据库表中"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnxxnR9T9bmoIQiFaLLA2Ibc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们通过AOP入门程序完成了业务方法执行耗时的统计，那其实AOP的功能远不止于此，常见的应用场景如下："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnB3rAwKEARGXz8p0fx4v8zb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "对null判断并且设置默认值"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnC2WNIt3Y2YGVqbaToN12Ne": {
+   "type": "image",
+   "align": "center",
+   "src": "ba0de7e860202ca3b4a68411.png",
+   "width": 1594,
+   "height": 107,
+   "caption": {}
+  },
+  "doxcnHi0TWaCpHVBl5I8Gp2umSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "伪线索数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnnzGVaxAO9dAFAi0CJ3pPFr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwRRlX1cnfLRRX2wtjkc9YE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 ClueMapper 接口中，增加如下方法："
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UCl3dutx2ot2C6x8tl8cVNuEnrv": {
+   "type": "page",
+   "children": [
+    "doxcnLwV2vdGaw3VJ3ffuL9qvgc",
+    "doxcnkv5rRGL5DYo5SIU5LrFRRe",
+    "doxcnAtaGPjZeiZ7XjizFJTt0Ec",
+    "doxcnrhfUbjJU9TZw6QqOH84Eqh",
+    "doxcntMzMhzuBxyH0EkRQxdk3Pg",
+    "doxcnGkuCJJL7ZXBdEzy12mkbMf",
+    "doxcnTbqvACS3zCYrJw9UNKYmdh",
+    "doxcnD8BINjjHVyJshEPmhzz89d",
+    "doxcn7Sc7b760kFJGjeRzLuWUgc",
+    "doxcnYN3TWGilAJ2F5S5IOQtRPb",
+    "doxcn27fznTd35W6dyI4VsVw3xg",
+    "doxcniLYf1tpe2mlJTA328NXoje",
+    "doxcnLCPHIUxRpMsnQVYPm1x00b",
+    "doxcn4z5CUwi872HlYcZI4HJnte",
+    "doxcnC2LvlsAlKLrMpbFyzeBEwb",
+    "doxcnTu1e7aSwU80UzgzwBmZSBh",
+    "doxcnpCsDFIeTTTRIF7Urb4Pcue",
+    "doxcnvqxa7xNNLUEko7Oxe68CJg",
+    "doxcnKau54aJek7J3y1w65j06xe",
+    "doxcn8pK8wRcE5VocpRrGeF3dw4",
+    "doxcn1hYQ8Ed3lOCrJYmmFDxThe",
+    "doxcnntFTpwMvs45p8Bah72dxad",
+    "doxcncW4yYtyGk4aorxfbyjCk2e",
+    "doxcnACAsbSOFZUQjryGXjkhXuf",
+    "doxcn6XUQeVVE1YcyFxSANkFEsd",
+    "doxcnTd0AQ7OVjIrR8qPVwJVf3d",
+    "doxcnCATtGTstLSgIIamzxZdvle",
+    "doxcnsdtqbQGUZbjxfae2SPKXCd",
+    "doxcnmiF8MMqFPcqaEfumSWYlf1",
+    "doxcn306ihzyPbPDQyT3JdTeg0b",
+    "doxcn2lPrrAyuG6pTBkpPCIFH7g",
+    "doxcnvsB9M3AsgRbz0zmQo9mNSf",
+    "doxcno6adanGprdThC496P2Y7VY",
+    "doxcnIHBEY0XojAPrLp5Cih97Td",
+    "doxcndUYeGbYXMjtTbMNN4F6XJe",
+    "doxcnm5HmterH1faGRwZHQVzgVf",
+    "doxcn77QvaUWfmPOJ4qNlSFVoZb",
+    "doxcnn3yFbXGiTCK0XGAdkp9K9A",
+    "doxcnU3qPUtFpWPSF3mY5VMiABb",
+    "doxcnC2WNIt3Y2YGVqbaToN12Ne",
+    "doxcnxxnR9T9bmoIQiFaLLA2Ibc",
+    "doxcngTFNOlDxN4KzIdZhCCtdEb",
+    "doxcn4TdNhuVzNwDx6pgfdzMgjy",
+    "doxcnBnfMeUv8Dlk31MLQAmfekg",
+    "doxcnbC0pVwpLlxBFOwHvfNDm0b",
+    "doxcnlK0oglPT8Kdp1uSUfQKZwb",
+    "doxcnJWk88rXzFQVIyx8XHXZmzb",
+    "doxcngSY27ruqI9bSuE8kscDr6j",
+    "doxcnBeg75zT6u72btcPaGx0Bpc",
+    "doxcnOrTUGC3OTJHs886jt6AgCd",
+    "doxcnTRgQUAGq5mUUP1lEuCpMyh",
+    "doxcn3hIwC8TpMsEtxo7J04AOkb",
+    "doxcnflgFbF38z8YKmexCroUQUe",
+    "doxcnTpTodK7kVxxDTK9Z0mwTb9",
+    "doxcnjTXvQ0x13Gd5RvcNLL9QOc",
+    "doxcndIKL09OE7eSe63ff7z9r2g",
+    "doxcnxhjuMhwKh784dRWLmibCkf",
+    "doxcnij3dIFX5bMLSCL8kj8ETfe",
+    "doxcnvgDgYtDrRlNmzjgxUwlugd",
+    "doxcnMdRFUdmetDD9suiKpUTjr2",
+    "doxcnzZCmU0l1QlSb5Llo4CzXge",
+    "doxcnIc17tVNFZIICCiJxjtO3gg",
+    "doxcnxivq2xuEPf2rjglglJJkxT",
+    "doxcneAUBh1yddWYMhGDof67iIg",
+    "doxcnM3J5TCdChAK2SkLKA9msD0",
+    "doxcniKGwQA3SAsHAVRCesjj9Lh",
+    "doxcnYDcICYUIZD2v3L1SCkGned",
+    "doxcn8aBWGMJoJdDpGeyYVXOytR",
+    "doxcnUtzqMYzYsqbQASVlyVRVCh",
+    "doxcncVThy87i0Rw0GIxqIylnzX",
+    "doxcnCvekTGBtmhhdfolwIFuAC3",
+    "doxcnCPULrtS7qK6K9XKvB2EpQh",
+    "doxcn591ORnmpQQutTimvyd5Drf",
+    "doxcnxcCLQFSDT1AMUcqxq0ZCOf",
+    "doxcn5wwda0tDEvXd6AAxW7TESe",
+    "doxcnxOrQ0diwzbTKaGmAXx0aDf",
+    "doxcnAPwP0izLbz2adI0Wkd12Uh",
+    "doxcnFngTXbL0J9xshebjrYJV5c",
+    "doxcnYg0WGbxJ1iw0GXw2TVBtjb",
+    "doxcnqplI1bOpPUu6ekvu1dyBVf",
+    "doxcnx2ldHe7V22NXyBeKcWP8tD",
+    "doxcnYetTaVqBDtPdUD6ziZkA0c",
+    "doxcnYqXZp6XRKOM6EmQ8IEy3sc",
+    "doxcnxreMI1eFzx4yBnRSnZD7hb",
+    "doxcnEDfDN61Bu5HwVTIOCds4Ib",
+    "doxcn2ulVRUwcQ12JldDForVJYc",
+    "doxcnJwdQqlKPqhBaGgAEnBUfrk",
+    "doxcnKUgliNwdi6968cemilxaOn",
+    "doxcn2LFengnJciE0lrf1aEHZlg",
+    "doxcnrE3nwBNlAn6kiAftMhLlzf",
+    "doxcnAFucZIktaBCuPIC4yh3I0d",
+    "doxcnoxyWZycGNqEo3Lzs4Qik3g",
+    "doxcn5jBMFJxGgz1LDq6NiA5VGd",
+    "doxcnHnNoIypDzwqf1Ubtkq9d5e",
+    "doxcnCen9HrXX5Jk1PsUrSPZDBd",
+    "doxcnpYKnMemoHTT7TOetpEP6Md",
+    "doxcn7F7V0rsVCz0OgtMaImJFmg",
+    "doxcnaiMOUTwSNHB3pZ3RZSzPhZ",
+    "doxcnSgTirnCVxF0GWaTyiopiwg",
+    "doxcn2qAKol8C1JKLIrwwM7KK3e",
+    "doxcnMztuANvGvyOj8w8NmU5nkb",
+    "doxcnOfjIwNsMZljpMgdBj06Tne",
+    "doxcnsVORpgEEfvPxcLoo5hLTnM",
+    "doxcn6GnLrslr95swGtDmN2eFFb",
+    "doxcnMLeSxDlLTitu33my5708ql",
+    "doxcnz6Ac61qch9eVxlTpG5MxZg",
+    "doxcn8W3pNXW0OQky10bKIFT9Yb",
+    "doxcnvsMaYYzbGZU5DQ9QVUoc8f",
+    "doxcnaJiLhYnC5JmnfFEMUlAulb",
+    "doxcnosAjp8vomsiSQiowvvHlog",
+    "doxcnpLr58uZe20Q2y4v8LCZtMb",
+    "doxcnJKNTjsVdAvPO8cIjvDo1ig",
+    "doxcnj7dwh1ewsRBrg0TrTMkk7e",
+    "doxcn2eltnzcwNuQQtfXDoSI5Fc",
+    "doxcnGp6vKWQkrxshSb1aZXwehh",
+    "doxcndSAB6FrTZ56b2M1SS1LRwb",
+    "doxcntBd6mfNFLdpHfE0jvFo7Nf",
+    "doxcnR0ZH4Ch2AxOSDZOWb8G0gd",
+    "doxcn8Zt432QsH6wPK6gN8PcIpb",
+    "doxcnhdgclj2goRb9brMhKnw8yh",
+    "doxcngI0IFfLzqi1GprmGoI1C4c",
+    "doxcnLKkrqStdJAPmaRs7r3F5Xe",
+    "doxcnb6FAIELEfK0I0eNCeXGL6e",
+    "doxcnmgC7iWcagSTSjZlzEvjsMf",
+    "doxcnCOrCZWBTMAxCNcPEqbgf8g",
+    "doxcn6GwETCbGPDxLZcrWxxk6xb",
+    "doxcnm1TvMBsXHRarffrMUcveWe",
+    "doxcn3ftJZgQnym8gCmGqQU1Jef",
+    "doxcnKobzoA00jsfTJmWkOi4vld",
+    "doxcnVG4SWlnVO3BoRjgiFiEOcg",
+    "doxcnfdpn6qxE4hWrxSjXUAvFxc",
+    "doxcnnmkKjMVl8pKEzaAeX2wbFd",
+    "doxcnVi3Lwzw31qNRsWk8FAfU1g",
+    "doxcnpi1OGgxysiXukVC5e8dYxf",
+    "doxcn48LDStv6h9eE8Q3tsXfQVc",
+    "doxcnzVfleMocJhkfdf35JbPaEg",
+    "doxcn4xErktXYglTHwKdhv9FRie",
+    "doxcnp1UuE1YwLPBXMG1LlSDUqd",
+    "doxcnnzGVaxAO9dAFAi0CJ3pPFr",
+    "doxcnPsOXPdOg1EeQ3p9g1IRE3g",
+    "doxcnMDKrsC85uWU8ccCJY7SQMb",
+    "doxcnjF5BIU9Uay92VDo1l2NJWv",
+    "doxcnVEBIanXfBGcZeUtpH179sb",
+    "doxcndt0xdWu6tqbXq53H3kcgzc",
+    "doxcnJKlT7QlW4K9V8H1WVE6Ieg",
+    "doxcnnr3gcvpBGfnqR7jnohrHwc",
+    "doxcntkIDYtbymTHQ57e0ttiiOf",
+    "doxcnqpjOqAnJLRATps7kmD3Heg",
+    "doxcnuLRWUBRPV4k0T3cc0NUPPc",
+    "doxcnjIxTLge5tasdcULrA01ilg",
+    "doxcn1VL1zvktG54xPQ17sOtnah",
+    "doxcnadARNSapnUO4bSU33tCUlg",
+    "doxcnY3q0vhRT0bf7esQivOx8wg",
+    "doxcnwRRlX1cnfLRRX2wtjkc9YE",
+    "doxcnhvd4TY1jEFyqlmnLfsMokh",
+    "doxcnTrM6gSEyLJmdU9JQtE7Wth",
+    "doxcnhMeJvgbcQz0lquhPI6Y17b",
+    "doxcnE6RpjwCZxGsW80FzboGhus",
+    "doxcn2wZUXZ6SgzfJjGzJce5fBM",
+    "doxcnkICl3ISJCFiaPe1Ir5IBxh",
+    "doxcnf0HO6fZwMPc4ve3iYAZGQf",
+    "doxcnly4ZtkBn7oDCWxp1MHfGBb",
+    "doxcngLjyPuQIn0SccIFY1fdckh",
+    "doxcnzsSnk10yilWQgMhteOZ0Ee",
+    "doxcnSeKmw71ybdESNDPN06RVag",
+    "doxcnl8Whu1ItE1eiOAhVWmqtSf",
+    "doxcndLiwD2zgoTJ2JMOhq7daWd",
+    "doxcnVGS3oxkN1bhbwVqdZss3Md",
+    "doxcnAxlM1bWESBMNXc3MU9Xc9g",
+    "doxcnk9ys2I1QI4YoPCw7GKgpP0"
+   ],
+   "align": "",
+   "text": {
+    "0": "第13章-轻客管家-日志管理，统计相关sql函数，首页概览"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnLl5f5GWygyd73SrGRKWong": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@AfterReturning"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnVsfG40lfu1t1Qij07lXmjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "待跟进线索数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnflgFbF38z8YKmexCroUQUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通知指那些重复的逻辑，也就是共性功能（最终体现为一个方法），例如刚才案例中计算时间的逻辑就是一个通知"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnsIaGbsLJ9vDJTzegmELeyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式:  concat(s1, s2, s3.....);"
+   },
+   "runs": {
+    "0": "*0+5*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnwjm8X6J2tRBe9qVSY3haeg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHONkRy8qiQatb0yv4EBELf"
+   ]
+  },
+  "doxcn4TdNhuVzNwDx6pgfdzMgjy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限控制"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnJkM1vYLCDmUgS1Xu0aHNKd": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select *\nfrom dept\nwhere name like concat('%', '开', '%');"
+   },
+   "runs": {
+    "0": "*0+7*0*1+1*0|2+b*0+g*0*1+6*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSkT99bc0laW6wcuCxg0zpe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "多条件的时候使用"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnqplI1bOpPUu6ekvu1dyBVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现步骤："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnly4ZtkBn7oDCWxp1MHfGBb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 获取商机概览数据\n */\nOverviewVO getBusinessOverviewData();"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+b*0|1+1*0*1+3*0|1+1*0+11"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzsSnk10yilWQgMhteOZ0Ee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 BusinessMapper.xml 配置文件(如果不存在, 需要创建一个)中，增加如下配置："
+   },
+   "runs": {
+    "0": "*0+2*0*1+i*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2wZUXZ6SgzfJjGzJce5fBM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAxlM1bWESBMNXc3MU9Xc9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnE6RpjwCZxGsW80FzboGhus": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "<!-- 获取线索总览数据 -->\n<select id=\"getClueOverviewData\" resultType=\"com.qk.vo.OverviewVO\">\n    select\n        count(1) as clue_total,\n        count(if(status = 1, 1, null)) as clue_wait_allot,\n        count(if(status = 2, 1, null)) as clue_wait_follow,\n        count(if(status = 3, 1, null)) as clue_following,\n        count(if(status = 4, 1, null)) as clue_false,\n        count(if(status = 5, 1, null)) as clue_convert_business\n    from clue;\n</select>"
+   },
+   "runs": {
+    "0": "*0*1+h*0|a+bq*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVGS3oxkN1bhbwVqdZss3Md": {
+   "type": "image",
+   "align": "center",
+   "src": "c5d1a48b50653a486b338a31.webp",
+   "width": 2566,
+   "height": 1405,
+   "caption": {}
+  },
+  "doxcngLjyPuQIn0SccIFY1fdckh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnl8Whu1ItE1eiOAhVWmqtSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSeKmw71ybdESNDPN06RVag": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<!DOCTYPE mapper PUBLIC \"-//mybatis.org//DTD Mapper 3.0//EN\" \"http://mybatis.org/dtd/mybatis-3-mapper.dtd\">\n\n<mapper namespace=\"com.qk.mapper.BusinessMapper\">\n    <!-- 获取商机概览数据 -->\n    <select id=\"getBusinessOverviewData\" resultType=\"com.qk.vo.OverviewVO\">\n        select\n            count(1) as business_total,\n            count(if(status = 1, 1, null)) as business_wait_allot,\n            count(if(status = 2, 1, null)) as business_wait_follow,\n            count(if(status = 3, 1, null)) as business_following,\n            count(if(status = 4, 1, null)) as business_false,\n            count(if(status = 5, 1, null)) as business_convert_customer\n        from business;\n    </select>\n</mapper>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+z*0*1+2*0|1+1*0+2y*0*1+1*0|3+1g*0+4*0*1+h*0|1+1*0*1+4*0|a+dv*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndLiwD2zgoTJ2JMOhq7daWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，重启服务，打开浏览器进行测试："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnf0HO6fZwMPc4ve3iYAZGQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 BusinessMapper 接口中，增加如下方法："
+   },
+   "runs": {
+    "0": "*0+2*0*1+e*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnk9ys2I1QI4YoPCw7GKgpP0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那到此呢，关于首页数据概览，我们就已经完成了。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnkICl3ISJCFiaPe1Ir5IBxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5). BusinessMapper"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  }
+ }
+}

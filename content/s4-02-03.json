@@ -1,0 +1,3250 @@
+{
+ "page": "BHkhdFXxJofGgAx2zvpc7xTfnDh",
+ "blocks": {
+  "doxcnfTAXcL7ClYTUbyboh9foFd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "静态"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnmK5z6MUfGWIvYOnZf9gKBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "封装是面向对象的三大特征之一（封装、继承、多态），它的核心思想是：隐藏对象的内部细节，只对外暴露安全的访问方式"
+   },
+   "runs": {
+    "0": "*0+x*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnpX859g5wq7vlTzyLWYxL20": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "老年代（Old Generation）：存放存活时间较长的对象（默认年龄阈值为 15，可通过参数调整），GC 频率较低，采用标记 - 清除或标记 - 整理算法。"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "doxcnzxXSKmlOnX8wvV24mWMTfb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.g_子类构造器;\n\n/*\n子类构造器调用父类构造器的应用场景\n    我们经常在子类构造器中调用父类的有参构造器给父类传递参数来完成父类对象的初始化\n*/\npublic class Demo2 {\n    public static void main(String[] args) {\n        Teacher teacher = new Teacher(\"张老师\", 36, \"教书\");\n        System.out.println(teacher);\n    }\n}\n\n//需求:\n//1. 定义一个People类, 属性有name和age, 并提供全参构造\n//2. 定义一个Teacher类继承People类, 属性有skill, 并提供全参构造\n//3. 重写Teacher的toString方法,返回格式为:Teacher{name='张老师', age=36, skill='教书' }\n//4. 创建Teacher对象,并给所有属性赋值, 然后打印teacher对象\nclass People {\n    private String name;\n    private int age;\n\n    public People(String name, int age) {\n        this.name = name;\n        this.age = age;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public int getAge() {\n        return age;\n    }\n}\n\nclass Teacher extends People {\n    private String skill;\n\n    public Teacher(String name, int age, String skill) {\n        super(name, age); //super(xxx) 必须声明在构造器的第一行, 子类访问父类有参构造对定义在父类中数据进行初始化\n        this.skill = skill;\n    }\n\n    @Override\n    public String toString() {\n        return \"Teacher{\" +\n                \"name='\" + super.getName() + '\\'' +\n                \"age='\" + super.getAge() + '\\'' +\n                \"skill='\" + skill + '\\'' +\n                '}';\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+h*0|1+1*0*1+17*0|1+1*0*1+2*0|4+3f*0+f*0*1+3*0|4+s*0*1+5*0|1+1*0*1+12*0|1+1*0*1+19*0|1+1*0*1+20*0|1+1*0*1+14*0|n+au*0+q*0*1+1f*0|1+1*0*1+8*0|b+7k*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnZKtMliOg47mKI0xmntVr0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnR8jL2sZPdevmHTc29aWmUc": {
+   "type": "bullet",
+   "children": [
+    "doxcnVD58QYGB98u1nOSWobZ52e",
+    "doxcnTpYuFxAF7sXW4EUor5EGpc"
+   ],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn6hAn0benT8wYBbGd5x7tWc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " super"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnB8RZObAfyi50uDUSKX3mie": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "\n/*\n继承\n    继承是面向对象的核心特性之一，它允许一个类通过extends关键字去继承一个父类\n    继承后就可以使用父类中非私有的属性和方法，以减少代码重复\n    class B extends A{\n\n    }\n*/\n\n//父类\nclass A {\n    private String name;\n    int age;\n    \n    private void a(){}\n    void b(){}\n}\n\n//子类\nclass B extends A{\n    \n}\n\npublic class Demo1 {\n    public static void main(String[] args) {\n        B b = new B();\n        //System.out.println(b.name);// 错误，name属性是private修饰的，子类不能访问\n        System.out.println(b.age);// 正确，age属性是成员变量，子类可以访问\n        \n        //b.a(); // 错误，a()是private修饰的，子类不能访问\n        b.b(); // 正确，b()是protected修饰的，子类可以访问\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+2*0|1+1*0*1+2*0|1+1*0*1+18*0|1+1*0*1+w*0|1+1*0*1+m*0|2+2*0*1+5*0|1+1*0*1+2*0|2+2*0*1+4*0|9+2n*0*1+4*0|8+39*0+8*0*1+1n*0|1+1*0*1+8*0+7*0*1+3*0+g*0*1+n*0|1+1*0*1+8*0|1+1*0*1+18*0|1+1*0*1+8*0+7*0*1+t*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnaIZUeWUNMlWMYkYUHg3lJc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解方法重写的使用场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnrIGLm0PjOlZYSd1bIKYKmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuZR2lPfrXJ0VEfg3xKbrhy": {
+   "type": "bullet",
+   "children": [
+    "doxcnMEMla3omdzV7Ez27mJ3zgb",
+    "doxcngZi5F8t7UYVnE1FDL2a5kc"
+   ],
+   "align": "",
+   "text": {
+    "0": "年轻代（Young Generation）："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnxHfJUDXFNJe8VaV0ucClUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java中继承的特点"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn9piD0RxNRCkcTTnKJgZJXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析: 可以定义员工类存放共性内容, 然后让经理类和程序员类去继承员工类"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnWSXCNHhhHqc7saSsn1qpBf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在当前类中提供public修饰的setter方法来对属性进行赋值，当然在这个方法中就可以添加校验的逻辑，这是保证数据安全的关键"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+6*0+3*0*1*2+8*0+9*0*2+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnYJpdph4ixX7vFoJ0ogkped": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "经典应用场景："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnc17ZSDlKRKQYCf4tY4jWtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上面的代码中，我们用到了两种变量，分别是成员变量和局部变量，下面来看一下二者的区别"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcngGQQUNa2olJf8uqWs0YyMu": {
+   "type": "bullet",
+   "children": [
+    "doxcn1m0pZdHIIh0iM39KRpRLWe",
+    "doxcntzOu0qIK0wR6Y9NljBNvXg",
+    "doxcnr8drlzRAs5uBNCBYpBmh6f"
+   ],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnjzI168DhSLU5PMhXwidvFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如现实中 “手机”，我们不需要知道内部芯片如何工作（隐藏细节），只需通过屏幕、按键操作（暴露访问方式）即可使用"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnuDO5EQYSKsVgsFkDCX34kc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用对象的属性: \n往对象中存储数据 ====>   对象名.属性名= 数据;\n取对象中的数据 ===>  对象名.属性名\n使用对象的行为\n返回值类型 变量名 = 对象名.方法名(对参数列表赋值);"
+   },
+   "runs": {
+    "0": "*0*1+9*0|1+1*0+h*0*2+c*0|1+1*0+e*0*2+7*0|1+1*0*1+7*0|1+1*0*2+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnJlakihyn996ASl5T6Cqpch": {
+   "type": "callout",
+   "children": [
+    "doxcnuDO5EQYSKsVgsFkDCX34kc"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "doxcnutVKxVO9NA6gM5YGUSeieb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前的创建对象格式的写法主要是为了让大家快速掌握创建对象的步骤, 但是其本质等号后面是通过new 关键字结合构造函数完成对象数据的初始化"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "doxcnUeED9XJN7bcG8jnHNTKmKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: 我们定义完类如果没有显示继承任何类的话, jvm会默认帮我们继承Object,也就是说：java中所有的类都直接或间接的继承Object类"
+   },
+   "runs": {
+    "0": "*0*1+15*0+2*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn1m0pZdHIIh0iM39KRpRLWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程共享，全局唯一。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnVD58QYGB98u1nOSWobZ52e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程共享，逻辑上属于堆的一部分，但具体实现独立（如 HotSpot 的元空间）。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnYjxssQcpFOGuZ30IZdSuud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "jvm的将内存划分成如下五部分, 每一个部分分别有不同的作用:"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnimebFBtxSB1CoA09vHUTAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "工具类一般指的是类中大部分内容都是一个个独立解决问题的方法, 没有非静态的属性, 不需要创建对象对非静态的属性进行初始化,那么这种类中的功能大部分都是使用static修饰, 方便通过类名访问这些功能"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "doxcnKEmxVzUwmWGgjOuycR9cfV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.调用成员方法,打印格式如下: "
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnfGyb7Rm2HQ3O1c2W0NIQ4x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoBcl8c3tcrTqCJAKkElApd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：描述 Java 方法执行的内存模型，每个方法调用时会创建一个栈帧（Stack Frame） 入栈，方法执行完毕后出栈。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnBHzJBJAFX7LATvxf1jI9mu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此面向对象编程的基本步骤："
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn7vQyais865Wje24IPWM0Zf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "类必须是公共的"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnMrSeLjcpON1Qj3qbScwsEf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Java中提供了一个注解@Override，将这个注解标在方法上，JVM会自动检查这个方法是不是一个满足重写格式的方法"
+   },
+   "runs": {
+    "0": "*0+c*0*1+9*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcngZi5F8t7UYVnE1FDL2a5kc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Survivor 区：分为 From Survivor 和 To Survivor，用于存放 Eden 区 GC 后存活的对象，通过复制算法实现对象年龄增长。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "doxcnOHOBQnakmg4oWjjyMu5I1d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "相比于实例方法，类方法可以直接用类名调用，比较方便，而且不用创建对象，节省内存"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnPvKwyw711xotheJ4dddaVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类名 对象名 = new 类名()"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnkrxD1sfn6BGE7GifA725Md": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Student {\n    /*\n     被static修饰的成员变量支持类名访问,\n     随着类的加载在堆中静态区只会初始化一次,也称为类变量\n     被这个类的所有对象所共享\n     */\n    String name; // 实例变量\n    static String nationality; //静态变量\n}"
+   },
+   "runs": {
+    "0": "*0|1+n*0+4*0*1+2*0|1+1*0*1+q*0|1+1*0*1+v*0|1+1*0*1+h*0|1+1*0*1+7*0|1+1*0*1+4*0|1+l*0+i*0*1+b*0|1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnuNvIrzi1BovbUUcujBlCdh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多学一招："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnt76qhlUyu2CLsGH3A0ZHOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法重写的规则：子类重写父类中的方法必须保证方法名称、参数列表都一样"
+   },
+   "runs": {
+    "0": "*0+m*0*1*2+c"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncd3YILzs2jyodSihjWDQth": {
+   "type": "callout",
+   "children": [
+    "doxcns8YEvChAmt76V1EXLNH6cq",
+    "doxcny9jr8llkiVMC9StfprA8Ee",
+    "doxcngTfOycnKqUx2lkaK13ltvd"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "doxcnfa65SCsgnI8uDvZybxGp1f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：与虚拟机栈类似，但专门为 native 方法（如 C/C++ 实现的方法）提供内存支持。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnxaLKHcoCiw49nZzVeqSlbb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在我们自己的类中重写Object类的equals方法实现按照属性值对比两个对象是否相等"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnIA4fZ1r8NdQfLdmTwhwWVd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "构造器"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnIzxyLXdLlQlay5JQ5j9LRb": {
+   "type": "callout",
+   "children": [
+    "doxcnXHTgUgc4eGScY8aVRtmYDd",
+    "doxcn08d1avmVXzsXxQMvj8xSTe"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcny8iOnRgLTUpJVdtl8TGIzt": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "setter方法赋值的优点是可以随意选择给哪个属性赋值，缺点是代码比较繁琐"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcn6adEgtB6dLje4grBXPdc1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "局部变量表（存放方法参数和局部变量）。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnC5W9LIDDc07WkZFFl3oVob": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能抛出StackOverflowError或OutOfMemoryError。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+i*0+1*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRzFYA7YSCF15Ch5uA4e2Je": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 应用场景"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnTMufBWtNf9nmHgE25EMhkd": {
+   "type": "grid",
+   "children": [
+    "doxcnjQUb38oKHDX8ur3y6EZwJc",
+    "doxcn5RftfwgC1uQDiuKWQgBzab"
+   ]
+  },
+  "doxcndC5AlsGvjl7WG3YDz1JRgZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态（static）是Java的一个关键字，可修饰成员变量和成员方法"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnlm7L0KeDAFHTiP9SR5oOvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构造器赋值的优点是可以一次性给对象的多个属性赋值，缺点是不灵活"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnqc08QB16FK4odRu1ksqvNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK 8 及之后：用元空间（Metaspace） 替代永久代，元空间默认使用本地内存（而非 JVM 堆内存），理论上受限于系统内存。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnwSY372qFwvKjmSwWjiTbX9": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "封装"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnC3YZtB8KSwausYDnBX58Vc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnETevLcbbDxcTHURIYrilTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSDN0coD0xDxJfgG1iKOnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.项目经理类Manager 属性： 姓名name 工号id 工资salary 奖金bonus 行为： 工作work()"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcnfnNUPWtTCqFy3t9VBqpFme": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Java只支持单继承，不支持多继承（A extends B,C），但是支持多层继承（A extends B    B extends C）"
+   },
+   "runs": {
+    "0": "*0+i*0*1+d*0+b*0*1+b*0+4*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnrR6qg7efnQ4vGvwsEUqzQf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.h_static;\n\n/*\n静态方法最常见的应用场景: 做工具类\n    我们有时候会开发一些非常实用的、具有独立功能的方法，而且希望这些方法可以被重复使用，就像一个个小工具一样\n    这些方法所在的类，就被我们称为是工具类，而工具类中的方法，我们习惯上设置为静态方法\n\n使用静态方法来设计工具类有啥好处？\n    相比于实例方法，类方法可以直接用类名调用，比较方便，而且不用创建对象，节省内存\n    工具类没有创建对象的需求，建议将工具类的构造器进行私有\n\n工具类的要求:\n    1. 工具类中每个方法都可以完成一个独立的功能\n    2. 类中每个方法都要使用static修饰,方便调用者直接调用\n    3. 为防止调用者创建工具类的对象,一般建议将工具类的构造方法私有\n    4. 类名和方法名要求见名知意, 类名一般使用xxxUtil\n*/\npublic class Demo3 {\n    public static void main(String[] args) {\n        //调用工具类的方法完成功能\n        System.out.println(MathUtil.max(10, 20));\n        System.out.println(MathUtil.min(10, 20));\n        System.out.println(MathUtil.sum(10, 20));\n    }\n}\n\n//需求: 单独创建一个数学工具类,完成求两个整数的最大值、最小值、总和的方法, 然后在main方法中调用工具类的方法\nclass MathUtil{\n    //将工具类的构造器私有化,如此一来, 就无法创建对象了\n    private MathUtil(){}\n\n    //最大值\n    public static int max(int a, int b){\n        return a > b ? a : b;\n    }\n\n    //最小值\n    public static int min(int a, int b){\n        return a < b ? a : b;\n    }\n\n    //总和\n    public static int sum(int a, int b){\n        return a + b;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+v*0*1+2*0|1+1*0*1+i*0|1+1*0*1+1k*0|1+1*0*1+19*0|2+2*0*1+h*0|1+1*0*1+17*0|1+1*0*1+v*0|2+2*0*1+7*0|1+1*0*1+r*0|1+1*0*1+z*0|1+1*0*1+11*0|1+1*0*1+y*0|1+1*0*1+2*0|3+1v*0+8*0*1+e*0|1+1*0*1+8*0+7*0*1+3*0+i*0*1+3*0|1+b*0+f*0*1+3*0+i*0*1+3*0|1+b*0+f*0*1+3*0+i*0*1+3*0|4+k*0*1+1n*0|2+h*0+4*0*1+s*0|1+1*0*1+4*0|2+m*0+4*0*1+5*0|1+1*0*1+4*0|4+22*0+4*0*1+5*0|1+1*0*1+4*0|4+22*0+4*0*1+4*0|1+1*0*1+4*0|3+1t*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BHkhdFXxJofGgAx2zvpc7xTfnDh": {
+   "type": "page",
+   "children": [
+    "doxcnbyYrN3vvxOguT1qF130sXb",
+    "doxcnXxIapP3sIQaJ8NBpAZ8HSh",
+    "doxcnQnjuSYVHOxEA0nAJIzTWEd",
+    "doxcnTdd08CEtOi6HVh529bSmJg",
+    "doxcnU73PKxoYists4ztcmiJN2e",
+    "doxcnYGunTErbcfwIsfkFSIHT55",
+    "doxcngKLPf36fKbAbhI2XY39pRg",
+    "doxcnaIZUeWUNMlWMYkYUHg3lJc",
+    "doxcnii7NkYF8HuuNvmk3OssLfL",
+    "doxcnLmpuCUNXKtGfkjBixDVskc",
+    "doxcnpcd00kO54ycKv1tQBvZ6rg",
+    "doxcnUiamJ9Kbf7KE0ixfwK1nsb",
+    "doxcnndSZfNZuUQiKWvaLBBw3Ne",
+    "doxcnN4gFUV59DSGibntKkLi2ee",
+    "doxcnBHzJBJAFX7LATvxf1jI9mu",
+    "doxcnAndLGbj53DywqI1G9rgnAf",
+    "doxcn0XWd5pO9wcwrRLlEOlgMCh",
+    "doxcnk7eNEa8K2sHq70LWPPf6Re",
+    "doxcn0jHKwnIzbaARRh40Nn7Axb",
+    "doxcnCSUWRDu7k9oJpVprjV4UXw",
+    "doxcn1sgYgYwIMcpnXe2Yjespye",
+    "doxcnJlakihyn996ASl5T6Cqpch",
+    "doxcnkMgd67jgaP666TyvNkKMDf",
+    "doxcnHGPIA1BRs75iy4gd55q6mb",
+    "doxcnrfCWdFogXmENAo2CY1v9Ub",
+    "doxcndESfkmEm9S4j3YVCJcwYSd",
+    "doxcnwSY372qFwvKjmSwWjiTbX9",
+    "doxcnvdt2RRolDWYNKwj4OWKAkg",
+    "doxcnjzI168DhSLU5PMhXwidvFb",
+    "doxcnHBrbNzbqwqnDXQ8cPs33jf",
+    "doxcncd3YILzs2jyodSihjWDQth",
+    "doxcnI70l9DbrO5CrNQx9UlWzsg",
+    "doxcndXRAoVR3YqYChzJrdAViee",
+    "doxcnWSXCNHhhHqc7saSsn1qpBf",
+    "doxcnpu55gHKmxeGR72GD9nYQic",
+    "doxcnLu3TCcb7kGyTbrwQhlF3mf",
+    "doxcnc17ZSDlKRKQYCf4tY4jWtb",
+    "doxcnhQKsekkgXlSq894hU2YsMf",
+    "doxcnIA4fZ1r8NdQfLdmTwhwWVd",
+    "doxcnSEsf7mB27wgaNco7U0FG04",
+    "doxcnBa3OyYZMGN4TZ2VtPfRiWe",
+    "doxcnTMufBWtNf9nmHgE25EMhkd",
+    "doxcna7gH1iYkKdk6zuezVYh7Hf",
+    "doxcn9L2Oqh2eawoXGx2LHwWOwc",
+    "doxcnyUsYWwbl3BOMmIu83Cj3kb",
+    "doxcnuNvIrzi1BovbUUcujBlCdh",
+    "doxcnFbAcIHLOD3O7dqNgNJ7clf",
+    "doxcn2x4kQMKOxJEBOeLrSgyYA2",
+    "doxcnYjxssQcpFOGuZ30IZdSuud",
+    "doxcnlt6FIcNhjnaNQlGJSHa0cc",
+    "doxcnoBcl8c3tcrTqCJAKkElApd",
+    "doxcniKxyMOWf4WEvSepALnTTXg",
+    "doxcnfGyb7Rm2HQ3O1c2W0NIQ4x",
+    "doxcnWn2sZl1kuEOsf7NmfLyDll",
+    "doxcn0QvNR64RwYd50MxmwXWoEd",
+    "doxcngGQQUNa2olJf8uqWs0YyMu",
+    "doxcnHiXlsftjBfuS0stk56xBLd",
+    "doxcnXJmGHYpN9Qgzh6lS24vind",
+    "doxcnxOFslIx06kFXu4t5ml517b",
+    "doxcnR8jL2sZPdevmHTc29aWmUc",
+    "doxcna9sLgcEqTwPeEWlLpTJ7Oh",
+    "doxcnrIGLm0PjOlZYSd1bIKYKmf",
+    "doxcnrrACc4tqrk3OwdleeUAwId",
+    "doxcnfa65SCsgnI8uDvZybxGp1f",
+    "doxcnf89mKmtOMJVv7tTNOv8sdq",
+    "doxcnETevLcbbDxcTHURIYrilTg",
+    "doxcnNDJ7B0iH4eDaQpNYy0WEzb",
+    "doxcnmq7hgOiC011RIB3yqBucFe",
+    "doxcnr6O10trM6PIH8BXWWTdOAe",
+    "doxcnigg0q3SPgOhaktsv0K4MSe",
+    "doxcnBE5AK0U3wyxQcROiAsyDnb",
+    "doxcnAWzhJr1Uu648hftUl30ECh",
+    "doxcnpfpevgf4191iBgffGCK0nf",
+    "doxcnJa90cVi72Hu3XQjs1Sr2cb",
+    "doxcnsmteOXiukD9qBg6mv9jHGh",
+    "doxcnIzxyLXdLlQlay5JQ5j9LRb",
+    "doxcnZKtMliOg47mKI0xmntVr0d",
+    "doxcnB8RZObAfyi50uDUSKX3mie",
+    "doxcnTLtfqoLwPIxq5yNnWwVVCh",
+    "doxcnTEssXlfMCUkTUsT0yW4B9e",
+    "doxcn6ep3SCHupR1hrb2AdktbQd",
+    "doxcn1xhytH9MApHrKXRnuVLLoe",
+    "doxcnvJ8Sn3zNYFxcQ9wRl98SMh",
+    "doxcnJIWnwA999Nv6hVL9YJDIWw",
+    "doxcnxHfJUDXFNJe8VaV0ucClUh",
+    "doxcnfnNUPWtTCqFy3t9VBqpFme",
+    "doxcn5hf86OwFP0EUkYWnyWACLb",
+    "doxcnUeED9XJN7bcG8jnHNTKmKb",
+    "doxcnu3JGkU6tWMLcnRiQrVmgXb",
+    "doxcn1U83xZHP5LWXRF8b833Q1c",
+    "doxcnQiL7eGC4EjzKzC9UkuX0ES",
+    "doxcnt76qhlUyu2CLsGH3A0ZHOh",
+    "doxcnNCY1lTkNQKzTgNZr9zhLhf",
+    "doxcnkSg8p6fdWJrAAvfQ9eKeZf",
+    "doxcnMrSeLjcpON1Qj3qbScwsEf",
+    "doxcnusehVnd7jUP4ebEnxeJ2lg",
+    "doxcnYJpdph4ixX7vFoJ0ogkped",
+    "doxcnlnXzGif3UAb7rhJc8L1hQb",
+    "doxcnxaLKHcoCiw49nZzVeqSlbb",
+    "doxcnO691kOZc2F5UcuOfkD9y3g",
+    "doxcn6hAn0benT8wYBbGd5x7tWc",
+    "doxcnR8fE8fVY4qCQCk1aoXR7Tc",
+    "doxcnFsyaTvYZNh1nqlALjm5lag",
+    "doxcndib4Y9m9GyPSQ5WgmgaEEb",
+    "doxcndxsEvBxdH5ZXyi2LmZioDh",
+    "doxcn4yF2MX32KgcX9hrpL4H3MU",
+    "doxcnvFEe7Nlxti08vXmhlbdpdf",
+    "doxcnNXpUau35swWj0SxzT8Cmff",
+    "doxcnllYrTYRCQQwzgYAlTSBxLg",
+    "doxcnpFYu4k7SmoFacrfeFjhkBg",
+    "doxcnWjRBLWgek7xaNOnYSBb7Wc",
+    "doxcnJOAExARtkihEQ3nYZgPs0b",
+    "doxcnRzFYA7YSCF15Ch5uA4e2Je",
+    "doxcnZtwMjwufsE7MluiQYi0qZc",
+    "doxcnzxXSKmlOnX8wvV24mWMTfb",
+    "doxcn0gagUmXslQP3Ka7GsLaFHe",
+    "doxcn4GgJflSSQWMOWqjDlLvKRd",
+    "doxcn9piD0RxNRCkcTTnKJgZJXb",
+    "doxcnw6KY5aLdZi2vOZbnNaAfaf",
+    "doxcn9uKpW8hrAscYPVGuVKO0Xd",
+    "doxcn5fvRAl7e1cXqsG1EvFyaRd",
+    "doxcnuBAJnRmQkIopa9nuW27sUu",
+    "doxcnlwREcd9vpxdhrh2ucKiwVh",
+    "doxcnIQQbRwr61fcLEjTPXmUvxd",
+    "doxcnoIRjXBnL3OMhptghmiMxEe",
+    "doxcnfTAXcL7ClYTUbyboh9foFd",
+    "doxcndC5AlsGvjl7WG3YDz1JRgZ",
+    "doxcnw0pcROu0dKbLObiWZELh4V",
+    "doxcn6LI65NxK633An4cCyrKu7g",
+    "doxcnDFu9hIhfWE9l1uxX2iMV0e",
+    "doxcniarqnI8WErZ4hTTyu4hXce",
+    "doxcnzO3It1v1O5P3b0GT7cODfg",
+    "doxcnC3YZtB8KSwausYDnBX58Vc",
+    "doxcnkrxD1sfn6BGE7GifA725Md",
+    "doxcnvl6XB3S3dgEeoZU4c7iGYg",
+    "doxcnsKOFgy2vSux0coPjz8LKW7",
+    "doxcnLCmCiZ8dpMu1McW6a8MmCd",
+    "doxcn6dKYJ4scgQGCIyBbO8JhBf",
+    "doxcnpwpph7Xko02MvaRS9mDsYg",
+    "doxcn8vbLnVn4Mz10tUb7IjTHih",
+    "doxcnEC2nDFSWtdAr2H89NsYOik",
+    "doxcnt9aMTkXXgjXUTnzBZ3txrv",
+    "doxcnYUeo1XmBBNBbNnM5Fa7VEf",
+    "doxcnimebFBtxSB1CoA09vHUTAh",
+    "doxcnXj5EZQMd8zg7U18NVTOycg",
+    "doxcnOHOBQnakmg4oWjjyMu5I1d",
+    "doxcnB4HqXpdstbEAmDCr8H2uZe",
+    "doxcnntZmJLytAYkeS3JvUjC8wb",
+    "doxcnrR6qg7efnQ4vGvwsEUqzQf",
+    "doxcnHwueOmfYfs0KXODihvseqf",
+    "doxcnaUcKVvuCPsFW9z9xGYvHMc",
+    "doxcndiu3gqNomkdYjuBe71bEyh",
+    "doxcnRaPuoYF1mdufiV3rItaiOd"
+   ],
+   "align": "",
+   "text": {
+    "0": "第2章-面向对象基础-封装、继承、静态"
+   },
+   "runs": {
+    "0": "*0+8*1+2*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnHGPIA1BRs75iy4gd55q6mb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "this关键字用于在方法中调用本对象的成员属性"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnUiamJ9Kbf7KE0ixfwK1nsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java是一种面向对象的编程语言，面向对象编程是一种编程思想，它把 “现实世界中的事物” 抽象成程序中的 “对象”，通过对象的 “属性”和 “行为”来组织代码"
+   },
+   "runs": {
+    "0": "*0+1s*0*1+a*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcntzOu0qIK0wR6Y9NljBNvXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是垃圾回收（GC）的主要区域（“GC 堆” 由此得名）。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnHSfjNQWUn4f098nYCZfu7f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "一个类中，如果没有任何的构造方法，Java会自动生成一个无参构造"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnQnjuSYVHOxEA0nAJIzTWEd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握对象的创建格式,以及使用对象的格式"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcndXRAoVR3YqYChzJrdAViee": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "使用private关键字修饰成员变量（private修饰的成员仅仅能在当前类内部访问，不能被其它类访问）"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+7*0+17"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnIoQlEqvc7kAAvyQydPHgKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标准的封装数据的类叫做JavaBean, 而JavaBean的的制作有如下要求："
+   },
+   "runs": {
+    "0": "*0*1+k*0+k"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcndiu3gqNomkdYjuBe71bEyh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    静态修饰成员方法的使用场景:\n        在做工具类的时候使用\n    什么是工具类???\n        类中没有普通的成员变量,因为没有普通的成员变量,所以不需要创建 对象\n        如果遇到这种情况, 请你将所有的方法都定义成静态方法, 方便调用\n     Math工具类:\n          static  int abs(数字);  求一个数的绝对值\n          static  double ceil(数字); 向上取整\n          static  double floor(数字); 向下取整\n          static  double pow(a,b); 求a的b次幂\n          static  long round(数字) 四舍五入\n */\npublic class Test {\n\n    public static void main(String[] args) {\n\n        //求一个数的绝对值\n        int abs = Math.abs(100);\n        System.out.println(abs);\n\n        //向上取整和向下取整\n        double ceil = Math.ceil(10.99999999);\n        System.out.println(ceil);\n        double floor= Math.floor(10.99999999);\n        System.out.println(floor);\n\n        //求a的b次幂\n        double pow = Math.pow(2, 3);\n        System.out.println(pow);\n\n        // 四舍五入\n        long round = Math.round(3.5);\n        System.out.println(round);\n    }\n \n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+i*0|1+1*0*1+i*0|1+1*0*1+d*0|1+1*0*1+16*0|1+1*0*1+14*0|1+1*0*1+d*0|1+1*0*1+14*0|1+1*0*1+13*0|1+1*0*1+14*0|1+1*0*1+15*0|1+1*0*1+11*0|1+1*0*1+3*0|5+1w*0+a*0*1+8*0|1+1*0+n*0*1+3*0|1+7*0+f*0*1+3*0|4+2a*0+f*0*1+3*0|1+g*0+f*0*1+5*0+7*0*1+5*0|1+f*0+f*0*1+3*0+9*0*1+5*0|2+4*0+a*0*1+6*0|1+1*0+q*0*1+3*0|1+8*0+f*0*1+3*0|2+g*0+a*0*1+5*0|1+1*0+q*0*1+5*0|1+7*0+f*0*1+3*0|3+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvFEe7Nlxti08vXmhlbdpdf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 子类构造器"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn1sgYgYwIMcpnXe2Yjespye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用对象的语法格式如下:"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnR8fE8fVY4qCQCk1aoXR7Tc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子类方法中访问变量和方法时，遵循 “就近原则”，访问顺序：子类局部范围 → 子类成员范围 → 父类成员范围，若父类中仍无则编译报错"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnii7NkYF8HuuNvmk3OssLfL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解super关键字和this关键字的区别"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnN4gFUV59DSGibntKkLi2ee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类与对象的关系: 类是创建对象的模版，对象是类的具体实现 ,但是java必须先定义类, 也就是先定义模版, 然后根据模版产生对象才行"
+   },
+   "runs": {
+    "0": "*0*1+1u"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnXj5EZQMd8zg7U18NVTOycg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用静态方法来设计工具类有啥好处？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn6EqRfJ9dNdSU1aqNRpsyAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.程序员类Coder 属性： 姓名name 工号id 工资salary 行为： 工作work()"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnZtwMjwufsE7MluiQYi0qZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们经常在子类构造器中调用父类的有参构造器给父类传递参数来完成父类对象的初始化"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnaUcKVvuCPsFW9z9xGYvHMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实JDK也是给我们定义很多工具类来使用, 其中Math是跟数学有关的工具类, 那么既然是工具类,那么访问格式就是通过类名访问即可, 例如:"
+   },
+   "runs": {
+    "0": "*0+1n*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcngMGt99VOESHQD4tMjAtJLD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们采用继承的时候一定要满足is a是其中一种的时候在继承, 所以这里不能让经理去继承程序员,而且给经理和程序员找一个共同的父类才行"
+   },
+   "runs": {
+    "0": "*0+c*0*1+6*0+h*0*2+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnkMgd67jgaP666TyvNkKMDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意细节:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnt9aMTkXXgjXUTnzBZ3txrv": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 工具类"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnG2pFhLG5RzXHOWxnplyNTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构造器赋值和Setter方法赋值的比较："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn0gagUmXslQP3Ka7GsLaFHe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "综合案例"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnSN2nN3lvPqU93W2dWdE2Dg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态变量(也叫类变量)：有static修饰，属于类，在计算机里只有一份，会被类的全部对象共享，推荐使用类名.变量名访问"
+   },
+   "runs": {
+    "0": "*0+1f*0*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnvl6XB3S3dgEeoZU4c7iGYg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标:\n        理解static修饰成员变量的特点\n    结论: 成员变量一旦被static修饰, 那么这个变量随着类的字节码的加载而加载, 在堆中的静态区中初始化, 而且只会初始化一次数据\n         被这个类的所有的对象所共享,支持 \"类名.静态变量\" 的访问\n    使用场景:\n         不要滥用, 只有当你的数据是给所有对象所共享的时候你在使用,否则请不要用!!!\n */\npublic class Test {\n\n    public static void main(String[] args) {\n        /*\n        Student.name = \"张三\"; //不能访问 ,实例变量不能通过类名访问\n\n        Student s1  = new Student();\n        Student s2  = new Student();\n        Student s3  = new Student();\n        s1.name = \"梅军建\";\n        System.out.println(s1.name); // 实例变量属于每一个对象, 只有s1可以取到刚才设置的值\n        System.out.println(s2.name); // 实例变量属于每一个对象,只有s1可以取到刚才设置的值\n        System.out.println(s3.name);// 实例变量属于每一个对象,只有s1可以取到刚才设置的值\n        */\n        // 静态变量支持类名访问\n        Student.nationality = \"中华人民共和国\";\n\n        Student s1 = new Student();\n        s1.name = \"张三\";\n        Student s2 = new Student();\n        s2.name = \"李四\";\n        // 静态变量被这个类所有对象所共享\n        System.out.println(s1.nationality);\n        System.out.println(s2.nationality);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+7*0|1+1*0*1+p*0|1+1*0*1+1y*0|1+1*0*1+13*0|1+1*0*1+9*0|1+1*0*1+1c*0|1+1*0*1+3*0|4+1v*0+8*0*1+2*0|1+1*0+8*0*1+15*0|2+2*0*1+10*0|1+1*0*1+10*0|1+1*0*1+10*0|1+1*0*1+o*0|1+1*0*1+1v*0|1+1*0*1+1u*0|1+1*0*1+1t*0|1+1*0+8*0*1+2*0|2+n*0*1+8*0+8*0*1+c*0|7+4h*0+f*0*1+3*0+c*0*1+b*0|1+3*0+f*0*1+3*0+c*0*1+b*0|2+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIQQbRwr61fcLEjTPXmUvxd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        //1.创建Manager对象使用\n        Manager manager = new Manager();\n        manager.setName(\"林青霞\");\n        manager.setSalary(5000);\n        manager.setId(1001);\n        manager.setBonus(5000);\n        manager.work();\n\n        //2.采用有参构造创建经理对象\n        Manager manager1 = new Manager(\"梅军建\", 1002, 5000000, 5000000);\n        manager1.work();\n        //3.创建程序员对象使用\n        Coder coder = new Coder();\n        coder.setName(\"张学友\");\n        coder.setSalary(5000);\n        coder.setId(1003);\n        coder.work();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1u*0+8*0*1+h*0|1+1*0*1+8*0|7+54*0+8*0*1+g*0|1+1*0*1+8*0|2+2g*0+8*0*1+d*0|1+1*0*1+8*0|6+3z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSsyqCxzYmKuY7mnfDMY1df": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDK 7 及之前：称为 “永久代（PermGen）”，物理上属于堆，有固定大小限制。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnTEssXlfMCUkTUsT0yW4B9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "继承的最大好处是可以抽取子类中公共代码到父类中，这样就可以减少重复代码的书写"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnWn2sZl1kuEOsf7NmfLyDll": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "堆（Heap）"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4g38yeHf6JjL3CgodT5GGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实例变量：无static修饰，属于每个对象，必须使用对象名.变量名访问"
+   },
+   "runs": {
+    "0": "*0+q*0*1+7*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnXJmGHYpN9Qgzh6lS24vind": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法区（Method Area）"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpwpph7Xko02MvaRS9mDsYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实例方法：无static修饰，必须使用对象名.方法名访问"
+   },
+   "runs": {
+    "0": "*0+j*0*1+7*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnu3JGkU6tWMLcnRiQrVmgXb": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.d_继承;\n\n/*\nJava中继承的特点\n    1. Java只支持单继承，不支持多继承（A extends B,C），但是支持多层继承（A extends B    B extends C）\n    2. Object类是Java中所有类的祖宗类，我们写的任何一个类，都是Object的子类或子孙类\n    也就是说：java中所有的类都直接或间接的继承Object类（只要我们的类不明确使用extends继承类，那么它就默认继承Object）\n*/\npublic class Demo3 {\n    public static void main(String[] args) {\n        //创建F的对象\n        F f = new F();\n        //F的方法\n        //1. 我们创建的任意一个对象, 都可以直接使用Object类中提供的方法\n        //2. toString是用来显示当前类名的一个方法\n        //3. 如果我们直接去打印一个对象, 打印的时候就会默认调用toString\n        System.out.println(f.toString());//打印出当前类名@内存地址标识\n        System.out.println(f);\n    }\n}\n\n//如果一个类, 它不明确的声明自己继承谁, 那么它就会继承Object\nclass D {\n}\n\n//如果一个类, 它已经明确说明了继承谁, 那么Java编译器就不会给他添加继承Object语法 这种情况相当于间接的继承了Object\nclass E extends D {\n}\n\nclass F extends E {\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+a*0|1+1*0*1+24*0|1+1*0*1+1h*0|1+1*0*1+20*0|1+1*0*1+2*0|3+1v*0+8*0*1+8*0|1+1*0*1+8*0|1+f*0+8*0*1+6*0|1+1*0*1+1a*0|1+1*0*1+z*0|1+1*0*1+1b*0|1+1*0*1+8*0+7*0*1+3*0+n*0*1+g*0|1+1*0*1+8*0+7*0*1+3*0|4+m*0*1+10*0|4+e*0*1+1w*0|5+18*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnB4HqXpdstbEAmDCr8H2uZe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "工具类没有创建对象的需求，建议将工具类的构造器进行私有"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnllYrTYRCQQwzgYAlTSBxLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在继承体系下，子类的所有构造器，在执行自身逻辑前，都会先调用父类的构造器（默认调用无参构造器）"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnndSZfNZuUQiKWvaLBBw3Ne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如现实中的 “学生”，在程序中可抽象为 “Student 对象”，属性有姓名、年龄、成绩等，行为有学习、考试等"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcn9uKpW8hrAscYPVGuVKO0Xd": {
+   "type": "callout",
+   "children": [
+    "doxcngMGt99VOESHQD4tMjAtJLD"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "doxcn5hf86OwFP0EUkYWnyWACLb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Object类是Java中所有类的祖宗类，我们写的任何一个类，都是Object的子类或子孙类"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnEC2nDFSWtdAr2H89NsYOik": {
+   "type": "callout",
+   "children": [
+    "doxcnwHxoufMLHorCTQKWScdVmf",
+    "doxcny5H6flqDxkg20Ht0jD3TQh",
+    "doxcnYXkcy4qDyWZBiK6WNsoUbh"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "doxcnQiL7eGC4EjzKzC9UkuX0ES": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当子类觉得从父类中继承到的某个方法不好用，或者无法满足自己的需求时，就可以对这个方法进行重写"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnU4QtuvsZxsxzSwyFJd6wFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "方法没有返回值，也不能使用void修饰"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnhQKsekkgXlSq894hU2YsMf": {
+   "type": "image",
+   "align": "left",
+   "src": "7938a884aba42c58a5d06c4b.webp",
+   "width": 1381,
+   "height": 539,
+   "caption": {}
+  },
+  "doxcnr6O10trM6PIH8BXWWTdOAe": {
+   "type": "bullet",
+   "children": [
+    "doxcnvXA4weBL5PI4rasH8kbPsg",
+    "doxcnC7xoi2ggw81vrr3HOvqdgd",
+    "doxcnQqhmX1RXZw9kHXpBA8XwBe"
+   ],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnxOFslIx06kFXu4t5ml517b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：存储类信息（如类的结构、字段、方法、接口）、即时编译器（JIT）编译后的代码等。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcn4rjE6sAK0wAoBY9DsE4Fug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "public class 类名{\n    //属性 --> 使用成员变量来记录\n    //行为 --> 使用成员方法来描述\n}"
+   },
+   "runs": {
+    "0": "*0*1+g*0|1+1*0*1+m*0|1+1*0*1+m*0|1+1*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn0jHKwnIzbaARRh40Nn7Axb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " (当然这个格式后期会完善, 这里只是简单记忆):"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn6dKYJ4scgQGCIyBbO8JhBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态方法(也叫类方法)：有static修饰，推荐使用类名.方法名访问"
+   },
+   "runs": {
+    "0": "*0+q*0*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnI70l9DbrO5CrNQx9UlWzsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中前两个我们都见过， 我们来研究一下第三个， 隐藏成员变量，提供公共访问方式， 提高数据的安全性的实现步骤："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnqe5t4ZU8pQaRg3I2U0jG71": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "名字为xxx的经理,工资为xxx,工号为xxx,奖金为xxx,正在工作"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnuBAJnRmQkIopa9nuW27sUu": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Manager extends Employee {\n\n\n    //必须手动给定无参构造,子类无参访问父类的无参\n    public Manager(){\n        super();\n    }\n    //给定有参构造, 子类的满参访问父类的满参\n    public Manager(String name, int id, double salary, int bonus){\n        super(name, id, salary);\n        this.bonus = bonus;\n\n    }\n\n    //定义额外的属性: 奖金\n    private int bonus;\n\n    public int getBonus() {\n        return bonus;\n    }\n    public void setBonus(int bonus) {\n        this.bonus = bonus;\n    }\n\n    //重写\n    @Override\n    public void work() {\n        System.out.println(\"名字为\"+super.getName()+\"的经理,工资为\"+getSalary()+\",工号为\"+getId()+\",奖金为\"+this.bonus+\",正在工作\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+16*0+4*0*1+o*0|1+1*0*1+4*0|3+15*0+4*0*1+m*0|1+1*0*1+4*0|6+3o*0+4*0*1+d*0|1+1*0*1+4*0|9+45*0+4*0*1+4*0|1+1*0*1+4*0|2+z*0+f*0*1+3*0|2+2u*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn08d1avmVXzsXxQMvj8xSTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "}"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnQqhmX1RXZw9kHXpBA8XwBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果线程执行的是 native 方法，计数器值为undefined（因为 native 方法由本地系统执行，不对应字节码）。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+9*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlt6FIcNhjnaNQlGJSHa0cc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "虚拟机栈（VM Stack）"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcns8YEvChAmt76V1EXLNH6cq": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "比如将重复的步骤封装成方法可以重复调该方法， 提高代码的复用性"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnvJ8Sn3zNYFxcQ9wRl98SMh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.d_继承;\n\n/*\n继承的好处:\n    提高代码的复用性(将多个类中的重复代码向上抽取到父类中)\n\n案例需求:\n    现在需要设计两个实体类,分别是:\n        教师(Teacher), 属性有: name、age、skill(技能)\n        学生(Student), 属性有: name、age、hobby(爱好)\n    请使用继承的思想，设计出类，并创建对象\n\n案例提示：\n    一共需要设计几个类，有没有相同的属性可以抽取到父类\n        父类：\n            Person 属性： name age\n        子类：\n            Teacher 属性： skill\n            Student 属性： hobby\n*/\npublic class Demo2 {\n\n    public static void main(String[] args) {\n        //1. 创建Teacher\n        Teacher teacher = new Teacher();\n        //2. set方式赋值\n        teacher.setName(\"张老师\");\n        teacher.setAge(30);\n        teacher.setSkill(\"唱歌\");\n        //3. 打印\n        System.out.println(teacher.getName());\n        System.out.println(teacher.getAge());\n        System.out.println(teacher.getSkill());\n\n        //学生\n        //1. 创建Student\n        Student student = new Student();\n        //2. set方式赋值\n        student.setName(\"张铜学\");\n        student.setAge(20);\n        student.setHobby(\"玩游戏\");\n        //3. 打印\n        System.out.println(student.getName());\n        System.out.println(student.getAge());\n        System.out.println(student.getHobby());\n    }\n\n}\n//教师(Teacher), 属性有: name、age、skill(技能)\n//学生(Student), 属性有: name、age、hobby(爱好)\n\n//定义父类\nclass Person {\n    private String name;\n    private int age;\n\n    public String getName() {\n        return name;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    public int getAge() {\n        return age;\n    }\n\n    public void setAge(int age) {\n        this.age = age;\n    }\n}\n\n//定义子类\nclass Teacher extends Person {\n    private String skill;\n\n    public String getSkill() {\n        return skill;\n    }\n\n    public void setSkill(String skill) {\n        this.skill = skill;\n    }\n}\n\n//定义子类\nclass Student extends Person {\n    private String hobby;\n\n    public String getHobby() {\n        return hobby;\n    }\n\n    public void setHobby(String hobby) {\n        this.hobby = hobby;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+6*0|1+1*0*1+w*0|2+2*0*1+5*0|1+1*0*1+k*0|1+1*0*1+18*0|1+1*0*1+18*0|1+1*0*1+n*0|2+2*0*1+5*0|1+1*0*1+t*0|1+1*0*1+b*0|1+1*0*1+v*0|1+1*0*1+b*0|1+1*0*1+t*0|1+1*0*1+t*0|1+1*0*1+2*0|4+1w*0+8*0*1+e*0|1+1*0*1+8*0|1+x*0+8*0*1+c*0|1+1*0*1+8*0|3+2c*0+8*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0|1+t*0+f*0*1+3*0|1+s*0+f*0*1+3*0|2+v*0+8*0*1+4*0|1+1*0*1+m*0|1+1*0*1+8*0|1+x*0+8*0*1+c*0|1+1*0*1+8*0|3+2d*0+8*0*1+7*0|1+1*0*1+8*0+7*0*1+3*0|1+t*0+f*0*1+3*0|1+s*0+f*0*1+3*0|4+13*0*1+12*0|1+1*0*1+12*0|2+2*0*1+6*0|m+8p*0*1+6*0|1+1*0+u*0*2|1+1*0|b+4l*0*1+6*0|1+1*0+u*0*2|1+1*0|9+4i*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCSVAvbo9VfXaL2sis33Zgc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法返回地址（方法执行完后回到调用处的地址）。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnYXkcy4qDyWZBiK6WNsoUbh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实例方法中既可以访问静态的变量和方法，也可以访问非静态的变量和方法"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnbyYrN3vvxOguT1qF130sXb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnf89mKmtOMJVv7tTNOv8sdq": {
+   "type": "bullet",
+   "children": [
+    "doxcnHrOQGNYJv81fpVXqJHhVpc",
+    "doxcnC5W9LIDDc07WkZFFl3oVob"
+   ],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnTLtfqoLwPIxq5yNnWwVVCh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 继承的好处"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkSg8p6fdWJrAAvfQ9eKeZf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "重写后，方法的访问会遵循就近原则，就是优先使用本类中的方法，本类中没有再去父类中找"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnrfCWdFogXmENAo2CY1v9Ub": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "new关键字用于创建对象, 一个类可以创建多个对象"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnBa3OyYZMGN4TZ2VtPfRiWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是一个对象的属性如果有很多，这样就比较麻烦，那下面我们来学习另外一种给对象属性赋值的方式--构造器"
+   },
+   "runs": {
+    "0": "*0+1b*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn8vbLnVn4Mz10tUb7IjTHih": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.h_static;\n\n/*\n成员变量按照有无static修饰，分为两种:\n    静态方法：有static修饰，推荐使用类名.方法名访问\n    实例方法：无static修饰，必须使用对象名.方法名访问\n*/\npublic class Demo2 {\n    public static void main(String[] args) {\n        //需求1: 类方法调用\n        Teacher.printHello();\n\n        //需求2: 实例方法调用\n        Teacher teacher = new Teacher();\n        teacher.printHelloWorld();\n    }\n}\nclass Teacher {\n    //编写一个类方法(使用static修饰方法)打印hello\n    public static void printHello(){\n        System.out.println(\"Hello\");\n    }\n\n    //编写一个实例方法(不使用static修饰方法)打印HelloWorld\n    public void printHelloWorld(){\n        System.out.println(\"HelloWorld\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+v*0*1+2*0|1+1*0*1+m*0|1+1*0*1+v*0|1+1*0*1+w*0|1+1*0*1+2*0|3+1v*0+8*0*1+c*0|1+1*0*1+8*0+8*0*1+a*0|2+5*0+8*0*1+d*0|1+1*0*1+8*0|5+2k*0+4*0*1+u*0|1+1*0*1+4*0|1+x*0+f*0*1+3*0|3+q*0+4*0*1+11*0|1+1*0*1+4*0|1+v*0+f*0*1+3*0|2+u*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAndLGbj53DywqI1G9rgnAf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "定义类，在类中定义属性和方法,语法格式如下:"
+   },
+   "runs": {
+    "0": "*0*1+3*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnCYWamGLsIcdrN5BBWIMOkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构造器，又叫构造方法，用于在创建对象时给对象属性赋值，它有下面几个特点"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnJIWnwA999Nv6hVL9YJDIWw": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 继承的特点"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcna9sLgcEqTwPeEWlLpTJ7Oh": {
+   "type": "bullet",
+   "children": [
+    "doxcnSsyqCxzYmKuY7mnfDMY1df",
+    "doxcnqc08QB16FK4odRu1ksqvNg"
+   ],
+   "align": "",
+   "text": {
+    "0": "版本差异："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn0QvNR64RwYd50MxmwXWoEd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：存储 Java 对象实例（几乎所有的对象和数组都在这里分配内存）包含常量、静态变量等，是 JVM 管理的内存中最大的一块。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnLCmCiZ8dpMu1McW6a8MmCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成员方法按照有无static修饰，分为两种:"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnCSUWRDu7k9oJpVprjV4UXw": {
+   "type": "callout",
+   "children": [
+    "doxcnPvKwyw711xotheJ4dddaVc"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnk7eNEa8K2sHq70LWPPf6Re": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用类创建对象，给对象的属性赋值，然后调用对象的方法, 创建对象的语法格式如下:"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1*0*1+8*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpu55gHKmxeGR72GD9nYQic": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在当前类中提供public修饰的getter方法来获取属性的值"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+6*0+3*0*1*2+8*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnsKOFgy2vSux0coPjz8LKW7": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 修饰成员方法"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnTdd08CEtOi6HVh529bSmJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成对属性的封装提高属性的安全性"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcndib4Y9m9GyPSQ5WgmgaEEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "强行访问子类的成员： this"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnrrACc4tqrk3OwdleeUAwId": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "本地方法栈（Native Method Stack）"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAbmsOq8KWB8dCQG6S7DZyh": {
+   "type": "image",
+   "align": "center",
+   "src": "35d021caa7ee2525d2fed98c.png",
+   "width": 531,
+   "height": 356,
+   "caption": {}
+  },
+  "doxcnhTCY1WCXvonVcsXYC9nJud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析以下需求并实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnbh1Z0LEISf6h0p2D3Gh2cd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRaPuoYF1mdufiV3rItaiOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpcd00kO54ycKv1tQBvZ6rg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "面向对象基础"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn0XWd5pO9wcwrRLlEOlgMCh": {
+   "type": "callout",
+   "children": [
+    "doxcn4rjE6sAK0wAoBY9DsE4Fug"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "doxcnWjRBLWgek7xaNOnYSBb7Wc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果父类没有无参数构造器，则我们必须在子类构造器的第一行手写super(….)，指定去调用父类的有参数构造器"
+   },
+   "runs": {
+    "0": "*0+u*0*1+9*0+f"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnlnXzGif3UAb7rhJc8L1hQb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在我们自己的类中重写Object类的toString方法来展示对象中的属性"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnpvFRrTqKSJQsAo6BWKHwyc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作数栈（方法执行时的临时数据栈）。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnw0pcROu0dKbLObiWZELh4V": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 修饰成员变量"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn5fvRAl7e1cXqsG1EvFyaRd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    存放共性的属性和行为:\n        属性: 姓名, 工号, 工资\n        行为: 工作\n */\npublic class Employee {\n    //属性\n    private String name;\n    private int id;\n    private double salary;\n    //行为\n    public void work(){}\n\n\n    public Employee() {\n    }\n\n    public Employee(String name, int id, double salary) {\n        this.name = name;\n        this.id = id;\n        this.salary = salary;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    public int getId() {\n        return id;\n    }\n\n    public void setId(int id) {\n        this.id = id;\n    }\n\n    public double getSalary() {\n        return salary;\n    }\n\n    public void setSalary(double salary) {\n        this.salary = salary;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+f*0|1+1*0*1+m*0|1+1*0*1+e*0|1+1*0*1+3*0|2+p*0+4*0*1+4*0|1+1*0*1+4*0|3+1w*0+4*0*1+4*0|1+1*0*1+4*0|z+g4*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnC7xoi2ggw81vrr3HOvqdgd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是 JVM 中唯一不会抛出OutOfMemoryError的区域。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+g*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnxIH76YTJn0dNOal6qCN83s": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当我们用new关键字创建对象时，给对象中的成员变量赋初始值"
+   },
+   "runs": {
+    "0": "*0+4*0*1+3*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5RftfwgC1uQDiuKWQgBzab": {
+   "type": "grid_column",
+   "children": [
+    "doxcnAbmsOq8KWB8dCQG6S7DZyh"
+   ]
+  },
+  "doxcnHwueOmfYfs0KXODihvseqf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Math工具类的介绍"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnLu3TCcb7kGyTbrwQhlF3mf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.b_封装;\n\n/*\n封装是面向对象的三大特征之一（封装、继承、多态），它的核心思想是：隐藏对象的内部细节，只对外暴露安全的访问接口\n    1. 使用private关键字修饰成员变量（private修饰的成员仅仅能在当前类内部访问，不能被其它类访问）\n    2. 在当前类中提供public修饰的setter方法来对属性进行赋值，当然在这个方法中就可以添加校验的逻辑，这是封装保证数据安全的关键\n    3. 在当前类中提供public修饰的getter方法来获取属性的值\n*/\nclass Student {\n    // 1. 使用private关键字修饰成员变量\n    private String name;\n    private int age;\n    private double score;\n\n    //2. 在当前类中提供public修饰的setter方法来对属性进行赋值，当然在这个方法中就可以添加校验的逻辑，这是封装保证数据安全的关键\n    public void setName(String name) {\n        // 校验：姓名不能为null或空字符串\n        if (name != null && !name.equals(\"\")) {\n            this.name = name; // this.name指当前对象的name属性，避免与参数名冲突\n        } else {\n            System.out.println(\"姓名不能为空！\");\n        }\n    }\n\n    public void setAge(int age) {\n        if (age >= 0 && age <= 150) {\n            this.age = age;\n        } else {\n            System.out.println(\"年龄必须在0-150之间！\");\n        }\n    }\n\n    public void setScore(double score) {\n        if (score >= 0 && score <= 100) {\n            this.score = score;\n        } else {\n            System.out.println(\"成绩必须在0-100之间！\");\n        }\n    }\n    \n    //3. 在当前类中提供public修饰的getter方法来获取值\n    public String getName() {\n        return this.name;\n    }\n\n    public int getAge() {\n        return this.age;\n    }\n    \n    public double getScore() {\n        return this.score;\n    }\n\n    // 方法：描述行为\n    public void study() {\n        System.out.println(this.name + \"正在学习Java！\");\n    }\n\n    public void takeExam() {\n        System.out.println(this.name + \"参加考试，成绩是\" + this.score + \"分！\");\n    }\n}\n\npublic class Demo1 {\n    public static void main(String[] args) {\n        Student s1 = new Student();\n        s1.setName(\"张三\");//s1.name = \"张三\";\n        s1.setAge(18);//s1.age = 18;\n        s1.setScore(92.5);//s1.score = 92.5;\n        s1.study();\n        s1.takeExam();\n        \n        //单独获取属性值\n        System.out.println(s1.getName());\n        System.out.println(s1.getAge());\n        System.out.println(s1.getScore());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+1j*0|1+1*0*1+1n*0|1+1*0*1+20*0|1+1*0*1+12*0|1+1*0*1+2*0|2+h*0+4*0*1+o*0|1+1*0*1+4*0|4+1x*0+4*0*1+1y*0|1+1*0*1+4*0|1+z*0+8*0*1+k*0|1+1*0*1+8*0*2+13*0|1+1*0*2+u*0*1*2+x*0|1+1*0*1*2+8*0*2+8*0|1+1*0*2+j*0*1*2+3*0*2+k*0|1+1*0*2+9*0|4+16*0+8*0*2+t*0|1+1*0*2+r*0|1+1*0*2+g*0|1+1*0*2+j*0*1*2+3*0*2+q*0|1+1*0*2+9*0|7+3w*0+j*0*1+3*0|4+1c*0+4*0*1+x*0|1+1*0*1+4*0|c+56*0+4*0*1+a*0|1+1*0*1+4*0|1+m*0+f*0*1+3*0|4+1z*0+f*0*1+3*0|7+4l*0+p*0*1+h*0|1+1*0*1+8*0+e*0*1+e*0|1+1*0*1+8*0+i*0*1+i*0|1+1*0*1+8*0|3+18*0+8*0*1+9*0|1+1*0*1+8*0+7*0*1+3*0|1+o*0+f*0*1+3*0|1+n*0+f*0*1+3*0|2+v*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSEsf7mB27wgaNco7U0FG04": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上面的案例中，我们发现如果要给一个对象的属性赋值，就要调用对象的setter方法"
+   },
+   "runs": {
+    "0": "*0+x*0*1*2+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcndxsEvBxdH5ZXyi2LmZioDh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "强行访问父类的成员： super"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnFsyaTvYZNh1nqlALjm5lag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是如果我们要想明确指定访问哪个范围中的变量或方法时，可以使用下面两个关键字："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnwHxoufMLHorCTQKWScdVmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnHrOQGNYJv81fpVXqJHhVpc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程私有，具体实现依赖 JVM（如 HotSpot 将虚拟机栈和本地方法栈合并实现）。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnlwREcd9vpxdhrh2ucKiwVh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Coder extends Employee{\n    //子类无参访问父类的无参\n    public Coder(){\n        super();\n    }\n    //子类的满参访问父类的满参\n    public Coder(String name, int id, double salary){\n        super(name, id, salary);\n    }\n\n    @Override\n    public void work() {\n        //名字为xxx的程序员,工资为xxx,工号为xxx,正在工作\n        System.out.println(\"名字为\"+super.getName()+\"的程序员,工资为\"+getSalary()+\",工号为\"+getId()+\",正在工作\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+11*0+4*0*1+d*0|1+1*0*1+4*0|3+13*0+4*0*1+e*0|1+1*0*1+4*0|6+3l*0+8*0*1+v*0|1+1*0*1+8*0+7*0*1+3*0|2+2d*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnw6KY5aLdZi2vOZbnNaAfaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn6LI65NxK633An4cCyrKu7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "被修饰的成员属于类而非对象，随着类的加载而加载，可直接通过 “类名” 访问，无需创建对象"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnfHe8jEinVBvwB6ISgDIHFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: 创建对象的正确格式:  类名 对象名 = new 构造函数(对参数赋值); "
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnzO3It1v1O5P3b0GT7cODfg": {
+   "type": "image",
+   "align": "center",
+   "src": "8c528924b575782034951a8a.webp",
+   "width": 1899,
+   "height": 979,
+   "caption": {}
+  },
+  "doxcnNDJ7B0iH4eDaQpNYy0WEzb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "程序计数器（Program Counter Register）"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcny9jr8llkiVMC9StfprA8Ee": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "比如将多个属性封装到类中， 可以重复根据类创建N个对象， 提高代码的复用性"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcn9L2Oqh2eawoXGx2LHwWOwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnigg0q3SPgOhaktsv0K4MSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvXA4weBL5PI4rasH8kbPsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程私有，每个线程有独立的程序计数器。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnNCY1lTkNQKzTgNZr9zhLhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重写的注意事项:"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnTwvJYH60jVkszaWCQsoKJg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "属性都需要使用private修饰，并且提供公共的setter和getter方法"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnU73PKxoYists4ztcmiJN2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解并掌握成员方法中操作成员变量和局部变量,以及使用this处理同名的问题"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnpfpevgf4191iBgffGCK0nf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 继承的介绍"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnr8drlzRAs5uBNCBYpBmh6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内存不足时会抛出OutOfMemoryError。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1xhytH9MApHrKXRnuVLLoe": {
+   "type": "image",
+   "align": "left",
+   "src": "023f2029b2d10cc542f3effb.webp",
+   "width": 2350,
+   "height": 994,
+   "caption": {}
+  },
+  "doxcnYGunTErbcfwIsfkFSIHT55": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解构造函数的作用"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcna7gH1iYkKdk6zuezVYh7Hf": {
+   "type": "callout",
+   "children": [
+    "doxcnfHe8jEinVBvwB6ISgDIHFf",
+    "doxcnutVKxVO9NA6gM5YGUSeieb"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "doxcnpFYu4k7SmoFacrfeFjhkBg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "子类全部构造器的第一行代码都是 super()（写不写都有） ，它会调用父类的无参数构造器"
+   },
+   "runs": {
+    "0": "*0+o*0*1+5*0+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnFbAcIHLOD3O7dqNgNJ7clf": {
+   "type": "callout",
+   "children": [
+    "doxcnIoQlEqvc7kAAvyQydPHgKd",
+    "doxcn7vQyais865Wje24IPWM0Zf",
+    "doxcnTwvJYH60jVkszaWCQsoKJg",
+    "doxcnila3Jnjjgq6PT5r9stgE3e"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnHBrbNzbqwqnDXQ8cPs33jf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实封装的体现有很多种："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnYUeo1XmBBNBbNnM5Fa7VEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态方法最常见的应用场景是做工具类，那什么是工具类呢？"
+   },
+   "runs": {
+    "0": "*0+e*0*1+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcngKLPf36fKbAbhI2XY39pRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握继承的语法格式"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnjQUb38oKHDX8ur3y6EZwJc": {
+   "type": "grid_column",
+   "children": [
+    "doxcnCYWamGLsIcdrN5BBWIMOkb",
+    "doxcnuZEGT9d3EbjuOVgXIFI7qg",
+    "doxcnU4QtuvsZxsxzSwyFJd6wFb",
+    "doxcnxIH76YTJn0dNOal6qCN83s",
+    "doxcnHSfjNQWUn4f098nYCZfu7f",
+    "doxcnG2pFhLG5RzXHOWxnplyNTg",
+    "doxcnlm7L0KeDAFHTiP9SR5oOvc",
+    "doxcny8iOnRgLTUpJVdtl8TGIzt"
+   ]
+  },
+  "doxcnntZmJLytAYkeS3JvUjC8wb": {
+   "type": "image",
+   "align": "left",
+   "src": "900974234c0f2f4ca33b3f7e.webp",
+   "width": 713,
+   "height": 630,
+   "caption": {}
+  },
+  "doxcnuZEGT9d3EbjuOVgXIFI7qg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "方法名必须和类名保持一致"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcny5H6flqDxkg20Ht0jD3TQh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态方法中可以访问静态的变量和方法，不能访问非静态的变量和方法"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnLmpuCUNXKtGfkjBixDVskc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解static关键字修饰成员方法的使用场景"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnNXpUau35swWj0SxzT8Cmff": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 特点"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnsmteOXiukD9qBg6mv9jHGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "继承语法格式如下:"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnusehVnd7jUP4ebEnxeJ2lg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_方法重写;\n/*\n当子类觉得从父类中继承到的某个方法不好用，或者无法满足自己的需求时，就可以对这个方法进行重写\n方法重写的规则：子类重写父类中的方法必须保证方法名称、参数列表都一样\n重写的注意事项:\n    1. 重写后，方法的访问会遵循就近原则，就是优先使用本类中的方法，本类中没有再去父类中找\n    2. JVM中提供了一个注解@Override，将这个注解标在方法上，JVM会自动检查这个方法是不是一个满足重写格式的方法\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        Son son = new Son();\n        son.makeFriend();\n    }\n}\n\nclass Father{\n    //交朋友\n    public void makeFriend(){\n        System.out.println(\"正在通过写信的方式交朋友~~~\");\n    }\n}\n\nclass Son extends Father{\n    //交朋友\n    @Override\n    public void makeFriend(){\n        System.out.println(\"正在通过微信的方式交朋友~~~\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+s*0*1+2*0|1+1*0*1|4+3w*0*1+1t*0|1+1*0*1+2*0|9+41*0+4*0*1+5*0|1+1*0*1+4*0|1+q*0+f*0*1+3*0|5+1s*0+4*0*1+5*0|1+1*0*1+4*0|2+14*0+f*0*1+3*0|2+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJOAExARtkihEQ3nYZgPs0b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.g_子类构造器;\n\n/*\n子类构造器的特点\n    子类的全部构造器，都会先调用父类的构造器，再执行自己。\n\n子类构造器是如何实现调用父类构造器的：\n    默认情况下，子类全部构造器的第一行代码都是 super() （写不写都有） ，它会调用父类的无参数构造器。\n    如果父类没有无参数构造器，则我们必须在子类构造器的第一行手写super(...)，指定去调用父类的有参数构造器。\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //1. 创建子类的对象\n        Son son = new Son();\n    }\n}\n\nclass Father {\n    String name;\n//    public Father(){\n//        System.out.println(\"父类的构造器被调用了.......\");\n//    }\n\n    public Father(String name){\n        this.name = name;\n        System.out.println(\"父类的构造器被调用了.......\");\n    }\n}\n\nclass Son extends Father {\n    public Son() {\n        //默认情况下，子类全部构造器的第一行代码都是 super() （写不写都有）\n        super(\"张三\");//如果父类没有无参构造必须手动调用父类的有参数构造器才行\n\n        System.out.println(\"子类的构造器被调用了.......\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+8*0|1+1*0*1+v*0|2+2*0*1+j*0|1+1*0*1+1l*0|1+1*0*1+1o*0|1+1*0*1+2*0|3+1v*0+8*0*1+c*0|1+1*0*1+8*0|6+1q*0*1+m*0|1+1*0*1+1e*0|1+1*0*1+7*0|2+2*0*1+4*0|2+1i*0+f*0*1+3*0|6+2e*0+8*0*1+13*0|1+1*0*1+8*0+c*0*1+t*0|2+2*0*1+8*0+7*0*1+3*0|2+11*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngTfOycnKqUx2lkaK13ltvd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "比如隐藏成员变量，提供公共访问方式，提高数据的安全性"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnAWzhJr1Uu648hftUl30ECh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "继承"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnila3Jnjjgq6PT5r9stgE3e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "必须含有public的无参构造"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcndESfkmEm9S4j3YVCJcwYSd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a_面向对象基础;\n/*\n面向对象编程的基本步骤：\n    1. 定义类，在类中定义属性和方法\n    2. 使用类创建对象，给对象的属性赋值，然后调用对象的方法\n\n注意细节:\n    1. this关键字用于在方法中调用本对象的成员属性\n    2. new关键字用于创建对象, 一个类可以创建多个对象\n*/\n// 1. 定义类，在类中定义属性和方法\nclass Student {\n    // 属性（成员变量）：描述特征\n    String name;\n    int age;\n    double score;\n\n    // 方法：描述行为\n    public void study() {\n        //1. this关键字用于在方法中调用本对象的成员属性\n        System.out.println(this.name + \"正在学习Java！\");\n    }\n\n    public void takeExam() {\n        System.out.println(this.name + \"参加考试，成绩是\" + this.score + \"分！\");\n    }\n}\n\npublic class Demo1 {\n    public static void main(String[] args) {\n        //2. 使用类创建对象，给对象的属性赋值，然后调用对象的方法\n        Student s1 = new Student();\n        s1.name = \"张三\";\n        s1.age = 18;\n        s1.score = 92.5;\n        s1.study(); // 输出：张三正在学习Java！\n        s1.takeExam(); // 输出：张三参加考试，成绩是92.5分！\n\n        // 再创建一个学生对象（复用Student类）\n        Student s2 = new Student();\n        s2.name = \"李四\";\n        s2.age = 19;\n        s2.score = 88.0;\n        s2.study(); // 输出：李四正在学习Java！\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+u*0*1+2*0|1+1*0*1+c*0|1+1*0*1+l*0|1+1*0*1+x*0|2+2*0*1+5*0|1+1*0*1+u*0|1+1*0*1+w*0|1+1*0*1+2*0|1+1*0*1+k*0|2+h*0+4*0*1+g*0|1+1*0*1+4*0|4+19*0+4*0*1+a*0|1+1*0*1+4*0|1+m*0+a*0*1+q*0|1+1*0+f*0*1+3*0|4+1z*0+f*0*1+3*0|6+3l*0+8*0*1+v*0|1+1*0*1+8*0|4+2q*0+k*0*1+h*0|1+1*0*1+8*0+f*0*1+m*0|2+2*0*1+w*0|1+1*0*1+8*0|4+2q*0+k*0*1+h*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyUsYWwbl3BOMmIu83Cj3kb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.c_构造器;\n\n/*\n构造器，又叫构造方法，用于在创建对象时给对象属性赋值，它有下面几个特点\n    1. 方法名必须和类名保持一致\n    2. 方法没有返回值，也不能使用void修饰\n    3. 当我们用new关键字创建对象时，给对象中的成员变量赋初始值\n    4. 一个类中，如果没有任何的构造方法，Java会自动生成一个无参构造\n构造器赋值和Setter方法赋值的比较：\n    构造器赋值的优点是可以一次性给对象的多个属性赋值，缺点是不灵活\n    setter方法赋值的优点是可以随意选择给哪个属性赋值，缺点是代码比较繁琐\n */\nclass Student {\n    private String name;\n    private int age;\n\n    //构造器(无参)\n    public Student() {\n    }\n\n    //构造器(有参数)\n    public Student(String name, int age) {\n        this.name = name;\n        this.age = age;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public int getAge() {\n        return age;\n    }\n}\n\n//测试类\npublic class Demo1 {\n    public static void main(String[] args) {\n       \n        //使用构造器在创建对象的时候直接进行赋值\n        Student student = new Student(\"张三\", 19);\n        System.out.println(student.getName());\n        System.out.println(student.getAge());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+s*0*1+2*0|1+1*0*1+z*0|1+1*0*1+j*0|1+1*0*1+q*0|1+1*0*1+10*0|1+1*0*1+13*0|1+1*0*1+k*0|1+1*0*1+z*0|1+1*0*1+15*0|1+1*0*1+3*0|5+1s*0+4*0*1+9*0|1+1*0*1+4*0|3+q*0+4*0*1+a*0|1+1*0*1+4*0|e+5t*0*1+5*0|4+23*0+8*0*1+l*0|1+1*0*1+8*0|1+15*0+f*0*1+3*0|1+t*0+f*0*1+3*0|2+y*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniarqnI8WErZ4hTTyu4hXce": {
+   "type": "callout",
+   "children": [
+    "doxcnSN2nN3lvPqU93W2dWdE2Dg",
+    "doxcn4g38yeHf6JjL3CgodT5GGe"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "doxcnJa90cVi72Hu3XQjs1Sr2cb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "继承是面向对象的核心特性之一，它允许一个类通过extends 关键字去继承一个父类，其中被继承的类我们称为父类,  继承后当前类就可以直接使用父类中非私有的属性和方法, 当然也可以间接使用私有的属性和方法"
+   },
+   "runs": {
+    "0": "*0+n*0*1+7*0+s*0*2+18"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnSD6lmIEt9RNtnovDtuzGYf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "动态链接（指向方法区中该方法的符号引用）。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnXT4ggjWAsWPgccFdxmqSAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnXxIapP3sIQaJ8NBpAZ8HSh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握定义类的格式以及类的组成部分"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnmq7hgOiC011RIB3yqBucFe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：记录当前线程执行的字节码指令的地址（行号），CPU 切换线程时通过它恢复执行位置。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnHiXlsftjBfuS0stk56xBLd": {
+   "type": "bullet",
+   "children": [
+    "doxcnuZR2lPfrXJ0VEfg3xKbrhy",
+    "doxcnpX859g5wq7vlTzyLWYxL20",
+    "doxcnbh1Z0LEISf6h0p2D3Gh2cd"
+   ],
+   "align": "",
+   "text": {
+    "0": "细分："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn6ep3SCHupR1hrb2AdktbQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以提高代码的复用性和维护性"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnleysGAniB2Fe5AEP2oImec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.按照以上要求定义Manager类和Coder类,属性要私有,生成空参、有参构造，setter和getter方法,采用继承简化书写"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnsOzdBSjSrJd2LBaASF5wec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "名字为xxx的程序员,工资为xxx,工号为xxx,正在工作"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn4yF2MX32KgcX9hrpL4H3MU": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.f_super;\n\n/*\n子类方法中访问变量和方法时，遵循 “就近原则”\n    访问顺序：子类局部范围 → 子类成员范围 → 父类成员范围，若父类中仍无则编译报错\n但是如果我们要想明确指定访问哪个范围中的变量或方法时，可以使用下面两个关键字：\n    强行访问子类的成员： this\n    强行访问父类的成员： super\n */\npublic class Demo {\n    public static void main(String[] args) {\n        Son son = new Son();\n        son.show();\n    }\n}\n\nclass Father {\n    int num = 10;//父类成员变量\n}\n\nclass Son extends Father {\n    int num = 20;//子类成员变量\n\n    public void show() {\n        int num = 30;//子类局部变量\n        \n        //想访问到局部变量num\n        System.out.println(num);//30\n        \n        //访问到本类的成员变量num\n        System.out.println(this.num);//20\n        \n        //访问到父类的成员变量num\n        System.out.println(super.num);//10\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+n*0|1+1*0*1+19*0|1+1*0*1+13*0|1+1*0*1+j*0|1+1*0*1+k*0|1+1*0*1+3*0|9+3v*0+h*0*1+8*0|4+v*0+h*0*1+8*0|2+2*0*1+4*0|1+l*0+l*0*1+8*0|1+1*0*1+8*0|1+1*0*1+l*0|1+1*0*1+8*0+7*0*1+3*0+e*0*1+4*0|1+1*0*1+8*0|1+1*0*1+n*0|1+1*0*1+8*0+7*0*1+3*0+j*0*1+4*0|1+1*0*1+8*0|1+1*0*1+n*0|1+1*0*1+8*0+7*0*1+3*0+k*0*1+4*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBE5AK0U3wyxQcROiAsyDnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMEMla3omdzV7Ez27mJ3zgb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Eden 区：新对象优先分配到这里，大对象可能直接进入老年代（取决于 JVM 参数）。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnTpYuFxAF7sXW4EUor5EGpc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内存不足时会抛出OutOfMemoryError: Metaspace（JDK 8 及以后）。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+r*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXHTgUgc4eGScY8aVRtmYDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "public 子类 extends 父类 {"
+   },
+   "runs": {
+    "0": "*0+a*0*1*2+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnoIRjXBnL3OMhptghmiMxEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2x4kQMKOxJEBOeLrSgyYA2": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "java的内存划分"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn4GgJflSSQWMOWqjDlLvKRd": {
+   "type": "callout",
+   "children": [
+    "doxcnhTCY1WCXvonVcsXYC9nJud",
+    "doxcnSDN0coD0xDxJfgG1iKOnId",
+    "doxcn6EqRfJ9dNdSU1aqNRpsyAg",
+    "doxcnXT4ggjWAsWPgccFdxmqSAb",
+    "doxcnleysGAniB2Fe5AEP2oImec",
+    "doxcnmqpSAYUwkQs8RF2GTXryoP",
+    "doxcnKEmxVzUwmWGgjOuycR9cfV",
+    "doxcnqe5t4ZU8pQaRg3I2U0jG71",
+    "doxcnsOzdBSjSrJd2LBaASF5wec"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcnO691kOZc2F5UcuOfkD9y3g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_方法重写;\n\npublic class Demo2 {\n    public static void main(String[] args) {\n        //创建学生对象\n        Student s1 = new Student(\"张三\", 19, \"北京\");\n        Student s2 = new Student(\"张三\", 19, \"北京\");\n\n        //Object类默认提供的toString方法展示的效果: com.itheima.d_继承_方法重写.Student@3b07d329\n        //重写后的效果: Student{name='张三', age=19, address='北京'}\n        System.out.println(s1.toString());\n\n        //Object类默认提供的equals方法是按照两个对象的内存地址来判断两个对象是否相等\n        //重写后的效果: 根据属性值判断两个对象的属性是否相同\n        System.out.println(s1.equals(s2));\n    }\n}\n\nclass Student extends Object{\n    private String name;\n    private int age;\n    private String address;\n\n    public Student() {\n    }\n\n    public Student(String name, int age, String address) {\n        this.name = name;\n        this.age = age;\n        this.address = address;\n    }\n\n    @Override\n    public boolean equals(Object obj) {\n        //判断两个对象是否相同\n        if(this == obj){\n            return true;\n        }\n        //判断obj是不是Student类型\n        if(obj instanceof Student){\n            //向下转型\n            Student s = (Student) obj;\n            //判断属性是否相同\n            return this.name.equals(s.name) && this.age == s.age && this.address.equals(s.address);\n        }\n        return false;\n    }\n\n    @Override\n    public String toString() {\n        return \"Student{\" +\n                \"name='\" + name + '\\'' +\n                \", age=\" + age +\n                \", address='\" + address + '\\'' +\n                '}';\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+2n*0+8*0*1+8*0|1+1*0*1+8*0|3+2l*0+8*0*1+1x*0|1+1*0*1+1m*0|1+1*0*1+8*0+7*0*1+3*0|2+q*0+8*0*1+19*0|1+1*0*1+10*0|1+1*0*1+8*0+7*0*1+3*0|k+ab*0+8*0*1+c*0|1+1*0*1+8*0|3+1g*0+8*0*1+j*0|1+1*0*1+8*0|1+s*0+c*0*1+6*0|1+1*0*1+c*0|1+r*0+c*0*1+a*0|1+1*0*1+c*0|d+9q*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvdt2RRolDWYNKwj4OWKAkg": {
+   "type": "callout",
+   "children": [
+    "doxcnmK5z6MUfGWIvYOnZf9gKBg"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "doxcnDFu9hIhfWE9l1uxX2iMV0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成员变量按照有无static修饰，分为两种:"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcniKxyMOWf4WEvSepALnTTXg": {
+   "type": "bullet",
+   "children": [
+    "doxcn6adEgtB6dLje4grBXPdc1g",
+    "doxcnpvFRrTqKSJQsAo6BWKHwyc",
+    "doxcnSD6lmIEt9RNtnovDtuzGYf",
+    "doxcnCSVAvbo9VfXaL2sis33Zgc"
+   ],
+   "align": "",
+   "text": {
+    "0": "栈帧包含："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmqpSAYUwkQs8RF2GTXryoP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.定义测试类,在main方法中创建该类的对象并给属性赋值"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn1U83xZHP5LWXRF8b833Q1c": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 方法重写"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  }
+ }
+}

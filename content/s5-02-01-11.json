@@ -1,0 +1,2418 @@
+{
+ "page": "XmypdHbtuoAlBrxDyGncMDNOnde",
+ "blocks": {
+  "JZGedWmXsoDsqTxr0uccpqTjn7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握满载阈值控制（98% 接近满载提前终止）与跳过计数器的使用场景"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Jekad2n0MouUjRxmpmecRFiLncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的学习，已经可以将相同转运节点的运单合并，合并之后就需要进行调度计算，按照车辆的运力生成运输任务，以及司机的作业单，这样的话就可以进入到司机与车辆的运输环节了。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "Ms45dOez6oOUVExgDTYcH37Snqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "循环消费Redis中zset队列中的运单，需要考虑到车辆的运力："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Ea2jd38p8oUxZvx2UZxce4oFnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：完成本节课中所编写的业务代码。"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EuuKdsrBboFnHtxj5q9cmht2n7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说，调度是站在车辆角度推进的。"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HaM6d54fHoyjxaxAhYWcTuzDnNb": {
+   "type": "image",
+   "align": "",
+   "src": "550d8dc4a9b7d96ef59d9136.webp",
+   "width": 600,
+   "height": 422,
+   "caption": {}
+  },
+  "SzhYd9nBDoNYaBxRuSNcgTbWn59": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-ms-web-manager"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "V4HidAEPIoB10OxFt2gcQVWOnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能说一下xxl-job的分片式调度是在什么场景下使用的吗？这样做的好处是什么？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "VroIdoioQolIbqxilLIcJ3BQnY8": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.5. 消息通知完成车辆计划"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "BYbkdoSCuo0MNixxkx3c3xdon5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-ms-base-service"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Mou0dXtBso4EWaxag4McRzMznWc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 标记车辆计划完成\n     */\n    private void completeTruckPlan(List<TruckPlanDTO> list) {\n        //{\"ids\":[1,2,3], \"created\":123456}\n        var msg = Map.of(\n                \"ids\", CollStreamUtil.toList(list, TruckPlanDTO::getId),\n                \"created\", System.currentTimeMillis()\n        );\n\n        //发送消息\n        this.mqFeign.sendMsg(\n                Constants.MQ.Exchanges.TRUCK_PLAN,\n                Constants.MQ.RoutingKeys.TRUCK_PLAN_COMPLETE,\n                JSONUtil.toJsonStr(msg)\n        );\n    }"
+   },
+   "runs": {
+    "0": "*0|g+e8*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NyE8dfCuJouWr4x84uDccNnpnKf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 背景说明"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Ra9qdn3QiovtyJxQQ5kch9R2nTg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WtsydeWyBozBBlxfeYJcPPWbnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：使用各个终端完成功能测试，用户端 -> 快递员端 -> 司机端 ，最后在后端管理端查看运单、运输任务等信息。"
+   },
+   "runs": {
+    "0": "*0*1+1l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MU6ad4WiuoBq6HxCYsscrxiYnyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🔔 完善司机驾驶证信息需要上传图片，上传图片需要先在nacos中的chain-cloud-ms-web-manager.properties配置oss相关的配置项，否则不能正常上传图片。"
+   },
+   "runs": {
+    "0": "*0+y*0*1+11*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DRu3dwPNfoVvawxh1WKcEOexn7g": {
+   "type": "image",
+   "align": "",
+   "src": "3a92dcd49b48c7ad79f689ed.webp",
+   "width": 1608,
+   "height": 514,
+   "caption": {}
+  },
+  "DzjWdkz1RoCnFQxM6lscg5lJnTd": {
+   "type": "image",
+   "align": "",
+   "src": "0d2ee7cafd915d7d625c8853.webp",
+   "width": 1334,
+   "height": 884,
+   "caption": {}
+  },
+  "ILrOdxzNNoFE20xdt1ScNfAKnoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LILFdmLe4oLZ4OxDnhkc91mOn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "业务代码是在chain-cloud-ms-driver-service微服务中。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+t*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M1BOd1DGBoa6uLxpdyCcEgbrnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机作业单对应的是两条数据，每个司机会有对应的一条作业单。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "M238dwxePol0OQxzhs8cMHCxn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为司机配置车辆："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NyemdI1VioKBvhxqZsVcem8aneh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 任务调度"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "BaFFd0UtRo1tVkxrkGdcMQ1nnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "张三发了一个，从北京金燕龙营业部发往上海浦东航头营业部的快递，它的转运路线是：金燕龙营业部 → 昌平区分拣中心 → 北京转运中心 → 上海转运中心 → 浦东区分拣中心 → 航头营业部，在此次的转运中一共会产生5个运输任务和至少10个司机作业单（一个车辆至少配备2个司机）。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+1g*0+19"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PkKzdUgJ9ogAxqx9XEwchqIanih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写测试用例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "UUx4dQ8GfomLN6xfBFYcbvEInEr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，一个运输任务中包含了多个运单，就是一辆车拉了一车的快件包裹，是一对多的关系。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Vk40d2fHKojGscxHGBicCr7CnRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现司机入库后的运单流转与任务结束"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "P5CkdoY1JoE6C8xGJkscKCc3nUc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 调度入口"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KSXzds5c3o9v6Mx9tnkcrkImn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试之后，发现调度状态、当前机构、下个机构都已经更新，并且会发送消息再次进行调度："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "MflQdutFAoBuyrxjllccRPBwnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，大部分的业务逻辑已经实现，我们只需要实现transportOrderFeign中的updateByTaskId()方法，也就是实现work微服务中com.itheima.ms.work.service.impl.TransportOrderServiceImpl#updateByTaskId()的方法即可。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+j*0+2*0*1+g*0+8*0*1+4*0+4*0*1+23*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QOYvdEXhSoUNRAxpjlvcPHg3nEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建完成："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Wx4ddnkNxoP1llx1rbLc8liFncg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-ms-transport-service"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Jq9ddMUBKoXQHkxjw1KcYzZ8nph": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CjzxdGdwWo9VqIxHHmFc8Ifqnhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "另外，生成运输任务的消息已经发出了，只是我们还没有监听处理消息，在后面我们将实现对该消息的处理，就可以生成运输任务了。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "EIDpdS3ETottElxvS42clyt2nJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为司机设置排班，如果司机休息也是不可以进行调度的："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "EjkRd9wBIoFG3JxEl9AcN4wmnAd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private void createTransportOrderTask(final Long transportTaskId, final TransportTaskCreateMsgDTO transportTaskMsg) {\n        //创建运输任务与运单之间的关系\n        var transportOrderIdList = transportTaskMsg.getTransportOrderIdList();\n        if (CollUtil.isEmpty(transportOrderIdList)) {\n            return;\n        }\n\n        //将运单id列表转成运单实体列表\n        var resultList = CollStreamUtil.toList(transportOrderIdList, transportOrderId ->\n                TransportOrderTaskEntity.builder().transportOrderId(transportOrderId).transportTaskId(transportTaskId).build());\n\n        //批量保存运输任务与运单的关联表\n        this.transportOrderTaskService.batchSaveTransportOrder(resultList);\n\n        //批量标记运单为已调度状态\n        var list = CollStreamUtil.toList(transportOrderIdList, transportOrderId ->\n                TransportOrderEntity.builder()\n                        .id(transportOrderId)\n                        .schedulingStatus(TransportOrderSchedulingStatusEnum.SCHEDULED) //状态设置为已调度\n                        .build());\n        this.transportOrderService.updateBatchById(list);\n    }"
+   },
+   "runs": {
+    "0": "*0|l+t6*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IAM9dMjpLodzpdxsgUlcjxOhnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运输任务是针对于车辆的一次运输生成的，每一个运输任务都有对应的司机作业单。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "NmZhdJcKFosOPdx5nFmcE3sRneh": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "xxl:\n  job:\n    executor:\n      ip: 192.168.150.1"
+   },
+   "runs": {
+    "0": "*0|3+q*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OfD1dJyjoopXQixiaWqcUqcBntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以通过直接发送消息的方式测试："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "RSAjdVBfJoIuTcxpDTwcIoGGn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "排班："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "AqIOd6M0yohGVixV1QCcvDYFnsh": {
+   "type": "image",
+   "align": "",
+   "src": "43dbdf502c5c3f5a6679427b.webp",
+   "width": 875,
+   "height": 536,
+   "caption": {}
+  },
+  "VOb9dUEbvoC1GExy5oecGPNinsf": {
+   "type": "image",
+   "align": "",
+   "src": "8ffb7c4d95ac02f93bdf0978.png",
+   "width": 766,
+   "height": 166,
+   "caption": {}
+  },
+  "HA90d03V7oNduUxbYvxcf9sVnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "指定xxl-job中注册任务的ip地址："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "KR3rdjgJ2oB7iXxEIOYchXzqnmb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解 DispatchContext 上下文对象在调度结果传递中的作用"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "MYCddAWcpoxzMzxlEivcbu2FnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到已经执行了："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "QLxldBpuGogSHkxpUQ3cFArKnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的实现，已经将相同转运节点的运单写入到了Redis的队列中，谁来处理呢？这就需要调度任务进行处理了，基本的思路是："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "Vczxd97peou7nnxyPBOctMtInIf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.2. 添加车辆车次"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "VvTVdoo3Zopq12xXms5cxZFhnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要将必要的微服务启动，如果已经启动请忽略。如果没有服务，请先在Jenkins中进行部署。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "YcuvdJV4Yotl1IxDKjtcAuvPnKu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增车辆："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "D6pHdccbtor9btx9NxDc6uJFnAc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握到达终点时通知快递员派件与未到达时触发新一轮调度的路由判断"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DSaIdeyL6oMlD8x6GUOc2dMcnLb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `cc_transport_task` (\n  `id` bigint NOT NULL COMMENT 'id',\n  `truck_plan_id` bigint DEFAULT NULL COMMENT '车辆计划id',\n  `transport_trips_id` bigint DEFAULT NULL COMMENT '车次id',\n  `start_agency_id` bigint NOT NULL COMMENT '起始机构id',\n  `end_agency_id` bigint NOT NULL COMMENT '目的机构id',\n  `status` int NOT NULL COMMENT '任务状态，1为待执行（对应 未发车）、2为进行中（对应在途）、3为待确认（保留状态）、4为已完成（对应 已交付）、5为已取消',\n  `assigned_status` tinyint NOT NULL COMMENT '任务分配状态(1未分配2已分配3待人工分配)',\n  `loading_status` int NOT NULL COMMENT '满载状态(1.半载2.满载3.空载)',\n  `truck_id` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '车辆id',\n  `cargo_pick_up_picture` varchar(1000) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL COMMENT '提货凭证',\n  `cargo_picture` varchar(1000) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL COMMENT '货物照片',\n  `transport_certificate` varchar(1000) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL COMMENT '运回单凭证',\n  `deliver_picture` varchar(1000) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL COMMENT '交付货物照片',\n  `delivery_latitude` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '提货纬度值',\n  `delivery_longitude` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '提货经度值',\n  `deliver_latitude` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '交付纬度值',\n  `deliver_longitude` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '交付经度值',\n  `plan_departure_time` datetime DEFAULT NULL COMMENT '计划发车时间',\n  `actual_departure_time` datetime DEFAULT NULL COMMENT '实际发车时间',\n  `plan_arrival_time` datetime DEFAULT NULL COMMENT '计划到达时间',\n  `actual_arrival_time` datetime DEFAULT NULL COMMENT '实际到达时间',\n  `mark` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '备注',\n  `distance` double DEFAULT NULL COMMENT '距离，单位：米',\n  `created` datetime DEFAULT NULL COMMENT '创建时间',\n  `updated` datetime DEFAULT NULL COMMENT '更新时间',\n  PRIMARY KEY (`id`) USING BTREE,\n  KEY `transport_trips_id` (`truck_plan_id`) USING BTREE,\n  KEY `status` (`status`) USING BTREE,\n  KEY `created` (`created`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci ROW_FORMAT=DYNAMIC COMMENT='运输任务表';"
+   },
+   "runs": {
+    "0": "*0|u+1po*0+2u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F9todPgyUoYVUOxZH5ScL85CnGf": {
+   "type": "image",
+   "align": "",
+   "src": "ecf4b4eeb0b01223223470d7.webp",
+   "width": 1598,
+   "height": 474,
+   "caption": {}
+  },
+  "I1zwdZSpHoDbMZxl1K4cSHdynSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加车辆时，需要为车辆设置行驶证信息，否则是无法配置的，配置行驶证信息需要上传图片，上传图片需要先在nacos中的chain-cloud-ms-web-manager.properties配置oss相关的配置项，否则不能正常上传图片。"
+   },
+   "runs": {
+    "0": "*0+1l*0*1+11*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IjtHdbjG9o6ysTxohjbcSFxLnrV": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解调度是站在车辆角度推进的：查询车辆 → 计算运力 → 分配运单 → 生成运输任务 → 生成司机作业单"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "IuODdmL3mo6rghxiN6pc2ae1nGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "另外，一定要注意，设置车次的时间要比当前测试时间+2小时要小才能查询到数据，否则查询不到。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "L69rdbEF6o4CkAxvCxgcqlfpnhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis中存在队列数据："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "My2mdnuI9o7BcWxZOaacPPfBnkh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "{\"totalVolume\":0,\"startOrganId\":1024771753995515873,\"truckId\":1575354690074128386,\"driverIds\":[1024987378881793537,1024997316655995489],\"totalWeight\":0,\"endOrganId\":1024706903290237921,\"transportTripsId\":2063195900893982722,\"transportOrderIdList\":[\"CC1000000001167\",\"CC1000000001165\"],\"truckPlanId\":2063195916962361345}"
+   },
+   "runs": {
+    "0": "*0+8v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AzprdJdujozueAxd9Gtcs2IKnCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为线路添加车次与车辆（确保添加车次是测试数据中转运的路线，否则没有数据可以处理）："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "SHpsdpjBroW3ksxoy3ecJQSlnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PokAdjLekoreaWxqbqwchBErnWb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现运输任务与司机作业单的创建"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "IWpXdT6DKod7JZxjJMDcWtqondc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 业务实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LaiRdSZzRodeeZxDuqYck3Jznuf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 运单流转"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Vy8ideT8Bon0QexjIUecwAmxn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击执行一次，进行测试看是否会触发代码的执行："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "XTrtdDhv3odFMAxrqiScK9gvnCe": {
+   "type": "image",
+   "align": "",
+   "src": "ead1556796717968b1f347c6.webp",
+   "width": 1561,
+   "height": 357,
+   "caption": {}
+  },
+  "AgXddG2SmoiRnLx6eWLcyqnsnTd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 业务流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "F9t5dMkigojIxJxPneecqMHDn91": {
+   "type": "image",
+   "align": "",
+   "src": "ae42ded66ab683b2d9acd4b1.webp",
+   "width": 1166,
+   "height": 724,
+   "caption": {}
+  },
+  "PRDzdZxIIo8VU0xQnTqcbueKnqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机入库业务是非常核心的业务，司机入库就意味着车辆入库，也就是此次运输结束，需要开始下一个运输、结束此次运输任务、完成司机作业单等操作。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "R1D9daQfioOMdOxJlDHcwEOTnQg": {
+   "type": "image",
+   "align": "",
+   "src": "601e563305fee04a6c50e953.webp",
+   "width": 1247,
+   "height": 987,
+   "caption": {}
+  },
+  "WKMsdMLPqoM6W2xdD1dc9Kj0ntb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 编码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EecidDSAMoQcBHxCQeHcWnmFnAf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `cc_driver_job` (\n  `id` bigint NOT NULL COMMENT 'id',\n  `start_agency_id` bigint DEFAULT NULL COMMENT '起始机构id',\n  `end_agency_id` bigint DEFAULT NULL COMMENT '目的机构id',\n  `status` int DEFAULT NULL COMMENT '作业状态，1为待执行（对应 待提货）、2为进行中（对应在途）、3为改派（对应 已交付）、4为已完成（对应 已交付）、5为已作废',\n  `driver_id` bigint DEFAULT NULL COMMENT '司机id',\n  `transport_task_id` bigint DEFAULT NULL COMMENT '运输任务id',\n  `start_handover` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '提货对接人',\n  `finish_handover` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL COMMENT '交付对接人',\n  `plan_departure_time` datetime DEFAULT NULL COMMENT '计划发车时间',\n  `actual_departure_time` datetime DEFAULT NULL COMMENT '实际发车时间',\n  `plan_arrival_time` datetime DEFAULT NULL COMMENT '计划到达时间',\n  `actual_arrival_time` datetime DEFAULT NULL COMMENT '实际到达时间',\n  `created` datetime DEFAULT NULL COMMENT '创建时间',\n  `updated` datetime DEFAULT NULL COMMENT '更新时间',\n  PRIMARY KEY (`id`) USING BTREE,\n  KEY `task_transport_id` (`transport_task_id`) USING BTREE,\n  KEY `created` (`created`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci ROW_FORMAT=DYNAMIC COMMENT='司机作业单';"
+   },
+   "runs": {
+    "0": "*0|i+ur*0+2u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "M2t1dy4YAoJXIBx3zYJctUl7nwR": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.work.service;\n\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@SpringBootTest\nclass TransportOrderServiceTest {\n\n    @Resource\n    private TransportOrderService transportOrderService;\n\n    @Test\n    void updateByTaskId() {\n        //设置运输任务id\n        this.transportOrderService.updateByTaskId(1568165717632933889L);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|i+bx*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NAE4drH3WoXzYqxWeTlcPj6knUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ONzVd7lDmoMVP1xJhHQcty2hn3c": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 分析"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PM85dZ45AoyePdxhVwPcqSfSnLg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3、测试"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "RacCdetRxo1EGSxS2u8cMjNRnnd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 表结构"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "TOiudFmomoOwPvxa2EvcaQMFnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写完任务调度代码之后，需要在xxl-job中创建定时任务。地址：http://xxl-job.chain-cloud.com/xxl-job-admin/"
+   },
+   "runs": {
+    "0": "*0+x*0*1+19"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fxxl-job.chain-cloud.com%2Fxxl-job-admin%2F"
+    ]
+   }
+  },
+  "UR0Ddbjsno31OQxvUp8cUwlGndy": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 司机入库，修改运单的当前节点和下个节点 以及 修改运单为待调度状态，结束运输任务\n     *\n     * @param driverDeliverDTO 司机作业单id\n     */\n    @Override\n    @GlobalTransactional\n    public void intoStorage(DriverDeliverDTO driverDeliverDTO) {\n        //1.司机作业单，获取运输任务id\n        DriverJobEntity driverJob = super.getById(driverDeliverDTO.getId());\n        if (ObjectUtil.isEmpty(driverJob)) {\n            throw new SLException(DriverExceptionEnum.DRIVER_JOB_NOT_FOUND);\n        }\n        if (ObjectUtil.notEqual(driverJob.getStatus(), DriverJobStatus.PROCESSING)) {\n            throw new SLException(DriverExceptionEnum.DRIVER_JOB_STATUS_UNKNOWN);\n        }\n\n        //运输任务id\n        Long transportTaskId = driverJob.getTransportTaskId();\n\n        //2.更新运输任务状态为完成\n        //加锁，只能有一个司机操作，任务已经完成的话，就不需要进行流程流转，只要完成司机自己的作业单即可\n        String lockRedisKey = Constants.LOCKS.DRIVER_JOB_LOCK_PREFIX + transportTaskId;\n        //2.1获取锁\n        RLock lock = this.redissonClient.getFairLock(lockRedisKey);\n        if (lock.tryLock()) {\n            //2.2获取到锁\n            try {\n                //2.3查询运输任务\n                TransportTaskDTO transportTask = this.transportTaskFeign.findById(transportTaskId);\n                //2.4判断任务是否已结束，不能再修改流转\n                if (!ObjectUtil.equalsAny(transportTask.getStatus(), TransportTaskStatus.CANCELLED, TransportTaskStatus.COMPLETED)) {\n                    //2.5修改运单流转节点，修改当前节点和下一个节点\n                    this.transportOrderFeign.updateByTaskId(String.valueOf(transportTaskId));\n\n                    //2.6结束运输任务\n                    TransportTaskCompleteDTO transportTaskCompleteDTO = BeanUtil.toBean(driverDeliverDTO, TransportTaskCompleteDTO.class);\n                    transportTaskCompleteDTO.setTransportTaskId(String.valueOf(transportTaskId));\n                    this.transportTaskFeign.completeTransportTask(transportTaskCompleteDTO);\n                }\n            } finally {\n                lock.unlock();\n            }\n        } else {\n            throw new SLException(DriverExceptionEnum.DRIVER_JOB_INTO_STORAGE_ERROR);\n        }\n\n        //3.修改所有与运输任务id相关联的司机作业单状态和实际到达时间\n        LambdaUpdateWrapper<DriverJobEntity> updateWrapper = new LambdaUpdateWrapper<>();\n        updateWrapper.eq(ObjectUtil.isNotEmpty(transportTaskId), DriverJobEntity::getTransportTaskId, transportTaskId)\n                .set(DriverJobEntity::getStatus, DriverJobStatus.DELIVERED)\n                .set(DriverJobEntity::getActualArrivalTime, LocalDateTime.now());\n        this.update(updateWrapper);\n    }"
+   },
+   "runs": {
+    "0": "*0|1h+1x2*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K6t2d6h1IocOEhxaeqYcjjcmnde": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public boolean updateByTaskId(Long taskId) {\n        //通过运输任务查询运单id列表\n        var transportOrderIdList = this.transportTaskService.queryTransportOrderIdListById(taskId);\n        if (CollUtil.isEmpty(transportOrderIdList)) {\n            return false;\n        }\n        //查询运单列表\n        var transportOrderList = super.listByIds(transportOrderIdList);\n        for (var transportOrder : transportOrderList) {\n            //获取将发往的目的地机构\n//            OrganDTO organDTO = organFeign.queryById(transportOrder.getNextAgencyId());\n\n            //TODO 发送运单跟踪消息\n\n            //设置当前所在机构id为下一个机构id\n            transportOrder.setCurrentAgencyId(transportOrder.getNextAgencyId());\n\n            //解析完整的运输链路，找到下一个机构id\n            var transportLine = transportOrder.getTransportLine();\n            var transportLineNodeDTO = JSONUtil.toBean(transportLine, TransportLineNodeDTO.class);\n            var nextAgencyId = 0L;\n            var nodeList = transportLineNodeDTO.getNodeList();\n            //这里反向循环主要是考虑到拒收的情况，路线中会存在相同的节点，始终可以查找到后面的节点\n            //正常：A B C D E ，拒收：A B C D E D C B A\n            for (var i = nodeList.size() - 1; i >= 0; i--) {\n                var node = nodeList.get(i);\n                var agencyId = node.getId();\n                if (ObjectUtil.equal(agencyId, transportOrder.getCurrentAgencyId())) {\n                    if (i == nodeList.size() - 1) {\n                        //已经是最后一个节点了，也就是到最后一个机构了\n                        nextAgencyId = agencyId;\n                        transportOrder.setStatus(TransportOrderStatusEnum.ARRIVED_END);\n                        //发送消息更新状态\n                        this.sendUpdateStatusMsg(ListUtil.toList(transportOrder.getId()), TransportOrderStatusEnum.ARRIVED_END);\n                    }else {\n                        //后面还有节点\n                        nextAgencyId = nodeList.get(i + 1).getId();\n                        //设置运单状态为待调度\n                        transportOrder.setSchedulingStatus(TransportOrderSchedulingStatusEnum.TO_BE_SCHEDULED);\n                    }\n                    break;\n                }\n            }\n            //设置下一个节点id\n            transportOrder.setNextAgencyId(nextAgencyId);\n\n            //如果运单没有到达终点，需要发送消息到运单调度的交换机中\n            //如果已经到达最终网点，需要发送消息，进行分配快递员作业\n            if (ObjectUtil.notEqual(transportOrder.getStatus(), TransportOrderStatusEnum.ARRIVED_END)) {\n                this.sendTransportOrderMsgToDispatch(transportOrder);\n            } else {\n                //发送消息生成派件任务\n                this.sendDispatchTaskMsgToDispatch(transportOrder);\n            }\n        }\n        //批量更新运单\n        return super.updateBatchById(transportOrderList);\n    }"
+   },
+   "runs": {
+    "0": "*0|1m+21h*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Uv5cd5nTToRFj2xnz6fcaSgCn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Redis ZSet 优先级队列的批量消费与回退策略，避免大单卡死队列"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "G7TjdSBwQomXMOx5GO9c9K7pnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HKwYdKkr6oCTO3xNlsUcBkUhnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运输任务与运单的关系数据："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "M6MOdUu2rokesXxzf7BcftO8nMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送物流信息的消息（先TODO）"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SKfWd5l7MoIMiYxEom7cBEARneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面的测试中，查询可用车辆是空的，所以我们需要添加车辆、车次。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "TbHrdwDeho9MJoxcS0QcNCVmnXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Redisson 公平锁在调度线路上的加锁实践，保证同一条线路的数据一致性"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "UprzddCjHos6fLxjmpJcDAa5nwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于调度中心进行测试，需要chain-cloud-ms-dispatch-service、chain-cloud-ms-work-service、chain-cloud-ms-oms-service、chain-cloud-ms-driver-service服务跑起来进行测试。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+v*0+1*0*1+r*0+1*0*1+q*0+1*0*1+t*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZCtFdv7CCo0DoRxK2tAc6cFdnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运输任务在work微服务中，主要涉及到2张表，分别是：cc_transport_task（运输任务表）、cc_transport_order_task（运输任务与运单关系表）。司机作业单是存储在司机微服务中的cc_driver_job（司机作业单）表中。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+i*0*1+o*0+1*0*1+z*0+h*0*1+k*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G04pd9F5Porb3lxJlZ2cCpmanhf": {
+   "type": "image",
+   "align": "",
+   "src": "715d565d8fe20e4c33d78048.png",
+   "width": 605,
+   "height": 324,
+   "caption": {}
+  },
+  "Og6jdBNdioQuCMxZ2gecdUlRnmh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.work.mq;\n\nimport cn.hutool.core.collection.CollStreamUtil;\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.base.truck.TruckPlanFeign;\nimport com.itheima.chaincloud.api.driver.DriverJobFeign;\nimport com.itheima.chaincloud.api.transport.TransportLineFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.domain.transport.domain.TransportLineSearchDTO;\nimport com.itheima.chaincloud.domain.work.enums.TransportOrderSchedulingStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.TransportTaskAssignedStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.TransportTaskLoadingStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.TransportTaskStatusEnum;\nimport com.itheima.ms.work.entity.TransportOrderEntity;\nimport com.itheima.ms.work.entity.TransportOrderTaskEntity;\nimport com.itheima.ms.work.entity.TransportTaskEntity;\nimport com.itheima.ms.work.mq.bean.TransportTaskCreateMsgDTO;\nimport com.itheima.ms.work.service.TransportOrderService;\nimport com.itheima.ms.work.service.TransportOrderTaskService;\nimport com.itheima.ms.work.service.TransportTaskService;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\nimport org.springframework.transaction.annotation.Transactional;\n\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class TransportTaskMQListener {\n\n    private final DriverJobFeign driverJobFeign;\n    private final TruckPlanFeign truckPlanFeign;\n    private final TransportLineFeign transportLineFeign;\n    private final TransportTaskService transportTaskService;\n\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.WORK_TRANSPORT_TASK_CREATE),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.TRANSPORT_TASK, type = ExchangeTypes.TOPIC),\n            key = Constants.MQ.RoutingKeys.TRANSPORT_TASK_CREATE\n    ))\n    public void listenTransportTaskMsg(String msg) {\n        //解析消息 {\"driverIds\":[123,345], \"truckPlanId\":456, \"truckId\":1210114964812075008,\"totalVolume\":4.2,\"endOrganId\":90001,\"totalWeight\":7,\"transportOrderIdList\":[320733749248,420733749248],\"startOrganId\":100280}\n        var transportTaskMsg = JSONUtil.toBean(msg, TransportTaskCreateMsgDTO.class);\n        //获取到司机id列表\n        var driverIds = transportTaskMsg.getDriverIds();\n        // 分配状态\n        var assignedStatus = CollUtil.isEmpty(driverIds) ? TransportTaskAssignedStatusEnum.MANUAL_DISTRIBUTED : TransportTaskAssignedStatusEnum.DISTRIBUTED;\n        //创建运输任务\n        var transportTaskId = this.createTransportTask(transportTaskMsg, assignedStatus);\n\n        if (CollUtil.isEmpty(driverIds)) {\n            log.info(\"生成司机作业单，司机列表为空，需要手动设置司机作业单 -> msg = {}\", msg);\n            return;\n        }\n\n        //生成司机作业单\n        driverIds.forEach(driverId -> this.driverJobFeign.createDriverJob(transportTaskId, driverId));\n    }\n\n    @Transactional\n    public Long createTransportTask(TransportTaskCreateMsgDTO transportTaskMsg, TransportTaskAssignedStatusEnum assignedStatus) {\n        //根据车辆计划id查询预计发车时间和预计到达时间\n        var truckPlanId = transportTaskMsg.getTruckPlanId();\n        var truckPlanDto = truckPlanFeign.findById(truckPlanId);\n\n        //创建运输任务\n        var transportTaskEntity = TransportTaskEntity.builder()\n                .truckPlanId(transportTaskMsg.getTruckPlanId())\n                .truckId(transportTaskMsg.getTruckId())\n                .startAgencyId(transportTaskMsg.getStartOrganId())\n                .endAgencyId(transportTaskMsg.getEndOrganId())\n                .transportTripsId(transportTaskMsg.getTransportTripsId())\n                .assignedStatus(assignedStatus)\n                .planDepartureTime(truckPlanDto.getPlanDepartureTime())\n                .planArrivalTime(truckPlanDto.getPlanArrivalTime())\n                .status(TransportTaskStatusEnum.PENDING)\n                .build();\n\n        // TODO 完善满载状态\n        if (CollUtil.isEmpty(transportTaskMsg.getTransportOrderIdList())) {\n            transportTaskEntity.setLoadingStatus(TransportTaskLoadingStatusEnum.EMPTY);\n        } else {\n            transportTaskEntity.setLoadingStatus(TransportTaskLoadingStatusEnum.FULL);\n        }\n\n        //查询路线距离\n        var transportLineSearchDTO = TransportLineSearchDTO.builder()\n                .page(1).pageSize(1)\n                .startOrganId(transportTaskEntity.getStartAgencyId())\n                .endOrganId(transportTaskEntity.getEndAgencyId()).build();\n\n        var transportLineResponse = this.transportLineFeign.queryPageList(transportLineSearchDTO);\n        var transportLineDTO = CollUtil.getFirst(transportLineResponse.getItems());\n        if (ObjectUtil.isNotEmpty(transportLineDTO)) {\n            //设置距离\n            transportTaskEntity.setDistance(transportLineDTO.getDistance());\n        }\n\n        //保存数据\n        this.transportTaskService.save(transportTaskEntity);\n\n        //创建运输任务与运单之间的关系\n        this.createTransportOrderTask(transportTaskEntity.getId(), transportTaskMsg);\n        return transportTaskEntity.getId();\n    }\n\n    private void createTransportOrderTask(final Long transportTaskId, final TransportTaskCreateMsgDTO transportTaskMsg) {\n        // TODO 待实现\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|39+4cb*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "To5vdNkClodswoxDyEWcgkzen5s": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询待分配任务的车辆 -> 计算运力 -> 分配运单 -> 生成运输任务 -> 生成司机作业单"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "XsaFdPNkXob7iyxlG5HcNSqunYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D2jPdT6WnobcZrxl7LUcw45Fnzg": {
+   "type": "image",
+   "align": "",
+   "src": "6acc737a936ce619d6a6e2a4.png",
+   "width": 876,
+   "height": 194,
+   "caption": {}
+  },
+  "RfZvdAO3jolfU5xjJfRcfHAenYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解析完整运输链路，找出下一个转运节点，需要考虑到拒收、最后一个节点等情况"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Trs9d6qmio4qz4xJm2ucD8bZn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考文档：xxl-job快速入门"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FYvGEwQ5VZimpLqkUSSwcIkTZnOc"
+    ]
+   }
+  },
+  "XkVNdmUTzoNR6Txbb4Gcob7unRn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机入库的流程是在chain-cloud-ms-driver-service微服务中完成的，基本的逻辑已经实现，现在需要我们实现运单向下一个节点的转运，即：开始新的转运工作。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+t*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AJk0dM9uwoo28vxIm1sc6xXvnuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成的司机作业单："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "AytRdzNeNoXPXuxaSujcX9hWnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解拒收场景下反向循环查找节点的设计思路"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "S0cadbCSzoq0AJx7lJrcUORSnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机入库具体的处理业务流程如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "YgnhdEAdsoM0uJx6GH4cRxnvnJw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZaY7duiUuoKKtbxxY1iccbSfnMh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Ab6mdJigco4GrfxjIwIcll5Andb": {
+   "type": "image",
+   "align": "",
+   "src": "c387c8ea628250766ce3f84f.webp",
+   "width": 1611,
+   "height": 210,
+   "caption": {}
+  },
+  "DC0dd7M1lopEFSxuxNTcrvq8nAB": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解\"多轮批量拉取 + 回退\"的调度算法设计，兼顾效率与公平"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "JWfOdSomvomdUrxHtWbcj90AnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试之前，观察当前机构、下个机构："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "LojPdYgbtojj0SxYLOicF9aHnfh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 xxl-job 分片式任务调度"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "BKPddmzZZoUvYNxq11Gce8renwf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "F57bdBRChoId4vxJR4LcLtr0nab": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6、面试连环问"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GRlTdOF27oK26hxXc5tcDXJnnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过消息的方式通知base微服务，完成车辆计划。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "NxRQdgn51oYDVVxusGLcSyoCnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步，设置执行器，AppName为：chain-cloud-ms-dispatch"
+   },
+   "runs": {
+    "0": "*0*1+4*0+f*0*2+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TPYfdlpJ6oczxrxn3tSc4YB5nKd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.work.mq;\n\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.driver.DriverJobFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.domain.work.enums.TransportTaskAssignedStatusEnum;\nimport com.itheima.ms.work.mq.bean.TransportTaskCreateMsgDTO;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\nimport org.springframework.transaction.annotation.Transactional;\n\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class TransportTaskMQListener {\n\n    private final DriverJobFeign driverJobFeign;\n\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.WORK_TRANSPORT_TASK_CREATE),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.TRANSPORT_TASK, type = ExchangeTypes.TOPIC),\n            key = Constants.MQ.RoutingKeys.TRANSPORT_TASK_CREATE\n    ))\n    public void listenTransportTaskMsg(String msg) {\n        //解析消息 {\"driverIds\":[123,345], \"truckPlanId\":456, \"truckId\":1210114964812075008,\"totalVolume\":4.2,\"endOrganId\":90001,\"totalWeight\":7,\"transportOrderIdList\":[320733749248,420733749248],\"startOrganId\":100280}\n        var transportTaskMsg = JSONUtil.toBean(msg, TransportTaskCreateMsgDTO.class);\n        //获取到司机id列表\n        var driverIds = transportTaskMsg.getDriverIds();\n        // 分配状态\n        var assignedStatus = CollUtil.isEmpty(driverIds) ? TransportTaskAssignedStatusEnum.MANUAL_DISTRIBUTED : TransportTaskAssignedStatusEnum.DISTRIBUTED;\n        //创建运输任务\n        var transportTaskId = this.createTransportTask(transportTaskMsg, assignedStatus);\n\n        if (CollUtil.isEmpty(driverIds)) {\n            log.info(\"生成司机作业单，司机列表为空，需要手动设置司机作业单 -> msg = {}\", msg);\n            return;\n        }\n\n        //生成司机作业单\n        driverIds.forEach(driverId -> this.driverJobFeign.createDriverJob(transportTaskId, driverId));\n    }\n\n    @Transactional\n    public Long createTransportTask(TransportTaskCreateMsgDTO transportTaskMsg, TransportTaskAssignedStatusEnum assignedStatus) {\n        //TODO 待实现\n        return null;\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|1j+1wp*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "A9Afdyilfov1qXxuzV6cUXz9nHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取到数据："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "F8WwdsJYmoy7WKx5TclchvFxnrh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 实现"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GYqndp2OOovBQwxYgKYcUvsqnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "经过测试发现已经生成了运输任务："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "P20odigdUomrubxic4NcqZhGn49": {
+   "type": "image",
+   "align": "",
+   "src": "c2c11c9bd8f710e07eb5776e.webp",
+   "width": 1517,
+   "height": 270,
+   "caption": {}
+  },
+  "PKcidDFiOoXwtYxeqrucbz4YnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "PclddNWLwoluaRxmxrDcuWgQnkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有用过分布式事务吗？你们是怎么用的？用在什么场景？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "E7sod98vyoknUOx6hCMcy5usnkg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.1. 测试xxl-job"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "G0dFdLk2golqB1xK06acBHfQnRg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `cc_transport_order_task` (\n  `id` bigint NOT NULL COMMENT 'id',\n  `transport_order_id` varchar(18) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '运单id',\n  `transport_task_id` bigint NOT NULL COMMENT '运输任务id',\n  `created` datetime DEFAULT NULL COMMENT '创建时间',\n  `updated` datetime DEFAULT NULL COMMENT '更新时间',\n  PRIMARY KEY (`id`) USING BTREE,\n  KEY `transport_order_id` (`transport_order_id`) USING BTREE,\n  KEY `transport_task_id` (`transport_task_id`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci ROW_FORMAT=DYNAMIC COMMENT='运单与运输任务关联表';"
+   },
+   "runs": {
+    "0": "*0|9+dw*0+2z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MIxGd0hs4o9yGFxTKAxcsyBen5d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解司机入库的核心含义：入库即代表此次运输结束，需要触发下一节点的运单流转"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "TqRVdUy86o5PTIxpejncMa3Incf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "车辆计划数据的状态要为1，调度状态为0，才能获取到车次数据。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "ZTC9dGV8PoiLvBx8VYhcttimnLb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-gateway"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "FoGPdNrlko3qWsx2nGhcmCvjnxg": {
+   "type": "image",
+   "align": "left",
+   "src": "40a6fa22072708e4f8ee16c9.webp",
+   "width": 1360,
+   "height": 2308,
+   "caption": {}
+  },
+  "N78IdLHVjosLu8xJlYwcUdEznIf": {
+   "type": "image",
+   "align": "",
+   "src": "5ac6ee40e661dc9062556f8c.png",
+   "width": 598,
+   "height": 373,
+   "caption": {}
+  },
+  "T7ePdWnL7ou6N8xHOV8cB8D7nKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TKKfd1xtBoG5Wbx2wfKcV6JWn0B": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.dispatch.job;\n\nimport cn.hutool.core.collection.CollUtil;\nimport com.itheima.chaincloud.api.base.truck.TruckPlanFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.domain.base.truck.TruckDTO;\nimport com.itheima.chaincloud.domain.base.truck.TruckPlanDTO;\nimport com.itheima.ms.dispatch.dto.DispatchMsgDTO;\nimport com.itheima.ms.dispatch.mq.TransportOrderDispatchMQListener;\nimport com.xxl.job.core.context.XxlJobHelper;\nimport com.xxl.job.core.handler.annotation.XxlJob;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.redisson.api.RedissonClient;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Component;\n\nimport java.util.List;\n\n/**\n * 调度运输任务\n * <p>\n * 核心能力：\n * 1. 使用 Redis ZSet 实现\"优先级调度\"\n * 2. 支持跳过大单（避免阻塞）\n * 3. 批量拉取减少 Redis IO\n * 4. 无递归，避免栈溢出\n */\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class DispatchJob {\n\n    private final TransportOrderDispatchMQListener transportOrderDispatchMQListener;\n    private final TruckPlanFeign truckPlanFeign;\n    private final RedissonClient redissonClient;\n\n    /**\n     * 容积使用比例（预留安全空间，避免装不下）\n     */\n    @Value(\"${cc.volume.ratio:0.95}\")\n    private Double volumeRatio;\n\n    /**\n     * 载重使用比例（避免超载）\n     */\n    @Value(\"${cc.weight.ratio:0.95}\")\n    private Double weightRatio;\n\n    /**\n     * XXL-Job入口\n     * <p>\n     * 分片广播模式：\n     * 每个执行器只处理一部分车辆，避免重复调度\n     */\n    @XxlJob(\"transportTask\")\n    public void transportTask() {\n        // 当前分片索引\n        var shardIndex = XxlJobHelper.getShardIndex();\n        // 总分片数\n        var shardTotal = XxlJobHelper.getShardTotal();\n\n        // 拉取\"未分配任务\"的车辆计划（已按分片过滤）\n        var truckPlanList = this.truckPlanFeign.pullUnassignedPlan(shardTotal, shardIndex);\n        if (CollUtil.isEmpty(truckPlanList)) {\n            log.debug(\"无车辆可调度， shardIndex = {}，shardTotal = {}\", shardIndex, shardTotal);\n            return;\n        }\n\n        // 遍历每辆车\n        for (var truckPlanDto : truckPlanList) {\n            // 基础数据校验（防止脏数据）\n            if (ObjectUtil.hasEmpty(\n                    truckPlanDto.getStartOrganId(),\n                    truckPlanDto.getEndOrganId(),\n                    truckPlanDto.getTransportTripsId(),\n                    truckPlanDto.getId())) {\n\n                log.error(\"车辆计划数据异常: {}\", truckPlanDto);\n                continue;\n            }\n\n            var startOrganId = truckPlanDto.getStartOrganId();\n            var endOrganId = truckPlanDto.getEndOrganId();\n\n            // ZSet Key（同起点+终点共享一个队列）\n            var redisKey = this.transportOrderDispatchMQListener.getZSetRedisKey(startOrganId, endOrganId);\n\n            // 分布式锁Key（保证同一线路只被一个线程处理）\n            var lockKey = Constants.LOCKS.DISPATCH_LOCK_PREFIX + redisKey;\n\n            var lock = redissonClient.getFairLock(lockKey);\n\n            // 本次调度结果（要分配给这辆车的运单）\n            DispatchContext dispatchContext = new DispatchContext();\n            try {\n                // 阻塞获取锁（保证数据一致性）\n                lock.lock();\n\n                // 核心调度逻辑\n                dispatchContext = this.executeTransportTask(redisKey, truckPlanDto.getTruckDTO());\n            } catch (Exception e) {\n                log.error(\"调度异常\", e);\n            } finally {\n                if (lock.isHeldByCurrentThread()) {\n                    lock.unlock();\n                }\n            }\n\n            // 这里不做空判断，也就是没有运单，也要生成运输任务\n            // 生成运输任务\n            this.createTransportTask(truckPlanDto, startOrganId, endOrganId, dispatchContext.getSelectedOrders());\n        }\n\n        // 标记车辆计划已完成调度\n        this.completeTruckPlan(truckPlanList);\n    }\n\n    /**\n     * 核心调度算法（重点）\n     * <p>\n     * 设计目标：\n     * 1. 按优先级（score）从高到低消费\n     * 2. 避免\"大单卡死队列\"\n     * 3. 减少 Redis 访问次数\n     * 4. 防止死循环\n     */\n    private DispatchContext executeTransportTask(String redisKey, TruckDTO truckDto) {\n        //TODO 待实现\n        return null;\n    }\n\n    /**\n     * 创建运输任务（发送MQ）\n     */\n    private void createTransportTask(TruckPlanDTO truckPlanDto,\n                                     Long startOrganId,\n                                     Long endOrganId,\n                                     List<DispatchMsgDTO> dispatchList) {\n        //TODO 待实现\n    }\n\n    /**\n     * 标记车辆计划完成\n     */\n    private void completeTruckPlan(List<TruckPlanDTO> list) {\n        \n    }\n}"
+   },
+   "runs": {
+    "0": "*0|45+3e3*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V16udFaGXorumkxhSzDc9vWinnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【运单流转】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VKWPdOb5vohqShx81DNcIOQPneb": {
+   "type": "image",
+   "align": "",
+   "src": "ca99fcdee3428c8b5b03b3b6.png",
+   "width": 941,
+   "height": 397,
+   "caption": {}
+  },
+  "VzOAd41uGoPuGrxbuVWcQ3HYngf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现智能调度：按车辆运力分配运单并生成运输任务"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "F5GkdB6tVoyqHHxZfCncZDinnog": {
+   "type": "image",
+   "align": "",
+   "src": "cc977d1e7d15ddb6c8cd6adc.webp",
+   "width": 1128,
+   "height": 313,
+   "caption": {}
+  },
+  "Yj70dEtngoevBoxYwxpc6PkDnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🔔 请注意："
+   },
+   "runs": {
+    "0": "*0+3*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H5SFde89Yob4SfxIZl1cjKv6nJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建车型："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "D1NbdXv56oHCH9xqvFqcKEfcnug": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 装载运单"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ux53dGLIQoODOMxbV5qcM75ZnMP": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 运输任务"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CGlUdm4niorUsPxPGmzcyQu3nOg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送消息通知，参与新的调度或生成快递员的取派件任务"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CKwNdCfvroiiWkx5nA3cdD5Enge": {
+   "type": "image",
+   "align": "center",
+   "src": "08b95cb7007112b29e768f46.png",
+   "width": 1240,
+   "height": 224,
+   "caption": {}
+  },
+  "G1ardaQw4oH6C6xdrIGcT42gnNg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 创建运输任务（发送MQ）\n     */\n    private void createTransportTask(TruckPlanDTO truckPlanDto,\n                                     Long startOrganId,\n                                     Long endOrganId,\n                                     List<DispatchMsgDTO> dispatchList) {\n\n        // 运单ID列表\n        var orderIds = CollStreamUtil.toList(dispatchList, DispatchMsgDTO::getTransportOrderId);\n\n        // 司机列表（保证不为null）\n        var driverIds = CollUtil.isNotEmpty(truckPlanDto.getDriverIds()) ? truckPlanDto.getDriverIds() : ListUtil.empty();\n\n        // 汇总重量/体积\n        var totalWeight = dispatchList.stream().mapToDouble(DispatchMsgDTO::getTotalWeight).sum();\n        var totalVolume = dispatchList.stream().mapToDouble(DispatchMsgDTO::getTotalVolume).sum();\n\n        // 构造消息\n        var msg = Map.of(\n                \"truckId\", truckPlanDto.getTruckId(),\n                \"driverIds\", driverIds,\n                \"truckPlanId\", truckPlanDto.getId(),\n                \"transportTripsId\", truckPlanDto.getTransportTripsId(),\n                \"startOrganId\", startOrganId,\n                \"endOrganId\", endOrganId,\n                \"transportOrderIdList\", orderIds,\n                \"totalWeight\", totalWeight,\n                \"totalVolume\", totalVolume\n        );\n\n        // 发送MQ\n        this.mqFeign.sendMsg(\n                Constants.MQ.Exchanges.TRANSPORT_TASK,\n                Constants.MQ.RoutingKeys.TRANSPORT_TASK_CREATE,\n                JSONUtil.toJsonStr(msg)\n        );\n\n        // 删除已分配的运单（Set结构去重用）\n        if (CollUtil.isNotEmpty(orderIds)) {\n            var setKey = this.transportOrderDispatchMQListener.getSetRedisKey(startOrganId, endOrganId);\n            stringRedisTemplate.opsForSet().remove(setKey, orderIds.toArray());\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|17+1cq*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L9qMdU2ZUoh7VFxDCEscuvujnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步，创建任务，任务的分发方式为分片式调度（每5分钟执行一次）："
+   },
+   "runs": {
+    "0": "*0*1+4*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XmypdHbtuoAlBrxDyGncMDNOnde": {
+   "type": "page",
+   "children": [
+    "BKPddmzZZoUvYNxq11Gce8renwf",
+    "LojPdYgbtojj0SxYLOicF9aHnfh",
+    "SZumd1sZ5oVFKXxDs1CcfXcbnvd",
+    "VzOAd41uGoPuGrxbuVWcQ3HYngf",
+    "PokAdjLekoreaWxqbqwchBErnWb",
+    "Vk40d2fHKojGscxHGBicCr7CnRg",
+    "Ra9qdn3QiovtyJxQQ5kch9R2nTg",
+    "Yo0id87aJobtJSxWQwgcWKf9nlh",
+    "PKcidDFiOoXwtYxeqrucbz4YnZf",
+    "T7ePdWnL7ou6N8xHOV8cB8D7nKg",
+    "IjtHdbjG9o6ysTxohjbcSFxLnrV",
+    "Ben4deHhWo5WkcxjC5jcN1nrnKf",
+    "MIxGd0hs4o9yGFxTKAxcsyBen5d",
+    "MI6RdWNuWoktHOx9Px9cHbsundd",
+    "R2O5df4fmoPDw5xa867cGJjHnUb",
+    "TbHrdwDeho9MJoxcS0QcNCVmnXe",
+    "Uv5cd5nTToRFj2xnz6fcaSgCn0c",
+    "Afajdb8HAoRv8YxzAYHchH16nZf",
+    "FCYrd8bFOokMOLx9Xqoc8FYQnXb",
+    "JZ3cdKf0KoI8i6xHn9ecllyXncc",
+    "DC0dd7M1lopEFSxuxNTcrvq8nAB",
+    "JZGedWmXsoDsqTxr0uccpqTjn7d",
+    "KR3rdjgJ2oB7iXxEIOYchXzqnmb",
+    "V16udFaGXorumkxhSzDc9vWinnf",
+    "UtyMd92zFoTBRSxRt9GcPZApnWH",
+    "AytRdzNeNoXPXuxaSujcX9hWnhh",
+    "D6pHdccbtor9btx9NxDc6uJFnAc",
+    "NyE8dfCuJouWr4x84uDccNnpnKf",
+    "Jekad2n0MouUjRxmpmecRFiLncf",
+    "NyemdI1VioKBvhxqZsVcem8aneh",
+    "ONzVd7lDmoMVP1xJhHQcty2hn3c",
+    "QLxldBpuGogSHkxpUQ3cFArKnnb",
+    "To5vdNkClodswoxDyEWcgkzen5s",
+    "EuuKdsrBboFnHtxj5q9cmht2n7g",
+    "S0cadbCSzoq0AJx7lJrcUORSnVf",
+    "R1D9daQfioOMdOxJlDHcwEOTnQg",
+    "Pch1dcC7woyT3ixyOLfcENrinzf",
+    "Trs9d6qmio4qz4xJm2ucD8bZn7f",
+    "F8WwdsJYmoy7WKx5TclchvFxnrh",
+    "SpVadgzR9oRM3LxsGkAcHqRdnIe",
+    "AgXddG2SmoiRnLx6eWLcyqnsnTd",
+    "FoGPdNrlko3qWsx2nGhcmCvjnxg",
+    "XsaFdPNkXob7iyxlG5HcNSqunYe",
+    "P5CkdoY1JoE6C8xGJkscKCc3nUc",
+    "TKKfd1xtBoG5Wbx2wfKcV6JWn0B",
+    "D1NbdXv56oHCH9xqvFqcKEfcnug",
+    "Ms45dOez6oOUVExgDTYcH37Snqc",
+    "Vg9pddCNUokrFwxO3hycocTinSd",
+    "KVZXdXQwFoZgIyx988ocXF7onHc",
+    "G1ardaQw4oH6C6xdrIGcT42gnNg",
+    "VroIdoioQolIbqxilLIcJ3BQnY8",
+    "GRlTdOF27oK26hxXc5tcDXJnnOf",
+    "Mou0dXtBso4EWaxag4McRzMznWc",
+    "BGlEd4dqho2CJVxFlpQcWcDmnsd",
+    "TOiudFmomoOwPvxa2EvcaQMFnEe",
+    "NxRQdgn51oYDVVxusGLcSyoCnQh",
+    "HaM6d54fHoyjxaxAhYWcTuzDnNb",
+    "L9qMdU2ZUoh7VFxDCEscuvujnJb",
+    "DzjWdkz1RoCnFQxM6lscg5lJnTd",
+    "QOYvdEXhSoUNRAxpjlvcPHg3nEg",
+    "OoRWd1CBVoUa8Wxl5o6c2wfmnyh",
+    "ZaY7duiUuoKKtbxxY1iccbSfnMh",
+    "E7sod98vyoknUOx6hCMcy5usnkg",
+    "WMO2d1LVKoMzelxxANVcrnHense",
+    "HZSXdmVDcofu1oxuGVuccu2Cnif",
+    "YUMddOVhToKa6yxYGFscD820n8c",
+    "XGkRdGKNSo3PHexX27gcQRImn0e",
+    "HA90d03V7oNduUxbYvxcf9sVnRb",
+    "NmZhdJcKFosOPdx5nFmcE3sRneh",
+    "Vy8ideT8Bon0QexjIUecwAmxn0b",
+    "DpW4dTEouoSZ25xIWaPcIRiYnbe",
+    "MYCddAWcpoxzMzxlEivcbu2FnCf",
+    "UxRndhzUyo0OygxWWIicVqlLnbh",
+    "Vczxd97peou7nnxyPBOctMtInIf",
+    "SKfWd5l7MoIMiYxEom7cBEARneh",
+    "VvTVdoo3Zopq12xXms5cxZFhnne",
+    "ZTC9dGV8PoiLvBx8VYhcttimnLb",
+    "BYbkdoSCuo0MNixxkx3c3xdon5f",
+    "Wx4ddnkNxoP1llx1rbLc8liFncg",
+    "SzhYd9nBDoNYaBxRuSNcgTbWn59",
+    "XZTydhfsAoz41DxavsZc8qcyn5g",
+    "WnqSdlzfaoaz3hxgKZ3cASTFnVf",
+    "MU6ad4WiuoBq6HxCYsscrxiYnyc",
+    "OCPZdkKU0oDekaxOw2ycabfqntb",
+    "EIDpdS3ETottElxvS42clyt2nJe",
+    "DRu3dwPNfoVvawxh1WKcEOexn7g",
+    "RSAjdVBfJoIuTcxpDTwcIoGGn9b",
+    "F9todPgyUoYVUOxZH5ScL85CnGf",
+    "H5SFde89Yob4SfxIZl1cjKv6nJb",
+    "XTrtdDhv3odFMAxrqiScK9gvnCe",
+    "YcuvdJV4Yotl1IxDKjtcAuvPnKu",
+    "N78IdLHVjosLu8xJlYwcUdEznIf",
+    "RlGMdGJSDossa5xxJVycUugAnqc",
+    "Yj70dEtngoevBoxYwxpc6PkDnth",
+    "I1zwdZSpHoDbMZxl1K4cSHdynSc",
+    "M238dwxePol0OQxzhs8cMHCxn7c",
+    "P20odigdUomrubxic4NcqZhGn49",
+    "AzprdJdujozueAxd9Gtcs2IKnCh",
+    "Ab6mdJigco4GrfxjIwIcll5Andb",
+    "IuODdmL3mo6rghxiN6pc2ae1nGe",
+    "WlZpdplTForWHKxUoM3ctvjWnwb",
+    "XHfldQNFMoK2NZxXBOBcx3din8S",
+    "TqRVdUy86o5PTIxpejncMa3Incf",
+    "BO4MdbwEuoQ7j3xcXJwc2sc4nkf",
+    "L69rdbEF6o4CkAxvCxgcqlfpnhe",
+    "D2jPdT6WnobcZrxl7LUcw45Fnzg",
+    "A9Afdyilfov1qXxuzV6cUXz9nHg",
+    "AqIOd6M0yohGVixV1QCcvDYFnsh",
+    "F5GkdB6tVoyqHHxZfCncZDinnog",
+    "SR2fd9I7XoSOMpxa1OVcOI3EnQh",
+    "G04pd9F5Porb3lxJlZ2cCpmanhf",
+    "CjzxdGdwWo9VqIxHHmFc8Ifqnhe",
+    "Ux53dGLIQoODOMxbV5qcM75ZnMP",
+    "IAM9dMjpLodzpdxsgUlcjxOhnvb",
+    "SHpsdpjBroW3ksxoy3ecJQSlnIb",
+    "BaFFd0UtRo1tVkxrkGdcMQ1nnPd",
+    "UUx4dQ8GfomLN6xfBFYcbvEInEr",
+    "RacCdetRxo1EGSxS2u8cMjNRnnd",
+    "ZCtFdv7CCo0DoRxK2tAc6cFdnif",
+    "DSaIdeyL6oMlD8x6GUOc2dMcnLb",
+    "G0dFdLk2golqB1xK06acBHfQnRg",
+    "EecidDSAMoQcBHxCQeHcWnmFnAf",
+    "WKMsdMLPqoM6W2xdD1dc9Kj0ntb",
+    "DE4AdHkOhoB99fxccFjcpxt9n1g",
+    "TPYfdlpJ6oczxrxn3tSc4YB5nKd",
+    "RUywdbIrioMTkJxD3JGczR2Sngh",
+    "Og6jdBNdioQuCMxZ2gecdUlRnmh",
+    "WFDUdyxjDohF9wx52LycA5Wmnhd",
+    "EjkRd9wBIoFG3JxEl9AcN4wmnAd",
+    "PM85dZ45AoyePdxhVwPcqSfSnLg",
+    "UprzddCjHos6fLxjmpJcDAa5nwc",
+    "LaW4dpWPFo2wVfx77WichdqDndd",
+    "Y5T1dOSBwoEaPSxa14Dca3ejnXc",
+    "OfD1dJyjoopXQixiaWqcUqcBntb",
+    "My2mdnuI9o7BcWxZOaacPPfBnkh",
+    "VKWPdOb5vohqShx81DNcIOQPneb",
+    "GYqndp2OOovBQwxYgKYcUvsqnlg",
+    "Ey9Xdw2uEovzbRxIRguczL5bnIb",
+    "HKwYdKkr6oCTO3xNlsUcBkUhnAd",
+    "VOb9dUEbvoC1GExy5oecGPNinsf",
+    "AJk0dM9uwoo28vxIm1sc6xXvnuc",
+    "CKwNdCfvroiiWkx5nA3cdD5Enge",
+    "M1BOd1DGBoa6uLxpdyCcEgbrnbb",
+    "Y9DvdvbzRo47aSxT0JYclaSOnNb",
+    "PRDzdZxIIo8VU0xQnTqcbueKnqf",
+    "XkVNdmUTzoNR6Txbb4Gcob7unRn",
+    "IWpXdT6DKod7JZxjJMDcWtqondc",
+    "LILFdmLe4oLZ4OxDnhkc91mOn4d",
+    "UR0Ddbjsno31OQxvUp8cUwlGndy",
+    "MflQdutFAoBuyrxjllccRPBwnaf",
+    "LaiRdSZzRodeeZxDuqYck3Jznuf",
+    "CO4JdZh3yovUxDx9AfoctGePntA",
+    "V8RPdnJ9xoWZjcxRlDxcex3inLe",
+    "RfZvdAO3jolfU5xjJfRcfHAenYe",
+    "CGlUdm4niorUsPxPGmzcyQu3nOg",
+    "M6MOdUu2rokesXxzf7BcftO8nMh",
+    "G7TjdSBwQomXMOx5GO9c9K7pnNf",
+    "K6t2d6h1IocOEhxaeqYcjjcmnde",
+    "W8QvdXIGzoCFPDxmJDGcQpXKncc",
+    "PkKzdUgJ9ogAxqx9XEwchqIanih",
+    "M2t1dy4YAoJXIBx3zYJctUl7nwR",
+    "JWfOdSomvomdUrxHtWbcj90AnHc",
+    "W3jZd8yItonGhsxcezJcNvgAnhe",
+    "KSXzds5c3o9v6Mx9tnkcrkImn5g",
+    "F9t5dMkigojIxJxPneecqMHDn91",
+    "Jq9ddMUBKoXQHkxjw1KcYzZ8nph",
+    "PO4nd8AO5o1KQHxF74vcqTAYnDh",
+    "ILrOdxzNNoFE20xdt1ScNfAKnoe",
+    "Ea2jd38p8oUxZvx2UZxce4oFnhh",
+    "Gnomdq5geoEncyx0eu1cdVa4nAh",
+    "NAE4drH3WoXzYqxWeTlcPj6knUc",
+    "WtsydeWyBozBBlxfeYJcPPWbnnd",
+    "F57bdBRChoId4vxJR4LcLtr0nab",
+    "YgnhdEAdsoM0uJx6GH4cRxnvnJw",
+    "V4HidAEPIoB10OxFt2gcQVWOnJg",
+    "PclddNWLwoluaRxmxrDcuWgQnkh",
+    "ZSoFdCTyGodk7fx5vgNcZ8wenGc",
+    "JbZydnnS1oXaQSxBKGncrt8CnQc"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap11-智能调度(三)：运输任务"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "BGlEd4dqho2CJVxFlpQcWcDmnsd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. xxl-job任务"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "SR2fd9I7XoSOMpxa1OVcOI3EnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度执行后，redis数据被处理掉了，车辆的计划调度状态也改为了【已调度】状态："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "SpVadgzR9oRM3LxsGkAcHqRdnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里采用的是xxl-job的分片式任务调度，主要目的是为了并行多处理车辆，提升调度处理效率。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+5*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W3jZd8yItonGhsxcezJcNvgAnhe": {
+   "type": "image",
+   "align": "",
+   "src": "4d25c49af0cc8693c50890e4.webp",
+   "width": 1166,
+   "height": 724,
+   "caption": {}
+  },
+  "Y9DvdvbzRo47aSxT0JYclaSOnNb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 司机入库"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "DpW4dTEouoSZ25xIWaPcIRiYnbe": {
+   "type": "image",
+   "align": "",
+   "src": "809136e309f4c4123c8b4139.webp",
+   "width": 1088,
+   "height": 322,
+   "caption": {}
+  },
+  "OCPZdkKU0oDekaxOw2ycabfqntb": {
+   "type": "image",
+   "align": "",
+   "src": "ccd41e7067d1aa889d8c5aed.webp",
+   "width": 1031,
+   "height": 259,
+   "caption": {}
+  },
+  "V8RPdnJ9xoWZjcxRlDxcex3inLe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置当前所在网点id为下一个网点id（司机入库，说明已经到达目的地）"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "W8QvdXIGzoCFPDxmJDGcQpXKncc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XHfldQNFMoK2NZxXBOBcx3din8S": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在就可以查询到车次数据，通过xxl-job的调度进行测试。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "XZTydhfsAoz41DxavsZc8qcyn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chain-cloud-ms-web-driver"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Gnomdq5geoEncyx0eu1cdVa4nAh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 作业二：完整功能测试"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "KVZXdXQwFoZgIyx988ocXF7onHc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.4. 消息通知生成运输任务"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "PO4nd8AO5o1KQHxF74vcqTAYnDh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 作业一：完成课堂代码"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "RlGMdGJSDossa5xxJVycUugAnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WlZpdplTForWHKxUoM3ctvjWnwb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.3. 完整测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Y5T1dOSBwoEaPSxa14Dca3ejnXc": {
+   "type": "image",
+   "align": "",
+   "src": "3b3c7dfd4f19f253fc5a2b38.webp",
+   "width": 1023,
+   "height": 805,
+   "caption": {}
+  },
+  "ZSoFdCTyGodk7fx5vgNcZ8wenGc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不同的运单流转节点是不一样的，你们如何将运单合并？如何确保redis的高可用？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "Ben4deHhWo5WkcxjC5jcN1nrnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认识运输任务与运单的一对多关系，以及司机作业单的分配规则（一车至少两司机）"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Ey9Xdw2uEovzbRxIRguczL5bnIb": {
+   "type": "image",
+   "align": "",
+   "src": "102ccc4cddc8041db6ef8050.png",
+   "width": 716,
+   "height": 756,
+   "caption": {}
+  },
+  "JZ3cdKf0KoI8i6xHn9ecllyXncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【调度算法】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RUywdbIrioMTkJxD3JGczR2Sngh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. 创建运输任务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Vg9pddCNUokrFwxO3hycocTinSd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "import org.springframework.data.redis.core.ZSetOperations;\nimport org.springframework.data.redis.core.DefaultTypedTuple;\n\nimport java.math.BigDecimal;\nimport java.util.ArrayList;\nimport java.util.HashSet;\nimport java.util.List;\n\nimport static cn.hutool.core.util.NumberUtil.*;\n\n        private final StringRedisTemplate stringRedisTemplate;\n\n        /**\n     * 核心调度算法（重点）\n     * <p>\n     * 设计目标：\n     * 1. 按优先级（score）从高到低消费\n     * 2. 避免\"大单卡死队列\"\n     * 3. 减少 Redis 访问次数\n     * 4. 防止死循环\n     */\n    private DispatchContext executeTransportTask(String redisKey, TruckDTO truckDto) {\n        var resultList = new ArrayList<DispatchMsgDTO>();\n        var zSetOps = stringRedisTemplate.boundZSetOps(redisKey);\n\n        // 每次从Redis拉取的最大数量（减少IO）\n        final int BATCH_SIZE = 20;\n\n        // 当前已装载重量/体积\n        var currentWeight = BigDecimal.ZERO;\n        var currentVolume = BigDecimal.ZERO;\n\n        // 车辆最大允许载重（带安全系数） 单位：kg\n        var maxAllowableLoad = mul(truckDto.getAllowableLoad(), weightRatio, 1000);\n\n        // 最大允许体积\n        var maxAllowableVolume = mul(truckDto.getAllowableVolume(), volumeRatio);\n\n        int skippedCount = 0;\n        int rounds = 0;\n        // 多轮扫描（避免一次拉取不够）\n        while (true) {\n            rounds++;\n            // 1. 从ZSet取出\"优先级最高\"的一批数据（score从大到小）\n            var tupleSet = zSetOps.reverseRangeWithScores(0, BATCH_SIZE - 1);\n            if (CollUtil.isEmpty(tupleSet)) {\n                // 队列已空\n                break;\n            }\n\n            // 先全部 remove，避免并发重复消费\n            var values = CollStreamUtil.toList(tupleSet, ZSetOperations.TypedTuple::getValue);\n            zSetOps.remove(values.toArray());\n\n            // 需要回退的数据（装不下的）\n            var rollbackList = new ArrayList<ZSetOperations.TypedTuple<String>>();\n\n            boolean hasAdded = false;\n\n            // 2. 本地计算（不再频繁访问Redis）\n            for (var tuple : tupleSet) {\n                var data = tuple.getValue();\n                var score = tuple.getScore();\n\n                var dto = JSONUtil.toBean(data, DispatchMsgDTO.class);\n\n                // 计算加入后的重量/体积\n                var newWeight = add(currentWeight, BigDecimal.valueOf(dto.getTotalWeight()));\n                var newVolume = add(currentVolume, BigDecimal.valueOf(dto.getTotalVolume()));\n\n                // 3. 判断是否超出车辆运力\n                if (isGreaterOrEqual(newWeight, maxAllowableLoad)\n                        || isGreaterOrEqual(newVolume, maxAllowableVolume)) {\n                    // 装不下，不丢弃，而是回退到ZSet （避免数据丢失 + 保持优先级）\n                    rollbackList.add(new DefaultTypedTuple<>(data, score));\n                    skippedCount++;   // 跳过计数器+1\n                    continue;\n                }\n\n                // ✅ 可以装\n                resultList.add(dto);\n                currentWeight = newWeight;\n                currentVolume = newVolume;\n                hasAdded = true;\n            }\n\n            // 4. 批量回填未使用数据\n            if (CollUtil.isNotEmpty(rollbackList)) {\n                zSetOps.add(new HashSet<>(rollbackList));\n            }\n\n            /*\n              5. 终止条件\n\n              如果这一轮一个都没装进去：\n              → 说明剩下的都装不下\n              → 再循环也没意义（避免死循环）\n             */\n            if (!hasAdded) {\n                break;\n            }\n\n            // 接近满载 → 提前结束（避免无意义扫描）\n            if (isGreaterOrEqual(currentWeight, mul(maxAllowableLoad, 0.98))\n                    || isGreaterOrEqual(currentVolume, mul(maxAllowableVolume, 0.98))) {\n                break;\n            }\n        }\n\n        return DispatchContext.builder()\n                .selectedOrders(resultList)\n                .skippedCount(skippedCount)\n                .rounds(rounds)\n                .remainingCount(zSetOps.size()) // 剩余数量\n                .remainingHighPriorityRatio(0.0) // 暂时不填写，后续完善\n                .build();\n    }"
+   },
+   "runs": {
+    "0": "*0|38+2wx*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XGkRdGKNSo3PHexX27gcQRImn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果可以通信就不需要指定。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BO4MdbwEuoQ7j3xcXJwc2sc4nkf": {
+   "type": "image",
+   "align": "",
+   "src": "200d52b681e8985c29aa190f.png",
+   "width": 612,
+   "height": 353,
+   "caption": {}
+  },
+  "LaW4dpWPFo2wVfx77WichdqDndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到队列已经绑定到交换机："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Pch1dcC7woyT3ixyOLfcENrinzf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. xxl-job快速入门"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Yo0id87aJobtJSxWQwgcWKf9nlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天课程将带领学生深入智能调度的第三个核心模块，从 xxl-job 分片式调度入手，实现运输任务的自动生成与分配，并完成司机入库后的运单节点流转。课程将分布式锁、消息队列与调度算法三者结合，完成运输环节的完整闭环。"
+   },
+   "runs": {
+    "0": "*0+2z"
+   },
+   "styles": {}
+  },
+  "JbZydnnS1oXaQSxBKGncrt8CnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们系统中，车辆、车次和路线之间是什么关系？车辆有司机数量限制吗？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "UtyMd92zFoTBRSxRt9GcPZApnWH": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握运单当前节点与下一节点的更新逻辑，能够解析完整运输链路找出后续节点"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "WMO2d1LVKoMzelxxANVcrnHense": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将chain-cloud-ms-dispatch-service服务启动，发现在xxl-job中已经注册了服务："
+   },
+   "runs": {
+    "0": "*0+1*0*1+v*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MI6RdWNuWoktHOx9Px9cHbsundd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【工程能力】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WnqSdlzfaoaz3hxgKZ3cASTFnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先需要在权限系统中添加司机，系统中要求一个车辆至少配置2个司机，所以至少要创建2个司机，为司机完善好排班之后，还需要完善司机的驾驶证信息："
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "HZSXdmVDcofu1oxuGVuccu2Cnif": {
+   "type": "image",
+   "align": "",
+   "src": "023f300e780f06ef920b357f.webp",
+   "width": 1563,
+   "height": 538,
+   "caption": {}
+  },
+  "OoRWd1CBVoUa8Wxl5o6c2wfmnyh": {
+   "type": "image",
+   "align": "",
+   "src": "6afc79a3d41c32ba03925856.webp",
+   "width": 1559,
+   "height": 462,
+   "caption": {}
+  },
+  "R2O5df4fmoPDw5xa867cGJjHnUb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 xxl-job 分片广播模式的配置与使用，理解分片如何避免重复调度"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "SZumd1sZ5oVFKXxDs1CcfXcbnvd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解分布式锁在调度场景中的应用"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "UxRndhzUyo0OygxWWIicVqlLnbh": {
+   "type": "image",
+   "align": "",
+   "src": "92cdebe86a28ad047cd07e6f.webp",
+   "width": 1042,
+   "height": 522,
+   "caption": {}
+  },
+  "YUMddOVhToKa6yxYGFscD820n8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这里一定要注意，注册的这个ip地址与101机器是否能通信，就上面的情况，显然是不能通信的，所以需要需要在配置文件中指定注册的ip地址。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "DE4AdHkOhoB99fxccFjcpxt9n1g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 监听消息"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CO4JdZh3yovUxDx9AfoctGePntA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现的关键点："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "FCYrd8bFOokMOLx9Xqoc8FYQnXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握运输任务表、运单关联表、司机作业单表的表结构设计与 MQ 消息消费逻辑"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "WFDUdyxjDohF9wx52LycA5Wmnhd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.3. 创建运单关系"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Afajdb8HAoRv8YxzAYHchH16nZf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于运力（载重/体积）计算分配运单，并考虑安全系数与满载判断"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  }
+ }
+}

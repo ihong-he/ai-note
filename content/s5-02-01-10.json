@@ -1,0 +1,5174 @@
+{
+ "page": "Emxxd5MUjouR63xO07yceAbinfb",
+ "blocks": {
+  "RbyidRxJgoufT1xRr04cyOwgnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Leaf 取号段的时机是在号段消耗完的时候进行的，也就意味着号段临界点的ID下发时间取决于下一次从DB取回号段的时间，并且在这期间进来的请求也会因为DB号段没有取回来，导致线程阻塞。如果请求DB的网络和DB的性能稳定，这种情况对系统的影响是不大的，但是假如取DB的时候网络发生抖动，或者DB发生慢查询就会导致整个系统的响应时间变慢。"
+   },
+   "runs": {
+    "0": "*0+4m"
+   },
+   "styles": {}
+  },
+  "WZzCdtEUyoxDEUxEuvKcBR6snwg": {
+   "type": "image",
+   "align": "",
+   "src": "4220f27b5c749082de20bc00.webp",
+   "width": 743,
+   "height": 513,
+   "caption": {}
+  },
+  "GU4Ed7qi4or04VxGwr6c8wjhn8f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.3. 数据结构选择"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GnKAdxVoIoDrOwxLPjqcPTYrnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "采用双buffer的方式，Leaf服务内部有两个号段缓存区segment。当前号段已下发10%时，如果下一个号段未更新，则另启一个更新线程去更新下一个号段。当前号段全部下发完后，如果下个号段准备好了则切换到下个号段为当前segment接着下发，循环往复。"
+   },
+   "runs": {
+    "0": "*0+3j"
+   },
+   "styles": {}
+  },
+  "Nge7dANpqoTt1xx7tOKcFmYvnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DISPATCH_ZSET_{startId}_{endId}"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "AYHldXUkbo374ux45RFcWgpPnGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样能够减少车辆空载率，提高运输资源利用率。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "WHWCdugxxoY2nExtb5eczeEnnPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "号段模式采用的是基于MySQL数据生成id的，它并不是基于MySQL表中的自增长实现的，因为基于MySQL的自增长方案对于数据库的依赖太大了，性能不好，Leaf的号段模式是基于一张表来实现，每次获取一个号段，生成id时从内存中自增长，当号段用完后再去更新数据库表，如下："
+   },
+   "runs": {
+    "0": "*0+3r"
+   },
+   "styles": {}
+  },
+  "A0AtdSe7yoT9jDx8fjNc63LBnIb": {
+   "type": "image",
+   "align": "",
+   "src": "d199612cc3c23e339e05a1d1.webp",
+   "width": 1838,
+   "height": 579,
+   "caption": {}
+  },
+  "Za43dBqWJoX5opxnmVacKLwOn5c": {
+   "type": "image",
+   "align": "",
+   "src": "d221a6a231df978198f18f6c.webp",
+   "width": 514,
+   "height": 914,
+   "caption": {}
+  },
+  "UssqdcOAVoeWDqxpyh1cXYuXnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户下单后，会产生取件任务，该任务也是由调度中心进行调度的"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "BTgJdJbK1odrnzxj9x5cJdLenDc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.1. 发送消息"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DX3SdHPeBokgcvxK5AqcXesXn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "max_id：表示该biz_tag目前所被分配的ID号段的最大值"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "QZl3dea4Vo8urkxTUfjcyEP2n4p": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "取件动作开启了分布式事务，方法上加了@GlobalTransactional，因为会涉及到多个微服务中的数据修改"
+   },
+   "runs": {
+    "0": "*0+i*0*1+k*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JI51dxViAoina7xzUUgcfJCNnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应分别存储。"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LgZ9dhqkYotPvuxNCcIc8MMKnMd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2.3. 问题三：如何体现优先级？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PuDhdU9olo2smQxOtLWcGnVInhb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `cc_transport_order` (\n  `id` varchar(18) CHARACTER SET utf16 COLLATE utf16_general_ci NOT NULL DEFAULT '' COMMENT 'id',\n  `order_id` bigint NOT NULL COMMENT '订单ID',\n  `status` int DEFAULT NULL COMMENT '运单状态(1.新建 2.已装车 3.运输中 4.到达终端网点 5.已签收 6.拒收)',\n  `scheduling_status` int DEFAULT NULL COMMENT '调度状态(1.待调度2.未匹配线路3.已调度)',\n  `start_agency_id` bigint DEFAULT NULL COMMENT '起始网点id',\n  `end_agency_id` bigint DEFAULT NULL COMMENT '终点网点id',\n  `current_agency_id` bigint DEFAULT NULL COMMENT '当前所在机构id',\n  `next_agency_id` bigint DEFAULT NULL COMMENT '下一个机构id',\n  `transport_line` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci COMMENT '完整的运输路线',\n  `total_volume` decimal(32,4) DEFAULT NULL COMMENT '货品总体积，单位：立方米',\n  `total_weight` decimal(32,2) DEFAULT NULL COMMENT '货品总重量，单位：kg',\n  `is_rejection` tinyint(1) DEFAULT NULL COMMENT '是否为拒收运单',\n  `created` datetime DEFAULT NULL COMMENT '创建时间',\n  `updated` datetime DEFAULT NULL COMMENT '更新时间',\n  PRIMARY KEY (`id`) USING BTREE,\n  KEY `order_id` (`order_id`) USING BTREE,\n  KEY `created` (`created`) USING BTREE,\n  KEY `status` (`status`) USING BTREE,\n  KEY `scheduling_status` (`scheduling_status`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci ROW_FORMAT=DYNAMIC COMMENT='运单表';"
+   },
+   "runs": {
+    "0": "*0|k+wl*0+2s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DyjjdsaQRoEUz6xka2fcIrSbnLe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.6. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Qhe5dBtNToNR0qxk9ZmcwlZLngf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "运单1\n运单2"
+   },
+   "runs": {
+    "0": "*0|1+4*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XSFbd4d5vo6AycxHmRUcReYwnyJ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "biz_tag：业务标签，用来区分业务"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "PAked0SgZoZpanxqExccG59unzb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "A → B\n\nA → C\n\nB → D"
+   },
+   "runs": {
+    "0": "*0|4+e*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UfPWdvAx4oQTmNxDnQncLIz1n7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解\"混合评分\"的设计思想：AI 综合评分 + 等待时间补偿，兼顾效率与公平"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "AHIMdsizooiuzFxVcoecBH6DnPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于业务规则生成模拟训练数据，并使用 XGBoost 训练分类模型"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "AhLAdKIuMoiuNAxRVJrccc07nng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://tech.meituan.com/2017/04/21/mt-leaf.html"
+   },
+   "runs": {
+    "0": "*0*1+1c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Ftech.meituan.com%2F2017%2F04%2F21%2Fmt-leaf.html"
+    ]
+   }
+  },
+  "Ff1PdHjsVovf3VxZOACcZeaJnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现实场景中："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JG7edctwxok69fxxRe2cLcxAnQh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "value"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "V28Sd8OuzoYTT0x0precrcoXnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "W3frd1MUDotQd0x1zfBc1gOGnrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Leaf官方是没有docker镜像的，我们将其进行了镜像制作，并且上传到阿里云仓库，可以直接下载使用。目前已经在101机器部署完成。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "AHL4dMkaDo2DdWxHbaTcEpHpn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息的消费是在chain-cloud-ms-work-service工程中的com.itheima.ms.work.mq.CourierMQListener#listenCourierPickupMsg()方法中完成。具体实现如下："
+   },
+   "runs": {
+    "0": "*0+7*0*1+r*0+4*0*1+1t*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ari1ds7Rfo9qVVxLZpAcCp4tnie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CC1002   0.60"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "IZIBdRQkHoucVlx8Nomc07m3nVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试时，需要确保在cc_oms数据库中的sl_order、sl_order_cargo、sl_order_location表中有对应的订单数据。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "WSR1dEKFqo15DFx7JNFcCIdHnvd": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# transport_order 与 biz_tag字段的值相同\nhttp://192.168.150.101:28838/api/segment/get/transport_order\n\n#监控\nhttp://192.168.150.101:28838/cache"
+   },
+   "runs": {
+    "0": "*0|4+2s*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AftmdmSZ4oY98SxVcWpc8DGTnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在chain-cloud-ms-work-service微服务中可以接收到来自调度中心的消息，接下来，我们需要编写消费消息的逻辑，生成快递员的取派件任务。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+r*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FDtKdCWkloIcZOxZ0NFcvvDrnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "description：描述"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "RiIod3cS1onTyRxA3FVcWyuVnfD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "显然，CC1001应该优先调度。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EYrZdokLOoXYBIxTK58cPCTTnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据以上需求，需要一种数据结构具备以下能力："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "KpI6d5ZdqoZPD9xZ3Ljccz63nSv": {
+   "type": "image",
+   "align": "",
+   "src": "4cf9a0f232818caa77945d43.webp",
+   "width": 1648,
+   "height": 1153,
+   "caption": {}
+  },
+  "AuIOd3GNIoyrmjxGqHmcCMsHnyc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MlPdd8LZKoCAwbxhwJNcpNl2nKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CC1001   0.95"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ZLnJdeD2ToQygVxQCDGcxE56n2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里有个美团的技术播客，专门介绍了Leaf："
+   },
+   "runs": {
+    "0": "*0+h*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FNdKdd1ZfoUzuIxZoqUcj2lRnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的学习，在调度中心中处理了来自订单微服务发送的新订单消息，在调度中心中处理完成后，发出了快递员取派件任务的消息，接下来要做的事情就是需要为快递员生成取派件任务，这样快递员才能够进行相关的取件或派件作业。"
+   },
+   "runs": {
+    "0": "*0+2x"
+   },
+   "styles": {}
+  },
+  "PFaOdMw0yovHeIxkwJHcdaIEnDg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "运单1：\nA → B → C → D\n\n运单2：\nA → B → C → E"
+   },
+   "runs": {
+    "0": "*0|4+p*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QnA1dirOgoGhBhxCCqscHXFHnvb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4. 生成运单号"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "G10kdmMvYoj7l5xlKDacBMRgncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "L3LsdUWa1oI89gx91XbcWuzknTe": {
+   "type": "image",
+   "align": "",
+   "src": "e20f1b141555dc15c276cd9a.webp",
+   "width": 501,
+   "height": 823,
+   "caption": {}
+  },
+  "Pd6fdWHgOopLjUxa1EacsKoZnjb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `cc_pickup_dispatch_task` (\n  `id` bigint NOT NULL COMMENT 'id',\n  `order_id` bigint NOT NULL COMMENT '关联订单id',\n  `task_type` tinyint DEFAULT NULL COMMENT '任务类型，1为取件任务，2为派件任务',\n  `status` int DEFAULT NULL COMMENT '任务状态，1为新任务、2为已完成、3为已取消',\n  `sign_status` int DEFAULT '0' COMMENT '签收状态(0为未签收, 1为已签收，2为拒收)',\n  `sign_recipient` tinyint DEFAULT '0' COMMENT '签收人，1本人，2代收',\n  `agency_id` bigint DEFAULT NULL COMMENT '网点ID',\n  `courier_id` bigint DEFAULT NULL COMMENT '快递员ID',\n  `estimated_start_time` datetime DEFAULT NULL COMMENT '预计取/派件开始时间',\n  `actual_start_time` datetime DEFAULT NULL COMMENT '实际开始时间',\n  `estimated_end_time` datetime DEFAULT NULL COMMENT '预计完成时间',\n  `actual_end_time` datetime DEFAULT NULL COMMENT '实际完成时间',\n  `cancel_time` datetime DEFAULT NULL COMMENT '取消时间',\n  `cancel_reason` int DEFAULT NULL COMMENT '取消原因',\n  `cancel_reason_description` varchar(100) CHARACTER SET armscii8 COLLATE utf8mb4 DEFAULT NULL COMMENT '取消原因具体描述',\n  `assigned_status` int NOT NULL COMMENT '任务分配状态(1未分配2已分配3待人工分配)',\n  `mark` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4 DEFAULT NULL COMMENT '备注',\n  `created` datetime DEFAULT NULL COMMENT '创建时间',\n  `updated` datetime DEFAULT NULL COMMENT '更新时间',\n  `is_deleted` int DEFAULT '0' COMMENT '删除：0-否，1-是',\n  PRIMARY KEY (`id`) USING BTREE,\n  KEY `order_id` (`order_id`) USING BTREE,\n  KEY `created` (`created`) USING BTREE,\n  KEY `task_type` (`task_type`) USING BTREE,\n  KEY `courier_id` (`courier_id`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4 ROW_FORMAT=DYNAMIC COMMENT='取件、派件任务信息表';"
+   },
+   "runs": {
+    "0": "*0|q+14w*0+2o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SbYidaYfXo2vkyxVsENc5NMHnbb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    // 订单转运单\n    @Override\n    @Transactional\n    public TransportOrderEntity orderToTransportOrder(Long orderId) {\n        //幂等性校验\n        var transportOrderEntity = this.findByOrderId(orderId);\n        if (ObjectUtil.isNotEmpty(transportOrderEntity)) {\n            return transportOrderEntity;\n        }\n\n        //查询订单\n        var detailByOrder = this.orderFeign.findDetailByOrderId(orderId);\n        if (ObjectUtil.isEmpty(detailByOrder)) {\n            throw new CCException(WorkExceptionEnum.ORDER_NOT_FOUND);\n        }\n\n        //校验货物的重量和体积数据\n        var cargoDto = detailByOrder.getOrderDTO().getOrderCargoDto();\n        if (ObjectUtil.isEmpty(cargoDto)) {\n            throw new CCException(WorkExceptionEnum.ORDER_CARGO_NOT_FOUND);\n        }\n\n        //校验位置信息\n        var orderLocationDTO = detailByOrder.getOrderLocationDTO();\n        if (ObjectUtil.isEmpty(orderLocationDTO)) {\n            throw new CCException(WorkExceptionEnum.ORDER_LOCATION_NOT_FOUND);\n        }\n\n        var sendAgentId = Convert.toLong(orderLocationDTO.getSendAgentId());//起始网点id\n        var receiveAgentId = Convert.toLong(orderLocationDTO.getReceiveAgentId());//终点网点id\n\n        //默认参与调度\n        var isDispatch = true;\n        TransportLineNodeDTO transportLineNodeDTO = null;\n        if (ObjectUtil.equal(sendAgentId, receiveAgentId)) {\n            //起点、终点是同一个网点，不需要规划路线，直接发消息生成派件任务即可\n            isDispatch = false;\n        } else {\n            //根据起始机构规划运输路线\n            transportLineNodeDTO = this.transportLineFeign.queryPathByDispatchMethod(sendAgentId, receiveAgentId);\n            if (ObjectUtil.isEmpty(transportLineNodeDTO) || CollUtil.isEmpty(transportLineNodeDTO.getNodeList())) {\n                throw new CCException(WorkExceptionEnum.TRANSPORT_LINE_NOT_FOUND);\n            }\n        }\n\n        //创建新的运单对象\n        var transportOrder = new TransportOrderEntity();\n\n        transportOrder.setId(this.idService.getId(IdEnum.TRANSPORT_ORDER)); //设置id\n        transportOrder.setOrderId(orderId);//订单ID\n        transportOrder.setStartAgencyId(sendAgentId);//起始网点id\n        transportOrder.setEndAgencyId(receiveAgentId);//终点网点id\n        transportOrder.setCurrentAgencyId(sendAgentId);//当前所在机构id\n\n        if (ObjectUtil.isNotEmpty(transportLineNodeDTO)) {\n            transportOrder.setStatus(TransportOrderStatusEnum.CREATED);\n            transportOrder.setSchedulingStatus(TransportOrderSchedulingStatusEnum.TO_BE_SCHEDULED);\n            transportOrder.setNextAgencyId(transportLineNodeDTO.getNodeList().get(1).getId());//下一个机构id\n            transportOrder.setTransportLine(JSONUtil.toJsonStr(transportLineNodeDTO));//完整的运输路线\n        } else {\n            //下个网点就是当前网点\n            transportOrder.setNextAgencyId(sendAgentId);\n            transportOrder.setStatus(TransportOrderStatusEnum.ARRIVED_END);\n            transportOrder.setSchedulingStatus(TransportOrderSchedulingStatusEnum.SCHEDULED);\n        }\n\n        transportOrder.setTotalVolume(cargoDto.getVolume());//货品总体积，单位m^3\n        transportOrder.setTotalWeight(cargoDto.getWeight());//货品总重量，单位kg\n        transportOrder.setIsRejection(false); //默认非拒收订单\n\n        var result = super.save(transportOrder);\n        if (result) {\n            if (isDispatch) {\n                //发送消息到调度中心，进行调度\n                this.sendTransportOrderMsgToDispatch(transportOrder);\n            } else {\n                //不需要调度 发送消息更新订单状态\n                this.sendUpdateStatusMsg(ListUtil.toList(transportOrder.getId()), TransportOrderStatusEnum.ARRIVED_END);\n                //不需要调度，发送消息生成派件任务\n                this.sendDispatchTaskMsgToDispatch(transportOrder);\n            }\n\n            //发消息通知其他系统，运单已经生成\n            var msg = TransportOrderMsg.builder()\n                    .id(transportOrder.getId())\n                    .orderId(transportOrder.getOrderId())\n                    .created(DateUtil.current())\n                    .build()\n                    .toJson();\n            this.mqFeign.sendMsg(Constants.MQ.Exchanges.TRANSPORT_ORDER_DELAYED,\n                    Constants.MQ.RoutingKeys.TRANSPORT_ORDER_CREATE, msg, Constants.MQ.NORMAL_DELAY);\n\n            return transportOrder;\n        }\n        //保存失败\n        throw new CCException(WorkExceptionEnum.TRANSPORT_ORDER_SAVE_ERROR);\n    }"
+   },
+   "runs": {
+    "0": "*0|2o+396*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "W3gkd7mxRotLVexinGacgGI0nDb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.work.mq;\n\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.core.date.LocalDateTimeUtil;\nimport cn.hutool.core.stream.StreamUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.oms.OrderFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.exception.CCException;\nimport com.itheima.chaincloud.common.util.BeanUtil;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.common.util.StrUtil;\nimport com.itheima.chaincloud.common.vo.CourierMsg;\nimport com.itheima.chaincloud.common.vo.CourierTaskMsg;\nimport com.itheima.chaincloud.domain.oms.enums.OrderStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.PickupDispatchTaskAssignedStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.PickupDispatchTaskSignStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.PickupDispatchTaskStatusEnum;\nimport com.itheima.chaincloud.domain.work.enums.PickupDispatchTaskTypeEnum;\nimport com.itheima.ms.work.entity.PickupDispatchTaskEntity;\nimport com.itheima.ms.work.service.PickupDispatchTaskService;\nimport com.itheima.ms.work.service.TransportOrderService;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\n\nimport java.time.temporal.ChronoUnit;\nimport java.util.stream.Collectors;\n\n/**\n * 快递员的消息处理，该处理器处理两个消息：\n * 1. 生成快递员取派件任务\n * 2. 快递员取件成功，订单转运单\n */\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class CourierMQListener {\n\n    private final PickupDispatchTaskService pickupDispatchTaskService;\n    private final TransportOrderService transportOrderService;\n    private final OrderFeign orderFeign;\n\n    /**\n     * 生成快递员取派件任务\n     *\n     * @param msg 消息\n     */\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.WORK_PICKUP_DISPATCH_TASK_CREATE),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.PICKUP_DISPATCH_TASK_DELAYED, type = ExchangeTypes.TOPIC, delayed = Constants.MQ.DELAYED),\n            key = Constants.MQ.RoutingKeys.PICKUP_DISPATCH_TASK_CREATE\n    ))\n    public void listenCourierTaskMsg(String msg) {\n        //{\"taskType\":1,\"orderId\":225125208064,\"created\":1654767899885,\"courierId\":1001,\"agencyId\":8001,\"estimatedStartTime\":1654224658728,\"mark\":\"带包装\"}\n        log.info(\"接收到快递员任务的消息 >>> msg = {}\", msg);\n        //解析消息\n        var courierTaskMsg = JSONUtil.toBean(msg, CourierTaskMsg.class);\n\n        //幂等性处理：判断订单对应的取派件任务是否存在，判断条件：订单号+任务状态\n        var pickupDispatchTaskEntityList = this.pickupDispatchTaskService.findByOrderId(courierTaskMsg.getOrderId(), PickupDispatchTaskTypeEnum.codeOf(courierTaskMsg.getTaskType()));\n        var list = StreamUtil.of(pickupDispatchTaskEntityList)\n                .filter(entity -> entity.getStatus() == PickupDispatchTaskStatusEnum.NEW)\n                .collect(Collectors.toList());\n        if (CollUtil.isNotEmpty(list)) {\n            //消息重复消费\n            return;\n        }\n\n        // 订单不存在 不进行调度\n        var orderDTO = this.orderFeign.findById(courierTaskMsg.getOrderId());\n        if (ObjectUtil.isEmpty(orderDTO)) {\n            return;\n        }\n\n        // 如果已经取消或者删除 则不再生成取派件任务\n        if (ObjectUtil.equalsAny(orderDTO.getStatus(), OrderStatusEnum.CANCELLED.getCode(), OrderStatusEnum.CLOSE.getCode(),\n                OrderStatusEnum.DEL.getCode())) {\n            //无需创建任务，忽略此消息\n            return;\n        }\n\n        //构造取派件任务对象\n        var pickupDispatchTask = BeanUtil.toBean(courierTaskMsg, PickupDispatchTaskEntity.class);\n        //任务类型\n        pickupDispatchTask.setTaskType(PickupDispatchTaskTypeEnum.codeOf(courierTaskMsg.getTaskType()));\n\n        //预计开始时间，结束时间向前推一小时\n        var estimatedStartTime = LocalDateTimeUtil.offset(pickupDispatchTask.getEstimatedEndTime(), -1, ChronoUnit.HOURS);\n        pickupDispatchTask.setEstimatedStartTime(estimatedStartTime);\n\n        // 默认未签收状态\n        pickupDispatchTask.setSignStatus(PickupDispatchTaskSignStatusEnum.NOT_SIGNED);\n\n        //任务分配状态\n        if (ObjectUtil.isNotEmpty(pickupDispatchTask.getCourierId())) {\n            pickupDispatchTask.setAssignedStatus(PickupDispatchTaskAssignedStatusEnum.DISTRIBUTED);\n        } else {\n            pickupDispatchTask.setAssignedStatus(PickupDispatchTaskAssignedStatusEnum.MANUAL_DISTRIBUTED);\n        }\n\n        var result = this.pickupDispatchTaskService.saveTaskPickupDispatch(pickupDispatchTask);\n        if (result == null) {\n            //保存任务失败\n            throw new CCException(StrUtil.format(\"快递员任务保存失败 >>> msg = {}\", msg));\n        }\n\n    }\n\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.WORK_COURIER_PICKUP_SUCCESS),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.COURIER, type = ExchangeTypes.TOPIC),\n            key = Constants.MQ.RoutingKeys.COURIER_PICKUP\n    ))\n    public void listenCourierPickupMsg(String msg) {\n        log.info(\"接收到快递员取件成功的消息 >>> msg = {}\", msg);\n        // TODO 待实现\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1o+21h*0+8*0*1+8*0|1o+1zl*0+8*0*2+8*0|3+1r*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EEYmdjxxqoft5Ox4jAhc25YvnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运单表是在cc_work数据库中，表名为：cc_transport_order，结构如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "MAKpdmBzToQNRMx4Nhocgno4nnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解 API 模块 Feign 接口、AIGC 模块 Service/Controller、业务模块整合的分层职责"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "S8PtdNUh7oTA87xdu9RczKiBnDb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "熟悉 Redis Set 实现消息幂等控制的常见方案"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "YrOOdeJJ4olZRSx5JwtcTrVxnOc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够在 TransportOrderDispatchMQListener 中将 AI 算分与等待时间评分加权融合"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "EJ5Td7IDUouwJaxkEaLckxcHnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 ZSet特点"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OPLudN6XZoEunvxnMLtcRhrfnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存储运单信息："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SQyGdzLNHo7vxkxYnrtcM923n0g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 消费消息"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WzrCdTFfSoExt8x8jcZcysjFn3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的学习，用户可以在微信小程序端下单，快递员可以上门取件，取件成功后，就意味着智链云途公司开始正式接收此包裹，开始运输，此时就需要将订单转为运单，并且开始一系列的转运、运输工作，如何转运、司机如何参与运输等这些问题就需要再接下来的课程中来完成。"
+   },
+   "runs": {
+    "0": "*0+3h"
+   },
+   "styles": {}
+  },
+  "HiIid1DoqoMTlYx9wPGcPAtinAc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "发送取件成功的消息，通知其他系统，开启后续的业务"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "LJAJdgAxbo3F9txuWzrczXvOnde": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "step：表示每次分配的号段长度。如果把step设置得足够大，比如1000，那么只有当1000个号被消耗完了之后才会去重新读写一次数据库。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "TLKzdKSHso1R91xYBLacfirznyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Score设计"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NZKodOVd3omSSxx4uAgclznVnVc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解快递员取派件任务业务需求"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Qbd1d75sboWMCWx5vIXcziDlnKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "代码中已经对接三方实名认证接口，是需要收费的，默认是关闭状态"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "EKVNd6LbmoTRRixcg0Wc7Um7n6d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 取件\n     *\n     * @param vo 取件对象\n     * @return 是否成功\n     */\n    @Override\n    @GlobalTransactional\n    public boolean pickup(TaskPickupVO vo) {\n        log.info(\"取件信息:{}\", vo);\n        //1.根据任务id查询取派件任务\n        var taskDTO = pickupDispatchTaskFeign.findById(Long.valueOf(vo.getId()));\n        if (ObjectUtil.notEqual(taskDTO.getStatus(), PickupDispatchTaskStatusEnum.NEW)) {\n            throw new CCWebException(\"快递必须是未取状态！\");\n        }\n        var orderId = taskDTO.getOrderId();\n\n        //2.根据订单id查询订单\n        var orderDB = orderFeign.findById(orderId);\n\n        //3.身份校验:先查询用户信息，若已实名认证直接放行；未实名认证必须进行认证\n        var memberDto = memberFeign.detail(orderDB.getMemberId());//用户信息\n        if (!memberDto.getIdCardNoVerify().equals(MemberIdCardVerifyStatusEnum.SUCCESS.getCode())) {\n            if (CharSequenceUtil.hasBlank(vo.getIdCard(), vo.getName())) {\n                throw new CCWebException(\"用户未实名认证，必须输入身份证号和姓名！\");\n            }\n            var taskIdCardCheckVO = BeanUtil.toBean(vo, TaskIdCardCheckVO.class);\n            var realNameVerifyVO = idCardCheck(taskIdCardCheckVO);\n            if (Boolean.FALSE.equals(realNameVerifyVO.getFlag())) {\n                return false;\n            }\n        }\n        log.info(\"取件动作-身份校验通过\");\n\n        //4.更新取派件任务\n        var pickupDispatchTaskDTO = pickupDispatchTaskFeign.findById(Long.valueOf(vo.getId()));\n        pickupDispatchTaskDTO.setStatus(PickupDispatchTaskStatusEnum.COMPLETED);//任务状态\n        pickupDispatchTaskFeign.updateStatus(pickupDispatchTaskDTO);\n\n        //5.获取快递员信息\n        var userDTO = AuthTemplateThreadLocal.get().opsForUser().getUserById(UserThreadLocal.getUserId()).getData();\n\n        //6.构建更新订单消息数据\n        var orderPickupDTO = BeanUtil.toBean(vo, OrderPickupDTO.class);\n        orderPickupDTO.setId(orderId);\n        String orderPickupJson = JSONUtil.toJsonStr(orderPickupDTO);\n\n        //6.1更新订单相关信息\n        orderFeign.orderPickup(orderPickupDTO);\n\n        //7.发送取件成功的消息\n        String msg = CourierMsg.builder().orderId(orderId).courierId(userDTO.getId()).courierName(userDTO.getName()).courierMobile(userDTO.getMobile()).created(System.currentTimeMillis())\n                //更新订单消息放到扩展信息中，需要的业务再处理，不需要的忽略即可\n                .info(orderPickupJson).build().toJson();\n        this.mqFeign.sendMsg(Constants.MQ.Exchanges.COURIER, Constants.MQ.RoutingKeys.COURIER_PICKUP, msg);\n\n        return true;\n    }"
+   },
+   "runs": {
+    "0": "*0|1l+1uc*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FNrfd6ZJ5o4ukvxfWSRclYThn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果没有数据，可以通过以下SQL插入测试数据或者通过用户端进行下单。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "N6esdHNIPo1HakxFQLWce7ISndg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解快递员取派件任务的生成流程，知道消费 MQ 消息后如何转化为数据库记录"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ZmepdOYINo3DBpxFtqrcvIopneA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Service中的业务就比较多了，具体如下："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "XSIgdv81eotvY0xjOvPcLKkDn0X": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Xeozd5AW4obVSIxhmrNc6X66ngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Key设计"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XjXzdJxgLoHGfPxj7iScoDPZnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：test_tag在第一台Leaf机器上是1~1000的号段，当这个号段用完时，会去加载另一个长度为step=1000的号段，假设另外两台号段都没有更新，这个时候第一台机器新加载的号段就应该是3001~4000。同时数据库对应的biz_tag这条数据的max_id会从3000被更新成4000，更新号段的SQL语句如下："
+   },
+   "runs": {
+    "0": "*0+4i"
+   },
+   "styles": {}
+  },
+  "C2dzdWfuqoBr0nxCMXkcRQhlnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于运单号的生成有特殊的要求，格式：CC+13位数字，例如：CC1000000000760，对于这个需求，如果采用MP提供的雪花id生成是19位，是不能满足需求的，所以我们需要自己生成id，并且要确保唯一不能重复。"
+   },
+   "runs": {
+    "0": "*0+2z"
+   },
+   "styles": {}
+  },
+  "Wqc7deeSpoHaJbxMroecDxDxnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Leaf架构图："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "XCHOdkZtzoxtrxxQeZgcmeFsnGg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "支持删除已处理数据"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XNDEdNA66o2jgCxKagrcpr5en4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "100280 → 90001"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YiAedJmTOoseRkx7DPicvpRvnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握快递员取派件任务表的表结构设计，能够编写 MQ 消费逻辑生成任务记录"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "A2ijdHCgiomKBDxc6x5cFhfdnrb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握预测器的封装技巧：自动加载/训练、多格式输入支持、score 接口暴露"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "HPA3dhPdHoNuMBxLSEicvy9dnEc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.1. 号段模式"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Iwf8daMm8o0dorxgDxicEcd0n0g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "支持快速获取最高优先级数据"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KH71dCUFtoi2t7xD6svcwks9nBe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. Service"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UeqOdWudwoW9CRxTCUHc7bkInge": {
+   "type": "image",
+   "align": "",
+   "src": "e94ac3d6e3aa04f399167128.webp",
+   "width": 1424,
+   "height": 275,
+   "caption": {}
+  },
+  "YhthdSPhwo2NgPxb20mcUMV5nQb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "A → B\nB → C"
+   },
+   "runs": {
+    "0": "*0|1+6*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YcQAdyKEDonLryxTpTbc79nXnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此在调度中心看来："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HUSidHnyhoUC5uxw4DXcrFU5nwc": {
+   "type": "divider"
+  },
+  "HgajdC68HoL79dx1agTcBGU1nwe": {
+   "type": "divider"
+  },
+  "KgacdQ9F8o6Eqrx6mDocrecXncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能同时存在大量待调度运单。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "N3SbdgEU7orZdexqDY6camvKnmf": {
+   "type": "image",
+   "align": "",
+   "src": "e20f1b141555dc15c276cd9a.webp",
+   "width": 501,
+   "height": 823,
+   "caption": {}
+  },
+  "SL96dpkhJop80RxqdchcwUoTn1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机的出库和入库操作也是流程中的核心动作，尤其是入库操作，是推动运单流转的关键"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "HU0edX0gFoeylVx2FQLcHqjmnYp": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 揽收成功的消息"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JHSNdbIXmogLPixSwCFci1iWnfw": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KLeOdW64mo1qGHx9AOVcRuEan6c": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 消费消息"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "HZIndQdSqoAQhxxxevec4Rzjnfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "{\"courierId\":1,\"agencyId\":1024981239465110017,\"taskType\":1,\"orderId\":1590586360180998146,\"estimatedEndTime\":1681827300000,\"created\":1681904628629}"
+   },
+   "runs": {
+    "0": "*0*1+42"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R2kmdMOoqoHKd6xyrG5ct4NBnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "  \"totalVolume\":2.5"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UBtadlnbMo3V3vx8yBUcFvCcnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每次请求来临时都会判断下个号段的状态，从而更新此号段，所以偶尔的网络抖动不会影响下个号段的更新。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "VWxUdypTmomYaQx4aGicDOvOnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 消息的交换机名称、路由key均是在chain-cloud-common模块中的Constants.MQ常量类中定义的。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+i*0+4*0*1+c*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WIsudm9ysoYJD3xGIctcAJynnZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "score"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "DLnOdYXKSo2o4bxm60TcOC8Tnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🔔 该消息监听中的交换机、路由key必须与上述消息发送的一致，否则接收不到消息。队列名唯一，不能与其他业务共用。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "FHuGdVTnoolhxOxokTrcE5Xunzb": {
+   "type": "image",
+   "align": "",
+   "src": "a9c48a256e12c9f734afcc6b.png",
+   "width": 1502,
+   "height": 118,
+   "caption": {}
+  },
+  "HUN5dVTT5o7M39xGMvqclwK6nMb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "CC1001 score=0.95\nCC1002 score=0.60\nCC1003 score=0.82"
+   },
+   "runs": {
+    "0": "*0|2+10*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZxtrdThRfo55OTxPdJSc18a7n5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "0.82"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XpYndbfUFo0f29xv02ucorB0n5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心需要持续从这些运单中选择合适的运单进行调度。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "XtCTdV1YDoei4pxWNg0cfCm4noe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://github.com/Meituan-Dianping/Leaf"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgithub.com%2FMeituan-Dianping%2FLeaf"
+    ]
+   }
+  },
+  "ZvVrdpUqho2QkWx0DQRc3pZanid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们只用到了号段的方式，并没有使用雪花方式，所以只需要创建数据库表即可，无需安装ZooKeeper。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "ST4NdfpbroIqrvxVY4Sc1apanFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线路上的待调度运单。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "YFoodgZjfo3whMxss9MchorNnZe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2.1. 问题一：如何按照线路分类存储？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "XedVd1beNoHKqExssyXcpkNentf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FBynd37fcowbgzxDhoScbYtVnMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先级得分的计算，因为是比较复杂的，并且需要考虑的因素也比较多，所以我们采用AI来进行计算。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "N8Bnd9Lz6oFFIzxUxWscmh9Tnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "}"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "TuKpdEl1JoZWHaxQP8UcJjsvnGe": {
+   "type": "ordered",
+   "children": [
+    "Qbd1d75sboWMCWx5vIXcziDlnKf",
+    "GnRqdBxNdolfHqxmXZncKcNanUc"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "校验实名认证，要求寄件必须是已经实名认证的"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "CrOCdk3IConjIuxqHtmcj0TZnac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "{"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "QEdId3mV6ofiTXxyqHtcBNpZnMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表示："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ZWkvd8pmLoLYscxBsGgc9KwQn2b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.4. Redis存储设计"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "CNSgdy5VdozNlTx3u4OcLDofnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运单在运输过程中，虽然快件的起点与终点都不一定相同，但是在中间转运环节有一些运输节点是相同的，例如："
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "LXzbd5qsooy6SCx3rwkc2Bnwnbd": {
+   "type": "image",
+   "align": "",
+   "src": "1416b0c1c3d1c49e77e4a749.webp",
+   "width": 1478,
+   "height": 591,
+   "caption": {}
+  },
+  "ZYvldZlFzoSFVexVMfVcidw7nsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "订单转运单的业务的触发点在于快递员的揽收成功，这个通过是通过消息传递的，之所以通过消息是为了减少系统间的耦合度。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "Dku2di2ikog6l5xTejqc9L3HnAe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "重量不同\n体积不同\n等待时间不同"
+   },
+   "runs": {
+    "0": "*0|2+a*0+6"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O90DdhbiaoVaWixddnlcymBhnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试订单转运单功能，需要启动所必须的一些服务，base、oms、transport服务，编写测试用例："
+   },
+   "runs": {
+    "0": "*0+n*0*1+4*0+1*0*1+3*0+1*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PQtOd6j1YoG1RtxsGJ6c2oGVn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员揽件成功后，发出消息，这个逻辑是在chain-cloud-ms-web-courier工程的com.itheima.ms.web.courier.service.impl.TaskServiceImpl#pickup()方法中实现的。如下："
+   },
+   "runs": {
+    "0": "*0+k*0*1+q*0+3*0*1+1s*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ASRFdbR0so3FWFxzZlWcKBd3nef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis 会自动按照 score 排序。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "N3pvdhWA5o3XNQxulzZcy1YZnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天课程将带领学生深入智能调度的第二个核心模块，从快递员取派件任务的消费与生成入手，逐步掌握运单合并的 Redis 实现方案，并基于 XGBoost 实现运输订单的 AI 优先级评分，最终在 Java 调度微服务中完成 AI 算分的集成落地。课程覆盖了从传统 ML 模型训练到智能体开发，再到 Java 工程集成的全流程。"
+   },
+   "runs": {
+    "0": "*0+4h"
+   },
+   "styles": {}
+  },
+  "PGk4duWsGoKlO6x4crdcjbvrnHh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 表结构"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "UFTHd6NI1oVA0hxrcRvcf4lYnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ZBGbdeAT3oplo0xIYbqcTtgnnHb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.common.enums;\n\nimport lombok.Getter;\n\n/**\n * @author zzj\n * @version 1.0\n */\npublic enum IdEnum implements BaseEnum {\n\n    TRANSPORT_ORDER(1, \"运单号\", \"transport_order\", \"segment\", \"CC\");\n\n    private final Integer code;\n    private final String value;\n    @Getter\n    private final String biz; //业务名称\n    @Getter\n    private final String type; //类型：自增长（segment），雪花id（snowflake）\n    @Getter\n    private final String prefix;//id前缀\n\n    IdEnum(Integer code, String value, String biz, String type, String prefix) {\n        this.code = code;\n        this.value = value;\n        this.biz = biz;\n        this.type = type;\n        this.prefix = prefix;\n    }\n\n    @Override\n    public Integer getCode() {\n        return this.code;\n    }\n\n    @Override\n    public String getValue() {\n        return this.value;\n    }\n\n    @Override\n    public String toString() {\n        return \"IdEnum{\" + \"code=\" + code +\n                \", value='\" + value + '\\'' +\n                \", biz='\" + biz + '\\'' +\n                \", type='\" + type + '\\'' +\n                \", prefix='\" + prefix + '\\'' +\n                '}';\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1c+vf*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EZEMdTpaXoUij3x4AQ0cY2lKnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心需要频繁读取待调度运单。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "GEA8dxyJzo6YjTxvs98c3YVxnhd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "支持自动排序"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LnkKdTf3mo8NX9xGU7PcSkIdnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先级越高"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GLO7dx0gnovjFBxJSq3c6fcrnAh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "支持按照线路分类存储"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "KtE1dSUTDoODmgxNgaEc3c5Qnog": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Redis ZSet 实现优先级排序"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "WC2mdIcIqoxMnGxhg8oc74d3nxf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 背景说明"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "AscYdDSJloRImuxngQgcrSFZnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Value设计"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GnRqdBxNdolfHqxmXZncKcNanUc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "对于身份证号的规则也做了校验"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "TusWdwCRLoRkEzxHoP4cNZcrnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试结果，运单已经写入到了cc_transport_order表中："
+   },
+   "runs": {
+    "0": "*0+d*0*1+i*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WeFudKfG9oAs8IxR0CDcgKzYnSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解运单合并的业务背景与设计思路"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XJHgdjJESotyOcx4zmScSNsInvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送运单跟踪消息的业务逻辑我们将在后面做实现，现在暂时不做实现。"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "ZNEKdAoaiogVjOxUBqJcpDJXn2y": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据已经存储到数据库中（cc_work库中的cc_pickup_dispatch_task表）："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "KkwUdURceoa8Gixr1YNcyHNdnae": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5. 编码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "NbVMdF5Rjo0dyFx2VZpcE6ITn9e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 接口"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Nq53dLYcgosPT2xqjgvcgACznZg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现 TransportOrderDispatchAgent 智能体"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "OKe7d50Rbox4cExMzYacfvfOn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BdamduWTxoopv9xgCOEcBi2hnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，Redis 的 ZSet（有序集合）天然满足这些需求。"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EsWsdZ17IozyQ4xV6YRcpBp6n8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不同线路之间不能互相影响。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "HvSpdOCRIoxUTqxYO9LcGDv0nMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在配置文件中进行配置cc.id.leaf为： http://192.168.150.101:28838"
+   },
+   "runs": {
+    "0": "*0+a*0*1+a*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "C1gBd4AN6owt2WxMU5hcvxS5nIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "订单转运单的实现是在chain-cloud-ms-work-service微服务中完成。具体编码实现："
+   },
+   "runs": {
+    "0": "*0+a*0*1+r*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "K3IadGHeQo4PJlxck8BcSmzlnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这里我们采用美团的Leaf作为id生成服务，其源码托管于GitHub："
+   },
+   "runs": {
+    "0": "*0+a*0*1+4*0+2*0*1+2*0+b*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KgQodjUAEofmEoxS6EVche8tn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这两段运输路径完全相同。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "LYJ5dD8ZZomLvcxO1oZcD2OsnHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "  \"transportOrderId\":\"CC1001\","
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "RLzTdtZiEoOoE8xM5rbcT23Vnef": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够将训练好的 XGBoost 模型封装为 TransportOrderDispatchAgent"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "ULyJdSty7oCqtcx8ottc6eVhnqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI 开发】"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Bbwnd7xDCou9Egxzli2ckN4bnbd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.5. 优先级得分的设计"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "DLxMdlt9doHclMxKpkdcDWrMn4y": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握在 AIGC 微服务中新增 Feign 四层调用模式的完整流程"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "JSprdbAZIoYVydxpvI3c3GavnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照线路维度构建 ZSet。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IOLgdTTQhoIeLRxASc1czNT2n7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字段说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "MsxPdHgYQoGYZRx2dUVcFFyynyb": {
+   "type": "image",
+   "align": "",
+   "src": "77f3991e227f4d4fa2bf2636.webp",
+   "width": 981,
+   "height": 456,
+   "caption": {}
+  },
+  "NnEFdLliNom4NIxLXBTcaDc3nrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "0.60"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Emxxd5MUjouR63xO07yceAbinfb": {
+   "type": "page",
+   "children": [
+    "XSIgdv81eotvY0xjOvPcLKkDn0X",
+    "NZKodOVd3omSSxx4uAgclznVnVc",
+    "NJGBdw9t5oqW1lx5Z9OcO8OHnCb",
+    "Tn2vdpu6UoYCpKx7NGgcZKLansd",
+    "WeFudKfG9oAs8IxR0CDcgKzYnSe",
+    "KtE1dSUTDoODmgxNgaEc3c5Qnog",
+    "OQIEdQa4ao9JHkxDGGXc3l6gnKg",
+    "Nq53dLYcgosPT2xqjgvcgACznZg",
+    "J4XBdqQACorfU7xlaILcWQaJn5e",
+    "JHSNdbIXmogLPixSwCFci1iWnfw",
+    "N3pvdhWA5o3XNQxulzZcy1YZnhc",
+    "TLwQdLoUhoZc5uxJz4Ccd1TMnZe",
+    "OKe7d50Rbox4cExMzYacfvfOn6d",
+    "N6esdHNIPo1HakxFQLWce7ISndg",
+    "FeI5dp4S1ogP5Sx34jncK2dMnIg",
+    "UfPWdvAx4oQTmNxDnQncLIz1n7f",
+    "KbwOd9T3SorJFKxL0y7cpCxSnwe",
+    "FHZPdoOF9oBNSLx5T3hc3JXwnqh",
+    "YiAedJmTOoseRkx7DPicvpRvnbf",
+    "AzI9dYdVgoq4jQxd9TRcRbEBnAe",
+    "S8PtdNUh7oTA87xdu9RczKiBnDb",
+    "AHIMdsizooiuzFxVcoecBH6DnPb",
+    "A2ijdHCgiomKBDxc6x5cFhfdnrb",
+    "ULyJdSty7oCqtcx8ottc6eVhnqd",
+    "ORrTds01FoPOrZxdl5ocD4i5nN7",
+    "RLzTdtZiEoOoE8xM5rbcT23Vnef",
+    "Tfludk4Q1ouyNix892YcjKEYnGd",
+    "A2eSdIbURoItDexATycciEJ9nff",
+    "DLxMdlt9doHclMxKpkdcDWrMn4y",
+    "MAKpdmBzToQNRMx4Nhocgno4nnb",
+    "YrOOdeJJ4olZRSx5JwtcTrVxnOc",
+    "WC2mdIcIqoxMnGxhg8oc74d3nxf",
+    "FNdKdd1ZfoUzuIxZoqUcj2lRnLg",
+    "T49udssbooxYpyxFaY0cBWCwnib",
+    "JFTkdZ8gboIChUxC7dec8Aacnke",
+    "L3LsdUWa1oI89gx91XbcWuzknTe",
+    "N3SbdgEU7orZdexqDY6camvKnmf",
+    "KLeOdW64mo1qGHx9AOVcRuEan6c",
+    "AftmdmSZ4oY98SxVcWpc8DGTnYd",
+    "PGk4duWsGoKlO6x4crdcjbvrnHh",
+    "R624dLhezoOXISxplUYcgo4dnyb",
+    "Pd6fdWHgOopLjUxa1EacsKoZnjb",
+    "SQyGdzLNHo7vxkxYnrtcM923n0g",
+    "W3gkd7mxRotLVexinGacgGI0nDb",
+    "FEQrdbpl3oOfrSxbcMDcZRxMnSh",
+    "G14MdtjbUoxtI9xO5HaccmrAnOb",
+    "HZIndQdSqoAQhxxxevec4Rzjnfe",
+    "MsxPdHgYQoGYZRx2dUVcFFyynyb",
+    "ZNEKdAoaiogVjOxUBqJcpDJXn2y",
+    "Igkpd1dezoago2xwS6icExmunxc",
+    "HLOkdGybPogi7YxO3EJcwT1on7b",
+    "GOskdbXnioFyrPx950ncNso8nmf",
+    "GzgydTj3hoNSTnxnNf0cJrgXnMb",
+    "ObfYd99qKouPwBxm1yiclikwnMg",
+    "F3ELdBJEMoozjDx5kHHcIKs5nQg",
+    "Za43dBqWJoX5opxnmVacKLwOn5c",
+    "NbVMdF5Rjo0dyFx2VZpcE6ITn9e",
+    "UeqOdWudwoW9CRxTCUHc7bkInge",
+    "G10kdmMvYoj7l5xlKDacBMRgncd",
+    "Yvwtdp5NJossnux4uDCcky4cnRf",
+    "LxYKd2JzJodM9WxZMKkcrmpVnTd",
+    "LXzbd5qsooy6SCx3rwkc2Bnwnbd",
+    "KH71dCUFtoi2t7xD6svcwks9nBe",
+    "ZmepdOYINo3DBpxFtqrcvIopneA",
+    "QZl3dea4Vo8urkxTUfjcyEP2n4p",
+    "WlnadOV2uofuYMxM7jmcwKivnie",
+    "TuKpdEl1JoZWHaxQP8UcJjsvnGe",
+    "Qu33d8vfIolZIFxIBUscTmUfnHb",
+    "QfofdpLUYoPqmtxGGNXcxH5Sneb",
+    "HiIid1DoqoMTlYx9wPGcPAtinAc",
+    "HNCxd1vj6oFeXgxYuDKc0387nBf",
+    "EKVNd6LbmoTRRixcg0Wc7Um7n6d",
+    "AuIOd3GNIoyrmjxGqHmcCMsHnyc",
+    "HZrTdCF8RoRm1sxbo3JcSk6enJd",
+    "UnqHdi5XLoyZLBxQIXZcgefsnof",
+    "EDJ2dIWAwoYZbjxYbDFcXgHLnkd",
+    "WzrCdTFfSoExt8x8jcZcysjFn3c",
+    "EuutdgQ7PoDdK1xcZbrcHekin0e",
+    "Lw6XdsJkTo5RF2xclizcBQM2nof",
+    "UssqdcOAVoeWDqxpyh1cXYuXnJg",
+    "VAQPdtOaSo28nNxwAG1c8f9znAb",
+    "BEGJdNftDoVi2vxs75KcleQknQd",
+    "SL96dpkhJop80RxqdchcwUoTn1b",
+    "M0CXdcONooY25LxWQOgcTkcznph",
+    "KpI6d5ZdqoZPD9xZ3Ljccz63nSv",
+    "ZbhrdnLZyoV8f4xRY73cskrLnIh",
+    "EEYmdjxxqoft5Ox4jAhc25YvnCd",
+    "PuDhdU9olo2smQxOtLWcGnVInhb",
+    "HU0edX0gFoeylVx2FQLcHqjmnYp",
+    "ZYvldZlFzoSFVexVMfVcidw7nsc",
+    "BTgJdJbK1odrnzxj9x5cJdLenDc",
+    "PQtOd6j1YoG1RtxsGJ6c2oGVn9d",
+    "A0AtdSe7yoT9jDx8fjNc63LBnIb",
+    "VWxUdypTmomYaQx4aGicDOvOnrh",
+    "U9sKdZH0hoBtJUxOuYhcRxUmnsb",
+    "AHL4dMkaDo2DdWxHbaTcEpHpn7c",
+    "KuOYdE2j4oVzX0xlRCBcCrndn4d",
+    "DLnOdYXKSo2o4bxm60TcOC8Tnif",
+    "XJHgdjJESotyOcx4zmScSNsInvf",
+    "QnA1dirOgoGhBhxCCqscHXFHnvb",
+    "C2dzdWfuqoBr0nxCMXkcRQhlnHg",
+    "K3IadGHeQo4PJlxck8BcSmzlnxf",
+    "XtCTdV1YDoei4pxWNg0cfCm4noe",
+    "ZLnJdeD2ToQygVxQCDGcxE56n2f",
+    "AhLAdKIuMoiuNAxRVJrccc07nng",
+    "GCredVSC7ohmxjxHvzwcp7LLn0f",
+    "BSMRdvqYRob68BxsY4pcnlGQnCf",
+    "TEssdZYyOotmY6xmSmTc40qGnlf",
+    "HPA3dhPdHoNuMBxLSEicvy9dnEc",
+    "WHWCdugxxoY2nExtb5eczeEnnPb",
+    "WzC5dPrJnoJC4PxdEwJc7jeQnpb",
+    "IOLgdTTQhoIeLRxASc1czNT2n7b",
+    "XSFbd4d5vo6AycxHmRUcReYwnyJ",
+    "DX3SdHPeBokgcvxK5AqcXesXn0c",
+    "LJAJdgAxbo3F9txuWzrczXvOnde",
+    "FDtKdCWkloIcZOxZ0NFcvvDrnIg",
+    "Hwqsd0ihXoUb77xFieHcVPJInbe",
+    "Wqc7deeSpoHaJbxMroecDxDxnOg",
+    "WZzCdtEUyoxDEUxEuvKcBR6snwg",
+    "XjXzdJxgLoHGfPxj7iScoDPZnIf",
+    "FHuGdVTnoolhxOxokTrcE5Xunzb",
+    "RbyidRxJgoufT1xRr04cyOwgnFf",
+    "SdNHdMBCTo6N9FxYHljc4oJHnKf",
+    "FP9vdT597oxV1kxtSC8cvyDQn4e",
+    "KH0XdTtphoZehfx7CNJcH9wIn2d",
+    "GnKAdxVoIoDrOwxLPjqcPTYrnvb",
+    "DsdId0GP1obW7SxYRzjc7RxqnCd",
+    "UBtadlnbMo3V3vx8yBUcFvCcnBh",
+    "EKxtd0vmCoShGIxgbYkcsRjRn1e",
+    "ZvVrdpUqho2QkWx0DQRc3pZanid",
+    "W3frd1MUDotQd0x1zfBc1gOGnrb",
+    "FsledsvYVo54UQxgcfIc7IFtngf",
+    "JwGfdflN5oYf6uxGmazcsUt9nlb",
+    "B5vLdbwQMoBCUYxgO2wcOY4CnRd",
+    "KRmud5aaSoiQlbxvuMEcuK0knVb",
+    "Ez1gd3rRPoYelLxHR4wcF7ZMn8f",
+    "WSR1dEKFqo15DFx7JNFcCIdHnvd",
+    "RMVQdli6sooICGx0YXRcC9R2n5c",
+    "MqkNd2ZP1oHHESxUpqUcDKh9nzd",
+    "CVUrdNwkjosuaJxBVP5cnVFgnGe",
+    "ZBGbdeAT3oplo0xIYbqcTtgnnHb",
+    "WTTFdIlwloRdVtx4akWcoOB9nue",
+    "HvSpdOCRIoxUTqxYO9LcGDv0nMd",
+    "SIPwdJqjXoEJ2axXTfZcpASlned",
+    "KkwUdURceoa8Gixr1YNcyHNdnae",
+    "C1gBd4AN6owt2WxMU5hcvxS5nIg",
+    "SbYidaYfXo2vkyxVsENc5NMHnbb",
+    "DyjjdsaQRoEUz6xka2fcIrSbnLe",
+    "O90DdhbiaoVaWixddnlcymBhnJf",
+    "NAa2dKatgokluCxj17ycrT3TnOX",
+    "IZIBdRQkHoucVlx8Nomc07m3nVd",
+    "FNrfd6ZJ5o4ukvxfWSRclYThn4c",
+    "WK6vdKO5XoJAw4xlgSxcvYuZnYg",
+    "TusWdwCRLoRkEzxHoP4cNZcrnAe",
+    "JvAadyeHkoFai4xB3Zmc5ovunMh",
+    "LAVPd85S3oVwfnxAfnAcyo8enVc",
+    "FS5Kd4HrAoH30rx5c2AcNCoDnEf",
+    "RHL2dOLkAoJPwixAh2QcDpRTnr0",
+    "CNSgdy5VdozNlTx3u4OcLDofnEe",
+    "PFaOdMw0yovHeIxkwJHcdaIEnDg",
+    "Ab48dIjYvowHOqxUbsHcTQPVn8d",
+    "YhthdSPhwo2NgPxb20mcUMV5nQb",
+    "KgQodjUAEofmEoxS6EVche8tn0b",
+    "YcQAdyKEDonLryxTpTbc79nXnCf",
+    "Qhe5dBtNToNR0qxk9ZmcwlZLngf",
+    "O6Oidg6kvoIRs4xuEvxcINUinKr",
+    "AYHldXUkbo374ux45RFcWgpPnGh",
+    "P6P3dzV5woUaLmx7qxec4Qpynue",
+    "LgSodUEcbofz7PxJrOIcQHCPnld",
+    "ZmcydiMkfozPdjxjGF6c8FTbnAc",
+    "KgacdQ9F8o6Eqrx6mDocrecXncf",
+    "BGADd9JAjoAHSoxNA1NcGwdin4g",
+    "FfWOdkklpo9gCjxG4omcZO6jnpp",
+    "XpYndbfUFo0f29xv02ucorB0n5c",
+    "KipXdoSgfoJ9BpxuJ78cZfGUnLc",
+    "YFoodgZjfo3whMxss9MchorNnZe",
+    "EsWsdZ17IozyQ4xV6YRcpBp6n8c",
+    "XcUvd1EMUopSc2x9ENucHUXmnRb",
+    "PAked0SgZoZpanxqExccG59unzb",
+    "JI51dxViAoina7xzUUgcfJCNnOf",
+    "ZStedjOFpoC5pYxiMLucIb96nbf",
+    "EZEMdTpaXoUij3x4AQ0cY2lKnVb",
+    "XedVd1beNoHKqExssyXcpkNentf",
+    "XHvXdKekroRYadxw3vgc2hzLn6e",
+    "LGE4d2uoKoizDbxdKnIc1AFenUc",
+    "LgZ9dhqkYotPvuxNCcIc8MMKnMd",
+    "Ff1PdHjsVovf3VxZOACcZeaJnnc",
+    "Dku2di2ikog6l5xTejqc9L3HnAe",
+    "ImzjduOccoHx14xFIKTczf8mnab",
+    "V28Sd8OuzoYTT0x0precrcoXnAe",
+    "HUN5dVTT5o7M39xGMvqclwK6nMb",
+    "RiIod3cS1onTyRxA3FVcWyuVnfD",
+    "GU4Ed7qi4or04VxGwr6c8wjhn8f",
+    "EYrZdokLOoXYBIxTK58cPCTTnxe",
+    "GLO7dx0gnovjFBxJSq3c6fcrnAh",
+    "GEA8dxyJzo6YjTxvs98c3YVxnhd",
+    "Iwf8daMm8o0dorxgDxicEcd0n0g",
+    "XCHOdkZtzoxtrxxQeZgcmeFsnGg",
+    "BdamduWTxoopv9xgCOEcBi2hnqg",
+    "EJ5Td7IDUouwJaxkEaLckxcHnIe",
+    "Gkasd0zcNomVWYxRgK0cjAm2n6c",
+    "JG7edctwxok69fxxRe2cLcxAnQh",
+    "WIsudm9ysoYJD3xGIctcAJynnZd",
+    "R1EQdNsyRo04xZxO2XpcViuhnPg",
+    "MlPdd8LZKoCAwbxhwJNcpNl2nKh",
+    "Ari1ds7Rfo9qVVxLZpAcCp4tnie",
+    "WwMRdmGBto6H6WxRJTNc0gCYnVh",
+    "ASRFdbR0so3FWFxzZlWcKBd3nef",
+    "ZWkvd8pmLoLYscxBsGgc9KwQn2b",
+    "JSprdbAZIoYVydxpvI3c3GavnVg",
+    "Xeozd5AW4obVSIxhmrNc6X66ngb",
+    "Nge7dANpqoTt1xx7tOKcFmYvnVb",
+    "UFTHd6NI1oVA0hxrcRvcf4lYnId",
+    "C1wrdqWfgoPcfQxBMQ2cXyHQnIh",
+    "QEdId3mV6ofiTXxyqHtcBNpZnMd",
+    "XNDEdNA66o2jgCxKagrcpr5en4d",
+    "ST4NdfpbroIqrvxVY4Sc1apanFe",
+    "HUSidHnyhoUC5uxw4DXcrFU5nwc",
+    "AscYdDSJloRImuxngQgcrSFZnyd",
+    "OPLudN6XZoEunvxnMLtcRhrfnJf",
+    "CrOCdk3IConjIuxqHtmcj0TZnac",
+    "LYJ5dD8ZZomLvcxO1oZcD2OsnHf",
+    "GHkud8BcioZgDTxdYWec1T6lnHc",
+    "R2kmdMOoqoHKd6xyrG5ct4NBnGd",
+    "N8Bnd9Lz6oFFIzxUxWscmh9Tnnb",
+    "HgajdC68HoL79dx1agTcBGU1nwe",
+    "TLKzdKSHso1R91xYBLacfirznyb",
+    "Jprod2p0Eomu5BxTlBpcT8NznlH",
+    "VVktda9tZoGyokx7D9Rc1rtNnEJ",
+    "ZxtrdThRfo55OTxPdJSc18a7n5g",
+    "NnEFdLliNom4NIxLXBTcaDc3nrh",
+    "MRscdfjWroBgUMxaLp7c85qznyg",
+    "LnkKdTf3mo8NX9xGU7PcSkIdnmc",
+    "Bbwnd7xDCou9Egxzli2ckN4bnbd",
+    "FBynd37fcowbgzxDhoScbYtVnMc",
+    "WHm9ddkROojyjUx0vYwcaJuZnhh",
+    "WofBdAcsFoqSbXxykYTc2a58ncf",
+    "F0fXdspwIo6QGNxUwH6cbCEsn2c",
+    "SKUHdcb6Lodvm4x9cL8cFD0snid",
+    "ZO4Ddm3rHoovIexmRNhccpPjnSj",
+    "Jxd9dxazxoYUosx84vNcFkw5nge",
+    "TLqbdnfd2oS5ATx5emLcHITAnIg",
+    "C9mwdgLXOo40DdxzuL3cukplnMf",
+    "BuS8d66c4ooz3Yx0NmOcA6qDn0g",
+    "JzBid6hYMoy5yOxVxXacw6TZnbT",
+    "Lr3ydfaKkoviRkx2koGcMWR5nzh",
+    "QfwcdhLDmofhB0xYJaTcwPGjnpe",
+    "IEUBdPgmqoxF4axTE9ycBrtrnKb",
+    "XiX8dnfk6oX2T2x0UrEcGLlXn4F",
+    "AaBLdCPWlooIJ2xE5g9c2QGVn0c",
+    "IF5hdJqrGo3sEixtepBcCL55nub",
+    "FLWxdfNqGohKTfx9hZ6cH6g9nTb",
+    "FtdsdlrsmoUMpSxRPFxcLgtVnrd",
+    "FyFCdXgCEozx0Qx9Im0cLFksnoe",
+    "ZwkLdfegJoKaHKxGNkBcFFgTn9d",
+    "CYxJd4eIBoVgRpxTgaecdO4bnrx",
+    "PEcddsVEXoM98qxiNpWcIjFFnWd",
+    "Ii1tdREgsok8jOxyq8dcFTBEnrd",
+    "IOb5dlx34oYf1Txm3zQcWcODnXk",
+    "Jsn9dYwnwoe7zRxaYZOcjhp5nk5",
+    "O5O2dn7RBoVD2WxCSYbcWNvdnAg",
+    "SJM0dAllCol1ezxyn6RcCAcyndf",
+    "G9NWdNzPcoun2jx40FTc5MSvnad",
+    "VCz9dGpKfoLiQ5xpDFycgYetnrf",
+    "YmCMdTibEoBVasxVj6scM1QqnSo",
+    "JYINdbPMfodK5mxiIiIcMD8unef",
+    "HX6UdqQBJoSlE4xDw59cY6Jlnff",
+    "QuLvdJ4iToNT2Zx8w4ncdtVnnKf",
+    "IDvsdWMBfoxodQxfTW5cfRndnUh",
+    "GHgddhO3Poe5TvxWS7rcPpKLnib",
+    "V48edcGgroRWfexq5LHcRREcn6e",
+    "InwLdcevIoVyeaxgNErce6xcnZc",
+    "JVridpqtvotrpkxGjIhcZnG1nzh",
+    "XrCjdTuMiojnvjxFqLtcQLZNn9b",
+    "Oa6FdJBAEoEP4fxV8gEcF20xnme",
+    "LhPYdnal5ogqQdxiNXac1ElrnEd",
+    "BEUqd1rnWoaVU5xGkiVcI2Fenvf",
+    "HSkxd7tmho0uvNx4MeacdSmvnfg",
+    "BGJxdSyQ0o8Sf2xoe94c1zZunMd",
+    "COmodazYLoUn0Rxv7NKcZb2xn5e",
+    "RVIadKX2LoRtxTxNQGYcKkQDnqg",
+    "FEQVdmsNso1Zp3xLj3WcEVy2n0p",
+    "PngFdNNGkoL0ssxV00BcoohonIf",
+    "CxiWdKDryo5R2QxEUvScFRg2nye",
+    "DRsAd8QJmoPA1hxZ7urcC9zsnye",
+    "X6Hwd7IrJoLfL0xXksRcxIQunHc",
+    "NslqdA5VfoOPCyxHKC7czIagnXf",
+    "KW98dHypcocVh4xayKPcM0krnEe",
+    "Pe92dHo3WoNk1rxfh2RcrhXEnIb",
+    "AMAUdCtaIo5bISxx2klcLAnxnKh",
+    "Hmvfdu66toFPqzxvJJccu93tnDd",
+    "UMWUdfrW2o4N73xSzHdconOUnhf",
+    "D6V8dl7VJonfmSxvFGVcfhQcn1f",
+    "BQWldLL7Roxrj0xxFpAcQrxvneg",
+    "JvL5d3fp7ofR5pxp534cezSgnDh",
+    "O8kFdXIDiobkVcxwVYXca9Q1nGh",
+    "FoOBdYJziocRQgxdWBbcWHo8nId",
+    "Cdy2dE1SnooHcfxPGllc4gJ8nke",
+    "WSwDdEkWxoA4tsxCo8schsRin6b",
+    "HNrUd3RwBosYDzxkyl2cdvDLn3g",
+    "SzIMdtktlowJmfxRwuzc7HxtnIg",
+    "ZISddp1ajoHWArxQIQMcUpfJnNh",
+    "KMqzd27Slo3nmvxaQJGc38kdnif",
+    "XXgbddYczo1paGxzQZFck6mCn8c",
+    "AM38dtWIUoR1COxnFV2cT2bDnMg",
+    "Bp4kdPWRuobQScxfEhhcMqEnnKd",
+    "CDtPdpi5DoaVb2xvYVGcO94InBd",
+    "X1lFdUwo5obhchxLeBIcipKenF0",
+    "H5gId8KDrotqhdxUephcvLNRnHh",
+    "VLaGdUsdOo3xxExESj6c4WivnXb",
+    "EzoWdsBjeoWjT9xP55gc2xIenyd",
+    "JIzddLQHvoJsSrxsp0kcPCaPn2g",
+    "R6H8dNFnFoV1unxaCcvcsVK1nyd",
+    "D89KdULheo3FrIx3OcCcJMuSnLh",
+    "KtntdtZyIoWAAdxaxceccz80nhe",
+    "Sc3XdAmFmoBiB1xzeOqcl1Pnnyh",
+    "C6ZbdmXsOoPfPfxcyw6cuFcnngg",
+    "QOiedLlU1ohMezxgd6PcEv8Knzd",
+    "PE2YdTqt2oy7GbxQKCvcTkqknif",
+    "PfGmdHbzjoS2JvxI11Ycp3q4nWc",
+    "YcmCddC3VobLbkxiOQEcxg6WnMe",
+    "NrO7dp8ZFoBK1jxagN6cVka7nAg",
+    "ArAJdUB7YoUsh2xVVzlc54zpnLg",
+    "DuePdeUGIo810ixLrbqc2VkDnbc",
+    "UxFBdx2XFoeDJ2xWgkRcfiaknOb",
+    "C2Hrdb31ZowAFkxcK9VcUPeunoh",
+    "HYnidl3ojorKkExO8v4c7NJLnGg",
+    "J1QKddo7DoTKSHxM22wcxJZjnVd",
+    "MwbOd8l6iof7CAxa1KTccRpEnjQ",
+    "Ol6md9PRQouXctx3jYocJbFnn88",
+    "FYRCdZ5UroC5NvxL9uCc6HFgnrg",
+    "P5zbdMu4aoXwcSxqoTgcBaF7n4e",
+    "DamjdImmioXIypxeeAvc9CuAnWe",
+    "XdRBd83CkoZvBOxG4KrcwDjRnSe",
+    "L7SVdJritoDlkbx9qzKc3vcOn7d",
+    "DDLmdgJpPoBW8vxwNAUcSY6Sn0T",
+    "IpJqduTMaoXZ0ax5LDTc0D2OnAh",
+    "OW1OdWnn5oFLwOx0fFyc80sFnBg",
+    "YBGLd6Q8XoPNzIxLQvnc0A8jnmd",
+    "MFiQdP7Goop3RRxmfbkc2Wf2nwn",
+    "FY9gdZTVFozgrmxoTCuczHLSnqg",
+    "AlSedOXGJokWCDx0Az6cKsAZn3f",
+    "Xwv8dgc0yo6FA3xiRBgcuUconJg",
+    "G03Ude5NXo12hvxkP9ec5scLnAh",
+    "V848dB3SqoXq8exMiG0cCSAanFg",
+    "VJfydGwkLozbx3xeT5mcuZernNe",
+    "T9S0d3AOtooa2cx6DtlcdLe5n58",
+    "HmKfdGsF1ojihWxFyAYcbMnAn9d",
+    "R1FBdxuwnoULg1xNxmfc4YY2nbb",
+    "IL7idwjrmoaIXkxngITcQwSKnah",
+    "M8bbd3ZoEoWdsoxyncScthfPnLg",
+    "L8g4dxwCUo3tKpxFGoIcultUnfP",
+    "Av9OdTkrFoy2nPxRuwKc5V9Znxc",
+    "YgRldR65HoeIQBxke0jcTygsn8f",
+    "TnwQdLcjOoMkSlxmaxWcB3Dnnrh",
+    "Y3LadR6v5oY5zGxSdZBcF8Cbn2f",
+    "IRMCdfULYoZckFx0XT5cmM2zncb",
+    "T20EdCIeQozMGcxRQcFcTb0bnEh",
+    "NdGjd3CgPosOyoxgzoac0Temnmo",
+    "DHBId6FvEokW1Kx7SJpcsXXgnsj",
+    "LPGod2QeZo6RVmxiUvcccuEznFf",
+    "P7NZdL9qboUQaGx9CkAcKQiWns7",
+    "OrBLdDetnoo9j7xImUucYMD6n9g",
+    "XwwcdFrjKoFS9Jxv2nqcj39Lnfh",
+    "L6TIdj1lCoLFjXxa4RJcLJr0nMb",
+    "COeHdQiucohsW9xj3oLct5eSn3e",
+    "RLR0dbgPzoa9SixxVoHciBjVnLd",
+    "Zhkrd6akGowN8BxDcbdcSZL4n6b",
+    "NuIjd0dikoAW3OxZ0OHcLB3mnLh",
+    "FqKQdp5T8oDV3SxakCKc7v3hn5f"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap10-智能调度(二)：取派件任务与运单调度"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Yvwtdp5NJossnux4uDCcky4cnRf": {
+   "type": "image",
+   "align": "",
+   "src": "ba91cac4ff3a7d208eb47ed4.webp",
+   "width": 1211,
+   "height": 652,
+   "caption": {}
+  },
+  "GOskdbXnioFyrPx950ncNso8nmf": {
+   "type": "image",
+   "align": "",
+   "src": "81a13f6537dd7bfbb3e2a667.webp",
+   "width": 478,
+   "height": 762,
+   "caption": {}
+  },
+  "TEssdZYyOotmY6xmSmTc40qGnlf": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# get请求，获取到id\nhttp://192.168.150.101:28838/api/segment/get/transport_order"
+   },
+   "runs": {
+    "0": "*0|1+e*0+1o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F3ELdBJEMoozjDx5kHHcIKs5nQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员上门取件，与客户确定了寄件的物品以及重量等信息，就可以完成取件动作。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "HLOkdGybPogi7YxO3EJcwT1on7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也可以整合到前端进行功能测试："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LGE4d2uoKoizDbxdKnIc1AFenUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除效率高"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "A2eSdIbURoItDexATycciEJ9nff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【Java 集成】"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ab48dIjYvowHOqxUbsHcTQPVn8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Ez1gd3rRPoYelLxHR4wcF7ZMn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "KH0XdTtphoZehfx7CNJcH9wIn2d": {
+   "type": "image",
+   "align": "",
+   "src": "6f0e4f0019d2c9806fcd8a24.webp",
+   "width": 779,
+   "height": 383,
+   "caption": {}
+  },
+  "DsdId0GP1obW7SxYRzjc7RxqnCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个biz-tag都有消费速度监控，通常推荐segment长度设置为服务高峰期发号QPS（秒处理事务数）的600倍（10分钟），这样即使DB宕机，Leaf仍能持续发号10-20分钟不受影响。"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "FHZPdoOF9oBNSLx5T3hc3JXwnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【工程能力】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MRscdfjWroBgUMxaLp7c85qznyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分数越大："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GCredVSC7ohmxjxHvzwcp7LLn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前Leaf覆盖了美团点评公司内部金融、餐饮、外卖、酒店旅游、猫眼电影等众多业务线。在4C8G VM基础上，通过公司RPC方式调用，QPS压测结果近5w/s，TP999 1ms。"
+   },
+   "runs": {
+    "0": "*0+2h"
+   },
+   "styles": {}
+  },
+  "Gkasd0zcNomVWYxRgK0cjAm2n6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个元素包含："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XcUvd1EMUopSc2x9ENucHUXmnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ZStedjOFpoC5pYxiMLucIb96nbf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2.2. 问题二：如何快速获取待调度运单？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Jprod2p0Eomu5BxTlBpcT8NznlH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存储优先级分数："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ORrTds01FoPOrZxdl5ocD4i5nN7": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解纯 XGBoost 模型与 \"LLM + XGBoost 混合架构\"的适用场景差异"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Qu33d8vfIolZIFxIBUscTmUfnHb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "更新取件任务的状态为【已完成】"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Tfludk4Q1ouyNix892YcjKEYnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握不调用 LLM 的轻量级 Agent 开发模式，理解何时需要 LLM 何时不需要"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "WTTFdIlwloRdVtx4akWcoOB9nue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 使用步骤："
+   },
+   "runs": {
+    "0": "*0+3*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FeI5dp4S1ogP5Sx34jncK2dMnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认识运单合并的背景：为什么需要按线路合并？合并后如何排序？"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "JvAadyeHkoFai4xB3Zmc5ovunMh": {
+   "type": "image",
+   "align": "",
+   "src": "65233507386f7297bae47de8.png",
+   "width": 1134,
+   "height": 468,
+   "caption": {}
+  },
+  "LxYKd2JzJodM9WxZMKkcrmpVnTd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. Controller"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "KipXdoSgfoJ9BpxuJ78cZfGUnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此需要解决三个问题："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "M0CXdcONooY25LxWQOgcTkcznph": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 业务流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "T49udssbooxYpyxFaY0cBWCwnib": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 需求分析"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "VAQPdtOaSo28nNxwAG1c8f9znAb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "订单转运单后，会发送消息到调度中心，在调度中心中对相同节点的运单进行合并（这里是指最小转运单元）"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "GHkud8BcioZgDTxdYWec1T6lnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "  \"totalWeight\":30,"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "HNCxd1vj6oFeXgxYuDKc0387nBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HZrTdCF8RoRm1sxbo3JcSk6enJd": {
+   "type": "image",
+   "align": "",
+   "src": "ee7432f75824581861303c9a.webp",
+   "width": 514,
+   "height": 914,
+   "caption": {}
+  },
+  "NJGBdw9t5oqW1lx5Z9OcO8OHnCb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现快递员取派件任务消费与生成"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Tn2vdpu6UoYCpKx7NGgcZKLansd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握快递员排班和位置查询"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UnqHdi5XLoyZLBxQIXZcgefsnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前，【去收款】功能还没法测试，因为需要查询运单的接口服务，而运单接口服务还没开发完成，待后续开发完成后进行测试。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "FP9vdT597oxV1kxtSC8cvyDQn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当号段消费到某个点时就异步的把下一个号段加载到内存中。而不需要等到号段用尽的时候才去更新号段。这样做就可以很大程度上的降低系统的TP999指标。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "G14MdtjbUoxtI9xO5HaccmrAnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过发送消息的方式测试，消息内容：（订单id要设置你自己数据库中存在的订单）"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "LAVPd85S3oVwfnxAfnAcyo8enVc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 合并运单"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "J4XBdqQACorfU7xlaILcWQaJn5e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java 端集成 AI 算分服务"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KuOYdE2j4oVzX0xlRCBcCrndn4d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 快递员取件成功\n     *\n     * @param msg 消息\n     */\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.WORK_COURIER_PICKUP_SUCCESS),\n            exchange = @Exchange(name = Constants.MQ.Exchanges.COURIER, type = ExchangeTypes.TOPIC),\n            key = Constants.MQ.RoutingKeys.COURIER_PICKUP\n    ))\n    public void listenCourierPickupMsg(String msg) {\n        log.info(\"接收到快递员取件成功的消息 >>> msg = {}\", msg);\n        //解析消息\n        var courierMsg = JSONUtil.toBean(msg, CourierMsg.class);\n\n        //订单转运单\n        this.transportOrderService.orderToTransportOrder(courierMsg.getOrderId());\n\n        //TODO 发送运单跟踪消息\n    }"
+   },
+   "runs": {
+    "0": "*0|j+ii*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MqkNd2ZP1oHHESxUpqUcDKh9nzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目中，已经将Leaf集成到chain-cloud-common工程中，代码如下："
+   },
+   "runs": {
+    "0": "*0+f*0*1+i*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R1EQdNsyRo04xZxO2XpcViuhnPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "RHL2dOLkAoJPwixAh2QcDpRTnr0": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.1. 场景分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EKxtd0vmCoShGIxgbYkcsRjRn1e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.2. 部署服务"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FfWOdkklpo9gCjxG4omcZO6jnpp": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "A → B\n\nCC1001\nCC1002\nCC1003\nCC1004\n..."
+   },
+   "runs": {
+    "0": "*0|6+z*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GzgydTj3hoNSTnxnNf0cJrgXnMb": {
+   "type": "image",
+   "align": "",
+   "src": "ceef5fa79009e26794a79896.webp",
+   "width": 1137,
+   "height": 724,
+   "caption": {}
+  },
+  "WzC5dPrJnoJC4PxdEwJc7jeQnpb": {
+   "type": "image",
+   "align": "",
+   "src": "f1eeba6dde81193a43dc1c49.png",
+   "width": 1502,
+   "height": 246,
+   "caption": {}
+  },
+  "EuutdgQ7PoDdK1xcZbrcHekin0e": {
+   "type": "image",
+   "align": "",
+   "src": "f073befcc7cec8dc1ef0257e.webp",
+   "width": 1741,
+   "height": 680,
+   "caption": {}
+  },
+  "OQIEdQa4ao9JHkxDGGXc3l6gnKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 XGBoost 模型训练与预测器封装"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SIPwdJqjXoEJ2axXTfZcpASlned": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Service中注入IdService，调用getId()方法即可，例如：idService.getId(IdEnum.TRANSPORT_ORDER)"
+   },
+   "runs": {
+    "0": "*0+1*0*1+7*0+3*0*1+9*0+3*0*1+7*0+8*0*1+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WlnadOV2uofuYMxM7jmcwKivnie": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "现在不能重复取件动作"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "XHvXdKekroRYadxw3vgc2hzLn6e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "读取效率高"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ZmcydiMkfozPdjxjGF6c8FTbnAc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "当前网点 → 下一网点"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BGADd9JAjoAHSoxNA1NcGwdin4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "KRmud5aaSoiQlbxvuMEcuK0knVb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `leaf_alloc` (\n  `biz_tag` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL DEFAULT '',\n  `max_id` bigint NOT NULL DEFAULT '1',\n  `step` int NOT NULL,\n  `description` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL,\n  `update_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,\n  PRIMARY KEY (`biz_tag`) USING BTREE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;\n\n-- 插入运单号生成规划数据\nINSERT INTO `leaf_alloc` (`biz_tag`, `max_id`, `step`, `description`, `update_time`) VALUES ('transport_order', 1000000000001, 100, 'Test leaf Segment Mode Get Id', '2022-07-07 11:32:16');"
+   },
+   "runs": {
+    "0": "*0|a+dm*0+58"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TLwQdLoUhoZc5uxJz4Ccd1TMnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KbwOd9T3SorJFKxL0y7cpCxSnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解不同物品类型（生鲜、食品、药品等）对调度优先级的影响"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Lw6XdsJkTo5RF2xclizcBQM2nof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键流程说明："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CVUrdNwkjosuaJxBVP5cnVFgnGe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.common.service;\n\nimport cn.hutool.core.util.StrUtil;\nimport cn.hutool.http.HttpRequest;\nimport cn.hutool.http.HttpResponse;\nimport com.itheima.chaincloud.common.enums.IdEnum;\nimport com.itheima.chaincloud.common.exception.CCException;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\n/**\n * id服务，用于生成自定义的id\n *\n * @author zzj\n * @version 1.0\n */\n@Service\npublic class IdService {\n\n    @Value(\"${cc.id.leaf:}\")\n    private String leafUrl;\n\n    /**\n     * 生成自定义id\n     *\n     * @param idEnum id配置\n     * @return id值\n     */\n    public String getId(IdEnum idEnum) {\n        String idStr = this.doGet(idEnum);\n        return idEnum.getPrefix() + idStr;\n    }\n\n    private String doGet(IdEnum idEnum) {\n        if (StrUtil.isEmpty(this.leafUrl)) {\n            throw new CCException(\"生成id，cc.id.leaf配置不能为空.\");\n        }\n        //访问leaf服务获取id\n        String url = StrUtil.format(\"{}/api/{}/get/{}\", this.leafUrl, idEnum.getType(), idEnum.getBiz());\n        //设置超时时间为10s\n        HttpResponse httpResponse = HttpRequest.get(url)\n                .setReadTimeout(10000)\n                .execute();\n        if (httpResponse.isOk()) {\n            return httpResponse.body();\n        }\n        throw new CCException(StrUtil.format(\"访问leaf服务出错，leafUrl = {}, idEnum = {}\", this.leafUrl, idEnum));\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|1d+129*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FsledsvYVo54UQxgcfIc7IFtngf": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run \\\n-d \\\n-v /itcast/meituan-leaf/leaf.properties:/app/conf/leaf.properties \\\n--name meituan-leaf \\\n-p 28838:8080 \\\n--restart=always \\\nregistry.cn-hangzhou.aliyuncs.com/itheima/meituan-leaf:1.0.1"
+   },
+   "runs": {
+    "0": "*0|6+3z*0+1o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JFTkdZ8gboIChUxC7dec8Aacnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员在登录到APP端后，可以查看取/派件任务列表："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "WK6vdKO5XoJAw4xlgSxcvYuZnYg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "use `cc_oms`;\nINSERT INTO `cc_order` (`id`, `trading_order_no`, `trading_channel`, `payment_method`, `payment_status`, `amount`, `refund`, `is_refund`, `order_type`, `pickup_type`, `create_time`, `member_id`, `receiver_member_id`, `receiver_province_id`, `receiver_city_id`, `receiver_county_id`, `receiver_address`, `receiver_address_id`, `receiver_name`, `receiver_phone`, `sender_province_id`, `sender_city_id`, `sender_county_id`, `sender_address`, `sender_address_id`, `sender_name`, `sender_phone`, `current_agency_id`, `estimated_arrival_time`, `mark`, `estimated_start_time`, `distance`, `status`, `created`, `updated`) VALUES (1590586236289646594, 0, '0', 1, 1, 12.00, 0.00, NULL, 1, 0, '2022-11-10 14:04:45', 1555110960890843137, NULL, 545532, 545533, 545763, '西华大道16号', 1575682056178180097, '吴思涵', '15645237852', 545532, 545533, 545669, '光华大道一段1666号', 1575763704869625857, '邓诗涵', '15745678521', 1024771753995515873, '2022-11-14 14:04:45', NULL, '2022-11-10 15:04:00', 11265, 23000, '2022-11-10 14:04:45', '2022-11-10 14:04:45');\nINSERT INTO `cc_order` (`id`, `trading_order_no`, `trading_channel`, `payment_method`, `payment_status`, `amount`, `refund`, `is_refund`, `order_type`, `pickup_type`, `create_time`, `member_id`, `receiver_member_id`, `receiver_province_id`, `receiver_city_id`, `receiver_county_id`, `receiver_address`, `receiver_address_id`, `receiver_name`, `receiver_phone`, `sender_province_id`, `sender_city_id`, `sender_county_id`, `sender_address`, `sender_address_id`, `sender_name`, `sender_phone`, `current_agency_id`, `estimated_arrival_time`, `mark`, `estimated_start_time`, `distance`, `status`, `created`, `updated`) VALUES (1590586360180998146, 0, '0', 1, 1, 12.00, 0.00, NULL, 1, 0, '2022-11-10 14:05:15', 1555110960890843137, NULL, 545532, 545533, 545669, '光华大道一段1666号', 1575763704869625857, '邓诗涵', '15745678521', 545532, 545533, 545669, '光华大道一段1666号', 1575681460301799425, '李成百', '15812357412', 1024771753995515873, '2022-11-14 14:05:15', NULL, '2022-11-10 15:05:00', 1, 23000, '2022-11-10 14:05:15', '2022-11-10 14:05:15');\nINSERT INTO `cc_order` (`id`, `trading_order_no`, `trading_channel`, `payment_method`, `payment_status`, `amount`, `refund`, `is_refund`, `order_type`, `pickup_type`, `create_time`, `member_id`, `receiver_member_id`, `receiver_province_id`, `receiver_city_id`, `receiver_county_id`, `receiver_address`, `receiver_address_id`, `receiver_name`, `receiver_phone`, `sender_province_id`, `sender_city_id`, `sender_county_id`, `sender_address`, `sender_address_id`, `sender_name`, `sender_phone`, `current_agency_id`, `estimated_arrival_time`, `mark`, `estimated_start_time`, `distance`, `status`, `created`, `updated`) VALUES (1590587504731062273, 0, '0', 1, 1, 18.00, 0.00, NULL, 2, 0, '2022-11-10 14:09:47', 1555110960890843137, NULL, 161792, 161793, 165026, '上海迪士尼度假区', 1590587449528274946, '吕奉先', '18512345678', 545532, 545533, 545669, '光华大道一段1666号', 1575763704869625857, '邓诗涵', '15745678521', 1024771753995515873, '2022-11-14 14:09:47', NULL, '2022-11-10 15:09:00', 1990898, 23000, '2022-11-10 14:09:47', '2022-11-10 14:09:47');\n\nINSERT INTO `cc_order_cargo` (`id`, `order_id`, `tran_order_id`, `goods_type_id`, `name`, `unit`, `cargo_value`, `cargo_barcode`, `quantity`, `volume`, `weight`, `remark`, `total_volume`, `total_weight`, `created`, `updated`) VALUES (1590586236767797249, 1590586236289646594, NULL, '1552846618315661320', '单肩包', NULL, NULL, NULL, 1, 1.0000000000, 1.0000000000, NULL, 1.0000000000, 1.0000000000, '2022-11-10 14:04:45', '2022-11-10 14:04:45');\nINSERT INTO `cc_order_cargo` (`id`, `order_id`, `tran_order_id`, `goods_type_id`, `name`, `unit`, `cargo_value`, `cargo_barcode`, `quantity`, `volume`, `weight`, `remark`, `total_volume`, `total_weight`, `created`, `updated`) VALUES (1590586360294244354, 1590586360180998146, NULL, '1552846618315661321', '项链', NULL, NULL, NULL, 1, 1.0000000000, 1.0000000000, NULL, 1.0000000000, 1.0000000000, '2022-11-10 14:05:15', '2022-11-10 14:05:15');\nINSERT INTO `cc_order_cargo` (`id`, `order_id`, `tran_order_id`, `goods_type_id`, `name`, `unit`, `cargo_value`, `cargo_barcode`, `quantity`, `volume`, `weight`, `remark`, `total_volume`, `total_weight`, `created`, `updated`) VALUES (1590587504747839490, 1590587504731062273, NULL, '1552846618315661323', '跑步鞋', NULL, NULL, NULL, 1, 1.0000000000, 1.0000000000, NULL, 1.0000000000, 1.0000000000, '2022-11-10 14:09:47', '2022-11-10 14:09:47');\n\nINSERT INTO `cc_order_location` (`id`, `order_id`, `send_location`, `receive_location`, `send_agent_id`, `receive_agent_id`, `status`, `created`, `updated`) VALUES (1590586238537793537, 1590586236289646594, '103.960686,30.671626', '104.034504,30.721027', '1024771753995515873', '1024771466287232801', '1', '2022-11-10 14:04:46', '2022-11-10 14:04:46');\nINSERT INTO `cc_order_location` (`id`, `order_id`, `send_location`, `receive_location`, `send_agent_id`, `receive_agent_id`, `status`, `created`, `updated`) VALUES (1590586360315215874, 1590586360180998146, '103.960686,30.671626', '103.960686,30.671626', '1024771753995515873', '1024771753995515873', '1', '2022-11-10 14:05:15', '2022-11-10 14:05:15');\nINSERT INTO `cc_order_location` (`id`, `order_id`, `send_location`, `receive_location`, `send_agent_id`, `receive_agent_id`, `status`, `created`, `updated`) VALUES (1590587504756228097, 1590587504731062273, '103.960686,30.671626', '121.661735,31.141333', '1024771753995515873', '1024981295454874273', '1', '2022-11-10 14:09:47', '2022-11-10 14:09:47');"
+   },
+   "runs": {
+    "0": "*0|b+3yg*0+9s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NAa2dKatgokluCxj17ycrT3TnOX": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.work.mq;\n\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.common.vo.CourierMsg;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n\n@SpringBootTest\nclass CourierMQListenerTest {\n\n    @Resource\n    private CourierMQListener courierMQListener;\n\n    @Test\n    void listenCourierTaskMsg() {\n    }\n\n    @Test\n    void listenCourierPickupMsg() {\n        var courierMsg = new CourierMsg();\n        //目前只用到订单id\n        courierMsg.setOrderId(1590586236289646594L);\n\n        var msg = JSONUtil.toJsonStr(courierMsg);\n        this.courierMQListener.listenCourierPickupMsg(msg);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|t+j7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "P6P3dzV5woUaLmx7qxec4Qpynue": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1.2. 合并运单面临的问题"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "RMVQdli6sooICGx0YXRcC9R2n5c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.3. 封装服务"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BEGJdNftDoVi2vxs75KcleQknQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心同样也会对派件任务进行调度，用于生成快递员的派件任务"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "BSMRdvqYRob68BxsY4pcnlGQnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Leaf 提供两种生成的ID的方式（segment模式和snowflake模式），我们采用segment模式（号段）来生成运单号。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "U9sKdZH0hoBtJUxOuYhcRxUmnsb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.2. 消费消息"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AzI9dYdVgoq4jQxd9TRcRbEBnAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Redis ZSet（有序集合）在优先级排序场景中的应用"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "LgSodUEcbofz7PxJrOIcQHCPnld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于同一条运输线路："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "O6Oidg6kvoIRs4xuEvxcINUinKr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以先合并处理，再进行后续运输安排。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "VVktda9tZoGyokx7D9Rc1rtNnEJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "0.95"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EDJ2dIWAwoYZbjxYbDFcXgHLnkd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 订单转运单"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "FS5Kd4HrAoH30rx5c2AcNCoDnEf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 实现分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Hwqsd0ihXoUb77xFieHcVPJInbe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "update_time：更新时间"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "B5vLdbwQMoBCUYxgO2wcOY4CnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建cc_leaf数据库脚本："
+   },
+   "runs": {
+    "0": "*0+2*0*1+7*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SdNHdMBCTo6N9FxYHljc4oJHnKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Leaf为此做了优化，增加了双buffer优化。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "C1wrdqWfgoPcfQxBMQ2cXyHQnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DISPATCH_ZSET_100280_90001"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "R624dLhezoOXISxplUYcgo4dnyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于快递员的取件和派件动作，除了类型不同外其他的属性基本都是一样的，所以我们可以将它们存储在一张表中。取派件任务存储在cc_work数据库中。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "JwGfdflN5oYf6uxGmazcsUt9nlb": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "leaf.name=leaf-server\nleaf.segment.enable=true\nleaf.jdbc.url=jdbc:mysql://192.168.150.101:3306/cc_leaf?useUnicode=true&characterEncoding=utf8&autoReconnect=true&allowMultiQueries=true&useSSL=false\nleaf.jdbc.username=root\nleaf.jdbc.password=123\n\nleaf.snowflake.enable=false\n#leaf.snowflake.zk.address=\n#leaf.snowflake.port="
+   },
+   "runs": {
+    "0": "*0|8+8d*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ObfYd99qKouPwBxm1yiclikwnMg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 快递员取件（阅读代码）"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "WwMRdmGBto6H6WxRJTNc0gCYnVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CC1003   0.82"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ZbhrdnLZyoV8f4xRY73cskrLnIh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 运单表结构"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "FEQrdbpl3oOfrSxbcMDcZRxMnSh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Igkpd1dezoago2xwS6icExmunxc": {
+   "type": "image",
+   "align": "",
+   "src": "dcac01765fa0c9d8dae1a3ad.png",
+   "width": 1137,
+   "height": 724,
+   "caption": {}
+  },
+  "ImzjduOccoHx14xFIKTczf8mnab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度优先级也不同。"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QfofdpLUYoPqmtxGGNXcxH5Sneb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "更新订单信息，重量、运费、付款方式等"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WHm9ddkROojyjUx0vYwcaJuZnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先级由两部分组成："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HNrUd3RwBosYDzxkyl2cdvDLn3g": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "第1周：模型 = 100% 模拟数据\n第1月：模型 = 70% 模拟数据 + 30% 真实数据\n第3月：模型 = 20% 模拟数据 + 80% 真实数据\n第6月：模型 = 100% 真实数据（模拟数据完全退役）"
+   },
+   "runs": {
+    "0": "*0|3+25*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O5O2dn7RBoVD2WxCSYbcWNvdnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将chain-cloud-ms-dispatch-service服务启动后，观察RabbitMQ服务，发现cc.queue.dispatch.mergeTransportOrder队列已经绑定到cc.exchange.topic.transportOrder.delayed交换机。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+v*0+l*0*1+11*0+7*0*1+14*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WofBdAcsFoqSbXxykYTc2a58ncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI评分 + 等待时间评分"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "AMAUdCtaIo5bISxx2klcLAnxnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "💡 AIScore 就是模型输出的\"高优先级概率\" predict_proba(features)[1]，取值 0~1，值越大代表优先级越高。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+n*0+1*0*2+q*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ArAJdUB7YoUsh2xVVzlc54zpnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预测器在初始化时自动检测模型文件，如果不存在则自动触发训练，确保服务启动即可用。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+8*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DHBId6FvEokW1Kx7SJpcsXXgnsj": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "等待时间 > 30分钟（原有）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "IEUBdPgmqoxF4axTE9ycBrtrnKb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.dispatch.mq;\n\nimport cn.hutool.core.convert.Convert;\nimport cn.hutool.core.util.ObjectUtil;\nimport cn.hutool.core.util.StrUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.aigc.AIGCFeign;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.ms.dispatch.dto.DispatchMsgDTO;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.data.redis.core.StringRedisTemplate;\nimport org.springframework.stereotype.Component;\n\nimport java.util.Map;\n\n/**\n * 对于待调度运单消息的处理\n * 核心职责：\n * 1. 消费MQ中的运单消息\n * 2. 做幂等控制（防止重复消费）\n * 3. 调用AI服务计算优先级\n * 4. 将运单写入Redis ZSet，实现优先级排序\n * 👉 本类是\"智能调度系统\"的入口\n */\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class TransportOrderDispatchMQListener {\n\n    private final StringRedisTemplate stringRedisTemplate;\n    private final AIGCFeign aigcFeign;\n\n    /**\n     * MQ监听方法\n     * <p>\n     * 整体流程：\n     * MQ消息 → 幂等校验 → AI评分 → 写入ZSet排序\n     */\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.DISPATCH_MERGE_TRANSPORT_ORDER),\n            exchange = @Exchange(\n                    name = Constants.MQ.Exchanges.TRANSPORT_ORDER_DELAYED,\n                    type = ExchangeTypes.TOPIC,\n                    delayed = Constants.MQ.DELAYED\n            ),\n            key = Constants.MQ.RoutingKeys.JOIN_DISPATCH\n    ))\n    public void listenDispatchMsg(String msg) {\n\n        // ================== 1. 消息解析 ==================\n        // MQ传入JSON字符串 → 转DTO对象\n        // 示例：\n        // {\"transportOrderId\":\"CC1000000000560\",\"currentAgencyId\":100280,\"nextAgencyId\":90001,\"totalWeight\":3.5,\"totalVolume\":2.1,\"created\":1652337676330}\n        log.info(\"接收到新运单的消息 >>> msg = {}\", msg);\n\n        var dispatchMsgDTO = JSONUtil.toBean(msg, DispatchMsgDTO.class);\n        if (ObjectUtil.isEmpty(dispatchMsgDTO)) {\n            return; // 防御性校验，避免空指针\n        }\n\n        // ================== 2. 提取关键字段 ==================\n        // 用于标识一条运输线路（起点→终点）\n        var startId = dispatchMsgDTO.getCurrentAgencyId();\n        var endId = dispatchMsgDTO.getNextAgencyId();\n        var transportOrderId = dispatchMsgDTO.getTransportOrderId();\n\n        // ================== 3. 幂等控制（非常关键） ==================\n        var setRedisKey = this.getSetRedisKey(startId, endId);\n        var setOps = this.stringRedisTemplate.boundSetOps(setRedisKey);\n\n        var count = setOps.add(transportOrderId);\n        if (ObjectUtil.equals(count, 0L)) {\n            // 已存在，说明是重复消息，直接丢弃\n            return;\n        }\n\n        try {\n            // ================== 4. 构建优先级队列（ZSet） ==================\n            var zSetRedisKey = this.getZSetRedisKey(startId, endId);\n            var zSetOps = this.stringRedisTemplate.boundZSetOps(zSetRedisKey);\n\n            // 当前线路订单数量（作为AI特征）\n            // 👉 注意：这里每次都会访问Redis，有一定性能开销\n            var score = this.getScore(dispatchMsgDTO, Convert.toLong(zSetOps.size(), 0L));\n\n            // ================== 5. 写入ZSet ==================\n            // 将运单按score排序存储\n            zSetOps.add(msg, score);\n        } catch (Exception e) {\n            // ================== 6. 幂等回滚（非常关键） ==================\n            setOps.remove(transportOrderId);\n\n            // 抛异常 → MQ可能重试（多次失败后会进入死信队列）\n            throw new RuntimeException(e);\n        }\n    }\n\n    /**\n     * 构建ZSet Key（按线路隔离）\n     */\n    public String getZSetRedisKey(Long startId, Long endId) {\n        return StrUtil.format(\"DISPATCH_ZSET_{}_{}\", startId, endId);\n    }\n\n    /**\n     * 构建幂等Set Key\n     */\n    public String getSetRedisKey(Long startId, Long endId) {\n        return StrUtil.format(\"DISPATCH_SET_{}_{}\", startId, endId);\n    }\n\n    /**\n     * 计算运单优先级（核心逻辑）\n     * <p>\n     * 设计思路：\n     * 👉 AI评分 + 规则补偿（等待时间）\n     * <p>\n     * 为什么要混合？\n     * - AI可能不稳定\n     * - 小订单可能长期排不到（饿死问题）\n     */\n    private Double getScore(DispatchMsgDTO dto, Long count) {\n        // TODO AI计算得分暂不实现\n        // 只按等待时间排序\n        return this.getWaitScore(dto);\n    }\n\n    /**\n     * 等待时间评分（防止订单饿死）\n     * <p>\n     * 使用指数函数：\n     * score = 1 - e^(-t)\n     * <p>\n     * 特点：\n     * - 前期增长快（短时间也能提升优先级）\n     * - 后期趋于1（不会无限增长）\n     * - 平滑（避免硬截断）\n     */\n    private double getWaitScore(DispatchMsgDTO dto) {\n        // 当前等待时间（毫秒）\n        long waitTime = System.currentTimeMillis() - dto.getCreated();\n\n        // 转换为平滑增长的0~1分数\n        return 1 - Math.exp(-waitTime / 3600000.0);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|48+3mk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IRMCdfULYoZckFx0XT5cmM2zncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "💡 优先品类定义：系统中物品类型有独立 ID，其中 1007=生鲜、1006=食品、1010=药品保健品 这三类对时效要求最高，需优先调度。is_priority_cargo 即根据 cargo_type_id 判断是否属于这三类。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0+i*0*2+7*0+1*0*2+7*0+1*0*2+a*0+i*0*2+h*0+5*0*2+d*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VLaGdUsdOo3xxExESj6c4WivnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行后生成 10000 条训练数据，保存为 train_data.csv。内容类似："
+   },
+   "runs": {
+    "0": "*0+m*0*1+e*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Av9OdTkrFoy2nPxRuwKc5V9Znxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★★☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "InwLdcevIoVyeaxgNErce6xcnZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面的实现中，我们设计了优先级得分的计算公式："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JvL5d3fp7ofR5pxp534cezSgnDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因一：冷启动问题"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L7SVdJritoDlkbx9qzKc3vcOn7d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.6.3. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YcmCddC3VobLbkxiOQEcxg6WnMe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.5.1. 预测器实现"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "F0fXdspwIo6QGNxUwH6cbCEsn2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "计算公式："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "L6TIdj1lCoLFjXxa4RJcLJr0nMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AM38dtWIUoR1COxnFV2cT2bDnMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "中期：真实数据积累到一定量 → 混合训练"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "C6ZbdmXsOoPfPfxcyw6cuFcnngg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "开始训练模型...\nAccuracy: 0.9995\n模型训练完成并保存"
+   },
+   "runs": {
+    "0": "*0|2+r*0+9"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FYRCdZ5UroC5NvxL9uCc6HFgnrg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom typing import Optional, Dict, Any\n\nfrom agent.BaseAgent import *\nfrom agent.dispatch.transport_order.model import transport_order_dispatch_predictor\nfrom util import JsonUtil\n\n@dataclass\nclass TransportOrderDispatchResponse:\n    \"\"\"运输订单调度响应结构\"\"\"\n    score: float\n    reason: str\n\n\nclass TransportOrderDispatchAgent(BaseAgent):\n\n    def __init__(self):\n        # 不需要provider参数，因为不调用LLM\n        self.predictor = transport_order_dispatch_predictor  # 预测器实例\n\n    async def init(self):\n        \"\"\"\n        初始化 TransportOrderDispatchAgent：\n        该类不调用LLM，只需要确保预测器已加载\n        \"\"\"\n        # 不需要初始化LLM，预测器已在模块导入时初始化\n        pass\n\n    async def execute(self, question: str, session_id: str, user_token: str):\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def execute_one_shot(self, question: str, session_id: str, user_token: str):\n        \"\"\"\n        执行运输订单调度决策（一次性输出）\n\n        Args:\n            question: 包含运输订单数据的JSON字符串\n            session_id: 会话ID\n            user_token: 用户令牌\n\n        Returns:\n            TransportOrderDispatchResponse对象，包含评分和原因\n        \"\"\"\n        try:\n            # 解析输入数据\n            data = JsonUtil.to_obj(question)\n\n            # 使用预测器的score方法获取评分\n            score_result = self.predictor.score(data)\n\n            # 根据评分生成原因说明\n            score = round(score_result.get(\"score\", 0.0), 5)\n            if score >= 0.85:\n                reason = f\"运输订单优先级评分较高 ({score})，建议优先调度\"\n            elif score >= 0.5:\n                reason = f\"运输订单优先级评分中等 ({score})，可正常排队调度\"\n            else:\n                reason = f\"运输订单优先级评分较低 ({score})，可延后处理\"\n\n            # 构造响应对象\n            response = TransportOrderDispatchResponse(\n                score=score,\n                reason=reason\n            )\n\n            return response\n\n        except Exception as e:\n            # 错误处理\n            error_response = TransportOrderDispatchResponse(\n                score=0.0,\n                reason=f\"评分计算失败: {str(e)}\"\n            )\n            return error_response\n\n    def is_streaming(self) -> bool:\n        return False\n\n    def id(self) -> int:\n        \"\"\"TransportOrderDispatchAgent 的唯一 ID，用于系统标识\"\"\"\n        return 1009\n\n    # --- 以下两个方法 TransportOrderDispatchAgent 不支持，会话不需要状态保存 ---\n\n    async def session_detail(self, user_id: int, session_id: str) -> list:\n        \"\"\"TransportOrderDispatchAgent 不进行会话持久化，因此无需实现 session_detail\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def delete_session(self, session_id: str):\n        \"\"\"TransportOrderDispatchAgent 不具备持久化能力，因此无需删除会话\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n\n# 全局智能体实例\ntransport_order_dispatch_agent = TransportOrderDispatchAgent()"
+   },
+   "runs": {
+    "0": "*0|2m+20f*0+1q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FtdsdlrsmoUMpSxRPFxcLgtVnrd": {
+   "type": "image",
+   "align": "",
+   "src": "c953ebe57835fe41ad02e47e.webp",
+   "width": 1923,
+   "height": 1086,
+   "caption": {}
+  },
+  "G9NWdNzPcoun2jx40FTc5MSvnad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IF5hdJqrGo3sEixtepBcCL55nub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 长时间后，分数接近 1 → 防止订单长期饿死 "
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JVridpqtvotrpkxGjIhcZnG1nzh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "FinalScore = 0.8 × AIScore + 0.2 × WaitScore"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L8g4dxwCUo3tKpxFGoIcultUnfP": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "O8kFdXIDiobkVcxwVYXca9Q1nGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "任何 ML 项目在上线前都没有标注数据。系统还没上线，哪来的真实运单评分记录？但模型又不能等到上线后再训练——那样上线第一天就是\"盲调\"。所以先用业务专家的经验规则生成模拟数据，训练出初始模型，让系统从第一天就能正常工作。"
+   },
+   "runs": {
+    "0": "*0+1z*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HmKfdGsF1ojihWxFyAYcbMnAn9d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 计算运单优先级（核心逻辑）\n     * <p>\n     * 设计思路：\n     * 👉 AI评分 + 规则补偿（等待时间）\n     * <p>\n     * 为什么要混合？\n     * - AI可能不稳定\n     * - 小订单可能长期排不到（饿死问题）\n     */\n    private Double getScore(DispatchMsgDTO dto, Long count) {\n        try {\n            // ================== 1. 构造AI特征 ==================\n            var param = Map.of(\n                    \"total_weight\", dto.getTotalWeight(),      // 重量\n                    \"total_volume\", dto.getTotalVolume(),      // 体积\n                    \"created\", dto.getCreated(),               // 创建时间\n                    \"route_order_count\", count                 // 当前线路订单数\n            );\n\n            // ================== 2. 调用AI服务 ==================\n            var response = this.aigcFeign.transportOrderDispatch(JSONUtil.toJsonStr(param));\n\n            // 获取AI评分\n            double aiScore = response.getScore();\n\n            // ================== 3. 等待时间评分 ==================\n            double waitScore = this.getWaitScore(dto);\n\n            /*\n              ================== 4. 融合评分 ==================\n\n              80% AI + 20% 等待时间\n\n              👉 常见工业策略：Hybrid Scoring\n             */\n            var finalScore = aiScore * 0.8 + waitScore * 0.2;\n\n            log.info(\"运单 {} 评分结果：AI={}, Wait={}, Final={}\", dto.getTransportOrderId(), aiScore, waitScore, finalScore);\n            return finalScore;\n\n        } catch (Exception e) {\n            // AI失败兜底（系统不能完全依赖AI）\n            log.error(\"AI评分失败, transportOrderId={}\", dto.getTransportOrderId(), e);\n        }\n\n        // 降级：只按等待时间排序\n        return this.getWaitScore(dto);\n    }"
+   },
+   "runs": {
+    "0": "*0|1c+17v*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "X6Hwd7IrJoLfL0xXksRcxIQunHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特征定义："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "D6V8dl7VJonfmSxvFGVcfhQcn1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你可能会问：\"用随机生成的假数据训练模型，这不是自欺欺人吗？真实项目也这么干？\""
+   },
+   "runs": {
+    "0": "*0+6*0*1+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J1QKddo7DoTKSHxM22wcxJZjnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "💡 注意：输入中传入的是 created 时间戳，预测器内部会实时计算 wait_time = now - created，确保评分反映最新的等待时间。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+7*0+g*0*1+p*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OrBLdDetnoo9j7xImUucYMD6n9g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "is_priority_cargo = 1（新增——生鲜/食品/药品等时效敏感品类优先调度）"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "XXgbddYczo1paGxzQZFck6mCn8c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "初期：业务专家定义规则 → 生成模拟数据 → 训练初始模型"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "YgRldR65HoeIQBxke0jcTygsn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：扩展特征维度，当前模型只使用了 4 个特征（重量、体积、等待时间、线路订单数），但实际业务中影响优先级的因素远不止这些。请为模型新增 2 个特征，提升评分合理性。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1s*0*1+8*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EzoWdsBjeoWjT9xP55gc2xIenyd": {
+   "type": "image",
+   "align": "",
+   "src": "1be3031ded9417fb31c2f5e6.png",
+   "width": 1265,
+   "height": 533,
+   "caption": {}
+  },
+  "LhPYdnal5ogqQdxiNXac1ElrnEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI算分的核心价值：通过机器学习模型综合多个维度的特征，输出一个 0~1 的优先级分数，让\"重要且紧急\"的订单得到优先调度。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QuLvdJ4iToNT2Zx8w4ncdtVnnKf": {
+   "type": "image",
+   "align": "",
+   "src": "d75c840b797ffb9c10945b01.png",
+   "width": 950,
+   "height": 174,
+   "caption": {}
+  },
+  "GHgddhO3Poe5TvxWS7rcPpKLnib": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. AI算得分"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "H5gId8KDrotqhdxUephcvLNRnHh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import random\nimport pandas as pd\nimport time\n\n\ndef generate_sample(n=5000):\n    \"\"\"\n    生成运输订单优先级训练数据集\n\n    该函数模拟生成用于训练运输订单调度优先级模型的样本数据。\n    根据业务规则，优先级主要由等待时间和订单规模决定。\n\n    参数:\n        n (int): 需要生成的样本数量，默认为5000\n\n    返回:\n        pd.DataFrame: 包含以下字段的数据框\n            - total_weight: 订单总重量(kg)\n            - total_volume: 订单总体积(m³)\n            - wait_time: 等待时间(秒)\n            - route_order_count: 当前线路的订单数量\n            - label: 优先级标签(0:普通, 1:高优先级)\n    \"\"\"\n    data = []\n    now = int(time.time())\n\n    for _ in range(n):\n        # 生成订单基础信息\n        total_weight = random.uniform(1, 50)  # 订单重量: 1-50kg\n        total_volume = random.uniform(0.5, 10)  # 订单体积: 0.5-10m³\n\n        # 创建时间（模拟过去1小时内产生的订单）\n        created = now - random.randint(0, 3600)\n\n        # 计算等待时间（当前时间 - 创建时间）\n        wait_time = now - created\n\n        # 当前线路订单数（模拟线路繁忙程度）\n        route_order_count = random.randint(1, 50)\n\n        # ====== 优先级标签规则 ======\n        # 业务规则：\n        # 1. 等待时间超过30分钟(1800秒)的订单自动标记为高优先级\n        # 2. 重量超过30kg且当前线路订单数超过20个的订单标记为高优先级\n        # 3. 其他情况标记为普通优先级\n        label = 0\n        if wait_time > 1800 or (total_weight > 30 and route_order_count > 20):\n            label = 1\n\n        # 构建样本数据\n        data.append({\n            \"total_weight\": total_weight,\n            \"total_volume\": total_volume,\n            \"wait_time\": wait_time,\n            \"route_order_count\": route_order_count,\n            \"label\": label\n        })\n\n    return pd.DataFrame(data)\n\n\nif __name__ == \"__main__\":\n    # 生成10000个训练样本\n    df = generate_sample(10000)\n\n    # 保存到CSV文件用于模型训练\n    df.to_csv(\"train_data.csv\", index=False)\n    print(\"数据生成完成\")"
+   },
+   "runs": {
+    "0": "*0|1v+18e*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JIzddLQHvoJsSrxsp0kcPCaPn2g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "# CSV 字段说明：\n# - total_weight:      订单总重量(kg)\n# - total_volume:      订单总体积(m³)\n# - wait_time:         等待时间(秒)\n# - route_order_count: 当前线路订单数量\n# - label:             优先级标签(0=普通, 1=高优先级)"
+   },
+   "runs": {
+    "0": "*0|5+3x*0+16"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OW1OdWnn5oFLwOx0fFyc80sFnBg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.7. Java端集成"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "QfwcdhLDmofhB0xYJaTcwPGjnpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 chain-cloud-ms-dispatch-service 模块中编写代码。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+v*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FEQVdmsNso1Zp3xLj3WcEVy2n0p": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而运输订单优先级评分是一个纯数值计算问题，不需要语义理解。因此本场景采用 纯 XGBoost 模型直接打分，不经过 LLM："
+   },
+   "runs": {
+    "0": "*0+d*0*1+5*0+j*0*1+g*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P7NZdL9qboUQaGx9CkAcKQiWns7": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "运输距离 > 500km（新增——长途订单优先调度，预留装车时间）"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "XiX8dnfk6oX2T2x0UrEcGLlXn4F": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "getWaitScore 是一个 指数增长方法，把等待时间平滑地映射到 [0,1] 的分数上："
+   },
+   "runs": {
+    "0": "*0*1+c*0+5*0*2+6*0+o"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BEUqd1rnWoaVU5xGkiVcI2Fenvf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2. 系统设计"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Cdy2dE1SnooHcfxPGllc4gJ8nke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因二：通过真实数据不断迭代"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "G03Ude5NXo12hvxkP9ec5scLnAh": {
+   "type": "image",
+   "align": "",
+   "src": "141dcefa484c63d8312373ff.webp",
+   "width": 853,
+   "height": 686,
+   "caption": {}
+  },
+  "Jxd9dxazxoYUosx84vNcFkw5nge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 其实这是一种 Hybrid Scoring 思想的设计，本质上是将多个不同维度的评分信号进行加权融合，而不是依赖单一指标做决策。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+e*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JzBid6hYMoy5yOxVxXacw6TZnbT": {
+   "type": "image",
+   "align": "",
+   "src": "a48b3ec46112e3745a8cf472.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "PE2YdTqt2oy7GbxQKCvcTkqknif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到基于简单的业务规则生成的模拟数据，XGBoost 就能达到 99%+ 的准确率——这说明特征设计合理时，即使数据量不大，XGBoost 也能学到有效的判断逻辑。"
+   },
+   "runs": {
+    "0": "*0+1c*0*1+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YmCMdTibEoBVasxVj6scM1QqnSo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在work微服务中的测试用例进行订单转运单的操作，让其发出消息，在dispatch微服务中进行断点跟踪，最终数据存储到了redis："
+   },
+   "runs": {
+    "0": "*0+1*0*1+4*0+1p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FLWxdfNqGohKTfx9hZ6cH6g9nTb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 易于与 AI 优先级分数结合（可直接加权）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "HSkxd7tmho0uvNx4MeacdSmvnfg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2.1. 整体架构"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JYINdbPMfodK5mxiIiIcMD8unef": {
+   "type": "image",
+   "align": "",
+   "src": "0fd1ce511da9cea1bfca99dd.png",
+   "width": 733,
+   "height": 249,
+   "caption": {}
+  },
+  "TnwQdLcjOoMkSlxmaxWcB3Dnnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请新增以下两个特征："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Bp4kdPWRuobQScxfEhhcMqEnnKd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成熟期：完全替换为真实数据"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Sc3XdAmFmoBiB1xzeOqcl1Pnnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行测试，输出示例："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "WSwDdEkWxoA4tsxCo8schsRin6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "模拟数据只是起点。系统上线后，真实的运单数据不断产生，调度决策的结果（比如某个评分高的订单是否真的被优先调度了）会被记录下来，形成真实的训练数据。团队会用这些真实数据定期重训练模型，模拟数据的权重逐渐降低，真实数据的权重逐渐上升。"
+   },
+   "runs": {
+    "0": "*0+2b*0*1+7*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xwv8dgc0yo6FA3xiRBgcuUconJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口测试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "DamjdImmioXIypxeeAvc9CuAnWe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.6.2. 注册 Agent"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "FqKQdp5T8oDV3SxakCKc7v3hn5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZSet队列中的是如何实现对运单的优先级处理的？得分的计算规则是什么样的？为什么要这样设计？"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "VCz9dGpKfoLiQ5xpDFycgYetnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试方法："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "C2Hrdb31ZowAFkxcK9VcUPeunoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "score() 方法是最核心的接口——Agent 和 Java 端最终调用的就是这个方法："
+   },
+   "runs": {
+    "0": "*0*1+7*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "COmodazYLoUn0Rxv7NKcZb2xn5e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2.2. 与快递员调度的区别"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "FoOBdYJziocRQgxdWBbcWHo8nId": {
+   "type": "divider"
+  },
+  "NuIjd0dikoAW3OxZ0OHcLB3mnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "合并运单为什么使用Redis的ZSet作为队列？如何确保消息的幂等性的？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "P5zbdMu4aoXwcSxqoTgcBaF7n4e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .CourierDispatchAgent import courier_dispatch_agent\nfrom .TransportOrderDispatchAgent import transport_order_dispatch_agent"
+   },
+   "runs": {
+    "0": "*0|1+1l*0+1z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XwwcdFrjKoFS9Jxv2nqcj39Lnfh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "9. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "BQWldLL7Roxrj0xxFpAcQrxvneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答案是：是的，真实项目在早期阶段正是这样做的。 原因有三："
+   },
+   "runs": {
+    "0": "*0+4*0*1+j*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KW98dHypcocVh4xayKPcM0krnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标签定义："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KtntdtZyIoWAAdxaxceccz80nhe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import pandas as pd\nfrom xgboost import XGBClassifier\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import accuracy_score\nimport joblib\n\n\n# ====== 运输订单优先级预测模型训练 ======\n# 该模块用于训练一个XGBoost分类器，预测运输订单的优先级\n# 优先级用于指导调度系统决定订单处理的先后顺序\n\n# 读取训练数据\ndf = pd.read_csv(\"../data/train_data.csv\")\n\n# 定义特征列\nfeatures = [\n    \"total_weight\",        # 订单总重量(kg)\n    \"total_volume\",        # 订单总体积(m³)\n    \"wait_time\",          # 等待时间(秒)\n    \"route_order_count\"   # 当前线路订单数量\n]\n\n# 准备训练数据\nX = df[features]  # 特征矩阵\ny = df[\"label\"]   # 标签(0:普通优先级, 1:高优先级)\n\n# 切分训练集和测试集\n# test_size=0.2 表示20%的数据用于测试，80%用于训练\n# random_state=42 确保每次运行结果一致\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42\n)\n\n# 初始化XGBoost分类器\nmodel = XGBClassifier(\n    n_estimators=100,     # 树的数量\n    max_depth=4,          # 树的最大深度\n    learning_rate=0.1,    # 学习率\n    eval_metric=\"logloss\" # 评估指标：对数损失，让模型学会输出更靠谱的概率值\n)\n\n# 训练模型\nprint(\"开始训练模型...\")\nmodel.fit(X_train, y_train)\n\n# 在测试集上评估模型性能\ny_pred = model.predict(X_test)\nacc = accuracy_score(y_test, y_pred)\nprint(\"Accuracy:\", acc)\n\n# 保存训练好的模型到文件\n# 模型文件将用于后续的预测服务\njoblib.dump(model, \"transport_order_model.pkl\")\n\nprint(\"模型训练完成并保存\")"
+   },
+   "runs": {
+    "0": "*0|1i+wi*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Lr3ydfaKkoviRkx2koGcMWR5nzh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 代码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "NslqdA5VfoOPCyxHKC7czIagnXf": {
+   "type": "sheet",
+   "sheet": "TvfSs14UzhG8K2tx3QXcLluinqc_V1ODd8"
+  },
+  "RVIadKX2LoRtxTxNQGYcKkQDnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面学习的快递员调度，是采用 LLM + XGBoost 混合架构——LLM 负责理解需求、调用工具、决策选人，XGBoost 负责概率预测。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+i*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XdRBd83CkoZvBOxG4KrcwDjRnSe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.dispatch import courier_dispatch_agent, transport_order_dispatch_agent\n\nAGENT_MAP: Dict[int, 'BaseAgent'] = {\n    # ... 其他智能体\n    transport_order_dispatch_agent.id(): transport_order_dispatch_agent,  # 1009\n}"
+   },
+   "runs": {
+    "0": "*0|5+62*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "R6H8dNFnFoV1unxaCcvcsVK1nyd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.4. 模型训练"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "T20EdCIeQozMGcxRQcFcTb0bnEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标签规则也需要同步扩展——在原有规则基础上加入："
+   },
+   "runs": {
+    "0": "*0*1+b*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X1lFdUwo5obhchxLeBIcipKenF0": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.3.2. 生成脚本"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BuS8d66c4ooz3Yx0NmOcA6qDn0g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 整体流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "C9mwdgLXOo40DdxzuL3cukplnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过类似 FinalScore = 0.8 × AIScore + 0.2 × WaitScore 的加权方式，可以在效果与效率之间取得平衡，使得调度策略既保证整体服务质量，又能提升长时间等待任务的处理优先级，实现一种更稳健的多目标优化思路。"
+   },
+   "runs": {
+    "0": "*0+3d"
+   },
+   "styles": {}
+  },
+  "HYnidl3ojorKkExO8v4c7NJLnGg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def score(self, data: Dict[str, Any]) -> Dict[str, float]:\n    \"\"\"\n    输入示例：\n    {\n        \"total_weight\": 10,\n        \"total_volume\": 2,\n        \"created\": 1710000000,\n        \"route_order_count\": 20\n    }\n\n    返回示例：\n    {\"score\": 0.85}\n    \"\"\"\n    probability = self.predict_proba(data)\n    score = probability[1]  # probability[0]=普通, [1]=高优先级\n    return {\"score\": float(score)}"
+   },
+   "runs": {
+    "0": "*0|f+9n*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NrO7dp8ZFoBK1jxagN6cVka7nAg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n运输订单调度预测器\n\n该类负责加载、管理和使用XGBoost模型进行运输订单优先级预测。\n主要功能包括：\n1. 自动加载已训练的模型或触发训练流程\n2. 提供模型预测接口\n3. 支持批量和单个样本预测\n\"\"\"\n\nimport os\nimport time\nimport joblib\nimport pandas as pd\nfrom typing import List, Union, Dict, Any\nfrom xgboost import XGBClassifier\nfrom config import logger\n\nclass TransportOrderDispatchPredictor:\n    \"\"\"运输订单调度预测器\n\n    该类负责加载、管理和使用XGBoost模型进行运输订单优先级预测。\n    主要功能包括：\n    1. 自动加载已训练的模型或触发训练流程\n    2. 提供模型预测接口\n    3. 支持批量和单个样本预测\n    \"\"\"\n\n    def __init__(self, model_path: str = \"transport_order_model.pkl\", data_path: str = \"../data/train_data.csv\"):\n        \"\"\"\n        初始化运输订单调度预测器\n\n        Args:\n            model_path: 模型文件路径，相对于当前文件位置\n            data_path: 训练数据路径，相对于当前文件位置\n        \"\"\"\n        # 获取当前文件所在目录的绝对路径\n        current_dir = os.path.dirname(os.path.abspath(__file__))\n\n        # 构建模型和数据的绝对路径\n        self.model_path = os.path.join(current_dir, model_path)\n        self.data_path = os.path.join(current_dir, data_path)\n\n        # 模型实例\n        self.model: XGBClassifier = None\n\n        # 特征列定义\n        self.feature_columns = [\n            \"total_weight\",        # 订单总重量(kg)\n            \"total_volume\",        # 订单总体积(m³)\n            \"wait_time\",          # 等待时间(秒)\n            \"route_order_count\"   # 当前线路订单数量\n        ]\n\n        # 自动加载模型\n        self._load_or_train_model()\n\n    def _load_or_train_model(self) -> None:\n        \"\"\"\n        内部方法：加载模型或触发训练\n\n        如果模型文件存在，则直接加载\n        如果模型文件不存在，则调用训练脚本生成模型\n        \"\"\"\n        if os.path.exists(self.model_path):\n            logger.info(f\"发现已训练的模型文件: {self.model_path}\")\n            try:\n                self.model = joblib.load(self.model_path)\n                logger.info(\"模型加载成功\")\n            except Exception as e:\n                logger.error(f\"模型加载失败: {e}\")\n                logger.info(\"将重新训练模型...\")\n                self._train_model()\n        else:\n            logger.warning(f\"未找到模型文件: {self.model_path}\")\n            logger.info(\"将开始训练新模型...\")\n            self._train_model()\n\n    def _train_model(self) -> None:\n        \"\"\"\n        内部方法：训练新模型\n\n        调用train.py中的训练逻辑来生成新的模型\n        \"\"\"\n        try:\n            # 切换到当前目录以正确执行训练脚本\n            original_cwd = os.getcwd()\n            os.chdir(os.path.dirname(os.path.abspath(__file__)))\n\n            # 直接执行训练脚本\n            # 注意：这里会执行train.py中的所有代码，包括模型训练和保存\n            exec(open(\"train.py\").read())\n\n            # 训练完成后重新加载模型\n            if os.path.exists(self.model_path):\n                self.model = joblib.load(self.model_path)\n                logger.info(\"新模型训练并加载成功\")\n            else:\n                raise FileNotFoundError(\"训练完成后未找到模型文件\")\n\n            # 恢复原始工作目录\n            os.chdir(original_cwd)\n\n        except Exception as e:\n            logger.error(f\"模型训练失败: {e}\")\n            raise RuntimeError(f\"无法训练模型: {e}\")\n\n    def predict(self, features: Union[List[float], Dict[str, float], pd.DataFrame]) -> Union[int, List[int]]:\n        \"\"\"\n        预测运输订单的优先级\n\n        Args:\n            features: 输入特征，支持以下格式：\n                - List[float]: [total_weight, total_volume, wait_time, route_order_count]\n                - Dict[str, float]: {'total_weight': x, 'total_volume': x, 'created': timestamp, 'route_order_count': x}\n                - pd.DataFrame: 包含特征列的数据框\n\n        Returns:\n            预测结果：\n                - 单个样本返回 int (0=普通优先级, 1=高优先级)\n                - 多个样本返回 List[int]\n\n        Raises:\n            ValueError: 输入特征格式错误\n            RuntimeError: 模型未加载\n        \"\"\"\n        if self.model is None:\n            raise RuntimeError(\"模型未加载，请先调用_load_or_train_model()\")\n\n        # 处理不同的输入格式\n        if isinstance(features, list) and len(features) == 4:\n            # 单个样本的列表格式\n            X = pd.DataFrame([features], columns=self.feature_columns)\n            prediction = self.model.predict(X)[0]\n            return int(prediction)\n\n        elif isinstance(features, dict):\n            # 单个样本的字典格式\n            required_keys = [\"total_weight\", \"total_volume\", \"route_order_count\"]\n\n            # 检查必需的特征键\n            if not all(key in features for key in required_keys):\n                raise ValueError(f\"字典必须包含所有必需的特征: {required_keys}\")\n\n            # 处理时间戳，计算等待时间\n            if \"created\" in features:\n                wait_time = int(time.time()) - features[\"created\"]\n            else:\n                # 如果没有提供created，假设wait_time为0\n                wait_time = 0\n\n            feature_values = [\n                features[\"total_weight\"],\n                features[\"total_volume\"],\n                wait_time,\n                features[\"route_order_count\"]\n            ]\n\n            X = pd.DataFrame([feature_values], columns=self.feature_columns)\n            prediction = self.model.predict(X)[0]\n            return int(prediction)\n\n        elif isinstance(features, pd.DataFrame):\n            # DataFrame格式（支持批量预测）\n            required_columns = self.feature_columns.copy()\n\n            # 如果DataFrame中包含created列，需要计算wait_time\n            if \"created\" in features.columns:\n                now = int(time.time())\n                features = features.copy()  # 避免修改原始DataFrame\n                features[\"wait_time\"] = now - features[\"created\"]\n\n            if not all(col in features.columns for col in required_columns):\n                raise ValueError(f\"DataFrame必须包含所有必需的特征列: {required_columns}\")\n\n            X = features[required_columns]\n            predictions = self.model.predict(X)\n            return [int(pred) for pred in predictions]\n\n        else:\n            raise ValueError(\n                \"不支持的特征格式。请使用: \"\n                \"1) List[float]: [total_weight, total_volume, wait_time, route_order_count] \"\n                \"2) Dict[str, float]: {'total_weight': x, 'total_volume': x, 'created': timestamp, 'route_order_count': x} \"\n                \"3) pd.DataFrame: 包含必需特征列的数据框\"\n            )\n\n    def predict_proba(self, features: Union[List[float], Dict[str, float], pd.DataFrame]) -> Union[List[float], List[List[float]]]:\n        \"\"\"\n        预测运输订单的优先级概率\n\n        Args:\n            features: 输入特征（格式同predict方法）\n\n        Returns:\n            概率预测结果：\n                - 单个样本返回 [prob_normal, prob_high]\n                - 多个样本返回 [[prob_normal, prob_high], ...]\n        \"\"\"\n        if self.model is None:\n            raise RuntimeError(\"模型未加载，请先调用_load_or_train_model()\")\n\n        # 处理不同的输入格式（与predict方法类似）\n        if isinstance(features, list) and len(features) == 4:\n            X = pd.DataFrame([features], columns=self.feature_columns)\n            proba = self.model.predict_proba(X)[0]\n            return proba.tolist()\n\n        elif isinstance(features, dict):\n            required_keys = [\"total_weight\", \"total_volume\", \"route_order_count\"]\n\n            # 检查必需的特征键\n            if not all(key in features for key in required_keys):\n                raise ValueError(f\"字典必须包含所有必需的特征: {required_keys}\")\n\n            # 处理时间戳，计算等待时间\n            if \"created\" in features:\n                wait_time = int(time.time()) - features[\"created\"]\n            else:\n                # 如果没有提供created，假设wait_time为0\n                wait_time = 0\n\n            feature_values = [\n                features[\"total_weight\"],\n                features[\"total_volume\"],\n                wait_time,\n                features[\"route_order_count\"]\n            ]\n\n            X = pd.DataFrame([feature_values], columns=self.feature_columns)\n            proba = self.model.predict_proba(X)[0]\n            return proba.tolist()\n\n        elif isinstance(features, pd.DataFrame):\n            required_columns = self.feature_columns.copy()\n\n            # 如果DataFrame中包含created列，需要计算wait_time\n            if \"created\" in features.columns:\n                now = int(time.time())\n                features = features.copy()  # 避免修改原始DataFrame\n                features[\"wait_time\"] = now - features[\"created\"]\n\n            if not all(col in features.columns for col in required_columns):\n                raise ValueError(f\"DataFrame必须包含所有必需的特征列: {required_columns}\")\n\n            X = features[required_columns]\n            probabilities = self.model.predict_proba(X)\n            return probabilities.tolist()\n\n        else:\n            raise ValueError(\n                \"不支持的特征格式。请使用: \"\n                \"1) List[float]: [total_weight, total_volume, wait_time, route_order_count] \"\n                \"2) Dict[str, float]: {'total_weight': x, 'total_volume': x, 'created': timestamp, 'route_order_count': x} \"\n                \"3) pd.DataFrame: 包含必需特征列的数据框\"\n            )\n\n    def get_model_info(self) -> Dict[str, Any]:\n        \"\"\"\n        获取模型信息和状态\n\n        Returns:\n            包含模型信息的字典\n        \"\"\"\n        if self.model is None:\n            return {\n                \"status\": \"未加载\",\n                \"model_path\": self.model_path,\n                \"data_path\": self.data_path,\n                \"feature_columns\": self.feature_columns\n            }\n\n        return {\n            \"status\": \"已加载\",\n            \"model_path\": self.model_path,\n            \"data_path\": self.data_path,\n            \"model_type\": type(self.model).__name__,\n            \"feature_columns\": self.feature_columns,\n            \"n_estimators\": getattr(self.model, \"n_estimators\", None),\n            \"max_depth\": getattr(self.model, \"max_depth\", None),\n            \"learning_rate\": getattr(self.model, \"learning_rate\", None)\n        }\n\n    def score(self, data: Dict[str, Any]) -> Dict[str, float]:\n        \"\"\"\n        FastAPI接口兼容的评分方法\n\n        Args:\n            data: 输入数据字典，格式如下：\n                {\n                    \"total_weight\": 10,\n                    \"total_volume\": 2,\n                    \"created\": 1710000000,\n                    \"route_order_count\": 20\n                }\n\n        Returns:\n            包含分数的字典：{\"score\": 0.85}\n        \"\"\"\n        try:\n            # 使用predict_proba获取高优先级的概率\n            probability = self.predict_proba(data)\n            # 返回高优先级（类别1）的概率作为分数\n            score = probability[1]  # probability[0]是普通优先级，probability[1]是高优先级\n\n            return {\"score\": float(score)}\n\n        except Exception as e:\n            logger.error(f\"评分失败: {e}\")\n            raise\n\n\ndef test():\n    \"\"\"\n    演示TransportOrderDispatchPredictor的使用\n\n    该函数展示了如何：\n    1. 初始化运输订单调度预测器\n    2. 进行单个样本预测\n    3. 进行批量样本预测\n    4. 获取模型信息\n    \"\"\"\n    logger.info(\"=== 运输订单调度预测模型测试 ===\")\n\n    try:\n        # 1. 初始化运输订单调度预测器\n        logger.info(\"\\n1. 初始化运输订单调度预测器...\")\n        predictor = TransportOrderDispatchPredictor()\n\n        # 2. 获取模型信息\n        logger.info(\"\\n2. 模型信息:\")\n        model_info = predictor.get_model_info()\n        for key, value in model_info.items():\n            logger.info(f\"   {key}: {value}\")\n\n        # 3. 单个样本预测（列表格式）\n        logger.info(\"\\n3. 单个样本预测（列表格式）:\")\n        sample_list = [10.5, 2.3, 3600, 15]  # 10.5kg重量，2.3m³体积，1小时等待，15个线路订单\n        prediction = predictor.predict(sample_list)\n        probability = predictor.predict_proba(sample_list)\n        logger.info(f\"   输入特征: {sample_list}\")\n        logger.info(f\"   预测结果: {prediction} ({'高优先级' if prediction == 1 else '普通优先级'})\")\n        logger.info(f\"   概率分布: 普通={probability[0]:.3f}, 高优先级={probability[1]:.3f}\")\n\n        # 4. 单个样本预测（字典格式，包含时间戳）\n        logger.info(\"\\n4. 单个样本预测（字典格式，包含时间戳）:\")\n        current_time = int(time.time())\n        sample_dict = {\n            \"total_weight\": 5.2,\n            \"total_volume\": 1.1,\n            \"created\": current_time - 7200,  # 2小时前创建\n            \"route_order_count\": 8\n        }\n        prediction = predictor.predict(sample_dict)\n        probability = predictor.predict_proba(sample_dict)\n        logger.info(f\"   输入特征: {sample_dict}\")\n        logger.info(f\"   预测结果: {prediction} ({'高优先级' if prediction == 1 else '普通优先级'})\")\n        logger.info(f\"   概率分布: 普通={probability[0]:.3f}, 高优先级={probability[1]:.3f}\")\n\n        # 5. 使用score方法（FastAPI接口格式）\n        logger.info(\"\\n5. FastAPI接口格式评分:\")\n        score_result = predictor.score(sample_dict)\n        logger.info(f\"   评分结果: {score_result}\")\n\n        # 6. 批量样本预测（DataFrame格式）\n        logger.info(\"\\n6. 批量样本预测（DataFrame格式）:\")\n        samples_df = pd.DataFrame({\n            \"total_weight\": [8.5, 15.2, 3.1, 20.8],\n            \"total_volume\": [1.8, 3.5, 0.9, 4.2],\n            \"created\": [current_time - 1800, current_time - 3600, current_time - 900, current_time - 5400],\n            \"route_order_count\": [12, 25, 6, 30]\n        })\n        predictions = predictor.predict(samples_df)\n        probabilities = predictor.predict_proba(samples_df)\n\n        logger.info(\"   批量预测结果:\")\n        for i, (pred, prob) in enumerate(zip(predictions, probabilities)):\n            priority = \"高优先级\" if pred == 1 else \"普通优先级\"\n            logger.info(f\"     样本{i+1}: {priority} (概率: 高优先级={prob[1]:.3f})\")\n\n        logger.info(\"\\n=== 测试完成 ===\")\n\n    except Exception as e:\n        logger.error(f\"测试过程中发生错误: {e}\")\n        import traceback\n        logger.error(f\"错误详情: {traceback.format_exc()}\")\n\n\n# 设置全局的预测对象\ntransport_order_dispatch_predictor = TransportOrderDispatchPredictor()\n\nif __name__ == \"__main__\":\n    test()"
+   },
+   "runs": {
+    "0": "*0|aw+9ws*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XrCjdTuMiojnvjxFqLtcQLZNn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中 WaitScore 已通过指数函数 1 - e^(-t) 实现，但仅靠等待时间排序存在明显不足："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+9*0*1+a*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CDtPdpi5DoaVb2xvYVGcO94InBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "💡 一句话总结：模拟数据是\"种子\"，真实数据是\"果实\"。先种下种子让系统转起来，再用收获的果实培育更好的模型。没有种子，永远不会有果实。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SKUHdcb6Lodvm4x9cL8cFD0snid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FinalScore = 0.8 × AIScore + 0.2 × WaitScore"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "YBGLd6Q8XoPNzIxLQvnc0A8jnmd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.7.1. AIGC服务"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Zhkrd6akGowN8BxDcbdcSZL4n6b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能说一下订单转运单的业务逻辑吗？生成运单后如何与调度中心整合在一起的？"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "M8bbd3ZoEoWdsoxyncScthfPnLg": {
+   "type": "image",
+   "align": "",
+   "src": "270c205c701da1000a49ea62.webp",
+   "width": 954,
+   "height": 659,
+   "caption": {}
+  },
+  "NdGjd3CgPosOyoxgzoac0Temnmo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高优先级条件（满足任一即可）："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "PEcddsVEXoM98qxiNpWcIjFFnWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "60 分钟 → score ≈ 0.63 "
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PfGmdHbzjoS2JvxI11Ycp3q4nWc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.5. 封装预测器"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "SzIMdtktlowJmfxRwuzc7HxtnIg": {
+   "type": "divider"
+  },
+  "V48edcGgroRWfexq5LHcRREcn6e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.1. 为什么需要AI算得分"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "BGJxdSyQ0o8Sf2xoe94c1zZunMd": {
+   "type": "image",
+   "align": "center",
+   "src": "138e23cae75299830f2298e1.webp",
+   "width": 1645,
+   "height": 1148,
+   "caption": {}
+  },
+  "FyFCdXgCEozx0Qx9Im0cLFksnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "0 分钟 → score ≈ 0 "
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Jsn9dYwnwoe7zRxaYZOcjhp5nk5": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. 测试"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PngFdNNGkoL0ssxV00BcoohonIf": {
+   "type": "sheet",
+   "sheet": "TvfSs14UzhG8K2tx3QXcLluinqc_beqZzj"
+  },
+  "D89KdULheo3FrIx3OcCcJMuSnLh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.4.1. 训练脚本"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DuePdeUGIo810ixLrbqc2VkDnbc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .TransportOrderDispatchPredictor import transport_order_dispatch_predictor"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IpJqduTMaoXZ0ax5LDTc0D2OnAh": {
+   "type": "image",
+   "align": "",
+   "src": "8ec14f5cc5e29c7de0862a59.webp",
+   "width": 893,
+   "height": 487,
+   "caption": {}
+  },
+  "RLR0dbgPzoa9SixxVoHciBjVnLd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们的运单号是怎么生成的？如何确保性能？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "IOb5dlx34oYf1Txm3zQcWcODnXk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到曲线初期上升快，后期趋于 1，非常符合“防止订单饿死”的设计思想。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ZISddp1ajoHWArxQIQMcUpfJnNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因三：这是行业标准实践"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ii1tdREgsok8jOxyq8dcFTBEnrd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "120 分钟 → score ≈ 0.86 "
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "KMqzd27Slo3nmvxaQJGc38kdnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主流的 ML 项目（推荐系统、风控模型、广告点击率预估等）在早期阶段都使用基于规则的模拟数据："
+   },
+   "runs": {
+    "0": "*0+11*0*1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Oa6FdJBAEoEP4fxV8gEcF20xnme": {
+   "type": "sheet",
+   "sheet": "TvfSs14UzhG8K2tx3QXcLluinqc_pW8vab"
+  },
+  "ZwkLdfegJoKaHKxGNkBcFFgTn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "10 分钟 → score ≈ 0.15 "
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "AaBLdCPWlooIJ2xE5g9c2QGVn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 短时间内，分数快速上升 → 确保新订单能尽快被处理 "
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "DDLmdgJpPoBW8vxwNAUcSY6Sn0T": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 输入\n{\n    \"question\": \"{\\\"total_weight\\\":10,\\\"total_volume\\\":2,\\\"created\\\":1710000000,\\\"route_order_count\\\":20}\",\n    \"sessionId\": \"1\",\n    \"userToken\": \"1\",\n    \"agentId\": 1009\n}\n\n# 输出\n{\n    \"score\": 0.9997,\n    \"reason\": \"运输订单优先级评分较高 (0.9997)，建议优先调度\"\n}"
+   },
+   "runs": {
+    "0": "*0|c+72*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FY9gdZTVFozgrmxoTCuczHLSnqg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service.impl;\n\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.ms.aigc.feign.AgentServerClient;\nimport com.itheima.ms.aigc.feign.dto.ChatRequestDTO;\nimport com.itheima.ms.aigc.service.TransportOrderDispatchService;\nimport com.itheima.chaincloud.domain.aigc.domain.TransportOrderDispatchResponse;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class TransportOrderDispatchServiceImpl implements TransportOrderDispatchService {\n\n    private final AgentServerClient agentServerClient;\n\n    @Value(\"${agent.transport-order.dispatch:1009}\")\n    private Long transportOrderDispatchAgentId;\n\n    @Override\n    public TransportOrderDispatchResponse transportOrderDispatch(String request) {\n        log.info(\"运输订单调度请求: request={} \", request);\n\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(request)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.transportOrderDispatchAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        var response = JSONUtil.toBean(result, TransportOrderDispatchResponse.class);\n\n        log.info(\"【运输订单】调度完成，得分：{}，原因：{}\", response.getScore(), response.getReason());\n\n        return response;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|14+16e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HX6UdqQBJoSlE4xDw59cY6Jlnff": {
+   "type": "image",
+   "align": "",
+   "src": "e64b7fb125e6dae5c32c9de1.png",
+   "width": 964,
+   "height": 179,
+   "caption": {}
+  },
+  "LPGod2QeZo6RVmxiUvcccuEznFf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "重量 > 30kg 且 线路订单 > 20（原有）"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "MwbOd8l6iof7CAxa1KTccRpEnjQ": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.6. 实现 TransportOrderDispatchAgent"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "V848dB3SqoXq8exMiG0cCSAanFg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.7.2. 增加Feign接口"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Hmvfdu66toFPqzxvJJccu93tnDd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.3. 模拟数据生成"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IL7idwjrmoaIXkxngITcQwSKnah": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "INFO  - c.i.m.dispatch.mq.TransportOrderDispatchMQListener - 运单 CC1000000001167 评分结果：AI=2.2E-4, Wait=0.6882567285385539, Final=0.1378273457077108"
+   },
+   "runs": {
+    "0": "*0+41"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MFiQdP7Goop3RRxmfbkc2Wf2nwn": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service;\n\nimport com.itheima.chaincloud.domain.aigc.domain.TransportOrderDispatchResponse;\n\npublic interface TransportOrderDispatchService {\n\n    /**\n     * 运输智能调度\n     *\n     * @param request 调度请求信息（包含运输信息、会话信息等）\n     * @return 调度结果（包含优先级评分和原因）\n     */\n    TransportOrderDispatchResponse transportOrderDispatch(String request);\n}"
+   },
+   "runs": {
+    "0": "*0|d+9x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "R1FBdxuwnoULg1xNxmfc4YY2nbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新触发订单转运单逻辑，就会有消息发送到调度中心："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "SJM0dAllCol1ezxyn6RcCAcyndf": {
+   "type": "image",
+   "align": "",
+   "src": "939ff57597f922e2207e1bcb.webp",
+   "width": 1015,
+   "height": 682,
+   "caption": {}
+  },
+  "UxFBdx2XFoeDJ2xWgkRcfiaknOb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.5.2. 关键方法详解：score"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Pe92dHo3WoNk1rxfh2RcrhXEnIb": {
+   "type": "sheet",
+   "sheet": "TvfSs14UzhG8K2tx3QXcLluinqc_zBClp4"
+  },
+  "TLqbdnfd2oS5ATx5emLcHITAnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这个方案中，最终得分由 AIScore 和 WaitScore 共同构成，其中 AIScore 反映任务本身的智能评估结果，而 WaitScore 用于刻画等待时间或排队成本，从而避免系统过度偏向“质量最优”而忽略“时效最优”。"
+   },
+   "runs": {
+    "0": "*0+37"
+   },
+   "styles": {}
+  },
+  "Y3LadR6v5oY5zGxSdZBcF8Cbn2f": {
+   "type": "sheet",
+   "sheet": "TvfSs14UzhG8K2tx3QXcLluinqc_uaFTfO"
+  },
+  "CYxJd4eIBoVgRpxTgaecdO4bnrx": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "30 分钟 → score ≈ 0.39 "
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "CxiWdKDryo5R2QxEUvScFRg2nye": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2.3. 模型设计"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ol6md9PRQouXctx3jYocJbFnn88": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.6.1. 代码实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QOiedLlU1ohMezxgd6PcEv8Knzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "训练完成后，当前目录下会生成 transport_order_model.pkl 模型文件。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+p*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UMWUdfrW2o4N73xSzHdconOUnhf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.3.1. 为什么要用模拟数据？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "AlSedOXGJokWCDx0Az6cKsAZn3f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.controller;\n\nimport com.itheima.ms.aigc.service.TransportOrderDispatchService;\nimport com.itheima.chaincloud.domain.aigc.domain.TransportOrderDispatchResponse;\nimport io.swagger.annotations.Api;\nimport io.swagger.annotations.ApiOperation;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@Api(tags = \"AI 运输订单调度接口\")\n@RequestMapping(\"/aigc/transport-order-dispatch\")\n@RequiredArgsConstructor\npublic class TransportOrderDispatchController {\n\n    private final TransportOrderDispatchService transportOrderDispatchService;\n\n    /**\n     * 运输订单智能调度\n     *\n     * @param request 调度请求信息（包含运输订单信息、会话信息等）\n     *                示例：\n     *                {\n     *                  \"total_weight\": 10,\n     *                  \"total_volume\": 2,\n     *                  \"created\": 1710000000,\n     *                  \"route_order_count\": 20\n     *                }\n     * @return 调度结果（包含优先级评分和原因）\n     */\n    @PostMapping(\"/dispatch\")\n    @ApiOperation(\"运输订单智能调度 - 根据运输订单信息进行优先级评分和调度建议\")\n    public TransportOrderDispatchResponse transportOrderDispatch(@RequestBody String request) {\n        return transportOrderDispatchService.transportOrderDispatch(request);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|14+150*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IDvsdWMBfoxodQxfTW5cfRndnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，已经有运单数据写到Redis中了。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "T9S0d3AOtooa2cx6DtlcdLe5n58": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.7.3. 运单调度集成"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "COeHdQiucohsW9xj3oLct5eSn3e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "物流项目中你参与了核心的功能开发吗？能说一下核心的业务逻辑吗？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DRsAd8QJmoPA1hxZ7urcC9zsnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 XGBoost 二分类器 ，预测运输订单是否为\"高优先级\"："
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VJfydGwkLozbx3xeT5mcuZernNe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.chaincloud.api.aigc;\n\n@ApiIgnore\n@FeignClient(name = \"chain-cloud-ms-aigc\", contextId = \"AIGC\", path = \"/aigc\")\npublic interface AIGCFeign {\n\n    // 省略其他代码.........\n\n    /**\n     * 运输订单智能调度\n     *\n     * @param request 调度请求信息（包含运输订单信息、会话信息等）\n     *                示例：\n     *                {\n     *                \"total_weight\": 10,\n     *                \"total_volume\": 2,\n     *                \"created\": 1710000000,\n     *                \"route_order_count\": 20\n     *                }\n     * @return 调度结果（包含优先级评分和原因）\n     */\n    @PostMapping(\"/transport-order-dispatch/dispatch\")\n    TransportOrderDispatchResponse transportOrderDispatch(@RequestBody String request);\n}"
+   },
+   "runs": {
+    "0": "*0|n+j9*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZO4Ddm3rHoovIexmRNhccpPjnSj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之所以考虑加入等待时间的得分，是为了防止小订单或低优先级订单长期排不到调度，这样既保证运输效率，又可以使等待过久的订单不会饿死。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  }
+ }
+}

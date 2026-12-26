@@ -1,0 +1,1393 @@
+{
+ "page": "V8v7d1URno0sFIxlODjcL8whnTh",
+ "blocks": {
+  "HNd2dw8wtoMDN7xPYSCcZTyAnEe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "所有API接口均返回以下统一格式:"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IzBTdOye4oJgiqx6hT5cfz3QnEf": {
+   "type": "bullet",
+   "children": [
+    "RbERdqUdco9UJFxJtfTcHkE7nMs"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MYXSdhma9oU9mHxxAKvcNxKBngh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: DELETE"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+6"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rnx3dCxyeoEC3IxKYlecN4bzn1c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/presets"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+c"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XOU9dfnUFo3ecgxcNQBcKGe9ngb": {
+   "type": "bullet",
+   "children": [
+    "ChKOdYLp8o5p68xFNBycaSMNn0f"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B2Cfdo7w9oZNZ1xeb3bcvCfbnZT": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions/{session_name}"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Cp7Md0QWcobQk6xeE1vchn7Wn4f": {
+   "type": "bullet",
+   "children": [
+    "HIKGdUJnYoEdk5xiOXIcWr1Xnsc"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HLSCdQ0PsoDdkIxZVa0cKew7nF6": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: POST"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TyNmdnRS7oImhTxXwyhcTn3Knmf": {
+   "type": "bullet",
+   "children": [
+    "WQbadSFxQoluZRx5MftcOMmGnJ9"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UaqNdEYVtoFWHExLE1IccWrXnkd": {
+   "type": "bullet",
+   "children": [
+    "SxcMdOdj1ozQqdxrdPNcVtrhnqG",
+    "U5cod7TREoqW7lxDBivc3aisn5b"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZKXYdnRq3oDuuSxQKHycFKukn2d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一响应格式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AHFBdBwq8oI5nhxa5BHcAP9Yn3f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "附录: 通用说明"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "JScsdOznHoD5Svx22GhcSUUmn5c": {
+   "type": "bullet",
+   "children": [
+    "CmoudcRQxo65mlx00plcdGXPnqc"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K7wYdISZvo2ZQ2xy734cC6Banuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XrNLdOPVToTXcHxA4R9cOiVLn8e": {
+   "type": "divider"
+  },
+  "K3ZRdCaeAoxxHnxjKu4cVabInYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RbERdqUdco9UJFxJtfTcHkE7nMs": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_0vd4CB"
+  },
+  "SxcMdOdj1ozQqdxrdPNcVtrhnqG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "H4nKdmo7mo06vxxDiD2cfA6EnYH": {
+   "type": "bullet",
+   "children": [
+    "XZqOdxPQ8oyGfsx4otwc1Vf2nOe",
+    "HWF4dVRWeoV2cAxs55uc0S80n5R"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KMBRdHDcuoWsf1xJ6dRc45kHnec": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "状态码说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QclpduwUlolJeJxS7oQcLoGlnBg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "获取会话列表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "SvNRdG5uno4SYNx0VwFcvRfwnje": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: /api/sessions/2026-05-25_10-47-15"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+x"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BvMIdVEWOo2KEBxDnykcSKAwnHh": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_WBzU0b"
+  },
+  "DLcOdVgV3onAncxqzABcvTBnnfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取所有会话列表，按时间降序排列 (最新的会话排在最前)"
+   },
+   "runs": {
+    "0": "*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DMFUdWapcoa027xGMatcdP7dnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UhS3ddDDloeP5yxedVAc6glHnHd": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_QlK0IH"
+  },
+  "EZ30djst6ojq30x0wEhcROJbnfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IY6xdugrgoZwyixkTv4c61g8nce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MVNvdWN0ZoKnSSxqeXhcER8FnEh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "6",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "AI对话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SSxDdGsF4o0EXWx9rOscJ9lhn3d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XZqOdxPQ8oyGfsx4otwc1Vf2nOe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"删除会话成功\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1p*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CmoudcRQxo65mlx00plcdGXPnqc": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_7eBF4N"
+  },
+  "MYlJd24jzoFwU2xU4krcA0Xvntf": {
+   "type": "bullet",
+   "children": [
+    "Ac5zdIRfrozmgQxV2oLcJhUdnQc"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PfEudJCSsopyUbxOjhpcuyi1nch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数: 无"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CbvWdiNuMo3ofOxzIWjc4IKQnjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "message: 提示信息 (string)"
+   },
+   "runs": {
+    "0": "*0*1+7*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EBDXduwkOotzNVxHY9ScsHv3nvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions/{session_name}"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QTQidYnoJoVv1wxkmVFcL4Fynyd": {
+   "type": "bullet",
+   "children": [
+    "I2o1dAq2yoggmuxjJM7cOEEtnGu"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GDvedHPjWoWzy4x6EvpcEbCYncg": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_s3VS3E"
+  },
+  "HV5adUzevoMr8ZxJAWxcOog1nyc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "创建新会话"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "NxphdhsfjouF57x78X0c0NF0nse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 与AI伴侣进行对话，服务端会自动加载该会话的历史消息，并调用DeepSeek大模型生成回复。每次对话会自动保存到会话文件中。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WKeBdCPaYoC1FGxuSP7c0HJenPh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: /api/presets"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XkWKd9OKOoXU0QxmxNqcnfXRnmc": {
+   "type": "bullet",
+   "children": [
+    "GDvedHPjWoWzy4x6EvpcEbCYncg"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ChKOdYLp8o5p68xFNBycaSMNn0f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"请求成功\",\n    \"data\": \"咋滴啦大兄弟？有啥不开心的跟姐说说，别憋着！🌸\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+29*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SJC2daNv2o7C7rxWQiNc26uUnnf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V8v7d1URno0sFIxlODjcL8whnTh": {
+   "type": "page",
+   "children": [
+    "NVzndY7iaodsI9xTe1icmALbnAb",
+    "Rnx3dCxyeoEC3IxKYlecN4bzn1c",
+    "VGi4d9QbVopOpdx9cdTcqiM7nSg",
+    "M8scdLIm0oFVjxxNj3ucdHDrnIg",
+    "PfEudJCSsopyUbxOjhpcuyi1nch",
+    "WKeBdCPaYoC1FGxuSP7c0HJenPh",
+    "N7S8datVtoZamKxPaW6cnG6An0C",
+    "UaqNdEYVtoFWHExLE1IccWrXnkd",
+    "X5rvdfWFToWje8x7vUEct13Indc",
+    "QclpduwUlolJeJxS7oQcLoGlnBg",
+    "SJC2daNv2o7C7rxWQiNc26uUnnf",
+    "EZ30djst6ojq30x0wEhcROJbnfe",
+    "DLcOdVgV3onAncxqzABcvTBnnfc",
+    "S0fGdCIQSoUls1xm6tQcb5CBnzb",
+    "SSxDdGsF4o0EXWx9rOscJ9lhn3d",
+    "JScsdOznHoD5Svx22GhcSUUmn5c",
+    "QTQidYnoJoVv1wxkmVFcL4Fynyd",
+    "OJiodqQYSoj8yoxxXXacCImbnth",
+    "XrNLdOPVToTXcHxA4R9cOiVLn8e",
+    "Z6Mmdh2Kzo49zPxsXhAcCEZanMe",
+    "HV5adUzevoMr8ZxJAWxcOog1nyc",
+    "DtdidnlFxos9FRxfwpBc4gbvn3c",
+    "DvTcdaXESokBwrxRQeQcc6qvnTf",
+    "TeMLdFyftoSM02xoWVXc7PXLnKb",
+    "TyNmdnRS7oImhTxXwyhcTn3Knmf",
+    "ACb8dhjvnovZqOxWaO4cYgYMntf",
+    "KeVZdaR02oNn8kx0KePcHzFenVb",
+    "MYlJd24jzoFwU2xU4krcA0Xvntf",
+    "K3ZRdCaeAoxxHnxjKu4cVabInYd",
+    "CeFQdbhn6o6dK2x7KzJc4IyDnve",
+    "EBDXduwkOotzNVxHY9ScsHv3nvg",
+    "POZ2do5l2o2ffyx760mcOq69nZb",
+    "RrD2dbp0zoGASAxLRaZcIDh7nPh",
+    "XkWKd9OKOoXU0QxmxNqcnfXRnmc",
+    "SvNRdG5uno4SYNx0VwFcvRfwnje",
+    "IzBTdOye4oJgiqx6hT5cfz3QnEf",
+    "WVXqdSMWPoIFs4xa1v3cVlvhnmh",
+    "IEJ5dO6zgou19nxfdC3cTfOGnNc",
+    "UTNsdukcmoLrlUxrH3QcAoDhnAg",
+    "Q0OWdxsb9oiMYGxW39Zcmx5LnKd",
+    "B2Cfdo7w9oZNZ1xeb3bcvCfbnZT",
+    "MYXSdhma9oU9mHxxAKvcNxKBngh",
+    "KtbPdgX2Zo5sKKxcSd9ci5uMnlh",
+    "B7TodxUZJotdRWxBRfJcpyxonwf",
+    "KcvudBMAAo4jo7xbGC4cSSYknfc",
+    "MGXgdsVseoFI8Oxu5sZcnkaEnng",
+    "H4nKdmo7mo06vxxDiD2cfA6EnYH",
+    "IY6xdugrgoZwyixkTv4c61g8nce",
+    "MVNvdWN0ZoKnSSxqeXhcER8FnEh",
+    "I7Tvd1cGtoo4oJxEfQBcxcIEnEf",
+    "HLSCdQ0PsoDdkIxZVa0cKew7nF6",
+    "NxphdhsfjouF57x78X0c0NF0nse",
+    "LHCkd3W3XohKVcx0NT6ctYojnrd",
+    "Cp7Md0QWcobQk6xeE1vchn7Wn4f",
+    "JpGRd6QRYo60Vkx8l4ocVB55nEc",
+    "XOU9dfnUFo3ecgxcNQBcKGe9ngb",
+    "DMFUdWapcoa027xGMatcdP7dnIc",
+    "K7wYdISZvo2ZQ2xy734cC6Banuh",
+    "AHFBdBwq8oI5nhxa5BHcAP9Yn3f",
+    "KMBRdHDcuoWsf1xJ6dRc45kHnec",
+    "N10XdXSFIoR8Tsx7kDhc9c4Znh7",
+    "ZKXYdnRq3oDuuSxQKHycFKukn2d",
+    "HNd2dw8wtoMDN7xPYSCcZTyAnEe",
+    "HQHxd1NHZodbW7xUjvVcOh8Tnwb",
+    "U9nYdBI3oobPFDxFjGrcQf9nntf",
+    "CbvWdiNuMo3ofOxzIWjc4IKQnjb",
+    "N6RodAkpOoYBP0xCh57cpuj9nvg"
+   ],
+   "align": "",
+   "text": {
+    "0": "接口文档"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Q0OWdxsb9oiMYGxW39Zcmx5LnKd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "删除会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "UfC0dNJB5o8L7Tx3n2xcvgLfnSd": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_zPGxsC"
+  },
+  "WQbadSFxQoluZRx5MftcOMmGnJ9": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_DRWtZH"
+  },
+  "CPW1dEilxo4zlsxLASXcHyUPnte": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_KJRUIF"
+  },
+  "HIKGdUJnYoEdk5xiOXIcWr1Xnsc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"session_name\": \"2026-05-25_10-47-15\",\n    \"message\": \"今天心情不太好\",\n    \"nick_name\": \"小甜甜\",\n    \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+41*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KeVZdaR02oNn8kx0KePcHzFenVb": {
+   "type": "bullet",
+   "children": [
+    "MJ4vdChk0oY2tVxoMrDcSoxinac"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JpGRd6QRYo60Vkx8l4ocVB55nEc": {
+   "type": "bullet",
+   "children": [
+    "IMYzdg2hboGWacxeT6ZcsBWenIh"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KcvudBMAAo4jo7xbGC4cSSYknfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: DELETE /api/sessions/2026-05-25_10-47-15"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "N10XdXSFIoR8Tsx7kDhc9c4Znh7": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_ytPg8s"
+  },
+  "NVzndY7iaodsI9xTe1icmALbnAb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "获取伴侣预设列表"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ACb8dhjvnovZqOxWaO4cYgYMntf": {
+   "type": "bullet",
+   "children": [
+    "ITkFdKEuHom5tUxIr19cxBdBnPd"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ac5zdIRfrozmgQxV2oLcJhUdnQc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"创建会话成功\",\n    \"data\": \"2026-05-29_15-30-00\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+26*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DtdidnlFxos9FRxfwpBc4gbvn3c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LHCkd3W3XohKVcx0NT6ctYojnrd": {
+   "type": "bullet",
+   "children": [
+    "CPW1dEilxo4zlsxLASXcHyUPnte"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "POZ2do5l2o2ffyx760mcOq69nZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "X5rvdfWFToWje8x7vUEct13Indc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HQHxd1NHZodbW7xUjvVcOh8Tnwb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"提示信息\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1n*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HWF4dVRWeoV2cAxs55uc0S80n5R": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IMYzdg2hboGWacxeT6ZcsBWenIh": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_VamHGt"
+  },
+  "KtbPdgX2Zo5sKKxcSd9ci5uMnlh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 删除指定的会话及其所有聊天记录"
+   },
+   "runs": {
+    "0": "*0*1+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M8scdLIm0oFVjxxNj3ucdHDrnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取所有AI伴侣预设数据，前端用于渲染预设选择下拉框"
+   },
+   "runs": {
+    "0": "*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MJ4vdChk0oY2tVxoMrDcSoxinac": {
+   "type": "sheet",
+   "sheet": "NUhqsPm4ZhcByJtu6SncNUQUngd_gBIiEZ"
+  },
+  "N7S8datVtoZamKxPaW6cnG6An0C": {
+   "type": "bullet",
+   "children": [
+    "UhS3ddDDloeP5yxedVAc6glHnHd"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数: "
+   },
+   "runs": {
+    "0": "*0*1+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UTNsdukcmoLrlUxrH3QcAoDhnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CeFQdbhn6o6dK2x7KzJc4IyDnve": {
+   "type": "heading2",
+   "children": [],
+   "seq": "4",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "获取指定会话"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "I2o1dAq2yoggmuxjJM7cOEEtnGu": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取会话列表成功\",\n    \"data\": [\n        \"2026-05-25_10-47-15\",\n        \"2026-04-27_14-45-33\",\n        \"2026-04-27_14-22-06\"\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|8+4e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ITkFdKEuHom5tUxIr19cxBdBnPd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"nick_name\": \"小甜甜\",\n    \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\"\n}"
+   },
+   "runs": {
+    "0": "*0|3+24*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VGi4d9QbVopOpdx9cdTcqiM7nSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WVXqdSMWPoIFs4xa1v3cVlvhnmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z6Mmdh2Kzo49zPxsXhAcCEZanMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U9nYdBI3oobPFDxFjGrcQf9nntf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "code: 状态码 (integer)，200 表示成功"
+   },
+   "runs": {
+    "0": "*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DvTcdaXESokBwrxRQeQcc6qvnTf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: POST"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MGXgdsVseoFI8Oxu5sZcnkaEnng": {
+   "type": "bullet",
+   "children": [
+    "UfC0dNJB5o8L7Tx3n2xcvgLfnSd"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N6RodAkpOoYBP0xCh57cpuj9nvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "data: 响应数据 (any)，具体结构见各接口定义"
+   },
+   "runs": {
+    "0": "*0*1+4*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S0fGdCIQSoUls1xm6tQcb5CBnzb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数: 无"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TeMLdFyftoSM02xoWVXc7PXLnKb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 创建一个新的聊天会话，自动生成会话名称"
+   },
+   "runs": {
+    "0": "*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U5cod7TREoqW7lxDBivc3aisn5b": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取预设列表成功\",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"东北甜妹\",\n            \"nick_name\": \"小甜甜\",\n            \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\",\n            \"sort_order\": 1\n        },\n        {\n            \"id\": 2,\n            \"name\": \"温柔御姐\",\n            \"nick_name\": \"诗涵\",\n            \"nature\": \"温柔体贴的南方姑娘，知性优雅，说话轻声细语，善解人意，很会照顾人\",\n            \"sort_order\": 2\n        }\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|j+c9*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OJiodqQYSoj8yoxxXXacCImbnth": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RrD2dbp0zoGASAxLRaZcIDh7nPh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取指定会话的详细信息，包括聊天记录、伴侣设置等"
+   },
+   "runs": {
+    "0": "*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B7TodxUZJotdRWxBRfJcpyxonwf": {
+   "type": "bullet",
+   "children": [
+    "BvMIdVEWOo2KEBxDnykcSKAwnHh"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I7Tvd1cGtoo4oJxEfQBcxcIEnEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/chat"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IEJ5dO6zgou19nxfdC3cTfOGnNc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取会话信息成功\",\n    \"data\": {\n        \"nick_name\": \"小甜甜\",\n        \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\",\n        \"session_name\": \"2026-05-25_10-47-15\",\n        \"messages\": [\n            {\n                \"role\": \"user\",\n                \"content\": \"你好呀\"\n            },\n            {\n                \"role\": \"assistant\",\n                \"content\": \"嗨~你来啦！今天想聊点啥呀？🌸\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|i+c1*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

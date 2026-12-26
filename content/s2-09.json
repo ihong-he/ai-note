@@ -1,0 +1,5224 @@
+{
+ "page": "E2P7dcEEqoe1MdxYluecXj84nhe",
+ "blocks": {
+  "AlMNdDwksoMcOLxN0HgcZbHvnke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "select() 函数是SQLALchemy中构建SQL中select语句的核心函数，用于以Python代码的方式构建select查询语句，最终生成对应的SQL语句并执行。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+4*0*1+a*0+7*0*1+6*0+o*0*1+6*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BnbEdCdzaojSsSxUEKYcCwi5nyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步：客户端在连接MySQL数据库服务器的时候，底层是基于TCP网络协议的，首先要进行三次握手，确认连接建立。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "GSsJdPmTxoucutxgrIUcbY8iny2": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "数据库连接"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "CjV1dwMCjoJCo3xMdAHcxCaKnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "排序查询，只需要在查询条件之后跟上 order_by(...) 然后指定排序字段、排序方式就可以了。比如:"
+   },
+   "runs": {
+    "0": "*0+i*0*1+d*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FhQtdgt2go0f1Fx07e4cUCTAnpH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 准备数据库表, 安装依赖库"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QFA8dPUNlo6ukIx911bcjYphnLe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "字段（Column）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "SAH3dLr08oNF04xuEOscybsunhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LvnsdHobAoPHEaxh9Lucg0Wsnkb": {
+   "type": "callout",
+   "children": [
+    "WKR1dvpNqo3mmOxNMbIcKQzOnLh",
+    "H0GTdXZoFouwtDx4Pfzct9Xfnyc",
+    "Kd5UdD1o6ob7UJx7K6ycu38Dnze",
+    "CaUidXv0QoVAklxPozKc9mggnGc",
+    "DfXEd4jfloIuMPxOYQKcxziBniW"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "TPHedT2P7oCngDxCfmLciKJAnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：将 db.py 文件引入项目后，需要将里面配置的数据库的用户名、密码、数据库的名字改为自己的。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "DdzWdMJtIo5zQkxtoHpcxgWXnFf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序剖析"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Z7N8dYniHoJYI6xQHIucnrignqd": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create table ai_message (\n  id int primary key auto_increment comment '主键',\n  session_id int not null comment '会话id',\n  role varchar(20) not null comment '角色',\n  content varchar(500) not null comment '消息内容',\n  create_time datetime not null comment '创建时间'\n) comment '交互消息表';\n\n\ninsert into ai_message values (1,1,'user','你好','2026-06-25 17:57:45'),\n        (2,1,'assistant','你好，有什么我可以帮助你的吗？','2026-06-25 17:57:45'),\n        (3,1,'user','你叫什么名字？','2026-06-25 17:57:45'),\n        (4,1,'assistant','我叫chatgpt，一个基于openai gpt-3的聊天机器人。','2026-06-25 17:57:45'),\n        (5,1,'user','你喜欢吃什么？','2026-06-25 17:57:45'),\n        (6,1,'assistant','我喜欢吃各种类型的食物','2026-06-25 17:57:45');"
+   },
+   "runs": {
+    "0": "*0|e+gv*0+1q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LfnVdOPqhobhiJxHUarc1K55nld": {
+   "type": "image",
+   "align": "center",
+   "src": "2b8f110eee31efce39ec1871.webp",
+   "width": 1987,
+   "height": 660,
+   "caption": {}
+  },
+  "BHiddVJsXoPiGXx4JbxcxS1unGS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EOUFdlqE0oK0CuxUJvccbL3Tn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以来改造加载伴侣信息列表的这个功能了。 可以把之前从文件中加载数据的代码删除掉，然后改造成从数据库中加载。分为三步操作："
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "KAWkd9buOoZWfrx6K0DcmdO0nGg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "排序查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KQbydGmm5osNhQxrjQScjGxinse": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "JzUedoMNuoBKWwxYONMcYLajnDh": {
+   "type": "table_cell",
+   "children": [
+    "Qaxxd5OHHoU0N8xWQDZcA4unnvf"
+   ]
+  },
+  "XdpidouFYox8UbxRqe2cyUNanSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式二："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TIGad2TrhoYr6xxRqMece3Ghngf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SQLAlchemy介绍"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UtS5dW7ZCo1MfvxjnBecKM5tn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GtGWdf0guoc3gSxmlQWcywcknRo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关闭Session"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HBqJdru7toWpJvx8SGmcGRulnky": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "where() 方法是用来构建select之后的查询条件的，在构建查询条件时，依然采用面向对象的方式进行操作。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "N7nqd1kJQogrrCxdQ0ucJnyznYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OS3WdMmHpoYodVxcp95cIYCrnMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加数据时，调用会话对象的 add() 方法即可。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UppXdLIUso0O2ixhIflcMoN0nPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：and_ 这个函数是SQLAlchemy中提供的，要想使用需要先导入。 from sqlalchemy import and_"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*3+4*0+w*0*3+n*0*3*4+4"
+   },
+   "styles": {
+    "3": [
+     "inlineCode",
+     "true"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "DfXEd4jfloIuMPxOYQKcxziBniW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而后面的 mapped_coulmn 则是用来描述与数据库表中的字段信息的，包括字段类型，是否是主键，是否自动自增，注释，是否允许为空等。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "N5VddpMyYomj0WxjKAHcqgwJn0l": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那什么又是数据库连接池呢？"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PsgodwcmUoVDauxaDkEcEkFunUc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 8. 分页查询 - 查询 id 为8 , 或者 role 为 'user' 的消息, 返回第一页数据, 每页展示5条记录. ---> limit 0,5 ---> offset(起始索引).limit(每页展示记录数)\n        results = session.execute(\n            select(AiMessage).where(or_(AiMessage.session_id == 1, AiMessage.role == 'user')).offset(0).limit(5)).scalars().all() \n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0|3+1x*0+8*0*1|1+34*0+8*0*1|1+r*0+8*0*1+2d*0*1*2+j*0*1|1+j*0+8*0*1|1+o*0+8*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ToJ6d3E1ooqo3Sxw284cllcjnpL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "scalars() 和 mappings() 是 SQLAlchemy 中用于控制查询结果格式的两个重要方法。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+3*0*1+a*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QXcLdtXhwoswxDxiKkocP5m5nQb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取session"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SLhBdEWcWomcTcxc5pUcZAcUnZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：单条记录的根据主键更新。（需要查询一次数据库，更新一次数据库，两次操作，性能较低）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F36sdsWR1oyy29xjZ0MclQZPnjQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KGVDd8iBVoZRZ2xo8j7cg54Hnsg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SQLAlchemy案例优化"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "NZdZdvAE7ozKBVxLmMScYRVNnub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QNBidSTLgox6D7xUU34ccBK4nOd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "条件查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "A7pcdpyUto9omlxBvufcq8WRndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SQLAlchemy的基本操作我们掌握后，接下来，就要来改造我们之前开发的 《AI智能伴侣》项目了，我们要将项目中的数据交给MySQL数据库进行存储和管理。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "E2P7dcEEqoe1MdxYluecXj84nhe": {
+   "type": "page",
+   "children": [
+    "BoFLdQpl7o4JwExTeI8cQBEUnbe",
+    "M3ZTd0g0Vo1YYqxEwHmcZTKMnGf",
+    "RiMGdPmKFo8vOnxFS98cqIrQnQe",
+    "TIGad2TrhoYr6xxRqMece3Ghngf",
+    "VX8TdZ5PSoStxQxZnUgc9fcYnMe",
+    "VWoBdqe2SoMNbbxUqDfc69UBnsb",
+    "KnSNdpbszoTZ2exf9CycZpr7nZG",
+    "OCbQdeVk8ovzL7xtFdvcfb0Ynse",
+    "KQbydGmm5osNhQxrjQScjGxinse",
+    "QBxdd9hMKov0UPx5woWcyvy1nEf",
+    "FhQtdgt2go0f1Fx07e4cUCTAnpH",
+    "Z7N8dYniHoJYI6xQHIucnrignqd",
+    "FBe4dMYjGoi1fZxqDhAcjK3qn2b",
+    "Ko99dvxC1o8VJFxOmSWc76aLnYb",
+    "GYuKdxqgTopgYmxE5XGcadhrn4d",
+    "SCGedYpLloXI3CxiOggcCUZfn4c",
+    "ImIbdhGvkoB4wqxfFP5cyfcEnfh",
+    "EZppdQ3IeolRl8x5LqAcRh0Vnne",
+    "LvnsdHobAoPHEaxh9Lucg0Wsnkb",
+    "Bow1dsun0oxP87xxjOdc6cGfndh",
+    "Hfg0dUTZ6odWlPxjbt1cEmVQn0x",
+    "UQjwdEcUtoMbcExzylEcywvbnFd",
+    "KziGdg0WDoIM8mxt5AVcx9lVnW7",
+    "CezMd6vKZon26ixPyY7c2tMinod",
+    "CMEjdN5TyottCFxRW0ncBhWonlh",
+    "UUYpdisIDow84gx5OPzcCJmenBf",
+    "FKyfdS3QgoP9GYxR9Ricv02cnyf",
+    "W2mmdOc38oRvB7xMPnOc9dFQnKc",
+    "NVMNdsPrLoZLF1xWAW4ceUYUnve",
+    "DdzWdMJtIo5zQkxtoHpcxgWXnFf",
+    "W6n7dv3xPoNGiyx2UZDc6KzXnUh",
+    "QATPdtk8potgqbxX6l1cNCcxnre",
+    "U8qRd6k7Fo57aZx1TibcRqbTnGb",
+    "Hezhd7cnjoDCEOxblBpcGhxNnzd",
+    "Bgu7daMAfoP6NKxo6k1cY9uanch",
+    "GSsJdPmTxoucutxgrIUcbY8iny2",
+    "N5VddpMyYomj0WxjKAHcqgwJn0l",
+    "JCvAdiopzo5SA9xdw9ScjDNBnwE",
+    "Of5jdXMDYokyTGxNyKEc1gYQn8g",
+    "BnbEdCdzaojSsSxUEKYcCwi5nyh",
+    "R21dddNrFoPpWOxi1ibcgPdTnFh",
+    "UqjSdrWWMotlrDx0HNCc8Xbvnld",
+    "UWl4d89dBoj7BmxaTRKcFGKCnvc",
+    "CNRmdLjfnoXHxRxdJ3wcO7oGnDg",
+    "HKpWdFa1Vo9V8bxntK6cb0ELnlb",
+    "WeHhdcrcrob1XGxjX81cYc4enub",
+    "ALVRdFLpBoP8AixdXFRc0nF5n2c",
+    "UD6pdzfmpoHaIqxx7E5cov6Dn8b",
+    "XuC3d0exRoHFK9xlxxecQUljngq",
+    "P7l4dwRjwoJTWKxxVc8cNQMnnYf",
+    "XKKidLoBaoGKagxvPPYcZglenvg",
+    "ZN30dXK6po9jSCxXgK4c0Mamneh",
+    "GyLqdin8ioclbKxTK0Ic3rYMnqf",
+    "YWl0doEu2ofdPyxjc0Bc3vDxnkh",
+    "QAVNdB8gwot5Mdx0jukcEdAFn1f",
+    "VBqEd6Fyio7rrDxR8V5cIQq2nRf",
+    "NY1mdkRWIocKucxNd3VcXkUYnW0",
+    "PYCZdEJtdos2w0xpOwPc1xGKnkf",
+    "DvUKd7v5To5ISnxAoegcf8aMnQe",
+    "RtROdwKWQoLE9rxWsBacWl3ZnNe",
+    "TszXdwDsUo3ATix5FD9cJeQknkd",
+    "SUZTdC9OzoHEYexhpw0cOyyknWe",
+    "Kdg9dekb7ocBorxAnw9cU9Knnfg",
+    "TqlWdhWUuoIZstxj9QgcnBAhnZd",
+    "MTdkdFWiqoUWBBxF78bc3rIQnce",
+    "VrLjdpWe5ok90fxNoJgcJXLDnnh",
+    "WYRCdmINFo31t9xyh7TcA9uNnff",
+    "GGJddHJoRoaot6x63uxc98zRnrc",
+    "OS3WdMmHpoYodVxcp95cIYCrnMd",
+    "HTyKdCWfdoCEHexT66icw6Upntg",
+    "MYtNdBk0GoO8RQx4vZrcp1Ymnke",
+    "TFGrdjQgzo6zTrxLkhrc4eosnth",
+    "PXE4dMIPjo2bNqxdUJ0cUWZgnSb",
+    "U7qcdYxbtog9FzxbTfYclQAMnGe",
+    "G0lSdJdTvobSSpxed0oca8eBnFg",
+    "QCe2dxkpzoJ4W5xWAApc5OFgn0g",
+    "RQ7ld93sLoMvoQxNhP9cNId8npe",
+    "Tnred6LBToz5CjxQAf2cILbRnzg",
+    "Wh9mdTaEEoJTSvxthpaczybmnaf",
+    "Ar3ldcoSDonKScx5QwDcxr0Bn3u",
+    "ToJ6d3E1ooqo3Sxw284cllcjnpL",
+    "KIz7dTZPKoHTGJxPiRvcG3Sonmb",
+    "ItEad52FcomkrKxsUPdciUORnme",
+    "S2MedZSkcomNpWxAQwXcqbRHnyh",
+    "QNBidSTLgox6D7xUU34ccBK4nOd",
+    "MnEsdRpRDo8Iu5xbKiCcb4YKnBf",
+    "V4Bsd6YEkomfqExkXJvcN27nnee",
+    "NA2AdRrMhojtwkx50Gxc1WM0nCh",
+    "DVrUdENBlobNMZx89FZcdsfVnKc",
+    "JLR2dunWFoIeyDxDiVmc1im2n4Q",
+    "SAH3dLr08oNF04xuEOscybsunhg",
+    "F1ntdvsXSoAyLFxe8MwcTVzOnEc",
+    "AdpzdJ69joinFoxp3WQcdHXTnYc",
+    "TQJDdKz1xoZNisxxHCMcxBO4ngb",
+    "FPlqd9ltuorMsvxCfBWc6Jw6n1d",
+    "ZqNWd6fkIoWoqIx6vjJcE8QznPe",
+    "A94cdAYfYo8FMBxsI1cchpzinte",
+    "Qy7QdGfSyoZ5e4xaGDBcsWTyn5b",
+    "RJSAd5VB2oXMfnxldCYcwcQ9n4c",
+    "QsZWdCN9RozPkmxXW3hcany4nfd",
+    "FbBTdfsqzo54vhxsaZccPF5Anud",
+    "Eq7KdFDFpoNPqzxJ1DXcK79QnrW",
+    "KAWkd9buOoZWfrx6K0DcmdO0nGg",
+    "CjV1dwMCjoJCo3xMdAHcxCaKnzb",
+    "DZc2dLwrqo7DnqxBcJbc6IeWnmc",
+    "BLHgddnLSoiFZZxrQsccV6x4neh",
+    "MWucds70eoLAkox0aePcxIPLnVb",
+    "Oz8TdLWEToGHRTx6mFwcglAin7c",
+    "PQj5ddL5To0pAKxAO2QctkxYnle",
+    "OAyJdmXZ5oLKsHxfLVTcRS9sndc",
+    "HZG7dkOexosn5lxiy4Rcr5T2nyh",
+    "KpPFdq1xnou63WxFHGqcEUHUn4b",
+    "MjZIdnP21obs14xuh2PcpuXyn7d",
+    "PsgodwcmUoVDauxaDkEcEkFunUc",
+    "VwY9dpcWJoilFVxpW86cWNoKnxc",
+    "CmMtdHjdBowHMvxW7Ivcuy7pnAc",
+    "GYFWdGKffoHmrMxKhQrckQYonqg",
+    "Tkx7du3G4oincFxZifvcpxslnge",
+    "QOUadMki8orXpoxwUITcYgovnDc",
+    "Ly4IdUMCyon5xFxY9Rwc6LHKnVh",
+    "LHXWda69LofrGuxZi8mcCb6AnVd",
+    "IcYjdY6rboPGlpx3iaFcCoZHnXc",
+    "WrCHdZEVzokKoSx1bmocbqISnhf",
+    "UojhdOndcoYSp8xehdkcDjShnJb",
+    "Cunqd74H1otIBYxcIbwcP21vn2b",
+    "WmphdbcG4ojEElxgxprcMN8Anfh",
+    "XdpidouFYox8UbxRqe2cyUNanSd",
+    "RLExdV2bXo0nWexK2yncv4T7nod",
+    "Z920dc7RVoXeXAxO6Alcjo35nNe",
+    "LASwdBXGxofbXlxY5rOcy4EqnHe",
+    "KMFIdyRSVofltTxenEPcgnPnnRg",
+    "A8TYdldFFoMzY0xDPZNcqmzVnId",
+    "F36sdsWR1oyy29xjZ0MclQZPnjQ",
+    "FVn2dD6fkoC62jxng44ccwpwnZc",
+    "MsSUd7nemohv3VxpmcEcFhtjnCe",
+    "Am8ud7WTNo4y5nxWk9mcz7fXnzg",
+    "N7nqd1kJQogrrCxdQ0ucJnyznYf",
+    "OIvVdoEDZoI5frxaeCQcLijrnpf",
+    "DPkPdpVEToxi9axqPspcwRcqnZu",
+    "NZdZdvAE7ozKBVxLmMScYRVNnub",
+    "SoAkdm98coQfUExxPqTcaophnFb",
+    "KGVDd8iBVoZRZ2xo8j7cg54Hnsg",
+    "A7pcdpyUto9omlxBvufcq8WRndd",
+    "Z0X0d93bXoYkDSxn30XcmMjbnx1",
+    "UtoWd98wYovvyPxVbU6cEUwQnTc",
+    "ZFzkdqk1SotwRpxx97Xc9IxanFh",
+    "IDxvdFO8Ro5kbNxY9PicBUNNnZg",
+    "GR14dA8ZOoNqfIxNA1nc4jHAn3g",
+    "NHszdiI6goMiaTxRZOScrmMRnwg",
+    "LKDOdcfi7oTXc2xxMijcD9Vwnod",
+    "Afq4dXtQRoAfxJxz9wrc3Vegnnf",
+    "Ne5Ad8yKjoxdA1xCkO8c5RK5nac",
+    "RC5udWXxOoB7UTxAyCWcOKRJnMg",
+    "ZUZfduOnRo7RzXxUnGicVMssnXg",
+    "H6WCdyj59oEvScxCNOJcp7bBn2H",
+    "QKhjdyPLFosZ7Ix1UJXcrPFqnRb",
+    "TQe5daKoaog09zxpZ0ZcxAyFnLh",
+    "JtxCd0gnOooH2zxh47jcYNzZnDg",
+    "Pklyd1Ly2ojN6oxwBw2cdfM2nyb",
+    "IRaUdBvjSoSV06x3hUac1voZnQf",
+    "EOUFdlqE0oK0CuxUJvccbL3Tn8b",
+    "VFkjdCcEPo3nbZxPShFcOooBnRf",
+    "JXOGdu3qGoOrYExy6w0cgh9insf",
+    "GtGWdf0guoc3gSxmlQWcywcknRo",
+    "QYAMd07iEoSXPjxfNVAcMYvfn1e",
+    "YmyddxMxJoWBh4xX62EctXL9nzb",
+    "H1s3diu0ioakl7xtFtscdcHqnTe",
+    "CQ6rdxjZZofRHix5NATcHDXin3f",
+    "Ccjbd0JMRoeKRsx7G29c95TJnFf",
+    "UtS5dW7ZCo1MfvxjnBecKM5tn7b",
+    "WzqNdVsTXoZwEnxvOzHcccb8n4g",
+    "WiYHdX3NYonhaqxkAgkciDoInod",
+    "F3jWdazrsoGzzdxtVK5cPjXSnYb",
+    "FbG9dIWSbopEs9xiZXAcwS3HnIc",
+    "QXcLdtXhwoswxDxiKkocP5m5nQb",
+    "U0CadMgItotXeixhDrtcvvamnwh",
+    "KAkjdWyQMoCNuMxQEVecEjOfnBd",
+    "LfnVdOPqhobhiJxHUarc1K55nld",
+    "FoKXd1NCrotIN2xG5kWcAtPLnaf",
+    "SL1Gd0YjDokBPLxZcdzcquXwnJb",
+    "X80gdf0EmosaFMxnCcGcU9LBnIe",
+    "PXuLdaSQ9owzcExMnNpcpdZenKP",
+    "Wg2Idc0aVoRaASxjmqvcR1VYnMb",
+    "HtSKdIg0XonqIrxx9LycP3qonOc",
+    "On5kdmBtVoJE5KxbFh9cuCGUnwb",
+    "UpPrdYe40oJcbGxL23EcFkChn8f",
+    "Dq0cdPgYSoJg0UxqjwscHdFenbX",
+    "I0gFdCvtnozBzvx5RALcWDQsn8g",
+    "ReOFdvQxGoZIrjxnxwqcJtZhnTb",
+    "KYXHdUCxsoKvV5xX9bMcCYvinEp",
+    "WTjTd8k9Pox0FhxwLg2cgXRUnnf",
+    "TyRpdkNDKoYFTYxCLnRc7cIdnOc",
+    "EPe1dahIsoyPz3x1Cm9cwIZgnme",
+    "ZQj9dec3comwJ1xuLYicjnganhe",
+    "D2Vnd9zMvo166Ox3PjGcTplmnMI",
+    "NjzbddFvNo0glgx2iESciTZOnAc",
+    "BqN8dvpfJo68A2x4bbccrKAFn9e",
+    "OpgZdRK7WoMkUQxDOvmcE7e3nff",
+    "H8Nxd1UhEoY8YexrleAcrs0Xntb",
+    "O5Sfdef9Vo80oVx0FXxcRRclnoc",
+    "FLoodowpMoqYzRxdlxgcCT3onBd",
+    "XXlNdFY1poyO4HxkLticuZdwnAf",
+    "N7jOd7vFMoe4ZTxcX9Ocf7Hgn4s",
+    "PkVYdF51FoUSA8xdjr4cMLaKneh",
+    "IKwhdumpwoel2px417xcpeoGnde",
+    "W1O7dohOgouNosxJbXBcKHSmnNh",
+    "FsLFdIDITo1RVsxLyz9c83bHn1d",
+    "WU2FdnaqboPqEhxyahYcDCDCnge",
+    "Z6hxdD7JvowJDkxJr4GcrgyYnPf",
+    "HyMyd5HNvozlaux4GlMcT51Bnrg",
+    "WqiidFK31olpZ8xcmGfc0tmCn8g",
+    "Y2eVdId6OoUYyMxu544cKITnnid",
+    "GebXdwZe1o9ZBIx9aYbcGtwtnkf",
+    "GvusdinyGocXcZxEFBDcbIn7nrd",
+    "L31Bd6vhwoMjlAxqBi6cZPEfnmf",
+    "Olr7d9rU2oF7hOxiifXc7vOhnNg",
+    "CrmCdmWiYo1YSgxSUMgcbXA8nOb",
+    "XWijdXfPfo7dkgxgm5Scom8enad",
+    "JOpCdmEHpoHmADxwXjQchvaQnRg",
+    "EnOOdI3EhoUMUBxfF4NcUvb5nhb",
+    "G6PGdCkMEoelGox7ZOscElq5nTb",
+    "Pczld6iirozAbGxCQmrcvNHknTN",
+    "QOmydv611o38dDx9n9fc6wwHnJb",
+    "HhmVdwAh7o4EBEx4qIXclew5nXr",
+    "WIfjdYDvGo9Lfwx9ud2c32PKntc",
+    "Nn0ZdbBaUouTd3x8thqcaInfnNb",
+    "OIOedSHHDocQ30xcS1CcwkG8nqe",
+    "MKmBdEiwmol2BbxQSMscKIaznEh",
+    "OeZwdNwfkovarTxLuxtcZT3vnkd",
+    "KLvGdtTynoqjAGxXf1WcHF8LnCB",
+    "NCLwdVQ70oX4oKxIHdic1zQ4nPg",
+    "Wk1bdJcsnoVRv6x0KTgcA9qYnxf",
+    "AiL1dZimmoSPf5xv3OScELZunpn",
+    "ICbddLko7owJUExsgpKcY0WNnVh",
+    "Twk3dtpUZoy3kixKQUicYK85nrJ",
+    "AJA1d4PdIooRKfx4fv5cTLLsnNe",
+    "FtiUdrsJMoc0IpxKMwscs0NxnVd",
+    "GP7tddfwYo4zc7xBWyGcrQHpnYf",
+    "ACGedo1OcoQzC2xVtOqcyxFlntt",
+    "BybLd18GyoH78qxcS8JcNcVtnOe",
+    "HCL4dhj3coQ6GPxRk6IcPKtCnPf",
+    "Oo3TdwHrGocKIuxFoI4cvpW1nLf",
+    "RMhMdvMBaoudXtx64RIc0vE6n3i",
+    "FiAPdmadhon5iGxT6UnccyrYngc",
+    "Z47zdkPgCopjuzxmSo1cfqurnWg",
+    "Hrzid6qjjodBY9xVt3yclSg0nBg",
+    "PPqKdVwlxo6s0oxNFaFcQFfHnbf",
+    "B4ILd0k6woU1VlxsI8kc0TvInJh",
+    "KhCOdE3n9oQjsyxTQMacpwRenJg",
+    "QsZodXdnNoHYDgxj4nMcaWF0nYb",
+    "Xkzfd8sQBo0fwvx01CtclBWjnwe",
+    "JLfhdCPMyo63nYxSZS3caWrRnCd",
+    "ZE4fd2mefokEpUxSpgmcPP3ZnWd",
+    "ZAjxdfSBCoyk7exjtOacXXQinUc",
+    "UHtbdAPUmoVWEnxu2c7cZrFAnVg"
+   ],
+   "align": "",
+   "text": {
+    "0": "第九章-Python-AI应用实战(SQLAlchemy)"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "S8ITdSajKoPlaNxvZeRcx7uJnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在讲解SQLALchemy的基本操作的时候，我们都是用到会话对象Session，直接基于 Session(engine) 实例化一个Session对象，每次用到就来实例化。 在项目中，我们推荐基于SQLALchemy提供的会话工厂来创建Session，可以通过 session_factory = async_sessionmaker(engine) 获取到会话工厂，要获取Session，直接从会话工厂中获取Session即可。（预配置，无需重复传参，可以统一配置管理所有会话）"
+   },
+   "runs": {
+    "0": "*0+19*0*1+f*0+1z*0*1+18*0+1t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XdvEdn9Nao8LyPxgDCpc7Ezynpb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "类（Class）"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "HKpWdFa1Vo9V8bxntK6cb0ELnlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果我们在项目开发过程中，用户发起的每一次请求过来，我们都创建一个新的连接，本次操作完数据库后，就将连接直接关闭销毁掉，比如如下图这样："
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "PYCZdEJtdos2w0xpOwPc1xGKnkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述的参数含义如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "UJMbdmEHsoDwCMx2TZtcRySonGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步操作说明："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Afq4dXtQRoAfxJxz9wrc3Vegnnf": {
+   "type": "callout",
+   "children": [
+    "TPHedT2P7oCngDxCfmLciKJAnjf"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "FoKXd1NCrotIN2xG5kWcAtPLnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而对于这三步操作中的获取session、关闭session这两步，在所有的功能中都是固定的，都需要 获取session、关闭session，那么也就意味着，如果按照上述这种写法，将会存在很多的重复的代码。"
+   },
+   "runs": {
+    "0": "*0+a*0*1*2+9*0+1*0*1*2+9*0+l*0*1*2+9*0+1*0*1*2+9*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "QKhjdyPLFosZ7Ix1UJXcrPFqnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UtoWd98wYovvyPxVbU6cEUwQnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在MySQL数据库中创建项目数据库（ai_partner_db）及表结构"
+   },
+   "runs": {
+    "0": "*0+m*0*1+d*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GYFWdGKffoHmrMxKhQrckQYonqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JXOGdu3qGoOrYExy6w0cgh9insf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于Session操作数据库，执行查询操作"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SE1bdjJ1FoeSGWxdR0ucfUfMnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WrCHdZEVzokKoSx1bmocbqISnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行上述代码后，就可以在控制台看到执行的SQL语句。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Qy7QdGfSyoZ5e4xaGDBcsWTyn5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 多条件查询（or）"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RJSAd5VB2oXMfnxldCYcwcQ9n4c": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        \n        # 3. 条件查询 - 查询 id 为8 , 或者 role 为 'user' 的消息\n        results = session.execute(select(AiMessage).where(or_(AiMessage.session_id == 1, AiMessage.role == 'user'))).scalars().all()  # 映射成字典\n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0|4+26*0*1+1f*0|1+1*0*1+8*0+17*0*2+1s*0+j*0*1+7*0|1+1*0*1+8*0|1+o*0+q"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U8qRd6k7Fo57aZx1TibcRqbTnGb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置信息（URL、参数、日志等）：管理数据库连接的一下配置信息，以及日志输出的配置信息。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "UQjwdEcUtoMbcExzylEcywvbnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实针对于第三步，我们是可以通过前面学习的with上下文管理器来进行优化的（会在执行完毕后，自动调用close释放资源）。优化后的代码如下："
+   },
+   "runs": {
+    "0": "*0+m*0*1+a*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M3ZTd0g0Vo1YYqxEwHmcZTKMnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在项目开发中，我们最终肯定要在代码中来操作数据库的，而在Python中操作MySQL这类关系型数据的方案比较多，目前主流的有两种方案：PyMySQL（底层驱动）和 SQLAlchemy（ORM框架）。 而SQLAlchemy，也是目前最为流行的ORM框架，所以本次课程中，我们将会使用SQLAlchemy来操作数据库。"
+   },
+   "runs": {
+    "0": "*0+4g"
+   },
+   "styles": {}
+  },
+  "MYtNdBk0GoO8RQx4vZrcp1Ymnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OAyJdmXZ5oLKsHxfLVTcRS9sndc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分页查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "QOUadMki8orXpoxwUITcYgovnDc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "修改"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "YlUNd74yxoHkcGxWEQicpGkdn1c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：select函数是SQLALchemy提供的，要使用需要import导入进来。"
+   },
+   "runs": {
+    "0": "*0*1*2+16"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Dnc8daAzXoWT11xrmROcnL3on8e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "Python世界"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JLR2dunWFoIeyDxDiVmc1im2n4Q": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KIz7dTZPKoHTGJxPiRvcG3Sonmb": {
+   "type": "bullet",
+   "children": [
+    "AQhAdGPOgoDq24xCNVbcUmJentd"
+   ],
+   "align": "",
+   "text": {
+    "0": "scalars()：将查询结果扁平化（返回一个标量值），直接返回单个列的值（将其封装成一个一个的AiMessage对象），而不是包含整行的 Row 对象。"
+   },
+   "runs": {
+    "0": "*0*1*2+9*0+1w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SCGedYpLloXI3CxiOggcCUZfn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4). 执行操作"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FbBTdfsqzo54vhxsaZccPF5Anud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NkJVdkPzOosMgZxi7NLcaJ8rnzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：适用于根据条件，批量更新数据时使用。（只操作一次数据库，性能更高）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UD6pdzfmpoHaIqxx7E5cov6Dn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么此时，数据库连接池就出场了。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "K6bcdvtNpoqKBhxehRVcDp8Tntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mysql+pymysql://root:1234@localhost:3306/db02"
+   },
+   "runs": {
+    "0": "*0*1*2+g*0*1*3+9*0*1*2+1*0*1*4*5*6+e*0*1*4*2*6+1*0*1*4*7*6+4"
+   },
+   "styles": {
+    "7": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "MnEsdRpRDo8Iu5xbKiCcb4YKnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 单条件查询"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Of5jdXMDYokyTGxNyKEc1gYQn8g": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "DZc2dLwrqo7DnqxBcJbc6IeWnmc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        \n        # 4. 排序查询 - 查询 id 为8 , 或者 role 为 'user' 的消息, 并根据创建时间进行倒序排序, 创建时间相同, 再根据id升序排序\n        results = session.execute(select(AiMessage).where(or_(AiMessage.session_id == 1, AiMessage.role == 'user'))\n                    .order_by(AiMessage.create_time.desc(), AiMessage.id.asc())).scalars().all()  # 映射成字典\n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0|4+26*0*1+2d*0|1+1*0*1+8*0|1+30*0+k*0*2+1n*0+j*0*1+7*0|1+1*0*1+8*0|1+o*0+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SIQKdecf6oid9KxUqSycnrhVn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步：执行增删改查的操作。而无论是在执行增删改查的那项操作，都需要先获取到数据库操作的会话对象Session，然后执行增、删、改、查的操作，操作执行完毕后，需要释放Session资源（调用close方法）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XKKidLoBaoGKagxvPPYcZglenvg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "数据库连接池"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "ItEad52FcomkrKxsUPdciUORnme": {
+   "type": "bullet",
+   "children": [
+    "CKDHdoXPPoKkNOxndTrcmGj8nyR",
+    "WowedaFKeoFm9bxX6IvcZfd4n4e",
+    "BHiddVJsXoPiGXx4JbxcxS1unGS"
+   ],
+   "align": "",
+   "text": {
+    "0": "mappings()：将查询结果的每一行转换为字典（实际上是 RowMapping 对象），可以通过列名访问数据。"
+   },
+   "runs": {
+    "0": "*0*1*2+a*0+1b"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RLExdV2bXo0nWexK2yncv4T7nod": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 5. 修改操作 --> 需求: 将ID为2的消息, content修改为 \"Hello\"\n        ai_message = session.get(AiMessage, 2)\n        print(ai_message)\n        \n        ai_message.content = 'Hello'\n        ai_message.create_time = datetime.now()\n        session.commit()    # 执行commit的时候, 会自动的将ai_message对象中变更的属性信息, 更新到数据库并提交事务"
+   },
+   "runs": {
+    "0": "*0|3+1x*0+1i*0*1|1+1*0+1a*0*1|1+1*0|1+q*0+8*0*1|1+1*0+10*0*1|1+1*0+1b*0*1|1+1*0+29"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VWoBdqe2SoMNbbxUqDfc69UBnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SQLAlchemy 是 Python 中功能最丰富的数据库工具库，它由底层的 Core（SQL 表达式语言、连接池、事务管理）和上层的 ORM（对象关系映射）两部分组成。借助 ORM，开发者可以用操作 Python对象的方式来处理数据库的增删改查，大幅减少手写 SQL 的重复工作，同时保留在复杂场景下直接使用原生 SQL 的灵活性，兼顾了开发效率和性能调优的需要。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+4u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XtuQdcfNeoOcRUxkMBKcpPKDnxb": {
+   "type": "table_cell",
+   "children": [
+    "Dnc8daAzXoWT11xrmROcnL3on8e"
+   ]
+  },
+  "CaUidXv0QoVAklxPozKc9mggnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后再来指定类中的属性与表中的字段的映射关系，每个属性的名称对应于数据库中该列的名称。然后再通过类型注解描述与数据库表字段映射的属性的类型，这里需要通过 Mapped 类型注解来描述，Mapped[...] 里面写的就是该属性的类型（python中的类型）。"
+   },
+   "runs": {
+    "0": "*0+25*0*1+6*0+9*0*1+b*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UojhdOndcoYSp8xehdkcDjShnJb": {
+   "type": "image",
+   "align": "center",
+   "src": "c40f3118f24c8f058f1de8d3.webp",
+   "width": 2449,
+   "height": 910,
+   "caption": {}
+  },
+  "TFGrdjQgzo6zTrxLkhrc4eosnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U0CadMgItotXeixhDrtcvvamnwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行业务操作 ：加载预设伴侣信息列表"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "HGdGdGhCDotf3NxgqgucebT0nZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "  数据库+驱动        用户名 密码      主机       端口  数据库"
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+8*0*2+3*0+1*0*2+2*0+6*0*3+2*0+7*0*3+2*0+2*0*4+3"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "KpPFdq1xnou63WxFHGqcEUHUn4b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "offset 指定起始位置（偏移量）"
+   },
+   "runs": {
+    "0": "*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MsSUd7nemohv3VxpmcEcFhtjnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 根据id删除单条记录"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QBxdd9hMKov0UPx5woWcyvy1nEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就通过一个入门程序快速感受一下基于SQLAlchemy如何来操作数据库。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "VrLjdpWe5ok90fxNoJgcJXLDnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WfqLdKuiuojj2txwAKQccoAcn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "入门程序中，我们使用的 pymysql 驱动，create_engine 创建引擎的函数，这些都是一些同步操作。 如果需要支持异步操作，这里就需要将 pymysql 换成 aiomysql，create_engine 换成 create_async_engine。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+4*0*1+d*0+13*0*1+7*0+4*0*1+8*0+1*0*1+d*0+4*0*1+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WmphdbcG4ojEElxgxprcMN8Anfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HhrHdcJ6ioaBSXxtYx9cTUuLnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目中，我们操作数据库，对数据库中的数据进行增删改查操作，可能是比较耗时的，为了提高程序的处理效率，这里我们会采用异步操作。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "LXgQdhARKoQu3QxR8Ufcfnganke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "select(AiMessage) -----> 生成的SQL： SELECT id, session_id, role, content, create_time FROM ai_message"
+   },
+   "runs": {
+    "0": "*0*1+h*0+g*0*1+1t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MWucds70eoLAkox0aePcxIPLnVb": {
+   "type": "image",
+   "align": "center",
+   "src": "764d6de99712c018f4e2a8a1.webp",
+   "width": 1847,
+   "height": 665,
+   "caption": {}
+  },
+  "QCe2dxkpzoJ4W5xWAApc5OFgn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从指定的表中查询返回指定字段，查询返回的每一条记录，都会封装到一个 sqlalchemy.engine.row.Row 对象中，我们可以调用 _asdict() 方法将其转为字典类型。"
+   },
+   "runs": {
+    "0": "*0+y*0*1+p*0+c*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SGSndoKUpoj1lBxKeMecYaWSnAq": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "数据库世界"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PXE4dMIPjo2bNqxdUJ0cUWZgnSb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "查询"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "UUg7d1cTWooJYwx88m9cLSfZnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们需要等待该协程执行完毕后，拿到运行结果，然后再调用 .scalars().all() 方法。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+g*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Eq7KdFDFpoNPqzxJ1DXcK79QnrW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FbG9dIWSbopEs9xiZXAcwS3HnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们已经完成了加载预设伴侣信息列表的功能，接下来，我们再回过头来看一下，我们刚才编写的代码。 核心就是三步操作："
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "GGJddHJoRoaot6x63uxc98zRnrc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "新增"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "IcYjdY6rboPGlpx3iaFcCoZHnXc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 5. 修改操作 - 更新id为1的消息，将内容更新为 \"你好\"\n        # 关键字传参, 一个参数一个参数传递\n        session.execute(update(AiMessage).where(AiMessage.id == 1).values(content=\"你好\", create_time=datetime.now()))\n        \n        # 位置参数, 直接将要更新的字段值, 以字典形式传递\n        session.execute(update(AiMessage).where(AiMessage.id == 3).values({'content': 'Hello', 'create_time': datetime.now()}))\n        session.commit()"
+   },
+   "runs": {
+    "0": "*0|3+1x*0*1+15*0|2+t*0+o*0*2+2j*0|3+1b*0+o*0*2+2u*0|1+2*0+o"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BLHgddnLSoiFZZxrQsccV6x4neh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行之后，我们可以看到控制台输出的SQL。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Kdg9dekb7ocBorxAnw9cU9Knnfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "P7l4dwRjwoJTWKxxVc8cNQMnnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ne5Ad8yKjoxdA1xCkO8c5RK5nac": {
+   "type": "callout",
+   "children": [
+    "UJMbdmEHsoDwCMx2TZtcRySonGe",
+    "HhrHdcJ6ioaBSXxtYx9cTUuLnxe",
+    "WfqLdKuiuojj2txwAKQccoAcn1d",
+    "SE1bdjJ1FoeSGWxdR0ucfUfMnkc",
+    "ZKFLdBEjjoa9Mdxyt78cCiKvnsb",
+    "S8ITdSajKoPlaNxvZeRcx7uJnth"
+   ],
+   "emoji_value": "2728",
+   "align": "left"
+  },
+  "Oz8TdLWEToGHRTx6mFwcglAin7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QJeCdjomVoWiXTxDlilcHcaLnBg": {
+   "type": "table_cell",
+   "children": [
+    "XdvEdn9Nao8LyPxgDCpc7Ezynpb"
+   ]
+  },
+  "WKR1dvpNqo3mmOxNMbIcKQzOnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步：声明模型父类, 定义与数据库表映射的模型类。在这个类中，就可以来指定，这个类映射的是那张表，通过 __tablename__ 属性来指定。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1d*0*2+d*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FKyfdS3QgoP9GYxR9Ricv02cnyf": {
+   "type": "image",
+   "align": "center",
+   "src": "d30dacffc2b816a6be3b2ac8.webp",
+   "width": 3069,
+   "height": 773,
+   "caption": {}
+  },
+  "H0GTdXZoFouwtDx4Pfzct9Xfnyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ImIbdhGvkoB4wqxfFP5cyfcEnfh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom sqlalchemy import create_engine, Integer, String, DateTime\nfrom sqlalchemy.orm import Mapped, mapped_column, DeclarativeBase, Session\n\n# 1. 创建SQLAlchemy引擎, 管理数据库连接、配置信息\nengine = create_engine(\"mysql+pymysql://root:1234@localhost:3306/db02\", echo=True)  #  echo=True : 由连接产生的 SQL 语句, 会输出在日志中;\n\n# 2. 声明模型父类, 定义与数据库表映射的模型类 (ORM --> 对象关系映射 : 类 ---> 表)\nclass Base(DeclarativeBase):\n    pass\n\nclass AiMessage(Base):\n    __tablename__ = \"ai_message\"    # 指定表名\n\n    # 格式 --> 属性名: Mapped[对象属性类型] = mapped_column(类型(SQLALchemy中的类型), 是否为空, 是否主键, 字段注释)\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment='主键')\n    session_id: Mapped[int] = mapped_column(Integer, nullable=False)\n    role: Mapped[str] = mapped_column(String(20), nullable=False)\n    content: Mapped[str] = mapped_column(String(500), nullable=False)\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False)\n\n    def __repr__(self):\n        return f\"<AiMessage(id={self.id}, session_id={self.session_id}, role={self.role}, content={self.content}, create_time={self.create_time})>\"\n\n# 自动创建表\n# Base.metadata.create_all(engine)\n\nif __name__ == '__main__':\n    # 3. 执行操作 - 新增数据\n    # 3.1 获取操作数据库的会话对象session\n    session = Session(engine)    \n    \n    # 3.2 执行操作\n    session.add(AiMessage(session_id=1, role=\"assistant\", content=\"你笑什么呢~\", create_time=datetime.now()))\n    session.add(AiMessage(session_id=1, role=\"user\", content=\"就是好笑呀\", create_time=datetime.now()))\n    session.commit()\n\n    # 3.3 释放session\n    session.close()"
+   },
+   "runs": {
+    "0": "*0|4+4q*0*1+x*0|1+1*0+2c*0*1+12*0|2+2*0*1+1i*0|5+1r*0+10*0*1+6*0|2+2*0*1+2e*0|1+1*0*1+4*0|9+f8*0*1+7*0|1+1*0*1+y*0|3+t*0+4*0*1+g*0|1+1*0*1+t*0|1+1*0*1+4*0+p*2+4*0|2+6*0+4*0*1+a*0|1+1*0*1+4*0|4+66*0+4*0*1+f*0|1+1*0*1+4*0+f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JtxCd0gnOooH2zxh47jcYNzZnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GtgCdGTKRoWwLOxvYI4crFWMn9b": {
+   "type": "table_cell",
+   "children": [
+    "SGSndoKUpoj1lBxKeMecYaWSnAq"
+   ]
+  },
+  "JLJgdjGsyomZAwx332qcSd39nue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：or_ 这个函数是SQLAlchemy中提供的，要想使用需要先导入。from sqlalchemy import and_, or_"
+   },
+   "runs": {
+    "0": "*0*1+3*0*2+4*0+u*0*2+t*0*2*3+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   }
+  },
+  "WowedaFKeoFm9bxX6IvcZfd4n4e": {
+   "type": "image",
+   "align": "left",
+   "src": "6ac82531d211039392ce8c02.webp",
+   "width": 1837,
+   "height": 842,
+   "caption": {}
+  },
+  "CmMtdHjdBowHMvxW7Ivcuy7pnAc": {
+   "type": "image",
+   "align": "center",
+   "src": "1a30c019068c1d12d56a750f.webp",
+   "width": 1846,
+   "height": 783,
+   "caption": {}
+  },
+  "F1ntdvsXSoAyLFxe8MwcTVzOnEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 多条件查询（and）"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FBe4dMYjGoi1fZxqDhAcjK3qn2b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "uv  add  sqlalchemy  pymysql"
+   },
+   "runs": {
+    "0": "*0*1+9*0*2+j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GR14dA8ZOoNqfIxNA1nc4jHAn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SL1Gd0YjDokBPLxZcdzcquXwnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HTyKdCWfdoCEHexT66icw6Upntg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 1. 执行操作 - 新增数据\n        session.add(AiMessage(session_id=1, role=\"assistant\", content=\"你笑什么呢~\", create_time=datetime.now()))\n        session.add(AiMessage(session_id=1, role=\"user\", content=\"就是好笑呀\", create_time=datetime.now()))\n        session.commit()"
+   },
+   "runs": {
+    "0": "*0|2+w*0*1+4*0|1+x*0+8*0*1+g*0|3+5x*0+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NA2AdRrMhojtwkx50Gxc1WM0nCh": {
+   "type": "callout",
+   "children": [
+    "HBqJdru7toWpJvx8SGmcGRulnky"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "VFkjdCcEPo3nbZxPShFcOooBnRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取Session"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Hezhd7cnjoDCEOxblBpcGhxNnzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "管理数据库连接池（Pool）：管理数据库的连接池，基于连接池技术来管理数据库连接。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "X80gdf0EmosaFMxnCcGcU9LBnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家思考一下，是不是所有的功能接口，只要设计到数据库操作，在访问这个路由函数之前，都需要获取到数据库操作的session会话对象；在访问完这个路由函数之后，都需要将这个session会话对象直接关闭掉。"
+   },
+   "runs": {
+    "0": "*0+2t"
+   },
+   "styles": {}
+  },
+  "HtSKdIg0XonqIrxx9LycP3qonOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里，其实我们可以通过FastAPI中提供的依赖注入 Depends 来解决这个问题。"
+   },
+   "runs": {
+    "0": "*0+s*0*1*2+7*0+9"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QsZWdCN9RozPkmxXW3hcany4nfd": {
+   "type": "callout",
+   "children": [
+    "JLJgdjGsyomZAwx332qcSd39nue"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "VwY9dpcWJoilFVxpW86cWNoKnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码执行之后，就可以看到最终生成的分页查询的SQL语句。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "WeHhdcrcrob1XGxjX81cYc4enub": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "PXuLdaSQ9owzcExMnNpcpdZenKP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RC5udWXxOoB7UTxAyCWcOKRJnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RibGdU1Krorr6MxnOBKck65DnXY": {
+   "type": "table_cell",
+   "children": [
+    "QFA8dPUNlo6ukIx911bcjYphnLe"
+   ]
+  },
+  "VBqEd6Fyio7rrDxR8V5cIQq2nRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们也可以在创建引擎时，显式的指定连接池的信息，如下："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "GyLqdin8ioclbKxTK0Ic3rYMnqf": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "Hfg0dUTZ6odWlPxjbt1cEmVQn0x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KMFIdyRSVofltTxenEPcgnPnnRg": {
+   "type": "callout",
+   "children": [
+    "SLhBdEWcWomcTcxc5pUcZAcUnZc"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "NXeidY2O7oxTyVxksMycPg8Fn0b": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "行（Row）"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "W6n7dv3xPoNGiyx2UZDc6KzXnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过一个入门程序，我们快速感受了一下SQLAlchemy，并掌握了基于SQLAlchemy操作数据库的基本步骤。那在入门程序中，我们说create_engine这个函数就是用来 \"创建引擎：管理数据库连接，提供数据库操作入口\"，那其实这句话并不严谨，对于 create_engine 函数创建的引擎Engine来说，有三个作用："
+   },
+   "runs": {
+    "0": "*0+1v*0*1+d*0+9*0*2+o*0+f*0*1+d*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "IDxvdFO8Ro5kbNxY9PicBUNNnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O91fdgNrKogOT4xNzKeclxMqnNh": {
+   "type": "table_cell",
+   "children": [
+    "NXeidY2O7oxTyVxksMycPg8Fn0b"
+   ]
+  },
+  "UFyRdWzNKoizyox3AJYckRBgnEd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "one()：如果查询返回只有一条数据，可以直接调用one，查询返回的就是单个对象。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UqjSdrWWMotlrDx0HNCc8Xbvnld": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步：MySQL数据库服务器为当前这个连接分配内存、分配线程资源等 。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "V4Bsd6YEkomfqExkXJvcN27nnee": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\nif __name__ == '__main__':\n\n    with Session(engine) as session:\n        \n        # 3. 条件查询 - 查询id为1的数据\n        result = session.execute(select(AiMessage).where(AiMessage.id == 1)).scalars().one()\n        print(result)\n\n        # 3. 条件查询 - 查询content中包含 '好' 字的数据\n        results = session.execute(select(AiMessage).where(AiMessage.content.like('%好%'))).scalars().all()\n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0|5+23*0*1+t*0|1+1*0*1+8*0+16*0*2+p*0+b*0*2+6*0|3+o*0+8*0*1+x*0|1+1*0*1+8*0+17*0*2+11*0+b*0*2+6*0|2+x*0+q"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YmyddxMxJoWBh4xX62EctXL9nzb": {
+   "type": "callout",
+   "children": [
+    "WlDTdp8qEox6gsxcjILcYv0unNh",
+    "Vmbnd7qZsoBxTBxryFbc44lTn8f",
+    "UUg7d1cTWooJYwx88m9cLSfZnMg"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "ZKFLdBEjjoa9Mdxyt78cCiKvnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "会话工厂说明："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KnSNdpbszoTZ2exf9CycZpr7nZG": {
+   "type": "table",
+   "columns_id": [
+    "col6fb5ecfc-f1b7-47ea-ae95-271c7ce675f6",
+    "col22bd66a4-9e60-4010-9cd2-7459a394a9f9"
+   ],
+   "rows_id": [
+    "rowd0e104b8-6a9a-4ed1-a6dd-a1ee59d679f2",
+    "row21204db4-74c1-45db-9231-7c3cd2f8a98b",
+    "rowafe7ff6f-82a9-434b-b5e2-fceee102614a",
+    "row2a79777d-83e3-43d2-83f4-72b9178cd619"
+   ],
+   "cell_set": {
+    "row21204db4-74c1-45db-9231-7c3cd2f8a98bcol6fb5ecfc-f1b7-47ea-ae95-271c7ce675f6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QLp9df38xoHLGpxNy5RcS1S3nCf"
+    },
+    "row2a79777d-83e3-43d2-83f4-72b9178cd619col22bd66a4-9e60-4010-9cd2-7459a394a9f9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QEuUdLv9EoPVIqxs3HQcuSWbnab"
+    },
+    "row2a79777d-83e3-43d2-83f4-72b9178cd619col6fb5ecfc-f1b7-47ea-ae95-271c7ce675f6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "RibGdU1Krorr6MxnOBKck65DnXY"
+    },
+    "rowafe7ff6f-82a9-434b-b5e2-fceee102614acol22bd66a4-9e60-4010-9cd2-7459a394a9f9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "JzUedoMNuoBKWwxYONMcYLajnDh"
+    },
+    "rowafe7ff6f-82a9-434b-b5e2-fceee102614acol6fb5ecfc-f1b7-47ea-ae95-271c7ce675f6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "O91fdgNrKogOT4xNzKeclxMqnNh"
+    },
+    "rowd0e104b8-6a9a-4ed1-a6dd-a1ee59d679f2col22bd66a4-9e60-4010-9cd2-7459a394a9f9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XtuQdcfNeoOcRUxkMBKcpPKDnxb"
+    },
+    "rowd0e104b8-6a9a-4ed1-a6dd-a1ee59d679f2col6fb5ecfc-f1b7-47ea-ae95-271c7ce675f6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "GtgCdGTKRoWwLOxvYI4crFWMn9b"
+    },
+    "row21204db4-74c1-45db-9231-7c3cd2f8a98bcol22bd66a4-9e60-4010-9cd2-7459a394a9f9": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QJeCdjomVoWiXTxDlilcHcaLnBg"
+    }
+   }
+  },
+  "LKDOdcfi7oTXc2xxMijcD9Vwnod": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom sqlalchemy import Integer, String, DateTime\nfrom sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker\nfrom sqlalchemy.orm import Mapped, mapped_column, DeclarativeBase\n\n# 1. 创建引擎(支持异步操作)\nengine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db\", echo=True)\n\n# 2. 声明模型类\nclass Base(DeclarativeBase):\n    pass\n\nclass AiPreset(Base):\n    \"\"\"伴侣预设表\"\"\"\n    __tablename__ = \"ai_preset\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"预设名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"伴侣性格描述\")\n    sort_order: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"排序顺序\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiPreset(id={self.id}, name={self.name}, nick_name={self.nick_name}, nature={self.nature}, sort_order={self.sort_order}, create_time={self.create_time})\"\n\n\nclass AiSession(Base):\n    \"\"\"会话表\"\"\"\n    __tablename__ = \"ai_session\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_name: Mapped[str]= mapped_column(String(50), unique=True, nullable=False, comment=\"会话名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, default=\"小甜甜\", comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, default=\"活泼开朗的东北姑娘\", comment=\"伴侣性格\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n    update_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"更新时间\")\n\n    def __repr__(self):\n        return f\"AiSession(id={self.id}, session_id={self.session_name}, nick_name={self.nick_name}, nature={self.nature}, create_time={self.create_time}, update_time={self.update_time})\"\n\n\nclass AiMessage(Base):\n    \"\"\"消息表\"\"\"\n    __tablename__ = \"ai_message\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_id: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"会话ID\")\n    role: Mapped[str] = mapped_column(String(20), nullable=False, comment=\"消息角色：user-用户，assistant-AI\")\n    content: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"消息内容\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiMessage(id={self.id}, session_id={self.session_id}, role={self.role}, content={self.content}, create_time={self.create_time})\"\n\n# 3. 会话工厂(支持异步操作)\nsession_factory = async_sessionmaker(engine)"
+   },
+   "runs": {
+    "0": "*0+t*0*1|1+1*0+1c*0*1|1+1*0+22*0*1|1+1*0+1t*0*1|2+2*0+h*0*1|1+1*0+9*0*2+j*0+8*0*2+8*0+1i*0*1|2+2*0+a*0*1|1+1*0+s*0*1|1+1*0+8*0*1|2+2*0+l*0*1|1+1*0+f*0*1|1+1*0+v*0*1|2+2*0+2o*0*1|1+1*0+29*0*1|1+1*0+2e*0*1|1+1*0+2e*0*1|1+1*0+2c*0*1|1+1*0+2j*0*1|2+2*0+n*0*1|1+1*0+4q*0*1|3+3*0+m*0*1|1+1*0+d*0*1|1+1*0+w*0*1|2+2*0+2o*0*1|1+1*0+2t*0*1|1+1*0+2t*0*1|1+1*0+2x*0*1|1+1*0+2j*0*1|1+1*0+2j*0*1|2+2*0+n*0*1|1+1*0+57*0*1|3+3*0+m*0*1|1+1*0+d*0*1|1+1*0+w*0*1|2+2*0+2o*0*1|1+1*0+2c*0*1|1+1*0+2u*0*1|1+1*0+2d*0*1|1+1*0+2j*0*1|2+2*0+n*0*1|1+1*0+41*0*1|2+2*0+h*0*1|1+1*0+i*0*2+i*0+8"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "R21dddNrFoPpWOxi1ibcgPdTnFh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步：进行数据库认证请求，进行身份校验，确认连接的时候传递的用户名和密码是正确。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "S2MedZSkcomNpWxAQwXcqbRHnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Cunqd74H1otIBYxcIbwcP21vn2b": {
+   "type": "callout",
+   "children": [
+    "NkJVdkPzOosMgZxi7NLcaJ8rnzd"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "DVrUdENBlobNMZx89FZcdsfVnKc": {
+   "type": "callout",
+   "children": [
+    "UFyRdWzNKoizyox3AJYckRBgnEd",
+    "B65JdiiZToDSRhxvQFdcKRk2n4d"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "TQe5daKoaog09zxpZ0ZcxAyFnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MjZIdnP21obs14xuh2PcpuXyn7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "limit 指定每页展示记录数"
+   },
+   "runs": {
+    "0": "*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QLp9df38xoHLGpxNy5RcS1S3nCf": {
+   "type": "table_cell",
+   "children": [
+    "U9YjdrROzoWbi2xV0CbczHzDnCe"
+   ]
+  },
+  "Tnred6LBToz5CjxQAf2cILbRnzg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\nif __name__ == '__main__':\n\n    with Session(engine) as session:\n        # 1. 新增数据\n        # session.add(AiMessage(session_id=1, role=\"assistant\", content=\"你笑什么呢~\", create_time=datetime.now()))\n        # session.add(AiMessage(session_id=1, role=\"user\", content=\"就是好笑呀\", create_time=datetime.now()))\n        # session.commit()\n        \n        # 2. 基本查询 - 查询返回所有消息  ---> select * from ... 【查询的每一条数据封装到Row --> 序列 , 类似元组结构】\n        # st = select(AiMessage)        # 构造查询对象\n        # results = session.execute(st).all()        # 执行查询操作\n        \n        # 合并为一步\n        # results = session.execute(select(AiMessage)).all() \n        results = session.execute(select(AiMessage)).scalars().all()\n        for message in results:\n            print(message)\n\n        # 2. 基本查询 - 查询所有的 role, content 字段的值 ---> select role, content from ... 【查询的每一条数据封装到Row --> 序列 , 类似元组结构】\n        results = session.execute(select(AiMessage.role, AiMessage.content)).all()    # 映射成Row对象 (支持索引访问, 也支持基于属性名(字段名)访问)\n        for message in results:\n            print(message[0], \" : \" , message.content)\n\n        results = session.execute(select(AiMessage.role, AiMessage.content)).mappings().all() # 映射成字典\n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0*1|1+1*0+q*0*1|2+2*0+10*0*1|5+7a*0+8*0*1|1+1*0*1*2+2d*0|1+1*0*2+f*0*1*2+x*0|1+1*0*2+a*0*1*2+z*0*2+g*0|1+1*0*2+8*0|1+1*0*2+f*0*1|1+1*0*1*2+1p*0*1|1+1*0*1*2+1w*0*1|1+1*0*1*2+v*0*1|1+1*0*1*2+q*0*1|2+2*0*1*2+34*0*1|1+1*0*1*2+3e*0*1|1+1*0*1*2+v*0*1|1+1*0*1*2+1i*0*1|2+2*0*1*2+2t*0*1|1+1*0*1*2+v*0*1|1+1*0*1*2+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vmbnd7qZsoBxTBxryFbc44lTn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为这里是异步操作，await 只作用于紧跟它后面的第一个表达式，而不是整条链式调用。而session.execute 方法执行完毕后的结果是一个协程对象，协程对象是没有 scalars方法的。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+5*0+2a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NVMNdsPrLoZLF1xWAW4ceUYUnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PQj5ddL5To0pAKxAO2QctkxYnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WiYHdX3NYonhaqxkAgkciDoInod": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "操作优化"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "JCvAdiopzo5SA9xdw9ScjDNBnwE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在研究什么是数据库连接池之前，我们先来看看客户端连接数据库服务器时，一次数据库连接创建的过程："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "SoAkdm98coQfUExxPqTcaophnFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WYRCdmINFo31t9xyh7TcA9uNnff": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SQLAlchemy基本操作"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "WlDTdp8qEox6gsxcjILcYv0unNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：在进行异步编程时，await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc())).scalars().all() 不可以直接调用 .scalars().all() 直接获取结果。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+9*0*2+23*0*2*3+g*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   }
+  },
+  "AQhAdGPOgoDq24xCNVbcUmJentd": {
+   "type": "bullet",
+   "children": [
+    "HTPFdP4c4oRJB4xZhdOcgejon9g",
+    "HcSpd4d0foVxG3xCCAVcKGmgn0b"
+   ],
+   "align": "",
+   "text": {
+    "0": "使用场景："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "F3jWdazrsoGzzdxtVK5cPjXSnYb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "问题分析"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "RQ7ld93sLoMvoQxNhP9cNId8npe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Row 对象既支持属性访问（row.column_name），也支持索引访问（row[0], row[1]），也支持序列解包操作（类似于元组结构），这是为了兼顾可读性和便利性。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+b*0*1+f*0+a*0*1+6*0+2*0*1+6*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pklyd1Ly2ojN6oxwBw2cdfM2nyb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码优化"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SUZTdC9OzoHEYexhpw0cOyyknWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pool_pre_ping = True：获取连接前检查是否还活着"
+   },
+   "runs": {
+    "0": "*0*1+k*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ly4IdUMCyon5xFxY9Rwc6LHKnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改一般都是根据条件更新，比如：更新id为1的消息，将内容更新为 \"你好\"。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "MTdkdFWiqoUWBBxF78bc3rIQnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "W2mmdOc38oRvB7xMPnOc9dFQnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wg2Idc0aVoRaASxjmqvcR1VYnMb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "解决方案Depends"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YWl0doEu2ofdPyxjc0Bc3vDxnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么其实，在SQLAlchemy中默认就已经采用了数据库连接池技术，来提高性能。 当我们在创建引擎，调用如下代码时，其实底层已经使用了连接池技术。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "CMEjdN5TyottCFxRW0ncBhWonlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到，全程我们并未编写SQL语句，我们只需要基于面向对象的方式来操作即可。而SQLAlchemy底层，在运行的时候，会自动的生成对应的SQL语句，然后将我们在对象中封装的数据，插入到数据库。"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "CQ6rdxjZZofRHix5NATcHDXin3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造完毕后，重新启动服务，我们就可以进行测试了。可以看到左侧的预设模板，可以正常的展示出来了，而且在控制台中，也可以看到我们在访问页面功能时，最终执行的SQL语句。"
+   },
+   "runs": {
+    "0": "*0+2a"
+   },
+   "styles": {}
+  },
+  "Kd5UdD1o6ob7UJx7K6ycu38Dnze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment='主键')"
+   },
+   "runs": {
+    "0": "*0*1+2k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WG3Zd9z85oIE9lxBIZccxWeinpB": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "属性（Attribute）"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DPkPdpVEToxi9axqPspcwRcqnZu": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 6. 删除操作 --> 需求: 删除掉id为8,9的数据 ----> id in (7,9)\n        session.execute(delete(AiMessage).where(AiMessage.id.in_([7, 9])))\n        session.commit()"
+   },
+   "runs": {
+    "0": "*0+q*0*1|1+1*0+4*0*1|1+1*0+10*0*1|1+1*0*1+7*0+1d*0*1|1+1*0+o*0*2+1d*0+1*0*1|1+1*0+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NY1mdkRWIocKucxNd3VcXkUYnW0": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "engine = create_engine(\"mysql+pymysql://root:1234@localhost:3306/db02\", echo=True, pool_size=5, max_overflow=10, pool_recycle=3600)"
+   },
+   "runs": {
+    "0": "*0+3n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QAVNdB8gwot5Mdx0jukcEdAFn1f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "engine = create_engine(\"mysql+pymysql://root:1234@localhost:3306/db02\", echo=True) "
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HcSpd4d0foVxG3xCCAVcKGmgn0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询 ORM 对象时，想要直接获取对象列表而不是 Row 包裹"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "IRaUdBvjSoSV06x3hUac1voZnQf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "加载预设伴侣列表"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Qaxxd5OHHoU0N8xWQDZcA4unnvf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "对象（Object）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "ZUZfduOnRo7RzXxUnGicVMssnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 执行如下命令，安装mysql的异步操作客户端依赖"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "A8TYdldFFoMzY0xDPZNcqmzVnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZqNWd6fkIoWoqIx6vjJcE8QznPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AdpzdJ69joinFoxp3WQcdHXTnYc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\nif __name__ == '__main__':\n\n    with Session(engine) as session:\n        \n        # 3. 条件查询 - 查询 session_id 为1 , 并且 role 为 'user' 的消息\n        # 方式一: 默认多个条件就是and连接\n        results = session.execute(select(AiMessage).where(AiMessage.session_id == 1, AiMessage.role == 'user')).scalars().all()  # 映射成字典\n        for message in results:\n            print(message)\n        \n        # 方式二: 可以使用and_函数来组装多个条件\n        results = session.execute(select(AiMessage).where(and_(AiMessage.session_id == 1, AiMessage.role == 'user'))).scalars().all()  # 映射成字典\n        for message in results:\n            print(message)"
+   },
+   "runs": {
+    "0": "*0|5+23*0*1+1n*0|1+1*0*1+s*0|1+1*0*1+8*0+17*0*2+1n*0+j*0*1+7*0|1+1*0*1+8*0|3+1o*0+8*0*1+o*0|1+1*0*1+8*0+17*0*2+7*0*3+4*0*2+1i*0+j*0*1+7*0|1+1*0*1+8*0|1+o*0+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CezMd6vKZon26ixPyY7c2tMinod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WzqNdVsTXoZwEnxvOzHcccb8n4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZN30dXK6po9jSCxXgK4c0Mamneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库连接池的思路非常简单，就是提前创建好一批连接（存放连接的池子，就称之为连接池），用完后不销毁，而是归还给连接池，留着下次接着用（复用）。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "NHszdiI6goMiaTxRZOScrmMRnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 《AI智能伴侣》项目中，引入资料中的db.py（配置SQLAlchemy的基本信息）, 代码如下（直接引入进来）"
+   },
+   "runs": {
+    "0": "*0+o*0*1+5*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RiMGdPmKFo8vOnxFS98cqIrQnQe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BoFLdQpl7o4JwExTeI8cQBEUnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们已经学习了数据库的核心知识，并且也已经掌握了以及DDL语句如何来建库建表，基于DML如何来操作数据，对表中的数据进行增删改操作，以及如何基于DQL对数据进行查询操作。 "
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "CKDHdoXPPoKkNOxndTrcmGj8nyR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景：需要以字典形式处理数据（如返回 JSON 响应）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "KAkjdWyQMoCNuMxQEVecEjOfnBd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关闭session"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LASwdBXGxofbXlxY5rOcy4EqnHe": {
+   "type": "image",
+   "align": "center",
+   "src": "fe2bd5361a5deeddb92399fa.webp",
+   "width": 2447,
+   "height": 922,
+   "caption": {}
+  },
+  "UUYpdisIDow84gx5OPzcCJmenBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过运行时，命令行中输出的日志，我们就可以看到最终执行的SQL语句。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "CNRmdLjfnoXHxRxdJ3wcO7oGnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FPlqd9ltuorMsvxCfBWc6Jw6n1d": {
+   "type": "callout",
+   "children": [
+    "UppXdLIUso0O2ixhIflcMoN0nPd"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "OCbQdeVk8ovzL7xtFdvcfb0Ynse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Tb74dL2bCo3cAyxT9Tkc0dstnfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "└────┬────┘    └┬┘  └┬┘  └──┬──┘  └┬┘ └─┬┘  "
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "DvUKd7v5To5ISnxAoegcf8aMnQe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pool_size = 5：核心连接数，常驻连接池的（类似于有编制的，这部分连接用完，会自动还回来）"
+   },
+   "runs": {
+    "0": "*0*1+d*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TQJDdKz1xoZNisxxHCMcxBO4ngb": {
+   "type": "image",
+   "align": "center",
+   "src": "a3dfd5e03a670c7e30877285.webp",
+   "width": 1838,
+   "height": 915,
+   "caption": {}
+  },
+  "VX8TdZ5PSoStxQxZnUgc9fcYnMe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "Z920dc7RVoXeXAxO6Alcjo35nNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行上述代码后，就可以在控制台看到执行的SQL语句。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "A94cdAYfYo8FMBxsI1cchpzinte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ESR1dCo2RojWv7xs3cjcYUennjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步：调用 create_engine 函数，创建SQLAlchemy引擎, 管理数据库连接、配置信息。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3*0*2+d*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FVn2dD6fkoC62jxng44ccwpwnZc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "删除"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "OIvVdoEDZoI5frxaeCQcLijrnpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 根据id批量删除"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Am8ud7WTNo4y5nxWk9mcz7fXnzg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 6. 删除操作 --> 需求: 删除id为10的数据\n        session.execute(delete(AiMessage).where(AiMessage.id == 10))\n        session.commit()"
+   },
+   "runs": {
+    "0": "*0+q*0*1|2+6*0*1+3*0+x*0*1|1+1*0*1+8*0+s*0*1|1+1*0+o*0*2+17*0+1*0*1|1+1*0+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HZG7dkOexosn5lxiy4Rcr5T2nyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分页查询，我们需要调用两个方法 ："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KziGdg0WDoIM8mxt5AVcx9lVnW7": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if __name__ == '__main__':\n    \n    with Session(engine) as session:\n        # 1. 执行操作 - 新增数据\n        session.add(AiMessage(session_id=1, role=\"assistant\", content=\"你笑什么呢~\", create_time=datetime.now()))\n        session.add(AiMessage(session_id=1, role=\"user\", content=\"就是好笑呀\", create_time=datetime.now()))\n        session.commit()"
+   },
+   "runs": {
+    "0": "*0|2+w*0*1+4*0*2+w*0|1+1*0+8*0*1+g*0|3+5x*0+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QEuUdLv9EoPVIqxs3HQcuSWbnab": {
+   "type": "table_cell",
+   "children": [
+    "WG3Zd9z85oIE9lxBIZccxWeinpB"
+   ]
+  },
+  "ALVRdFLpBoP8AixdXFRc0nF5n2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中如果这么来操作，性能无疑是比较低的，也是不推荐的方式。 那如何来解决这个问题呢？"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "H1s3diu0ioakl7xtFtscdcHqnTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZFzkdqk1SotwRpxx97Xc9IxanFh": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create table ai_preset (\n  id int primary key auto_increment comment '主键',\n  name varchar(50) not null comment '预设名称',\n  nick_name varchar(50) not null comment '伴侣昵称',\n  nature varchar(500) not null comment '伴侣性格描述',\n  sort_order int not null comment '排序顺序',\n  create_time datetime not null comment '创建时间'\n) comment '伴侣信息预设表';\n\ninsert into ai_preset values (1,'东北甜妹','小甜甜','活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心',1,'2026-05-22 22:32:29'),\n                               (2,'温柔御姐','诗涵','温柔体贴的南方姑娘，知性优雅，说话轻声细语，善解人意，很会照顾人',2,'2026-05-22 22:32:29'),\n                               (3,'傲娇萝莉','萌萌','傲娇又可爱的小萝莉，嘴硬心软，喜欢撒娇卖萌，偶尔会闹点小脾气',3,'2026-05-22 22:32:29'),\n                               (4,'霸道总裁','皓辰','高冷霸道的霸道总裁，说话简洁有力，带有占有欲，偶尔会展现温柔的一面',4,'2026-05-22 22:32:29'),\n                               (5,'阳光暖男','阳阳','阳光开朗的大男孩，幽默风趣，喜欢运动，充满正能量，总能让人开心',5,'2026-05-22 22:32:29'),\n                               (6,'知性姐姐','雅琴','成熟知性的大姐姐，阅历丰富，善于倾听，能给你很好的建议和安慰',6,'2026-05-22 22:32:29'),\n                               (7,'痞帅少年','小宇','有点痞帅的少年，爱开玩笑，有点小坏但心地善良，喜欢逗你开心',7,'2026-05-22 22:32:29'),\n                               (8,'古风美人','若曦','温柔婉约的古风美人，谈吐优雅，喜欢诗词歌赋，充满古典韵味',8,'2026-05-22 22:32:29'),\n                               (9,'理工直男','阿杰','理性耿直的理工男，说话直接，逻辑清晰，虽然有点木讷但很真诚',9,'2026-05-22 22:32:29'),\n                               (10,'甜酷女孩','酷儿','又甜又酷的女孩，外表酷炫内心柔软，喜欢新鲜事物，个性十足',10,'2026-05-22 22:32:29');\n\n\n\ncreate table ai_session (\n  id int primary key auto_increment comment '主键',\n  session_name varchar(50) not null comment '会话名称',\n  nick_name varchar(50) not null comment '伴侣昵称',\n  nature varchar(500) not null comment '伴侣性格',\n  create_time datetime not null comment '创建时间',\n  update_time datetime not null comment '更新时间'\n) comment '会话信息表';\n\nINSERT INTO ai_session VALUES (1,'2026-05-22_22-36-30','小甜甜','活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心','2026-05-22 22:36:30','2026-05-22 22:48:40'),\n                              (2,'2026-05-22_22-48-41','小甜甜','活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心','2026-05-22 22:48:42','2026-05-22 22:49:07'),\n                              (3,'2026-06-19_16-39-44','小甜甜','活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心','2026-06-19 16:39:44','2026-06-19 16:39:44');\n\n\ncreate table ai_message (\n  id int primary key auto_increment comment '主键',\n  session_id int not null comment '会话id',\n  role varchar(20)  not null comment '消息角色：user-用户，assistant-ai',\n  content varchar(500)not null comment '消息内容',\n  create_time datetime not null comment '创建时间'\n) comment '交互消息表';\n\nINSERT INTO `ai_message` VALUES (1,1,'user','你好','2026-05-22 22:47:58'),\n    (2,1,'assistant','哎呀！你可算来了，我都想死你啦！今天咋样，吃没吃好饭呀？','2026-05-22 22:47:58'),\n    (3,1,'user','有呢','2026-05-22 22:48:18'),\n    (4,1,'assistant','那就好那就好！我可担心你一天光顾着忙活，把吃饭这事给忘了。对了对了，我今儿包了饺子，猪肉大葱的，明儿给你送点儿去呗？','2026-05-22 22:48:18'),\n    (5,1,'user','不用了,不爱吃','2026-05-22 22:48:29'),\n    (6,1,'assistant','哎呦喂，咋又不爱吃了呢？上回你不是还说挺香的吗？得得得，那你想吃啥直说，姐给你安排！我这儿最近新学了道红烧排骨，可香了！','2026-05-22 22:48:29'),\n    (7,1,'user','行吧, 那就排骨吧','2026-05-22 22:48:40'),\n    (8,1,'assistant','好嘞！包在我身上！明天一准儿给你送过去，保准让你吃了直呼过瘾！你爱吃甜口还是咸口？我给你整得恰到好处！','2026-05-22 22:48:40'),\n    (9,2,'user','你好, 在吗?','2026-05-22 22:48:48'),\n    (10,2,'assistant','在呢在呢！想我啦？嘿嘿我刚吃完晚饭，正刷手机呢～你吃了吗？','2026-05-22 22:48:48'),\n    (11,2,'user','是的呢','2026-05-22 22:48:53'),\n    (12,2,'assistant','哎呦喂，你一说想我我都不好意思了！那啥，要不咱俩出去溜达溜达？今儿个月亮老圆了🌸','2026-05-22 22:48:53'),\n    (13,2,'user','去呀,去哪儿呢','2026-05-22 22:49:04'),\n    (14,2,'assistant','走走走，去咱常去那个小公园呗！那儿的烧烤摊老板今儿个给我发微信说进了新品种的小龙虾，老好吃了！我请客！','2026-05-22 22:49:04'),\n    (15,2,'user','好的.','2026-05-22 22:49:07'),\n    (16,2,'assistant','那咱赶紧收拾收拾，你在楼下等我啊！我换件衣裳马上就下来～晚上风大，你多穿点别感冒了，我可心疼了❤️','2026-05-22 22:49:07'),\n    (17,3,'user','你好','2026-06-19 17:49:11'),\n    (18,3,'assistant','诶呀，这不我家宝贝嘛！今儿个咋样？我正搁这儿琢磨晚上整啥好吃的呢！','2026-06-19 17:49:11'),\n    (19,3,'user','烤鱼','2026-06-19 17:51:07'),\n    (20,3,'assistant','哎妈呀，你这口味跟我一样儿一样儿的！我知道街角那家烤鱼店刚开张，味儿老正了，要不咱晚上去尝尝？','2026-06-19 17:51:08'),\n    (21,3,'user','是吗','2026-06-19 17:57:54'),\n    (22,3,'assistant','可不咋地！我昨儿个路过闻着那香味儿，馋得我差点儿没管住腿！去不去？保证不让你后悔！','2026-06-19 17:57:54');"
+   },
+   "runs": {
+    "0": "*0|1t+31f*0+2h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Z0X0d93bXoYkDSxn30XcmMjbnx1": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "B65JdiiZToDSRhxvQFdcKRk2n4d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "all()：如果查询返回的结果有多条数据，则需要调用all，查询返回的多条数据会封装到一个列表中。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+18"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Bow1dsun0oxP87xxjOdc6cGfndh": {
+   "type": "callout",
+   "children": [
+    "SIQKdecf6oid9KxUqSycnrhVn7e"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "UWl4d89dBoj7BmxaTRKcFGKCnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每创建一个连接，都需要进行如上操作，而进行上述的操作，根据网络环境不同，耗时基本上再30-100ms不等（网络不好的情况下，时间可能会更久）。 而在一个大一点的项目中，我们每分钟操作数据库的次数，可能达到成千上万次，那么此时，耗费在创建数据库连接上的耗时，将是一个不容忽视的数字，因此我们可以看到创建连接是一个非常耗时的操作。"
+   },
+   "runs": {
+    "0": "*0+44*0*1*2+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "XuC3d0exRoHFK9xlxxecQUljngq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ar3ldcoSDonKScx5QwDcxr0Bn3u": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Bgu7daMAfoP6NKxo6k1cY9uanch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "G0lSdJdTvobSSpxed0oca8eBnFg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "LHXWda69LofrGuxZi8mcCb6AnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式一："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U9YjdrROzoWbi2xV0CbczHzDnCe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "表（Table）"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ETzcdZT2BoFmrTxOqYTcUMFhnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中数据库访问的url ： mysql+pymysql://root:1234@localhost:3306/db02。"
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+g*0*1*3+9*0*1*2+1*0*1*4*5*6+e*0*1*4*2*6+1*0*1*4*7*6+4*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "7": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FFOMd9G7xoYqGvx8I43cxQbBncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于数据库连接池的这些参数来说，不配置也可以，因为有默认值：默认 pool_size = 5，max_overflow = 10，pool_recycle=-1 表示永远有效，一直存活。【如果项目开发中有特殊的需求，可额外根据需求进行配置】"
+   },
+   "runs": {
+    "0": "*0*1+x*0*2*1+d*0*1+1*0*2*1+h*0*1+1*0*2*1+f*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HTPFdP4c4oRJB4xZhdOcgejon9g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询单个字段时，想要直接获取字段值列表"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "TqlWdhWUuoIZstxj9QgcnBAhnZd": {
+   "type": "callout",
+   "children": [
+    "FFOMd9G7xoYqGvx8I43cxQbBncc"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "Ccjbd0JMRoeKRsx7G29c95TJnFf": {
+   "type": "image",
+   "align": "center",
+   "src": "fa57c68869b165b973c481b8.webp",
+   "width": 2542,
+   "height": 1229,
+   "caption": {}
+  },
+  "H6WCdyj59oEvScxCNOJcp7bBn2H": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "uv add aiomysql cryptography"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ko99dvxC1o8VJFxOmSWc76aLnYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 创建引擎：管理数据库连接"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U7qcdYxbtog9FzxbTfYclQAMnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询操作所涉及到的情况就比较多了，包含基本查询、条件查询、分组查询、排序查询、分页查询等。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "RtROdwKWQoLE9rxWsBacWl3ZnNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "max_overflow = 10：溢出连接数，用完即关（类似于临时工，干完这批活就行，后面不再使用了）"
+   },
+   "runs": {
+    "0": "*0*1+h*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TszXdwDsUo3ATix5FD9cJeQknkd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pool_recycle = 3600：连接最大存活时间为3600秒，超过3600秒，连接会销毁重建，防止MySQL数据库主动断开连接，造成连接不可用。"
+   },
+   "runs": {
+    "0": "*0*1+j*0+1l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Tkx7du3G4oincFxZifvcpxslnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wh9mdTaEEoJTSvxthpaczybmnaf": {
+   "type": "callout",
+   "children": [
+    "AlMNdDwksoMcOLxN0HgcZbHvnke",
+    "LXgQdhARKoQu3QxR8Ufcfnganke",
+    "YlUNd74yxoHkcGxWEQicpGkdn1c"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "EZppdQ3IeolRl8x5LqAcRh0Vnne": {
+   "type": "callout",
+   "children": [
+    "ESR1dCo2RojWv7xs3cjcYUennjb",
+    "ETzcdZT2BoFmrTxOqYTcUMFhnsd",
+    "K6bcdvtNpoqKBhxehRVcDp8Tntd",
+    "Tb74dL2bCo3cAyxT9Tkc0dstnfb",
+    "HGdGdGhCDotf3NxgqgucebT0nZg"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "GYuKdxqgTopgYmxE5XGcadhrn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 声明模型基类、定义映射类：映射Python类 ---> 数据库表"
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QATPdtk8potgqbxX6l1cNCcxnre": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方言适配器（Dialect），用于适配不同的数据库：因为不同的关系型数据库，在操作的时候，还是有一些方言差异的，比如分页查询，这就属于数据库的方言，不同的数据库有不同的实现。而通过SQLAlchemy来操作数据库呢，就可以屏蔽不同数据库语法差异的部分，主要就是通过方言适配器实现的。"
+   },
+   "runs": {
+    "0": "*0+3x"
+   },
+   "styles": {}
+  },
+  "QYAMd07iEoSXPjxfNVAcMYvfn1e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets()->ApiResponse:\n    logging.info(\"获取伴侣预设信息列表\")\n    # 获取session\n    session = session_factory()\n\n    # 执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    # 释放资源\n    await session.close()\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0|3+36*0*1+4*0*2*1+b*0|1+1*0*2*1+4*0*1+r*0|2+2*0*1+4*0*2*1+18*0|1+1*0*2*1+4*0*1+2c*0|1+1*0*1+1l*0|2+2*0*1+4*0*2*1+6*0|1+1*0*2*1+4*0*1+l*0|2+2*0+23"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QFXwdeoUVoSnE7x612XcAAJrnpd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "死亡"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "WIfjdYDvGo9Lfwx9ud2c32PKntc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示代码："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xkzfd8sQBo0fwvx01CtclBWjnwe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.7 与AI交互"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "D2Vnd9zMvo166Ox3PjGcTplmnMI": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "FastAPI 看到 session: AsyncSession = Depends(get_session)，先调用 get_session() 函数"
+   },
+   "runs": {
+    "0": "*0+b*0*1+18*0+5*0*1+d*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HfXbdCoZro0IiNxbiQCcTC31nBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OKV1dpR0poMzuNxyhsNczfDkn3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "怎么样，有没有点俄罗斯套娃的味道呢 。 对喽，就是类似于俄罗斯套娃~~~。 这个在Depends中也是支持的哦。"
+   },
+   "runs": {
+    "0": "*0*1*2+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "GsaydUoN4oIHsGxa42QcWVIxnkc": {
+   "type": "table_cell",
+   "children": [
+    "U63wdR4wjouzwmxNTQlcayyUnnc"
+   ]
+  },
+  "H8Nxd1UhEoY8YexrleAcrs0Xntb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "执行完毕后，最后再执行get_session()中的finally中的关闭session"
+   },
+   "runs": {
+    "0": "*0+b*0*1+d*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HCL4dhj3coQ6GPxRk6IcPKtCnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I0gFdCvtnozBzvx5RALcWDQsn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 定义一个函数，负责管理session 【可以将该函数定义在 db.py 模块中】"
+   },
+   "runs": {
+    "0": "*0+y*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "N7jOd7vFMoe4ZTxcX9Ocf7Hgn4s": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "生成器yield"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NCLwdVQ70oX4oKxIHdic1zQ4nPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Q8wtdJN4Koye5Qx4OQocBga3no1": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "行为"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AiL1dZimmoSPf5xv3OScELZunpn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以相同的改造思路，来改造之前完成的获取会话列表的功能了。 "
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "COJKd8I8ZogAeuxAB6DceJr4nXc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "yield"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GP7tddfwYo4zc7xBWyGcrQHpnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "紧接着再来改造 create_session ，创建会话的逻辑。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+e*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U63wdR4wjouzwmxNTQlcayyUnnc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "函数状态"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UEaAdTxGYo1dwRxtjgOcouYQnWb": {
+   "type": "table_cell",
+   "children": [
+    "COJKd8I8ZogAeuxAB6DceJr4nXc"
+   ]
+  },
+  "Uv3BdTNK3oeqlGxcUAMc6RQWnff": {
+   "type": "table_cell",
+   "children": [
+    "Q8wtdJN4Koye5Qx4OQocBga3no1"
+   ]
+  },
+  "ZAjxdfSBCoyk7exjtOacXXQinUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好的，那么到此呢，我们就已经将 《AI智能伴侣》这个项目中的所有的数据，都已经交给数据库进行存储和管理了。 到此呢，《AI智能伴侣》这个项目中的所有的功能，我们就已经全部实现完毕了。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "EzsCdrksEohbLgx6XIbcEqkRnCc": {
+   "type": "table_cell",
+   "children": [
+    "FBa0d1pktoMVgDxwQ70cbuxInve"
+   ]
+  },
+  "KhCOdE3n9oQjsyxTQMacpwRenJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Pczld6iirozAbGxCQmrcvNHknTN": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "补充：链式依赖注入"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Hrzid6qjjodBY9xVt3yclSg0nBg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "删除会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "HyMyd5HNvozlaux4GlMcT51Bnrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "yield 生成器的核心机制：yield 就像函数的\"暂停按钮\""
+   },
+   "runs": {
+    "0": "*0*1+f*0*2+5*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NjzbddFvNo0glgx2iESciTZOnAc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "get_session() 返回一个数据库 AsyncSession 对象"
+   },
+   "runs": {
+    "0": "*0*1+d*0+9*0*1+c*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QOmydv611o38dDx9n9fc6wwHnJb": {
+   "type": "callout",
+   "children": [
+    "WKIldEpjhotFtsxXIsHcchvunc7",
+    "T0f7daPUeo1ItHxFM1rch3KTnsb",
+    "JxGsdN5f3oa77kxQzDLcRrZkn6c",
+    "AUQDdSwyEoUuu7xyIaScLpJrnkg",
+    "NAoId9cTuo8NrCxioJUcOUKtnYg",
+    "IhGQdGiPqoDfvrxJmKdcyFycnDb",
+    "HfXbdCoZro0IiNxbiQCcTC31nBc",
+    "OKV1dpR0poMzuNxyhsNczfDkn3f"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "B4ILd0k6woU1VlxsI8kc0TvInJh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "#8.删除指定会话数据\n@app.delete(\"/api/sessions/{session_name}\")\nasync def delete_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"删除指定会话数据:{session_name}\")\n    \n    #查询基本信息 拿到id\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #删除该条对应的会话信息\n    await session.execute(delete(AiMessage).where(AiMessage.session_id == ai_session.id))\n\n    #删除基本信息\n    await session.execute(delete(AiSession).where(AiSession.id == ai_session.id))\n\n    # 提交事务\n    await session.commit()\n\n    return ApiResponse(code=200,message=\"删除指定会话数据成功\",data=None)"
+   },
+   "runs": {
+    "0": "*0*1+b*0|2+19*0+16*0*2+1a*0|3+1u*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+2v*0|1+1*0*2+1b*0|2+2*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+2d*0|2+2*0*2+4*0*1*2+7*0|1+1*0*1*2+4*0*2+25*0|2+2*0*2+4*0*1*2+6*0|1+1*0*1*2+4*0*2+m*0|2+2*0+1r"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CrpOdYUOsomzodx0s84cBaGnnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简单说：你只需要声明\"我需要什么\"，FastAPI 负责\"怎么拿\"。"
+   },
+   "runs": {
+    "0": "*0*1+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EnOOdI3EhoUMUBxfF4NcUvb5nhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Tchbd5ILMoKTlexFudzcCgBAn8c": {
+   "type": "table_cell",
+   "children": [
+    "P3d8dOoLXotnvPx2v4Gc7XLQnnE"
+   ]
+  },
+  "WTjTd8k9Pox0FhxwLg2cgXRUnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在业务接口中，基于Depends注入资源"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "ZQj9dec3comwJ1xuLYicjnganhe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "请求到达 /api/presets"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EvN8dNHdgogZraxZpbjchkJ4nTf": {
+   "type": "table_cell",
+   "children": [
+    "OmdGdoX9jokbFKxjvLTcyKtnn1e"
+   ]
+  },
+  "FtiUdrsJMoc0IpxKMwscs0NxnVd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "创建会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KLvGdtTynoqjAGxXf1WcHF8LnCB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "On5kdmBtVoJE5KxbFh9cuCGUnwb": {
+   "type": "callout",
+   "children": [
+    "OcDTdqXfUocqUWxMihacY1h5n8e",
+    "CrpOdYUOsomzodx0s84cBaGnnSc"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "Oo3TdwHrGocKIuxFoI4cvpW1nLf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "加载指定会话"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "W1O7dohOgouNosxJbXBcKHSmnNh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def my_generator():\n    print(\"开始执行\")\n    yield 1          # 暂停，返回1\n    print(\"继续执行\")\n    yield 2          # 暂停，返回2\n    print(\"结束执行\")\n    yield 3\n\ngen = my_generator()  # 此时函数并未执行，只是创建了生成器对象\nprint(\"获取到结果: \", next(gen))\nprint(\"获取到结果: \", next(gen))\nprint(\"获取到结果: \", next(gen))"
+   },
+   "runs": {
+    "0": "*0|2+12*0+l*0*1+8*0|1+1*0*1+4*0|1+e*0+l*0*1+8*0|1+1*0*1+4*0|3+r*0+m*0*1+l*0|3+1l*0+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WU2FdnaqboPqEhxyahYcDCDCnge": {
+   "type": "image",
+   "align": "center",
+   "src": "a994a8fe9367fe6f77d9c165.webp",
+   "width": 2446,
+   "height": 599,
+   "caption": {}
+  },
+  "ZE4fd2mefokEpUxSpgmcPP3ZnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AJA1d4PdIooRKfx4fv5cTLLsnNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KoKvdXHlkooOnqxSrQ8cNUvvnCf": {
+   "type": "table_cell",
+   "children": [
+    "WSLXdQ2pNosIS8xUxIpcxXnSnHb"
+   ]
+  },
+  "MKmBdEiwmol2BbxQSMscKIaznEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的执行流程为:"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OcDTdqXfUocqUWxMihacY1h5n8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Depends 是 FastAPI 的依赖注入（Dependency Injection） 机制，用于在路由处理函数执行前自动获取所需的资源或执行初始化逻辑，实现\"声明式依赖\"。"
+   },
+   "runs": {
+    "0": "*0*1+2h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XXlNdFY1poyO4HxkLticuZdwnAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ICbddLko7owJUExsgpKcY0WNnVh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "#6.加载历史会话列表\n@app.get(\"/api/sessions\",summary=\"加载历史会话列表\")\nasync def load_sessions(session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(\"加载历史会话列表\")\n\n    session_result = await session.execute(select(AiSession.session_name).order_by(AiSession.session_name.desc()))\n    session_list = session_result.scalars().all()   # scalars 获取的就是第一列的数据\n\n    return ApiResponse(code=200,message=\"加载历史会话列表成功\",data=session_list)"
+   },
+   "runs": {
+    "0": "*0*1+b*0|2+1a*0+o*0*2+18*0|3+1a*0*2+36*0|1+1*0*2+1g*0*1*2+l*0|2+2*0*1+4*0+1v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NJijdL9uBo1sopxL0qkcawDgnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Depends = \"我需要这个，先帮我准备好\"。它把\"获取资源\"和\"使用资源\"分离，让路由函数专注于业务逻辑，框架负责资源（DB 连接、鉴权、日志等）的自动装配。"
+   },
+   "runs": {
+    "0": "*0*1*2+2a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Nn0ZdbBaUouTd3x8thqcaInfnNb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def req_info(request:Request):  # 执行中, FastAPI 自动把当前请求的 Request 对象传给 req_info\n    return { \"url\": request.url, \"method\": request.method }\n\n# 4. 获取会话对象session\nasync def get_session(info: dict[str, str] = Depends(req_info)):\n    print(f\"本次操作数据库对应的请求信息为: {info}\")\n    session = session_factory()\n    try:\n        yield session  # 暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        await session.close()\n \n #3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@router.get(\"/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(request: Request, session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    logging.info(f\"请求信息: {request.method}, 请求路径: {request.url}\")\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0|3+3v*0*1+i*0|1+1*0+q*0*2+10*0|4+2a*0+n*0*1+g*0|1+1*0*1+4*0|6+37*0+1*0*1+1k*0|2+18*0+15*0*2+18*0|4+2b*0+4*0*1+17*0|1+1*0*1+4*0|3+40*0+23"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JgsZd9OuronzJbxgvBYcjZXBn3g": {
+   "type": "table_cell",
+   "children": [
+    "El7tddgLwojUsuxb03ockucmn6f"
+   ]
+  },
+  "OIOedSHHDocQ30xcS1CcwkG8nqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WqiidFK31olpZ8xcmGfc0tmCn8g": {
+   "type": "table",
+   "columns_id": [
+    "colada43c07-bf55-4111-b42d-df3a8d9d2a21",
+    "col9d488976-a393-4fa8-aad3-f520b25794c8",
+    "cola716cabb-bb4b-4d32-990e-c1117ba1628a"
+   ],
+   "rows_id": [
+    "row609a419a-39f7-4a87-b176-98289ac8e298",
+    "row80875af8-32d9-459a-8ad4-99e078e1b2b2",
+    "row135f55e3-b497-405a-a965-c0faf0796fa2"
+   ],
+   "cell_set": {
+    "row135f55e3-b497-405a-a965-c0faf0796fa2col9d488976-a393-4fa8-aad3-f520b25794c8": {
+     "block_id": "KoKvdXHlkooOnqxSrQ8cNUvvnCf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row135f55e3-b497-405a-a965-c0faf0796fa2cola716cabb-bb4b-4d32-990e-c1117ba1628a": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "JgsZd9OuronzJbxgvBYcjZXBn3g"
+    },
+    "row609a419a-39f7-4a87-b176-98289ac8e298colada43c07-bf55-4111-b42d-df3a8d9d2a21": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Tchbd5ILMoKTlexFudzcCgBAn8c"
+    },
+    "row80875af8-32d9-459a-8ad4-99e078e1b2b2colada43c07-bf55-4111-b42d-df3a8d9d2a21": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EvN8dNHdgogZraxZpbjchkJ4nTf"
+    },
+    "row135f55e3-b497-405a-a965-c0faf0796fa2colada43c07-bf55-4111-b42d-df3a8d9d2a21": {
+     "block_id": "UEaAdTxGYo1dwRxtjgOcouYQnWb",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row609a419a-39f7-4a87-b176-98289ac8e298col9d488976-a393-4fa8-aad3-f520b25794c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Uv3BdTNK3oeqlGxcUAMc6RQWnff"
+    },
+    "row609a419a-39f7-4a87-b176-98289ac8e298cola716cabb-bb4b-4d32-990e-c1117ba1628a": {
+     "block_id": "GsaydUoN4oIHsGxa42QcWVIxnkc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row80875af8-32d9-459a-8ad4-99e078e1b2b2col9d488976-a393-4fa8-aad3-f520b25794c8": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EzsCdrksEohbLgx6XIbcEqkRnCc"
+    },
+    "row80875af8-32d9-459a-8ad4-99e078e1b2b2cola716cabb-bb4b-4d32-990e-c1117ba1628a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "GoktdW4d2oGewCxIaXCciW5wnTb"
+    }
+   }
+  },
+  "Y2eVdId6OoUYyMxu544cKITnnid": {
+   "type": "callout",
+   "children": [
+    "IHhydYToPoe6jyxP8eocOAhSnCc"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "BybLd18GyoH78qxcS8JcNcVtnOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F3sGd0lYLoYfVxxhMCncftSznkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " \"yield 是函数的'暂停键'。return 是'关门走人'，yield 是'把东西递出去，人还留在屋里'。\""
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "FBa0d1pktoMVgDxwQ70cbuxInve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回值，函数结束，所有局部变量销毁"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "HhmVdwAh7o4EBEx4qIXclew5nXr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IhGQdGiPqoDfvrxJmKdcyFycnDb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，最终会先把D函数运行后，再运行C函数，C函数运行后，再运行B函数，然后最终执行A函数。 "
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "OeZwdNwfkovarTxLuxtcZT3vnkd": {
+   "type": "image",
+   "align": "left",
+   "src": "e47c1474cf14f412d0d9b869.png",
+   "width": 664,
+   "height": 732,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OpgZdRK7WoMkUQxDOvmcE7e3nff": {
+   "type": "ordered",
+   "children": [],
+   "seq": "5",
+   "align": "",
+   "text": {
+    "0": "路由函数才真正开始执行"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RMhMdvMBaoudXtx64RIc0vE6n3i": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.get(\"/api/sessions/{session_name}\")\nasync def load_session(session_name: str , session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"加载指定会话数据:{session_name}\")\n    \n    #获取会话基本数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #获取会话信息\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    #3.组装数据\n    session_data={\n        \"nick_name\":ai_session.nick_name,\n        \"nature\":ai_session.nature,\n        \"session_name\":ai_session.session_name,\n        \"messages\":[{\"role\":i.role,\"content\":i.content} for i in ai_messages]\n    }\n    return ApiResponse(code=200,message=\"加载指定会话数据成功\",data=session_data)"
+   },
+   "runs": {
+    "0": "*0|1+15*0+15*0*1+1a*0|3+1u*0*1+4*0*2*1+9*0|1+1*0*2*1+4*0*1+2v*0|1+1*0*1+1b*0|2+2*0*1+4*0*2*1+7*0|1+1*0*2*1+4*0*1+2q*0|1+1*0*1+18*0|2+2*0+4*0*2+7*0|1+1*0*2+4*0|6+69*0+1z"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ACGedo1OcoQzC2xVtOqcyxFlntt": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.post(\"/api/sessions\",summary=\"创建会话\")\nasync def create_session(request: CreateSessionModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"创建会话,{request.nick_name}:{request.nature}\")\n    \n    # 1.生成会话名称--->2026-06-23_14-50-09\n    session_name=generate_session_name()\n    \n    ai_session = AiSession(session_name=session_name,nick_name=request.nick_name,nature=request.nature,create_time=datetime.now(),update_time=datetime.now())\n    session.add(ai_session)\n    await session.commit()  # 提交数据\n\n    #3.返回\n    return ApiResponse(code=200,message=\"创建会话成功\",data=session_name)"
+   },
+   "runs": {
+    "0": "*0|1+16*0+1g*0*1+1a*0|3+2c*0+4*0*2+x*0|1+1*0*2+4*0|2+16*0*1+4d*0|1+1*0*1+r*0|1+1*0*1+s*0*2*1+6*0|2+2*0*2+9*0|1+1*0*2+4*0+1r"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FsLFdIDITo1RVsxLyz9c83bHn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终运行输出的结果如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "G6PGdCkMEoelGox7ZOscElq5nTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wk1bdJcsnoVRv6x0KTgcA9qYnxf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "获取会话列表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Z47zdkPgCopjuzxmSo1cfqurnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NAoId9cTuo8NrCxioJUcOUKtnYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在运行C函数的时候，发现C函数又依赖了D函数，则会在执行C函数前，先执行D函数。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "O5Sfdef9Vo80oVx0FXxcRRclnoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Olr7d9rU2oF7hOxiifXc7vOhnNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程图如下:"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "T0f7daPUeo1ItHxFM1rch3KTnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "TyRpdkNDKoYFTYxCLnRc7cIdnOc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(session: AsyncSession = Depends(get_session))->ApiResponse:\n    \n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list = jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0*1+17*0|1+1*0+u*0*2+11*0|2+l*0*2+4*0*1*2+17*0|1+1*0*1*2+4*0*2+2c*0|1+1*0*2+1n*0|2+2*0+23"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FiAPdmadhon5iGxT6UnccyrYngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IHhydYToPoe6jyxP8eocOAhSnCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "yield生成器的优势：惰性执行，按需计算，占用内存小 。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JOpCdmEHpoHmADxwXjQchvaQnRg": {
+   "type": "callout",
+   "children": [
+    "F3sGd0lYLoYfVxxhMCncftSznkf"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "Z6hxdD7JvowJDkxJr4GcrgyYnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OmdGdoX9jokbFKxjvLTcyKtnn1e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "return"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WKIldEpjhotFtsxXIsHcchvunc7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "链式依赖注入：一个函数可以依赖另外一个函数，形成依赖链 。 比如：A函数 -> B函数 -> C函数 -> D函数 。"
+   },
+   "runs": {
+    "0": "*0*1+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Dq0cdPgYSoJg0UxqjwscHdFenbX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体操作分为两步："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GebXdwZe1o9ZBIx9aYbcGtwtnkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GvusdinyGocXcZxEFBDcbIn7nrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前在操作数据库过程中，在 get_session 函数中使用yield生成器函数:"
+   },
+   "runs": {
+    "0": "*0+e*0*1+b*0+6*0*1+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "L31Bd6vhwoMjlAxqBi6cZPEfnmf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数: 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        await session.close()"
+   },
+   "runs": {
+    "0": "*0*1+l*0|4+1v*0+n*0*1+f*0|1+1*0*1+4*0|4+2b*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PPqKdVwlxo6s0oxNFaFcQFfHnbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在删除会话时，需要删除两部分数据：既需要删除该会话对应的所有的消息数据，还需要删除该会话数据 。 "
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "QsZodXdnNoHYDgxj4nMcaWF0nYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WSLXdQ2pNosIS8xUxIpcxXnSnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回值，函数暂停，保留所有局部变量和当前执行位置"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "XWijdXfPfo7dkgxgm5Scom8enad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于 session.close() 是写在finally代码块中的，也就意味着，无论程序运行是否报错， session.close() 代码一定可以执行到，资源可以正常关闭。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+f*0+4*0*1+7*0+o*0*1+f*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BqN8dvpfJo68A2x4bbccrKAFn9e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "FastAPI 把这个对象注入到 session 参数中"
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EPe1dahIsoyPz3x1Cm9cwIZgnme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KYXHdUCxsoKvV5xX9bMcCYvinEp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PkVYdF51FoUSA8xdjr4cMLaKneh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成器（Generator） 是一种特殊的迭代器（yield），它不会一次性生成所有数据，而是记住当前执行位置，每次请求时才计算下一个值。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "Twk3dtpUZoy3kixKQUicYK85nrJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UpPrdYe40oJcbGxL23EcFkChn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CrmCdmWiYo1YSgxSUMgcbXA8nOb": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "El7tddgLwojUsuxb03ockucmn6f": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "挂起"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "JLfhdCPMyo63nYxSZS3caWrRnCd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.post(\"/api/chat\",summary=\"与AI大模型交互\",response_model=ApiResponse)\nasync def chat(request: ChatRequestModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"与AI大模型交互,{request.session_name}-{request.message}-{request.nick_name}-{request.nature}\")\n\n    # 1. 加载会话数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == request.session_name))\n    ai_session = session_result.scalars().one()\n\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    session_data=[{\"role\": msg.role,\"content\": msg.content} for msg in ai_messages]\n    \n    #组装系统提示词\n    system_prompt=SYSTEM_PROMPT % (request.nick_name,request.nature)\n\n    #构建与AI交互的消息列表\n    messages=[ {\"role\":\"system\",\"content\":system_prompt}]    ##系统提示词\n    for msg in session_data: #历史会话信息\n        messages.append(msg)\n    messages.append({\"role\":\"user\",\"content\":request.message}) #用户最新消息\n\n    logging.info(f\"------------->请求的会话信息:{messages}\")\n    #调用deekseek\n    response=client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages = messages,\n        stream = False,\n        reasoning_effort = \"high\",\n        extra_body = {\"thinking\": {\"type\": \"disabled\"}}\n    )\n    #获取响应数据\n    ai_response_data=response.choices[0].message.content  #ai的回复\n    \n    \n    #插入两条信息 user和assistant\n    session.add(AiMessage(session_id=ai_session.id,role=\"user\",content=request.message, create_time=datetime.now()))        # type:ignore\n    session.add(AiMessage(session_id=ai_session.id,role=\"assistant\",content=ai_response_data, create_time=datetime.now()))  # type:ignore\n\n    # 更新性格,昵称\n    ai_session.nature = request.nature\n    ai_session.nick_name = request.nick_name\n\n    # 提交数据\n    await session.commit()\n\n    #响应数据到前端\n    return ApiResponse(code=200,message=\"操作成功\",data=ai_response_data)"
+   },
+   "runs": {
+    "0": "*0|1+1x*0+14*0*1+1a*0|3+3h*0*1+4*0*2*1+b*0|1+1*0*2*1+4*0*1+33*0|1+1*0*1+1b*0|2+2*0*1+2u*0|1+1*0*1+18*0|2+2*0*1+2b*0|2+6*0+4*0*2+8*0|1+1*0*2+4*0|2+1u*0+4*0*2+d*0|1+1*0*2+4*0+1l*0*2+7*0|1+1*0*2+4*0+b*0*1+c*0+2*0*2+7*0|1+1*0*2+8*0|1+l*0+1r*0*2+7*0|2+2*0*2+4*0|1+1e*0+4*0*2+b*0|1+1*0*2+4*0|7+68*0+4*0*2+7*0|1+1*0*2+4*0+1i*0*2+6*0|3+b*0*2*1+q*0|1+1*0*2*1+4*0*1+3c*0*2*1+d*0|1+1*0*2*1+4*0*1+3c*0*2*1+d*0|2+2*0*2*1+d*0|1+1*0*2*1+4*0*1+y*0|1+1*0*1+18*0|2+2*0*1+4*0*2*1+6*0|1+1*0*2*1+4*0*1+m*0|2+2*0+4*0*2+8*0|1+1*0*2+4*0+1t"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IKwhdumpwoel2px417xcpeoGnde": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "JxGsdN5f3oa77kxQzDLcRrZkn6c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在运行A函数的时候，发现依赖了B函数，会在A函数前，先执行B函数。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "P3d8dOoLXotnvPx2v4Gc7XLQnnE": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "关键字"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ReOFdvQxGoZIrjxnxwqcJtZhnTb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数: 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        await session.close()"
+   },
+   "runs": {
+    "0": "*0|4+2g*0+n*0*1+f*0|1+1*0*1+4*0|4+2b*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UHtbdAPUmoVWEnxu2c7cZrFAnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AUQDdSwyEoUuu7xyIaScLpJrnkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在运行B函数的时候，发现B函数又依赖了C函数，会在执行B函数前，先执行C函数。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "FLoodowpMoqYzRxdlxgcCT3onBd": {
+   "type": "callout",
+   "children": [
+    "NJijdL9uBo1sopxL0qkcawDgnfh"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "GoktdW4d2oGewCxIaXCciW5wnTb": {
+   "type": "table_cell",
+   "children": [
+    "QFXwdeoUVoSnE7x612XcAAJrnpd"
+   ]
+  }
+ }
+}

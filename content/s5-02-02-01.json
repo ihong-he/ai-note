@@ -1,0 +1,2769 @@
+{
+ "page": "JwQFd0tz5oqJT9xyNvXcMiKInhe",
+ "blocks": {
+  "CXRvdn0dfoYxZMxEQa4c5M2Yndh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 启动服务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DVDjdU17no6fJdxSHy2ceolgnSD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网盘下载地址："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GqoydtelWo8PS0xOZkOcDi6dnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载解压后，载入镜像："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QZekdjpIno7xwYxEGCEcc8yanFg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 常见问题"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "DorDdHlMxo6gthxYy1mcltmBnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "浏览器访问 Nacos 管理界面：http://nacos.chain-cloud.com/nacos"
+   },
+   "runs": {
+    "0": "*0+h*0*1+y"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fnacos.chain-cloud.com%2Fnacos"
+    ]
+   }
+  },
+  "EGbUdzsFyoiY3YxfiPJcZQiSnBh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 方案二：Docker Compose（全平台通用）"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "J1HIdG0X4owLKKxzquccQbHlnrg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "nacos/init/\n├── chain-cloud-agent-server_config.zip    # 对应命名空间: chain-cloud-agent-server\n└── chain-cloud_config.zip                 # 对应命名空间: chain-cloud"
+   },
+   "runs": {
+    "0": "*0|2+2i*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JIwfdNF8noo1Ttx2lUzcKOW2nGr": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 配置 hosts 映射"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "MLbEdXhmnougFNxDeN9cZdzAnLc": {
+   "type": "image",
+   "align": "",
+   "src": "7e332bcfb9fa46285c26e213.webp",
+   "width": 1073,
+   "height": 777,
+   "caption": {}
+  },
+  "Sse2dCzH0ouo7mxNFIOcqWkgnQh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "以管理员身份打开记事本"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UD6Kd4M3coyYWbxpa3pceHQsnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CentOS7-cc.mf — 清单文件（用于校验完整性）"
+   },
+   "runs": {
+    "0": "*0*1+d*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VZ22dlTwko2mngxGSALcAfN9n5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VwT7d24WsoraVexuikhc8gd1n6d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 选择对应架构目录"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "WC2kdQ0rkooPrFxYE9rcn0Jsnsd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：Mac M 系列芯片运行异常？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "ZbqLdPZHUo0IBXxwQbdcSV5qnNc": {
+   "type": "image",
+   "align": "left",
+   "src": "6c5ebbd984d1f359fd8075a4.webp",
+   "width": 415,
+   "height": 366,
+   "caption": {}
+  },
+  "Zc8VdBLGsoIiogx6dudc0UJtnWI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果网络较慢或无法访问 Docker Hub，可从百度网盘下载镜像离线包："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ZdTEdCHtLoAjpVxthK4csr7ynhh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "点击 NAT 设置，确认网关为 192.168.150.2"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0+7*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EMuYd4Em8oExhPxIgeRcbgZOnkd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "首次启动时弹出提示，选择 【我已复制该虚拟机】"
+   },
+   "runs": {
+    "0": "*0+d*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SFrQdjRawoDJs8xmiVEcLsjLn4f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "确认 hosts 文件配置正确"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Wa8HdeXaeo6P7dxYxU6cvUVJnKe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "打开 VMware，点击菜单栏 编辑 → 虚拟网络编辑器"
+   },
+   "runs": {
+    "0": "*0+g*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XaCyd1DHaohzj2xJwGHcxJTvnk1": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "检查虚拟机防火墙是否关闭"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EOUFd3aLyoVtGRxxMUAcAz1anhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://pan.baidu.com/s/1Fyg2eEXveThD1BrbLapsaQ?pwd=1exj"
+   },
+   "runs": {
+    "0": "*0*1*2+1k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fpan.baidu.com%2Fs%2F1EtHa9HvEWRfJd2F5SdakIA%3Fpwd%3D8888"
+    ]
+   }
+  },
+  "HdizdaXTloRARAxgTJVcfl0JnVn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "💡 Mac/Linux 编辑命令：sudo vi /etc/hosts"
+   },
+   "runs": {
+    "0": "*0+i*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JwQFd0tz5oqJT9xyNvXcMiKInhe": {
+   "type": "page",
+   "children": [
+    "TWr1dvW7QoR0qMx52KJcAr31nZe",
+    "C7DZdhBqFoCc5oxiHjrcyQPUnzh",
+    "Ol2sd91Lzo0Inoxbo5VcmdMUnye",
+    "STyXdJzNMo2RepxRrvTcImIjnPb",
+    "IyzOdXGsOoEOFMx75GecVjlmnHg",
+    "YY3adgMj3oipJTxLhOqcrf7oncR",
+    "R9dDdTDlxoTBqvxZs4Mc39sBnog",
+    "DBCedLuOCoGjGRxVOp7ctxdZnue",
+    "I3uGdz42goXAhaxJTHIc5voAn2b",
+    "YxncdywQ9oPb91xiuyucyvJnnmg",
+    "Pf0SdgT7lo7MYlxzhvicPfPtnDD",
+    "W1q2dpDtcoCa1kx96bQcsKgBnKC",
+    "VdGldhtthojnA6x2of1cBOgGnYu",
+    "TJCJdd3HOokSyIxB14Rcv9ddnpb",
+    "DdTWdgVWRo78J9xomnocXIpJnNf",
+    "KWtJdcnfVoXVyfxEZmJcWnDInmd",
+    "Vfaod9KIDoqh2ixYqoHcE6OYn3g",
+    "VZA9deDbeo5X2Pxbmw7cCw7fnZf",
+    "YnsJdwPUEogJhFxLL2qc8kNvn3J",
+    "QB4adtt40oXHzhx5FIIcKzv5nVf",
+    "UhQJdfxRUoray1xdwaBcP7UlnPe",
+    "XLwvdnAshoUAr6xWOgVcUsgWntc",
+    "NdAXduKCUoEZPDxAlEmcYvfwn9c",
+    "OyeWd3QA8op3W9xx6E2cm3vBnCe",
+    "Wa8HdeXaeo6P7dxYxU6cvUVJnKe",
+    "MLbEdXhmnougFNxDeN9cZdzAnLc",
+    "MeBiddFkgoIUMgxV4U7c7XGQnch",
+    "FYxhd5uZ1oZlK7xKALwcX0mPnId",
+    "DFPgdsy1Noponjx1xPbc8s1pnCd",
+    "HZHedsm0eoyE0bxUEBScafo8nvd",
+    "TBuKdaPucoC1TtxLqdLc4OqfnGd",
+    "D5xXduAyLo4edDxJz69cgs2tny8",
+    "LEpJdkdB5oWXHjxOpH7c1VDnnhh",
+    "ZdTEdCHtLoAjpVxthK4csr7ynhh",
+    "YbygdPeypolFfGxcQnyc2dz0nYg",
+    "DDuQdaUqioaKXBxj6h6cCFmpnIf",
+    "J4bidkXDCoxticxVchdclO5wnN2",
+    "UZUsdBXz2oGQg8xcBE8c0Tdnncf",
+    "Wyo1dYEGrowYTIxfe2VcH3sZnwe",
+    "I05DdrD6fo904gxCzzHcbgNanHb",
+    "EusAdowqDoE996xX8eKcoiTAnfd",
+    "Ei8bd0I9johZb2xKjnYc6YVdn5e",
+    "WnC9d0bRWo2Ul3x0NqScWhPsnje",
+    "EEyidXEsQoP2urxHcoEcvZKDnbc",
+    "CleFdJPivo0WEnxPZkkcrX5Zn9d",
+    "DVDjdU17no6fJdxSHy2ceolgnSD",
+    "EOUFd3aLyoVtGRxxMUAcAz1anhh",
+    "WzYTdOP1Yo1svBxRKH2ciaejnug",
+    "ZbqLdPZHUo0IBXxwQbdcSV5qnNc",
+    "PdHzd1fAxoxucyxYHBccRp3rnxu",
+    "HvOJdKYAkoArXfxsIqfcuoJnnHd",
+    "ZcRBdI4Xkosgwxx5OplcFa9in4d",
+    "NVYvdD3pgoK7FrxjJ5kcAcTxnae",
+    "UD6Kd4M3coyYWbxpa3pceHQsnQc",
+    "GzWZdhkiIo7Gh0xiSmecsPOAnAf",
+    "LJMadbUTCo1pRkx0IHpcpir2nLg",
+    "MB65dPYnWoXCvdxX0QPccDQZnSd",
+    "LlivdvJ3koxYqExMtSWc2P7vnSh",
+    "HmtodUAR7ofU3GxRsThcqu35nA5",
+    "IQ2ZdlBTUocaoFxQO6Jcgo57nKh",
+    "ViPidzDHdovD3UxcALVcIDkqnig",
+    "ZyArdHEtJodYLwxVAdQcGgXBn1e",
+    "ZTxfdzN28osrfRx0pcScZiE5ns2",
+    "VKs6dnt0todJUdxr1F1ccsn5nVe",
+    "BI16dfuY2o6XDPx0Gn7cFdvHnbc",
+    "RDsgdKp6oobTuzxcorZcRA1Pnjb",
+    "EMuYd4Em8oExhPxIgeRcbgZOnkd",
+    "Pcted8wAroip5mxasW3chVQNnGb",
+    "F452dHAaNoXdUuxymc3cfQF4nyb",
+    "Ap6edZcK7o7MmAxBHbPcdAmXnJb",
+    "R4vUdVwDto1mXUx6cR7cy0WtnUc",
+    "Sse2dCzH0ouo7mxNFIOcqWkgnQh",
+    "UXyhdY11RoPo9OxIpszclaxVnae",
+    "UyxjduJZQoI9S7xTalDciKZKn1b",
+    "E9HTduE0oow0BTxAC6pcYpsLnlc",
+    "ZpIGdDT5zoSymqxsBX9cbN7JnBg",
+    "RvO1dfLI0odmukxozufcbxBknpf",
+    "J0lydjbU0oRlTPxWG82ccoagnEd",
+    "MZHmdhJtdoSOwLxp8EicZzxDnTb",
+    "LFjDdRw2RoIyYHxYwJHcp7xlnVd",
+    "RRzwdK0YBoYuCoxHzYXckDmanqe",
+    "IAdFds2q0oNz7WxpQc3cDk4yn7e",
+    "IAUsdDwx6ok8bwxhFCycnOPBnCd",
+    "TFBWdrtQoofkzJxvIOAcUrrqnsc",
+    "DasodPTW6oXvTPxDFJFcKMKmnmd",
+    "EGbUdzsFyoiY3YxfiPJcZQiSnBh",
+    "MBFedDdJhoRbzyxk5llcVGa4nPh",
+    "Zo9tdS0RzocIqpx4fOecFY3Wnhd",
+    "Vb83dLPIao4E3bxSHJUcZZamnAe",
+    "T9t2duOtHo8lf7xFpygcHie7nEg",
+    "KnrJdNVs4oeBgcxokzWci9G5nVQ",
+    "DbiNdohJaosTwOxRgiJcDagbnDg",
+    "VmOqdHz80ovp71xmjgFcg0tantd",
+    "HWU3dW9x0oQtGux4ED2cWTwDnEc",
+    "WJkWdtTN6o6Yh0xLhcJc7mLhnjh",
+    "MuhJdugMRoaAqaxmCyfclx6snIg",
+    "QGX5dRsE7ow2xMxbyFXciEAgnZf",
+    "O05BdXmhRoClxTxlrIwcgqt6nxe",
+    "PcSedwwCxohgoCx4MsHc0vfSnOd",
+    "PlDAdW67GogMC1xcCm6coRusnQf",
+    "LfcBdm50Yo7TBCx48LzcMrucnnd",
+    "FjJUdh6MIovNWoxDks9cCSUTnye",
+    "VwT7d24WsoraVexuikhc8gd1n6d",
+    "Nh3Zdx2bioU8CcxmCmncD5bAnbc",
+    "FXvidxbyuoElnXxmcNxc8NnJnPg",
+    "CXRvdn0dfoYxZMxEQa4c5M2Yndh",
+    "BVBLdRbIloUKfRx0Y3wcRVuynUh",
+    "EF42dVTmFoaI64xaZyfcTby2nQg",
+    "KnDhdgcudooaPRxIazTccFihneh",
+    "JIwfdNF8noo1Ttx2lUzcKOW2nGr",
+    "Xrrid6jieoRWW5xt22pc42lWn1c",
+    "PTtidzdXRoYaYAxdgeIcX5UGnCg",
+    "OEbBdFyEYoQi2PxxX67ccDp3nmb",
+    "TJf0dFKI1ocKsox5cmGcycHvnrh",
+    "HdizdaXTloRARAxgTJVcfl0JnVn",
+    "MDMDdFfxDoDummxZrWtcBZ31nab",
+    "Zc8VdBLGsoIiogx6dudc0UJtnWI",
+    "F2nodbodRo4OCexxs8Ic7e4SnSd",
+    "GqoydtelWo8PS0xOZkOcDi6dnEg",
+    "WOKYdzct1o8Ah3xHpNMcbuoDnBf",
+    "KuMSdtULhoIoYVxJPclcmyPMnc4",
+    "Rpdhd2oBVos67rxX5Qhc7OTfnxh",
+    "KqoKdbC7QosIwkxBNGKcswUrn2e",
+    "EI6ydOU0Zo7woFxM98TcEGGYnzM",
+    "Ni2Ndl4oboeG7wxrYfccNPfAnVh",
+    "BebadwnpxoCCefxxzaEc1Ikkn2g",
+    "FnGMdBq6GozhrHxUJKzctMfAnuf",
+    "APWVdnWXAoMqQax0Yx5cT49Jnee",
+    "ET3ddgv1eoD59ixxMuPcZfI0nGg",
+    "XrsidqsGvo59ZixixQDcyGlNnTg",
+    "TWrbdj5a8oy1NHxMJHkcFHjVnag",
+    "Ssz4d52DVoEJV3xWU68co875nyf",
+    "HZxsd16itoE4ZrxnUIycIR3nnCe",
+    "DorDdHlMxo6gthxYy1mcltmBnoh",
+    "DMpCdvNE0oxoIExYtqAcWgUpnVc",
+    "CLmrdgSHNo1H20xXGkHc2DAGnOe",
+    "CXpQdFCCuoa2JDxDdR5cAQBbnge",
+    "UYWzdzfuoo4O2xxMm1tcJEmQnah",
+    "OGl5dZIJ0o81RRxXC25cl9Orn46",
+    "SfBCdp0rHoH4wixvb3ZcOBwBnCg",
+    "SD2xdhKlBo1WY2xWsGGcsZ6bngb",
+    "Gg51dlVanoFZwHx7m4Lcns9Pn1L",
+    "WKtmd1P2hof8EcxBgfncj9tYnoc",
+    "DvUmdvXsRoz9QRxSUPgcktiHnsh",
+    "XQZwdSQR9oniRJxhGcTcRpbenge",
+    "J1HIdG0X4owLKKxzquccQbHlnrg",
+    "F95qd08GEoG4Dqxq2MVc3IzEned",
+    "CMJQdNYkBovw9YxEatpcYW5jncg",
+    "AqVAdyYL1oa5l5xYs6NcWrZWnXj",
+    "BQBfd9eK7oeMVcxf2FvchBSSnwf",
+    "Lc5hdL0D3o32sNx47WlcanQbn1g",
+    "TTaVdSNVgo9lavxbAx8cZVR6n0e",
+    "MqPkd0drKo6MVHx7BL5cE7JsnSh",
+    "SwtldV0Lwo3rVSx2GI4cBGR5nLh",
+    "Cev9dM2x1oD3XzxqW2lcYJJwnhc",
+    "JBxIdn6QtoarIvx0vMVcrLxUnKd",
+    "PG46dc4QfoAsArxeLBOcoFUdncr",
+    "Cvykd2X1Zo95sTx4NIEch2XJnzh",
+    "AvNbduvIaojTPAx7BwncXPmTnVe",
+    "WqI8dWAvJoeSoex1hv6cyF7Wn4d",
+    "LwqCdT2fkoXGrcx3LqLc6hCwncf",
+    "QZekdjpIno7xwYxEGCEcc8yanFg",
+    "VMAodGsoHoJkgjx7x25cjTbvn3f",
+    "BktPd7YitovD4wxp7HKccILJnwc",
+    "YHA6d1258oJB2QxMNVJcwnLqnni",
+    "KrwzdKtZqorqEmxreYZckpFenTb",
+    "P0jNdLcnYoRHpWx5eoNcQ0MDnhc",
+    "RkUFdvDQsoBkdqxotyFcZL8qnhf",
+    "PDLVdArdVoBVGUx4Z1Zcnd6Jnmd",
+    "YFmvdDpx5ovAEgxJm5qch91insd",
+    "WpRfdIGdUo3A6KxPC8hc1NPRn7g",
+    "SFrQdjRawoDJs8xmiVEcLsjLn4f",
+    "ARPZdFajIoJ5imxX2vtcxozEnKf",
+    "XaCyd1DHaohzj2xJwGHcxJTvnk1",
+    "UoqQdKAGkou7FexsWGGcO96ynof",
+    "XMShdw0Xaoro5yxKKzBccFibngg",
+    "EZRLdf5Imohnhax9hrSc6DpqnKf",
+    "LHtHdPTZUowIFKxs2AYc7V6Gnjb",
+    "Txy4dvuT0o17QtxhRs0cEZA0nhc",
+    "WC2kdQ0rkooPrFxYE9rcn0Jsnsd",
+    "C4KndJwP2ontImxw82Jc26nnn2e",
+    "LAV1dgMNAozD6BxOPUacY3NJnOd",
+    "UDmhdFF6Vok6Xtx4EtMc1D5QnWh",
+    "GCqOdZPV8oy2voxTuZdcylVsnHh",
+    "EXzEdJfiGoGwKSxeKqwclGNyngd",
+    "OL3sdNWhBoetnyx8ezdcopZ7nff",
+    "OiVFdI7CPoKQ9exSktfcg3cBnSb",
+    "PIWhd8tTEopIdcxhnqec4j3Enhd",
+    "PeG3dTK84otzdjxTrFfc9clNnhe",
+    "VZ22dlTwko2mngxGSALcAfN9n5c"
+   ],
+   "align": "",
+   "text": {
+    "0": "智链云途 - 虚拟机环境手册"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Rpdhd2oBVos67rxX5Qhc7OTfnxh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6. 验证环境"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TWr1dvW7QoR0qMx52KJcAr31nZe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 环境方案选择"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Wyo1dYEGrowYTIxfe2VcH3sZnwe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "找到 VMware Network Adapter VMnet8 网卡"
+   },
+   "runs": {
+    "0": "*0+3*0*1+t*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZTxfdzN28osrfRx0pcScZiE5ns2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入成功后，虚拟机将出现在 VMware 列表中："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "BktPd7YitovD4wxp7HKccILJnwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A：请重新下载 OVF 文件，确保下载完整。可以对比 .mf 文件中的 MD5 校验值。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+3*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EF42dVTmFoaI64xaZyfcTby2nQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有服务正常启动后，状态应显示为 running："
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HmtodUAR7ofU3GxRsThcqu35nA5": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开 VMware Workstation"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PTtidzdXRoYaYAxdgeIcX5UGnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Windows：编辑 C:\\Windows\\System32\\drivers\\etc\\hosts\nMac / Linux：编辑 /etc/hosts"
+   },
+   "runs": {
+    "0": "*0*1+7*0+4*0*2+11*0|1+1*0*1+b*0+4*0*2+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RDsgdKp6oobTuzxcorZcRA1Pnjb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "选中虚拟机，点击 开启此虚拟机"
+   },
+   "runs": {
+    "0": "*0+9*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WOKYdzct1o8Ah3xHpNMcbuoDnBf": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "docker load -i nginx-1.27-alpine.tar\ndocker load -i mysql-8.0.29.tar\n# ... 依次载入所有镜像"
+   },
+   "runs": {
+    "0": "*0|2+1x*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BebadwnpxoCCefxxzaEc1Ikkn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也可以在命令行测试网络："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "CXpQdFCCuoa2JDxDdR5cAQBbnge": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 创建命名空间"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "J4bidkXDCoxticxVchdclO5wnN2": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. 验证网络配置"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "PeG3dTK84otzdjxTrFfc9clNnhe": {
+   "type": "divider"
+  },
+  "RkUFdvDQsoBkdqxotyFcZL8qnhf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "检查虚拟机网络适配器是否为 NAT 模式"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "UhQJdfxRUoray1xdwaBcP7UlnPe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "内存：建议 ≥ 16GB（虚拟机默认分配 8GB）"
+   },
+   "runs": {
+    "0": "*0*1+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Zo9tdS0RzocIqpx4fOecFY3Wnhd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1 前置准备"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "D5xXduAyLo4edDxJz69cgs2tny8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子网 IP 改为：192.168.150.0"
+   },
+   "runs": {
+    "0": "*0+9*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NdAXduKCUoEZPDxAlEmcYvfwn9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机配置了静态 IP 地址 192.168.150.101，因此需要将 VMware 的虚拟网卡设置为相同网段。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+f*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O05BdXmhRoClxTxlrIwcgqt6nxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "克隆 chain-cloud-vm-env 项目："
+   },
+   "runs": {
+    "0": "*0+3*0*1+i*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OGl5dZIJ0o81RRxXC25cl9Orn46": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_36Pfli"
+  },
+  "ViPidzDHdovD3UxcALVcIDkqnig": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到 CentOS7-cc.ovf 文件，点击打开"
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "E9HTduE0oow0BTxAC6pcYpsLnlc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "192.168.150.101 auth.chain-cloud.com\n192.168.150.101 rabbitmq.chain-cloud.com\n192.168.150.101 nacos.chain-cloud.com\n192.168.150.101 neo4j.chain-cloud.com\n192.168.150.101 xxl-job.chain-cloud.com\n192.168.150.101 eaglemap.chain-cloud.com\n192.168.150.101 seata.chain-cloud.com\n192.168.150.101 admin.chain-cloud.com"
+   },
+   "runs": {
+    "0": "*0|7+7l*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ni2Ndl4oboeG7wxrYfccNPfAnVh": {
+   "type": "image",
+   "align": "center",
+   "src": "b47fbb6151e3cde8158d1464.webp",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "HZxsd16itoE4ZrxnUIycIR3nnCe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 登录 Nacos 控制台"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "HvOJdKYAkoArXfxsIqfcuoJnnHd": {
+   "type": "image",
+   "align": "left",
+   "src": "c10a0c194c9a21d0c645b2c5.png",
+   "width": 436,
+   "height": 263,
+   "caption": {}
+  },
+  "P0jNdLcnYoRHpWx5eoNcQ0MDnhc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "检查 VMware 虚拟网络编辑器，确认 VMnet8 子网 IP 为 192.168.150.0"
+   },
+   "runs": {
+    "0": "*0+10*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PG46dc4QfoAsArxeLBOcoFUdncr": {
+   "type": "divider"
+  },
+  "QGX5dRsE7ow2xMxbyFXciEAgnZf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 获取项目代码"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZyArdHEtJodYLwxVAdQcGgXBn1e": {
+   "type": "image",
+   "align": "",
+   "src": "8f45aed7c16a156ff6ba77d2.webp",
+   "width": 752,
+   "height": 471,
+   "caption": {}
+  },
+  "Cvykd2X1Zo95sTx4NIEch2XJnzh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 常用运维命令"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DFPgdsy1Noponjx1xPbc8s1pnCd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "选择 VMnet8（NAT 模式），按以下顺序修改："
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MZHmdhJtdoSOwLxp8EicZzxDnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机启动后，打开浏览器访问：http://admin.chain-cloud.com"
+   },
+   "runs": {
+    "0": "*0+f*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fadmin.chain-cloud.com"
+    ]
+   }
+  },
+  "KuMSdtULhoIoYVxJPclcmyPMnc4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "载入完成后再执行 docker compose up -d 即可。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+k*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SfBCdp0rHoH4wixvb3ZcOBwBnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 注意：命名空间 ID 必须与上表完全一致，否则导入配置时会失败！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+2*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UXyhdY11RoPo9OxIpszclaxVnae": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "打开文件：C:\\Windows\\System32\\drivers\\etc\\hosts"
+   },
+   "runs": {
+    "0": "*0+5*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UYWzdzfuoo4O2xxMm1tcJEmQnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台左侧菜单 → 命名空间 → 新建命名空间，创建以下两个命名空间："
+   },
+   "runs": {
+    "0": "*0+b*0*1+4*0+3*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UZUsdBXz2oGQg8xcBE8c0Tdnncf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "打开 Windows 的 网络连接 面板（Win + R 输入 ncpa.cpl）"
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+4*0*2+7*0+4*0*2+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BI16dfuY2o6XDPx0Gn7cFdvHnbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 启动虚拟机"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "FjJUdh6MIovNWoxDks9cCSUTnye": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "chain-cloud-vm-env/\n├── docker-compose/\n│   ├── amd64/               ← Intel CPU / Windows / 云服务器 用这个\n│   │   └── docker-compose.yml\n│   ├── arm64/               ← Mac M系列 用这个\n│   │   └── docker-compose.yml\n│   └── shared/              ← 共享配置文件\n└── ..."
+   },
+   "runs": {
+    "0": "*0|7+6t*0+7"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IQ2ZdlBTUocaoFxQO6Jcgo57nKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击 文件 → 打开"
+   },
+   "runs": {
+    "0": "*0+3*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TWrbdj5a8oy1NHxMJHkcFHjVnag": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 重要提示：无论使用哪种方案，都必须完成 Nacos 配置导入的操作！"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "C7DZdhBqFoCc5oxiHjrcyQPUnzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智链云途项目需要使用配套的环境才能学习。虚拟机中预装了课程开发需要的各种中间件服务，包括：MySQL、Redis、Nacos、RabbitMQ、MongoDB、XXL-JOB、Neo4j、Seata、Leaf（美团分布式ID）、Eagle Map 等。"
+   },
+   "runs": {
+    "0": "*0+19*0*1+26*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ei8bd0I9johZb2xKjnYc6YVdn5e": {
+   "type": "image",
+   "align": "",
+   "src": "d8aabde68bd378b2f155183a.webp",
+   "width": 839,
+   "height": 770,
+   "caption": {}
+  },
+  "J0lydjbU0oRlTPxWG82ccoagnEd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 2.5 验证环境"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "OiVFdI7CPoKQ9exSktfcg3cBnSb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确认选择的 zip 文件与命名空间对应正确"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Ol2sd91Lzo0Inoxbo5VcmdMUnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于同学们的电脑品牌和配置差异较大，我们提供了 两种方案 来还原环境："
+   },
+   "runs": {
+    "0": "*0+o*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TJf0dFKI1ocKsox5cmGcycHvnrh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "192.168.150.101 auth.chain-cloud.com\n192.168.150.101 rabbitmq.chain-cloud.com\n192.168.150.101 nacos.chain-cloud.com\n192.168.150.101 neo4j.chain-cloud.com\n192.168.150.101 xxl-job.chain-cloud.com\n192.168.150.101 eaglemap.chain-cloud.com\n192.168.150.101 seata.chain-cloud.com\n192.168.150.101 admin.chain-cloud.com"
+   },
+   "runs": {
+    "0": "*0|7+7l*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WpRfdIGdUo3A6KxPC8hc1NPRn7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "YxncdywQ9oPb91xiuyucyvJnnmg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点：轻量、跨平台、资源占用少"
+   },
+   "runs": {
+    "0": "*0*1+2*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EZRLdf5Imohnhax9hrSc6DpqnKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "使用 docker compose ps 查看哪些服务未正常运行"
+   },
+   "runs": {
+    "0": "*0+3*0*1+h*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FYxhd5uZ1oZlK7xKALwcX0mPnId": {
+   "type": "image",
+   "align": "",
+   "src": "468da5eef57037b1d08b7329.webp",
+   "width": 744,
+   "height": 728,
+   "caption": {}
+  },
+  "PDLVdArdVoBVGUx4Z1Zcnd6Jnmd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "尝试关闭虚拟机后重启 VMware 服务"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "UyxjduJZQoI9S7xTalDciKZKn1b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在文件末尾添加以下内容："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "XLwvdnAshoUAr6xWOgVcUsgWntc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 配置 VMware 虚拟网络"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "DvUmdvXsRoz9QRxSUPgcktiHnsh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "git clone https://gitee.com/itheima-chain-cloud/chain-cloud-vm-env.git\ncd chain-cloud-vm-env"
+   },
+   "runs": {
+    "0": "*0|1+1z*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EEyidXEsQoP2urxHcoEcvZKDnbc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 导入虚拟机"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HZHedsm0eoyE0bxUEBScafo8nvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 注意：一定要严格按照顺序修改，IP 地址必须保持一致！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+2*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I3uGdz42goXAhaxJTHIc5voAn2b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适用人群：Mac（含 M 系列芯片）、低配 Windows、旧款 Mac、云服务器"
+   },
+   "runs": {
+    "0": "*0*1+4*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KCYXd24jZoLuT8xWjo0cP3XIntc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载地址：VMware 官网  或 从提供的资料中获取"
+   },
+   "runs": {
+    "0": "*0+5*0*1+9*0+d"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.vmware.com%2Fproducts%2Fworkstation-pro.html"
+    ]
+   }
+  },
+  "Lc5hdL0D3o32sNx47WlcanQbn1g": {
+   "type": "image",
+   "align": "",
+   "src": "a20004bf63947f751e123ae2.webp",
+   "width": 965,
+   "height": 736,
+   "caption": {}
+  },
+  "LfcBdm50Yo7TBCx48LzcMrucnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目目录结构如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YFmvdDpx5ovAEgxJm5qch91insd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：宿主机无法访问虚拟机服务？"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "F452dHAaNoXdUuxymc3cfQF4nyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 虚拟机的账号：root / 123321"
+   },
+   "runs": {
+    "0": "*0+a*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JBxIdn6QtoarIvx0vMVcrLxUnKd": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_hiPFIU"
+  },
+  "KnrJdNVs4oeBgcxokzWci9G5nVQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装完成后，打开终端验证："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "MuhJdugMRoaAqaxmCyfclx6snIg": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "# CentOS / RHEL\nyum install -y docker-compose-plugin\n\n# Ubuntu / Debian\napt-get install -y docker-compose-plugin\n\n# 验证\ndocker compose version"
+   },
+   "runs": {
+    "0": "*0|7+3b*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vb83dLPIao4E3bxSHJUcZZamnAe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.1. 安装 Docker"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XMShdw0Xaoro5yxKKzBccFibngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "HWU3dW9x0oQtGux4ED2cWTwDnEc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2. 云服务器额外步骤"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "OL3sdNWhBoetnyx8ezdcopZ7nff": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "确认命名空间 ID 与文档中完全一致"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "OyeWd3QA8op3W9xx6E2cm3vBnCe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 步骤："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "PdHzd1fAxoxucyxYHBccRp3rnxu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载完成后解压，你会看到以下三个文件："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Vfaod9KIDoqh2ixYqoHcE6OYn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适用条件：Windows 系统 + VMware Workstation + 内存 ≥ 16GB"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "ZpIGdDT5zoSymqxsBX9cbN7JnBg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "保存文件"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "QB4adtt40oXHzhx5FIIcKzv5nVf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "磁盘空间：至少剩余 20GB"
+   },
+   "runs": {
+    "0": "*0*1+4*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RRzwdK0YBoYuCoxHzYXckDmanqe": {
+   "type": "image",
+   "align": "",
+   "src": "b47fbb6151e3cde8158d1464.webp",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "UoqQdKAGkou7FexsWGGcO96ynof": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：Docker Compose 启动后部分服务异常？"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "XrsidqsGvo59ZixixQDcyGlNnTg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. Nacos 配置导入（重要！两种方案都需要执行）"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "YbygdPeypolFfGxcQnyc2dz0nYg": {
+   "type": "image",
+   "align": "",
+   "src": "4b557afb2ace2ad43b80aa84.webp",
+   "width": 1121,
+   "height": 529,
+   "caption": {}
+  },
+  "CLmrdgSHNo1H20xXGkHc2DAGnOe": {
+   "type": "image",
+   "align": "",
+   "src": "773c4ebefa4e7c41ae725ed8.webp",
+   "width": 1905,
+   "height": 945,
+   "caption": {}
+  },
+  "CleFdJPivo0WEnxPZkkcrX5Zn9d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 下载虚拟机文件"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "DDuQdaUqioaKXBxj6h6cCFmpnIf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "5",
+   "align": "",
+   "text": {
+    "0": "点击 确定 保存，VMware 会重置虚拟网卡，等待完成"
+   },
+   "runs": {
+    "0": "*0+3*0*1+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RvO1dfLI0odmukxozufcbxBknpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 如果无法保存，右键 hosts 文件 → 属性 → 安全 → 给当前用户添加\"完全控制\"权限"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "STyXdJzNMo2RepxRrvTcImIjnPb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 方案一：直接导入虚拟机（推荐 Windows 高配电脑）"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "TJCJdd3HOokSyIxB14Rcv9ddnpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 🔖 一句话总结：Windows 高配电脑选方案一，其他所有情况选方案二。"
+   },
+   "runs": {
+    "0": "*0*1+1*0+2*0*1+6*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TTaVdSNVgo9lavxbAx8cZVR6n0e": {
+   "type": "image",
+   "align": "",
+   "src": "893a84e51be66f57e74e834c.webp",
+   "width": 1038,
+   "height": 859,
+   "caption": {}
+  },
+  "ItySdROpeoJSioxs7PzcqLIyneg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装过程省略"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "TFBWdrtQoofkzJxvIOAcUrrqnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能 ping 通说明网络正常。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "BQBfd9eK7oeMVcxf2FvchBSSnwf": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_aLVF5k"
+  },
+  "I05DdrD6fo904gxCzzHcbgNanHb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "右键 → 状态 → 详细信息"
+   },
+   "runs": {
+    "0": "*0+5*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LAV1dgMNAozD6BxOPUacY3NJnOd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：端口冲突怎么办？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PcSedwwCxohgoCx4MsHc0vfSnOd": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "git clone https://gitee.com/itheima-chain-cloud/chain-cloud-vm-env.git\ncd chain-cloud-vm-env"
+   },
+   "runs": {
+    "0": "*0|1+1z*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SwtldV0Lwo3rVSx2GI4cBGR5nLh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 服务列表与访问方式"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "VmOqdHz80ovp71xmjgFcg0tantd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚠️ 本环境使用 Docker Compose V2 版本（命令中间无连字符：docker compose 而非 docker-compose）"
+   },
+   "runs": {
+    "0": "*0+9*0*1+h*0+d*0*2+e*0+4*0*2+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VMAodGsoHoJkgjx7x25cjTbvn3f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：虚拟机导入失败，提示文件损坏？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WJkWdtTN6o6Yh0xLhcJc7mLhnjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你使用的是云服务器（CentOS/Ubuntu 等），安装 Docker 后还需安装 Compose 插件："
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "WqI8dWAvJoeSoex1hv6cyF7Wn4d": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "# 查看所有服务状态\ndocker compose ps\n\n# 查看日志\ndocker compose logs -f\n\n# 查看某个服务的日志\ndocker compose logs -f nginx\n\n# 重启某个服务\ndocker compose restart nginx\n\n# 配置变更后重新创建\ndocker compose up -d --force-recreate\n\n# 停止所有服务\ndocker compose down\n\n# 停止并删除数据卷（谨慎使用！会清空数据）\ndocker compose down -v"
+   },
+   "runs": {
+    "0": "*0|j+6u*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZcRBdI4Xkosgwxx5OplcFa9in4d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CentOS7-cc.ovf — 虚拟机描述文件"
+   },
+   "runs": {
+    "0": "*0*1+e*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AvNbduvIaojTPAx7BwncXPmTnVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Docker Compose 常用命令"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "DBCedLuOCoGjGRxVOp7ctxdZnue": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 方案二：Docker Compose 还原环境（全平台通用）"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "ET3ddgv1eoD59ixxMuPcZfI0nGg": {
+   "type": "divider"
+  },
+  "EXzEdJfiGoGwKSxeKqwclGNyngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "FnGMdBq6GozhrHxUJKzctMfAnuf": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "ping 192.168.150.101"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LEpJdkdB5oWXHjxOpH7c1VDnnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子网掩码：255.255.255.0"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MeBiddFkgoIUMgxV4U7c7XGQnch": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "点击右下角 更改设置（需要管理员权限）"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NVYvdD3pgoK7FrxjJ5kcAcTxnae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CentOS7-cc-disk1.vmdk — 虚拟磁盘文件"
+   },
+   "runs": {
+    "0": "*0*1+l*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PlDAdW67GogMC1xcCm6coRusnQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "或直接下载 ZIP 解压。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UDmhdFF6Vok6Xtx4EtMc1D5QnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A：如果本地已有服务占用了端口（如 3306、6379 等），可以修改 docker-compose.yml 中的端口映射，例如将 \"3306:3306\" 改为 \"13306:3306\"。"
+   },
+   "runs": {
+    "0": "*0+1u*0*1+b*0+4*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YnsJdwPUEogJhFxLL2qc8kNvn3J": {
+   "type": "ordered",
+   "children": [
+    "GL29d34zboKg71xbzYbc1ddln4f",
+    "KCYXd24jZoLuT8xWjo0cP3XIntc",
+    "ItySdROpeoJSioxs7PzcqLIyneg"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "安装 VMware Workstation"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BVBLdRbIloUKfRx0Y3wcRVuynUh": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "# 一键启动所有服务\ndocker compose up -d\n\n# 查看运行状态\ndocker compose ps"
+   },
+   "runs": {
+    "0": "*0|4+16*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "C4KndJwP2ontImxw82Jc26nnn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A：确保使用的是 arm64/ 目录下的 docker-compose.yml，不要使用 amd64 版本。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+6*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DbiNdohJaosTwOxRgiJcDagbnDg": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "docker --version\ndocker compose version"
+   },
+   "runs": {
+    "0": "*0|1+h*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LlivdvJ3koxYqExMtSWc2P7vnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式二：菜单导入"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Pcted8wAroip5mxasW3chVQNnGb": {
+   "type": "image",
+   "align": "",
+   "src": "d0febb8b00a699f509bae978.webp",
+   "width": 1220,
+   "height": 587,
+   "caption": {}
+  },
+  "VZA9deDbeo5X2Pxbmw7cCw7fnZf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 前置准备"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Xrrid6jieoRWW5xt22pc42lWn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与方案一相同，需要添加 hosts 映射："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "GL29d34zboKg71xbzYbc1ddln4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "建议版本：17 以上（推荐 16 或 17）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "IAdFds2q0oNz7WxpQc3cDk4yn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也可以在命令行测试网络："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "MBFedDdJhoRbzyxk5llcVGa4nPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适用条件：Mac（含 M 系列芯片）、低配置 Windows、旧款 Mac、云服务器"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "VKs6dnt0todJUdxr1F1ccsn5nVe": {
+   "type": "image",
+   "align": "left",
+   "src": "7730908a7748ee7515dc52b4.png",
+   "width": 304,
+   "height": 162,
+   "caption": {}
+  },
+  "VdGldhtthojnA6x2of1cBOgGnYu": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_GqeJQ8"
+  },
+  "APWVdnWXAoMqQax0Yx5cT49Jnee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能 ping 通说明网络正常。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Ap6edZcK7o7MmAxBHbPcdAmXnJb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 配置 hosts 映射"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Cev9dM2x1oD3XzxqW2lcYJJwnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "环境启动后，包含以下服务："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EI6ydOU0Zo7woFxM98TcEGGYnzM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看到 智链云途 欢迎页面即表示环境就绪！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IAUsdDwx6ok8bwxhFCycnOPBnCd": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "ping 192.168.150.101"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KqoKdbC7QosIwkxBNGKcswUrn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机启动后，打开浏览器访问：http://admin.chain-cloud.com"
+   },
+   "runs": {
+    "0": "*0+f*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Fadmin.chain-cloud.com"
+    ]
+   }
+  },
+  "LHtHdPTZUowIFKxs2AYc7V6Gnjb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用 docker compose logs <服务名> 查看具体错误日志"
+   },
+   "runs": {
+    "0": "*0+3*0*1+p*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SD2xdhKlBo1WY2xWsGGcsZ6bngb": {
+   "type": "image",
+   "align": "",
+   "src": "e8263180942885f42f89380f.webp",
+   "width": 1905,
+   "height": 943,
+   "caption": {}
+  },
+  "AqVAdyYL1oa5l5xYs6NcWrZWnXj": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "选择对应的 zip 文件上传"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "DasodPTW6oXvTPxDFJFcKMKmnmd": {
+   "type": "divider"
+  },
+  "MB65dPYnWoXCvdxX0QPccDQZnSd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接双击 CentOS7-cc.ovf 文件，VMware 会自动打开导入向导"
+   },
+   "runs": {
+    "0": "*0+5*0*1+e*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DMpCdvNE0oxoIExYtqAcWgUpnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认账号密码：nacos / nacos"
+   },
+   "runs": {
+    "0": "*0+7*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DdTWdgVWRo78J9xomnocXIpJnNf": {
+   "type": "divider"
+  },
+  "F95qd08GEoG4Dqxq2MVc3IzEned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入步骤："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gg51dlVanoFZwHx7m4Lcns9Pn1L": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 导入配置文件"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GzWZdhkiIo7Gh0xiSmecsPOAnAf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 导入步骤"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TBuKdaPucoC1TtxLqdLc4OqfnGd": {
+   "type": "image",
+   "align": "",
+   "src": "872442c5b99d19f9e933558b.webp",
+   "width": 1291,
+   "height": 698,
+   "caption": {}
+  },
+  "WKtmd1P2hof8EcxBgfncj9tYnoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "克隆 chain-cloud-vm-env 项目："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "YHA6d1258oJB2QxMNVJcwnLqnni": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：虚拟机启动后网络不通？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CMJQdNYkBovw9YxEatpcYW5jncg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "控制台 → 配置管理 → 选择对应命名空间 → 导入配置  （删除原有的配置）"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+e*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FXvidxbyuoElnXxmcNxc8NnJnPg": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_Kg09tn"
+  },
+  "LFjDdRw2RoIyYHxYwJHcp7xlnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看到 智链云途 欢迎页面即表示环境就绪！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LwqCdT2fkoXGrcx3LqLc6hCwncf": {
+   "type": "divider"
+  },
+  "MDMDdFfxDoDummxZrWtcBZ31nab": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. 可选：离线镜像载入"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "OEbBdFyEYoQi2PxxX67ccDp3nmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加以下内容："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PIWhd8tTEopIdcxhnqec4j3Enhd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确认 Nacos 服务已正常启动"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "R4vUdVwDto1mXUx6cR7cy0WtnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了让你的电脑能通过域名访问虚拟机中的服务，需要修改 hosts 文件。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "YY3adgMj3oipJTxLhOqcrf7oncR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点：一键导入，环境完整还原，无需额外配置"
+   },
+   "runs": {
+    "0": "*0*1+2*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ARPZdFajIoJ5imxX2vtcxozEnKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在命令行 ping 192.168.150.101 测试连通性"
+   },
+   "runs": {
+    "0": "*0+5*0*1+k*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GCqOdZPV8oy2voxTuZdcylVsnHh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q7：Nacos 导入配置失败？"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KWtJdcnfVoXVyfxEZmJcWnDInmd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 方案一：Windows OVF 虚拟机导入"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "KnDhdgcudooaPRxIazTccFihneh": {
+   "type": "image",
+   "align": "",
+   "src": "2a1e810cfeed65049f5df06d.webp",
+   "width": 1000,
+   "height": 303,
+   "caption": {}
+  },
+  "LJMadbUTCo1pRkx0IHpcpir2nLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式一：双击导入（推荐）"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MqPkd0drKo6MVHx7BL5cE7JsnSh": {
+   "type": "divider"
+  },
+  "Ssz4d52DVoEJV3xWU68co875nyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因：Nacos 中的配置文件可能在课程发布后有更新和变更，必须导入最新配置才能保证项目正常运行。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Txy4dvuT0o17QtxhRs0cEZA0nhc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "常见原因：端口被占用、镜像未正确拉取"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WnC9d0bRWo2Ul3x0NqScWhPsnje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果与上图一致，说明网络配置成功！"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WzYTdOP1Yo1svBxRKH2ciaejnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击虚拟机目录进行下载"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XQZwdSQR9oniRJxhGcTcRpbenge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置文件位于项目的 docker-compose/shared/nacos/init/ 目录下："
+   },
+   "runs": {
+    "0": "*0+a*0*1+x*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F2nodbodRo4OCexxs8Ic7e4SnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载地址：https://pan.baidu.com/s/1C1M1y0empWSjMGmNWIdMbA?pwd=8888"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fpan.baidu.com%2Fs%2F1C1M1y0empWSjMGmNWIdMbA%3Fpwd%3D8888"
+    ]
+   }
+  },
+  "IyzOdXGsOoEOFMx75GecVjlmnHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适用人群：Windows 电脑 + 内存 ≥ 16GB + 已安装 VMware"
+   },
+   "runs": {
+    "0": "*0*1+4*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KrwzdKtZqorqEmxreYZckpFenTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "R9dDdTDlxoTBqvxZs4Mc39sBnog": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作：下载虚拟机镜像 → 导入 VMware → 启动即可"
+   },
+   "runs": {
+    "0": "*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W1q2dpDtcoCa1kx96bQcsKgBnKC": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 如何选择？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "EusAdowqDoE996xX8eKcoiTAnfd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确认 IPv4 地址为 192.168.150.1"
+   },
+   "runs": {
+    "0": "*0+c*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Nh3Zdx2bioU8CcxmCmncD5bAnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据你的 CPU 架构选择目录："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Pf0SdgT7lo7MYlxzhvicPfPtnDD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "操作：安装 Docker → 克隆项目 → 一键启动服务"
+   },
+   "runs": {
+    "0": "*0*1+2*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T9t2duOtHo8lf7xFpygcHie7nEg": {
+   "type": "sheet",
+   "sheet": "FzvRsZ0UQh9w1ptlTlXcsoCen6d_4tQhcE"
+  }
+ }
+}

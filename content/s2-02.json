@@ -1,0 +1,4537 @@
+{
+ "page": "XR5fdi3QOoVF5rx50mHcFZsDnHd",
+ "blocks": {
+  "XPCddyMCaoPUsixcVmEciqlYnde": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# for循环结构\n\nfor 元素 in 待处理数据集:\n    循环体代码(对元素进行处理)\nelse:                    \n    循环结束时, 执行的代码 "
+   },
+   "runs": {
+    "0": "*0*1+9*0|2+2*0*2+4*0+3*0*2+2*0|2+s*0*2*3+4*0*3+l*0|1+1*0*3+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XyitdZbZLo5fWMxHYJHcXNW6nke": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CssIdPFoJoAYJRxJinRc0uN0nXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是呢，在项目开发中，可能会涉及到比较复杂的逻辑，比如我们可以来看一下B站的登录页面，然后思考一下系统的登录功能的逻辑。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "OYhjd7YsMoFc4wx1LjVcoTjtnHc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "TUIRdQvB6od4RNxEudRcu8pdnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UjgVdNXMNoA8IJxXxwfcqAhfnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DxWgd06qXoHJSqxM9MWcixQKnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range语句："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Dym2d9eA4o9vprxGMwec5gDFnHm": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "嵌套循环"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WP88d3Rq8ogISgxPEmKciwAWnVg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# if...elif...else 结构\nif 要判断的条件1:\n    条件成立时, 要执行的操作1\nelif 要判断的条件2:\n    条件成立时，要执行的操作2    \nelif 要判断的条件3:\n    条件成立时，要执行的操作3   \nelse:\n    所有条件不成立时, 要执行的操作4"
+   },
+   "runs": {
+    "0": "*0|1+m*0+3*0*1+7*0|2+l*0+5*0*1+7*0|2+o*0+5*0*1+7*0|3+t*0+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YXE2d8SFHoEuO6x3TcBcQCGgnrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range(end)"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Tc5udoo36otEYcx1suDcB3rpnsg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 工作日程安排\nday = input(\"请输入星期几(1-7)：\")\n\nmatch day:\n    case \"1\":\n        print(\"周一：工作会议日\")\n    case \"2\":\n        print(\"周二：学习培训日\")\n    case \"3\":\n        print(\"周三：项目开发日\")\n    case \"4\":\n        print(\"周四：代码审查日\")\n    case \"5\":\n        print(\"周五：总结规划日\")\n    case \"6\" | \"7\":\n        print(\"周末：休息放松\")\n    case _:\n        print(\"输入错误\")"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0+6*0*2+5*0+1*0*3+e*0|2+3*0*2+6*0|1+5*0+4*0*2+5*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+a*0|1+2*0+4*0*2+5*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+a*0|1+2*0+4*0*2+5*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+a*0|1+2*0+4*0*2+5*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+a*0|1+2*0+4*0*2+5*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+a*0|1+2*0+4*0*2+5*0*3+4*0+2*0*3+3*0|1+2*0+8*0*2+5*0+1*0*3+9*0|1+2*0+4*0*2+5*0|1+3*0+8*0*2+5*0+1*0*3+6*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BXjUdsJUvodsiGxST5McxwOxnwc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "需求：结合前面学习的输入输出及if条件判断的知识，完成B站登录功能的实现（正确账号和密码为 18888888888/666888）。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "EyLZdt3GroTJdrxBVOscek1rn8d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if 要判断的条件:\n    条件成立时, 要执行的操作"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0|1+2*0*2+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HjtvdqTZjoRGUIxwhAbcbcuWnMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "红色部分：条件不成立循环结束时，执行的代码"
+   },
+   "runs": {
+    "0": "*0*1+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   }
+  },
+  "PUP2dc84CozdTOx3yo8cEE4Mnhc": {
+   "type": "bullet",
+   "children": [
+    "GQJ5d9WJIowNN9xVf0EcpgZ9nJf",
+    "JxDidI4xqoohOAxwa9UcRo8lnYm"
+   ],
+   "align": "",
+   "text": {
+    "0": "思考："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "NTBqdLdK0oCa9rx6jJtcYuknnTg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match：基于某个变量的多个固定值进行分支判断时，可以使用match模式匹配"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "RP0UdOLe4o0977xS1LAc74AInWf": {
+   "type": "bullet",
+   "children": [
+    "GXxAdpLFeoTb5mxuxvecyFRin3g"
+   ],
+   "align": "",
+   "text": {
+    "0": "语法2："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W8fzdZuZboxWAQx7WoDcQph3nYd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match模式匹配的语法？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ELENdDh81oMTrCxOR1ycPF9fnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在前面的课程中，我们已经学习了字面量、变量、常见数据类型、输入与输出，以及常见的各类运算符，那么接下来呢，我们就要来学习数据的逻辑处理。 那我们之前编写的代码呢，都是从上往下，逐行执行的，因为我们前面编写的程序，逻辑非常的简单。"
+   },
+   "runs": {
+    "0": "*0+37"
+   },
+   "styles": {}
+  },
+  "Lkcad7ffVosFvlxKz0KcWrR4nKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range(1,10,2) 获取的数据就是 1,3,5,7,9 这样一个数字序列"
+   },
+   "runs": {
+    "0": "*0*1+d*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UWgGd1KIloGjc5xVRyZc3AAQnhb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "if语句进阶"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "UjgndLXHAoMzmxxRsMGcShQknF2": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WLp1dj2Kro9Yf0xQmeocILv4nSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果用户输入的账号 和 密码都正确，则登录成功，进入B站首页。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "JcGDdVGsoonf4cxp0d7c0Atsnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里要求，通过for循环来实现，那么大家首先需要思考的就是 如何获取到 1 - 100 之间的数据集?  其实这里可以通过 range 语句来获取"
+   },
+   "runs": {
+    "0": "*0+v*0*1+n*0*2+k"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "JsRodwMFaoQIbPxuhoMcETnKnBG": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MMtVdD9wTomX1bxOSq5cxDfknee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "if 语句是可以嵌套的，在编写嵌套if语句的时候需要注意语句前面的缩进。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "ThPTdKsiHoSNPzx67g7chFLbnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在嵌套循环中，可能会存在多层循环，外面的一层我们称之为外层循环；里面的循环，我们称之为内层循环。 外层循环中循环体中的代码执行一次，内层循环得完整的运行一圈。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "HLfqd9eyOoQ7JtxPOI5ceYoVnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "L3rXd1innoEZjoxHWjmc5YGynQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "判断语句的结果，必须是布尔类型True或False。如果为 True 则会执行if内的代码，False则不会执行。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "UjbPdp2mDoZNSJxNmVPcMy5RnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2：计算 100 - 500 之间所有3的倍数的数字之和。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "W1gkdiJDxonMbIxvmascp4j9nff": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elif 必须出现在if之后，不能独立存在。 if 之后可以有elif，也可以没有，也可以有多个elif。 最后的else，也是可有可无的。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "X63pdt02vomDnqxI21fcWf20nwB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XU69dB4wWoxJWqxPGTYcfoWSnlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "样例代码："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YPGKd459Co6PK0xFon8cdTdwnJ4": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果 数字 > 0，则为正数 。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "MIvzdmJxOo01XyxFRbjcUOVmnBx": {
+   "type": "ordered",
+   "children": [
+    "R0FrdF4C0oUhnqxhEEkcEsw2n2b",
+    "Uvv5dCfyFow2evxBqHkcA5Linke",
+    "W2bUd4lDnoc5PvxGp0jcbh9Pntg"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "while循环的注意事项"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "NuKvdsCJioXaAIx9Fdgc3LOznMb": {
+   "type": "image",
+   "align": "left",
+   "src": "96306e02e5dca35a5a7d692e.webp",
+   "width": 795,
+   "height": 422,
+   "caption": {}
+  },
+  "PPaRdgtmQoXXEkxCIReciqdynIb": {
+   "type": "image",
+   "align": "left",
+   "src": "b7b2323da55059f917fc6908.webp",
+   "width": 509,
+   "height": 231,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RVFPdNZPvouyBgxMRH2c9bY2nle": {
+   "type": "bullet",
+   "children": [
+    "Pr3wdOwHqo7roSxGg13cKT7hnte"
+   ],
+   "align": "left",
+   "text": {
+    "0": "用法2：range(start,end)-> 获取一个从start开始，到end结束的数字序列（不含end本身）"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2*3+g*0+10"
+   },
+   "styles": {
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GztHd7ywqomSl5xwi2ocBBRLnGc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "整百年份（如1900年、2000年）必须能被400整除才是闰年"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "OjKddu5nMogKi8xWuh2cimKBndh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：简易计算器"
+   },
+   "runs": {
+    "0": "*0*1+3*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V8AAdf9imob2QJxCibPcRSoBnih": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "绿色部分：条件成立时，执行的循环体的逻辑"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   }
+  },
+  "XoImdHk3ZoCZjAx0f06c6539nGb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "for循环"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "DH7RdRvGQoEpvsxD56hcyzA5nmg": {
+   "type": "callout",
+   "children": [
+    "DxWgd06qXoHJSqxM9MWcixQKnob",
+    "TGTfdSoP9oU4drxMUgWcXTUlnDc",
+    "YtmTdCBV4opWMJxQP5scoCxWn4f",
+    "RVFPdNZPvouyBgxMRH2c9bY2nle",
+    "DxZLdcKx7o9gYvxDIm4cQ7SVnHd",
+    "AHjidT7jbo3faNxnN3Ucw2Prncf"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "FD2vdHWSfo8p8XxGiTecnT2ongf": {
+   "type": "bullet",
+   "children": [
+    "YPGKd459Co6PK0xFon8cdTdwnJ4",
+    "BGEndvSGAoJI0xx1qSTcdMbHnmf",
+    "ZzgJdnrj2ochlLxow6eceBXInjb"
+   ],
+   "align": "",
+   "text": {
+    "0": "思考：根据用户输入的数字，判断数字是正数，负数，还是0 ？ 思考一下这个需求，通过if...else...还能直接实现吗 ?"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V9RkdlkcJoZPaoxuQOhchL35n7W": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DSvtdbok1oeSjbxs8wQcCQKenRr": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "模式匹配"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XQY7dOu9BoyULuxnLwAcTERPnFe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：涉及到多个分支条件判断时使用。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "HANSdmPyUosok0xeXbHcr7bCnmK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QurudsIgioYA65x6awmctY1Jnug": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例: 基于match...case 实现一个简易的计算器，可以实现 + - * / 运算，用户输入需要运算的两个数以及运算符之后，就可以进行计算。\nnum1 = float(input(\"请输入第一个数: \"))\nnum2 = float(input(\"请输入第二个数: \"))\noper = input(\"请输入运算符(+ - * /) : \")\n\nmatch oper:\n    case \"+\":\n        print(f\"{num1} + {num2} = {num1 + num2}\")\n    case \"-\":\n        print(f\"{num1} - {num2} = {num1 - num2}\")\n    case \"*\":\n        print(f\"{num1} * {num2} = {num1 * num2}\")\n    case \"/\" if num2 != 0: # if条件成立, 才匹配这个case\n        print(f\"{num1} / {num2} = {num1 / num2}\")\n    case _:\n        print(\"操作不支持!!!\")"
+   },
+   "runs": {
+    "0": "*0*1+24*0|c+8j*0+r*0*1+j*0|1+1*0*1+8*0|2+1i*0+p"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WUc1do1CpocYRcxDwJIcV1TVncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "否则就提示用户名或密码错误"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Ny0RdTxagoxN2Ux367ncTvzSnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WWedd1FRCoY39tx4g9DcAn4Bn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实像 条件判断、循环操作，就属于编程语言中的流程控制了，所以接下来呢，我们就进入到流程控制语句的学习。"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+9*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "K2kEdlyAvoE2nLxOsZgcWSOWnSe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 计算 1 - 100 之间的所有奇数之和。\ntotal = 0\nfor i in range(1, 101, 2):\n    total += i\n\nprint(\"1 - 100 之间的所有奇数之和为: \", total)"
+   },
+   "runs": {
+    "0": "*0*1+n*0|5+1i*0+10"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KGLTd5uiLoNqo2xdLoUcXrL5nvc": {
+   "type": "bullet",
+   "children": [
+    "Tc5udoo36otEYcx1suDcB3rpnsg"
+   ],
+   "align": "",
+   "text": {
+    "0": "代码演示："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LgqodqET3oxqyFxocy1cyWEWnet": {
+   "type": "callout",
+   "children": [
+    "IfwtdMILHopdcixh3a8cdtXPnre",
+    "ZMvEdyCVfoMXzJxKhTvcGcYVnzf"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "MVLtddeaQoGjO0xlKpvcycZUndc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义变量\nscore = 695\n\n# 条件判断\nif score > 680:\n    print(\"欢迎你, 来清华读书\")"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0+8*0*2+3*0|2+2*0*1+6*0|1+1*0*3+3*0+8*0*2+3*0|1+2*0*4+4*0*3+5*0+1*0*5+c*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DUl8dVREEo7fahxyRRMcWPCgnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RXFvd9lUKoY8qdxT9gHcauLbnrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python中并没有真正的多行注释，如果想使用多行注释，可以使用 \"\"\" ... \"\"\" 替代，Python会解析这个字符串字面量，但不做任何事情。当你把 \"\"\"...\"\"\" 写在函数、类、模块的开头时，它就成了文档字符串，用来对函数、类、模块进行解释说明。"
+   },
+   "runs": {
+    "0": "*0+3l"
+   },
+   "styles": {}
+  },
+  "UlJKdBW97otb5rxY0PTcK4ISnzc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先计算 match 指定的表达式的值"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "B21hdUmmKo4ETVxPQdLcxppUnqd": {
+   "type": "image",
+   "align": "left",
+   "src": "a4db43b46f0a7eda033cc76d.webp",
+   "width": 683,
+   "height": 362,
+   "caption": {}
+  },
+  "Ctdxd4nhaousU3xX7mLc9ZOUnFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "紫色部分的else语句是可选的，可以有，也可以没有。 "
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "D4LydPj32oiE7mxah5YcAKvOnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S0jOdMBHLo0cfOxvmeucNUqwnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AQtRdzEU8oMStQxxWYscySXNniX": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "case _ 是用来匹配其他所有情况的。 "
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "IG7pdqoUDobI6wxj45ncri2an8f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "紫色部分：循环的条件"
+   },
+   "runs": {
+    "0": "*0*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   }
+  },
+  "Iy7Zd2YbroROfzxheQMch3Yrnih": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "循环"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "OLpid6EixoCg8ixD2vLc7jpdnUb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 计算 100 - 500 之间所有3的倍数的数字之和。\ntotal = 0\nfor i in range(100, 501):\n    if i % 3 == 0:\n        total += i\n\nprint(\"100 - 500 之间所有3的倍数的数字之和为: \", total)"
+   },
+   "runs": {
+    "0": "*0*1+t*0|6+24*0+16"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DCTVdYm8corhZ0xqoZGcSqRAnud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match 表达式:\n    case 值1:\n        如果表达式的值为值1, 执行操作1\n    case 值2:\n        如果表达式的值为值2, 执行操作2\n    case 值3:\n        如果表达式的值为值3, 执行操作3\n    case 值4 | 值5 | 值6:\n        如果表达式的值为值4, 执行操作4\n    case _:\n        如果前面都没有匹配上, 执行该操作"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+5*0+4*0*1+5*0|2+u*0+4*0*1+5*0|2+u*0+4*0*1+5*0|2+u*0+4*0*1+5*0+3*0*1+1*0+4*0*1+1*0|2+v*0+4*0*1+5*0|1+3*0+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "EDhqdadqJoJEN7xtgZXc4t03n0e": {
+   "type": "bullet",
+   "children": [
+    "TykgdbQpzoG6XYxEH2kcDlp1n4f"
+   ],
+   "align": "",
+   "text": {
+    "0": "语法1："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HG6ydSFoYo2rZDxZbDdcCnXlnWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中的 | 表示 或 的关系，匹配多个值中的任意一个。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "WDhedHKPloGkizxR3JDcgpKFnBd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "非整百年份，且能被4整除的年份是闰年"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AwVmdhPR0oWudyxSpEPchzCQnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GPK1dzP7to9qFDxkAe8cIGHznXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "N4rwdaRy6opthBxXgRCc0Fpwnkh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "如果账号和密码有一个错误，则登录失败，提示错误信息。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SmBTdga34oQM5YxnI01cRvxPnXf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1： 计算 1 - 100 之间的所有奇数之和。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "JV93duEh9ouKf4x9Bn8cjM78nah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LydOd4zjkoiWhQxKCi7cM1mBnrJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OJh5dQ6yEo625mxpCdvcQNXSnaf": {
+   "type": "ordered",
+   "children": [
+    "WDhedHKPloGkizxR3JDcgpKFnBd",
+    "GztHd7ywqomSl5xwi2ocBBRLnGc"
+   ],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "需求：根据用户输入的年份，判断这一年是闰年还是平年。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "A2mLd74E4oLOS4x5YJ0cvXoLnB8": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义变量\nscore = 695\n\n# 条件判断\nif score > 680:\n    print(\"欢迎你, 来清华读书\")\n    print(\"也恭喜你即将踏入精彩的大学生活\")"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0+8*0*2+3*0|2+2*0*1+6*0|1+1*0*3+3*0+8*0*2+3*0|1+2*0*4+4*0*3+5*0+1*0*5+c*0|1+2*0*4+4*0*3+5*0+1*0*5+h*0+1"
+   },
+   "styles": {
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AdILd5usBoIEtGx6BFucf4N4n1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那讲解完了条件判断、模式匹配之后，接下来，我们再来讲解循环，那循环呢，在我们日常生活中，也是随处可见的。 比如：在音乐播放器、视频播放器中，我们可以选择单曲循环 或 列表循环来播放歌曲 或 视频。"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "Cg8LdYafrotTRox8gcgcFSlznce": {
+   "type": "callout",
+   "children": [
+    "UxXHdHWCsoPfQmxI43xcvPxhnxe",
+    "KDnTdrkoxoUghlxoqBYcgktIn7c",
+    "MIvzdmJxOo01XyxFRbjcUOVmnBx"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "Ionmd9Ol4oawRWx8mBfc26XYnnc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "提示用户输入账号和密码。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "SGZjdQcKJo4oIPxO7rvcjIuGnCD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Xo5odzlynosvQex9fzscHGCGner": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "B4U6dqUo2o6CtrxNHsmcs4e4nSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I0DldpsKoogRrAx6W21c91lln9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实，在Python中，给我们提供了模式匹配的语法，就可以很方便的来解决这个问题了。 "
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "XTGud5TchomlyOx6AfzcVPKqnAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所谓循环嵌套，指的就是在循环中又嵌套循环。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SJztdxM91owZITx3bKkcbT8lnQY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "while 条件表达式: \n    循环体语句1\n    循环体语句2\n    ......\nelse:\n    条件为False，循环正常结束时执行"
+   },
+   "runs": {
+    "0": "*0*1+6*0|4+15*0*1+4*0|1+2*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "BC8Qdu9fQoE7WMxswhLc4LJnnXb": {
+   "type": "image",
+   "align": "left",
+   "src": "78168c548af658094799d2a2.webp",
+   "width": 953,
+   "height": 634,
+   "caption": {}
+  },
+  "FECCdGzaiohbwuxpXB7c9DjenDh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "if...elif...else"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "JSQbd7dGeo3d7fxjUNgcbgCDnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Mwtud9zIso0T3hxAlYEcaGvenwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range(start,end)"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "BLUEdE0Yro7D0Nx1638cXyODnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "样例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BjgwdJWytopy69xRSRFc2pdsn5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WrkedP74coJifOx50vMcS3ZnnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GLFMd5Kl3o4WawxZeT8c8Afxnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AZBYdGVRJoBmGCxXQ5gcD9XFnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而我们刚才实现的时候，是做了两次if条件判断，虽然说功能可以实现，但是代码相对繁琐，而且效率不高。那接下来，我们就来对这部分代码进行优化，这里就需要用到if语句的进阶语法了。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "VdBSdjx7oo1YagxsZPpcI7jOnwi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YoK3dN1bdolRFVxhyXMcSwWcnzb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：只有满足指定条件，才会执行对应的代码逻辑。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MVfPdAb7nozH9cxaB6TcshNbnHh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "BAAydjCxno4oH3x34ipco1Ffnte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两个边相等: 等腰三角形  "
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "DXYLduVuRoSJqPxE3pPc6gKonHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三角形类型判断：根据输入的三个边的边长(正整数)，判定是等边三角形、等腰三角形、普通三角形 ，还是不能构成三角形。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "DnT1d0LHcoIR4dxzqQfcWGBJn4d": {
+   "type": "ordered",
+   "children": [
+    "RJORd9wzColZ35xWlntc1tL7nme",
+    "URJGdPnp9opo5GxlkHPcc6xcnld"
+   ],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "range(..)语句的作用是什么?"
+   },
+   "runs": {
+    "0": "*0*1+9*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I5Z2d8J0go3MY0xu6AVcVPt2n6e": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "JqKmdyLfMo5nCSxtFxtcEpvJnRN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "L5EqdbCkZo2CTgxjg3Mc7ucFnxd": {
+   "type": "bullet",
+   "children": [
+    "D3DZdf7DXoO7pxxK8p5cnMCenoc"
+   ],
+   "align": "",
+   "text": {
+    "0": "思考：根据输入的星期几，判断今天的工作日程安排 ?"
+   },
+   "runs": {
+    "0": "*0*1*2+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "P4NId9sceoPo2GxyFUjcFsTrnxc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "if：条件判断涉及复杂的逻辑判定、范围比较及组合条件时"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "ZMvEdyCVfoMXzJxKhTvcGcYVnzf": {
+   "type": "bullet",
+   "children": [
+    "BSpjdzL3roagtIxtdUqc6MhenEg",
+    "Gak9dIADIoIZXAxoa8pcd7eonng"
+   ],
+   "align": "",
+   "text": {
+    "0": "for 循环与while 循环的应用场景？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "P3wvdzsQZo8CkUxJyf6cAGrVnUh": {
+   "type": "bullet",
+   "children": [
+    "Shb8dqTdDopDtJxweNFcOpSZnN3",
+    "LB4jdZrCroJcEixSaRNcAb7jnne",
+    "VMYYdMdZvo5Il1xWN2Icato4nIg"
+   ],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Vktjde2DIo0FwVxQUqNcZG4enpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那针对于这种，多个分支判断的，我们可以借助于 if...elif...else 语法结构来进行多条件的判断。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "Wig7dk4wRoyMkOxMh2ScHkdWnzg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "if...else"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GSLKd5cegoN5tLxNzk1cWC87nth": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例: 根据输入的用户名和密码进行系统登录 -- admin/666888    root/547527    zhangsan/123456\nusername = input(\"请输入用户名: \")\npassword = input(\"请输入密码: \")\n\nif username == \"admin\" and password == \"666888\":\n    print(\"登录成功1\")\nelif username == \"root\" and password == \"547527\":\n    print(\"登录成功2\")\nelif username == \"zhangsan\" and password == \"123456\":\n    print(\"登录成功3\")\nelse:\n    print(\"登录失败, 用户名或密码错误\")"
+   },
+   "runs": {
+    "0": "*0*1+21*0|b+7n*0+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Lfngdt0dGo9sCAxDMAPcdLm1nGf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O3a0dhxdgow3qHxmr0ec87PJnDg": {
+   "type": "callout",
+   "children": [
+    "HHxbdZlcgopNJqxn1DacGtTxn8g",
+    "W1gkdiJDxonMbIxvmascp4j9nff",
+    "EioldIgLboIYJnxTC52cbkhdnjg"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "OXjDdDwsnot2KCxiDyCcOIBCnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Uvv5dCfyFow2evxBqHkcA5Linke": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过空格缩进表述层级关系"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "WJLSd0ZGGoxzYKx7nkecoqQbnxc": {
+   "type": "callout",
+   "children": [
+    "TUIRdQvB6od4RNxEudRcu8pdnhc",
+    "W8fzdZuZboxWAQx7WoDcQph3nYd",
+    "DCTVdYm8corhZ0xqoZGcSqRAnud",
+    "DFsGdXB0gox0PqxyoODcGvfsnwe",
+    "HctfdNSr1org2cxiDo3ckbzJnUg",
+    "JqKmdyLfMo5nCSxtFxtcEpvJnRN"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "MzPqdSGhto9GE8x9imvc9UeLnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QGhAdNEXwo0w3vxdcoCc5JBMnVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打印 10 遍 \"人生苦短，我用Python ~\""
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "UBKvdnn5ro9PcgxRXIlcYAmBnuR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AppZdSe1xosMayxDNsbcW0yqnZg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户名、密码为 admin/666888 或 root/547527 或 zhangsan/123456，则输出登录成功"
+   },
+   "runs": {
+    "0": "*0+8*0*1+c*0+3*0*1+b*0+3*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DPU5dXCTmo5tQyxprcEcmbRKnRf": {
+   "type": "image",
+   "align": "center",
+   "src": "47e9141fc90a1fe48ad62786.gif",
+   "width": 1920,
+   "height": 842,
+   "caption": {}
+  },
+  "KDnTdrkoxoUghlxoqBYcgktIn7c": {
+   "type": "ordered",
+   "children": [
+    "SJztdxM91owZITx3bKkcbT8lnQY",
+    "UjgVdNXMNoA8IJxXxwfcqAhfnQh"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "while循环的语法格式"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "M22idW0EmodJIxxgdjQcbkrgnub": {
+   "type": "image",
+   "align": "left",
+   "src": "d080d508f1b08702562924df.png",
+   "width": 346,
+   "height": 339,
+   "caption": {}
+  },
+  "UDO7dcoOvoRxo7xirbRcFw5dnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YRVmdtdhyocJB5xQevjcbEemnef": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "LwUrdWxDpoxwncxzsmzcHuHWndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MCCIdA6GZoTOQExCirzcVvckndf": {
+   "type": "bullet",
+   "children": [
+    "I5Z2d8J0go3MY0xu6AVcVPt2n6e"
+   ],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OtawdVvyUoiTXcxWNzgcsY1Kndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QlnCdm59GoeolrxhGXccJ9Upnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F31SdZ6cNoBQFnxGG1gccA2vnkc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "if基本格式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "HcHddKrWmoRPZgxoQq0cK8D9nOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IgmUd0GopowsIqxB66LcvkFxn3c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同一个if语句中的代码块，前面缩进的空格数量一致。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "LvwddOkwVoAUIexZ2nFc0GOxnKH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Shb8dqTdDopDtJxweNFcOpSZnN3": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "match 表达式:\n    case 值1:\n        如果表达式的值为值1, 执行操作1\n    case 值2:\n        如果表达式的值为值2, 执行操作2\n    case 值3:\n        如果表达式的值为值3, 执行操作3\n    case 值4 | 值5 | 值6:\n        如果表达式的值为值4, 执行操作4\n    case _:\n        如果前面都没有匹配上, 执行该操作"
+   },
+   "runs": {
+    "0": "*0|7+3k*0+c*0*1+1*0+4*0*1+1*0|3+17*0+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZlFTdENNeofebMx3RNMcScIXn2d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "构成三角形的条件：两边之和大于第三边"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Sb3pdZSqiojYdoxYqsjctiHWn2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Yjuud6peAo1BeOxmZsscPVlFnDh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# if...elif...else 案例 : 根据用户输入的数字, 判断数字是正数 , 还是负数, 还是0\nnum = int(input(\"请输入数字: \"))\n\nif num > 0:\n    print(f\"{num} 是一个正数\")\nelif num < 0:\n    print(f\"{num} 是一个负数\")\nelse:\n    print(f\"{num} 是0\")"
+   },
+   "runs": {
+    "0": "*0*1+1i*0|8+36*0+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ny29dZdHro7mO6xw1GNcuLSMnSe": {
+   "type": "image",
+   "align": "left",
+   "src": "b35a8fe1c1feaff8d8dc1c28.webp",
+   "width": 1105,
+   "height": 789,
+   "caption": {}
+  },
+  "D3DZdf7DXoO7pxxK8p5cnMCenoc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 工作日程安排\nday = input(\"请输入星期几(1-7)：\")\n\nif day == \"1\":\n    print(\"周一：工作会议日\")\nelif day == \"2\":\n    print(\"周二：学习培训日\")\nelif day == \"3\":\n    print(\"周三：项目开发日\")\nelif day == \"4\":\n    print(\"周四：代码审查日\")\nelif day == \"5\":\n    print(\"周五：总结规划日\")\nelif day == \"6\" or day == \"7\":\n    print(\"周末：休息放松\")\nelse:\n    print(\"输入错误\")"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0+6*0*2+5*0+1*0*3+e*0|2+3*0*2+3*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+a*0|1+2*0*2+5*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+a*0|1+2*0*2+5*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+a*0|1+2*0*2+5*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+a*0|1+2*0*2+5*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+a*0|1+2*0*2+5*0*4+7*0*3+4*0*2+3*0*4+7*0*3+3*0|1+2*0+4*0*2+5*0+1*0*3+9*0|1+2*0*2+4*0|1+2*0+4*0*2+5*0+1*0*3+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EEtod2fjHo5oPBxhyNEcjUaen0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以呢，循环其实就是重复的执行某件事情。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JxDidI4xqoohOAxwa9UcRo8lnYm": {
+   "type": "bullet",
+   "children": [
+    "X4bwdFQV5otXNYxtHM3c39Ejnkc"
+   ],
+   "align": "",
+   "text": {
+    "0": "思考2：累加运算使用什么运算符 ？ "
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "NGmgd5nULo8DBqxKWgQcOeSln9c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：计算1-100之间所有偶数的累加之和。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "BEvgdndU4o4oJZx1CTmcJq2Antf": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "Pr3wdOwHqo7roSxGg13cKT7hnte": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "range(2,8)获取的数据就是 2,3,4,5,6,7 这样一个数字序列"
+   },
+   "runs": {
+    "0": "*0*1+a*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QjRcdm4NqodAosxn6boc58uZnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在Python中，关于循环的语法，分为两类：while循环和for循环。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "UJsUdCIdSoEkoWxI5mncLMCanKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python中是通过缩进来描述代码的归属的，归属于if代码块的语句，需要在前方缩进空格。（按Tab键，PyCharm会自动转为空格）"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "TGTfdSoP9oU4drxMUgWcXTUlnDc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用：内置函数 range() 用于生成等差数列；(指一组按特定规律排列的数字)"
+   },
+   "runs": {
+    "0": "*0*1+3*0+5*0*2*3*4+7*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "link",
+     "https%3A%2F%2Fdocs.python.org%2Fzh-cn%2F3.14%2Flibrary%2Fstdtypes.html%23range"
+    ]
+   }
+  },
+  "X222dUBbjoFb0PxO8CacmLhznpd": {
+   "type": "callout",
+   "children": [
+    "B4U6dqUo2o6CtrxNHsmcs4e4nSe",
+    "UJsUdCIdSoEkoWxI5mncLMCanKf",
+    "IgmUd0GopowsIqxB66LcvkFxn3c"
+   ],
+   "emoji_value": "1f514",
+   "align": "left"
+  },
+  "XVvqdQ3SCo2Ds6xHsMjctbGBngc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "处理流程："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BSpjdzL3roagtIxtdUqc6MhenEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "while循环：用于在某个条件满足时一直循环，循环的次数通常是未知的，只知道循环开始/结束的条件。（关注的是循环的条件）"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "EioldIgLboIYJnxTC52cbkhdnjg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "满足第1个条件，就不会判断后面的条件了；第1个条件不成立，才会判断第2个条件；第2个不成立，才会判断第3个条件；前面所有的条件，都不成立，才会进入else。 "
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "KPUJdoAacoStyvxKsJUciHdVnib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述代码在执行的时候，就会将字符串中的字符，一个一个的获取出来，然后输出到控制台。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "M16ldGUidoFXNtxKl7DccXxxngf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# for循环结构\nfor 元素 in 待处理数据集1:    \n    循环体的代码1            \n    循环体的代码2            \n    ...                    \n    for 元素 in 待处理数据集2:\n        循环体的代码1\n        循环体的代码2\n        ...\n    ..."
+   },
+   "runs": {
+    "0": "*0*1+9*0|1+1*0*2+4*0+3*0*2+2*0|4+2i*0+4*0*2+3*0+4*0*2+2*0|4+1i*0+7"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Nf0UdsvJyoclQ3xa2G9ccWfMnCZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "URJGdPnp9opo5GxlkHPcc6xcnld": {
+   "type": "bullet",
+   "children": [
+    "YXE2d8SFHoEuO6x3TcBcQCGgnrc",
+    "Mwtud9zIso0T3hxAlYEcaGvenwg",
+    "ZhPWds3XOoActZxQpYXcXkGunkg"
+   ],
+   "align": "left",
+   "text": {
+    "0": "用法："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "VMYYdMdZvo5Il1xWN2Icato4nIg": {
+   "type": "bullet",
+   "children": [
+    "HG6ydSFoYo2rZDxZbDdcCnXlnWf",
+    "AQtRdzEU8oMStQxxWYscySXNniX"
+   ],
+   "align": "",
+   "text": {
+    "0": "符号解读："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AKmFdgWHfoevIpxQyrsc5q0Untb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "判断账号和密码是否正确，如果账号和密码都正确，则登录成功，进入B站首页。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "GnnIdlfLrosgIjxadpAcNcYUnOh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "num % 2 == 0"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "NMj0dqGvko9LJ5xbRkXcAghtnae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EUxUd7c1Wop0NcxApEZcPdZSnDb": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "ILIpdQ8KNoWisyxpBixcLUGsn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YKMddZQcHo8K3hxSJYYch26unEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZhPWds3XOoActZxQpYXcXkGunkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range(start,end,step)"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "RJORd9wzColZ35xWlntc1tL7nme": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "生成指定规则的数字序列"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TwQYdzB6mo9ah5xQ7enc5CXKnwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个边都相等: 等边三角形"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XDGKdOWFgoE3OAxEUWpcw59enEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XxEMdMmBtoSzKQx7gsgcvrR2nRh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "range(5)获取的数据就是 0,1,2,3,4 这样一个数字序列"
+   },
+   "runs": {
+    "0": "*0*1+8*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RTyMdtwdXoY28VxUaoOcqeF6nyh": {
+   "type": "bullet",
+   "children": [
+    "AppZdSe1xosMayxDNsbcW0yqnZg",
+    "WUc1do1CpocYRcxDwJIcV1TVncc",
+    "GSLKd5cegoN5tLxNzk1cWC87nth",
+    "DUl8dVREEo7fahxyRRMcWPCgnUb"
+   ],
+   "align": "",
+   "text": {
+    "0": "案例：根据输入的用户名、密码完成系统登录"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KZ6OdJdYRoZkzlxcv5ycEkxAnJe": {
+   "type": "image",
+   "align": "left",
+   "src": "4069f677c5002e1cf1764817.webp",
+   "width": 700,
+   "height": 560,
+   "caption": {}
+  },
+  "RpoIdLlwYokqP0xrZhGciduTnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "To2tdmJqJoiZ7DxSnjqc34apnrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到，通过if...elif...else 条件判断的语法，就可以很轻松实现上述的功能 。 但是大家也会看到，这种方式在实现的时候，我们在编写条件的时候，是比较繁琐的，存在大量重复性的等值判断 day ==。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+g*0+24*0*1*2+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   }
+  },
+  "XaD9dnBg8oP6Imx0HEncNa6InfS": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "FeaXdhEAvohQ3xxsKbPcz3xEnSb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "条件判断"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "He5ddIGeHohHCfxdWSzcB5SQnJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再比如，我们进入到B站首页之后，可以在B站的首页中，我们看到这样一组轮图，在不断的循环播放，那这里就会涉及到循环操作了。"
+   },
+   "runs": {
+    "0": "*0+1i*0*1*2+2*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "MUFFd0pKgoVfSDxCGD4c7iFNndf": {
+   "type": "bullet",
+   "children": [
+    "TwQYdzB6mo9ah5xQ7enc5CXKnwc",
+    "BAAydjCxno4oH3x34ipco1Ffnte",
+    "NoaydDe6coXtuHxl5dwcTsaLnib"
+   ],
+   "align": "",
+   "text": {
+    "0": "三角形判定规则："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NoaydDe6coXtuHxl5dwcTsaLnib": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个边都不相等: 普通三角形"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "GQJ5d9WJIowNN9xVf0EcpgZ9nJf": {
+   "type": "bullet",
+   "children": [
+    "GnnIdlfLrosgIjxadpAcNcYUnOh"
+   ],
+   "align": "",
+   "text": {
+    "0": "思考1：如何获取到1-100之间的偶数 ？ "
+   },
+   "runs": {
+    "0": "*0+l*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Hd5IdpoNzoAKbUxa4RPcGbZlnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "R0FrdF4C0oUhnqxhEEkcEsw2n2b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "条件表达式的结果为布尔类型"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "YejbdTm43o3KXUxQmIscs5ClnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在比如，在B站、京东、淘宝，或者企业官方的首页，我们经常会见到这种轮播图，会循环播放一组图片，那这个呢，也是循环。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "P2dedG4t2ojeQexideIcVVGSn8g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "range(0,10,2) 获取的数据就是 0,2,4,6,8 这样一个数字序列"
+   },
+   "runs": {
+    "0": "*0*1+d*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RcLHdctmdoyjSWxZ9zAcOSL8nlg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "while循环"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "NbIudAOfKonzdvxX21Tcv5m4nRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果前面所有的case都没有匹配上，就会执行默认的case _"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "S3z2dmGYZo6THwxCXt0cgvDFnte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "否则，登录失败，提示错误信息。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Cqg1dS46DoKNwVxgemLcTEPanih": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n案例: 三角形类型判断：根据输入的三个边的边长(正整数)，判定是等边三角形、等腰三角形、普通三角形 ，还是不能构成三角形。\n    1. 构成三角形的条件：两边之和大于第三边\n    2. 三角形判定规则：\n        三个边都相等: 等边三角形\n        两个边相等: 等腰三角形\n        三个边都不相等: 普通三角形\n\"\"\"\n# 1. 接收输入的三角形三个边的边长\na = int(input(\"请输入第一个边的边长: \"))\nb = int(input(\"请输入第二个边的边长: \"))\nc = int(input(\"请输入第三个边的边长: \"))\n\n# 2. 判断三角形的类型 - pass 是一个空语句, 起到一个语法占位的作用\nif a + b > c and a + c > b and b + c > a: # 条件成立, 构成三角形\n    if a == b and b == c:\n        print(f\"{a} {b} {c} 这三个边长构成等边三角形 ~\")\n    elif a == b or b == c or a == c:\n        print(f\"{a} {b} {c} 这三个边长构成等腰三角形 ~\")\n    else:\n        print(f\"{a} {b} {c} 这三个边长构成普通三角形 ~\")\nelse:\n    print(f\"{a} {b} {c} 这三个边长不能构成三角形 !!!\")"
+   },
+   "runs": {
+    "0": "*0|8+4y*0*1+j*0|5+2n*0*1+14*0|1+1*0+16*0*1+d*0|1+1*0*1+4*0|7+5u*0+16"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JQ35dAgysoNw20x4nRRcwwF9nvd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# if案例: 结合前面学习的输入输出及if条件判断的知识，完成B站登录功能的实现（正确账号和密码为 18888888888/666888）\n# 正确的账号和密码\nok_account = \"18888888888\"\nok_password = \"666888\"\n\n# 1. 接收用户输入的账号和密码\naccount = input(\"请输入您的B站账号: \")\npassword = input(\"请输入您的B站密码: \")\n\n# 2. 判断账号和密码是否全部正确, 如果都正确, 则登录成功, 进入B站首页\nif account == ok_account and password == ok_password:\n    print(\"登录成功 ~\")\n    print(\"进入B站首页 ~\")\nelse：# 登录失败, 提示错误信息\n    print(\"登录失败 !\")\n    print(\"账号或密码错误 !\")"
+   },
+   "runs": {
+    "0": "*0*1+1y*0|1+1*0*1+a*0|4+1g*0*1+h*0|4+1t*0*1+14*0|4+2p*0+7*0*1+c*0|2+l*0+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JeNMdVeeno3pccxKprAcijQynWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O255d9PXloxUKKxTuI9cWYjHnRe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# while案例 : 计算1-100之间所有偶数的累加之和\ntotal = 0 # 记录累加之和\ni = 1 # 循环开始数字\n\nwhile i <= 100:\n    if i % 2 == 0: # 偶数\n        total += i\n    i += 1\n\nprint(f\"1-100之间的偶数的累加之和: {total}\")"
+   },
+   "runs": {
+    "0": "*0*1+u*0|1+1*0+a*0*1+8*0|1+1*0+6*0*1+8*0|3+i*0+j*0*1+4*0|1+1*0*1+8*0|3+n*0+y"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ETX8dOkpMoMPRoxXOcFcdWYonNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "while循环是通过条件表达式，来控制是否要进行下一次循环的。如果条件表达式为True，则执行循环体中的语句；如果条件表达式为False，则结束循环。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "GOdKdpRGUogz0AxWeRLc9FJen6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "介绍：结构模式匹配就是用一个清晰的 模板 去精准的匹配数据的结构和内容，匹配成功则执行相应的操作。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+f*0*1+2*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HctfdNSr1org2cxiDo3ckbzJnUg": {
+   "type": "bullet",
+   "children": [
+    "NTBqdLdK0oCa9rx6jJtcYuknnTg",
+    "P4NId9sceoPo2GxyFUjcFsTrnxc"
+   ],
+   "align": "",
+   "text": {
+    "0": "match模式匹配的应用场景?"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LB4jdZrCroJcEixSaRNcAb7jnne": {
+   "type": "bullet",
+   "children": [
+    "UlJKdBW97otb5rxY0PTcK4ISnzc",
+    "AOnOdT8JDoD0kYxfKi0cJY4lnXg",
+    "NbIudAOfKonzdvxX21Tcv5m4nRe"
+   ],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xn7Nd9Cfqo3v41x7SNjcsH80nCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RqS1dGtAcoDUrrx5Scec3hp7n6b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例1: 根据用户输入的年份, 判断这一年是闰年还是平年(非整百年份, 且能被4整除的年份是闰年; 整百年份(如 1900、2000) 必须被400整除才是闰年)\nyear = int(input(\"请输入需要判定的年份: \"))\n\n# 如果是 非整百年份, 且能被4整除 就是闰年 ; 整百年份, 必须被400整除 也是闰年\nif (year % 100 != 0 and year % 4 == 0) or (year % 400 == 0):\n    print(f\"{year} 是闰年\")\nelse:\n    print(f\"{year} 是平年\")"
+   },
+   "runs": {
+    "0": "*0*1+2b*0|3+10*0*1+1a*0|4+2l*0+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RxgTd2hlxo1zrPxMhaBcTJx3nfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "W2bUd4lDnoc5PvxGp0jcbh9Pntg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "规划好循环终止的条件，否则将无限循环（死循环）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "BGEndvSGAoJI0xx1qSTcdMbHnmf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果 数字 < 0，则为负数 。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "J1W8d5nJ4o3L7wxtQdNc5dWSnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JOYmdC8cYocT58xf4qdcsbqAnXc": {
+   "type": "callout",
+   "children": [
+    "Ny0RdTxagoxN2Ux367ncTvzSnjb",
+    "MMtVdD9wTomX1bxOSq5cxDfknee",
+    "RXFvd9lUKoY8qdxT9gHcauLbnrf"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "MpK7d3r2ZoyWaNx2s4Lc0S2jnfd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1： 计算 1 - 100 之间的所有奇数之和。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "HufsdpV9wolUI9xsjKGc6FUAnFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JjxrdiZ94oYCbLx8GlVckv3yn4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：输入账号密码后登录B站"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MKVHdUFFRo8naMxVpbvc4mcXnnN": {
+   "type": "callout",
+   "children": [
+    "Nf0UdsvJyoclQ3xa2G9ccWfMnCZ",
+    "DnT1d0LHcoIR4dxzqQfcWGBJn4d"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "DxZLdcKx7o9gYvxDIm4cQ7SVnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F2WOdxmSbo0jHaxCRVHcm4R0nUg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Vdy6dgkgVoOAUUxuZcnclBnWnyc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "ZYfkdIFL2oy2CTx2gUycOxPUnfg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LYsJdWQraojZhjxH34ucd04Inrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述案例的功能，我们已经实现了。那接下来呢，我们再回过头来思考一下我们刚才实现的这个案例，那么其实我们在登录的时候，要么登录成功，要么登录失败，也就是说，这两个分支其实就是二选一。 如果用户名和密码都正确，登录成功；否则，登录失败。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "NUrWd8xC9oMvlfxvjnBcZmo5nzy": {
+   "type": "text",
+   "children": [
+    "QurudsIgioYA65x6awmctY1Jnug"
+   ],
+   "align": "",
+   "text": {
+    "0": "需求：实现一个计算器，可以实现+ - * / 运算，用户输入需要运算的两个数以及运算符之后，就可以进行计算。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "XzZndkqumoW8FGxGM1xc3tY8nLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YtmTdCBV4opWMJxQP5scoCxWn4f": {
+   "type": "bullet",
+   "children": [
+    "XxEMdMmBtoSzKQx7gsgcvrR2nRh",
+    "JeNMdVeeno3pccxKprAcijQynWf"
+   ],
+   "align": "left",
+   "text": {
+    "0": "用法1：range(end) -> 获取一个从0开始，到end结束的数字序列（不含end本身）"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2*3+a*0*3+1*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "DFsGdXB0gox0PqxyoODcGvfsnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EKUhdARq9oWYDzxE9accmio2nJb": {
+   "type": "text",
+   "children": [
+    "Cqg1dS46DoKNwVxgemLcTEPanih",
+    "JOYmdC8cYocT58xf4qdcsbqAnXc",
+    "UDO7dcoOvoRxo7xirbRcFw5dnce"
+   ],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "IfwtdMILHopdcixh3a8cdtXPnre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KvvudWEERohlOSx8qyFc77LFnPb": {
+   "type": "bullet",
+   "children": [
+    "QGhAdNEXwo0w3vxdcoCc5JBMnVe",
+    "NmcWdOV8eoZ7QRxiGl2coPHFnkf",
+    "IG7pdqoUDobI6wxj45ncri2an8f",
+    "V8AAdf9imob2QJxCibPcRSoBnih",
+    "HjtvdqTZjoRGUIxwhAbcbcuWnMc"
+   ],
+   "align": "",
+   "text": {
+    "0": "代码演示："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZzgJdnrj2ochlLxow6eceBXInjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "否则为 0 。"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "TykgdbQpzoG6XYxEH2kcDlp1n4f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# while语法结构\n\nwhile 条件表达式: \n    循环体语句1\n    循环体语句2\n    ......"
+   },
+   "runs": {
+    "0": "*0|2+d*0+6*0*1+5*0|3+p*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XR5fdi3QOoVF5rx50mHcFZsDnHd": {
+   "type": "page",
+   "children": [
+    "ELENdDh81oMTrCxOR1ycPF9fnKg",
+    "QycJdisF3oMd5gxLjtUcQJfSn0g",
+    "CssIdPFoJoAYJRxJinRc0uN0nXd",
+    "NuKvdsCJioXaAIx9Fdgc3LOznMb",
+    "WLp1dj2Kro9Yf0xQmeocILv4nSb",
+    "S3z2dmGYZo6THwxCXt0cgvDFnte",
+    "B3PddExbwoODKdx7zxic5UtGntg",
+    "V9RkdlkcJoZPaoxuQOhchL35n7W",
+    "He5ddIGeHohHCfxdWSzcB5SQnJh",
+    "DPU5dXCTmo5tQyxprcEcmbRKnRf",
+    "VdBSdjx7oo1YagxsZPpcI7jOnwi",
+    "WWedd1FRCoY39tx4g9DcAn4Bn1e",
+    "BjgwdJWytopy69xRSRFc2pdsn5f",
+    "FeaXdhEAvohQ3xxsKbPcz3xEnSb",
+    "F31SdZ6cNoBQFnxGG1gccA2vnkc",
+    "YoK3dN1bdolRFVxhyXMcSwWcnzb",
+    "F2WOdxmSbo0jHaxCRVHcm4R0nUg",
+    "EyLZdt3GroTJdrxBVOscek1rn8d",
+    "L3rXd1innoEZjoxHWjmc5YGynQg",
+    "BLUEdE0Yro7D0Nx1638cXyODnph",
+    "MVLtddeaQoGjO0xlKpvcycZUndc",
+    "A2mLd74E4oLOS4x5YJ0cvXoLnB8",
+    "X222dUBbjoFb0PxO8CacmLhznpd",
+    "XzZndkqumoW8FGxGM1xc3tY8nLb",
+    "JjxrdiZ94oYCbLx8GlVckv3yn4e",
+    "B21hdUmmKo4ETVxPQdLcxppUnqd",
+    "BXjUdsJUvodsiGxST5McxwOxnwc",
+    "Ionmd9Ol4oawRWx8mBfc26XYnnc",
+    "AKmFdgWHfoevIpxQyrsc5q0Untb",
+    "N4rwdaRy6opthBxXgRCc0Fpwnkh",
+    "JSQbd7dGeo3d7fxjUNgcbgCDnie",
+    "UBktd6rXhomZcJx00qGcBMAKnTf",
+    "PrIGdsgEsoJkXfxjp7WctKidn6h",
+    "OXjDdDwsnot2KCxiDyCcOIBCnLh",
+    "LYsJdWQraojZhjxH34ucd04Inrg",
+    "AZBYdGVRJoBmGCxXQ5gcD9XFnwf",
+    "Xn7Nd9Cfqo3v41x7SNjcsH80nCc",
+    "UWgGd1KIloGjc5xVRyZc3AAQnhb",
+    "Wig7dk4wRoyMkOxMh2ScHkdWnzg",
+    "GnjXdPJzOoFq3JxrqOpcY8qQngc",
+    "Lfngdt0dGo9sCAxDMAPcdLm1nGf",
+    "HKwGd23FLoquYHxI6uscw1xonVb",
+    "XyitdZbZLo5fWMxHYJHcXNW6nke",
+    "KQxIdGlksoyBWix7hxacNhX6nJf",
+    "JsRodwMFaoQIbPxuhoMcETnKnBG",
+    "JQ35dAgysoNw20x4nRRcwwF9nvd",
+    "OtawdVvyUoiTXcxWNzgcsY1Kndd",
+    "UjgndLXHAoMzmxxRsMGcShQknF2",
+    "OJh5dQ6yEo625mxpCdvcQNXSnaf",
+    "RqS1dGtAcoDUrrx5Scec3hp7n6b",
+    "J1W8d5nJ4o3L7wxtQdNc5dWSnwf",
+    "FD2vdHWSfo8p8XxGiTecnT2ongf",
+    "NMj0dqGvko9LJ5xbRkXcAghtnae",
+    "Vktjde2DIo0FwVxQUqNcZG4enpb",
+    "D4LydPj32oiE7mxah5YcAKvOnkd",
+    "FECCdGzaiohbwuxpXB7c9DjenDh",
+    "XQY7dOu9BoyULuxnLwAcTERPnFe",
+    "HLfqd9eyOoQ7JtxPOI5ceYoVnLh",
+    "WP88d3Rq8ogISgxPEmKciwAWnVg",
+    "Xo5odzlynosvQex9fzscHGCGner",
+    "EUxUd7c1Wop0NcxApEZcPdZSnDb",
+    "O3a0dhxdgow3qHxmr0ec87PJnDg",
+    "XU69dB4wWoxJWqxPGTYcfoWSnlb",
+    "Yjuud6peAo1BeOxmZsscPVlFnDh",
+    "QlnCdm59GoeolrxhGXccJ9Upnsb",
+    "RTyMdtwdXoY28VxUaoOcqeF6nyh",
+    "MVfPdAb7nozH9cxaB6TcshNbnHh",
+    "M22idW0EmodJIxxgdjQcbkrgnub",
+    "DXYLduVuRoSJqPxE3pPc6gKonHg",
+    "ZlFTdENNeofebMx3RNMcScIXn2d",
+    "MUFFd0pKgoVfSDxCGD4c7iFNndf",
+    "YKMddZQcHo8K3hxSJYYch26unEc",
+    "EKUhdARq9oWYDzxE9accmio2nJb",
+    "L5EqdbCkZo2CTgxjg3Mc7ucFnxd",
+    "To2tdmJqJoiZ7DxSnjqc34apnrd",
+    "I0DldpsKoogRrAx6W21c91lln9d",
+    "RpoIdLlwYokqP0xrZhGciduTnke",
+    "DSvtdbok1oeSjbxs8wQcCQKenRr",
+    "GOdKdpRGUogz0AxWeRLc9FJen6f",
+    "P3wvdzsQZo8CkUxJyf6cAGrVnUh",
+    "KGLTd5uiLoNqo2xdLoUcXrL5nvc",
+    "AwVmdhPR0oWudyxSpEPchzCQnLc",
+    "OjKddu5nMogKi8xWuh2cimKBndh",
+    "NUrWd8xC9oMvlfxvjnBcZmo5nzy",
+    "WJLSd0ZGGoxzYKx7nkecoqQbnxc",
+    "Hd5IdpoNzoAKbUxa4RPcGbZlnsf",
+    "Iy7Zd2YbroROfzxheQMch3Yrnih",
+    "AdILd5usBoIEtGx6BFucf4N4n1g",
+    "Ny29dZdHro7mO6xw1GNcuLSMnSe",
+    "YejbdTm43o3KXUxQmIscs5ClnHg",
+    "KZ6OdJdYRoZkzlxcv5ycEkxAnJe",
+    "EEtod2fjHo5oPBxhyNEcjUaen0c",
+    "X63pdt02vomDnqxI21fcWf20nwB",
+    "QjRcdm4NqodAosxn6boc58uZnyd",
+    "GPK1dzP7to9qFDxkAe8cIGHznXb",
+    "RcLHdctmdoyjSWxZ9zAcOSL8nlg",
+    "OYhjd7YsMoFc4wx1LjVcoTjtnHc",
+    "EDhqdadqJoJEN7xtgZXc4t03n0e",
+    "ETX8dOkpMoMPRoxXOcFcdWYonNf",
+    "GLFMd5Kl3o4WawxZeT8c8Afxnid",
+    "MCCIdA6GZoTOQExCirzcVvckndf",
+    "SGZjdQcKJo4oIPxO7rvcjIuGnCD",
+    "RP0UdOLe4o0977xS1LAc74AInWf",
+    "UBKvdnn5ro9PcgxRXIlcYAmBnuR",
+    "KvvudWEERohlOSx8qyFc77LFnPb",
+    "RxgTd2hlxo1zrPxMhaBcTJx3nfb",
+    "Cg8LdYafrotTRox8gcgcFSlznce",
+    "WrkedP74coJifOx50vMcS3ZnnPf",
+    "YRVmdtdhyocJB5xQevjcbEemnef",
+    "NGmgd5nULo8DBqxKWgQcOeSln9c",
+    "PUP2dc84CozdTOx3yo8cEE4Mnhc",
+    "Sb3pdZSqiojYdoxYqsjctiHWn2e",
+    "O255d9PXloxUKKxTuI9cWYjHnRe",
+    "LydOd4zjkoiWhQxKCi7cM1mBnrJ",
+    "XoImdHk3ZoCZjAx0f06c6539nGb",
+    "Vdy6dgkgVoOAUUxuZcnclBnWnyc",
+    "J9Bvdap2Go66NFx0VFJcsusInPh",
+    "PPaRdgtmQoXXEkxCIReciqdynIb",
+    "XVvqdQ3SCo2Ds6xHsMjctbGBngc",
+    "BEvgdndU4o4oJZx1CTmcJq2Antf",
+    "JV93duEh9ouKf4x9Bn8cjM78nah",
+    "ZYfkdIFL2oy2CTx2gUycOxPUnfg",
+    "XPCddyMCaoPUsixcVmEciqlYnde",
+    "Ctdxd4nhaousU3xX7mLc9ZOUnFb",
+    "S0jOdMBHLo0cfOxvmeucNUqwnFf",
+    "ZJmUdCK9FovMOAxlAbucGtNCn3J",
+    "KPUJdoAacoStyvxKsJUciHdVnib",
+    "MzPqdSGhto9GE8x9imvc9UeLnce",
+    "LgqodqET3oxqyFxocy1cyWEWnet",
+    "XDGKdOWFgoE3OAxEUWpcw59enEd",
+    "XaD9dnBg8oP6Imx0HEncNa6InfS",
+    "SmBTdga34oQM5YxnI01cRvxPnXf",
+    "UjbPdp2mDoZNSJxNmVPcMy5RnEg",
+    "LwUrdWxDpoxwncxzsmzcHuHWndd",
+    "JcGDdVGsoonf4cxp0d7c0Atsnsg",
+    "DH7RdRvGQoEpvsxD56hcyzA5nmg",
+    "ILIpdQ8KNoWisyxpBixcLUGsn0e",
+    "MpK7d3r2ZoyWaNx2s4Lc0S2jnfd",
+    "HhXkdy0sKocWT1x7aFtc2CYXnUe",
+    "K2kEdlyAvoE2nLxOsZgcWSOWnSe",
+    "HufsdpV9wolUI9xsjKGc6FUAnFg",
+    "WlTbdLsp9o1vzVx0CqIcLW4jnDe",
+    "OLpid6EixoCg8ixD2vLc7jpdnUb",
+    "LvwddOkwVoAUIexZ2nFc0GOxnKH",
+    "MKVHdUFFRo8naMxVpbvc4mcXnnN",
+    "HcHddKrWmoRPZgxoQq0cK8D9nOf",
+    "Dym2d9eA4o9vprxGMwec5gDFnHm",
+    "XTGud5TchomlyOx6AfzcVPKqnAb",
+    "R7AAdhclloedpRxWHiTcWhuDnQe",
+    "M16ldGUidoFXNtxKl7DccXxxngf",
+    "ThPTdKsiHoSNPzx67g7chFLbnie",
+    "BC8Qdu9fQoE7WMxswhLc4LJnnXb",
+    "HANSdmPyUosok0xeXbHcr7bCnmK",
+    "GxHwd2RgpoCcMqxKvCvc1aVrnhf",
+    "P5UCd1ZFronfyaxtqtocCybsn5e",
+    "R3ZkdC9XWowb8tx0pEAcm5uknqf",
+    "OiRFdwX0doY9jwx3XlocqzjSnzg",
+    "TlYidwHOzoEsKQx2PKMcSOr5ntb",
+    "CXRGdE1ToouThexLKVFcoJu7ntb",
+    "RLprdbbCcojdexxbXWZcTTBYnae",
+    "X7p5d8KnoobdJ8xOsVGcoDh1nBh",
+    "Yhp7dRIdhoZzElxBgqccWR9bnpd",
+    "QtuOdR9FroTU9Uxv1zccAUXRnce",
+    "QeWMdFrNgoG7DbxN0vScUPeXn8O",
+    "Odp7dIP89o80DXx6KfyckYgPnZb",
+    "PvCxd4oikoRt0Bx3m3kcpEJ0nMg",
+    "Ru0cdLd82oEIRAxy5jUcqslKnFd",
+    "Z1gLd8IT8oD1nExjtMVcMYrznDc",
+    "QlMBd16hIoSoXgxEi4HcTZOanSc",
+    "Ay4sd3HDjoJ6nBx7B5Ec9SqJnrc",
+    "DtPod3vBKoAaYaxrNTucZ8uvnbb",
+    "SIXqdHz4FoSZ8txLK7YcVWAfnIg",
+    "FDQZd5IchosGKZxT0tecddPQnvd",
+    "H32UdSpMhoybYdx8n2dcmc9pnEg",
+    "UUCjdhww8oxmdPxDttucuVElnbb",
+    "Lh2fd3tkfo4lY3xWhTJcpyztnqf",
+    "OFFJdbnaBokKhUxFg3PckzDanPb",
+    "Rdpvd1oFVoojB8xDQQac8mudnjc",
+    "XK3dd6lmUoTdMtxR5LfcHhPbnMd",
+    "ErKcdYxAVow9KoxJzShcRAKDn1f",
+    "Isp9dLMv3osPajxtUX3cCabvnLh",
+    "KlyldbTRLoCij2xFiT4cxA25n9g",
+    "Us1Rd4iCXo7IrPxCsAzcEaeEn0e",
+    "LsTWdG6Meo7sctxrBjAcp4aPnP1",
+    "WgAIdSN12oAyEPxVpgbcpIJUnpg",
+    "TzD4dVSNLogb23xUhBXcqYoUnTw",
+    "RfQKduc14oIGJIxOk5ucPOoxnHg",
+    "AWa5d7ny6oczOMxxGJZc1fQEnLd",
+    "CRnddUA2lopmiSxLZjxcnKbfngc",
+    "AzmLdxaoSoDkKwxQHuqcaZttnfg",
+    "KFcQdTHcBo8xiTxNVHrczsuynwh"
+   ],
+   "align": "",
+   "text": {
+    "0": "第二章-Python-流程控制语句"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "AHjidT7jbo3faNxnN3Ucw2Prncf": {
+   "type": "bullet",
+   "children": [
+    "P2dedG4t2ojeQexideIcVVGSn8g",
+    "Lkcad7ffVosFvlxKz0KcWrR4nKh"
+   ],
+   "align": "left",
+   "text": {
+    "0": "用法3：range(start,end,step) -> 获取一个从start开始，到end结束的数字序列，step步长（不含end本身）"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2*3+l*0*3+1*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "GXxAdpLFeoTb5mxuxvecyFRin3g": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# while语法结构\n\nwhile 条件表达式: \n    循环体语句1\n    循环体语句2\n    ......\nelse:\n    条件为False，循环正常结束时执行"
+   },
+   "runs": {
+    "0": "*0|2+d*0+6*0*1+5*0|5+16*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PrIGdsgEsoJkXfxjp7WctKidn6h": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# if案例: 结合前面学习的输入输出及if条件判断的知识，完成B站登录功能的实现（正确账号和密码为 18888888888/666888）\n# 正确的账号和密码\nok_account = \"18888888888\"\nok_password = \"666888\"\n\n# 1. 接收用户输入的账号和密码\naccount = input(\"请输入您的B站账号: \")\npassword = input(\"请输入您的B站密码: \")\n\n# 2. 判断账号和密码是否全部正确, 如果都正确, 则登录成功, 进入B站首页\nif account == ok_account and password == ok_password:\n    print(\"登录成功 ~\")\n    print(\"进入B站首页 ~\")\n\n# 3. 判断账号和密码是否有错误的, 如果有任何一个错误, 则登录失败, 提示错误信息\nif account != ok_account or password != ok_password:\n    print(\"登录失败 !\")\n    print(\"账号或密码错误 !\")"
+   },
+   "runs": {
+    "0": "*0*1+1y*0|1+1*0*1+a*0|4+1g*0*1+h*0|4+1t*0*1+14*0|5+2q*0*1+18*0|3+22*0+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QycJdisF3oMd5gxLjtUcQJfSn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J9Bvdap2Go66NFx0VFJcsusInPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "while循环是通过条件表达式的运算结果来控制是否要进行下一次循环的。 而for循环，本质是一种轮询遍历机制，可以对一批内容进行逐个处理。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "UxXHdHWCsoPfQmxI43xcvPxhnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gak9dIADIoIZXAxoa8pcd7eonng": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "for循环：用于对一个已知的数据集进行遍历或已知次数的循环。（关注的是遍历每一个元素）"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "R7AAdhclloedpRxWHiTcWhuDnQe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UBktd6rXhomZcJx00qGcBMAKnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "WlTbdLsp9o1vzVx0CqIcLW4jnDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2：计算 100 - 500 之间所有3的倍数的数字之和。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "HhXkdy0sKocWT1x7aFtc2CYXnUe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 计算 1 - 100 之间的所有奇数之和。\ntotal = 0\nfor i in range(1, 101):\n    if i % 2 == 1:\n        total += i\nprint(\"1 - 100 之间的所有奇数之和为: \", total)"
+   },
+   "runs": {
+    "0": "*0*1+n*0|5+21*0+10"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KQxIdGlksoyBWix7hxacNhX6nJf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "if 要判断的条件:\n    条件成立时, 要执行的操作1\nelse:\n    条件不成立时, 要执行的操作2"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0|3+r*0+j"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NmcWdOV8eoZ7QRxiGl2coPHFnkf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# while 循环 : 打印10遍 \"人生苦短, 我用Python~\"\ni = 0\nwhile i < 10:\n    print(\"人生苦短, 我用Python~\")\n    i += 1\nelse:\n    print(\"循环正常结束\")"
+   },
+   "runs": {
+    "0": "*0*1+10*0|2+7*0+6*0*2+6*0|1+2*0+4*0*3+o*0|1+1*0+4*0*3+6*0|2+7*0+4*0*4+f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "X4bwdFQV5otXNYxtHM3c39Ejnkc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "+="
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "AOnOdT8JDoD0kYxfKi0cJY4lnXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从上到下依次和case后面的值进行匹配，匹配正确，就执行对应的语句"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "B3PddExbwoODKdx7zxic5UtGntg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那通过分析大家可以看到，这里是不是有两个分支啊，要么执行A，要么执行B，那这里呢就涉及到条件判断了。 "
+   },
+   "runs": {
+    "0": "*0+18*0*1*2+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "GnjXdPJzOoFq3JxrqOpcY8qQngc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：如果条件成立，则执行操作1；否则，就执行操作2"
+   },
+   "runs": {
+    "0": "*0*1+3*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZJmUdCK9FovMOAxlAbucGtNCn3J": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义要遍历的字符串\nmessage = \"Hello-Python\"\n\n# 遍历字符串,并处理\nfor i in message :\n    print(i)\nelse:\n    print(\"循环结束\")"
+   },
+   "runs": {
+    "0": "*0*1+b*0|1+1*0+a*0*2+e*0|2+2*0*1+b*0|1+1*0*3+4*0+2*0*3+a*0*4+1*0|1+2*0+4*0*3+5*0|1+4*0*3+4*0|1+2*0+4*0*3+5*0+1*0*2+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "4": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HHxbdZlcgopNJqxn1DacGtTxn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HKwGd23FLoquYHxI6uscw1xonVb": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "RLprdbbCcojdexxbXWZcTTBYnae": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 打印一个长度为m，宽度为n的长方形\nm = int(input(\"请输入长方形的长度: \"))\nn = int(input(\"请输入长方形的宽度: \"))\n\nfor i in range(n): # 控制宽度(行)\n    for j in range(m): # 控制长度(列)\n        print(\"*\", end=\"  \")\n    print()"
+   },
+   "runs": {
+    "0": "*0|7+4s*0+b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WgAIdSN12oAyEPxVpgbcpIJUnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QlMBd16hIoSoXgxEi4HcTZOanSc": {
+   "type": "image",
+   "align": "center",
+   "src": "8334950d7c35f3bd4405ace6.webp",
+   "width": 1467,
+   "height": 549,
+   "caption": {}
+  },
+  "FDQZd5IchosGKZxT0tecddPQnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I0D5dQqrMowOMyxTf79c2PtEnsf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "系统随机生成一个随机数 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "QeWMdFrNgoG7DbxN0vScUPeXn8O": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 需求：打印99乘法表"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GozzdLgcBoeNA8xvdMhc4hg9ntf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "正确的用户名和密码为admin/666888 、zhangsan/123456、taoge/888666"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "Ru0cdLd82oEIRAxy5jUcqslKnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KEgQdWMz9oDLgTx5Wy2cQ9ZAnlg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "登录成功：输出 \"登录成功，进入B站首页~\""
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "CXRGdE1ToouThexLKVFcoJu7ntb": {
+   "type": "image",
+   "align": "left",
+   "src": "294edd6daa0aafe02eab4eb3.png",
+   "width": 433,
+   "height": 240,
+   "caption": {}
+  },
+  "DjuVdtVxDovEuMx5IFlcFcrPnJh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "不能够单独书写，只能出现循环中，表示中断本次循环，直接进入下一次循环。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "F98ldvOTTobVt7xOkN3cs1dMn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XK3dd6lmUoTdMtxR5LfcHhPbnMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KlyldbTRLoCij2xFiT4cxA25n9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OFFJdbnaBokKhUxFg3PckzDanPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RkQad06jsonSgGxz6bQcv4vBn1f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "输入的用户名和密码不能为空！"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "TlYidwHOzoEsKQx2PKMcSOr5ntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：打印一个长度为m，宽度为n的长方形"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "MJT7dmBj7oE7k3xVRZOcpcKenKd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "如果猜错，系统给出提示是猜大了，还是猜小了，然后继续输入猜的数字"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "QWnwdYBbGooeMtxxkLuc2MVmnnc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "如果猜对，系统自动退出，游戏结束"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "RfQKduc14oIGJIxOk5ucPOoxnHg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import random\n\nrandom_number = random.randint(1, 100)"
+   },
+   "runs": {
+    "0": "*0|2+f*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EO0PdQvxfoWEPwxwJpccUay6nVf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "用户根据提示猜数字，并将所猜的数字输入系统"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Lh2fd3tkfo4lY3xWhTJcpyztnqf": {
+   "type": "bullet",
+   "children": [
+    "GozzdLgcBoeNA8xvdMhc4hg9ntf",
+    "YL6odi9UFoII6kxlzGXckzHcnic",
+    "RkQad06jsonSgGxz6bQcv4vBn1f",
+    "KEgQdWMz9oDLgTx5Wy2cQ9ZAnlg",
+    "FpPodpkGzokVsDxzt0zcYobCn7f"
+   ],
+   "align": "",
+   "text": {
+    "0": "细节："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "OsXOdORWjoT85xxd8BZcRhmvnAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z1gLd8IT8oD1nExjtMVcMYrznDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后紧接着，我们再来看看输出时，每一个单元格中有两个数字，第一个数字表示的是当前是第几列，第二个数字，表示当前是第几行。通过我们刚才上面的演示，大家可以看到外层循环用来控制行，内层循环用来控制列。"
+   },
+   "runs": {
+    "0": "*0+2q"
+   },
+   "styles": {}
+  },
+  "LsTWdG6Meo7sctxrBjAcp4aPnP1": {
+   "type": "bullet",
+   "children": [
+    "I0D5dQqrMowOMyxTf79c2PtEnsf",
+    "EO0PdQvxfoWEPwxwJpccUay6nVf",
+    "MJT7dmBj7oE7k3xVRZOcpcKenKd",
+    "QWnwdYBbGooeMtxxkLuc2MVmnnc"
+   ],
+   "align": "",
+   "text": {
+    "0": "需求：猜数字小游戏"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Odp7dIP89o80DXx6KfyckYgPnZb": {
+   "type": "image",
+   "align": "center",
+   "src": "f1476171dd56de4c625652c5.webp",
+   "width": 1465,
+   "height": 405,
+   "caption": {}
+  },
+  "X7p5d8KnoobdJ8xOsVGcoDh1nBh": {
+   "type": "callout",
+   "children": [
+    "F98ldvOTTobVt7xOkN3cs1dMn4b",
+    "LdMXdllEgoCZEPxfOGzcvYZrnwz"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "OiRFdwX0doY9jwx3XlocqzjSnzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码演示："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AWa5d7ny6oczOMxxGJZc1fQEnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ay4sd3HDjoJ6nBx7B5Ec9SqJnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FpPodpkGzokVsDxzt0zcYobCn7f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "登录失败：输出 \"用户名或密码错误, 请重新输入!\""
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LdMXdllEgoCZEPxfOGzcvYZrnwz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "print(\"*\", end=\"  \") 中end参数的作用是指定print()函数在输出完内容后，结尾添加什么字符，默认为 \\n，表示输出完毕后换行，如果不想换行，就可以自己指定end参数 （比如每一次输出后，结尾增加两个空格）。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+2*0*1+3*0+8*0*1+7*0+n*0*1+2*0+p*0*1+3*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AzmLdxaoSoDkKwxQHuqcaZttnfg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n需求: 猜数字小游戏\n    1.系统随机生成一个随机数   ---> random.randint(1,10)\n    2.用户根据提示猜数字，并将所猜的数字输入系统\n    3.如果猜错，系统给出提示是猜大了，还是猜小了，然后继续输入猜的数字\n    4.如果猜对，系统自动退出，游戏结束\n\"\"\"\nimport random\n\nrandom_num = random.randint(1,100)\n\nwhile True:\n    num = int(input(\"请输入您所猜的数字: \"))\n\n    if random_num > num:\n        print(\"对不起, 您猜的数字小了, 请重猜~\")\n    elif random_num < num:\n        print(\"对不起, 您猜的数字大了, 请重猜~\")\n    else:\n        print(\"恭喜您猜对了 ~\")\n        break\n\nprint(f\"本次生成的随机数是: {random_num}\")"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+a*0|1+1*0*1+19*0|1+1*0*1+r*0|1+1*0*1+12*0|1+1*0*1+m*0|1+1*0*1+3*0|g+7o*0+x"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Isp9dLMv3osPajxtUX3cCabvnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TzD4dVSNLogb23xUhBXcqYoUnTw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们需要随机生成一个数字，可以使用random这个模块来生成，基于如下代码，就可以生成一个指定区间范围内的随机数。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "ErKcdYxAVow9KoxJzShcRAKDn1f": {
+   "type": "callout",
+   "children": [
+    "OsXOdORWjoT85xxd8BZcRhmvnAc",
+    "Vp4QdrTlFoKjCCxYDhictSLynRg",
+    "BOjxdXtaSozCImxhvhzcmXmfnqb",
+    "GHK3dcaPIoksBixiPrgce3bznXf"
+   ],
+   "emoji_value": "1f308",
+   "align": "left"
+  },
+  "Tr4kd1UevoaEYzxUX1bc0NZUnxY": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "不能够单独书写，只能出现循环中，表示结束、跳出的意思。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "PvCxd4oikoRt0Bx3m3kcpEJ0nMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到这个99乘法，是一行一行、一列一列的，其实就类似于是一个表格，只不过是一个不规则的表格。 那接下来，我们在输出的时候，就可以一行一行的输出。  通过观察，我们可以看到那一共有9行，9列。"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "Rdpvd1oFVoojB8xDQQac8mudnjc": {
+   "type": "bullet",
+   "children": [
+    "YfTLdtDgDoGCYyxuBZ6cZzF9nOd"
+   ],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "SIXqdHz4FoSZ8txLK7YcVWAfnIg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 打印 99 乘法表。\nfor i in range(1, 10):\n    for j in range(1, i + 1):\n        print(f\"{j} * {i} = {i * j}\", end=\"\\t\")\n    print()"
+   },
+   "runs": {
+    "0": "*0*1+c*0|4+2u*0+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YfTLdtDgDoGCYyxuBZ6cZzF9nOd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\"\"\"\n    案例1:  根据输入的用户名密码执行登录操作，具体要求如下：\n        1. 正确的用户名和密码为admin/666888 、zhangsan/123456、taoge/888666\n        2. 输入用户名和密码进行登录，直到登录成功，程序结束运行; 如果登录失败，则继续输入用户名和密码进行登录\n        3. 输入的用户名和密码不能为空！\n        4. 登录成功：输出 \"登录成功，进入B站首页~\"\n        5. 登录失败：输出 \"用户名或密码错误, 请重新输入!\"\n\n    关键字:\n        break: 只能够出现在循环中, 表示结束、跳出循环的含义 (break跳出循环时, while后面的else中的代码将不会执行)\n        continue: 只能够出现在循环中, 表示中断本次循环, 直接进入下一次循环\n\"\"\"\n\nwhile True:\n    # 1. 接收输入的用户名和密码\n    username = input(\"请输入正确的用户名: \")\n    password = input(\"请输入正确的密码: \")\n\n    # 2. 校验: 输入的用户名和密码不能为空！\n    if username == \"\" or password == \"\":\n        print(\"输入的用户名和密码不能为空！请重新输入\")\n        continue # 结束当前循环, 直接进入下一轮循环\n\n    # 3. 判断用户名和密码的正确性, 执行登录操作\n    if username == \"admin\" and password == \"666888\":\n        print(\"登录成功，进入B站首页~\")\n        break # 跳出循环\n    elif username == \"zhangsan\" and password == \"123456\":\n        print(\"登录成功，进入B站首页~\")\n        break  # 跳出循环\n    elif username == \"taoge\" and password == \"888666\":\n        print(\"登录成功，进入B站首页~\")\n        break  # 跳出循环\n    else:\n        print(\"用户名或密码错误, 请重新输入!\")"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+y*0|1+1*0*1+1r*0|1+1*0*1+1p*0|1+1*0*1+p*0|1+1*0*1+x*0|1+1*0*1+11*0|2+2*0*1+8*0|1+1*0*1+22*0|1+1*0*1+1c*0|1+1*0*1+3*0|3+e*0+4*0*1+g*0|1+1*0*1+4*0|3+1w*0+4*0*1+n*0|1+1*0*1+4*0|2+22*0+h*0*1+j*0|2+2*0*1+t*0|1+1*0*1+4*0|2+27*0+e*0*1+6*0|1+1*0*1+4*0|2+2c*0+f*0*1+6*0|1+1*0*1+4*0|2+29*0+f*0*1+6*0|1+1*0*1+4*0|1+6*0+x"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DtPod3vBKoAaYaxrNTucZ8uvnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GHK3dcaPIoksBixiPrgce3bznXf": {
+   "type": "bullet",
+   "children": [
+    "DjuVdtVxDovEuMx5IFlcFcrPnJh"
+   ],
+   "align": "left",
+   "text": {
+    "0": "continue关键字的作用 ?"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KFcQdTHcBo8xiTxNVHrczsuynwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Vp4QdrTlFoKjCCxYDhictSLynRg": {
+   "type": "bullet",
+   "children": [
+    "Tr4kd1UevoaEYzxUX1bc0NZUnxY"
+   ],
+   "align": "left",
+   "text": {
+    "0": "break关键字的作用 ?"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UUCjdhww8oxmdPxDttucuVElnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：根据输入的用户名密码执行登录操作"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "YL6odi9UFoII6kxlzGXckzHcnic": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "输入用户名和密码进行登录，直到登录成功，程序结束运行; 如果登录失败，则继续输入用户名和密码进行登录"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "Yhp7dRIdhoZzElxBgqccWR9bnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CRnddUA2lopmiSxLZjxcnKbfngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终完整代码如下:"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GxHwd2RgpoCcMqxKvCvc1aVrnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就和钟表比较类似：分针转动一格，秒针得转动一圈； 分针再转动一格，秒针再转动一圈。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "QtuOdR9FroTU9Uxv1zccAUXRnce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R3ZkdC9XWowb8tx0pEAcm5uknqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Us1Rd4iCXo7IrPxCsAzcEaeEn0e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例2"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "BOjxdXtaSozCImxhvhzcmXmfnqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "H32UdSpMhoybYdx8n2dcmc9pnEg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例1"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "P5UCd1ZFronfyaxtqtocCybsn5e": {
+   "type": "image",
+   "align": "left",
+   "src": "0126f046d3b73e06f895eef6.webp",
+   "width": 260,
+   "height": 259,
+   "caption": {}
+  }
+ }
+}

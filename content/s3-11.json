@@ -1,0 +1,7102 @@
+{
+ "page": "XJpidOgbpoIOf2xxIn8cCP2Nnnh",
+ "blocks": {
+  "doxcnVINW791gkRk9NrYMa8yEre": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnVsYaBSIC8U6TBqsbVbR1nc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "reducer:本质就是一个函数，这个函数接收原本的数据，和新数据，返回整合后的结果"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnh1xkISl42pPRcfh6ObymNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种人工定制的工作流特点是稳定可靠（Reliable），你不管执行多少次，流程一定是这样，不会出现意外情况。但是它缺乏自主智能（Agentic），距离真正的智能体相差甚远。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+e*0+w*0*1+d*0+d*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjKMi5HcczG4Bpra1mQF6Th": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "边类型"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn2VsZ7Qdz9H7cBScglsIuRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1JCrEZVz3zuMU7iVTDYp5g": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnRLiUpoqArgxH0DaIL40Ewe": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "node_a is running, nodes: []\nnode_b is running, nodes: ['a']\nnode_c is running, nodes: ['a']\nnode_d is running, nodes: ['a', 'b', 'c']\n{'nodes': ['a', 'b', 'c', 'd']}"
+   },
+   "runs": {
+    "0": "*0|4+3r*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnuF2svkqB1ta9oBqICY7pvc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "普通边（Normal Edge）"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnzGLzsX4ohgrdCez6bX8pyi": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HITL"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnKcAWZkhKoooSycrBltRfuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTHgkADrgzFfRz0xP1VdcEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成的图结构："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnXFMzyqmCn8DhgZsE4Zfr2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnbgsVjmkny2Zc9F1iZdoUFf": {
+   "type": "bullet",
+   "children": [
+    "doxcnfDRBz6OcLrqvoniEoResBg",
+    "doxcnwSTj4gVD2mFbjEtX2U7bYg",
+    "doxcn1oOeclnJeaGlZdilH54c9g",
+    "doxcn4yLCld7K75Omb4rUxmP6bh"
+   ],
+   "align": "",
+   "text": {
+    "0": "LangChain：便捷开发AI应用的框架，提供了开发AI应用的各种统一API"
+   },
+   "runs": {
+    "0": "*0*1+9*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnfDRBz6OcLrqvoniEoResBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一的LLM调用"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn8AS8QE22pLqug5Kx23Zhog": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "router的返回值决定下一节点"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnhoUxwFVW5mTh5F3emJYLch": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "add_conditional_edges(node_a, router, mapping)"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLpkWcvk809O1wQJ6K6GRmL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnP0YQpCmWIVHluK21wLkNdh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "故障恢复：即便是程序异常中止，也可以随时恢复到失败节点继续执行。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnV5Zzpgo6Xdogse9x0VWsag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "正如前面所述，LangGraph中包含的核心组件有："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnnhg4AyjTQrAEe4eZ6SK4Rf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "认识LangGraph"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcntNCZnJxYlWoCsTu49GROVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwjBNEcBKDLkC84vyJoXjRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxmdIMawAqorz947Ei75OEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：简单的LLM调用，或者快捷的Agent开发"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn4exZOUA5Y2WHgikdQp0BJf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "State（状态）"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcndcKL0SC2IdGrnLgwqKLbxg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "智能体（Agent）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnzodPFpOKYyEfOdSvnh3T1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说：如果多个Node都更新了State中的同一个字段，默认情况下后执行的Node将覆盖前面Node的更新结果。例如："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnPm23qcZ9zkumEXCxYgT5L5": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "持久记忆：由于Checkpointer可以持久化存储，能方便的拿到历史信息，因此应用还具备了记忆功能。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnQtt4fvzZ4n6WZCNzOntgRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "状态（State）：整个工作流中流转的数据"
+   },
+   "runs": {
+    "0": "*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnXtcdj1gmGAkurg2neYT25e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上案例中每个Node都在修改State的val字段，但最终val只记录了最后一次的值。这就是默认的Reducer行为。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+3*0+6*0*1+3*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcncDSM2t0DzXU9cLkDlSG9Yg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "稳定度与自主控制力"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnqWtKQQXOk3jTXXYoubbjud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而Node返回数据后State的更新处理方式取决于Reducers，而且State中的每个字段都有自己的Reducer。"
+   },
+   "runs": {
+    "0": "*0+p*0*1*2+8*0+j*0*2+7*0+1"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntnx7XmEYw4jHjwbs4w6Avg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCJ7v1UQRBZodsCO4J5DS0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "串行: 整个工作流只有一条路径，路径中的节点按照顺序依次执行"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnL3cZ8vwMgRbWWzndheSc9e": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "LangGraph与LangChain"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnRHDPLgVBoqLcXEh4R3N8Ig": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "链式LLM应用（Chain）"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnVDXFKxNfokwQeOencw9AKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnageE4m1pYrY1PWwESCUrXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwTXS9CiOCILMMn83RQpL3f": {
+   "type": "table",
+   "columns_id": [
+    "coladdab51f-fd2a-4ab3-a6e6-a8501eec0d29",
+    "col2e3be402-8ee8-41a1-89ec-f08edb65efab",
+    "col3c334b5b-7b66-4e14-b574-865aa2a070be"
+   ],
+   "rows_id": [
+    "row7ed08829-1425-4730-840d-a0a43a06bf5e",
+    "row9fa62b09-d82f-4c2b-9927-2a72d47eb69a",
+    "row0599cf37-9bce-44a9-b0ab-d799cc728703"
+   ],
+   "cell_set": {
+    "row0599cf37-9bce-44a9-b0ab-d799cc728703col2e3be402-8ee8-41a1-89ec-f08edb65efab": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnp0MdVhmivGUAl5CKGxeKMf"
+    },
+    "row0599cf37-9bce-44a9-b0ab-d799cc728703col3c334b5b-7b66-4e14-b574-865aa2a070be": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCbQ77m3bCvOlauNYnZ78Cf"
+    },
+    "row0599cf37-9bce-44a9-b0ab-d799cc728703coladdab51f-fd2a-4ab3-a6e6-a8501eec0d29": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnT4X6L6zCtCDUVZURUYDnrg"
+    },
+    "row7ed08829-1425-4730-840d-a0a43a06bf5ecol3c334b5b-7b66-4e14-b574-865aa2a070be": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn63yqNC0cysS3COq4fjztFc"
+    },
+    "row7ed08829-1425-4730-840d-a0a43a06bf5ecol2e3be402-8ee8-41a1-89ec-f08edb65efab": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnxDobvHFrGGGU6r41BLpKfc"
+    },
+    "row7ed08829-1425-4730-840d-a0a43a06bf5ecoladdab51f-fd2a-4ab3-a6e6-a8501eec0d29": {
+     "block_id": "doxcnziCoPQk0CkvZyHxBVReEGg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9fa62b09-d82f-4c2b-9927-2a72d47eb69acol2e3be402-8ee8-41a1-89ec-f08edb65efab": {
+     "block_id": "doxcnUoLhP7UjtzLxHd5nqPSXGf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9fa62b09-d82f-4c2b-9927-2a72d47eb69acol3c334b5b-7b66-4e14-b574-865aa2a070be": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIbrjvsW1hW4aVPtFB86Yih"
+    },
+    "row9fa62b09-d82f-4c2b-9927-2a72d47eb69acoladdab51f-fd2a-4ab3-a6e6-a8501eec0d29": {
+     "block_id": "doxcnxKVHhWMHjaqWKQjTmLnVld",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    }
+   },
+   "header_row": true
+  },
+  "doxcnwWSvaqQ6MMOSjunNLSkJrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "State是图的共享内存数据，贯穿整个执行过程。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnJs5p1oejlH7N3CoSelfpLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRY21vBjg4RkiUUp6rOJ7wE": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnko6ojgHBsHXEtPJZp6Urcc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "      ┌──>  b ───┐\na ────┤          ├────> d\n      └──>  c ───┘"
+   },
+   "runs": {
+    "0": "*0|2+19*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcntrUEHxp34SKdcK2M1fFVmb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义Reducer"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnxOwBBbyxJs6GzbovAVDz0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnyd7GcXQI22Sh8SU2B2t3Wb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "条件边的添加方式如下："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnMdaR2114qmk9bUpsYVgsSh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义State，定义数据结构"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcncXHzdxFUk8DnZrYWUpK3vb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简单来说，LangGraph允许你自己定义Agent内部的工作流（WorkFlow）中的每一个节点（Node）："
+   },
+   "runs": {
+    "0": "*0+t*0*1+3*0+f*0*1+2*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcniOKkTvjb3EkSDFzDzTuipe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "greeting = 'hello, Jack'\n\ndef reducer(old, new):\n    return new"
+   },
+   "runs": {
+    "0": "*0|3+1d*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn9UADs5rtQEB39q64P6mwRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVxBhvis8yzfyNy2oahHSBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：如果并行节点同时修改了State的同一个字段，那么这个字段就必须有自定义的Reducer来处理，否则就会出现冲突，会报错！"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnXmtVfUo44nrYdIhLepuBze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在LangGraph中，工作流由3个基本的要素组成："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnaMM58d7QLBCYQSphyHPPMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行Graph"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcneCo5MqAJ15aG1aCjrSGCSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是：如果字段没有指定Reducer，那默认的Reducer行为就是覆盖。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcniOXTqWlSJD8hBISrpXKMyh": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnrYfuj0BIAdQejPJ4zRD59d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from operator import add\nfrom typing import Annotated, TypedDict\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n\n# =================1. 定义State数据结构和Reducer=================\nclass ParallelState(TypedDict):\n    nodes: Annotated[list[str], add]\n\n# =================2. Node: 定义处理逻辑=================\ndef node_a(state: ParallelState):\n    print(f\"node_a is running, nodes: {state['nodes']}\")\n    return {\"nodes\": [\"a\"]}\n\n\ndef node_b(state: ParallelState):\n    print(f\"node_b is running, nodes: {state['nodes']}\")\n    return {\"nodes\": [\"b\"]}\n\ndef node_c(state: ParallelState):\n    print(f\"node_c is running, nodes: {state['nodes']}\")\n    return {\"nodes\": [\"c\"]}\n\ndef node_d(state: ParallelState):\n    print(f\"node_d is running, nodes: {state['nodes']}\")\n    return {\"nodes\": [\"d\"]}\n\n# ===================3. 创建Graph===================\nbuilder = StateGraph(ParallelState)\nbuilder.add_node(\"a\", node_a)\nbuilder.add_node(\"b\", node_b)\nbuilder.add_node(\"c\", node_c)\nbuilder.add_node(\"d\", node_d)\nbuilder.add_edge(START, \"a\")         # start -> a\nbuilder.add_edge(\"a\", \"b\")           # a -> b\nbuilder.add_edge(\"a\", \"c\")           # a -> c\nbuilder.add_edge(\"b\", \"d\")           # b -> d\nbuilder.add_edge(\"c\", \"d\")           # c -> d\nbuilder.add_edge(\"d\", END)           # d -> end\nparallel_graph = builder.compile()\n\n# =================4.调用Graph，传入默认State值=================\nresult = parallel_graph.invoke({})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0|5+44*0*1+1m*0|4+1z*0*1+1f*0|i+de*0*1+1e*0|6+4d*0+11*0*1+c*0|1+1*0+11*0*1+8*0|1+1*0+11*0*1+8*0|1+1*0+11*0*1+8*0|1+1*0+11*0*1+8*0|1+1*0+11*0*1+a*0|3+11*0*1+1k*0|2+10*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsuARJc0UGp8Ea5MRII119d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import TypedDict, Literal\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n\n\n# =================1. 定义State数据结构================\nclass RouteState(TypedDict):\n    score: int\n    result: str\n\n# =================2. Node: 定义处理逻辑=================\ndef scorer(state: RouteState):\n    score = int(input(\"请输入分数:\"))\n    print(score)\n    return {\"score\": score}  # 模拟评分\n\ndef pass_node(state: RouteState):\n    return {\"result\": \"通过！\"}\n\ndef fail_node(state: RouteState):\n    return {\"result\": \"不通过\"}\n\n# =================3. 定义路由节点，决定下个Node=================\ndef router(state: RouteState) -> Literal[\"pass\", \"fail\"]:\n    \"\"\"根据score决定下一节点\"\"\"\n    if state[\"score\"] >= 60:\n        return \"pass\"\n    return \"fail\"\n\n# ===================4. 创建Graph===================\n\nbuilder = StateGraph(RouteState)                # 1.创建Graph\n                                                # 2.添加节点\nbuilder.add_node(\"scorer\", scorer)                  # 打分节点\nbuilder.add_node(\"pass\", pass_node)                 # 失败节点\nbuilder.add_node(\"fail\", fail_node)                 # 成功节点\n                                                # 3.添加Edge\nbuilder.add_edge(START, \"scorer\")                   # start -> scorer\nbuilder.add_conditional_edges(\"scorer\", router)     # scorer -> router （条件边）\nbuilder.add_edge(\"pass\", END)                       # pass -> end\nbuilder.add_edge(\"fail\", END)                       # fail -> end\ncondition_graph=builder.compile()\n\n\n# =================5.调用Graph，传入默认State值=================\nresult = condition_graph.invoke({\"score\": 0, \"result\": \"\"})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1|1a+17r*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnz44QPKzdMK5E1iE4FSROcc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Conditional Edge"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnT4X6L6zCtCDUVZURUYDnrg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnS6TjIOmd9O3fRxpjNpe91g"
+   ]
+  },
+  "doxcnlRtN1iUfO2XFYon2UPG9O3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上节我们演示的就是串行方式，本节课我们再来看看并行方式，结构如图："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnt5kBZQDFzQEqud4rpgbzbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并且，整个工作流不再是一条直线运行的链（Chain），而是一个像真正工作流那样有分支、有循环的图（Graph）。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+8*0+l*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnQR2shvkK3TrjLbbMC3XLGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcncCQGNMF4DWsr06TUvhd5zf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点：比较繁琐"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnhbU3KsVa06xuHutZNal1Ad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangGraph的作用就是在保持Agent的自主控制程度不变的同时，提高Agent的稳定程度："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnx7n1wCNDNftoH34VIkrjyb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "add_edge(node_a, node_b)"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndLUJvvhYtlUj454MqrYVLG": {
+   "type": "image",
+   "align": "center",
+   "src": "a8d3c80423bdba868fcb52e4.png",
+   "width": 143,
+   "height": 432,
+   "caption": {}
+  },
+  "doxcnxDobvHFrGGGU6r41BLpKfc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAqAkGUeVBRuRpNL6d2eK7e"
+   ]
+  },
+  "doxcnIbrjvsW1hW4aVPtFB86Yih": {
+   "type": "table_cell",
+   "children": [
+    "doxcncJEETUk5BxglAIxLZPi32X"
+   ]
+  },
+  "doxcnNaEvQarmDw0xtvLD9pOgjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要明白这个问题，我们需要先弄清楚LangGraph到底能做什么。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnXcpsD3QUJ16zC8HEckRLrh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "默认Reducer"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn9JosLplWa04JAMDta8ABcg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "State定义Graph中的数据字段（输入的字段、运行的结果）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnLNuVA6FlsdCWkPcD1zDibJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在早期，AI应用就是简单的调用LLM："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnPWzJLZE5SRGPIlFWGBRJUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQWun0N8DBhNELQjtTSzt9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRTUxDdzgF1iBlssEk0cGZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，两者的定位完全不同："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnxM2Aj9wafiuiqMOrAF7wVd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "节点（Node）：即工作流中的关键工作代码，可以是工具调用、知识检索、LLM调用"
+   },
+   "runs": {
+    "0": "*0*1+8*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4C58RfV4R5mweHAutk9SWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnK2cJIS2jKccnVzY4Li28pc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUoLhP7UjtzLxHd5nqPSXGf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx7n1wCNDNftoH34VIkrjyb"
+   ]
+  },
+  "doxcndiDUeeJbUDBRVKmEWbUyre": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于Checkpointer的数据持久化"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnqgSFcfA09sqxZZ0Q2rJWwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcncJEETUk5BxglAIxLZPi32X": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "固定流向：A执行完一定到B"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnk3aKd1TrvD3P7Cat3ZiZaf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "node_1 is receiving val: default\nnode_2 is receiving val: node_1\n{'val': 'node_2'}"
+   },
+   "runs": {
+    "0": "*0|2+1t*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnluBIzQ2JhKWowL6iVDlXhg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from operator import add\nfrom typing import Annotated, TypedDict\n\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n\n\n# =================1. 定义State数据结构和Reducer=================\nclass CustomReducerState(TypedDict):\n    count: int                       # 这个字段没有定义Reducer，也就是默认会覆盖旧值\n    nodes: Annotated[list[str], add] # 这里使用add作为Reducer，也就是会拼接结果\n\n\n\n# =================2. Node: 定义处理逻辑=================\ndef node_1(state: CustomReducerState):\n    print(f'node_1 is receiving count: {state['count']}')\n    return {'count': 1, 'nodes': ['node_1']} # 直接修改nodes值，不用自己拼接\n\ndef node_2(state: CustomReducerState):\n    print(f'node_2 is receiving count: {state['count']}')\n    return {'count': 2, 'nodes': ['node_2']} # 直接修改nodes值，不用自己拼接\n\n# ===================3. 创建Graph===================\ngraph_builder = StateGraph(CustomReducerState)      # 3.1.注册State，初始化图Builder\ngraph_builder.add_node('node_1', node_1)            # 3.2.注册Node\ngraph_builder.add_node('node_2', node_2)\n                                                    # 3.3.注册Edge，定义Node执行顺序\ngraph_builder.add_edge(START, 'node_1')                 # START -> greet\ngraph_builder.add_edge('node_1', 'node_2')              # greet -> uppercase\ngraph_builder.add_edge('node_2', END)                   # uppercase -> END\n\ngraph = graph_builder.compile()                     # 3.4.编译成可执行图\n\n# =================4.调用Graph，传入默认State值=================\nresult = graph.invoke({'count': 0, 'nodes':[]})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0|7+46*0*1+1m*0|2+12*0+11*0*1+s*0|1+1*0*1+4*0+x*0*1+r*0|4+4*0*1+1f*0|3+2q*0+19*0*1+j*0|4+2r*0+19*0*1+j*0|2+2*0*1+1e*0|1+1*0+1g*0*1+p*0|1+1*0+1g*0*1+c*0|2+16*0+1g*0*1+n*0|1+1*0+1k*0*1+g*0|1+1*0+1k*0*1+k*0|1+1*0+1k*0*1+i*0|2+2*0+1g*0*1+d*0|2+2*0*1+1k*0|2+1d*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDFeNETz0zRqW74szTkMxnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册Edge，定义Node执行顺序"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcne9u7pSdEGtVWlH3eKiQ0Iy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mapping：如果router返回值与下个节点名不一样，可以用mapping定义返回值与下个节点名字的映射关系"
+   },
+   "runs": {
+    "0": "*0*1+7*0+3*0*1+6*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkRM3SN2asB13HgjC5deYeB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，通常来说，我们只能在可靠度和自主控制程度之间选择一个平衡点。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcn2ISPaCvJnFUifD2FRWTMnd": {
+   "type": "bullet",
+   "children": [
+    "doxcnJDcinsNSXWjc1sx2HXU84e",
+    "doxcnURjq9zDq0sRBvuIIKEeOPf",
+    "doxcndiDUeeJbUDBRVKmEWbUyre"
+   ],
+   "align": "",
+   "text": {
+    "0": "LangGraph: 工作流编排框架，提供了完善的工作流编排工具"
+   },
+   "runs": {
+    "0": "*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn6oAeDHMWy14NtBPcCzCL7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示意图："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcntmmEjL0Nw3RY5mEYeWj7Lg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKxJinzFPwArBjYbPl4JjRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "node_a：是当前节点（这条边开始）"
+   },
+   "runs": {
+    "0": "*0*1+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHscpm84Ru3GPtVzuZBfXvd": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnQaoT7nlh7ASWpg26qsR9Vc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过前面的例子我们就能看到默认的Reducer效果了。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnWWzyV11zGIk667iFn7yhOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEKymPdaqRHqYmuH5iESt4i": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没错，在我们之前学习的LangChain开发中就有这些能力："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnQklyOylmZ9xrVz26WFC1Rb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能发现，b和c确实是并行运行，因为node_b和node_c接收到了相同的参数。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnYLuzaCQv2RE5wKRb0m7vCh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "LangGraph的作用"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnYoZ85Kzr4U17T1QKEDqUwY": {
+   "type": "heading1",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "认识LangGraph"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnqZY3ECX8lDYFMdcAynAPsh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点：自由度更高。"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnu7uFNaF0MiFDjHLPPiKWj5": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握了LangGraph，你就掌握了开发复杂度高、可靠性高的Agent的能力，迈入了高级AI应用开发工程师的门槛。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcn45keudRnBGpR9mLZL18Rqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，由LLM来决定接下来应该执行Step 2 还是 Step 3："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcn4yLCld7K75Omb4rUxmP6bh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnCbQ77m3bCvOlauNYnZ78Cf": {
+   "type": "table_cell",
+   "children": [
+    "doxcn8AS8QE22pLqug5Kx23Zhog"
+   ]
+  },
+  "doxcnS6TjIOmd9O3fRxpjNpe91g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "条件边（Conditional Edge）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnlXDEf3wYMKRLfqk6WMXY7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终生成的Graph如图："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnOsnK3n6QiwV33aoVyYoUFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnU0wCHkyuGG5TgxqaitaxOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUVkCy1PchQawAg6RCKgRFe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "边（Edge）：也可以理解为线，就是把各个节点连接起来的路径，是控制工作流走向的关键"
+   },
+   "runs": {
+    "0": "*0*1+7*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnaipGa9jQy6JuBjsCschrId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了提高应用的运行的稳定程度，LangGraph为节点运行提供了Checkpointer功能，应用运行到每个节点（Node）都会形成检查点（Checkpoint），我们可以方便的跳转到任意checkpoint，这样一来应用就具备了三大功能："
+   },
+   "runs": {
+    "0": "*0+1i*0*1+8*0+4*0*1+f*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbhdW4VcPzps8nHVGUQCKve": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "人机交互：在程序运行中可以暂停工作流，在关键节点允许人工介入，得到人工确认后恢复执行，进一步提高程序的可靠性。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncQdpqJhJI4qOyM4CqHorTb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "\ndef my_node(state: State) -> dict:\n    # 从state读取数据\n    # 执行计算逻辑（可以调用LLM、工具、数据库等）\n    # 返回state的更新部分（dict）\n    return {\"age\": new_value}"
+   },
+   "runs": {
+    "0": "*0|5+30*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxPJVLgZRnDPkIfGikajX0b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "add_conditional_edges(node_a, router, mapping)"
+   },
+   "runs": {
+    "0": "*0*1+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBMFJXkrfzHAvC8ON70x0Id": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSrOqTWqE5ffyM4dDpd9Qed": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Normal Edge"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnwQFiXUUZWRmQitPL11RELe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn29lX3WFS6OYBWVJ7i258Hf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册State，初始化GraphBuilder"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcncICzLk4z2x9YDW7TusXloh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqLFzhZnmpGiw0vPmIaYopd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn13QGfHSk7EeI90Mw8oiiMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn5h5Mp2X7zfwk7YuvRSYVC3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSzyYyFtIEFVe9SLxkHjSMd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "node_1 is receiving count: 0\nnode_2 is receiving count: 1\n{'count': 2, 'nodes': ['node_1', 'node_2']}"
+   },
+   "runs": {
+    "0": "*0|2+1m*0+17"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndAte47jAYx3EbGm9ATdXWg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要LLM自主控制的，就交给LLM"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnpKR75trlStJlAB1fhIKAjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDPgF8vQJhZT1HKg4OyW7Mg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "让我们从AI应用的发展过程来了解LangGraph扮演的角色。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnIq4ztpYTeQBX87ifoOhGnf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Annotated[type, reducer]"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnNSAtFMFhVWcP8y3HnnYdrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnifbyAeaHO8uCGUJSYx06Ub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输入：State对象"
+   },
+   "runs": {
+    "0": "*0*1+2*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn0NLzAcTmn6yVeyCAJWg7Ie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "甚至，完全由LLM自主决定所有的执行流程："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnJDcinsNSXWjc1sx2HXU84e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于Node和Edge的工作流编排"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnQ7qMBc5FNilPP7CuO5x99f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnT4HeZGKRN95I0Ymh3ZaQlG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "start(用户输入name) --> 节点1（生成问候语）--> 节点2（把问候语转大写）--> end"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnd7Hui9h7G85MXDqqO64jme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所谓的智能体，就是指应用的执行工作流应该由LLM来决定，也就是让AI来自主规划工作流。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+3*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnJH5sKeiimB26AghWI0gLWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "router：路由函数，逻辑自定义，它的返回值默认就是下个节点的名字。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoV4Zr7sXYmWX0K2Zn6iohh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnI0wBKwjFmuXCL8vNSKGP0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnIPZdBWhEM2jZr7RXgvvzDd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "START：开始节点，也是入口"
+   },
+   "runs": {
+    "0": "*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnvSxAHFuURH4R051J3yXUfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么，LangGraph是如何做到的呢？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn5W6FEUNw486MZMStzashid": {
+   "type": "bullet",
+   "children": [
+    "doxcncA7hHQ2BFAb9CVX7ZGzhfc",
+    "doxcnqKkXbgSK8xFcxyXfiXLFAo",
+    "doxcnxmdIMawAqorz947Ei75OEf"
+   ],
+   "align": "",
+   "text": {
+    "0": "LangChain则是提供的统一API，底层基于LangGraph实现Agent，简化了Agent的开发。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGnVx6FXhb1VVskTZDpiiig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcno15tsX44pFP8f0hOcwcCZX": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Edge（边）"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnp0MdVhmivGUAl5CKGxeKMf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxPJVLgZRnDPkIfGikajX0b"
+   ]
+  },
+  "doxcn63yqNC0cysS3COq4fjztFc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMQCYQIN37do08e03Ce8ywc"
+   ]
+  },
+  "doxcnmEelj8K5M3fd60qNL8Al1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDG0zbZyi5cF7zwOb8mADke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangChain已经能帮助我们开发Agent、RAG系统了，为什么还要学习LangGraph呢？"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnptrAYt9ih8cPxo9kVay1ze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrXRAZbVEZhWmSNx00Bzsgc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "普通边连接的两个节点流向是固定的，前一个节点执行完一定会执行后一个节点。不同之处在于节点之间是串行还是并行："
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnMQCYQIN37do08e03Ce8ywc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcncmrpMMcctOrZWKriOM4z7g": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import TypedDict\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n\n# =================1. 定义State数据结构，默认Reducer=================\nclass DefaultReducerState(TypedDict):\n    val: str\n\n# =================2. Node: 定义处理逻辑=================\n# node1 覆盖State中的val值为node_1\ndef node_1(state: DefaultReducerState):\n    print(f\"node_1 is receiving val: {state['val']}\")\n    return {\"val\": \"node_1\"}\n# node2 覆盖State中的val值为node_2\ndef node_2(state: DefaultReducerState):\n    print(f\"node_2 is receiving val: {state['val']}\")\n    return {\"val\": \"node_2\"}\n\n# ===================3. 创建Graph===================\ngraph_builder = StateGraph(DefaultReducerState)         # 3.1.注册State，初始化图Builder\ngraph_builder.add_node(\"node_1\", node_1)                # 3.2.注册Node\ngraph_builder.add_node(\"node_2\", node_2)\n                                                        # 3.3.注册Edge，定义Node执行顺序\ngraph_builder.add_edge(START, \"node_1\")               # START -> greet\ngraph_builder.add_edge(\"node_1\", \"node_2\")    # greet -> uppercase\ngraph_builder.add_edge(\"node_2\", END)                # uppercase -> END\n\ngraph = graph_builder.compile()                         # 3.4.编译成可执行图\n\n# =================4.调用Graph，传入默认State值=================\nresult = graph.invoke({\"val\": \"default\"})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1|v+zq*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnd0fJ5hRZ2NBq3wFqBLvJEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHRdVGyzfaLViIpm1MBHnEc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "AI应用的发展"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnLNVrvN4397TIbBx6CTpUzc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编译，得到Graph"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnsTWjTYyNTpGwDypJcWMNPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "小于60，走失败节点"
+   },
+   "runs": {
+    "0": "*0+6*0*1+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKyRurH0xqoMb2Ve82NEKze": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无法实现复杂多步骤任务"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnTn0juhXupGOVACgDx7Ogbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是因为，自从LangChain的1.0版本以后，底层的Chain模式已经逐渐废弃，而是彻底的投入了Graph的怀抱。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcn4WSYLzOvMBaSakhddJOAsm": {
+   "type": "callout",
+   "children": [
+    "doxcnVxBhvis8yzfyNy2oahHSBg"
+   ],
+   "emoji_value": "1f534",
+   "align": "left"
+  },
+  "doxcn7TEN7rs0vEem6sxJNb4M4g": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnc0PlhEpBC30RQOrnExMKiS": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnpYuYwwiWW5DJaDUxRWmWph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就逐个学习LangGraph中的这些概念，以及如何利用这些组件构成图（Graph）."
+   },
+   "runs": {
+    "0": "*0+13*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnThmTKcp4c0jpn9d0ftmPig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnURjq9zDq0sRBvuIIKEeOPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于State的工作流数据传输"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcndCGrezsdTfLFJHV0ji03Ah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwx5qEcHle7dBG4fFBa28sb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5mn82uPaZl9yCJGxtU7Pjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbpd5iHnE0VZz78aufEBMod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfFcmXoCrfEua95OsO7eCfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngWGZveHvnMNX7f6arLeYte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这时候的AI应用能力有限："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnmSXzDM4LfmngoHnXetvt9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyuOTjrezlU8c0yQdlPiNKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无法调用工具"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnLpoKUX3xMPnTvmxBQ8HqLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然都是Agent，但上面的两个例子恰好是Agent的两个极端，或者说是LLM对应用控制能力的两个极端："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnPjlEf5PpqTZqDmzOuxW4qe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnb5GJINoKhtYCO0m5Gczbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "边（Edge）：也可以理解为线，就是把各个节点连接起来的路径，是控制工作流走向的关键"
+   },
+   "runs": {
+    "0": "*0*1+7*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnIXo7ugFJZRpuWadZaKJubf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结一下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnLPR2QzzPVlujU541TljX7g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大于60，走成功节点"
+   },
+   "runs": {
+    "0": "*0+6*0*1+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnLgJZzmaxB7roQOayMdak6j": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnbZ7ILyj8b7njY6K3S8lZGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "节点（Node）是图（Graph）的执行单元，用来加工处理数据，多数情况下节点就是一个Python函数。\n"
+   },
+   "runs": {
+    "0": "*0|1+1h"
+   },
+   "styles": {}
+  },
+  "doxcnqz3Pu8sYjNVWhMQxdak9Ge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接收三个参数："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnwfGcSKiRQUyNGPfRuZU8of": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注册Node"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnHeMZZ8qzWOC6kvbbdfOxke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了增强LLM应用的能力，人们开始自定义程序执行流程，添加额外的步骤："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnXpahT7fFqYWnMNKX9WKANf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndbJQ4KuycEkdkOu68ALxQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6lgBT5dlxpz6vmvb8XolXf": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnFQDzBexbZ4xNmyKCBUt0ab": {
+   "type": "bullet",
+   "children": [
+    "doxcnqZY3ECX8lDYFMdcAynAPsh",
+    "doxcncCQGNMF4DWsr06TUvhd5zf",
+    "doxcnFVWpNtuYHwsjExBMyT2hmb"
+   ],
+   "align": "",
+   "text": {
+    "0": "LangGraph关注的是工作流的编排，你的工作流甚至可以完全与LLM无关，与Agent无关。如果你利用LangGraph开发Agent，可以自由的控制Agent工作流中的每一个细节"
+   },
+   "runs": {
+    "0": "*0*1+9*0+2a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKqHdWxBr3HSHsDu0aPwYZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn5oGQRLo6rV6j0umwKilbjr": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnAqAkGUeVBRuRpNL6d2eK7e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "方法"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcneX4iq3lkBa4GhqoCUetSib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，Agent的自主控制能力与稳定程度之间是对立的两端，通常来说，LLM自主控制的越多，应用的稳定程度就会越小："
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnl1rGDWaGo79L8ZyHGP9Uxh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "nodes = []\nnodes = nodes + ['node1'] + ['node2']"
+   },
+   "runs": {
+    "0": "*0|1+b*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnwSTj4gVD2mFbjEtX2U7bYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一的Embedding Model调用"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn092WPSDPi0hgFzNFZxch1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1oOeclnJeaGlZdilH54c9g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一的Vector Store调用"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnQEsex0oB2fXPHKRw7aBYOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxvfOVeJzALVjfBaNygBd6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们不希望覆盖，则需要自定义Reducer，需要用到Annotated来定义："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnKsBaa8sKqV93NuoInIkAsd": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnPIgm8HhEwGfaQmG0dnhNSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要稳定性的节点，就用传统编程控制"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnqKkXbgSK8xFcxyXfiXLFAo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "确定：灵活度不如LangGraph"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "XJpidOgbpoIOf2xxIn8cCP2Nnnh": {
+   "type": "page",
+   "children": [
+    "doxcnDG0zbZyi5cF7zwOb8mADke",
+    "doxcnVDXFKxNfokwQeOencw9AKh",
+    "doxcnNaEvQarmDw0xtvLD9pOgjc",
+    "doxcnfFcmXoCrfEua95OsO7eCfe",
+    "doxcnYoZ85Kzr4U17T1QKEDqUwY",
+    "doxcnDPgF8vQJhZT1HKg4OyW7Mg",
+    "doxcnqgSFcfA09sqxZZ0Q2rJWwf",
+    "doxcnHRdVGyzfaLViIpm1MBHnEc",
+    "doxcnobZjxTA9cgTYwJGKv2gNWf",
+    "doxcn9LpSny7MdVotqmXa3GBNZc",
+    "doxcnNSAtFMFhVWcP8y3HnnYdrh",
+    "doxcnLNuVA6FlsdCWkPcD1zDibJ",
+    "doxcn7TEN7rs0vEem6sxJNb4M4g",
+    "doxcngWGZveHvnMNX7f6arLeYte",
+    "doxcnyuOTjrezlU8c0yQdlPiNKh",
+    "doxcnGRGQv9qZ6258kfChgqgHyh",
+    "doxcnKyRurH0xqoMb2Ve82NEKze",
+    "doxcncICzLk4z2x9YDW7TusXloh",
+    "doxcn4C58RfV4R5mweHAutk9SWh",
+    "doxcnRHDPLgVBoqLcXEh4R3N8Ig",
+    "doxcnHeMZZ8qzWOC6kvbbdfOxke",
+    "doxcnc0PlhEpBC30RQOrnExMKiS",
+    "doxcnnZ0TW46oY0mDuoPWkHbQKa",
+    "doxcndCGrezsdTfLFJHV0ji03Ah",
+    "doxcnh1xkISl42pPRcfh6ObymNb",
+    "doxcnSgFKTnAzIWL99LtLnmNAtb",
+    "doxcndcKL0SC2IdGrnLgwqKLbxg",
+    "doxcnd7Hui9h7G85MXDqqO64jme",
+    "doxcn45keudRnBGpR9mLZL18Rqb",
+    "doxcniOXTqWlSJD8hBISrpXKMyh",
+    "doxcn0NLzAcTmn6yVeyCAJWg7Ie",
+    "doxcnLgJZzmaxB7roQOayMdak6j",
+    "doxcnHV76A6pFBlPVXNNJfdHYnp",
+    "doxcnftYDUnu6ekwTIK1sOgj6xh",
+    "doxcn7B1mEnxQNTVtRTkcegxUvf",
+    "doxcncDSM2t0DzXU9cLkDlSG9Yg",
+    "doxcnLpoKUX3xMPnTvmxBQ8HqLe",
+    "doxcn6lgBT5dlxpz6vmvb8XolXf",
+    "doxcnGnVx6FXhb1VVskTZDpiiig",
+    "doxcneX4iq3lkBa4GhqoCUetSib",
+    "doxcnY7EjGr13cDXcRFeeeDN7Db",
+    "doxcnQEsex0oB2fXPHKRw7aBYOe",
+    "doxcnkRM3SN2asB13HgjC5deYeB",
+    "doxcnbpd5iHnE0VZz78aufEBMod",
+    "doxcnLpkWcvk809O1wQJ6K6GRmL",
+    "doxcnYLuzaCQv2RE5wKRb0m7vCh",
+    "doxcnhbU3KsVa06xuHutZNal1Ad",
+    "doxcn5oGQRLo6rV6j0umwKilbjr",
+    "doxcn5h5Mp2X7zfwk7YuvRSYVC3",
+    "doxcnvSxAHFuURH4R051J3yXUfg",
+    "doxcnoS8Q2xKUXRYXow2JVLF5Rh",
+    "doxcnnhg4AyjTQrAEe4eZ6SK4Rf",
+    "doxcncXHzdxFUk8DnZrYWUpK3vb",
+    "doxcnPIgm8HhEwGfaQmG0dnhNSe",
+    "doxcndAte47jAYx3EbGm9ATdXWg",
+    "doxcnJs5p1oejlH7N3CoSelfpLf",
+    "doxcnt5kBZQDFzQEqud4rpgbzbh",
+    "doxcndbJQ4KuycEkdkOu68ALxQh",
+    "doxcnXmtVfUo44nrYdIhLepuBze",
+    "doxcnxM2Aj9wafiuiqMOrAF7wVd",
+    "doxcnUVkCy1PchQawAg6RCKgRFe",
+    "doxcnmUINilkWiFfBKoFJTAgWOd",
+    "doxcnVINW791gkRk9NrYMa8yEre",
+    "doxcntmmEjL0Nw3RY5mEYeWj7Lg",
+    "doxcnaipGa9jQy6JuBjsCschrId",
+    "doxcnP0YQpCmWIVHluK21wLkNdh",
+    "doxcnbhdW4VcPzps8nHVGUQCKve",
+    "doxcnPm23qcZ9zkumEXCxYgT5L5",
+    "doxcn092WPSDPi0hgFzNFZxch1c",
+    "doxcnL3cZ8vwMgRbWWzndheSc9e",
+    "doxcn9arNqmzXceOHuCBaMbpYme",
+    "doxcnnOFOFUIvUSd8tSv7dzc8md",
+    "doxcnEKymPdaqRHqYmuH5iESt4i",
+    "doxcn7jklT6a7U4uinTpoYrVrWc",
+    "doxcnzGLzsX4ohgrdCez6bX8pyi",
+    "doxcnRY21vBjg4RkiUUp6rOJ7wE",
+    "doxcntnx7XmEYw4jHjwbs4w6Avg",
+    "doxcnTn0juhXupGOVACgDx7Ogbg",
+    "doxcn1cTqTnDGwkNo3HeWfwILKf",
+    "doxcn59dAojkxEN0150SI6y3Kqb",
+    "doxcnRTUxDdzgF1iBlssEk0cGZc",
+    "doxcnbgsVjmkny2Zc9F1iZdoUFf",
+    "doxcn2ISPaCvJnFUifD2FRWTMnd",
+    "doxcntNCZnJxYlWoCsTu49GROVg",
+    "doxcnIXo7ugFJZRpuWadZaKJubf",
+    "doxcnFQDzBexbZ4xNmyKCBUt0ab",
+    "doxcn5W6FEUNw486MZMStzashid",
+    "doxcnQ7qMBc5FNilPP7CuO5x99f",
+    "doxcnWWzyV11zGIk667iFn7yhOb",
+    "doxcnu7uFNaF0MiFDjHLPPiKWj5",
+    "doxcn2VsZ7Qdz9H7cBScglsIuRg",
+    "doxcn23FLpdKV10yqCkWMoJ8Qtg",
+    "doxcnV5Zzpgo6Xdogse9x0VWsag",
+    "doxcnQtt4fvzZ4n6WZCNzOntgRe",
+    "doxcnMXf0jfFmmdSsbaNjXzRc5c",
+    "doxcnnb5GJINoKhtYCO0m5Gczbc",
+    "doxcnPjlEf5PpqTZqDmzOuxW4qe",
+    "doxcnJvaW5Tpks9j5ZAkGzktJOb",
+    "doxcnIgjnIVPRVLHhyDj64tlXUg",
+    "doxcnPWzJLZE5SRGPIlFWGBRJUd",
+    "doxcnpYuYwwiWW5DJaDUxRWmWph",
+    "doxcnK2cJIS2jKccnVzY4Li28pc",
+    "doxcnFOw14ELiUe5L2ONBek53Gd",
+    "doxcnbZ7ILyj8b7njY6K3S8lZGh",
+    "doxcnKqHdWxBr3HSHsDu0aPwYZe",
+    "doxcncQdpqJhJI4qOyM4CqHorTb",
+    "doxcnqLFzhZnmpGiw0vPmIaYopd",
+    "doxcnifbyAeaHO8uCGUJSYx06Ub",
+    "doxcnedltZq7UVnHuwjVxB1ir6b",
+    "doxcnNLCJD6MciRlgsp3bvKOGbc",
+    "doxcnP2cfDACqY5ek3ZO5WcsB0f",
+    "doxcnIPZdBWhEM2jZr7RXgvvzDd",
+    "doxcnlmvyjJXsHaSrmcrOzOYr6d",
+    "doxcnA2WgLKSh9M6gLpYEXshrqe",
+    "doxcnI6yrvf07MN0A2FQGXSh9tG",
+    "doxcnT4HeZGKRN95I0Ymh3ZaQlG",
+    "doxcnTj5jeIq3V4KTqny358K1Ae",
+    "doxcnTHgkADrgzFfRz0xP1VdcEd",
+    "doxcnKsBaa8sKqV93NuoInIkAsd",
+    "doxcnptrAYt9ih8cPxo9kVay1ze",
+    "doxcnQWun0N8DBhNELQjtTSzt9d",
+    "doxcnupRIfgF7W6Rm1CJ2sABtCf",
+    "doxcnMdaR2114qmk9bUpsYVgsSh",
+    "doxcnwXpjRR1onGy5aCuApOVzff",
+    "doxcnFBGzCv0FOgo4w4Q42ixepf",
+    "doxcnaMM58d7QLBCYQSphyHPPMd",
+    "doxcnwx5qEcHle7dBG4fFBa28sb",
+    "doxcnageE4m1pYrY1PWwESCUrXf",
+    "doxcn4exZOUA5Y2WHgikdQp0BJf",
+    "doxcnmEelj8K5M3fd60qNL8Al1d",
+    "doxcnwWSvaqQ6MMOSjunNLSkJrh",
+    "doxcn9JosLplWa04JAMDta8ABcg",
+    "doxcnIyjDKeti1rSY6Rc3uCwQ5d",
+    "doxcnqWtKQQXOk3jTXXYoubbjud",
+    "doxcnBMFJXkrfzHAvC8ON70x0Id",
+    "doxcnVsYaBSIC8U6TBqsbVbR1nc",
+    "doxcnwQFiXUUZWRmQitPL11RELe",
+    "doxcniOKkTvjb3EkSDFzDzTuipe",
+    "doxcnOsnK3n6QiwV33aoVyYoUFb",
+    "doxcnXcpsD3QUJ16zC8HEckRLrh",
+    "doxcneCo5MqAJ15aG1aCjrSGCSf",
+    "doxcnjWgeWAj8e4LZajppEpeGtg",
+    "doxcnzodPFpOKYyEfOdSvnh3T1g",
+    "doxcncmrpMMcctOrZWKriOM4z7g",
+    "doxcnXtcdj1gmGAkurg2neYT25e",
+    "doxcnI0wBKwjFmuXCL8vNSKGP0e",
+    "doxcnk3aKd1TrvD3P7Cat3ZiZaf",
+    "doxcnKcAWZkhKoooSycrBltRfuf",
+    "doxcntrUEHxp34SKdcK2M1fFVmb",
+    "doxcnQaoT7nlh7ASWpg26qsR9Vc",
+    "doxcnoNudWJ1IvaDSxtU24malXd",
+    "doxcnxvfOVeJzALVjfBaNygBd6e",
+    "doxcnIq4ztpYTeQBX87ifoOhGnf",
+    "doxcnd0fJ5hRZ2NBq3wFqBLvJEc",
+    "doxcnluBIzQ2JhKWowL6iVDlXhg",
+    "doxcnXFMzyqmCn8DhgZsE4Zfr2c",
+    "doxcnSzyYyFtIEFVe9SLxkHjSMd",
+    "doxcn4YClXivwZqtwL2WpGXoP9c",
+    "doxcnl1rGDWaGo79L8ZyHGP9Uxh",
+    "doxcnU0wCHkyuGG5TgxqaitaxOf",
+    "doxcno15tsX44pFP8f0hOcwcCZX",
+    "doxcncda3P2T6hu5Fc0Bb2LO2md",
+    "doxcnwTXS9CiOCILMMn83RQpL3f",
+    "doxcn6oAeDHMWy14NtBPcCzCL7d",
+    "doxcn1JCrEZVz3zuMU7iVTDYp5g",
+    "doxcn5mn82uPaZl9yCJGxtU7Pjh",
+    "doxcnSrOqTWqE5ffyM4dDpd9Qed",
+    "doxcnrXRAZbVEZhWmSNx00Bzsgc",
+    "doxcnCJ7v1UQRBZodsCO4J5DS0g",
+    "doxcnV8WiWii1bxRm18naTlpJbb",
+    "doxcnlRtN1iUfO2XFYon2UPG9O3",
+    "doxcnko6ojgHBsHXEtPJZp6Urcc",
+    "doxcn13QGfHSk7EeI90Mw8oiiMd",
+    "doxcnrYfuj0BIAdQejPJ4zRD59d",
+    "doxcnlXDEf3wYMKRLfqk6WMXY7c",
+    "doxcndLUJvvhYtlUj454MqrYVLG",
+    "doxcnQR2shvkK3TrjLbbMC3XLGb",
+    "doxcnRLiUpoqArgxH0DaIL40Ewe",
+    "doxcnQklyOylmZ9xrVz26WFC1Rb",
+    "doxcnwjBNEcBKDLkC84vyJoXjRh",
+    "doxcn4WSYLzOvMBaSakhddJOAsm",
+    "doxcnoV4Zr7sXYmWX0K2Zn6iohh",
+    "doxcngUmuH5xAwtNaMzk3zqoP6e",
+    "doxcnz44QPKzdMK5E1iE4FSROcc",
+    "doxcnyd7GcXQI22Sh8SU2B2t3Wb",
+    "doxcnhoUxwFVW5mTh5F3emJYLch",
+    "doxcnqz3Pu8sYjNVWhMQxdak9Ge",
+    "doxcnKxJinzFPwArBjYbPl4JjRg",
+    "doxcnJH5sKeiimB26AghWI0gLWe",
+    "doxcne9u7pSdEGtVWlH3eKiQ0Iy",
+    "doxcnpKR75trlStJlAB1fhIKAjc",
+    "doxcnNqsbht2OjqInrsHRmqAzCe",
+    "doxcnLPR2QzzPVlujU541TljX7g",
+    "doxcnsTWjTYyNTpGwDypJcWMNPf",
+    "doxcnHscpm84Ru3GPtVzuZBfXvd",
+    "doxcnxOwBBbyxJs6GzbovAVDz0c",
+    "doxcnsuARJc0UGp8Ea5MRII119d",
+    "doxcnThmTKcp4c0jpn9d0ftmPig",
+    "doxcnvsiiBgzWLwP0vgUqBZ2VSe",
+    "doxcnjoebP5dn0I4v7tWV1dqzic",
+    "doxcnU93fo23Oyrey96j7mmUs8d",
+    "doxcnwWDC9YlO2I2xemczDDjJlf",
+    "doxcnxmSMI2lNfmLWmELiwukECb",
+    "doxcnuc5f2ZuYGXGktzIjRGVved",
+    "doxcnVnOkdZ0j5uD7jJ7jf9Vznf",
+    "doxcno1rxG0cirxicUdEa8Y3WBb",
+    "doxcn5EB5aWpgcBfW1Da4yCUM4d",
+    "doxcnm2BTMQ22VSbtpe6H79BA2Y",
+    "doxcnbBidmkibxlGcDLEln0Owgh",
+    "doxcnD4SH4QCJI01qGOwdswXs5e",
+    "doxcnZe7KkR6AnmqTRHWspvjZY0",
+    "doxcnryboKdCktGGU3r0XtlgGSd",
+    "doxcnAm9bnyw2bu4JbqQ0VX4p7e",
+    "doxcn7LVZOrHpNZLNSWRGg2bZzg",
+    "doxcnUVhj40JzKzyYdegd7XF2pe",
+    "doxcng3DjyROVjEhCzcKPfnzuMd",
+    "doxcnezyv75cg9SyXEWJPjmsg4c",
+    "doxcnFC9ALsAdFEMw4kDASJ87Ct",
+    "doxcnAmEHZbI0FUiSF3jxJ6zdEg",
+    "doxcn9VzanWkxEvgDfdCuOqyLyf",
+    "doxcn3lwdWJBMyjLMbK4VAYEkHb",
+    "doxcn9yf8naDY6BiFhCrtYSsPNg",
+    "doxcnwHDFu0iOytmGJwktcVl2he",
+    "doxcn1ZL5Tkfa4ZO0dbUR5TFSwG",
+    "doxcntejUWiRnvmKD8aS56GVFUe",
+    "doxcnPJTflrBqHhrSFLIpWySQ5c",
+    "doxcnUVjYdNHWzMmlly600KzEqc",
+    "doxcnoPldBQi3asASD1JktfhF7e",
+    "doxcnyZYShVU0kMTDR6cKln14Ye",
+    "doxcntPjp4TBKqqSWHonqhIKSWe",
+    "doxcnTdDL1mYlbo8nhqSUPWObvc",
+    "doxcnvUVfLd8BgZSmcA80eiGFxc",
+    "doxcnqSSOiTcRaXQnbQWnKAbAZb",
+    "doxcnlH5vBQKCTAhUlOyqzGakqh",
+    "doxcnwQuawmmyIfh6DnzoTaZRwh",
+    "doxcnabRuGICtpWcZaABnUJVlsf",
+    "doxcntArzi4x9TURyNX9kdZo9oh",
+    "doxcnUsUznD9RO0cAZhbhKjy5Rh",
+    "doxcnwiZuIf4aGZMlob9I1qtkYf",
+    "doxcnjuT2b8yIZ082yMIBfYP6tB",
+    "doxcnTCW7A5wwvlerBIoyGFz3fd",
+    "doxcnboDroJFWxsSAuBADXfepNb",
+    "doxcnISWlOUtn5sgNtPVGK5ASQd",
+    "doxcnfnhhnaAdVu9gR3LgxaSrHc",
+    "doxcn08S2VpMFiuI9QgzlnG0EGh",
+    "doxcn85Plai77p6LhUuuWqLbgAd",
+    "doxcnQzCguASt1DGTqmGem2p7xe",
+    "doxcnsk9Cos1UQBPjEHAEx0isec",
+    "doxcnCxdNBhpyZA5hSASq1vkWod",
+    "doxcnwp8YEEXZPUHLB3wYn6MLKb",
+    "doxcn5fZDtkUGjg1fMh4EbIEKzh",
+    "doxcnoefhJdQHlD50TIFVP1W83f",
+    "doxcnbIeFzIkEENVmuS4R4M2Qdp",
+    "doxcnDRPKmLKoIE0g7fiEDCfeYL",
+    "doxcngjwh9EkXKKITgjTOngLEmh",
+    "doxcnJyDhMrQVSBZYeZ9EXVSIfd",
+    "doxcnRoCfyYNlY1xFec5tXysahb",
+    "doxcnFYN7bCFZRZpWoUikWR5aIc",
+    "doxcn3bOIYiZWSLkVtngQXMRQOc",
+    "doxcncTim23J6uIiLsbkxuLRXBc",
+    "doxcnotDnQeVvTrZIN1lEGsKtvf",
+    "doxcndiMN1YpjE9JtgPlCDzdeUd",
+    "doxcnB2wSl3oOYnkKBsJ6E0cp3d",
+    "doxcnqRDWakRzv2CYa8bFWlWbGf",
+    "doxcnw4Ldqzx2Z6HgAV6bsccfRe",
+    "doxcnnPfthiNdXytLrINfMmA0lc",
+    "doxcnU1hXYSTu3krjBlTkFx49Pg",
+    "doxcnefi828GsWq7u0ab4YUCAae",
+    "doxcnT85nfjxx66MfXGWBd9I58d",
+    "doxcnYbeAKVs2PY7jTHBHtpTICd",
+    "doxcnTx8AOGm4yCZ57k44Qb3Uog",
+    "doxcnLVUrgxaJ2NVU3wpLP1yFqf",
+    "doxcnSQeGQhnn3Vw4jxdlBe0KDg",
+    "doxcneJoPzNGz0ERNmPdfvPjSOc",
+    "doxcnMTraBtrVC07jOS80yY4BTC",
+    "doxcnnVuzgU8KEL1EC3y7gUlSDA",
+    "doxcnuSdo7bjJnnNOejqlSZSnog",
+    "doxcnDf9Y1AY5cqdeoLrInQxSEh",
+    "doxcnoylvRnDuVoVctRNtGOpeXf",
+    "doxcnmOhK5hVnq9NAohL2dsbotd",
+    "doxcn5z2788bKrcmVoJFYi86wIe",
+    "doxcnqvgmq6W5GEIekPHdjivVgg",
+    "doxcnVOt7geq3CuzmUwi0U3Fzkg",
+    "doxcnLLiMs1rpGWQRc4X9KmCDSg",
+    "doxcnPcUBG1GKSjoBhlslGcwjXd",
+    "doxcnomCIPqKoh1X1C9mHy7HwAf",
+    "doxcnPZAnZzO1tOqhm2jVRGIS9b",
+    "doxcn5MlKCcPEcupJuggnIpRpQe",
+    "doxcnLKy0BGR30WgtTHoCkLh8je",
+    "doxcnXm8MtID91GgNT7Z8XaNIzo",
+    "doxcn9Iqb0XQYqn9dNBt1qfo3ac",
+    "doxcnYM2vZKeAuDwXSRqhlUGdJ1",
+    "doxcnDHJHcMu4eZRTyYKgilWS6d",
+    "doxcnpKP9vwIddR308xvoEKz2nh",
+    "doxcnfWaXDinogUXd6R8wDj1Zkd",
+    "doxcntiMAuV9VYzsaHOJHDMc4Ag",
+    "doxcnRlhYmO0AUgvEcMi1Ev8Zlh",
+    "doxcnu9157rez1xSH3v5lztlKae",
+    "doxcndnkTUblHjIlaXDkQesyVOd",
+    "doxcn986P6S9QtBJHLTOY6kwOsc",
+    "doxcnpKhw92sQWZB35jWD696cAd",
+    "doxcnRx6vlfIgKvmrk0VfQBUt4g",
+    "doxcn0Cev0VzehLFDcHjKAwYWLb",
+    "doxcnrVDDNXuXrQvCCPJf8UZ8Lc",
+    "doxcnW4zfhE7k0vrkxaGr8dOiHc",
+    "doxcnHGf44PynY1plG6ZqU5eMzf",
+    "doxcnwAQTagQix0YbIVE1kGnIRe",
+    "doxcnUa4ZMna0W84tjpWPqs1fKz",
+    "doxcnyI79R0HVbWDgq8QvVcT1nh",
+    "doxcneaCVRZJAK1Dray69mai2Hf",
+    "doxcnmMOmrbeOIRZLK9gMSlpmug",
+    "doxcnGbWQYNUdw5GS1Po7WUl6pf",
+    "doxcnOv91XUFNzKLdTvb5tdgUTf",
+    "doxcnQMxY5yUQBInm9ETw70Kgxb",
+    "doxcnIXrOvtFv4LJaLpl6dcVKXf",
+    "doxcn4MEMNWzJvN9Mj69EQzfGYc",
+    "doxcnWcpzxMaQSwB0onNXjs5UGb",
+    "doxcnB7VfsOmfJ7kfJ07fRK7R7c",
+    "doxcnwFV25nyE1sBCxNnbfLmaPg",
+    "doxcn1kQz3aJsuBSwFbK2SsgrGb",
+    "doxcnSjBZlG0pNQrnnAAsA3sCnd",
+    "doxcnBIQq2GiE6onnEvBLMmyyBg",
+    "doxcn0W0clmFQaIjOphewAOdbgh",
+    "doxcnFKr6JX2aNyIwLjQA4CuHGh",
+    "doxcnlwXwwKRRvgOLl0rn9hREAe",
+    "doxcnIYGvLR93MOeQvurJCdkC4e",
+    "doxcncbd5DwmebrWOZly3es3nLe",
+    "doxcnm02J8ryySeVsWQJnmbhaCb",
+    "doxcnlYN1XPTUThfFjmRhAIxCxf",
+    "doxcneHGCtWYpMP9EYvKXCCYbW8",
+    "doxcntvCjSxiMLNyAttDu9l35xc",
+    "doxcnJypcbX6z7mKewDqWqUcRhx",
+    "doxcng9KCyh7DLrbNWxabvrcKsg",
+    "doxcnMbDMLGUbA2tliPqSzuVUOb",
+    "doxcn4HkpuA5MchOZpqChbnlq9o",
+    "doxcnhzYdKeoQjXvEJIHV5U1sBe",
+    "doxcnZMMMPl7NzEStocH1vP3O6f",
+    "doxcnTbQFn3npJI3MnDZ0w2XRch",
+    "doxcnOuP3qgVC6FPxc9vxsN6MBg",
+    "doxcnJznPtk7Th6cY2VJGPgApQd",
+    "doxcnqA7LevohZaVTnKcadrdWqf",
+    "doxcnzZDGoEUzL3gV1tzYtHnhLd",
+    "doxcnxZCt2v8l4xujBYXqrFB93c",
+    "doxcnhhjVt4IQoyEWHkeL8aJ1G7",
+    "doxcn2owiLIwwtPFMeCqeN0Kzkc",
+    "doxcndg2VenEUpKBXEgLwzTaQqf",
+    "doxcnB3DGtWDDZ4ne15p4991ZBd",
+    "doxcnSyvWhJSHpOWB7RzALLeOdg",
+    "doxcn6r3S2i57WAQVSIifbc1ZWg",
+    "doxcn7iRGrKgcxnQbNWNUsrRibg",
+    "doxcnCsTkNUt1cUPKR9f9Debp5e",
+    "doxcn1DWlYbd6mv9kv5WSR8YxRf",
+    "doxcnpspIBd1uJGvOHY7znezm5g",
+    "doxcnSdPvtVINvPJYfZn7rnYISe",
+    "doxcntrhRcwC9jjH3ZZYyi6qhSd",
+    "doxcnmFnGXx3c9SyGlxHsWz4rsb",
+    "doxcn3H9onnfy1FfuugBsiaUTUc",
+    "doxcnIiUwX4X18Ub8tCNVGLHeVd",
+    "doxcnLxdU3ePMJDLKo0vvgcDJyh",
+    "doxcnSn450P0fvcZIWdTZ0viYYb",
+    "doxcnkPopcTGtUvYsDV7zX7PUXe",
+    "doxcnzbcL1e2wWX1NvMWZwR3uZc",
+    "doxcndq5ONF3GHMwJAvx65xyvsg",
+    "doxcni1QYzAAuAsmPXnDhKJWZBg",
+    "doxcnuU5cVtp1teDyehSHIjGEdf",
+    "doxcnfgbixvobaH6UuyEmkIQCME",
+    "doxcnw71ynVg6zVzsWbnpDWf9qc",
+    "doxcnbUEl9pTtynKoYeMttfc0Pd",
+    "doxcnaQHw2bcPMtcZlZAVgzXiVd",
+    "doxcn09AFphJGizKP2peCBsrcTh",
+    "doxcnkSyxJYDZ0jFG3Tr3zRohRb",
+    "doxcnsFucU6TEFMtaV88UjhRxOd",
+    "doxcnSG5ViwEWWl4B9MzrgVPAbf",
+    "doxcnSK70SjztbIJ2M1IQoAWcCe",
+    "doxcnDRPxP7KouAFyPIo1ouPBLT",
+    "doxcnhelRyoGNhBwrjDvFOYKRWb",
+    "doxcnCiLnufVJXUDaPrITjeSMEd",
+    "doxcnI39Es22WupBD9mYgb9wbme",
+    "doxcnh00tHfNky17TSyZTAZvwTg",
+    "doxcnMKv2mzdly4593Wb6MsIEOe",
+    "doxcnrTUdEo8FK8zHPEptRh95xS",
+    "doxcnkLw4rNVpozV8p5mOrle21c",
+    "doxcnBxjt0hFLLvSjmT5cKn0qOd",
+    "doxcnql4gZTYypNQmjgKLwiNVbb",
+    "doxcn7pNXg6axynskKiXo6wGUKg",
+    "doxcnUp6Tcn9arrQaIjUPSjGYbe",
+    "doxcnRdL18rXR0UHZkTIvS27Yaf",
+    "doxcnLhHVYP3hf9nUy1Foa8iIGg",
+    "doxcnCyV1JmGp8xal0qC6WYC27f",
+    "doxcngpPtwl80SYnuAzt7Okk0fh",
+    "doxcnMlF6IzIOcNIok9v28vLHTe",
+    "doxcnGKorzxwY7XE60Lnqzu55je",
+    "doxcnDKr9MB8Ws0I6H1ZRSnnJad",
+    "doxcnfuTTMwTzESSSG3oZkOs7Fe",
+    "doxcnxwDfUBFmheKztVwMnh1ejo",
+    "doxcnoFuMTr4uBJAltAwZDZfnjc",
+    "doxcnNL33trmRXwDQyYWZDr3rGJ",
+    "doxcnd7DjJ6vzqKqMvb1ZrGu1vh",
+    "doxcn2ZioxF8LgiA9zbjb7oH19f",
+    "doxcnrRz9n4lTYb5u3zjoGios4b",
+    "doxcnAh4lfCLTdKxpAyEswqtX8f",
+    "doxcn9ES9MWcufwy7iAN0cpUDcb",
+    "doxcnQkxPFbQpNAcxzM2egjj15c",
+    "doxcndfO58JJdhlrAlx9gZeSAxf",
+    "doxcnoCWK7VAYycoICdgUoc00Rh",
+    "doxcnxQcS7wGZDgwKRBf6T3K7eb",
+    "doxcnGRePu4B0Y4LOUUja4ALtkd",
+    "doxcn7xcbFljkKu1OVelWzhDlxf",
+    "doxcnDjmD9z3gnfOy3m81c1zkff",
+    "doxcnAOtZkopOsVVRwzYEJ9gHFg",
+    "doxcn6pivHATRUvxWg1W8uaDzzh",
+    "doxcnYx8g1GwWkEZduW3G0WQdSd",
+    "doxcnS667Nzy2rLK26H6Di11fqh",
+    "doxcnd6Itv3VhnZGfhJVGAduCc7",
+    "doxcnCxmvorO3cHHB1NZmXJq9Vg",
+    "doxcnZ2bsvZj6sudyu0XgkzYNsc",
+    "doxcnyzG7mJ9PZHDzAjKTAA1oec",
+    "doxcnjc5F0QBLHtF0tGfsn2qaac",
+    "doxcnh6nkVL5BMBBRALA8WsbKKg",
+    "doxcnCpMUWojluYcJ0T6rV7HEGg",
+    "doxcnxuc54j4mHASxfYtfyb6vpg",
+    "doxcnRm3VOb1KGuHxVH6cWw2zxg",
+    "doxcnNZn5I9EZuhoc4a1SMpzPMd",
+    "doxcnM110ajQ0CZI3ZdpHlqKBTc",
+    "doxcnNTE1YhYIbMYqiiXvnmVhVd",
+    "doxcnzElgGOj32zO7Hcz3Ddr9Ae",
+    "doxcnkFkOy5yW9HWlauAD232rEh",
+    "doxcnbRFqV4zpNzUz1OVFcec98F",
+    "doxcntUW4nkvY7CyFPMMJH2IjPK",
+    "doxcnCjUYV8giHEPfqRzWmSLXwb",
+    "doxcnyNDzI78OfvrXQmLevy3sEL",
+    "doxcnZNknKZIQ677lhSFmuUohwf",
+    "doxcnavipPqWsfQgAJN1dZP7VOD",
+    "doxcnv5dVyPRBqnCstGvpHh7bXb",
+    "doxcnvXvBZVQ7PZNttawsZ3OqRh",
+    "doxcn9CUjT0b07ufiL1rd35W1md"
+   ],
+   "align": "",
+   "text": {
+    "0": "Day10. LangGraph"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn7jklT6a7U4uinTpoYrVrWc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Memory"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnFVWpNtuYHwsjExBMyT2hmb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：需要完全控制Agent工作流程和细节，或者复杂Agent工作流的情况"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnGRGQv9qZ6258kfChgqgHyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无法访问外部数据"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnIyjDKeti1rSY6Rc3uCwQ5d": {
+   "type": "bullet",
+   "children": [
+    "doxcnXpahT7fFqYWnMNKX9WKANf"
+   ],
+   "align": "",
+   "text": {
+    "0": "每个Node都可以获取State数据、更新的State数据（返回要更新的字段值即可）"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnSgFKTnAzIWL99LtLnmNAtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnedltZq7UVnHuwjVxB1ir6b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输出：也是State对象，但是可以用字典，只包含要更新到state的字段（部分更新）"
+   },
+   "runs": {
+    "0": "*0*1+2*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoNudWJ1IvaDSxtU24malXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoS8Q2xKUXRYXow2JVLF5Rh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxKVHhWMHjaqWKQjTmLnVld": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuF2svkqB1ta9oBqICY7pvc"
+   ]
+  },
+  "doxcnV8WiWii1bxRm18naTlpJbb": {
+   "type": "bullet",
+   "children": [
+    "doxcn9UADs5rtQEB39q64P6mwRf"
+   ],
+   "align": "",
+   "text": {
+    "0": "并行: 整个工作流由多条路径，不同路径可以同时执行"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnnOFOFUIvUSd8tSv7dzc8md": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9arNqmzXceOHuCBaMbpYme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看完上面的介绍，你是不是觉得这些功能似曾相识啊？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnNLCJD6MciRlgsp3bvKOGbc": {
+   "type": "bullet",
+   "children": [
+    "doxcnmSXzDM4LfmngoHnXetvt9c"
+   ],
+   "align": "",
+   "text": {
+    "0": "可以做什么：调用LLM、执行工具、读数据库、文件操作，最终把结果更新到State中..."
+   },
+   "runs": {
+    "0": "*0*1+5*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTj5jeIq3V4KTqny358K1Ae": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import TypedDict\n\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n# from IPython.display import Image, display\n\n# ===================1. State: 定义共享数据结构=================\nclass SimpleState(TypedDict):\n    name: str       # 记录用户name\n    greeting: str   # 记录生成的问候语\n\n# ===================2. Node: 定义处理逻辑===================\n# node 1: 生成问候语的节点\ndef greet_node(state: SimpleState):\n    print(f\"greet_node is receiving name: {state['name']}\")\n    return {\"greeting\": f\"Hello, {state['name']}!\"}\n\n# node 2: 转大写\ndef uppercase_node(state: SimpleState):\n    print(f\"uppercase_node is receiving greeting: {state['greeting']}\")\n    return {\"greeting\": state[\"greeting\"].upper()}\n\n# ===================3. 创建Graph===================\ngraph_builder = StateGraph(SimpleState)             # 3.1.注册State，初始化图Builder\n                                                    # 3.2.注册节点\ngraph_builder.add_node(\"greet\", greet_node)             # greet节点\ngraph_builder.add_node(\"uppercase\", uppercase_node)     # uppercase节点\n                                                    # 3.3.注册Edge，定义Node执行顺序\ngraph_builder.add_edge(START, \"greet\")                  # START -> greet\ngraph_builder.add_edge(\"greet\", \"uppercase\")            # greet -> uppercase\ngraph_builder.add_edge(\"uppercase\", END)                # uppercase -> END\n\ngraph = graph_builder.compile()                     # 3.4.编译成可执行图\n# display(Image(graph.get_graph(xray=True).draw_mermaid_png()))\n\n# ===================4.调用graph======================\n# 调用graph，传入初始的state，返回的是处理后的 state\nresult = graph.invoke({\"name\": \"World\"})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1|4+34*0|1+19*0*1|s+yp*0*1+1r*0|1+1*0*1|4+3n*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmUINilkWiFfBKoFJTAgWOd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "状态（State）：整个工作流中流转的数据"
+   },
+   "runs": {
+    "0": "*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnupRIfgF7W6Rm1CJ2sABtCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结，创建Graph的一般流程是这样的："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnw7Kzz4vdQdx2pOAjpS4uce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1cTqTnDGwkNo3HeWfwILKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangChain 1.x之后的版本中，Agent的底层实现已经全部替换为基于LangGraph了！"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnI6yrvf07MN0A2FQGXSh9tG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnobZjxTA9cgTYwJGKv2gNWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwXpjRR1onGy5aCuApOVzff": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义Node，定义数据处理逻辑"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnFOw14ELiUe5L2ONBek53Gd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "节点（Node）"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnIgjnIVPRVLHhyDj64tlXUg": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnMXf0jfFmmdSsbaNjXzRc5c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "节点（Node）：工作流中的关键工作代码，主要任务是加工处理State中的数据，用函数来定义"
+   },
+   "runs": {
+    "0": "*0*1+8*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnlmvyjJXsHaSrmcrOzOYr6d": {
+   "type": "bullet",
+   "children": [
+    "doxcnw7Kzz4vdQdx2pOAjpS4uce"
+   ],
+   "align": "",
+   "text": {
+    "0": "END：结束节点，也是出口"
+   },
+   "runs": {
+    "0": "*0*1+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn4YClXivwZqtwL2WpGXoP9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，尽管Node中每次都是直接修改State的nodes字段，但最终由于使用了add这个Reducer，它会把nodes的初始值与新值拼接，类似于："
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "doxcnY7EjGr13cDXcRFeeeDN7Db": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnjWgeWAj8e4LZajppEpeGtg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFBGzCv0FOgo4w4Q42ixepf": {
+   "type": "bullet",
+   "children": [
+    "doxcn29lX3WFS6OYBWVJ7i258Hf",
+    "doxcnwfGcSKiRQUyNGPfRuZU8of",
+    "doxcnDFeNETz0zRqW74szTkMxnb",
+    "doxcnLNVrvN4397TIbBx6CTpUzc"
+   ],
+   "align": "",
+   "text": {
+    "0": "创建Graph，分为几部分："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcncA7hHQ2BFAb9CVX7ZGzhfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点：简化Agent开发"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcncda3P2T6hu5Fc0Bb2LO2md": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Edge定义节点的执行顺序。LangGraph提供两种Edge："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnftYDUnu6ekwTIK1sOgj6xh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnZ0TW46oY0mDuoPWkHbQKa": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，在调用LLM前加入知识检索（retrieval），在模型调用之后加入工具调用（tool calls），此时整个由程序控制的工作流就形成了一个链条（Chain）。早期的LangChain也就是基于这种理念设计，这也是LangChain名字的由来。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+4*0+l*0*1+4*0+w*0*1+2*0+1*0*1+5*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnA2WgLKSh9M6gLpYEXshrqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们要做一个简单的Graph："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnNqsbht2OjqInrsHRmqAzCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们实现一个成绩判定的Graph，用户输入一个分数，我们根据分数判断走哪个节点："
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnP2cfDACqY5ek3ZO5WcsB0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，LangGraph有两个默认的Node是无需定义的，可以直接使用："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcngUmuH5xAwtNaMzk3zqoP6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnziCoPQk0CkvZyHxBVReEGg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnjKMi5HcczG4Bpra1mQF6Th"
+   ]
+  },
+  "doxcn59dAojkxEN0150SI6y3Kqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9LpSny7MdVotqmXa3GBNZc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "简单LLM应用"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnHV76A6pFBlPVXNNJfdHYnp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJvaW5Tpks9j5ZAkGzktJOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由Edge和Node组成了一个按照固定顺序执行的工作流，也就是图（Graph）。图的输入是State、输出是加工后的State，所以图就是加工处理State的\"流水线\"。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+7*0+4*0*2+8*0+1*0*2+c*0+6*0*2+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcn23FLpdKV10yqCkWMoJ8Qtg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本概念"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn7B1mEnxQNTVtRTkcegxUvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBamCZsltPxKsJnYC7XvPQG": {
+   "type": "table_cell",
+   "children": [
+    "doxcnvkafdEvHZUa1ok15O5HQN4"
+   ]
+  },
+  "doxcnLhHVYP3hf9nUy1Foa8iIGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnU93fo23Oyrey96j7mmUs8d": {
+   "type": "image",
+   "align": "center",
+   "src": "0cbdcddb70bf7e73fe99dcdb.png",
+   "width": 547,
+   "height": 569,
+   "caption": {}
+  },
+  "doxcnW4zfhE7k0vrkxaGr8dOiHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用模型时，必须把工具信息一起发给模型，自己组织信息太麻烦了，所以LangChain提供了一个简化办法，就是把工具与模型绑定，将来LangChain会自动组织工具信息，帮我们发送："
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "doxcngi1ZvXx0BYXibP99NXjH3f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "add_node(\"name\", compiled_subgraph)"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnm02J8ryySeVsWQJnmbhaCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们的代码可以简化为："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnFC9ALsAdFEMw4kDASJ87Ct": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlYN1XPTUThfFjmRhAIxCxf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain.chat_models import init_chat_model\nfrom langchain.tools import tool\nfrom langchain_core.messages import HumanMessage\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph, MessagesState\nfrom langgraph.prebuilt import ToolNode, tools_condition\n\n\n# ====== Step 1: 准备工具 ======\n# 工具\n@tool\ndef get_weather(city: str) -> str:\n    \"\"\"获取城市天气\"\"\"\n    weather_data = {\n        \"北京\": \"晴天 25度\",\n        \"上海\": \"多云 28度\",\n        \"杭州\": \"小雨 22度\",\n    }\n    return weather_data.get(city, f\"未找到{city}的天气信息\")\n\n# 组成工具数组\ntools = [get_weather]\n\n# ====== Step 2: 准备模型，绑定工具 ======\n# 定义模型\nmodel = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n# 绑定工具到模型，与create_agent类似，将来LangChain会自动帮我们拼接tool信息发给模型\nmodel_with_tools = model.bind_tools(tools)\n\n\n# ====== Step 3: 定义Node ======\ndef llm_node(state: MessagesState):\n    \"\"\"LLM节点：调用模型，可以选择调用工具\"\"\"\n    response = model_with_tools.invoke(state[\"messages\"])\n    return {\"messages\": [response]}\n\n# ====== Step 4: 构建图 ======\nbuilder = StateGraph(MessagesState)\nbuilder.add_node(\"llm\", llm_node)\nbuilder.add_node(\"tools\", ToolNode(tools))\nbuilder.add_edge(START, \"llm\")\nbuilder.add_conditional_edges(\"llm\", tools_condition)\nbuilder.add_edge(\"tools\", \"llm\")  # 工具执行后回到LLM，形成循环\nagent_graph = builder.compile()\n\n# ====== Step 5: 调用 ======\nresult = agent_graph.invoke({\n    \"messages\": [HumanMessage(content=\"北京和杭州今天天气怎么样？\")]\n})\nfor m in result['messages']:\n    m.pretty_print()"
+   },
+   "runs": {
+    "0": "*0|5+6d*0*1+1k*0|3+3*0*2+s*0|1+1*0*2+4*0|3+16*0+4*0*2+c*0|1+1*0*2+4*0|7+45*0*2+8*0|3+o*0*2+x*0|1+1*0*2+6*0|5+2x*0*2+1j*0|4+1a*0*2+u*0|2+11*0+4*0*2+p*0|1+1*0*2+4*0|3+2j*0*2+r*0|3+1z*0+q*0*1+f*0|2+x*0+11*0*1+f*0|1+2*0+y*0*2+h*0|3+y*0*2+q*0|5+3b*0+k"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmFnGXx3c9SyGlxHsWz4rsb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能电商客服，首先识别问题的类型，然后将请求路由到 售前咨询、退款、退货等对应的Node。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnuc5f2ZuYGXGktzIjRGVved": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Command实现条件分支"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnyZYShVU0kMTDR6cKln14Ye": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import TypedDict\n\nfrom langchain.chat_models import init_chat_model\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\nfrom dotenv import load_dotenv\n\nload_dotenv()\n\n# =================0.先初始化一个模型================\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n\n# ===========1.定义State，记录用户输入和LLM返回的结果=========\nclass SimpleAgentState(TypedDict):\n    user_input: str\n    result: str\n\n# ===============2.定义Node，实现LLM调用===============\ndef call_llm(state: SimpleAgentState):\n    # 调用llm，得到结果\n    response = llm.invoke(state['user_input'])\n    # 更新state\n    return {'result': response.text}\n\n# =================3.创建Graph===============\nbuilder = StateGraph(SimpleAgentState)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile()\n\n# ================4.调用Graph===================\nresult = graph.invoke({'user_input': '你好', 'result': ''})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1|4+3f*0*1+12*0|3+x*0+d*0*1|t+ls*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6pivHATRUvxWg1W8uaDzzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结构："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn986P6S9QtBJHLTOY6kwOsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAOtZkopOsVVRwzYEJ9gHFg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph import StateGraph, START, END, MessagesState\n\n# ===============Step 1: 初始化chat模型===============\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body={'thinking': {'type': 'disabled'}}\n)\n\n# ===============Step 2: 定义Node===============\ndef intent_node(state: IntentState):\n    intent = llm.invoke(f'''\n    根据用户的请求判断用户意图，可选意图：weather、translate或chat。\n    user_query: {state['messages'][-1].content}\n    ''')\n    return {'intent': intent.text}\n\n# 不需要手动调用了，所以把handle_weather节点注释掉\n# def handle_weather(state: IntentState):\n#     return {'messages': [AIMessage(content='晴 25度')]}\n\ndef translate_node(state: IntentState):\n    result = llm.invoke(f'''\n    按照用户要求翻译，只输出翻译结果，不要任何解释。\n    user_query:{state['messages'][-1].content}\n    ''')\n    return {'messages': [result]}\n\ndef chat_node(state: IntentState):\n    result = llm.invoke(state['messages'])\n    return {'messages': [result]}\n\ndef intent_router(state: IntentState) -> Literal['weather', 'translate', 'chat']:\n    '''根据意图路由到不同处理器'''\n    return state['intent']\n\n# ===============Step 5: 创建Graph===============\nbuilder = StateGraph(IntentState)\nbuilder.add_node('intent', intent_node)\nbuilder.add_node('weather', weather_agent)\nbuilder.add_node('chat', chat_node)\nbuilder.add_node('translate', translate_node)\n\nbuilder.add_edge(START, 'intent')\nbuilder.add_conditional_edges('intent', intent_router)\nbuilder.add_edge('weather', END)\nbuilder.add_edge('chat', END)\nbuilder.add_edge('translate', END)\n\ngraph= builder.compile()\n# 用 xray 模式可以看到子图内部结构\nprint(\"\\n=== xray=True模式（展开子图内部）===\")\ndisplay(Image(graph.get_graph(xray=True).draw_mermaid_png()))"
+   },
+   "runs": {
+    "0": "*0*1|l+hv*0*1*2+15*0*1|1+1*0*1*2+1j*0*1|x+qm*0*1+1p"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnw71ynVg6zVzsWbnpDWf9qc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnd7DjJ6vzqKqMvb1ZrGu1vh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngpPtwl80SYnuAzt7Okk0fh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们基于刚才的路由WorkFlow："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnwFV25nyE1sBCxNnbfLmaPg": {
+   "type": "image",
+   "align": "center",
+   "src": "0cf9aa3678398ced4128636c.png",
+   "width": 216,
+   "height": 249,
+   "caption": {}
+  },
+  "doxcnHPYD8l5FPrLVVI5VsMxq51": {
+   "type": "table_cell",
+   "children": [
+    "doxcngi1ZvXx0BYXibP99NXjH3f"
+   ]
+  },
+  "doxcndg2VenEUpKBXEgLwzTaQqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本节深入学习各种常见的工作流编排模式。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnkSyxJYDZ0jFG3Tr3zRohRb": {
+   "type": "image",
+   "align": "center",
+   "src": "527378e1fef61199944f58ef.png",
+   "width": 355,
+   "height": 333,
+   "caption": {}
+  },
+  "doxcnsk9Cos1UQBPjEHAEx0isec": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "[SystemMessage(content='你是一个热心助人的AI助手，你的名字叫武藏', additional_kwargs={}, response_metadata={}, id='8ce1bc2c-3675-4bc6-aa46-83e43ac6e5d8'), HumanMessage(content='你好，你是谁？', additional_kwargs={}, response_metadata={}, id='89db75c5-1081-4e64-8c41-4e1930d81baa')]"
+   },
+   "runs": {
+    "0": "*0+73"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLKy0BGR30WgtTHoCkLh8je": {
+   "type": "ordered",
+   "children": [],
+   "seq": "4",
+   "align": "",
+   "text": {
+    "0": "生成响应，结束"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnTbQFn3npJI3MnDZ0w2XRch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZMMMPl7NzEStocH1vP3O6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用时传递Context"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnboDroJFWxsSAuBADXfepNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxwDfUBFmheKztVwMnh1ejo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0Cev0VzehLFDcHjKAwYWLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9rWhWLKekKfoDVLjjs2pOg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGwJo2Cri9CtLhpxYEp3Sbf"
+   ]
+  },
+  "doxcn5MlKCcPEcupJuggnIpRpQe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "拿到工具结果，返回结果给LLM，判断是否能回答问题（回到1）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnCsTkNUt1cUPKR9f9Debp5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "左侧的两个：LLM嵌入到了预定义的工作流当中，用于你明确知道工作流程的场景。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnRdL18rXR0UHZkTIvS27Yaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果父子图State完全不同，需要用包装调用方式手动映射。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnVADYlCGSEY6UMEIKPJxvt7": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJ0Z0YMJ6NCfZKXYBu7zLBg"
+   ]
+  },
+  "doxcnfWaXDinogUXd6R8wDj1Zkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以下是本节完整依赖："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnxmSMI2lNfmLWmELiwukECb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIiUwX4X18Ub8tCNVGLHeVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZe7KkR6AnmqTRHWspvjZY0": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "goto : 用来指定下个节点"
+   },
+   "runs": {
+    "0": "*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoCWK7VAYycoICdgUoc00Rh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 父 State\nclass IntentState(MessagesState):\n    intent: str\n\n# 子 State\nclass WeatherState(MessagesState):\n    foo: str # 故意展示与父不同的字段"
+   },
+   "runs": {
+    "0": "*0*1|6+2y*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcntvCjSxiMLNyAttDu9l35xc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Runtime Context（了解）"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnO6yxhBS3NkDJHhXQTDWZ8g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "子图作为图节点，checkpoint与父图集成，interrupt自动向上冒泡"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnomCIPqKoh1X1C9mHy7HwAf": {
+   "type": "ordered",
+   "children": [
+    "doxcnwB9hanGEqkH18lu04RNxfd",
+    "doxcnZpQGA89L4wAQDT2n3hY4ve"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "把问题交给LLM处理（Reasoning）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn2owiLIwwtPFMeCqeN0Kzkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5EB5aWpgcBfW1Da4yCUM4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn9yf8naDY6BiFhCrtYSsPNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfgbixvobaH6UuyEmkIQCME": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnnJvIkOEcYJ1UBmhlN05Ged": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "特点"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnoefhJdQHlD50TIFVP1W83f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnryboKdCktGGU3r0XtlgGSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwB9hanGEqkH18lu04RNxfd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "判断是否需要调用工具"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnotDnQeVvTrZIN1lEGsKtvf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "默认的MessageState"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnrTUdEo8FK8zHPEptRh95xS": {
+   "type": "table",
+   "columns_id": [
+    "col579f3d01-8eb6-41f7-a071-10a51e27581d",
+    "col74e74ec9-958f-4fe7-b713-3a967256f514",
+    "col4a0bf07b-6509-437d-8078-4d4437cb9717"
+   ],
+   "rows_id": [
+    "row00ac1ce5-3b4b-48b2-97b1-fa9184ac6b5b",
+    "row7ea1db6b-901a-4e5e-bc99-504da1a67a56",
+    "row4020cf5e-8ffe-40c9-bd97-48f09bdc3e79"
+   ],
+   "cell_set": {
+    "row4020cf5e-8ffe-40c9-bd97-48f09bdc3e79col4a0bf07b-6509-437d-8078-4d4437cb9717": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnoipshha1mkT1YELTiv3Yfe"
+    },
+    "row4020cf5e-8ffe-40c9-bd97-48f09bdc3e79col579f3d01-8eb6-41f7-a071-10a51e27581d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnBamCZsltPxKsJnYC7XvPQG"
+    },
+    "row7ea1db6b-901a-4e5e-bc99-504da1a67a56col579f3d01-8eb6-41f7-a071-10a51e27581d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnC9NE2b2N08OI3PQuBEHkSh"
+    },
+    "row00ac1ce5-3b4b-48b2-97b1-fa9184ac6b5bcol579f3d01-8eb6-41f7-a071-10a51e27581d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnVADYlCGSEY6UMEIKPJxvt7"
+    },
+    "row00ac1ce5-3b4b-48b2-97b1-fa9184ac6b5bcol74e74ec9-958f-4fe7-b713-3a967256f514": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1wGXiA0zbVFupb8WUmoZLb"
+    },
+    "row4020cf5e-8ffe-40c9-bd97-48f09bdc3e79col74e74ec9-958f-4fe7-b713-3a967256f514": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn9rWhWLKekKfoDVLjjs2pOg"
+    },
+    "row7ea1db6b-901a-4e5e-bc99-504da1a67a56col4a0bf07b-6509-437d-8078-4d4437cb9717": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnMkQvSzXVfjiBlv6sJm4rNb"
+    },
+    "row7ea1db6b-901a-4e5e-bc99-504da1a67a56col74e74ec9-958f-4fe7-b713-3a967256f514": {
+     "block_id": "doxcnHPYD8l5FPrLVVI5VsMxq51",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row00ac1ce5-3b4b-48b2-97b1-fa9184ac6b5bcol4a0bf07b-6509-437d-8078-4d4437cb9717": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnp42g9v8fECRKLgeS8pNOQe"
+    }
+   },
+   "header_row": true
+  },
+  "doxcn09AFphJGizKP2peCBsrcTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结构图："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn0W0clmFQaIjOphewAOdbgh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "预定义工具节点"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnSjBZlG0pNQrnnAAsA3sCnd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "================================ Human Message =================================\n\n北京和杭州今天天气怎么样？\n================================== Ai Message ==================================\n\n我来查一下北京和杭州今天的天气情况。\nTool Calls:\n  get_weather (call_00_s1nnvsGmkieKfe59xIt24885)\n Call ID: call_00_s1nnvsGmkieKfe59xIt24885\n  Args:\n    city: 北京\n  get_weather (call_01_C6i4s4hX0F6sT7tJgrqk3561)\n Call ID: call_01_C6i4s4hX0F6sT7tJgrqk3561\n  Args:\n    city: 杭州\n================================= Tool Message =================================\n\n晴天 25度\n================================= Tool Message =================================\n\n小雨 22度\n================================== Ai Message ==================================\n\n以下是北京和杭州今天的天气情况：\n\n**北京 🌞**\n- 天气：**晴天**\n- 气温：**25°C**\n\n**杭州 🌦️**\n- 天气：**小雨**\n- 气温：**22°C**\n\n北京今天天气晴朗，适合外出活动；杭州有小雨，出门别忘了带伞哦！"
+   },
+   "runs": {
+    "0": "*0|x+lw*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWcpzxMaQSwB0onNXjs5UGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYM2vZKeAuDwXSRqhlUGdJ1": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnoFuMTr4uBJAltAwZDZfnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先是完整依赖："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnCyV1JmGp8xal0qC6WYC27f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "直接嵌入"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnQMxY5yUQBInm9ETw70Kgxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1kQz3aJsuBSwFbK2SsgrGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnDKr9MB8Ws0I6H1ZRSnnJad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnISWlOUtn5sgNtPVGK5ASQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcng3DjyROVjEhCzcKPfnzuMd": {
+   "type": "image",
+   "align": "center",
+   "src": "0cbdcddb70bf7e73fe99dcdb.png",
+   "width": 547,
+   "height": 569,
+   "caption": {}
+  },
+  "doxcnUsUznD9RO0cAZhbhKjy5Rh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义消息历史State"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnZ2bsvZj6sudyu0XgkzYNsc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "query = '杭州今天天气如何？'\nresult = graph.invoke({'messages': [HumanMessage(content=query)]})\n\nfor message in result['messages']:\n    message.pretty_print()"
+   },
+   "runs": {
+    "0": "*0*1|4+3f*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn3lwdWJBMyjLMbK4VAYEkHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学会了用LangGraph的基本概念，以及如何创建Graph，接下来我们就可以用LangGraph从零构建一个Agent了。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnSK70SjztbIJ2M1IQoAWcCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnFKr6JX2aNyIwLjQA4CuHGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家发现了吗，自己写工具节点是不是挺繁琐的，所以LangGraph中提供了几个预定义的节点："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnTCW7A5wwvlerBIoyGFz3fd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们可以在State中定义一个字段，类型为list[BaseMessage]。但这还不够，由于要不断添加新的消息到这个list，所以还需要一个Reducer，而LangChain正好提供了这样的一个Reducer：add_message"
+   },
+   "runs": {
+    "0": "*0+o*0*1*2+h*0+1x*0*1*2+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnd6Itv3VhnZGfhJVGAduCc7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，子图的名字是：weather，子图成为了父的一个节点。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmMOmrbeOIRZLK9gMSlpmug": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "构建Graph并测试"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn5z2788bKrcmVoJFYi86wIe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain.chat_models import init_chat_model\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.constants import START, END\nfrom langgraph.graph import MessagesState, StateGraph\nfrom langgraph.runtime import Runtime\n\n\n# ===============Step 1: 初始化模型===============\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body={'thinking': {'type': 'disabled'}}\n)\n\n# ===============Step 2: 定义Node===============\ndef call_llm(state: MessagesState):\n    # 调用llm，得到结果\n    response = llm.invoke(state['messages'])\n    # 更新state\n    return {'messages': [response]}\n\n# ===============Step 3: 创建Graph===============\nbuilder = StateGraph(MessagesState)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile()\n\n# ===============Step 4: 调用Graph, stream模式===============\nstream = graph.stream_events(\n    {'messages': [HumanMessage(content='你是谁？')]},\n    version='v3'\n)\n\nfor message in stream.messages:\n    for chunk in message.text:\n        print(chunk, end='', flush=True)"
+   },
+   "runs": {
+    "0": "*0|7+6v*0*1+19*0|6+2u*0*1+1a*0|2+11*0+4*0*1+c*0|1+1*0*1+4*0|1+15*0+4*0*1+9*0|1+1*0*1+4*0|2+x*0*1+1b*0|7+4e*0*1+1l*0|1+1*0*2+t*0|1+1*0*2+1d*0|1+1*0*2+g*0|1+1*0*2+1*0|2+2*0*2+v*0|1+1*0*2+u*0|1+1*0*2+14"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn7pNXg6axynskKiXo6wGUKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子→父: 子图修改State的key如果父图也有，则按父图的reducer写回"
+   },
+   "runs": {
+    "0": "*0*1+3*0+o*0*1+a*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcneJoPzNGz0ERNmPdfvPjSOc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain_core.messages import HumanMessage, SystemMessage\nfrom langchain.chat_models import init_chat_model\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph, MessagesState\nfrom langgraph.checkpoint.memory import InMemorySaver\n\n# =================0.先初始化一个模型================\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n\n# ===============2.定义Node，实现LLM调用===============\ndef call_llm(state: MessagesState):\n    # 调用llm，得到结果\n    response = llm.invoke(state['messages'])\n    # 更新state\n    return {\"messages\": [response]}\n\n# =================3.创建Graph===============\nbuilder = StateGraph(MessagesState)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile(checkpointer=InMemorySaver())\n\n# ================4.调用Graph===================\nconfig = {\"configurable\": {\"thread_id\": \"1\"}}\nresult = graph.invoke(\n    {\"messages\": [HumanMessage(\"你好，我是虎哥\")]},\n    config\n)\nresult = graph.invoke(\n    {\"messages\": [HumanMessage(\"记得我是谁吗?\")]},\n    config\n)\nfor message in result['messages']:\n    message.pretty_print()"
+   },
+   "runs": {
+    "0": "*0|4+5v*0*1+1h*0|2+2*0*2+19*0|6+2w*0*2+1c*0|2+11*0+4*0*2+c*0|1+1*0*2+4*0|1+15*0+4*0*2+9*0|1+1*0*2+4*0|2+x*0*2+17*0|5+3n*0+o*0*1+s*0|2+3*0*2+1a*0|1+1*0*1+19*0|3+1x*0+4*0*1+6*0|4+1z*0+4*0*1+6*0|3+12*0+q"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnfnhhnaAdVu9gR3LgxaSrHc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langgraph.graph.message import add_messages\nfrom langchain_core.messages import (\n    BaseMessage, SystemMessage, HumanMessage, ToolMessage\n)\n\nclass MessageAgentState(TypedDict):\n    messages: Annotated[list[BaseMessage], add_messages]"
+   },
+   "runs": {
+    "0": "*0+10*0*1+c*0|6+3s*0+17*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn4MEMNWzJvN9Mj69EQzfGYc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain.tools import tool\nfrom langchain_core.messages import HumanMessage, SystemMessage, ToolMessage\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph, MessagesState\n\n# ====== Step 1: 准备工具 ======\n# 工具\n@tool\ndef get_weather(city: str) -> str:\n    \"\"\"获取城市天气\"\"\"\n    weather_data = {\n        \"北京\": \"晴天 25度\",\n        \"上海\": \"多云 28度\",\n        \"杭州\": \"小雨 22度\",\n    }\n    return weather_data.get(city, f\"未找到{city}的天气信息\")\n\n@tool\ndef square_root(x: float) -> str:\n    \"\"\"Calculate the square root of a number\"\"\"\n    return x ** 0.5\n\n# 组成工具数组\ntools = [get_weather, square_root]\n# 组成工具名和工具的映射，方便查找工具\ntools_by_name = {t.name: t for t in tools}\n\n# ====== Step 2: 准备模型，绑定工具 ======\n# 定义模型\nmodel = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n# 绑定工具到模型，与create_agent类似，将来LangChain会自动帮我们拼接tool信息发给模型\nmodel_with_tools = model.bind_tools(tools)\n\n\n# ====== Step 3: 定义Node ======\ndef tool_node(state: MessagesState):\n    # 获取最后一条消息，也就是AI返回的带工具的消息\n    message = state['messages'][-1]\n    messages=[]\n    # 获取工具, 逐个处理\n    for tool_call in message.tool_calls:\n        # 获取工具信息\n        _name = tool_call['name']\n        _args = tool_call['args']\n        _id = tool_call['id']\n        # 调用工具\n        result = tools_by_name[_name].invoke(_args)\n        # 封装ToolMessage\n        messages.append(ToolMessage(content=result, tool_call_id = _id))\n    # 返回结果\n    return {'messages': messages}\n\ndef llm_node(state: MessagesState):\n    \"\"\"LLM节点：调用模型，可以选择调用工具\"\"\"\n    response = model_with_tools.invoke(state[\"messages\"])\n    return {\"messages\": [response]}\n\n# 要定义路由，就是看AI返回消息中是否带有tool_call，有就走tool_node，没有就走END\ndef should_continue(state: MessagesState) -> Literal[\"tools\", END]:\n    \"\"\"路由函数：判断下一步是继续调工具还是结束\"\"\"\n    last_message = state[\"messages\"][-1]\n    # 如果包含tool_calls，则跳转到tools节点，没有则跳转到END节点\n    if hasattr(last_message, 'tool_calls') and last_message.tool_calls:\n        return \"tools\"  # 有工具调用 -> 去工具节点\n    return END\n    \n# ====== Step 4: 构建图 ======\nbuilder = StateGraph(MessagesState)\nbuilder.add_node(\"llm\", llm_node)\nbuilder.add_node(\"tools\", tool_node)\nbuilder.add_edge(START, \"llm\")\nbuilder.add_conditional_edges(\"llm\", should_continue)\nbuilder.add_edge(\"tools\", \"llm\")  # 工具执行后回到LLM，形成循环\nagent_graph = builder.compile()\n\n# ====== Step 5: 调用 ======\nresult = agent_graph.invoke({\n    \"messages\": [HumanMessage(content=\"北京和杭州今天天气怎么样？\")]\n})\nfor m in result['messages']:\n    m.pretty_print()"
+   },
+   "runs": {
+    "0": "*0|8+7y*0*1+s*0|1+1*0*1+4*0|3+16*0+4*0*1+c*0|1+1*0*1+4*0|9+59*0+4*0*1+17*0|1+1*0*1+4*0|2+h*0*1+8*0|2+10*0*1+k*0|3+19*0*1+x*0|1+1*0*1+6*0|5+2x*0*1+1j*0|4+1a*0*1+u*0|2+12*0+4*0*1+p*0|1+1*0*1+4*0|2+1c*0+4*0*1+c*0|1+1*0*1+4*0|1+11*0+8*0*1+8*0|1+1*0*1+8*0|3+2i*0+8*0*1+6*0|1+1*0*1+8*0|1+18*0+8*0*1+f*0|1+1*0*1+8*0|1+1t*0+4*0*1+6*0|1+1*0*1+4*0|3+1v*0+4*0*1+p*0|1+1*0*1+4*0|3+2j*0*1+1g*0|2+1x*0+4*0*1+q*0|1+1*0*1+4*0|1+11*0+4*0*1+14*0|1+1*0*1+4*0|1+1w*0+o*0*1+g*0|1+1*0*1+4*0|2+g*0*1+r*0|6+5d*0+y*0*1+h*0|3+y*0*1+q*0|5+3b*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJ0Z0YMJ6NCfZKXYBu7zLBg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "方式"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnT85nfjxx66MfXGWBd9I58d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "会话记忆"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncbd5DwmebrWOZly3es3nLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndq5ONF3GHMwJAvx65xyvsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "闲聊节点：可以实现普通对话"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnMTraBtrVC07jOS80yY4BTC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnOv91XUFNzKLdTvb5tdgUTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSG5ViwEWWl4B9MzrgVPAbf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "for q in ['今天北京天气如何？', '倍儿爽用英文怎么说', '你好']:\n    r = routing_graph.invoke({'messages': [HumanMessage(content=q)]})\n    print(f\"'{q}' -> intent={r['intent']} -> {r['messages'][-1].content}\")"
+   },
+   "runs": {
+    "0": "*0|2+35*0+22"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbBidmkibxlGcDLEln0Owgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnhhjVt4IQoyEWHkeL8aJ1G7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面学习了LangGraph的Node、Edge、State三要素，知道了如何构建Agent，但LangGraph的能力并不在于构建简单的Agent，而是用图的方式灵活编排任意复杂的工作流。"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "doxcntejUWiRnvmKD8aS56GVFUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4HkpuA5MchOZpqChbnlq9o": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义ContextSchema"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnGRePu4B0Y4LOUUja4ALtkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是定义子图（Subgraph），就是之前查询天气的Agent，直接复制，改一下State即可："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnkPopcTGtUvYsDV7zX7PUXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们写三个工作节点："
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoylvRnDuVoVctRNtGOpeXf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Streaming"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnuSdo7bjJnnNOejqlSZSnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxZCt2v8l4xujBYXqrFB93c": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Workflow"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn9VzanWkxEvgDfdCuOqyLyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDf9Y1AY5cqdeoLrInQxSEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJznPtk7Th6cY2VJGPgApQd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain.chat_models import init_chat_model\nfrom langchain_core.messages import HumanMessage\nfrom langgraph.constants import START, END\nfrom langgraph.graph import MessagesState, StateGraph\nfrom langgraph.runtime import Runtime\nfrom pydantic.dataclasses import dataclass\n\n\n# ===============Step 1: 定义运行上下文===============\n@dataclass\nclass ContextSchema:\n    thinking: str = \"enabled\" # 是否开启思考模式\n\n# ===============Step 2: 初始化模型，但不指定思考===============\nllm = init_chat_model(\"deepseek-v4-flash\")\n\n# ===============Step 3: 定义Node，通过Context参数来开启或关闭思考===============\ndef call_llm(state: MessagesState, runtime: Runtime[ContextSchema]):\n    # 调用llm，得到结果\n    response = llm.invoke(\n        state['messages'],\n        # 通过thinking参数控制是否开启思考模式\n        extra_body={\"thinking\": {\"type\": runtime.context.thinking}}\n    )\n    print(\"调用llm\")\n    # 更新state\n    return {\"messages\": [response]}\n\n# ===============Step 4: 创建Graph===============\nbuilder = StateGraph(MessagesState, context_schema=ContextSchema)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile()\n\n# ===============Step 5: 调用Graph，传递context信息===============\nresult = graph.invoke(\n    {\"messages\": [HumanMessage(content=\"你是谁？\")]},\n    context = ContextSchema(thinking='enabled')\n)\nprint(result)"
+   },
+   "runs": {
+    "0": "*0|8+7r*0*1+1b*0|3+x*0+u*0*1+a*0|2+2*0*1+1g*0|3+19*0*1+1u*0|2+1y*0+4*0*1+c*0|1+1*0*1+4*0|2+1e*0+8*0*1+o*0|1+1*0*1+8*0|3+2d*0+4*0*1+9*0|1+1*0*1+4*0|2+x*0*1+1b*0|7+58*0*1+1n*0|5+3g*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnezyv75cg9SyXEWJPjmsg4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnvsiiBgzWLwP0vgUqBZ2VSe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "请输入分数:98\n98\n{'score': 98, 'result': '通过！'}"
+   },
+   "runs": {
+    "0": "*0|2+c*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDRPxP7KouAFyPIo1ouPBLT": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "'今天北京天气如何？' -> intent=weather -> 晴 25度\n'倍儿爽用英文怎么说' -> intent=translate -> \"Double thrill\" or \"Super enjoyable\"\n'你好' -> intent=chat -> 你好！很高兴见到你！有什么可以帮你的吗？"
+   },
+   "runs": {
+    "0": "*0|2+33*0+17"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkLw4rNVpozV8p5mOrle21c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlwXwwKRRvgOLl0rn9hREAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "langgraph.prebuilt.ToolNode：工具节点，内置工具执行逻辑"
+   },
+   "runs": {
+    "0": "*0*1+r*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6r3S2i57WAQVSIifbc1ZWg": {
+   "type": "image",
+   "align": "center",
+   "src": "45c4a5a7b72468899918071d.webp",
+   "width": 1094,
+   "height": 669,
+   "caption": {}
+  },
+  "doxcn9ES9MWcufwy7iAN0cpUDcb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "相同的：父子都继承了MessageState，所以都有messages字段，记录历史消息"
+   },
+   "runs": {
+    "0": "*0*1+3*0+o*0*1+8*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnD4SH4QCJI01qGOwdswXs5e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "update : 用来指定要更新的State字段"
+   },
+   "runs": {
+    "0": "*0*1+7*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnaQHw2bcPMtcZlZAVgzXiVd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal, TypedDict\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph import StateGraph, START, END, MessagesState\nfrom pydantic import BaseModel, Field\n\n# ===============Step 1: 初始化chat模型===============\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body={'thinking': {'type': 'disabled'}}\n)\n\n# ===============Step 2: 定义State，记录用户输入、最终结果===============\nclass IntentState(MessagesState):\n    intent: str\n\n# ===============Step 4: 定义Node===============\ndef intent_node(state: IntentState):\n    intent = llm.invoke(f'''\n    根据用户的请求判断用户意图，可选意图：weather、translate或chat。\n    user_query: {state['messages'][-1].content}\n    ''')\n    return {'intent': intent.content}\n\ndef weather_node(state: IntentState):\n    return {'messages': [AIMessage(content='晴 25度')]}\n\ndef translate_node(state: IntentState):\n    result = llm.invoke(f'''\n    按照用户要求翻译，只输出翻译结果，不要任何解释。\n    user_query:{state['messages'][-1].content}\n    ''')\n    return {'messages': [result]}\n\ndef chat_node(state: IntentState):\n    result = llm.invoke(state['messages'])\n    return {'messages': [result]}\n\ndef intent_router(state: IntentState) -> Literal['weather', 'translate', 'chat']:\n    '''根据意图路由到不同处理器'''\n    return state['intent']\n\n# ===============Step 5: 创建Graph===============\nbuilder = StateGraph(IntentState)\nbuilder.add_node('intent', intent_node)\nbuilder.add_node('weather', weather_node)\nbuilder.add_node('chat', chat_node)\nbuilder.add_node('translate', translate_node)\n\nbuilder.add_edge(START, 'intent')\nbuilder.add_conditional_edges('intent', intent_router)\nbuilder.add_edge('weather', END)\nbuilder.add_edge('chat', END)\nbuilder.add_edge('translate', END)\n\nrouting_graph= builder.compile()\n\nfor q in ['今天北京天气如何？', '倍儿爽用英文怎么说', '你好']:\n    r = routing_graph.invoke({'messages': [HumanMessage(content=q)]})\n    print(f\"'{q}' -> intent={r['intent']} -> {r['messages'][-1].content}\")"
+   },
+   "runs": {
+    "0": "*0|7+72*0*1+1d*0|6+2u*0*1+1n*0|4+1g*0*1+1a*0|n+j3*0+4*0*1+i*0|1+1*0*1+4*0|2+o*0*1+1b*0|h+ev*0+22"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcntArzi4x9TURyNX9kdZo9oh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后实际在复杂的Agent中，用户会多次与LLM交互，还有工具调用，产生大量的历史消息，这些消息都需要记录下来。因此，我们的State需要重新设计。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "doxcntiMAuV9VYzsaHOJHDMc4Ag": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal\n\nfrom langchain.chat_models import init_chat_model\nfrom langchain.tools import tool\nfrom langchain_core.messages import HumanMessage, SystemMessage, ToolMessage\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph, MessagesState\nfrom dotenv import load_dotenv\nload_dotenv()"
+   },
+   "runs": {
+    "0": "*0|8+8s*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAh4lfCLTdKxpAyEswqtX8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先是父子的State，为了演示，我们故意让父子State有相同字段，也有不同字段："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnBIQq2GiE6onnEvBLMmyyBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCxdNBhpyZA5hSASq1vkWod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndnkTUblHjIlaXDkQesyVOd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# ====== Step 1: 准备工具 ======\n# 工具\n@tool\ndef get_weather(city: str) -> str:\n    \"\"\"获取城市天气\"\"\"\n    weather_data = {\n        \"北京\": \"晴天 25度\",\n        \"上海\": \"多云 28度\",\n        \"杭州\": \"小雨 22度\",\n    }\n    return weather_data.get(city, f\"未找到{city}的天气信息\")\n\n@tool\ndef square_root(x: float) -> str:\n    \"\"\"Calculate the square root of a number\"\"\"\n    return x ** 0.5\n\n# 组成工具数组\ntools = [get_weather, square_root]\n# 组成工具名和工具的映射，方便查找工具\ntools_by_name = {t.name: t for t in tools}"
+   },
+   "runs": {
+    "0": "*0*1|k+bn*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFYN7bCFZRZpWoUikWR5aIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVnOkdZ0j5uD7jJ7jf9Vznf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果不想编写Conditional Edge，也可以在Node中直接返回下个节点信息。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnB2wSl3oOYnkKBsJ6E0cp3d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "class MessagesState(TypedDict):\n    messages: Annotated[list[AnyMessage], add_messages]"
+   },
+   "runs": {
+    "0": "*0|1+w*0+1j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnB3DGtWDDZ4ne15p4991ZBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHGf44PynY1plG6ZqU5eMzf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain.chat_models import init_chat_model\n# ====== Step 2: 准备模型，绑定工具 ======\n# 定义模型\nmodel = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n# 绑定工具到模型，与create_agent类似，将来LangChain会自动帮我们拼接tool信息发给模型\nmodel_with_tools = model.bind_tools(tools)"
+   },
+   "runs": {
+    "0": "*0|1+1e*0*1+x*0|1+1*0*1+6*0|5+2x*0*1+1j*0|1+1*0+16"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSQeGQhnn3Vw4jxdlBe0KDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7xcbFljkKu1OVelWzhDlxf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# ====== Step 1: 准备工具 ======\n# 工具\n@tool\ndef get_weather(city: str) -> str:\n    \"\"\"获取城市天气\"\"\"\n    weather_data = {\n        \"北京\": \"晴天 25度\",\n        \"上海\": \"多云 28度\",\n        \"杭州\": \"小雨 22度\",\n    }\n    return weather_data.get(city, f\"未找到{city}的天气信息\")\n\n# 组成工具数组\ntools = [get_weather]\n\n# ====== Step 2: 准备模型 ======\n# 定义模型\nmodel = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n\n# ====== Step 3: 定义Agent ======\nweather_agent = create_agent(model, tools)"
+   },
+   "runs": {
+    "0": "*0*1|n+ci*0*1+t*0+7*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCiLnufVJXUDaPrITjeSMEd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "子图嵌套（Subgraphs）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnTdDL1mYlbo8nhqSUPWObvc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{'user_input': '你好', 'result': '你好！很高兴见到你，有什么我可以帮你的吗？'}"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcneHGCtWYpMP9EYvKXCCYbW8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnu9157rez1xSH3v5lztlKae": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义Tool"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnC9NE2b2N08OI3PQuBEHkSh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUnT0dODmqB2bgLHbDFSByd"
+   ]
+  },
+  "doxcnDRPKmLKoIE0g7fiEDCfeYL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简化后："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnIXrOvtFv4LJaLpl6dcVKXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整代码："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZpQGA89L4wAQDT2n3hY4ve": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "要调用哪个工具"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnSn450P0fvcZIWdTZ0viYYb": {
+   "type": "image",
+   "align": "center",
+   "src": "05272742b480b57a6f6fd1c8.webp",
+   "width": 840,
+   "height": 469,
+   "caption": {}
+  },
+  "doxcnXm8MtID91GgNT7Z8XaNIzo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzbcL1e2wWX1NvMWZwR3uZc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "天气节点：可以查询天气"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnGbWQYNUdw5GS1Po7WUl6pf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# ====== Step 4: 构建图 ======\nagent_graph = (\n    StateGraph(MessagesState)\n    .add_node(\"llm\", llm_node)\n    .add_node(\"tools\", tool_node)\n    .add_edge(START, \"llm\")\n    .add_conditional_edges(\"llm\", should_continue)\n    .add_edge(\"tools\", \"llm\")  # 工具执行后回到LLM，形成循环\n    .compile()\n)\n\n\n# ====== Step 5: 调用 ======\nresult = agent_graph.invoke({\n    \"messages\": [HumanMessage(content=\"北京和杭州今天天气怎么样？\")]\n})\nfor m in result['messages']:\n    m.pretty_print()"
+   },
+   "runs": {
+    "0": "*0*1+r*0|7+5b*0+v*0*1+h*0|1+1*0*1+4*0|4+f*0*1+q*0|5+3b*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJypcbX6z7mKewDqWqUcRhx": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RuntimeContext就是运行时上下文，是一次请求中可以共享的一些信息。通常用来传递一些配置信息、用户敏感信息"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnPcUBG1GKSjoBhlslGcwjXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent通常是绑定了工具的LLM。它没有固定的工作流，而是采用ReAct行为模式："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnQzCguASt1DGTqmGem2p7xe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输出结果："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnfuTTMwTzESSSG3oZkOs7Fe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了便于演示不同代码间关系，本节以Notebook编写，以下是示例代码："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnw4Ldqzx2Z6HgAV6bsccfRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQkxPFbQpNAcxzM2egjj15c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不同的：父有intent字段，子有foo字段（无实际意义）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+3*0*1+6*0+5*0*1+3*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPJTflrBqHhrSFLIpWySQ5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "工作流是这样的："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnRlhYmO0AUgvEcMi1Ev8Zlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRoCfyYNlY1xFec5tXysahb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "怎么样，熟悉的味道又回来了，这个返回值是不是跟LangChain的Agent返回值一模一样呢？"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnU1hXYSTu3krjBlTkFx49Pg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain_core.messages import HumanMessage, SystemMessage\nfrom langchain.chat_models import init_chat_model\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph, MessagesState\n\n# =================0.先初始化一个模型================\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n\n# ===============1.定义Node，实现LLM调用===============\ndef call_llm(state: MessagesState):\n    # 调用llm，得到结果\n    response = llm.invoke(state['messages'])\n    # 更新state\n    return {\"messages\": [response]}\n\n# =================2.创建Graph===============\nbuilder = StateGraph(MessagesState)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile()\n\n# ================3.调用Graph===================\nmessages = [\n    SystemMessage(content=\"你扮演火箭队的武藏，以她的口吻回答问题\"),\n    HumanMessage(content=\"你是谁？\")\n]\nresult = graph.invoke({\"messages\": messages})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0|3+4d*0+14*0*1+d*0|2+2*0*2+19*0|6+2w*0*2+1c*0|1+1*0+k*0*1+d*0|1+3*0+4*0*2+c*0|1+1*0*2+4*0|1+15*0+4*0*2+9*0|1+1*0*2+4*0|2+x*0*2+17*0|1+1*0+l*0*1+d*0|6+3f*0*2+1a*0|6+41*0+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncTim23J6uIiLsbkxuLRXBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnh00tHfNky17TSyZTAZvwTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTx8AOGm4yCZ57k44Qb3Uog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1ZL5Tkfa4ZO0dbUR5TFSwG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "让我们先从最基本的LLM调用开始，先不要工具。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnCxmvorO3cHHB1NZmXJq9Vg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnMbDMLGUbA2tliPqSzuVUOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在LangGraph中同样支持Runtime Context功能，方式也完全一样："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnlH5vBQKCTAhUlOyqzGakqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前的Graph中，State比较简单，只记录了两个值："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnhzYdKeoQjXvEJIHV5U1sBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建Graph时指定context_schema"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnnPfthiNdXytLrINfMmA0lc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，如果只是为了记录消息历史，我们可以不用定义State了，直接用MessageState："
+   },
+   "runs": {
+    "0": "*0+y*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1wGXiA0zbVFupb8WUmoZLb": {
+   "type": "table_cell",
+   "children": [
+    "doxcndTaf5TBDhtkB2QrNmKJi1e"
+   ]
+  },
+  "doxcn2ZioxF8LgiA9zbjb7oH19f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是代码。"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcntrhRcwC9jjH3ZZYyi6qhSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Routing工作流处理用户输入，然后将它们引导到上下文相关的任务Node。这允许您为复杂的任务定义专门的流。例如："
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcn9Iqb0XQYqn9dNBt1qfo3ac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们把\"调用LLM\"、\"工具执行\"，都看做是Node，那节点的流转就是由LLM控制的，动态循环的过程。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnAm9bnyw2bu4JbqQ0VX4p7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还是刚才的例子，我们用Command来实现："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnS667Nzy2rLK26H6Di11fqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUa4ZMna0W84tjpWPqs1fKz": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义Node"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnUnT0dODmqB2bgLHbDFSByd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "直接嵌入"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUp6Tcn9arrQaIjUPSjGYbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYx8g1GwWkEZduW3G0WQdSd": {
+   "type": "image",
+   "align": "center",
+   "src": "45d47bf09859da02b9b730d3.webp",
+   "width": 869,
+   "height": 870,
+   "caption": {}
+  },
+  "doxcnp42g9v8fECRKLgeS8pNOQe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnnJvIkOEcYJ1UBmhlN05Ged"
+   ]
+  },
+  "doxcnpKP9vwIddR308xvoEKz2nh": {
+   "type": "callout",
+   "children": [
+    "doxcn69jOPewffUpnaK8Odfcbsd"
+   ],
+   "emoji_value": "2747-fe0f",
+   "align": "left"
+  },
+  "doxcnwWDC9YlO2I2xemczDDjJlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwiZuIf4aGZMlob9I1qtkYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在之前学习LangChain时我们知道，Agent交互时的消息类型有很多：SystemMessage、AIMessage、HumanMessage、ToolMessage等。而这些消息都有一个共同的父类：BaseMessage。"
+   },
+   "runs": {
+    "0": "*0+11*0*1+d*0+1*0*1+9*0+1*0*1+c*0+1*0*1+b*0+h*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLLiMs1rpGWQRc4X9KmCDSg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "带工具调用的LLM工作流（了解）"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnbUEl9pTtynKoYeMttfc0Pd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后写一个意图识别节点，根据用户意图路由到对应的工作节点，执行对应任务："
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnuU5cVtp1teDyehSHIjGEdf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBxjt0hFLLvSjmT5cKn0qOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "若采用嵌入模式，且父图的State与子图的State共享某些key时："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnoipshha1mkT1YELTiv3Yfe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx67pfQfZ3NvpMMUOCJCbke"
+   ]
+  },
+  "doxcnyI79R0HVbWDgq8QvVcT1nh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# ====== Step 3: 定义Node ======\ndef tool_node(state: MessagesState):\n    # 获取最后一条消息，也就是AI返回的带工具的消息\n    message = state['messages'][-1]\n    messages=[]\n    # 获取工具, 逐个处理\n    for tool_call in message.tool_calls:\n        # 获取工具信息\n        _name = tool_call['name']\n        _args = tool_call['args']\n        _id = tool_call['id']\n        # 调用工具\n        result = tools_by_name[_name].invoke(_args)\n        # 封装ToolMessage\n        messages.append(ToolMessage(content=result, tool_call_id = _id))\n    # 返回结果\n    return {'messages': messages}\n\ndef llm_node(state: MessagesState):\n    \"\"\"LLM节点：调用模型，可以选择调用工具\"\"\"\n    response = model_with_tools.invoke(state[\"messages\"])\n    return {\"messages\": [response]}\n\n# 要定义路由，就是看AI返回消息中是否带有tool_call，有就走tool_node，没有就走END\ndef should_continue(state: MessagesState) -> Literal[\"tools\", END]:\n    \"\"\"路由函数：判断下一步是继续调工具还是结束\"\"\"\n    last_message = state[\"messages\"][-1]\n    # 如果包含tool_calls，则跳转到tools节点，没有则跳转到END节点\n    if hasattr(last_message, 'tool_calls') and last_message.tool_calls:\n        return \"tools\"  # 有工具调用 -> 去工具节点，调用工具\n    return END # 没有有工具调用 -> 去END，直接返回AI消息给用户"
+   },
+   "runs": {
+    "0": "*0*1|u+t6*0*1+18"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcno1rxG0cirxicUdEa8Y3WBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，由于Node必须返回对State的更新，而没有条件边就需要返回下个节点的名字。函数返回值只能有一个。所以LangGraph就提供了Command API，用Command来指定下个节点以及要更新的字段。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+9*0+c*0*1+7*0+14*0*2+7*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpspIBd1uJGvOHY7znezm5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqA7LevohZaVTnKcadrdWqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqSSOiTcRaXQnbQWnKAbAZb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "消息历史"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnqvgmq6W5GEIekPHdjivVgg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn69jOPewffUpnaK8Odfcbsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：为了能直观看到模型输出，方便编写解析代码，本节采用Notebook开发。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUVhj40JzKzyYdegd7XF2pe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "图："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnYbeAKVs2PY7jTHBHtpTICd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有了历史并不等于有记忆，记忆必须基于会话id(thread_id)来分别管理会话历史。这就要靠LangGraph中的Checkpointer来实现了。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+4*0+1*0*2+9*0+q*0*2+c*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqRDWakRzv2CYa8bFWlWbGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到其结构与我们自定义的非常相似，只是消息类型改成了AnyMessage，它可以看做是所有消息的统一类型。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+a*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwAQTagQix0YbIVE1kGnIRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxQcS7wGZDgwKRBf6T3K7eb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnB7VfsOmfJ7kfJ07fRK7R7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终构成的Graph结构："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcndiMN1YpjE9JtgPlCDzdeUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "事实上，记录Agent消息的场景非常常见，所以LangGraph中还提供了一个默认的State，专门用来记录消息历史，叫做MessageState："
+   },
+   "runs": {
+    "0": "*0+1p*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnm2BTMQ22VSbtpe6H79BA2Y": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def node_a(state: State) -> Command[Literal['node_b', 'node_c']]:\n    # ...\n    return Command(\n        update={\"k\":\"v\"},\n        goto=\"node_b\"\n    )"
+   },
+   "runs": {
+    "0": "*0|5+40*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpKhw92sQWZB35jWD696cAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的，手动调用带工具的模型，模型会返回要执行的工具的信息，我们需要解析这些信息，拿到要调用的工具名称和参数，自己去调用。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "doxcnql4gZTYypNQmjgKLwiNVbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父→子: 父图自动将共享key的值传给子图（input projection）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn5fZDtkUGjg1fMh4EbIEKzh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from langchain_core.messages import BaseMessage, HumanMessage, SystemMessage\nfrom langgraph.graph.message import add_messages\nfrom typing import TypedDict, Annotated\nfrom langchain.chat_models import init_chat_model\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\n\n# =================0.先初始化一个模型================\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body = {'thinking': {'type': 'disabled'}}\n)\n\n# =================1. 定义State数据结构，实现消息追加Reducer================\nclass MessageAgentState(TypedDict):\n    messages: Annotated[list[BaseMessage], add_messages]\n\n\n# ===============2.定义Node，实现LLM调用===============\ndef call_llm(state: MessageAgentState):\n    # 调用llm，得到结果\n    response = llm.invoke(state['messages'])\n    # 更新state\n    return {\"messages\": [response]}\n\n# =================3.创建Graph===============\nbuilder = StateGraph(MessageAgentState)\nbuilder.add_node('llm', call_llm)\nbuilder.add_edge(START, 'llm')\nbuilder.add_edge('llm', END)\ngraph = builder.compile()\n\n# ================4.调用Graph===================\nmessages = [\n    SystemMessage(content=\"你扮演火箭队的武藏，以她的口吻回答问题\"),\n    HumanMessage(content=\"你是谁？\")\n]\nresult = graph.invoke({\"messages\": messages})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0|7+8b*0*1+19*0|6+2w*0*1+1r*0|5+2o*0*1+1c*0|2+15*0+4*0*1+c*0|1+1*0*1+4*0|1+15*0+4*0*1+9*0|1+1*0*1+4*0|2+x*0*1+17*0|7+4i*0*1+1a*0|6+41*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnOuP3qgVC6FPxc9vxsN6MBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnabRuGICtpWcZaABnUJVlsf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "result: 一次LLM结果"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcng9KCyh7DLrbNWxabvrcKsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjuT2b8yIZ082yMIBfYP6tB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrRz9n4lTYb5u3zjoGios4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSdPvtVINvPJYfZn7rnYISe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "路由（Routing)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnUVjYdNHWzMmlly600KzEqc": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnnVuzgU8KEL1EC3y7gUlSDA": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "================================ Human Message =================================\n\n你好，我是虎哥\n================================== Ai Message ==================================\n\n虎哥你好！🦁 有啥需要小弟效劳的？尽管吩咐，不管是唠嗑、解闷儿，还是查资料、搞创作，咱都能接得住！😎\n================================ Human Message =================================\n\n记得我是谁吗?\n================================== Ai Message ==================================\n\n哈哈，虎哥，您这不是考我嘛！我当然记得——您就是刚才那位“虎哥”本尊啊！不过要是您想让我记住点别的“江湖身份”（比如您喜欢的梗、日常小习惯之类的），随时吩咐，我保证刻进“脑”子里！😎"
+   },
+   "runs": {
+    "0": "*0|b+b1*0+2k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrVDDNXuXrQvCCPJf8UZ8Lc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义模型，绑定工具"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnwp8YEEXZPUHLB3wYn6MLKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "来看一个完整示例："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnzZDGoEUzL3gV1tzYtHnhLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7iRGrKgcxnQbNWNUsrRibg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLxdU3ePMJDLKo0vvgcDJyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以路由本质上也是条件分支，让Graph根据问题动态选择下一节点。这是Agent智能决策的核心机制。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnSyvWhJSHpOWB7RzALLeOdg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常见的七种核心编排模式："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcndfO58JJdhlrAlx9gZeSAxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntPjp4TBKqqSWHonqhIKSWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输出："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnx67pfQfZ3NvpMMUOCJCbke": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "灵活的状态映射，需手动传递数据"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnRx6vlfIgKvmrk0VfQBUt4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们才在上面建立了工具name与工具的映射。将来AI返回工具信息时，我们就必须自己手动解析、调用工具了。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcndTaf5TBDhtkB2QrNmKJi1e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "API"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnvUVfLd8BgZSmcA80eiGFxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAmEHZbI0FUiSF3jxJ6zdEg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "LangGraph构建Agent"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnGKorzxwY7XE60Lnqzu55je": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子图：处理天气查询"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnI39Es22WupBD9mYgb9wbme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复杂的工作流太过庞大不利于维护，此时可以拆分为多层子图。LangGraph 支持将 已编译的子图作为父图的一个Node 直接使用。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+h*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcneaCVRZJAK1Dray69mai2Hf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnIYGvLR93MOeQvurJCdkC4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "langgraph.prebuilt.tools_condition：路由节点，判断是否要调用工具"
+   },
+   "runs": {
+    "0": "*0*1+y*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnNL33trmRXwDQyYWZDr3rGJ": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Literal, TypedDict\nfrom langchain.chat_models import init_chat_model\nfrom langchain_core.messages import HumanMessage, AIMessage\nfrom langgraph.graph import StateGraph, START, END, MessagesState\nfrom pydantic import BaseModel, Field\nfrom dotenv import load_dotenv\nfrom langchain.tools import tool\nfrom IPython.display import Image, display\nfrom langgraph.prebuilt import ToolNode, tools_condition\nload_dotenv()"
+   },
+   "runs": {
+    "0": "*0|9+bk*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnPZAnZzO1tOqhm2jVRGIS9b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调用工具（Action）"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcni1QYzAAuAsmPXnDhKJWZBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "翻译节点：可以翻译"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnwHDFu0iOytmGJwktcVl2he": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基础LLM调用工作流"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn3bOIYiZWSLkVtngQXMRQOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没错，因为LangChain的create_agent正是基于LangGraph实现的~"
+   },
+   "runs": {
+    "0": "*0+f*0*1+c*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7LVZOrHpNZLNSWRGg2bZzg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import TypedDict, Literal\nfrom langgraph.constants import START, END\nfrom langgraph.graph import StateGraph\nfrom langgraph.types import Command\n\n\n# =================1. 定义State数据结构================\nclass RouteState(TypedDict):\n    score: int\n    result: str\n\n# =================2. Node: 定义处理逻辑=================\n\n# scorer节点自己负责路由，需要注意其返回值必须是Literal\ndef scorer(state: RouteState) -> Command[Literal[\"pass\", \"fail\"]]:\n    score = int(input(\"请输入分数:\"))\n    goto = \"fail\"\n    if score >= 60:\n        goto = \"pass\"\n    return Command( # 通过Command的update更新State，goto指定下一个节点\n        update={\"score\": score},\n        goto=goto\n    )\n\ndef pass_node(state: RouteState):\n    return {\"result\": \"通过！\"}\n\ndef fail_node(state: RouteState):\n    return {\"result\": \"不通过\"}\n\n# ===================3. 创建Graph===================\n\nbuilder = StateGraph(RouteState)                # 1.创建Graph\n                                                # 2.添加节点\nbuilder.add_node(\"scorer\", scorer)                  # 打分节点\nbuilder.add_node(\"pass\", pass_node)                 # 失败节点\nbuilder.add_node(\"fail\", fail_node)                 # 成功节点\n                                                # 3.添加Edge\nbuilder.add_edge(START, \"scorer\")               # start -> scorer\nbuilder.add_edge(\"pass\", END)                   # pass -> end\nbuilder.add_edge(\"fail\", END)                   # fail -> end\ncondition_graph=builder.compile()\n\n\n# =================4.调用Graph，传入默认State值=================\nresult = condition_graph.invoke({\"score\": 0, \"result\": \"\"})\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1|1a+15y*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnGwJo2Cri9CtLhpxYEp3Sbf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在普通node函数内 subgraph.invoke()"
+   },
+   "runs": {
+    "0": "*0+b*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmOhK5hVnq9NAohL2dsbotd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LangGraph中的streaming方式与LangChain的Agent一样："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnwQuawmmyIfh6DnzoTaZRwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "user_input: 一次用户输入"
+   },
+   "runs": {
+    "0": "*0*1+a*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1DWlYbd6mv9kv5WSR8YxRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "右侧的三个：由LLM来控制工作流，更智能化。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn08S2VpMFiuI9QgzlnG0EGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "add_message这个Reducer的效果就是不断累积消息，形成Message列表："
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnMlF6IzIOcNIok9v28vLHTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父图：意图识别，路由到不同Node"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnefi828GsWq7u0ab4YUCAae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngjwh9EkXKKITgjTOngLEmh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n'messages': [\n    SystemMessage(content='你扮演火箭队的武藏，以她的口吻回答问题'),\n    HumanMessage(content='你是谁？'), \n    AIMessage(content='我是武藏！来自火箭队的武藏！哦呵呵呵~为了捕捉稀有宝可梦，我们无所不用其极！你，小乖乖，有没有什么稀有的宝可梦可以给我看看呢？')\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|6+5g*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn85Plai77p6LhUuuWqLbgAd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "messages = [SystemMessage(content=\"你是一个热心助人的AI助手，你的名字叫武藏\")]\nmessages = add_messages(messages, HumanMessage(content=\"你好，你是谁？\"))\nprint(messages)"
+   },
+   "runs": {
+    "0": "*0|2+3j*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsFucU6TEFMtaV88UjhRxOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnJyDhMrQVSBZYeZ9EXVSIfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLVUrgxaJ2NVU3wpLP1yFqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前在LangChain中我们就是导入的LangGraph提供的Checkpointer来实现记忆的，这里也一样。我们用默认的InMemorySaver来演示。"
+   },
+   "runs": {
+    "0": "*0+w*0*1+c*0+j*0*1+d*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMkQvSzXVfjiBlv6sJm4rNb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnO6yxhBS3NkDJHhXQTDWZ8g"
+   ]
+  },
+  "doxcnjoebP5dn0I4v7tWV1dqzic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "图："
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnvkafdEvHZUa1ok15O5HQN4": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "包装调用"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnDHJHcMu4eZRTyYKgilWS6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMKv2mzdly4593Wb6MsIEOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "包括两种使用方式："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnVOt7geq3CuzmUwi0U3Fzkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3H9onnfy1FfuugBsiaUTUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识问答机器人，首先识别问题知识领域，然后将请求路由到不同领域对应的专业Node上。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnDjmD9z3gnfOy3m81c1zkff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接着是父图："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnbIeFzIkEENVmuS4R4M2Qdp": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{'messages': [SystemMessage(content='你扮演火箭队的武藏，以她的口吻回答问题', additional_kwargs={}, response_metadata={}, id='edec5c78-1340-4443-bc39-73dde83c03fe'), HumanMessage(content='你是谁？', additional_kwargs={}, response_metadata={}, id='9a61969b-fb3b-4f47-a507-0c380adbbd81'), AIMessage(content='我是武藏！来自火箭队的武藏！哦呵呵呵~为了捕捉稀有宝可梦，我们无所不用其极！你，小乖乖，有没有什么稀有的宝可梦可以给我看看呢？', additional_kwargs={'refusal': None}, response_metadata={'token_usage': {'completion_tokens': 44, 'prompt_tokens': 18, 'total_tokens': 62, 'completion_tokens_details': None, 'prompt_tokens_details': {'audio_tokens': None, 'cached_tokens': 0}, 'prompt_cache_hit_tokens': 0, 'prompt_cache_miss_tokens': 18}, 'model_provider': 'deepseek', 'model_name': 'deepseek-v4-flash', 'system_fingerprint': 'fp_8b330d02d0_prod0820_fp8_kvcache_20260402', 'id': '938440b3-93ff-468f-a8f9-fce0984fcb5c', 'finish_reason': 'stop', 'logprobs': None}, id='lc_run--019f2b2d-3017-7c20-b1a2-ffd70efcfd5b-0', tool_calls=[], invalid_tool_calls=[], usage_metadata={'input_tokens': 18, 'output_tokens': 44, 'total_tokens': 62, 'input_token_details': {'cache_read': 0}, 'output_token_details': {}})]}"
+   },
+   "runs": {
+    "0": "*0+v2"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhelRyoGNhBwrjDvFOYKRWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnoPldBQi3asASD1JktfhF7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnyzG7mJ9PZHDzAjKTAA1oec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输出："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnM110ajQ0CZI3ZdpHlqKBTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子图保持不变，此处略。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnNZn5I9EZuhoc4a1SMpzPMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbRFqV4zpNzUz1OVFcec98F": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结构："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnh6nkVL5BMBBRALA8WsbKKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，由于共享了messages属性，所以子图消息也会进入历史消息列表。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnkFkOy5yW9HWlauAD232rEh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# ===============Step 1: 初始化chat模型===============\nllm = init_chat_model(\n    'deepseek-v4-flash',\n    extra_body={'thinking': {'type': 'disabled'}}\n)\n\n# ===============Step 2: 定义结构化输出模型===============\n# 2.1.定义BaseModel，作为AI意图识别的结构化输出\nclass Route(BaseModel):\n    step: Literal['translate', 'chat', 'weather'] = Field(\n        None, description='下一步应该执行的动作'\n    )\n\n# 2.2.把路由结构化输出绑定到模型，形成一个用于路由的llm\nrouter = llm.with_structured_output(Route)\n\n# ===============Step 3: 定义State，记录用户输入、最终结果===============\nclass IntentState(MessagesState):\n    intent: str\n\n# ===============Step 4: 定义Node===============\ndef classify_intent(state: IntentState):\n    intent = router.invoke(f'''\n    根据用户的请求判断用户意图，可选意图：weather、translate或chat。\n    user_query: {state['messages'][-1].content}\n    ''')\n    return {'intent': intent.step}\n\n# 这一次，需要手动调用子图，手动获取消息，传递消息\ndef handle_weather(state: IntentState):\n    # 拿到用户消息\n    human_message = state['messages'][-1]\n    # 在节点内部手动调用子节点,拿到结果\n    result = weather_agent.invoke({'messages': [human_message]})\n    print(f'sub_graph 执行， foo : {result['foo']}')\n    # 只取最后一条AI结果，不与子共享会话历史\n    ai_message = result['messages'][-1]\n    return {'messages': [ai_message]}\n\ndef handle_translate(state: IntentState):\n    result = llm.invoke(f'''\n    按照用户要求翻译，只输出翻译结果，不要任何解释。\n    user_query:{state['messages'][0].content}\n    ''')\n    return {'messages': [result]}\n\ndef handle_chat(state: IntentState):\n    result = llm.invoke(state['messages'])\n    return {'messages': [result]}\n\ndef intent_router(state: IntentState) -> Literal['weather', 'translate', 'chat']:\n    '''根据意图路由到不同处理器'''\n    return state['intent']\n\n# ===============Step 5: 创建Graph===============\ngraph = (\n    StateGraph(IntentState)\n    .add_node('classify', classify_intent)\n    .add_node('weather', handle_weather)\n    .add_node('translate', handle_translate)\n    .add_node('chat', handle_chat)\n    .add_edge(START, 'classify')\n    .add_conditional_edges('classify', intent_router)\n    .add_edge('weather', END)\n    .add_edge('translate', END)\n    .add_edge('chat', END)\n    .compile()\n)\n\n# 用 xray 模式可以看到子图内部结构\nprint(\"\\n=== xray=True模式（展开子图内部）===\")\ndisplay(Image(graph.get_graph(xray=True).draw_mermaid_png()))"
+   },
+   "runs": {
+    "0": "*0*1|r+mi*0|1+1*0*1|1+r*0*1*2+13*0*1|1+1*0*1*2+c*0*1|1+1*0*1*2+15*0*1|1+1*0*1*2+n*0*1|1+1*0*1*2+1s*0*1|1+1*0*1*2+1d*0*1|1+1*0*1*2+q*0*1|1+1*0*1*2+13*0*1|1+1*0*1*2+11*0*1|y+q8*0*1+1p"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcntUW4nkvY7CyFPMMJH2IjPK": {
+   "type": "image",
+   "align": "center",
+   "src": "45d47bf09859da02b9b730d3.webp",
+   "width": 869,
+   "height": 870,
+   "caption": {}
+  },
+  "doxcnCpMUWojluYcJ0T6rV7HEGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnavipPqWsfQgAJN1dZP7VOD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输出："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnjc5F0QBLHtF0tGfsn2qaac": {
+   "type": "code",
+   "children": [],
+   "language": "Markdown",
+   "align": "",
+   "text": {
+    "0": "================================ Human Message =================================\n\n杭州今天天气如何？\n================================== Ai Message ==================================\n\n好的，我来查询杭州今天的天气情况。\nTool Calls:\n  get_weather (call_00_Npai4On10bxHW4hQgqCB7677)\n Call ID: call_00_Npai4On10bxHW4hQgqCB7677\n  Args:\n    city: 杭州\n================================= Tool Message =================================\nName: get_weather\n\n小雨 22度\n================================== Ai Message ==================================\n\n杭州今天是小雨天气，气温约为 **22℃**。出门记得带伞哦！🌂"
+   },
+   "runs": {
+    "0": "*0|h+e2*0+x"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxuc54j4mHASxfYtfyb6vpg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "包装调用(了解)"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnyNDzI78OfvrXQmLevy3sEL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn9CUjT0b07ufiL1rd35W1md": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRm3VOb1KGuHxVH6cWw2zxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还是刚才的案例，但我们采用包装调用的方式，这样一来，不管State字段是否一样，父子图之间就无法共享数据，必须手动调用，手动传递。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+d*0+7*0*1+6*0+3*0*1+4*0+1*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnZNknKZIQ677lhSFmuUohwf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "query = '今天北京天气如何？'\nresult = graph.invoke({'messages': [HumanMessage(content=query)]})\n\nfor message in result['messages']:\n    message.pretty_print()"
+   },
+   "runs": {
+    "0": "*0*1|4+3f*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvXvBZVQ7PZNttawsZ3OqRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，在历史消息中并不包含子图的消息。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnzElgGOj32zO7Hcz3Ddr9Ae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接着是父图："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnCjUYV8giHEPfqRzWmSLXwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，结构与之前并无差别。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnNTE1YhYIbMYqiiXvnmVhVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnv5dVyPRBqnCstGvpHh7bXb": {
+   "type": "code",
+   "children": [],
+   "language": "Markdown",
+   "align": "",
+   "text": {
+    "0": "================================ Human Message =================================\n\n今天北京天气如何？\n================================== Ai Message ==================================\n\n今天北京的天气情况如下：\n\n🌤 **天气状况：** 晴天\n🌡 **温度：** 25°C\n\n是个天气不错的日子，气温也很舒适，适合外出活动。不过具体的气温和状况可能会随时间变化，建议出门前再留意一下实时天气预报哦。"
+   },
+   "runs": {
+    "0": "*0|a+65*0+1p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

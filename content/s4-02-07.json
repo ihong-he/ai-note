@@ -1,0 +1,4467 @@
+{
+ "page": "YeNkdnDkvoQu6FxI43gcZJXyn2E",
+ "blocks": {
+  "doxcn2McScUgSr5qAJJ5r2fuhFO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启项目，观察端口号发现已经变成了8081"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnBDtwEfh2HBiVtQ2HH9vc8g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.entity.Emp;\nimport org.springframework.util.ResourceUtils;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.time.LocalDate;\nimport java.time.LocalDateTime;\nimport java.time.format.DateTimeFormatter;\nimport java.util.List;\n\n@RestController\npublic class EmpController {\n\n    @GetMapping(\"/emps/list\")\n    public List<Emp> list() throws Exception {\n        //1. 加载并读取resources/emp.txt文件 -> List<String>\n        File file = ResourceUtils.getFile(\"classpath:emp.txt\");\n        List<String> lines = Files.readAllLines(file.toPath());\n\n        //2. 将emp.txt文件中的数据封装为Emp对象 -> List<Emp>\n        List<Emp> empList = lines.stream().map(line -> {\n            String[] parts = line.split(\",\"); //1,谢逊,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg,1,1,2023-06-09,2025-04-11 08:59:41\n            Integer id = Integer.parseInt(parts[0]);//1\n            String name = parts[1];//谢逊\n            String image = parts[2];//https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg\n            Integer gender = Integer.parseInt(parts[3]);//1\n            String job = parts[4];//1\n            LocalDate entrydate = LocalDate.parse(parts[5], DateTimeFormatter.ofPattern(\"yyyy-MM-dd\"));//2023-06-09\n            LocalDateTime updatetime = LocalDateTime.parse(parts[6], DateTimeFormatter.ofPattern(\"yyyy-MM-dd HH:mm:ss\"));//2025-04-11 08:59:41\n            return new Emp(id, name, image, gender, job, entrydate, updatetime);\n        }).toList();\n\n        //3. 响应结果 （虽然返回的是一个List<Emp>，但是SpringBoot会自动将其转换为JSON格式）\n        return empList;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|j+et*0+8*0*1+19*0|1+1*0*1+8*0+q*0*1+7*0|1+n*0+z*0*1+c*0|2+i*0+8*0*1+14*0|1+1*0*1+8*0|1+1d*0+1a*0*1+2v*0|1+1*0*1+c*0+l*0*1+8*0+b*0*1+3*0|1+1*0*1+c*0+n*0*1+4*0|1+1*0*1+c*0+o*0*1+1r*0|1+1*0*1+c*0+p*0*1+8*0+b*0*1+3*0|1+1*0*1+c*0+m*0*1+3*0|1+1*0*1+c*0+w*0*1+5*0+t*0*1+9*0+g*0*1+c*0|1+1*0*1+c*0+15*0*1+5*0+t*0*1+9*0+p*0*1+l*0|1+1*0*1+c*0|3+2j*0+8*0*1+1k*0|1+1*0*1+8*0|2+m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnWp6Xmm8DWnZANqISISlCg": {
+   "type": "image",
+   "align": "left",
+   "src": "7f34c9ee8acd3960dabbb65f.webp",
+   "width": 2229,
+   "height": 1107,
+   "caption": {}
+  },
+  "doxcnzf9QFTJbJMtj6uxUvLuzde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "退到IDEA启动界面-->Customize-->All settings-->File-->Settings-->Build, Execution, Deployment-->Build Tools-->Maven"
+   },
+   "runs": {
+    "0": "*0*1+a*0+3*0*1+9*0+3*0*1+c*0+3*0*1+4*0+3*0*1+8*0+3*0*1+s*0+3*0*1+b*0+3*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1mfE9lRU1LzWKK1jLwkZRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们需要修改数据响应的代码，还是需要改动Controller"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnb7ovXXCjqNAMMFMFWwdVWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在启动类上点击运行项目"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnd7Oy741IrAV1Azk3sX1qBg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnuoNM4slxS5LUxc5j0owGpg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Maven高级"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnRGnT94h4Iuob8xEnxLgxQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用三层架构思想，来改造下之前的程序："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnop5UjDVNl24LM1oc8KkuQe": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>com.itheima</groupId>\n    <artifactId>day06_springboot</artifactId>\n    <version>1.0-SNAPSHOT</version>\n    \n    <!--继承springboot的项目-->\n    <parent>\n        <groupId>org.springframework.boot</groupId>\n        <artifactId>spring-boot-starter-parent</artifactId>\n        <version>3.4.8</version>\n    </parent>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n\n    <!--依赖-->\n    <dependencies>\n        <!--\n            引用web开发的起步依赖\n            起步依赖： 这种类型的一般都是整合性依赖用的\n        -->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-web</artifactId>\n        </dependency>\n\n        <!--测试-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-test</artifactId>\n            <scope>test</scope>\n        </dependency>\n\n        <!--lombok-->\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.38</version>\n        </dependency>\n    </dependencies>\n</project>"
+   },
+   "runs": {
+    "0": "*0+12*0*1|1+1*0+1e*0*1|1+1*0+1q*0*1|1+1*0+30*0*1|1+1*0+12*0*1|2+2*0+y*0*1|1+1*0+19*0*1|1+1*0|2+15*0+3*0*2+1*0*1*2+m*0|1+1*0*2+c*0|1+1*0*2+1f*0|1+1*0*2+1n*0|1+1*0*2+w*0|1+1*0*2+d*0*1|2+2*0+g*0*1|1+1*0+1l*0*1|1+1*0+1l*0*1|1+1*0+22*0*1|1+1*0+h*0*1|2+2*0+d*0*1|1+1*0+i*0*1|1+1*0+7*0*2+5*0|1+1*0+c*0*2+c*0|1+1*0+c*0*2+m*0|1+1*0+8*0*2+3*0*1|1+1*0*2+k*0*1|1+1*0*2+1j*0*1|1+1*0*2+1o*0*1|1+1*0*2+l*0*1|2+2*0+h*0*1|1+1*0+k*0*1|1+1*0+1j*0*1|1+1*0+1p*0*1|1+1*0+v*0*1|1+1*0+l*0*1|2+2*0+l*0*1|1+1*0+k*0*1|1+1*0+1c*0*1|1+1*0+17*0*1|1+1*0+12*0*1|1+1*0+l*0*1|1+1*0+j*0*1|1+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsn7aFrWfbkVmS5yRsxk2Le": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三者优先级"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnE7H5GUckaffQsHn1akqJhd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "前端发起的请求，由Controller层接收（Controller响应数据给前端）"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcng03EWuI9qDlfGWQRsi4THe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "数据访问层包名：com.itheima.dao"
+   },
+   "runs": {
+    "0": "*0+8*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqiNHsjXWjYq0t6cTuIR6pb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\n    使用注意: 只有当所有的子类都要使用的东西才放到家产中,否则不要放!!!"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnvZkRC8o61uoldaIkhIXWTc": {
+   "type": "image",
+   "align": "left",
+   "src": "ce52176090d584ff05aba1cf.webp",
+   "width": 2482,
+   "height": 1152,
+   "caption": {}
+  },
+  "doxcn7KmRo8TRSPcgNDiTQTbBoe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Tocmat负责从加载 emp.txt 文件中的数据，然后转换为前端需要的JSON格式返回"
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnpW7LajGyyyLQ5gAWtMii5d": {
+   "type": "image",
+   "align": "left",
+   "src": "ef9615b3128ee2029bca0246.png",
+   "width": 1080,
+   "height": 492,
+   "caption": {}
+  },
+  "doxcnufYbmWDJidjhc9GDh1hWvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application.properties > application.yml >application.yaml"
+   },
+   "runs": {
+    "0": "*0*1+16*0*2*1+g"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnIv6WpttmbMAdCafy5ETQSe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service;\n\nimport com.itheima.entity.Emp;\n\nimport java.util.List;\n\n//业务层接口\npublic interface EmpService {\n\n    //查询所有员工\n    List<Emp> list() throws Exception;\n}"
+   },
+   "runs": {
+    "0": "*0|6+2e*0*1+7*0|3+w*0+4*0*1+8*0|1+1*0*1+4*0|1+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMKOpTFcws13PLJhpHaSnLf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>cn.itcast</groupId>\n    <artifactId>day06_parent</artifactId>\n    <version>1.0-SNAPSHOT</version>\n\n    <!--这个特殊的父工程只是为了聚合多个子工程使用, 需要将打包方式修改成pom方式才行-->\n    <packaging>pom</packaging>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n        <mysql.version>8.0.25</mysql.version>\n\n    </properties>\n    <!--\n        目标: maven的聚合的作用, 可以聚合多个子工程, 实现一键构建的效果\n    -->\n    <modules>\n        <module>../day06_test1</module>\n        <module>../day06_test2</module>\n        <module>../day06_test3</module>\n    </modules>\n\n\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|a+ag*0+4*0*1+1b*0|1+1*0*1+4*0*2+q*0|9+7n*0+4*0*1+4*0|1+1*0*1+19*0|1+1*0*1+7*0|1+1*0*1+3*0*1*2+1*0*2+9*0|1+1*0*2+13*0|1+1*0*2+13*0|1+1*0*2+13*0|1+1*0*2+e*0|3+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWsd8PhJ0ZZ7igVLL5lsaTl": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 入门案例"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnij2ZPfx6zVx2nyAikQ1bJb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用聚合模块的maven的相关操作,所有的被聚合的工程都会执行相应操作"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnijRiEbcGCtiAv6gP1YPlPk": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）将Service及Dao层的实现类，交给IOC容器管理"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjJyhJL7Xat73uVs4E6xyec": {
+   "type": "image",
+   "align": "left",
+   "src": "c20b9e8711c382d06a279bf7.webp",
+   "width": 1596,
+   "height": 467,
+   "caption": {}
+  },
+  "doxcnHEYpy3t9h2Apigz6jzeqHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个新的maven模块，然后在pom.xml中添加依赖"
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKmMqaD6QfPvD7E0ttaOGNe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "我们需要给多个需要一键构建的模块找一个公共模块, 我们可以称其为聚合模块, 也可以称为父模块"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcncvWIXHkOgsllhReAe9pwYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IOC和DI的实现主要分为三步:"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "HscGdQkS9oWqafxggvNcQIHOnHb": {
+   "type": "file",
+   "align": "",
+   "name": "案例资料.zip"
+  },
+  "doxcnMVKp5x0jGHK9LqxOla1pMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果此时由于业务的变更，EmpDaoImpl不能满足需求了，我们需要切换为EmpDaoImpl2这套实现，就需要修改ServiceImpl的代码了"
+   },
+   "runs": {
+    "0": "*0+c*0*1+a*0+f*0*1+b*0+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcng8XYSTTINAdk9MalHPS3ih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlADYQQKQNSbFQztspDMcFb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 问题分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbEFRLWUTk7djdfVyNdpYtd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上一章节的模块中加入存储数据的文件emp.txt和前端页面文件emp.html"
+   },
+   "runs": {
+    "0": "*0+i*0*1+7*0+7*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnhfCrYwCmaAoU2gGcOahgVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "另外子模块需要继承父工程, 例如在day06_test2 这个模块中pom.xml中去继承父工程"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnujLsbrndQvHkdGyzMZq8Kf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java的主要应用场景是企业级web（万维网，能够通过浏览器访问的网站）开发。一个web网站主要是由三个部分组成的："
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnyR08ePyJ845YARYcNP2idh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们要完善逻辑处理部分的代码，需要改动Controller"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnFV1nsIULzEZPBZUgU96LAg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存储数据文件emp.txt，放在resources目录下，这个目录是SpringBoot规定放置配置文件的位置"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnpB710ojWaPpXmjZP7MT69c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "B. EmpServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnrC56RbYHm0HKAdqqvzAT0d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "将聚合模块的<package>属性调整成pom格式"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnvl6pISZlXgl15hf7MWD5sb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）内置Tomcat"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnVhHbTBjwU2u7lKWvILMuZO": {
+   "type": "callout",
+   "children": [
+    "doxcnzkhzPqtompowZyN9E5TRPM",
+    "doxcnqiNHsjXWjYq0t6cTuIR6pb"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "doxcnWVnChcPrf2legkadxZj3qd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnrNuAlFcltJuayillObkoZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依赖注入，简称DI。当一个Spring的对象需要其他对象时，直接从SpringBoot容器中查找注入即可   Spring容器中的对象一般称为Bean对象"
+   },
+   "runs": {
+    "0": "*0*1+5*0+2*0*1+2*0+1a*0*2+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnrc6GYbmCtMSt4W06UsNnVh": {
+   "type": "image",
+   "align": "left",
+   "src": "ef31c5bcc7bc9e5a5e031ed6.png",
+   "width": 1072,
+   "height": 150,
+   "caption": {}
+  },
+  "doxcnMnjzbnhtF9uLNgQ09bn4Ug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前项目引入的依赖中会发现，有几个并没有设置版本号，这是为什么呢？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnbx8Bx3Z3rFFtKvAmaMGeqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后实现了一键构建的效果"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnocV2SukDRdDePvYHPXrl7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后期我们项目中会有很多的模块, 而面临的问题是每一个模块都要进行编译, 打包, 测试等相关的操作, 如何一键将项目中所有的模块进行统一一键构建呢??? 我们Maven提供的聚合的功能完成操作, 步骤如下:"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "doxcnl6mCJI6isopirTNnug0LBd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解IOC, DI的概念, 可以通过IOC和DI完成三层的解耦"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcn2KASKpNlTm8xqXDt6YTVfg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>cn.itcast</groupId>\n    <artifactId>day06_parent</artifactId>\n    <version>1.0-SNAPSHOT</version>\n\n    <!--这个特殊的父工程只是为了聚合多个子工程使用, 需要将打包方式修改成pom方式才行-->\n    <packaging>pom</packaging>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n        <mysql.version>8.0.21</mysql.version>\n    </properties>\n    <!--\n        目标: maven的聚合的作用, 可以聚合多个子工程, 实现一键构建的效果\n    -->\n    <modules>\n        <module>../day06_test1</module>\n        <module>../day06_test2</module>\n        <module>../day06_test3</module>\n    </modules>\n\n    <!-- 目标: 在父工程设置依赖, 给子工程使用, 子工程必须继承父工程-->\n    <!--\n        家产: 可以被子类直接继承使用, 共享的依赖其实就是家产\n            在父工程中<dependencies>这个标签定义的都是家产, 可以被子类直接继承使用!!!\n            注意: 只有当所有的子类都要使用的东西才放到家产中,否则不要放!!!\n        家规: 不能被子类直接继承,但是限制子类使用这个坐标的版本信息\n            在父工程中<dependencyManagement>中<dependencies> 做家规管理\n\n    -->\n    <dependencies>\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.42</version>\n        </dependency>\n    </dependencies>\n    <dependencyManagement>\n        <dependencies>\n\n            <!-- 导入mysql的驱动jar包-->\n            <dependency>\n                <groupId>mysql</groupId>\n                <artifactId>mysql-connector-java</artifactId>\n                <version>${mysql.version}</version>\n            </dependency>\n        </dependencies>\n    </dependencyManagement>\n\n\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|a+ag*0+4*0*1+1b*0|1+1*0*1+4*0|6+6k*0+7*0*2+12*0|2+j*0+4*0*1+4*0|1+1*0*1+19*0|1+1*0*1+7*0|1+1*0*1+4*0|6+42*0+4*0*1+14*0|1+1*0*1+8*0|1+1*0*1+10*0|1+1*0*1+1m*0|1+1*0*1+1a*0|1+1*0*1+13*0|1+1*0*1+1o*0|2+2*0*1+7*0|1+1*0*1+4*0|a+79*0+c*0*1+m*0|1+1*0*1+c*0|3+38*0+g*0*2+z*0|6+29*0+a"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBiX2v019uG5tBLhQ0n9XmV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Maven的继承需要在父工程中的定义好家规和家产, 子工程需要继承父工程, 直接继承父工程的家产, 遵守父工程的家规即可"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcnDlf1gQJoDRHE6w1feRhL7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据在emp.txt中，内容如下，我们需要做的是写一段程序，读取这个文件中的内容，转换为前端需要的格式，返回给前端"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnHALlhtU8surQ8Twa6LkHme": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们要修改操作数据部分的代码，需要改动Controller"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnbHxZgv0E9Tpm3OWPigt0Uh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握Controller应用接口的类的编写步骤"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcndJyLG1oxEOP35nUUCxznJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前程序的这个业务逻辑还是比较简单的，如果业务逻辑再稍微复杂一点，我们会看到Controller方法的代码量就很大了"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcneLlbCP16iUHp7l6fDgaqKf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "server.port=8081 # 端口号 , 这种方式不是很好, 同一个前缀需要每一个配置都要书写比较冗余阅读性很差"
+   },
+   "runs": {
+    "0": "*0+h*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcns4F4uDmuuuj1BEC9Rl92qe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们目前的代码运行起来后可以一直接受请求，是因为代码跑在了一个软件中，那就是Tomcat，它是内置在SpringBoot中的"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnu1IRy09qSv8wsEw5XldhKg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//业务层实现类\n@Component //此注解标注在类上, 表示创建当前类对象, 并且将此对象放入Spring容器中\npublic class EmpServiceImpl implements EmpService {\n    //省略...\n}"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0*2+b*0*1*2+14*0|3+1t*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnwgYMDEuecQIoc9O0Yj6EWg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima;\n\nimport org.springframework.boot.SpringApplication;\nimport org.springframework.boot.autoconfigure.SpringBootApplication;\n\n@SpringBootApplication // SpringBoot启动类上固定的注解\npublic class QuickStartApp {\n    public static void main(String[] args) {\n        //参数一: 类名.class 固定写法\n        //参数二: args  固定写法\n        SpringApplication.run(QuickStartApp.class, args);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+3z*0*1+m*0+1*0*2+m*0|3+23*0+8*0*2+k*0|1+1*0*2+p*0|1+1*0*2+7*0*2*1+1*0*1+i*0*2*1+3*0*1+s*0|2+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrNcrN8z1B20v4QFLfBsTGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@GetMapping表示仅仅接收Get请求，类似的注解还有@PostMapping、@PutMapping、@DeleteMapping"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "doxcnxMzfei7j7HhaElaKqMaUSh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）依赖版本锁定"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnz69ZCtxGsswNQyo2iLyd7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因是在当前项目的父工程中使用 dependencyManagement 进行了版本锁定"
+   },
+   "runs": {
+    "0": "*0+g*0*1+k*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7ANZaAPR2aSsuTd5Cuubgc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "三层架构"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOscLMszsZ77ub9QOSud4zc": {
+   "type": "image",
+   "align": "left",
+   "src": "5b65d4d8fa7733675c51f0e5.webp",
+   "width": 2250,
+   "height": 1431,
+   "caption": {}
+  },
+  "doxcnjFFDGPqmE3mMrTgzSVKRIf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 对象创建"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnkLIp2KpzRaKZvNkPrWJoPb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.entity.Emp;\nimport com.itheima.service.EmpService;\nimport com.itheima.service.impl.EmpServiceImpl;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\nimport java.util.List;\n\n@RestController\npublic class EmpController {\n\n    private EmpService empService = new EmpServiceImpl();\n\n    @RequestMapping(\"/emps/list\")\n    public List<Emp> list() throws Exception {\n        //1. 调用EmpService获取数据\n        List<Emp> empList = empService.list();\n        //3. 响应结果\n        return empList;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|g+dj*0+8*0*1+l*0|1+1*0*1+8*0|1+13*0+8*0*1+9*0|1+1*0*1+8*0|2+m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YeNkdnDkvoQu6FxI43gcZJXyn2E": {
+   "type": "page",
+   "children": [
+    "doxcnWVnChcPrf2legkadxZj3qd",
+    "doxcnKLDCWDlAYTYCxi9fSYDhhd",
+    "doxcnPQD39fKI8vfMGqggjkfd2c",
+    "doxcnbHxZgv0E9Tpm3OWPigt0Uh",
+    "doxcnldJwHbzkuFRBAwXFHtrxsg",
+    "doxcnl6mCJI6isopirTNnug0LBd",
+    "doxcnuoNM4slxS5LUxc5j0owGpg",
+    "doxcn7lHzOjJ5WJYDRhESGrz7fc",
+    "doxcnocV2SukDRdDePvYHPXrl7g",
+    "doxcnMgnmWwuigTSuhNxsAZkmrc",
+    "doxcn1MBXlbvrU9fpP5MJrZuXuh",
+    "doxcnnz1JSFQWvmkYFYQ6XRi2Sf",
+    "doxcnMKOpTFcws13PLJhpHaSnLf",
+    "doxcnAt3pCj1ukZfGjEby9cYk3b",
+    "doxcnbx8Bx3Z3rFFtKvAmaMGeqg",
+    "doxcnxpiEa8pBgFGPPdlIzmewTb",
+    "doxcna68TuFUBlehoFgvi4a4IAe",
+    "doxcn7s4CkNbPsGG2wdfaZdPEEW",
+    "doxcngx4876r522EIIOHNaAxs2f",
+    "doxcnVhHbTBjwU2u7lKWvILMuZO",
+    "doxcncYpuwnpBzuiFiwnWNnLLAa",
+    "doxcnBmZGDneZWv97Iz0FmAvnBd",
+    "doxcnDANFJYvCsRjoMsbxDyCOpV",
+    "doxcndRatqkZFB2lSx2VT7Cbp2b",
+    "doxcnhfCrYwCmaAoU2gGcOahgVe",
+    "doxcnw4zbgL9v04nOHPQxibvmof",
+    "doxcnKtBDBhb5GJHq0SzwbMwZgb",
+    "doxcnYWn8jl8AlEkPFpYzxX2pBe",
+    "doxcncuKwcoHxtX3qT0jgzz6ECe",
+    "doxcnF4AKXIb78KLlQ0dBPZIHjc",
+    "doxcnp9RQQ4HUi4Sct7KdtQ9Yxc",
+    "doxcnhTdvht7hu9RK6BP8PwcKjf",
+    "doxcn2KASKpNlTm8xqXDt6YTVfg",
+    "doxcnWi6c9IotAFGtywazGzicgh",
+    "doxcnE6E7epHFjvBEpFAyYSJzyb",
+    "doxcnPBC3xm8vbaab97LIskp9N5",
+    "doxcnujLsbrndQvHkdGyzMZq8Kf",
+    "doxcnfJdSjrJgZEXaUAXtPcJrUd",
+    "doxcnSH1c2fHtydHFutz5MchJh5",
+    "doxcnPpdrf4wPrPpLSqdAm5TLrb",
+    "doxcnoTnjzYsDOK2aBYpIPezIKd",
+    "doxcnO8x6wrGdgP4OfIb3InvtQf",
+    "doxcnXkEUAgZlYBGwOOr73cF3QM",
+    "doxcnVPI1cNfXpepmwFfEISmt0b",
+    "doxcnWsd8PhJ0ZZ7igVLL5lsaTl",
+    "doxcnXAaxtdaz6ZvWu0ZSlCifJh",
+    "doxcnrc6GYbmCtMSt4W06UsNnVh",
+    "doxcn2f7NM0OiYhpiAIeTVheNOb",
+    "doxcnOwlJwxRp686P2kEE5WA1Dh",
+    "doxcno9oBJGyPD4ryPBVysdUQdh",
+    "doxcnzf9QFTJbJMtj6uxUvLuzde",
+    "doxcnpW7LajGyyyLQ5gAWtMii5d",
+    "doxcncwf9zEgKkThWEKPZRqDKVe",
+    "doxcnHEYpy3t9h2Apigz6jzeqHg",
+    "doxcnFFLWyiKw3NCaS0gKcyKB0W",
+    "doxcnop5UjDVNl24LM1oc8KkuQe",
+    "doxcn4aZzpDzPP7Olc8CRqnPKXc",
+    "doxcn4jaNwJZgovhaTDqp4B98Xc",
+    "doxcnwgYMDEuecQIoc9O0Yj6EWg",
+    "doxcntuei4ZCGO4uTkAovhMbrue",
+    "doxcnoOnBeZiZMfGJih5HTdGWvd",
+    "doxcnmHGmqSfrupoo65FfpkJLTb",
+    "doxcnRn7lPPXrd0A54rvnpclNfh",
+    "doxcnd52qEGthf6vmEdinHFxGnd",
+    "doxcnb7ovXXCjqNAMMFMFWwdVWc",
+    "doxcnhsa7e6C5Rnb76jkrRjqRNe",
+    "doxcnZP205YI1C2I7RAwACA04Sc",
+    "doxcniyEpXyT3Ax84aZ6JgukYlg",
+    "doxcnbBbIBYnm7ITN3eHfHqGIog",
+    "doxcnxMzfei7j7HhaElaKqMaUSh",
+    "doxcnMnjzbnhtF9uLNgQ09bn4Ug",
+    "doxcnz69ZCtxGsswNQyo2iLyd7f",
+    "doxcn7HyB3l7LzchoQxZDVbpo3f",
+    "doxcnSw8odkbVgUmNGEtTe43und",
+    "doxcnrNcrN8z1B20v4QFLfBsTGf",
+    "doxcnAuyeO9Tb6RQ0n7DXZvoL6e",
+    "doxcnvl6pISZlXgl15hf7MWD5sb",
+    "doxcns4F4uDmuuuj1BEC9Rl92qe",
+    "doxcnIFMy5MXidxTsw1mZguemy3",
+    "doxcnS2rYio3DtEC5uPyApIKnre",
+    "doxcnlFTE3FA3zsdJ0yqWGINo4c",
+    "doxcnoIsOxO9xF0HIleWSwNXCdd",
+    "doxcneLlbCP16iUHp7l6fDgaqKf",
+    "doxcn1eYzCLWw746v84seTpAJlf",
+    "doxcnt92ROOzzFf5X6t8np0KGPe",
+    "doxcnGbLyOtj9YC7kVYQ8budXDg",
+    "doxcnxUiMjJAaSOPq4zTQvf5pUd",
+    "doxcnsn7aFrWfbkVmS5yRsxk2Le",
+    "doxcnufYbmWDJidjhc9GDh1hWvb",
+    "doxcnB9M6kMsfFa44Kxj6OgG64d",
+    "doxcnkGGdCqeHqaso2MgN5xn8Ae",
+    "doxcng8XYSTTINAdk9MalHPS3ih",
+    "doxcn2McScUgSr5qAJJ5r2fuhFO",
+    "doxcnTjMSi186X6FiZr8yO9UNTd",
+    "doxcnxxFeZuzUDJQbKtVRhgKSaf",
+    "doxcnBOAGVMQLx6NyH4BxPpe2Mc",
+    "GWaqdXnuZo2SJJxzXiJcWsylnO8",
+    "doxcnkLtUdHISldL5ZvrWtSwQQB",
+    "NTZEddnF9o2K6txCam0c2tqfnEe",
+    "IS1WdkTZKo2WnLxe7dRce9drnFh",
+    "doxcnsuAH0bqmwJuo45HugwVlVb",
+    "doxcnHAWfX3b4BjMnohOIyyqKGh",
+    "doxcn3jfQ90XDxewsMfcSiNsrzf",
+    "doxcnsQPSIC0TsdcCcc0WpdQIWc",
+    "doxcnsaNtvj7qXbQq8SVOuStfpc",
+    "doxcn7KmRo8TRSPcgNDiTQTbBoe",
+    "doxcn6GTSuuQpklfu9Pp4938SVe",
+    "doxcn5Vo83bmDkUS4ks0APj9XPb",
+    "doxcnBo3E19nopd8gfCo6HBdZqc",
+    "doxcnbEFRLWUTk7djdfVyNdpYtd",
+    "RYdedU8fRoCBQHxuqlCc8lGGn8e",
+    "doxcnFV1nsIULzEZPBZUgU96LAg",
+    "doxcnA2J1sUMrJsRyRGIYTGYajf",
+    "doxcnzKUO03hUbLcpMi0XsyQFkS",
+    "doxcnuLslF6kmGFPwfHRbRk3Okf",
+    "doxcns6EODYq9s6xIgioKeyNG3e",
+    "doxcnqvcBm8XA1ioYBRjxXG4tSe",
+    "doxcnDlf1gQJoDRHE6w1feRhL7c",
+    "doxcnEYZ5fD8xDoGJmYjdIhRR0b",
+    "doxcnwerVoYNQb8is7Z3WMhK7Lb",
+    "doxcnlpJzeNo3j6yLGPknRcSqAQ",
+    "doxcnTNAqa7Wo7YTcEAPJDEjhCL",
+    "doxcnWm1C0JPV8JahHAlo2JKQrH",
+    "doxcn4DdpDhPsKUUcSP2HvDFGZe",
+    "doxcnBDtwEfh2HBiVtQ2HH9vc8g",
+    "doxcnfZd52qMxdKx69QccHQjIng",
+    "doxcnOscLMszsZ77ub9QOSud4zc",
+    "doxcnkrcvvy0q2NfRDYroGAEmSg",
+    "doxcnVMxz5OMZNUvTDcvR4ikpig",
+    "doxcnhZ9XbfR9CnDJ0K5pkyzRFb",
+    "doxcndJyLG1oxEOP35nUUCxznJh",
+    "doxcnHALlhtU8surQ8Twa6LkHme",
+    "doxcnyR08ePyJ845YARYcNP2idh",
+    "doxcn1mfE9lRU1LzWKK1jLwkZRc",
+    "doxcnAZUziQWM8hd32HGmPn9xme",
+    "doxcn7ANZaAPR2aSsuTd5Cuubgc",
+    "doxcnEqsSxldITkBUpbvBHNhKGe",
+    "doxcnYrT1tWsbUxLnXM2bJ15sfc",
+    "doxcnGngh91q30r8dFEyHkcCFee",
+    "doxcnwqTvaxkVLfs1HARzxN5aUK",
+    "doxcn4XIwSzp21V3QEWHlYaQCVc",
+    "doxcnnWp6Xmm8DWnZANqISISlCg",
+    "doxcnr2AndMsRgJZVfrv92b6R8f",
+    "doxcnpQwT7IrybWMeUPutIlmxA0",
+    "doxcnyT2zzxRFwIp3em3kANqvce",
+    "doxcnnGTi1dQ0tHjeH7MwuAmC9C",
+    "doxcnqoLaBYMl3O3Oi2vKmR3FFd",
+    "doxcnjJyhJL7Xat73uVs4E6xyec",
+    "doxcnugb9bMsBvXAlIjnVbgbJ5x",
+    "doxcnE7H5GUckaffQsHn1akqJhd",
+    "doxcnymnuuBRYrSeJ9Tf9h6D12e",
+    "doxcn2VCrMSKm20z2fpSQggDD2e",
+    "doxcnZCoPj6UooyNh8L05Kf5hqb",
+    "doxcnd7Oy741IrAV1Azk3sX1qBg",
+    "doxcnRGnT94h4Iuob8xEnxLgxQf",
+    "doxcnJJxPdtGdm2gXRSmIP4Ga5A",
+    "doxcnqey4GOCYgULRBg1odjfjof",
+    "doxcng03EWuI9qDlfGWQRsi4THe",
+    "doxcnvZkRC8o61uoldaIkhIXWTc",
+    "doxcnp9c1lGLxUgzn07WdSaYjb8",
+    "doxcn8OmXUn0waR1wHarzmbuubU",
+    "doxcnkLIp2KpzRaKZvNkPrWJoPb",
+    "doxcnJNY7d48GtGwa7JFi84tuOh",
+    "doxcnSCoZlyGaF0pSu69nwHlpnf",
+    "doxcnIv6WpttmbMAdCafy5ETQSe",
+    "doxcndNXeR1G9oif9UDsVV69JTc",
+    "doxcnAjh9AqBM4KMTuFyTqNuAlb",
+    "doxcnWLW2lF2gGNAupB5zLmBwgd",
+    "doxcnfiO4i1wjFgnr6wMH4SClqh",
+    "doxcnknwsBNdh04q711YNPGPxHd",
+    "doxcniAtQL82ON5bHWLqiWRKFuh",
+    "doxcnAfigAxyxH4YDjqWEts8p5c",
+    "doxcnlADYQQKQNSbFQztspDMcFb",
+    "doxcntPb88MTxmwImAtinyCF9Nb",
+    "doxcnSrTEqnEqtRDofdfn9x1gGe",
+    "doxcnQD0r4rgOBa5nsPKSzWyKpe",
+    "doxcnbLRXQZ4f2RJIk1tTFQqIOe",
+    "doxcnMVKp5x0jGHK9LqxOla1pMf",
+    "doxcnd2ZeTTtNKhjpn8vwj9fIvb",
+    "doxcna4OgPW1K4lb0Srl9bRXGIe",
+    "doxcnPKgeD6ckyjGlNiV4yj4Yxb",
+    "doxcnonLcDiTUXFJ3BcGKUB94zg",
+    "doxcnlpFPXIpdHj0y1TWUih1Zzh",
+    "doxcnhQLHSVImJ5Tyx3DruiiOCd",
+    "doxcnVVgoN5pww0YeUqGO78qhMh",
+    "doxcnkDBOPpXlnnrAT1cSzDFHQc",
+    "doxcnrK8r04YnTjtqlHIhAQvPhg",
+    "doxcnIHDcJ2Vv1ZSrc38OiZKJwg",
+    "doxcnBUnLkTSVXB2F8zIBfLNi4c",
+    "doxcnNN88ImkcFcgGoUwWZzt6w3",
+    "doxcncvWIXHkOgsllhReAe9pwYg",
+    "doxcnItTNLKrdmKut75TCZ6qYJg",
+    "doxcnLo6YtXwYZShnIkCHAQzD9X",
+    "doxcnbiEBZy2eU2R4sPqAe4gwFb",
+    "doxcnijRiEbcGCtiAv6gP1YPlPk",
+    "doxcnXvj31U0gdikFBSmm5iSSig",
+    "doxcny7Zq6rO5Vo0e8yH3fRyMtd",
+    "doxcn6Alwyj8mhjivd0apVTX2gh",
+    "doxcni3kNQXsRXL1iRQDOmqrMAd",
+    "doxcnpB710ojWaPpXmjZP7MT69c",
+    "doxcnu1IRy09qSv8wsEw5XldhKg",
+    "doxcnWcISZxEM3uOg7fKtu22Bqc",
+    "doxcnfJjdJUT99LSTnJAincjEKf",
+    "doxcn6jKdsq8K5FzcDFOuABiLmh",
+    "doxcneUDTWfOqPX8lrCBpdkuEWg",
+    "doxcnK3Egga3JNCi4DEwV72e1Jh",
+    "doxcnrJEbPsNTgdJjReqWiiJ50g",
+    "doxcnOlgmogPhLNz5oKSBmR3UYd",
+    "doxcn07rSUSE4HwdNXVjdUNUD7d",
+    "doxcnBzw6w20wzh26jXkT3awm7X",
+    "doxcnxGGQamEkHuKtTAAsXCLgqb",
+    "doxcnsVoXrdutrmK1uL4HldnbGc",
+    "doxcnjFFDGPqmE3mMrTgzSVKRIf",
+    "doxcngGQUop4YnWgXhV3VqAWNxb",
+    "doxcnWLzjxi6aMa4gSd4aIvxCJf",
+    "doxcnNIfSmaIAkiowvmzxuaYkLg",
+    "doxcntbZIOSAIwuSz97eR1gWk0c",
+    "doxcnANbNyFN54eB6gqXTWBuCqb",
+    "doxcn5dBX5Y7ZtRUPPjP17LjJWc",
+    "doxcn3xLAWXgjGk1Ln1gIBTfoKb",
+    "doxcnuMv7uN7H31tTmBrObefbpe",
+    "doxcnIelxDDqp6Ldm4hSHrWfcxh",
+    "doxcnbI68irZgcsoTRJ5JvFXbbh",
+    "doxcnYAIwp4yulcbxPnJ2nkg46c",
+    "doxcnGBeeDlJSofrEvyX2ujSz0f",
+    "doxcnvgPniqilmikvCTB1dzz6bg",
+    "doxcnu45IgMlw6ntAgVldjPlU2c",
+    "doxcn9aFOwpPgQ3SeMdNDtTHF4c",
+    "doxcnPj0nKEhavYjyDxuHMy7Och",
+    "doxcnCw5abIFiwKxW8PybDIoaS7",
+    "doxcnE8WTSN8yzftbmwj1CWbCMf",
+    "doxcne8RnkFjH1TcrHzJP0lpd4g",
+    "doxcnUkFBzUin8cMpi4bYlagt6b",
+    "doxcnyYI1Uzg5i9iULkUccH9qMf",
+    "doxcnEViYQ3UX8OIjCqWct1Qnml",
+    "doxcnaozp1rQivIYR9kdTZfG42f",
+    "doxcnJbE6fPsD9UL8dXTeo4WFae",
+    "doxcnXsxyUUTVBlEzUDorh4HHze",
+    "doxcnfYbivm1w0hz1bvfUYvNbef",
+    "doxcnZN6ZWTBiiNUzz2bhwURrXd",
+    "doxcnj6p07qLcLawfff3sil2BVe",
+    "doxcnhuoP7R2WRtLDkYkQ2cYlud",
+    "doxcnzkqRnmA4XzLEHnuNJ4swZe",
+    "doxcn2ZXlRiAijwYwZvXKiFHmee",
+    "doxcnex2fXAOPBMe6CkpwhBhzup",
+    "doxcn5mULZmoojGPyz7itZ8XmEd",
+    "doxcnVCVimZIZ1iLKkQtSORUeSd",
+    "doxcnD7umWz0Qwr8a5vzXHZqQeh",
+    "doxcnm9qDePmHGuOSJPZmzDOjYf",
+    "doxcnWLT7G7p80fVryTM5OqRb93"
+   ],
+   "align": "",
+   "text": {
+    "0": "第6章-Maven高级,web项目开发-SpringBoot"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnB9M6kMsfFa44Kxj6OgG64d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBo3E19nopd8gfCo6HBdZqc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）准备工作"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcna4OgPW1K4lb0Srl9bRXGIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决方案：为了实现更近深层次的解耦合，SpringBoot提出了IOC（控制反转）的思想"
+   },
+   "runs": {
+    "0": "*0*1+5*0+r*0*1*2+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcncwf9zEgKkThWEKPZRqDKVe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）创建maven项目，添加依赖"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcndRatqkZFB2lSx2VT7Cbp2b": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>cn.itcast</groupId>\n    <artifactId>day06_parent</artifactId>\n    <version>1.0-SNAPSHOT</version>\n\n    <!--这个特殊的父工程只是为了聚合多个子工程使用, 需要将打包方式修改成pom方式才行-->\n    <packaging>pom</packaging>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n    <!--\n        目标: maven的聚合的作用, 可以聚合多个子工程, 实现一键构建的效果\n    -->\n    <modules>\n        <module>../day06_test1</module>\n        <module>../day06_test2</module>\n        <module>../day06_test3</module>\n    </modules>\n\n    <!-- 目标: 在父工程设置依赖, 给子工程使用, 子工程必须继承父工程-->\n    <!--\n        家产: 可以被子类直接继承使用, 共享的依赖其实就是家产\n            在父工程中<dependencies>这个标签定义的都是家产, 可以被子类直接继承使用!!!\n            注意: 只有当所有的子类都要使用的东西才放到家产中,否则不要放!!!\n        家规: 不能被子类直接继承,但是限制子类使用这个坐标的版本信息\n            在父工程中<dependencyManagement>中<dependencies> 做家规管理\n\n    -->\n    <!-- dependencies 这里定义的家产 -->\n    <dependencies>\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.42</version>\n        </dependency>\n    </dependencies>\n     <!-- dependencies 这里定义的家规 -->\n    <dependencyManagement>\n        <dependencies>\n            <!-- 导入mysql的驱动jar包-->\n            <dependency>\n                <groupId>mysql</groupId>\n                <artifactId>mysql-connector-java</artifactId>\n                <version>${mysql.version}</version>\n            </dependency>\n        </dependencies>\n    </dependencyManagement>\n\n\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|a+ag*0+4*0*1+1b*0|1+1*0*1+4*0|7+72*0+4*0*1+4*0|1+1*0*1+19*0|1+1*0*1+7*0|1+1*0*1+4*0|6+42*0+4*0*1+14*0|1+1*0*1+8*0|1+1*0*1+10*0|1+1*0*1+1m*0|1+1*0*1+1a*0|1+1*0*1+13*0|1+1*0*1+1o*0|2+2*0*1+7*0|1+1*0+9*0*2+k*0|1+5*0*1+3*0*1*2+1*0*2+e*0|1+1*0*2+k*0|1+1*0*2+1c*0|1+1*0*2+17*0|1+1*0*2+12*0|1+1*0*2+l*0|1+1*0*2+j*0|1+1*0+a*0*2+k*0|1+5*0*2+q*0|1+1*0*2+m*0|1+1*0*2+c*0*1*2+m*0|1+1*0*1*2+c*0*2+c*0|1+1*0*2+14*0|1+1*0*2+1p*0|1+1*0*2+1f*0|1+1*0*2+p*0|1+1*0*2+n*0|1+1*0*2+r*0|3+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnfJdSjrJgZEXaUAXtPcJrUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端程序：负责将数据以好看的样式呈现出来（Vue+Element）"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnnz1JSFQWvmkYFYQ6XRi2Sf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 我们创建 day06_test1 ,  day06_test2 ,day06_test3 模块, 然后在创建 day06_parent模块, 我们需要在 day06_parent中的pom.xml中聚合其他的三个模块, 配置如下:"
+   },
+   "runs": {
+    "0": "*0+3b"
+   },
+   "styles": {}
+  },
+  "doxcnKtBDBhb5GJHq0SzwbMwZgb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们发现lombok子模块并没有直接导入, 却可以直接使用:"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnQD0r4rgOBa5nsPKSzWyKpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思考2：按照三层架构的思想，如果是Dao层实现类的名字都换了呢，会影响到Service层吗？ "
+   },
+   "runs": {
+    "0": "*0*1+3*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RYdedU8fRoCBQHxuqlCc8lGGn8e": {
+   "type": "view",
+   "children": [
+    "HscGdQkS9oWqafxggvNcQIHOnHb"
+   ]
+  },
+  "doxcnFbJoxkL1AKZrkcMfpkaztg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "控制反转，简称IOC。对象的创建控制权由程序自身转移到外部（容器）这个容器称为IOC容器或Spring容器"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3*0*1+3*0+n*0*2+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "doxcnSM1Gcd21Zqa0QM2A71VLqc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5kCQYlFPaDSueAsD44DgHf"
+   ]
+  },
+  "doxcnWi6c9IotAFGtywazGzicgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后期可以将所有的家规的版本都抽取到<properties>中管理是最好选择"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnfJjdJUT99LSTnJAincjEKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在实现类中的属性上添加 @Autowired 注解，表示从容器中查找相应的对象赋值给属性"
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+a*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnxGGQamEkHuKtTAAsXCLgqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOwlJwxRp686P2kEE5WA1Dh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上一小节，我们是先创建模块，然后设置maven环境，这样的maven配置仅仅只对当前模块生效，也就是新创建的模块依旧要重新再配置一次"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnPpdrf4wPrPpLSqdAm5TLrb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库：负责数据的存储和管理（MySQL）"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoIsOxO9xF0HIleWSwNXCdd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中application.properties配置是键值对没有层级"
+   },
+   "runs": {
+    "0": "*0+2*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnzkhzPqtompowZyN9E5TRPM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以被子类直接继承使用, 共享的依赖其实就是家产\n    在父工程中<dependencies>这个标签定义的都是家产, 可以被子类直接继承使用!!!"
+   },
+   "runs": {
+    "0": "*0*1*2+c*0*1+c*0|1+1*0*1+9*0*1*2+e*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnBj3s70II67iOosViTJgIJc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLcrCZkRBtMffv6hj7BSuLc"
+   ]
+  },
+  "doxcnW8mQ7Q7BlvMwIbhvEbddZe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnVVgoN5pww0YeUqGO78qhMh": {
+   "type": "image",
+   "align": "left",
+   "src": "0f4b54bdb7784a46834e9433.webp",
+   "width": 837,
+   "height": 394,
+   "caption": {}
+  },
+  "doxcnYrT1tWsbUxLnXM2bJ15sfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述案例的处理逻辑，从组成上看可以分为三个部分："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnAjh9AqBM4KMTuFyTqNuAlb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.service.impl;\n\nimport com.itheima.dao.EmpDao;\nimport com.itheima.dao.impl.EmpDaoImpl;\nimport com.itheima.entity.Emp;\nimport com.itheima.service.EmpService;\n\nimport java.time.LocalDate;\nimport java.time.LocalDateTime;\nimport java.time.format.DateTimeFormatter;\nimport java.util.List;\n\n//业务层实现类\npublic class EmpServiceImpl implements EmpService {\n\n    private EmpDao empDao = new EmpDaoImpl();\n\n    @Override\n    public List<Emp> list() throws Exception {\n        //1. 调用EmpDao中的list()方法, 获取emp.txt文件中的数据\n        List<String> lines = empDao.list();\n\n        //2. 解析数据, 将emp.txt文件中的数据封装为Emp对象 -> List<Emp>\n        List<Emp> empList = lines.stream().map(line -> {\n            String[] parts = line.split(\",\");\n            Integer id = Integer.parseInt(parts[0]);\n            String name = parts[1];\n            String image = parts[2];\n            Integer gender = Integer.parseInt(parts[3]);\n            String job = parts[4];\n            LocalDate entrydate = LocalDate.parse(parts[5], DateTimeFormatter.ofPattern(\"yyyy-MM-dd\"));\n            LocalDateTime updatetime = LocalDateTime.parse(parts[6], DateTimeFormatter.ofPattern(\"yyyy-MM-dd HH:mm:ss\"));\n            return new Emp(id, name, image, gender, job, entrydate, updatetime);\n        }).toList();\n\n        return empList;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|c+8g*0*1+8*0|7+4i*0+8*0*1+14*0|1+1*0*1+8*0|2+11*0+8*0*1+1a*0|1+1*0*1+8*0|2+2n*0+x*0*1+8*0|3+2d*0+11*0*1+8*0|2+1b*0+18*0*1+5*0+t*0*1+9*0|1+h*0+1h*0*1+5*0+t*0*1+9*0|6+4f*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSw8odkbVgUmNGEtTe43und": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）路径映射"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnXvj31U0gdikFBSmm5iSSig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在实现类加上 @Component 注解，就代表把当前类产生的对象交给IOC容器管理"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+a*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnBOAGVMQLx6NyH4BxPpe2Mc": {
+   "type": "image",
+   "align": "left",
+   "src": "e9efde0956c724db4fe0fa75.png",
+   "width": 753,
+   "height": 185,
+   "caption": {}
+  },
+  "doxcnGngh91q30r8dFEyHkcCFee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据访问：负责业务数据的维护操作，包括增、删、改、查等操作"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnfZd52qMxdKx69QccHQjIng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们可以启动项目重新测试，访问：http://localhost:8080/emp.html ，最终我们可以看到员工的数据，可以正常加载并展示在页面上 。"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "doxcnyT2zzxRFwIp3em3kANqvce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Controller：控制层，负责接收前端发送的请求，对请求进行处理，并响应数据"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnzKUO03hUbLcpMi0XsyQFkS": {
+   "type": "image",
+   "align": "left",
+   "src": "5b54915be6850fcacd5a02e4.png",
+   "width": 420,
+   "height": 368,
+   "caption": {}
+  },
+  "doxcn3jfQ90XDxewsMfcSiNsrzf": {
+   "type": "image",
+   "align": "left",
+   "src": "5b3e585992a8d8eb7a49d897.webp",
+   "width": 1762,
+   "height": 557,
+   "caption": {}
+  },
+  "doxcnXAaxtdaz6ZvWu0ZSlCifJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于SpringBoot的方式开发一个web应用，浏览器发起请求/hello后，给浏览器返回字符串 \"Hello xxx ~\"。"
+   },
+   "runs": {
+    "0": "*0+w*0*1*2+6*0+q"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoOnBeZiZMfGJih5HTdGWvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在com.itheima.controller这个包下新建一个类，在类中创建方法接收请求，返回响应"
+   },
+   "runs": {
+    "0": "*0+1*0*1+m*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FaQMdXsQ1od8nFxvohbcWZzhnWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "(选做)"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IS1WdkTZKo2WnLxe7dRce9drnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAZUziQWM8hd32HGmPn9xme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样就会造成整个工程代码的复用性比较差，而且代码难以维护。 那如何解决这个问题呢？答案就是分层开发（也就是三层架构）"
+   },
+   "runs": {
+    "0": "*0+19*0*1*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnRn7lPPXrd0A54rvnpclNfh": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport org.springframework.web.bind.annotation.GetMapping;\n\nimport org.springframework.web.bind.annotation.RestController;\n\n@RestController //标识当前类是一个请求处理类\npublic class HelloController {\n\n    @GetMapping(\"/hello\") //标识请求方式和路径\n    public String hello(String name) {//接收参数\n        //处理业务逻辑\n        System.out.println(\"HelloController ... hello: \" + name);\n\n        //返回结果\n        return \"Hello \" + name;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|6+4d*0+g*0*1+f*0|3+x*0+q*0*1+b*0|1+1*0*1+4*0+y*0*1+6*0|1+1*0*1+g*0|1+1*0*1+8*0+7*0*1+3*0|2+1d*0+8*0*1+6*0|1+1*0*1+8*0|2+u*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcneUDTWfOqPX8lrCBpdkuEWg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//业务层实现类\n@Component //此注解标注在类上, 表示创建当前类对象, 并且将此对象放入Spring容器中\npublic class EmpServiceImpl implements EmpService {\n\n    @Autowired //此注解标注在属性上, 表示从Spring容器中获取EmpDao类型的对象赋值给当前属性\n    private EmpDao empDao;\n    \n    //private EmpDao empDao = new EmpDaoImpl();\n\n    @Override\n    public List<Emp> list() throws Exception {\n        //省略...\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0+b*0*1+14*0|3+1i*0*2+f*0*1*2+19*0|1+1*0*1*2+4*0*2+m*0|1+1*0*2+4*0|1+1*0*2+4*0*1*2+17*0|2+2*0*1+4*0|4+27*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhZ9XbfR9CnDJ0K5pkyzRFb": {
+   "type": "image",
+   "align": "left",
+   "src": "9ea9ccadcbba1e802aad3037.webp",
+   "width": 1590,
+   "height": 1124,
+   "caption": {}
+  },
+  "doxcnuLslF6kmGFPwfHRbRk3Okf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改application.yaml文件，将tomcat的端口号修改回8080"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+g*0+h*0*1*2+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnSrTEqnEqtRDofdfn9x1gGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答案：不会影响"
+   },
+   "runs": {
+    "0": "*0*1+2*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GWaqdXnuZo2SJJxzXiJcWsylnO8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn07rSUSE4HwdNXVjdUNUD7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开浏览器，地址栏直接访问：http://localhost:8080/emp.html 。 依然正常访问，就说明入门程序完成了。 已经完成了层与层之间的解耦"
+   },
+   "runs": {
+    "0": "*0+e*0*1+h*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcn7s4CkNbPsGG2wdfaZdPEEW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们多个聚合的模块中, 有可能有一些大家都使用的jar包的坐标, 这个是否能够抽取出来提高复用性呢?  有办法, 我们可以父模块中定义家规和家产供子模块使用"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "doxcnA2J1sUMrJsRyRGIYTGYajf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "静态页面emp.html , 放在resources/static目录下，这个目录是SpringBoot规定好的放置静态页面的位置"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnE6E7epHFjvBEpFAyYSJzyb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SpringBoot"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnF4AKXIb78KLlQ0dBPZIHjc": {
+   "type": "callout",
+   "children": [
+    "doxcnBiX2v019uG5tBLhQ0n9XmV"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "doxcnOlgmogPhLNz5oKSBmR3UYd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）重启服务，运行测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnbLRXQZ4f2RJIk1tTFQqIOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "答案：会的，由于我们现在在程序中，需要什么对象，就直接new什么对象，比如：在EmpServiceImpl类中需要Dao对象的时候就new EmpDaoImpl()  "
+   },
+   "runs": {
+    "0": "*0*1+2*0+x*0*2+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcno9oBJGyPD4ryPBVysdUQdh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是如果设置的是全局maven配置，那么只需要设置一次，后面创建项目和模块时，就无需再次设置了，具体操作是"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnPBC3xm8vbaab97LIskp9N5": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 介绍"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnlFTE3FA3zsdJ0yqWGINo4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果想修改这个端口号，可以在resources目录下添加一个SpringBoot的配置文件 application.properties, application.yml, application.yaml，内容如下："
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+9*0+m*0*2+n*0+2*0*2+f*0+2*0*1*2+g*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnnGTi1dQ0tHjeH7MwuAmC9C": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Service：业务逻辑层，处理具体的业务逻辑"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnTjMSi186X6FiZr8yO9UNTd": {
+   "type": "image",
+   "align": "left",
+   "src": "4a7d379c6ccc1ea8bf84ab19.png",
+   "width": 2367,
+   "height": 755,
+   "caption": {}
+  },
+  "doxcnZCoPj6UooyNh8L05Kf5hqb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "Dao层操作文件中的数据（Dao拿到的数据会返回给Service层）"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcncuKwcoHxtX3qT0jgzz6ECe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnd52qEGthf6vmEdinHFxGnd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）启动项目，访问测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn8OmXUn0waR1wHarzmbuubU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.controller 中创建EmpController类 (已经存在就不用再创建了)，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+m*0+12"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnAfigAxyxH4YDjqWEts8p5c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dao.impl;\n\nimport com.itheima.dao.EmpDao;\nimport org.springframework.util.ResourceUtils;\nimport java.io.File;\nimport java.nio.file.Files;\nimport java.util.List;\n\n//持久层实现类\npublic class EmpDaoImpl implements EmpDao {\n    @Override\n    public List<String> list() throws Exception {\n        //1. 加载并读取resources/emp.txt文件 -> List<String>\n        File file = ResourceUtils.getFile(\"classpath:emp.txt\");\n        List<String> lines = Files.readAllLines(file.toPath());\n        return lines;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+52*0*1+8*0|4+31*0+8*0*1+19*0|1+1*0*1+8*0+q*0*1+7*0|1+n*0+z*0*1+c*0|3+19*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBUnLkTSVXB2F8zIBfLNi4c": {
+   "type": "callout",
+   "children": [
+    "doxcnGmspOEdgLw0iMRbgBHyaCd",
+    "doxcnFbJoxkL1AKZrkcMfpkaztg",
+    "doxcnrNuAlFcltJuayillObkoZb"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnrK8r04YnTjtqlHIhAQvPhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决思路是：提供一个容器，容器中存储一些对象(例：EmpDao对象)，Service程序需要dao的时候直接从容器中获取EmpDao对象即可"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+1s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnZP205YI1C2I7RAwACA04Sc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后打开浏览器，输入 http://localhost:8080/hello?name=itheima"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnbiEBZy2eU2R4sPqAe4gwFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在controller中使用Spring的@Autowired注解注入service对象，在service中使用Spring注解注入dao对象"
+   },
+   "runs": {
+    "0": "*0+l*0*1*2+a*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnymnuuBRYrSeJ9Tf9h6D12e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "Controller层调用Service层来进行逻辑处理（Service层处理完后，把处理结果返回给Controller层）"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcniAtQL82ON5bHWLqiWRKFuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.dao.impl 中创建EmpDaoImpl实现类，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+k*0+4*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "AJ6Wdnd4loxNl0xszLXciRSpn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前案例是从文本文件中读取数据，项目一般都是从数据库中获取数据。所以该案例同学们选做即可。"
+   },
+   "runs": {
+    "0": "*0*1+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGbLyOtj9YC7kVYQ8budXDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项: 我们层级关系, 需要使用空格和tab键表示, 设置值的时候, 必须使用\":空格\"  隔开才行"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnK3Egga3JNCi4DEwV72e1Jh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "B. EmpController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnS2rYio3DtEC5uPyApIKnre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为Tomcat默认的端口号是8080，而我们又没有对项目做任何的配置，所以目前项目启动后会占据8080端口"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcna68TuFUBlehoFgvi4a4IAe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Maven的继承"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcncYpuwnpBzuiFiwnWNnLLAa": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是家规?"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcngx4876r522EIIOHNaAxs2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是家产?"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkLtUdHISldL5ZvrWtSwQQB": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Web案例"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnAt3pCj1ukZfGjEby9cYk3b": {
+   "type": "image",
+   "align": "center",
+   "src": "7c71fa4af8c26c4ecc22b687.webp",
+   "width": 2560,
+   "height": 825,
+   "caption": {}
+  },
+  "doxcndNXeR1G9oif9UDsVV69JTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.service.impl 中创建EmpSerivceImpl实现类，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+o*0+4*0*1+e*0+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnugb9bMsBvXAlIjnVbgbJ5x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn6X8S37xm4k018Y6kyIz2yc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不能被子类直接继承使用,注意为了限制和管理所有子模块使用这个相关依赖的版本信息\n    在父工程中<dependencyManagement>中<dependencies> 做家规管理"
+   },
+   "runs": {
+    "0": "*0*1*2+b*0*1+5*0*1*2+5*0*1+9*0*1*2+7*0*1+2*0|1+1*0*1+1g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn7HyB3l7LzchoQxZDVbpo3f": {
+   "type": "image",
+   "align": "left",
+   "src": "41508aa3173e4f58df9d95b6.webp",
+   "width": 1603,
+   "height": 626,
+   "caption": {}
+  },
+  "doxcnPKgeD6ckyjGlNiV4yj4Yxb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "IOC&DI"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnWm1C0JPV8JahHAlo2JKQrH": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）编写控制类"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnEqsSxldITkBUpbvBHNhKGe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 介绍"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnkrcvvy0q2NfRDYroGAEmSg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 问题分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnlpJzeNo3j6yLGPknRcSqAQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个包 com.itheima.entity ，在包中创建一个实体类Emp，用来封装员工信息"
+   },
+   "runs": {
+    "0": "*0+6*0*1+i*0+c*0*1+3*0+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnoTnjzYsDOK2aBYpIPezIKd": {
+   "type": "image",
+   "align": "left",
+   "src": "3043152dc0539c9cc74c4bfd.webp",
+   "width": 1478,
+   "height": 272,
+   "caption": {}
+  },
+  "doxcnpQwT7IrybWMeUPutIlmxA0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照上述的三个组成部分，可以将代码分为三层"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnqvcBm8XA1ioYBRjxXG4tSe": {
+   "type": "image",
+   "align": "center",
+   "src": "a19d976a6f6ce3678842a876.webp",
+   "width": 2542,
+   "height": 594,
+   "caption": {}
+  },
+  "doxcnr2AndMsRgJZVfrv92b6R8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在进行程序设计时，应当尽可能让每一个接口、类、方法的职责更单一些，也就是将这三部分代码分散到三个类中"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnWLzjxi6aMa4gSd4aIvxCJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要把某个对象交给IOC容器管理，需要在类上添加一个注解：@Component，其实在Spring中类似的直接还有下面这些"
+   },
+   "runs": {
+    "0": "*0+s*0*1*2*3+a*0*1*3+1*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ]
+   }
+  },
+  "doxcnhQLHSVImJ5Tyx3DruiiOCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当Dao层的实现变了之后， 我们还需要修改Service层的代码，要解决这个问题首先不能在EmpServiceImpl中使用new对象"
+   },
+   "runs": {
+    "0": "*0+14*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnsaNtvj7qXbQq8SVOuStfpc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在页面上，会再次发送ajax请求到Tomcat（http://localhost:8080/emps/list）获取员工数据"
+   },
+   "runs": {
+    "0": "*0+o*0*1*2+v*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntuei4ZCGO4uTkAovhMbrue": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）创建Controller类，添加处理请求的方法"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnR400GgPcbFyKMpQnSmM25d": {
+   "type": "table_cell",
+   "children": [
+    "doxcnft0GxwrV91aRNT5XkSMCdf"
+   ]
+  },
+  "doxcnVPI1cNfXpepmwFfEISmt0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus的主要作用是在Java程序中操作数据库，对数据库进行增删改查操作"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcniyEpXyT3Ax84aZ6JgukYlg": {
+   "type": "image",
+   "align": "left",
+   "src": "2d2cf4541228661161b0253c.png",
+   "width": 685,
+   "height": 189,
+   "caption": {}
+  },
+  "doxcnxxFeZuzUDJQbKtVRhgKSaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么后续访问的时候，也必须使用8081作为端口号  "
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnItTNLKrdmKut75TCZ6qYJg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "删除controller中创建service对象的代码，删除service中创建dao对象的代码"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnMgnmWwuigTSuhNxsAZkmrc": {
+   "type": "callout",
+   "children": [
+    "doxcnKmMqaD6QfPvD7E0ttaOGNe",
+    "doxcnASzGw9fV5pycZrmIndQIYC",
+    "doxcnrC56RbYHm0HKAdqqvzAT0d",
+    "doxcnij2ZPfx6zVx2nyAikQ1bJb"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "NTZEddnF9o2K6txCam0c2tqfnEe": {
+   "type": "callout",
+   "children": [
+    "FaQMdXsQ1od8nFxvohbcWZzhnWb",
+    "AJ6Wdnd4loxNl0xszLXciRSpn9e"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "doxcnIFMy5MXidxTsw1mZguemy3": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）配置文件"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnsuAH0bqmwJuo45HugwVlVb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnPQD39fKI8vfMGqggjkfd2c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成springboot项目的创建"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnWLW2lF2gGNAupB5zLmBwgd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）数据访问层：负责数据的访问操作，包含数据的增、删、改、查"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWUBSbcnn0F285GrnV2LrVb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnW8mQ7Q7BlvMwIbhvEbddZe"
+   ]
+  },
+  "doxcns6EODYq9s6xIgioKeyNG3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启项目，访问前端页面（http://localhost:8080/emp.html）可得到下面效果，此时发现前端架子已经有了，差的是数据"
+   },
+   "runs": {
+    "0": "*0+c*0*1+u*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnw4zbgL9v04nOHPQxibvmof": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>cn.itcast</groupId>\n    <artifactId>day06_test2</artifactId>\n    <version>1.0-SNAPSHOT</version>\n\n    <properties>\n        <maven.compiler.source>21</maven.compiler.source>\n        <maven.compiler.target>21</maven.compiler.target>\n        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n    </properties>\n    <!--继承父工程-->\n    <parent>\n        <artifactId>day06_parent</artifactId>\n        <groupId>cn.itcast</groupId>\n        <version>1.0-SNAPSHOT</version>\n        <relativePath>../day06_parent/pom.xml</relativePath>\n    </parent>\n\n    <dependencies>\n        <!--导入mysql的驱动jar包, 家规不能直接继承, 家规主要限制坐标版本, 子工程不需要再管这个坐标的版本-->\n        <dependency>\n            <groupId>mysql</groupId>\n            <artifactId>mysql-connector-java</artifactId>\n        </dependency>\n    </dependencies>\n\n</project>"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+2*0|f+gp*0+4*0*1+c*0|1+1*0*1+3*0*1*2+1*0*2+8*0|1+1*0*2+19*0|1+1*0*2+10*0|1+1*0*2+13*0|1+1*0*2+1o*0|1+1*0*2+d*0|3+l*0+8*0*1+1o*0|1+1*0*1+8*0|6+47*0+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnwqTvaxkVLfs1HARzxN5aUK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "逻辑处理：负责业务逻辑处理的代码"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnXkEUAgZlYBGwOOr73cF3QM": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringBoot的主要作用是快速构建庞大的企业级项目，并且尽可能的减少配置，让程序员去关注业务"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnYWn8jl8AlEkPFpYzxX2pBe": {
+   "type": "image",
+   "align": "center",
+   "src": "99e432351d81d100d2e5a247.webp",
+   "width": 1020,
+   "height": 431,
+   "caption": {}
+  },
+  "doxcnxUiMjJAaSOPq4zTQvf5pUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1MBXlbvrU9fpP5MJrZuXuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5kCQYlFPaDSueAsD44DgHf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "位置"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnGmspOEdgLw0iMRbgBHyaCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们想要实现上述解耦操作，就涉及到Spring中的两个核心概念："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnVMxz5OMZNUvTDcvR4ikpig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述案例虽然已经实现了功能，但是会发现案例中存在一个很大的问题，那就是：解析文本文件中的数据，处理数据的逻辑代码，页面响应的代码全部都堆积在一起了"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcntPb88MTxmwImAtinyCF9Nb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思考1：按照三层架构的思想，如果要对Dao层的代码进行变更，会影响到Service层吗？ "
+   },
+   "runs": {
+    "0": "*0*1+3*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn6jKdsq8K5FzcDFOuABiLmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A. EmpServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnhsa7e6C5Rnb76jkrRjqRNe": {
+   "type": "image",
+   "align": "left",
+   "src": "f5f3b2377f9857654fe70743.webp",
+   "width": 904,
+   "height": 624,
+   "caption": {}
+  },
+  "doxcnldJwHbzkuFRBAwXFHtrxsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解三层结构以及每一层的职责"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnp9c1lGLxUgzn07WdSaYjb8": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）控制层：接收前端发送的请求，对请求进行处理，并响应数据"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAuyeO9Tb6RQ0n7DXZvoL6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果不确定前端发送的是哪种方式的请求，可以使用@RequestMapping，它可以接受所有类型的请求"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcngGQUop4YnWgXhV3VqAWNxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们提到IOC控制反转，就是将对象的控制权交给Spring的IOC容器，由IOC容器创建及管理对象"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnqoLaBYMl3O3Oi2vKmR3FFd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Dao：数据访问层（也称为持久层），负责数据访问操作，包括数据的增、删、改、查"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnLo6YtXwYZShnIkCHAQzD9X": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "使用Spring提供的@Component注解将service、dao、controller的对象放入容器"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+a*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnO8x6wrGdgP4OfIb3InvtQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前AI时代下，前端几乎已经可以借助AI全面实现，所以我们把精力放在后端程序和数据库"
+   },
+   "runs": {
+    "0": "*0+y*0*1+4*0+1*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnonLcDiTUXFJ3BcGKUB94zg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 思路说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnrJEbPsNTgdJjReqWiiJ50g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RestController //此注解标注在类上, 表示创建当前类对象, 并且将此对象放入Spring容器中\npublic class EmpController {\n\n    @Autowired //此注解标注在属性上, 表示从Spring容器中获取EmpService类型的对象赋值给当前属性\n    private EmpService empService;\n    \n    //private EmpService empService = new EmpServiceImpl();\n\n    @RequestMapping(\"/emps/list\")\n    public List<Emp> list() throws Exception {\n        //省略...\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+h*0*2*1+13*0|3+v*0*1+f*0*2*1+1d*0|1+1*0*2*1+4*0*1+u*0|1+1*0*1+4*0|1+1*0*1+4*0*2*1+1j*0|2+2*0*2+4*0|4+2r*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxpiEa8pBgFGPPdlIzmewTb": {
+   "type": "image",
+   "align": "center",
+   "src": "bb5d54d933f5c5c1454d2e08.webp",
+   "width": 2226,
+   "height": 946,
+   "caption": {}
+  },
+  "doxcnJNY7d48GtGwa7JFi84tuOh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）业务逻辑层：处理具体的业务逻辑"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnhTdvht7hu9RK6BP8PwcKjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后期发现家规会越来越多,我们可以将所有家规的版本号抽取到<properties>中,这样后期切换版本的话就只需要打开properties中的内容进行修改即可, 例如:"
+   },
+   "runs": {
+    "0": "*0+s*0*1+c*0+i*0*1+a*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2VCrMSKm20z2fpSQggDD2e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "Serivce层调用Dao层（逻辑处理过程中需要用到的一些数据要从Dao层获取）"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnBmZGDneZWv97Iz0FmAvnBd": {
+   "type": "callout",
+   "children": [
+    "doxcn6X8S37xm4k018Y6kyIz2yc"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "doxcnNIfSmaIAkiowvmzxuaYkLg": {
+   "type": "table",
+   "columns_id": [
+    "colb9d78c06-d7aa-4844-aaa3-6f130b974635",
+    "colcff31b55-b577-49bb-8d87-318e7dfdec26",
+    "cold7197204-f71b-4dc2-8cb2-167042aa2ce6"
+   ],
+   "rows_id": [
+    "row42a8276a-ab6b-4e07-943e-426ee174ba4a",
+    "rowda441e5d-fc88-4532-bc2f-3dc3db5268f7",
+    "row4bf954a4-aba9-431b-8310-974dede3164c",
+    "row9b7d4dfd-3a98-4880-b22e-2b9f015c4142",
+    "rowa1414d90-1ccd-4c26-be34-4d6908292af2"
+   ],
+   "cell_set": {
+    "row42a8276a-ab6b-4e07-943e-426ee174ba4acolb9d78c06-d7aa-4844-aaa3-6f130b974635": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnR400GgPcbFyKMpQnSmM25d"
+    },
+    "rowda441e5d-fc88-4532-bc2f-3dc3db5268f7colb9d78c06-d7aa-4844-aaa3-6f130b974635": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnBj3s70II67iOosViTJgIJc"
+    },
+    "rowda441e5d-fc88-4532-bc2f-3dc3db5268f7colcff31b55-b577-49bb-8d87-318e7dfdec26": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn5dNFyJOTOxgCl7zLXXOSqu"
+    },
+    "row42a8276a-ab6b-4e07-943e-426ee174ba4acolcff31b55-b577-49bb-8d87-318e7dfdec26": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWUBSbcnn0F285GrnV2LrVb"
+    },
+    "row42a8276a-ab6b-4e07-943e-426ee174ba4acold7197204-f71b-4dc2-8cb2-167042aa2ce6": {
+     "block_id": "doxcnSM1Gcd21Zqa0QM2A71VLqc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowda441e5d-fc88-4532-bc2f-3dc3db5268f7cold7197204-f71b-4dc2-8cb2-167042aa2ce6": {
+     "block_id": "doxcnIcDIw7x6YC3WCUyM2r3tOd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowa1414d90-1ccd-4c26-be34-4d6908292af2cold7197204-f71b-4dc2-8cb2-167042aa2ce6": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnHsjasQ6IbJfQxH5j0IgI1b"
+    },
+    "row4bf954a4-aba9-431b-8310-974dede3164ccolcff31b55-b577-49bb-8d87-318e7dfdec26": {
+     "block_id": "doxcneOv77r8OQRIStB7Z9iH9oL",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9b7d4dfd-3a98-4880-b22e-2b9f015c4142colb9d78c06-d7aa-4844-aaa3-6f130b974635": {
+     "block_id": "doxcntJZJ6BxzvQaKdn7FN5Rwic",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9b7d4dfd-3a98-4880-b22e-2b9f015c4142cold7197204-f71b-4dc2-8cb2-167042aa2ce6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZVtv14Ztb1EdC84MbXqHTe"
+    },
+    "rowa1414d90-1ccd-4c26-be34-4d6908292af2colb9d78c06-d7aa-4844-aaa3-6f130b974635": {
+     "block_id": "doxcnvwbJSDMHpGCHUe2aYzz4zh",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "rowa1414d90-1ccd-4c26-be34-4d6908292af2colcff31b55-b577-49bb-8d87-318e7dfdec26": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfmPh3VLYfN13Yl6vTTkzAg"
+    },
+    "row4bf954a4-aba9-431b-8310-974dede3164ccolb9d78c06-d7aa-4844-aaa3-6f130b974635": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnnI3CDVFtbgy2gAH1yRG6cf"
+    },
+    "row4bf954a4-aba9-431b-8310-974dede3164ccold7197204-f71b-4dc2-8cb2-167042aa2ce6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQUbO46yAwulZUr4UWUzsgd"
+    },
+    "row9b7d4dfd-3a98-4880-b22e-2b9f015c4142colcff31b55-b577-49bb-8d87-318e7dfdec26": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnhCrTmilkutUbodSTV4Nvuf"
+    }
+   }
+  },
+  "doxcnWcISZxEM3uOg7fKtu22Bqc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）为Controller及Service注入运行时所依赖的对象"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnkDBOPpXlnnrAT1cSzDFHQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不能new，就意味着没有Dao层对象，怎么办呢? "
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnknwsBNdh04q711YNPGPxHd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dao;\n\nimport java.util.List;\n\n//持久层接口\npublic interface EmpDao {\n    //查询所有员工\n    List<String> list() throws Exception;\n}"
+   },
+   "runs": {
+    "0": "*0|4+1e*0*1+7*0|2+r*0+4*0*1+8*0|1+1*0*1+4*0|1+12*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnt92ROOzzFf5X6t8np0KGPe": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "server:\n  port: 8081 # 端口号"
+   },
+   "runs": {
+    "0": "*0|1+8*0+d*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnASzGw9fV5pycZrmIndQIYC": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在聚合模块中使用<modules> 标签将多个需要一键构建的模块聚合在一起即可"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnKLDCWDlAYTYCxi9fSYDhhd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解Maven的聚合和继承并且可以使用父工程完成聚合子工程和定义家规和家产"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcn4jaNwJZgovhaTDqp4B98Xc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新建一个启动类，这是每个SpringBoot项目必须要有的，而且代码固定"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn5Vo83bmDkUS4ks0APj9XPb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn6Alwyj8mhjivd0apVTX2gh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "A. EmpDaoImpl"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTNAqa7Wo7YTcEAPJDEjhCL": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport lombok.AllArgsConstructor;\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\n\nimport java.time.LocalDate;\nimport java.time.LocalDateTime;\n\n@Data\n@NoArgsConstructor\n@AllArgsConstructor\npublic class Emp {\n    private Integer id; //主键\n    private String name; //姓名\n    private String image; //头像\n    private Integer gender; //性别\n    private String job; //职位\n    private LocalDate entrydate; //入职日期\n    private LocalDateTime updatetime; //更新时间\n}"
+   },
+   "runs": {
+    "0": "*0|d+6q*0+o*0*1+4*0|1+1*0*1+4*0+l*0*1+4*0|1+1*0*1+4*0+m*0*1+4*0|1+1*0*1+4*0+o*0*1+4*0|1+1*0*1+4*0+k*0*1+4*0|1+1*0*1+4*0+t*0*1+6*0|1+1*0*1+4*0+y*0*1+6*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmHGmqSfrupoo65FfpkJLTb": {
+   "type": "image",
+   "align": "left",
+   "src": "f9254dc53572b3095df2fe21.png",
+   "width": 1569,
+   "height": 884,
+   "caption": {}
+  },
+  "doxcnsQPSIC0TsdcCcc0WpdQIWc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在浏览器访问Tomcat中的静态页面（http://localhost:8080/emp.html），此时Tomcat会将写好的html页面返回，浏览器渲染页面"
+   },
+   "runs": {
+    "0": "*0+j*0*1*2+u*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn4aZzpDzPP7Olc8CRqnPKXc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）创建SpringBoot启动类"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnSCoZlyGaF0pSu69nwHlpnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.service中创建EmpSerivce接口，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+3*0*1+c*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnSH1c2fHtydHFutz5MchJh5": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "后端程序：负责具体的业务逻辑的处理（SpringBoot+MybatisPlus）"
+   },
+   "runs": {
+    "0": "*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbBbIBYnm7ITN3eHfHqGIog": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 案例细节"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnqey4GOCYgULRBg1odjfjof": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "业务逻辑层包名：com.itheima.service"
+   },
+   "runs": {
+    "0": "*0+8*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLcrCZkRBtMffv6hj7BSuLc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Component"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnkGGdCqeHqaso2MgN5xn8Ae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论: 大部分开发中使用的都是application.yml文件"
+   },
+   "runs": {
+    "0": "*0+f*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnFFLWyiKw3NCaS0gKcyKB0W": {
+   "type": "image",
+   "align": "left",
+   "src": "56698192f58eab07b2ba9984.webp",
+   "width": 1178,
+   "height": 1076,
+   "caption": {}
+  },
+  "doxcni3kNQXsRXL1iRQDOmqrMAd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//持久层实现类\n@Component //此注解标注在类上, 表示创建当前类对象, 并且将此对象放入Spring容器中\npublic class EmpDaoImpl implements EmpDao {\n    //省略...\n}"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0*2+b*0*1*2+14*0|3+1l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6GTSuuQpklfu9Pp4938SVe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "前端负责将返回的json合并渲染到页面上"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn1eYzCLWw746v84seTpAJlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application.yml, application.yaml 语法格式一致: 阶梯式配置, 比较优秀, 例如:"
+   },
+   "runs": {
+    "0": "*0*1+f*0+2*0*2*1+g*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlpFPXIpdHj0y1TWUih1Zzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前我们在编写代码时，需要什么对象，就直接new一个就可以了，这样一来，层与层之间代码就耦合了"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnp9RQQ4HUi4Sct7KdtQ9Yxc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "maven的家规管理优化"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn7lHzOjJ5WJYDRhESGrz7fc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Maven的聚合"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnNN88ImkcFcgGoUwWZzt6w3": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnd2ZeTTtNKhjpn8vwj9fIvb": {
+   "type": "image",
+   "align": "left",
+   "src": "63fc3c3893afdd87896fff68.webp",
+   "width": 1998,
+   "height": 702,
+   "caption": {}
+  },
+  "doxcn2f7NM0OiYhpiAIeTVheNOb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）配置全局maven环境"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnHAWfX3b4BjMnohOIyyqKGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于SpringBoot，开发Web程序，完成员工列表的渲染展示。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnIHDcJ2Vv1ZSrc38OiZKJwg": {
+   "type": "image",
+   "align": "left",
+   "src": "2c6d5989b4285e38c468cf00.webp",
+   "width": 2319,
+   "height": 1175,
+   "caption": {}
+  },
+  "doxcnBzw6w20wzh26jXkT3awm7X": {
+   "type": "image",
+   "align": "left",
+   "src": "c985f7d75b83a670e55e75c0.webp",
+   "width": 2254,
+   "height": 1434,
+   "caption": {}
+  },
+  "doxcnDANFJYvCsRjoMsbxDyCOpV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 我们可以在刚才的day06_parent模块中定义家规和家产"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnsVoXrdutrmK1uL4HldnbGc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " IOC详解"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn4DdpDhPsKUUcSP2HvDFGZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.controller 包中定义一个EmpController，用来实现读取txt文件，封装到List<Emp>，转换JSON返回给前端的功能"
+   },
+   "runs": {
+    "0": "*0+2*0*1+m*0+7*0*1+d*0+14"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn4XIwSzp21V3QEWHlYaQCVc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求处理、响应数据：负责接收页面的请求，给页面响应数据"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnJJxPdtGdm2gXRSmIP4Ga5A": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "控制层包名：com.itheima.controller"
+   },
+   "runs": {
+    "0": "*0+6*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcny7Zq6rO5Vo0e8yH3fRyMtd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "controller实现类上已经有@RestController注解了，它也可以实现同样的效果，无需替换"
+   },
+   "runs": {
+    "0": "*0+h*0*1*2+f*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnEYZ5fD8xDoGJmYjdIhRR0b": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "1,谢逊,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg,1,1,2023-06-09,2025-04-11 08:59:41\n2,李明,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/2.jpg,1,3,2023-02-15,2024-07-22 14:30:12\n3,王芳,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/3.jpg,2,2,2023-11-01,2025-01-05 09:45:33\n4,张伟,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/4.jpg,1,5,2023-08-19,2024-12-31 23:59:59\n5,赵敏,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg,2,4,2023-05-12,2025-03-18 17:08:27\n6,周强,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/2.jpg,1,1,2023-09-30,2024-06-14 06:15:00\n7,吴霞,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/3.jpg,2,3,2023-04-07,2025-02-28 12:00:45\n8,郑浩,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/4.jpg,1,2,2023-12-25,2024-08-09 19:27:03\n9,王丽,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/1.jpg,2,5,2023-07-04,2025-05-20 20:20:20\n10,陈刚,https://web-framework.oss-cn-hangzhou.aliyuncs.com/2023/2.jpg,1,4,2023-03-21,2024-10-11 11:11:11"
+   },
+   "runs": {
+    "0": "*0|9+pi*0+2u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnft0GxwrV91aRNT5XkSMCdf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "注解"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnfiO4i1wjFgnr6wMH4SClqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 com.itheima.dao中创建EmpDao接口，代码如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+f*0+3*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnwerVoYNQb8is7Z3WMhK7Lb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）定义实体类"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnuMv7uN7H31tTmBrObefbpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面声明bean的四大注解，要想生效，还需要被组件扫描注解 @ComponentScan 扫描"
+   },
+   "runs": {
+    "0": "*0+u*0*1+e*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5dNFyJOTOxgCl7zLXXOSqu": {
+   "type": "table_cell",
+   "children": [
+    "doxcni0xbTAiLzEvxtZ1IEqc0ph"
+   ]
+  },
+  "doxcn9aFOwpPgQ3SeMdNDtTHF4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在入门程序案例中，我们使用了@Autowired这个注解，完成了依赖注入的操作，而这个Autowired翻译过来叫：自动装配"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "doxcnE8WTSN8yzftbmwj1CWbCMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果在IOC容器中，相同类型的bean对象存在多个，会出现什么情况呢？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnJ5bvhbYvZ5vNgG7zcwhiFh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "标注在数据访问层类上"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnPj0nKEhavYjyDxuHMy7Och": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Autowired注解，默认是按照锁标注属性的类型进行自动装配的（去IOC容器中找某个类型的对象，然后完成注入操作）"
+   },
+   "runs": {
+    "0": "*0+o*0*1+2*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcndDIWEwK4FSVIUiIxwTaAXd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Component的衍生注解"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcntbZIOSAIwuSz97eR1gWk0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么此时，我们就可以使用 @Service 注解声明Service层的bean，使用 @Repository 注解声明Dao层的bean。 代码实现如下："
+   },
+   "runs": {
+    "0": "*0+d*0*1*2+8*0+m*0*1*2+b*0+n"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnGBeeDlJSofrEvyX2ujSz0f": {
+   "type": "image",
+   "align": "left",
+   "src": "c9d9ef1a7eeef7916bbc80a6.webp",
+   "width": 1786,
+   "height": 787,
+   "caption": {}
+  },
+  "doxcnd6YxodRJWnMLujVPpIFCkd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "标注在控制层类上（注意：此注解不能被@Component替换）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnnI3CDVFtbgy2gAH1yRG6cf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxA4da3SABOk7Mgmx0TgSDe"
+   ]
+  },
+  "doxcnEViYQ3UX8OIjCqWct1Qnml": {
+   "type": "image",
+   "align": "left",
+   "src": "9958a463bd4c9d6dcb753f71.png",
+   "width": 2224,
+   "height": 742,
+   "caption": {}
+  },
+  "doxcnIcDIw7x6YC3WCUyM2r3tOd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzLw8VybOM8d8qHZhxbXqFb"
+   ]
+  },
+  "doxcnZN6ZWTBiiNUzz2bhwURrXd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Resource"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnex2fXAOPBMe6CkpwhBhzup": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "指定当前要注入的bean对象。 在@Qualifier的value属性中，指定注入的bean的名称。 @Qualifier注解不能单独使用，必须配合@Autowired使用。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "doxcnhuoP7R2WRtLDkYkQ2cYlud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当存在多个相同类型的Bean注入时，加上@Primary注解，来确定默认的实现"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnj6p07qLcLawfff3sil2BVe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方案一：使用@Primary注解"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWLT7G7p80fVryTM5OqRb93": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnZVtv14Ztb1EdC84MbXqHTe": {
+   "type": "table_cell",
+   "children": [
+    "doxcn72aThXDXkOKEMU5aSsYFte"
+   ]
+  },
+  "doxcnhCrTmilkutUbodSTV4Nvuf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSQFu9BoQ0jynezkKaIGO36"
+   ]
+  },
+  "doxcntJZJ6BxzvQaKdn7FN5Rwic": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDffwyQGthbyrixFNQitBag"
+   ]
+  },
+  "doxcn2ZXlRiAijwYwZvXKiFHmee": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方案二：使用@Qualifier注解"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3xLAWXgjGk1Ln1gIBTfoKb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 组件扫描"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnHsjasQ6IbJfQxH5j0IgI1b": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJ5bvhbYvZ5vNgG7zcwhiFh"
+   ]
+  },
+  "doxcnPf0XFHl9kOgJhIksqpAeqb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Repository"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnfYbivm1w0hz1bvfUYvNbef": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Qualifier"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnfmPh3VLYfN13Yl6vTTkzAg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkF8NmpHcMxN9oLuHYO6z6d"
+   ]
+  },
+  "doxcnQUbO46yAwulZUr4UWUzsgd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnd6YxodRJWnMLujVPpIFCkd"
+   ]
+  },
+  "doxcnkF8NmpHcMxN9oLuHYO6z6d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Component的衍生注解"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnzLw8VybOM8d8qHZhxbXqFb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "不属于以下三类时，用此注解"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnJbE6fPsD9UL8dXTeo4WFae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如何解决上述问题呢？Spring提供了以下几种解决方案："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnVCVimZIZ1iLKkQtSORUeSd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方案三：使用@Resource注解（不推荐）"
+   },
+   "runs": {
+    "0": "*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbI68irZgcsoTRJ5JvFXbbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以在项目开发中，只需要按照如下项目结构，将项目中的所有的业务类，都放在启动类所在包的子包中，就无需考虑组件扫描问题"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcne8RnkFjH1TcrHzJP0lpd4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在下面的例子中，我们准备了两个EmpService的实现类，并且都交给了IOC容器管理。 代码如下："
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnYAIwp4yulcbxPnJ2nkg46c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是如果业务类不在此范围（启动类所在包的子包中）内，就需要在启动类上使用类似@ComponentScan(\"com.itheima\")结构显示声明要扫描的包"
+   },
+   "runs": {
+    "0": "*0+12*0*1+t*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnm9qDePmHGuOSJPZmzDOjYf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RestController\npublic class EmpController {\n        \n    @Resource(name = \"empServiceImpl\")\n    private EmpService empService;\n    \n    //...\n}"
+   },
+   "runs": {
+    "0": "*0|3+1i*0+4*0*1*2+y*0|4+1f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(186,206,253,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnu45IgMlw6ntAgVldjPlU2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依赖注入，是指IOC容器要为应用程序去提供运行时所依赖的资源，而资源指的就是对象"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnANbNyFN54eB6gqXTWBuCqb": {
+   "type": "image",
+   "align": "left",
+   "src": "ecf70a8727f9b5974f0b9931.png",
+   "width": 1454,
+   "height": 433,
+   "caption": {}
+  },
+  "doxcnSQFu9BoQ0jynezkKaIGO36": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Component的衍生注解"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnvgPniqilmikvCTB1dzz6bg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " DI详解"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnyYI1Uzg5i9iULkUccH9qMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们启动项目会发现，控制台报错了："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnD5YB25fkGnI7At8w6myyle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意2：使用以上四个注解都可以声明bean，但是在springboot集成web开发中，声明控制器bean只能用@RestController"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnDffwyQGthbyrixFNQitBag": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@Service"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnXsxyUUTVBlEzUDorh4HHze": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Primary"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcneOv77r8OQRIStB7Z9iH9oL": {
+   "type": "table_cell",
+   "children": [
+    "doxcndDIWEwK4FSVIUiIxwTaAXd"
+   ]
+  },
+  "doxcnCw5abIFiwKxW8PybDIoaS7": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RestController\npublic class EmpController {\n\n    //在EmpController运行的时候，就要到IOC容器当中去查找EmpService这个类型的对象\n    //而我们的IOC容器中刚好有一个EmpService这个类型的对象，所以就找到了这个类型的对象完成注入操作\n    @Autowired\n    private EmpService empService;\n    \n    \n    ...\n    \n}"
+   },
+   "runs": {
+    "0": "*0|3+1a*0*1+1k*0|1+1*0*1+1m*0|7+22*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIelxDDqp6Ldm4hSHrWfcxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解虽然没有显式配置，但是实际上已经包含在了启动类声明注解 @SpringBootApplication 中，默认扫描的范围是启动类所在包及其子包"
+   },
+   "runs": {
+    "0": "*0+v*0*1+m*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnxA4da3SABOk7Mgmx0TgSDe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "@RestController"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcn5dBX5Y7ZtRUPPjP17LjJWc": {
+   "type": "callout",
+   "children": [
+    "doxcn9NKF3ayluyY4iSY3nQgpM1",
+    "doxcnD5YB25fkGnI7At8w6myyle"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "doxcn5mULZmoojGPyz7itZ8XmEd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RestController\npublic class EmpController {\n\n    @Autowired //此注解标注在属性上, 表示从Spring容器中获取EmpService类型的对象赋值给当前属性\n    @Qualifier(\"empServiceImpl\")//配合@Autowired注解, 表示按照bean的id从Spring容器中获取对象\n    private EmpService empService;\n\n    //...\n}"
+   },
+   "runs": {
+    "0": "*0|3+1a*0+f*0*1+1d*0|1+1*0*1+4*0*2+s*0*1*2+17*0|1+1*0*1+4*0|3+16*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnD7umWz0Qwr8a5vzXHZqQeh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是JDK提供的注解，表示按照bean的名称进行注入，通过name属性指定要注入的bean的名称。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnaozp1rQivIYR9kdTZfG42f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出现错误的原因呢，是因为在Spring的容器中，EmpService这个类型的bean存在两个，框架不知道具体要注入哪个bean使用，所以就报错了"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcni0xbTAiLzEvxtZ1IEqc0ph": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "声明bean的基础注解"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnvwbJSDMHpGCHUe2aYzz4zh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnPf0XFHl9kOgJhIksqpAeqb"
+   ]
+  },
+  "doxcn72aThXDXkOKEMU5aSsYFte": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "标注在业务层类上"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn9NKF3ayluyY4iSY3nQgpM1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意1：声明bean的时候，可以通过注解的value属性指定bean的名字，如果没有指定，默认为类名首字母小写"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnUkFBzUin8cMpi4bYlagt6b": {
+   "type": "image",
+   "align": "left",
+   "src": "e86407bb2ff0317ebcaa3c54.png",
+   "width": 2196,
+   "height": 1350,
+   "caption": {}
+  },
+  "doxcnzkqRnmA4XzLEHnuNJ4swZe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Service\n@Primary //标注在被依赖的类上, 表示此实现类优先被Spring选择\npublic class EmpServiceImpl implements EmpService {\n    //...\n}"
+   },
+   "runs": {
+    "0": "*0|1+9*0+9*0*1+u*0|3+1r*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

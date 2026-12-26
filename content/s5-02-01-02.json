@@ -1,0 +1,5960 @@
+{
+ "page": "W1dWdc1OYoiNM1xgr0NcnPNDnjf",
+ "blocks": {
+  "OKbudYhGeoqBiMxrIpNcCOfdnmh": {
+   "type": "image",
+   "align": "",
+   "src": "0ac9787badf7b7e18086e3c3.png",
+   "width": 502,
+   "height": 183,
+   "caption": {}
+  },
+  "WJXodXxSRo2tspxO6bTcWA3Eneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论： 规则可以分为两类——计数类（失败次数、IP数量）和匹配类（是否出现过）。AI 能同时处理这两类判断。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Oa11dA5N9o2IX2x03A0crNZanmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到已经登录成功了，返回了2个token。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "T3MAdqdubogCdWx0r7ecIXb3ntc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于规则引擎的风险判断维度（IP、设备、频次等）"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "B5bLdtvKAohOzOxWfOscXFI7npc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 使用AI编写一个测试Agent"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "FJs5dheFaoy9trxWE4hc5rjhntd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service.impl;\n\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.api.auth.AuthFeign;\nimport com.itheima.chaincloud.common.util.StrUtil;\nimport com.itheima.chaincloud.domain.aigc.domain.RiskLoginResponse;\nimport com.itheima.chaincloud.domain.aigc.domain.RiskRefreshTokenResponse;\nimport com.itheima.chaincloud.domain.aigc.enums.RiskLevel;\nimport com.itheima.chaincloud.domain.auth.domain.LoginRecordDTO;\nimport com.itheima.ms.aigc.feign.AgentServerClient;\nimport com.itheima.ms.aigc.feign.dto.ChatRequestDTO;\nimport com.itheima.ms.aigc.service.RiskControlService;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\nimport java.util.List;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class RiskControlServiceImpl implements RiskControlService {\n\n    private final AuthFeign authFeign;\n    private final AgentServerClient agentServerClient;\n\n    @Value(\"${agent.risk.login}\")\n    private Long riskLoginAgentId;\n\n    @Override\n    public RiskLoginResponse assessLoginRisk(String account, Integer userType, String loginIp, String deviceInfo) {\n        log.info(\"【风控服务】开始进行风险评估，账号：{}\", account);\n\n        // 1. 根据账号查询最近的登录信息\n        var loginRecords = authFeign.queryRecordList(account, userType);\n\n        // 2. 调用外部的 AI 服务，将最近的登录信息传递过去，由 AI 大模型进行识别风险等级\n        var aiResult = callAiRiskService(account, loginIp, deviceInfo, loginRecords);\n\n        log.info(\"【风控服务】风险评估完成，账号：{}, 风险等级：{}, 需要验证码：{}, 原因：{}\",\n                account, aiResult.getRiskLevel().getCode(), aiResult.getNeedCaptcha(), aiResult.getReason());\n\n        return aiResult;\n    }\n\n    /**\n     * 调用外部 AI 服务进行风险评估（目前模拟实现）\n     *\n     * @param account      账号\n     * @param loginRecords 登录记录列表\n     * @return 风险评估结果\n     */\n    private RiskLoginResponse callAiRiskService(String account, String loginIp, String deviceInfo, List<LoginRecordDTO> loginRecords) {\n        if (CollUtil.isEmpty(loginRecords)) {\n            return new RiskLoginResponse(RiskLevel.MEDIUM, true, \"首次登录\");\n        }\n\n        log.debug(\"【AI风控服务(Login)】开始调用 AI 服务，账号：{}, 登录记录数：{}\", account, loginRecords.size());\n        var question = StrUtil.format(\"\"\"\n                评估账号：{},\n                当前登录信息：loginIp:{}, deviceInfo:{},\n                最近登录信息：{}\n                \"\"\", account, loginIp, deviceInfo, JSONUtil.toJsonStr(loginRecords));\n\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(question)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.riskLoginAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        return JSONUtil.toBean(result, RiskLoginResponse.class);\n    }\n\n    @Override\n    public RiskRefreshTokenResponse assessRefreshTokenRisk(String body) {\n        return null;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|29+2cg*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MMSOdjgAxoqhEBxyZpJcoxtUnuS": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.1. 拉取代码"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OkDwdPgCwoMpNdxTMgycq6ifnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试前，可以将 cc_login_record 表的数据清空："
+   },
+   "runs": {
+    "0": "*0+8*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P6mUdbvDTosYMLxWjyVcJvHZnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "config/ 目录提供了四个全局可用的配置对象："
+   },
+   "runs": {
+    "0": "*0*1*2+7*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V29JdZX0toGsJhxKwkNcYOQhnxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看 aigc 服务日志：（第一次需要验证码，第二次就不需要了）"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Arbudmt0ioeJBzxVmyyc5zcWnZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握AccessToken + RefreshToken的双Token设计与实现"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "Rp00dqzOaoKtfkxc4UEcczYrnsf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复杂场景组合判断难以编码"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UlyGdC8CsoldshxwYCfcH1munic": {
+   "type": "image",
+   "align": "",
+   "src": "eb9ef8a01a55274f2c871624.webp",
+   "width": 1068,
+   "height": 732,
+   "caption": {}
+  },
+  "AiFTdIKBGof9smx39BMc4ZmNnYf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "make_sse_event() — 构造 SSE 事件格式消息（流式输出用，本课不涉及）"
+   },
+   "runs": {
+    "0": "*0*1*2+g*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Eb5bdvHHVoLtTuxgCbTcOlXUnEg": {
+   "type": "image",
+   "align": "",
+   "src": "77d8a58233800e06ceb13e02.webp",
+   "width": 1197,
+   "height": 1314,
+   "caption": {}
+  },
+  "EdfXdLhgso6ZIExNGvwcA0bznne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "init_llm() 方法最常用的工具方法。它从 application.yml 中读取 AI 模型的配置（Model、API Key、Base URL 等），自动创建 ChatOpenAI 实例。你在自己的 Agent 中只需一行："
+   },
+   "runs": {
+    "0": "*0*1*2+a*0*1+3*0+c*0*1*2+f*0+19*0*1*2+a*0+m"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HxNnd22FooZDuaxKq7ocxtBpnnb": {
+   "type": "bullet",
+   "children": [
+    "Q2j2dASSxo0TJbxecVFcj5lDnOe",
+    "SBkKdnHMxoCjWGxIsJScacCinsb",
+    "Fv0BdYbHCoBLqgxXYIMczAdGnye",
+    "OkcudWqoCoHCZDxETbOcb9EwnYf"
+   ],
+   "align": "",
+   "text": {
+    "0": "刷新Token AI风控"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "OOLPdIRB7oGdTKxUO6icW3iWnse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，AI给出的生成代码的计划："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "ZvGBdi8kRoUNhbxjkIwcRBV1nMh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "# Common.py 中的关键常量\nPROMPT_RISK_CHAT_DATA_ID = \"prompt.risk\"\n\n# 在 application.yml 中对应的配置：\n\n# prompt:\n#   risk: risk-agent-system-message.txt"
+   },
+   "runs": {
+    "0": "*0|6+2s*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ss4vdatVVoorgTxuR02c7jHenkf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "agent = AGENTS.get(req.agentId, None)    # 按 ID 查找 Agent\nif agent is None:                         # 找不到就报错\n    return f\"Agent not found\"\nreturn await agent.execute_one_shot(...)  # 找到就执行"
+   },
+   "runs": {
+    "0": "*0|3+3u*0+1d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ACAJdZXLooGjinx221ZcNUaxn6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "规则必须是 可量化、可编程 的判断条件："
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B4XodBiuWoLFJSxTiSgcEJSrn78": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步，通过 conda env list 命令，查找创建的环境的目录，例如："
+   },
+   "runs": {
+    "0": "*0+7*0*1+e*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KsWldO76sobcEexLjlYctCsHnsb": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_qnOH5L"
+  },
+  "MimcdbrVNoRnO4xQUGvcZblBngf": {
+   "type": "image",
+   "align": "left",
+   "src": "31c27d49d959a65130cf05d4.png",
+   "width": 438,
+   "height": 490,
+   "caption": {}
+  },
+  "O6e8dYFfVoIMJnxQB0EcsYRynYf": {
+   "type": "image",
+   "align": "",
+   "src": "af79a9aec38277c26d5f4553.webp",
+   "width": 1079,
+   "height": 412,
+   "caption": {}
+  },
+  "QZ11dFG0LoiuuNx1e1CcUIignrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此操作的核心思想是：先创建一个空的环境，再将提供的文件复制进去，这样就省去通过网络下载了。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Qhx9dbm1Ioy1uUxS25sc0GPHnue": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用 uvicorn 启动 FastAPI 服务"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+7*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WcxldaqAuoPYl8xExUxcDREdnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AGENTS 注册表是整个系统的调度核心。 它是一个 dict[int, BaseAgent]，键是 Agent ID，值是 Agent 实例。所有进入 /chat 的请求，最终都会经过这个字典路由到对应的处理逻辑。"
+   },
+   "runs": {
+    "0": "*0*1*2+6*0*1+f*0+6*0*1*2+k*0+u*0*1*2+5*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B8l0drCF1oLwFvxBfNycUvb1ngf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解微信小程序登录的业务流程与用户注册机制"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "CbqMdYpuTozeqBxBswhcdgIwnDe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "遍历 AGENTS 字典中的所有 Agent\n  └─ 对每个 Agent 调用  await agent.init()\n      └─ RiskControlAgent 的 init() 会初始化 LLM 连接\n注册服务到 Nacos（供 Java 端通过 Feign 发现）"
+   },
+   "runs": {
+    "0": "*0|3+30*0+w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Cl7ddiNKCo9MsZx4zs0ciozOn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录风控的核心是 对比当前登录行为和历史登录行为，所以需要："
+   },
+   "runs": {
+    "0": "*0+9*0*1+f*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N47edyTaDooecwxNP6JcUMHanth": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "########## 测试1（正常登录）：\n请求体：\n{\n    \"question\": \"评估账号：admin，当前登录信息：loginIp:192.168.1.100, deviceInfo:Chrome-Windows，最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"192.168.1.100\\\",\\\"deviceInfo\\\":\\\"Chrome-Windows\\\",\\\"loginStatus\\\":1,\\\"loginTime\\\":\\\"2026-05-20T10:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"192.168.1.100\\\",\\\"deviceInfo\\\":\\\"Chrome-Windows\\\",\\\"loginStatus\\\":1,\\\"loginTime\\\":\\\"2026-05-20T09:00:00\\\"}]\",\n    \"sessionId\": \"1\",\n    \"userToken\": \"test\",\n    \"agentId\": 1001\n}\n\n预期响应：\n{\n    \"riskLevel\": \"LOW\",\n    \"needCaptcha\": false,\n    \"reason\": \"登录环境正常，IP和设备均为常用\"\n}\n\n\n########## 测试2（新IP登录）：\n请求体：\n{\n    \"question\": \"评估账号：admin，当前登录信息：loginIp:10.0.0.99, deviceInfo:Chrome-Windows，最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"192.168.1.100\\\",\\\"deviceInfo\\\":\\\"Chrome-Windows\\\",\\\"loginStatus\\\":1,\\\"loginTime\\\":\\\"2026-05-20T10:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"192.168.1.100\\\",\\\"deviceInfo\\\":\\\"Chrome-Windows\\\",\\\"loginStatus\\\":1,\\\"loginTime\\\":\\\"2026-05-20T09:00:00\\\"}]\",\n    \"sessionId\": \"1\",\n    \"userToken\": \"test\",\n    \"agentId\": 1001\n}\n\n预期响应：\n{\n    \"riskLevel\": \"MEDIUM\",\n    \"needCaptcha\": true,\n    \"reason\": \"新IP登录\"\n}"
+   },
+   "runs": {
+    "0": "*0|v+xa*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RbLtdyvF1oSceRxowRhce4UNnph": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "读取 application.yml 中的 server.port 和 server.host 配置"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+f*0+4*0*1*2+b*0+3*0*1*2+b*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TU6QdvAncoBK9wxlsQfcsV8snWg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.1. 任务列表"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Al5hdw9sDoFfd3xIurycOovBnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现风控方法："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "BLWtdQBxKoiKDfxQGM6cywWZnwg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.2. web/WebApp.py — FastAPI 应用实例"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "NeGvdDvqgog1aAxph28c76Q8nNA": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.1. 跨语言微服务架构"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "W1dWdc1OYoiNM1xgr0NcnPNDnjf": {
+   "type": "page",
+   "children": [
+    "XJIZdj4whorDzxxHdYzcQQZxnRf",
+    "KxN3dKVFJo28w9xjpahc2eernBg",
+    "PC8Rd11ppoUafWxvgjBcw09Unkh",
+    "KXp9dg5YXo0Y5fxFC0ncvaA2nQb",
+    "HxNnd22FooZDuaxKq7ocxtBpnnb",
+    "FQIAdIOgboYXdaxdkAUcJGqtnSe",
+    "TgLRdOUkkoGkOYxCLLncT7dNnFd",
+    "H2c3dQC8moADqoxzJ8McbOb7nOg",
+    "YkBmdkhIZooDFxxbqBdcK5q4nkh",
+    "WXhLdMf14otdCsxWuA2c9qXRnHg",
+    "AkdbdULRsoCNmFxaPgpcXfDgnNb",
+    "B8l0drCF1oLwFvxBfNycUvb1ngf",
+    "LbUwdyLlZo6kJexIigEcbofIn2b",
+    "MiUBdTU0QoMxW3xAjgMcTIWanub",
+    "QwNHdJ5TqoLuz5xsoPCcPvJ5nob",
+    "Hfupd8gkroxBtRxz4eFc7NatnAh",
+    "LAbkde4j1oZah7xAtLzc7NIBnDf",
+    "XkUxd4HD7oonFRxMHldcikYOnIe",
+    "VDOud59O4om4vwxswXhcGdLNnsf",
+    "WEcjdAE5QoNHcBxL9Tzc4w9Bnbb",
+    "Arbudmt0ioeJBzxVmyyc5zcWnZb",
+    "VurNdi2nOockskx8SBPccnoDnpg",
+    "GtjfdtOUEoQVF1x3VAocLL9nnLc",
+    "X3BhdDuUcoRg1KxEgWackGmSnVh",
+    "MUKHdNZ5QoXl9kxwN9HcFFKJn2I",
+    "ZyHzdTzyPolc5NxCj5GcdH9Fn3d",
+    "N8kHdHIMvoaesQxQbRjcLVRunYc",
+    "WRTJdigqroqdLyxTxc5cPYNsnFs",
+    "HnoHd8nWJoI2LdxcHu6cRHbpnGg",
+    "TRMfdDGJKoej9Zx9pBFcC9EVnPf",
+    "LyWhdNKdfoqtbjxq4TncU369nIf",
+    "Z8egd8OGRokQfjx2OeecPR9jnBg",
+    "P78zdfUXroF2D9xMYm4cwGXlnFc",
+    "C2wHdEGHyoLT4xx9oBUc6ZetnBh",
+    "NeGvdDvqgog1aAxph28c76Q8nNA",
+    "Eb5bdvHHVoLtTuxgCbTcOlXUnEg",
+    "KeUFdbPCko7BfcxtLBlcC9binkd",
+    "OBHgdfJrGoSOONxJPaLcCt5nntN",
+    "Xo3Tdrxx7oDpH6xbwmJcHTkNneh",
+    "MMSOdjgAxoqhEBxyZpJcoxtUnuS",
+    "JSgrdl791omhelxQ7Uxc8Ab0nCg",
+    "LynYdztKuoZLrTxx8pCcqZHNnTc",
+    "Opa7dE3brojP4wx9fH1ch5lUnmf",
+    "CeFvd10Q3ocqnDxbW8RcizQVnob",
+    "MimcdbrVNoRnO4xQUGvcZblBngf",
+    "Sox9dWvEWoMcsjx2V3FclWOtnBg",
+    "RREndv88foPecHx5S2LcOLYqnTE",
+    "MRfCdMpI6o8DKgxH3VQc3kgEnrc",
+    "IUEfd367xozJpIxHTAVcrJbhnCg",
+    "Ke58d7wo9otyjdxNTwecl9h2nDd",
+    "YFcFdiAVNoJw7wxCLnKcKoYSnph",
+    "WSnpdtv2eoKG1ixUOofcLSKQnWe",
+    "B4XodBiuWoLFJSxTiSgcEJSrn78",
+    "QtGodHFCkoXx4GxgZg2clt8gnCe",
+    "AhvHdlgQbof9fSxdPWMccbWlnj0",
+    "MwG2dYoGAorYsLxmjTMcXcatnQc",
+    "QZ11dFG0LoiuuNx1e1CcUIignrf",
+    "ZnfqdUhOEoVVt3xy8JSczgRWnIg",
+    "VpGGdSB4QobH4gxw0F3ckQbVntd",
+    "OKbudYhGeoqBiMxrIpNcCOfdnmh",
+    "GibKdoVWIoJ4aYxOZqvcZSCBnvg",
+    "O6e8dYFfVoIMJnxQB0EcsYRynYf",
+    "B5bLdtvKAohOzOxWfOscXFI7npc",
+    "LDmed27wpouG7axSv6QckvHpnGK",
+    "J8KndJr8Zoyjz2x5ekrcHJyQnkc",
+    "KZigdjRCCoKCQJxBiwKcdypQnqe",
+    "OOLPdIRB7oGdTKxUO6icW3iWnse",
+    "XfWLdyXZioZ5arxFkd9c2sernIg",
+    "YXPpdOSxHoGbmAxvAkWcbG6Xncf",
+    "K2xwdyeEhosgmexFjrvcDIZqnZb",
+    "UZdQd2KCQoEBv9xH5yBcHFEJnUh",
+    "Ss0ddzdMOoKxLDxCfwxchq8GnHh",
+    "GEomdWWJLo2P8axrZFdcS7GnnKf",
+    "NEbLdRNP3oChqwxVIVIcAkzHnLf",
+    "QgNldllQzo3F8Yxd1f0cZNQRngg",
+    "VbNjdVHgNo6dmXxwdMNcO56ontf",
+    "LuxfdFsRYopowzxkxfBcpAsTnXe",
+    "L9SKdaiYqoDehZxBiUNcB8VWnOc",
+    "XBh4dYuWCoSqJ3xaedTcRnB8nig",
+    "ABhZdIUmMoCRpExkRPJc3kGanKh",
+    "AXz2dWHaxoCjLnxQdcTcm72InLd",
+    "LW3odqdksoD3YQxyZuSckBYZnjg",
+    "G2GWdkBGNoG3pExg0AacIxE0n8b",
+    "SlV8doe3LofyMoxQmEvcUioUnrc",
+    "RbLtdyvF1oSceRxowRhce4UNnph",
+    "Qhx9dbm1Ioy1uUxS25sc0GPHnue",
+    "GueAdausHosJ8Px87gack9vSnOf",
+    "IFt9dZRJXof5WNxripgc8b8unfd",
+    "H4SldRtFJoCf8YxZqvicBC8QnKc",
+    "FYoFdsN59oHnGqx2hs4cAuLHn3b",
+    "BLWtdQBxKoiKDfxQGM6cywWZnwg",
+    "CHmjditURo3C6nxZg0AcgzLXnKg",
+    "FOj2d0eD7o9XrexMei7c75PFnkc",
+    "IChSdBnP6ozqnbxUcsUc5udunJb",
+    "CbqMdYpuTozeqBxBswhcdgIwnDe",
+    "Q6zYdLWzDoMSBFxcnkqcKEVmngO",
+    "L8obdDTZPoP0kFx3B8XcZIGKnId",
+    "POgddrieZozvsRxUIlncnJ9qnsg",
+    "BdxJdkjJvoYPQsxGR51chDtGnH7",
+    "VMYTdRaS2ort09xnGgJcaFCDnhf",
+    "I7XudrEANoR50xxc8QGcSgianmg",
+    "Seu1dXnIUoEGktxCljmcyuh3n6g",
+    "Ss4vdatVVoorgTxuR02c7jHenkf",
+    "WcxldaqAuoPYl8xExUxcDREdnyd",
+    "UndhdWkl6oztBnxSF0xcfR7onDe",
+    "LYoVdeVQ4ophzLx3EE9cW6dMnGh",
+    "ESi1dzgmEozgVJxN14BcSUEunzh",
+    "EdfXdLhgso6ZIExNGvwcA0bznne",
+    "YNbEdDYe0oTmgTx1zPXc0Dk5nCM",
+    "NHrOdOjqgoUL8axhnKBccgv2ntd",
+    "AiFTdIKBGof9smx39BMc4ZmNnYf",
+    "LIzAdtknHokxXSx5fC7cM9bRnMp",
+    "HJB2dLCZboaJuGxrT4Mc12sRntd",
+    "ZpdBdUXrmoditkxvin3cIuvJnOh",
+    "QFGadzn0mohKDdxrfT0cuANFnld",
+    "NKYedK7CvoBnb3xUGnic3TCOnPR",
+    "YcobdIvC1o9LyDxO0JLcG6LRnWf",
+    "EbWadNTpRo0GuWxIdFwcdPmhn7e",
+    "QTr5d48EFoJPaOxgtSxcOpswnhc",
+    "DatZdDYbhoYEeYxxBlychoM2nee",
+    "QiD9dimFuo5jxixfoq2cRWphnyc",
+    "P6mUdbvDTosYMLxWjyVcJvHZnqe",
+    "KsWldO76sobcEexLjlYctCsHnsb",
+    "ZxJEdxFKtobyqnxQg5bcYkh6nQc",
+    "ZvGBdi8kRoUNhbxjkIwcRBV1nMh",
+    "DjLPdDbQaoiJyCxYGEIcjqIwn9b",
+    "MxEvdSawyowizVxBHwAcr4uAnih",
+    "GPcUdPuqmojKmexYnwgcnGCunhb",
+    "Cl7ddiNKCo9MsZx4zs0ciozOn8e",
+    "KBCPdg4XLoUvTsxEHKfcNjh4nfX",
+    "GymCdZsmAoYBYxxYpNrcSuJxnNc",
+    "CcthdXvBuoeZ5zxJ1dfcGocincf",
+    "ZjVnd4Dl0obAlxxgTIkcxTy7nEf",
+    "Inbmd9iRcoa1BAxKidwcLddUn7d",
+    "ACAJdZXLooGjinx221ZcNUaxn6b",
+    "TgvadkWjQoHsA6x9NiccooRQnOg",
+    "WJXodXxSRo2tspxO6bTcWA3Eneg",
+    "PjuEd1gn7ovDrnxuSgXcO1xXnQd",
+    "MbsXd150rofIlNxOq4XcBRzEnid",
+    "IswIdcsvKozRUqxhNYFcHRTOnkc",
+    "HcoidpWfComyIHxRXs2cistLnr6",
+    "VMLAdyNV3ovDmZxWwpKciHEUn1g",
+    "Cw08dQrpGoJKsSxfwFTcVegYndh",
+    "TU6QdvAncoBK9wxlsQfcsV8snWg",
+    "QMw6dqVaaoU2spxXW2WcjRv5nbh",
+    "VLKkdAlCooVjabx6RQsc6vSWngf",
+    "XfESdyL5WoRCRWx6609cx0genS8",
+    "NZCmdugnvoAPGgx4WSdccyZ5nTc",
+    "FWggdxWGToVUymxJyxacdRKMnaf",
+    "JlIDd4IE7oEyOWxpvSwcxdh9nie",
+    "Go12d6gKboG13KxqqfMcbqyInac",
+    "H9lrdu1xWo4hfkxjs1EcQxn4ntf",
+    "FbIZd2x6Uo76ukxrJDOcChYfnBe",
+    "B3VLdCmkDoV1m4x4rjoc2BN8nmu",
+    "NGzgdfjTDoxgdXxDn8rcCXgrn1c",
+    "F3OgdV38roiHDnxNW68c8sufnch",
+    "L6ESdHcKWoa6Zqxck9Nc2deTnVd",
+    "S9lidcws0ouVYTxnLGuccPHLnfh",
+    "Dml8dD2umoo5pvxPOX0cVVTonjd",
+    "Ga7qdCv0CoMyB5xugZzcldCunYg",
+    "GNMZdzqmCogpVpx4LEhcx3Pnnvc",
+    "Krh6dG2edooiSzx10jIcbRZInRd",
+    "IAHIdeMvHoLTCpxCwrMcGyM1nye",
+    "ReV5dN0YNot0TuxlSEccu0TJnBe",
+    "N47edyTaDooecwxNP6JcUMHanth",
+    "QZVdd2y4YoAluRxksJCcCEAhnKe",
+    "U7sRdxuCxoJiaKxpur5cSG6onBf",
+    "Bn0cdbpqIoWbDux33sDcY2ytn7b",
+    "VpFydrWZ8o4PPpxDo4cckWRHnBc",
+    "G1apdW0vwoO1egxb6gKcAvAYnMd",
+    "Vfobd4Q1UoPxr7x2FyuckAocnld",
+    "Cbu3dXiohowFdnxVCjIcxpO2njb",
+    "Ohx0d1hj0otDD5xmQHIcFYPCnFe",
+    "Nd2qdXuT5oSBLJxu4V7cAm0VnAh",
+    "Meq1dKzp2oLdZJx8Nruc7Hjgnyf",
+    "LVjZd7clbowA6OxQaNHcd3Wan2c",
+    "PdgEdtkjAoFgAixhItVcXszFn6d",
+    "BBzPdLBHeoed8gxfr3McfcOEnje",
+    "B29OdoDAXoCkhmxPB7rchStnnYc",
+    "VAuydJhgHohyDqxBUx5clqKVnXe",
+    "BLgDdhkfcoqnXwxOZ5xcrh6unYd",
+    "Fok9dRGsOoYcA7xiusrc2FlQnxg",
+    "WtMmdXbn0oL8HsxHutbcvaGIn0g",
+    "Al5hdw9sDoFfd3xIurycOovBnKg",
+    "FJs5dheFaoy9trxWE4hc5rjhntd",
+    "PYQHdI1yuooqujxqDKaczUS8nze",
+    "KT3ldvfFSoPcLHxHkgpc4xx6nNg",
+    "WskWdPkBcozrxfx6nh8cG5Fyn42",
+    "K5HNd1QmSobaIMxBqxhcoBu9nke",
+    "YcLednN3Bo1JxuxETXacGp8DnYe",
+    "BEwcdckGoo8wLbxTdVNc6T79nVg",
+    "C90hduMsBoJ6Qwx7fx2ckxWenzf",
+    "ZBFRdsgfwoKDmRxX7yCcx0zEngk",
+    "OkDwdPgCwoMpNdxTMgycq6ifnYf",
+    "KPe4deYThoMp4mxZXCCc0s3en0d",
+    "RpitdsUEkou7VKxd67hcDbewncg",
+    "UlyGdC8CsoldshxwYCfcH1munic",
+    "V29JdZX0toGsJhxKwkNcYOQhnxh",
+    "CP2EdZqeBoYBXjxg32Ycoeowngf",
+    "ZzgMdcmIFohbpSxtjl5cQMc9nxf",
+    "TncCdVgQioNMn4xGh61cYEAfn9g",
+    "CJzWdP0hPomwRUxxGK2caTv3n8d",
+    "O5vxdwbaEoiVwyxMwadc8yItnJd",
+    "J0HDdz66cocbd3xKQnJcmA3ynBf",
+    "SYc6dgZgfofNdixfNJdcAVApnHc",
+    "O9Yndr09Lom4KBxoYxTcPqJcnJg",
+    "OXNpdmoCOok8pAxsqU2c4wvEnqf",
+    "CgCzddoXEoGGaNxwBOGcRA1hngc",
+    "FrwgdyQCfoSyClxqm00crpncnac",
+    "OF4gdnW0XoH7COx53oGcMqFHnkb",
+    "EbS3dAZ77oVvKDxOHKic4BjAnMc",
+    "Oa11dA5N9o2IX2x03A0crNZanmc",
+    "TeWBdF4ngovCMRxFgW4cf4nrnrf",
+    "YhlEdK6iCoESzex45eRcR58dnCc",
+    "G7GkdPolHogpH3x4SpVcNRSPnEg",
+    "APeidV8lHoxefYxDnbSccE3mnyd",
+    "N9OgdcZYmopUZPxQ8eKcn6Jjnbe",
+    "Evabdw10DoIKkTxgrKEchOeOndh",
+    "Aw0Md8flooBS1txcvcccW1BvnGg",
+    "Tk33dIuVqoxkFUxfgohcCjI5nYe",
+    "V3VCdzGIYovqhxxtyImc5wwrnFe",
+    "LrjddcgUloVGJuxWCZHcpW0QnWu",
+    "J1fldiqKdoIAPtxS71xcjyHhnub",
+    "RbMidBOM6oBkpuxfYR0cBZMFn2g",
+    "DZ7EdPW2ZokjJZxuaQhcZGMWnVI",
+    "DJeCd6sjKoBONHxusNjcfr4hnpd",
+    "BtH0dgSyXoISMOxiLUqcCLG9nXb",
+    "Vx9XdybCQoYKbVxNPQxctfYLn1f",
+    "LYokdlkgqoycifxisymcO8TPnMd",
+    "TSN4dfCW9oZX9Vx0mIec1vE7nBd",
+    "BI01dIhrNoA7W0xS6GbcrDzznsV",
+    "JGdldrkRXoy7XGxk1sQcwUNAn5b",
+    "V4ugdzCqGoFVu0xFwIzcodkwnge",
+    "HHALd9eO9oleZsx1dyuc3vdJnGe",
+    "E7k8dYPLAo0x9CxrvshcSmounHg",
+    "OfMQdjPORokEgnx7x5RcKU8Nnph",
+    "WQScdvvpIofKGoxw9TLcH6hNnyd",
+    "KyjhdD0XCokQGSxj7OLcWbeLn59",
+    "D91rdLw59ophX6xU5FCcSYpSnnd",
+    "QNADdmhXro8pDSx8o2vcVRyFnvc",
+    "Fa4bd3WCKovtE8xaSthcSwr4nKd",
+    "KT8NdDLQuogqthxm2M8cySUanCU",
+    "ZCNWdo549oA0ZVxVU1kcO0OjnhV",
+    "QRqbd5cOToOnGDxURVxcotbinsb",
+    "RoeFdQTjto0QCzx8j4XcmQzgnsd",
+    "QIW5d4qJ1oQ2iWxVjmOcwlkRn1e",
+    "CCNadhutZolbgaxigKycXn4BnWh",
+    "SzOKddVkKo3oirxVf0zcX9xqn1d",
+    "Faq5dW2nlotTcRx6a4fcstRFnGc",
+    "EmYYdR29NoDResxw5hdckbBXnPe",
+    "ELadd8RlTo1R8Px7Y6Mce5ijnTb",
+    "CNFVdrTLooRyq8x0AxscgxrpnYe",
+    "M41cdGwcdoRElDxdq03cuhCMnzc",
+    "Bxk3dgnyToWvqUxr3FEcAEyQnue",
+    "LAyzdKtLGoKeAJxAxXdcOwYmn0g",
+    "VIRGdg6NSojo3Dx94U3cMA9FnOd",
+    "QNb2d8wYJoO856xqGI3c60YYn2n",
+    "XS2XdN2WhoEuQTxNQVFcGtpznxh",
+    "RQoWd7kYpo8dYLxiP1Gcf0Mpnfx",
+    "J5bJdorXuoBC3Kxk8zoc0enAnze",
+    "AjE1d2boRocgFFxVrFEcEnoJnRh",
+    "J2h2dK6K3oxtHPxN8ptc8OqVndH",
+    "NhXjdlgUdo4T29xJKU1cLsovnbY",
+    "FSFtdZy3joFgRZxMuLXczR2inoc",
+    "YgK3diuJEop0z6xU9xRc7D5Fnic",
+    "Ns8EdYd4AoTJqHxAFaBc31pin6c",
+    "RiVAdGWKyoT0VqxiZDZcc2AAn5Q",
+    "Pl61dSBqnoxjfdxQkfPcqZGInch",
+    "R7xsdiM0LoA7QTxT8FzcaRjmnDX",
+    "QWyJdKrlBoCciZx5Qm0cXOXcnDe",
+    "CDtad5rK5opNmAxQPjpco5XsnOK",
+    "WtRjdqheMoGiOuxXZKVclXD6nSc",
+    "M044d7yoCo7ILKxpGvKcFkG2nIh",
+    "AdpTdCXapoGSKtxbWLWcEVeanDb",
+    "AaaTdRqNqoKFHfxOokAcmwGAnqh",
+    "O94AdLeXuoEMnDxX4pbcKclgnmf",
+    "CyPPdSWX1ojGKHxf89ycZlOAnnf",
+    "P8KMdpmQAoiORMxEg14c2J9BnAf",
+    "BP3AdnJoYo9v16x9uLtcjAtEnBe",
+    "T9o3dMGnMoRZaOx5RnucZPEqnsb",
+    "ACDEdxQwhoDo9WxiR3AcZstVnob",
+    "D0LedYGb3oxpjoxUxyIcZXa8nld",
+    "DNQUdwLZ3oG7uUx5OtVcb3CQnGi",
+    "YaemdswTSoqcM2xc1HIcyeRInQd",
+    "M4acd5uJ3oXgeKxvPFvc8tIXnF7",
+    "IK5od4Z4voUqEYxYD2FcZI1jnS5",
+    "D93Udm6uoo7lgFxqoGVcd7penjh",
+    "UcdNd6vVEojgvtxaA1tciwPrnCe",
+    "WnhNdzRCwo8x9Fx7VCLcayTwnhb",
+    "LAhhd7vvvolMUjx8iZscLnGSnCf",
+    "ODAYdj9cQoVaUUxWTv0cV50CnMb",
+    "NliAdGMOtoHa8rxsbwecw2lmnDf",
+    "KwandLY6xodgumxEjzqcUw7hnCb",
+    "Cw9ndMvuzo9LDAxQMf0cgk5JnGf",
+    "A6SudxKCvo0wxBx5gYPc2CNynkc",
+    "Un5id8uH2oOyZWx6LNccptn3nQc",
+    "ZmmSdgPpRo1Cf9xQRqlcwvs2nag",
+    "Dp2XdG70uo9finxyf8Vcj1fxn4b",
+    "RdDLdwvhZoWuCxx4z0kcvHk8nad",
+    "UX0CdzbHsoAhh4xBWpkcBf5QnWf",
+    "BOK6dDynXoWEWXxPBfmckZCZndf",
+    "T3H4dUYMCoRl2Lxr5Gkc8gmen4V",
+    "QIrDdlCnQoUxukxocUscgr5SnCf",
+    "TiCkdsgrUoFVnRxfZ4FclyUNnih",
+    "WgrXdfmRHofqOTx2oyrcvwShnZf",
+    "KCgPdNZEoovrlUxJg1VcAI0RnKh",
+    "SuUwdDvKmobMh5xsIIoc5fE0nWd",
+    "SQQGdLQ6iohoWpxgiggc4LeYn1f",
+    "CiJPdkChzoOGNIxS3WPcTQELn7f",
+    "Fi5TdKCejovrG4xtp0Vctu2Tnec",
+    "RFOMd60DjorKPTxp38LcmXesnBh",
+    "Knnjdz27eojdYaxxe2jcYPV9nyh",
+    "RNP9d58igosWTKxF1A9cTogCnkc",
+    "LD73dWipSosIirxla2ZczEgZnRD",
+    "SRYrd8FqIoEPDJxIcLtc6F3vnyd",
+    "RZPndm5B1oBVQjxtlJhcgCmbn6f",
+    "D0C8d7asYo77HKxLau7cAeM2nJe",
+    "QohBd31msouZIJxCAMfcrm8tnGh",
+    "PKbidpk0BoOL3qx0E8zcRDrRn3g",
+    "AgfQd54PvozahGxcMUxc1gL2nkg",
+    "NoOpddjaIorccNxYsMJcBfWnn8g",
+    "K94EdiRumoUhaIxL3Zncz07RnXd",
+    "KDSWd2npEozPfYxMCmZcwpdMnEb",
+    "FtRjdKIZkoR0L8x2ugXcMZtpnvg",
+    "XFkOdBtnIotQAZxtPZmc0fDdnTg",
+    "GuZLdrb7wobe4IxmbP8c0U20njg",
+    "UPILdAEdGo5X7Yxgx2ocSToHnlc",
+    "S4JWd9oxroUTWYx2WhKcfik6nac",
+    "IFLudbWetoOgtUxNTudchk4wnSb",
+    "CvszdDTJNoBPfix7ij6crPzln7c",
+    "TMQ1dG9BXoNswlxa4Ymc8ez9nKb",
+    "T2fSdG56foMrlrxnbojcwr08nbg",
+    "I4EKdrW9bozYCrxZlBqcaPNunJe",
+    "Pbaudx8bdoNcXaxJbhYcvc03nH4",
+    "HpCPdTY6yoBVdxxeffXcVAp4nZd",
+    "XunLdQ3dHoroIdxyoszc8k9Nnle",
+    "DRzmd208WouaR6xILXQcIAtpnXc",
+    "P75rdYFJVou7xFx8BxLcc2oinWb",
+    "Dd0qdJlyWoMwjXxoyqqcJ2G1nzh",
+    "MM03dHWjgok8IvxMAAscipEVnFf",
+    "J2fkdIynfoOwuoxo0eKcT5IxneH",
+    "IGY3dkvckowGOwxNruPcp3mVn8g",
+    "F2XAd8xVNoWQBgxoys8cvf3fnPc",
+    "W3I0dZPwSoGXtixVL2RcquzKnUf",
+    "BBbZdcLrDoZkrux4wxMcSvHcn7e",
+    "GQfud93CQoygLDxZsEtc4D38nwr",
+    "LwwodUPZLoCoRYxIyGFcr6CKnOd",
+    "Qp4cdjX9Fo0arXxdSkucOSjgnqb",
+    "D9WTdmJY5olgb5xqgzAcBLeTnGW",
+    "EPAGdP22FocXhUxGIYmcSdPjn8e",
+    "W798dLunToExKKxG767cGflVnHd",
+    "I3E5dxj7to4XbYxTI0hcw3rynjg",
+    "H0zkdwllyoLfJjxRQvNc1LfQnch",
+    "HWM1dzG9qorTNaxeZ1PcUHU0n9c",
+    "XEy7drx6NoDhIWx7UDxcyfo0n1e",
+    "MzzzdKJhToWqa8xCBQ0cBhbGn8e",
+    "Dha2d4jG0oJ2mvxyEy5chL1qnDh",
+    "BmHIdMhqqo2p40xGy5xcoDNQnNc",
+    "Xl2sd1Y4MokraexcyqDciIAynTY",
+    "LcP8dFlPpoYsDOx98yDc3xdNnBd",
+    "NCsndFFyRoaQ6CxRpDach34Rn6e",
+    "NE4MdOUYio1MjyxxLajceAQKn38",
+    "PoyNdrR5CoGmoDx566GcLMfVnXe",
+    "CHLfdoxQXortCkx1G1lcZUAZnyh",
+    "Kil2dlZQgomiY4xw3P0c14jznxc",
+    "MDOddcxetoyGD5xxsWfcmcRbnFb",
+    "WBRFdtdVGoqjfYxhpbpc9FBdnqe",
+    "YR1AdplUlodRXUxWw5icCo9Dnkb",
+    "Fp40dotWBo7j2bxREw2chWF4nLc",
+    "IkoldYR0soVvvMxz2SUcDdNPnng",
+    "NZujdq958oVyeRxwavucutBlnKb",
+    "Dlo6dAYaUoXBesx33WfcIIghn2d",
+    "ItKZdXPUUo3E3pxZCB9cqsr1nEb",
+    "PIbHdUztKo7VRFx0LMQcDlPenNb",
+    "BrC9dZzFLo8c00xINE2cJv6onle",
+    "BXIXdvWf8oRzrlxOBRkclpyunqd",
+    "URgAdHTmAogWaixQySncHLSinZg",
+    "F7uzdGdYPo11d2xTxtEc03sVnZb",
+    "Xgh8dJQ3hoiOiVxyBjkc243rnCe",
+    "HKtFdndbhoH7IrxJ2q1cEIg9njb",
+    "XEXtdWAdpoI9nkxU5QecAyeNnVf",
+    "Go9Kdefbto7kdpxfVNscXWf0nae",
+    "YcSud4UAwoDhUsxbnlicQy3dnOG",
+    "Lyg0de1HpoqcUvxCyGwczo9VnLB",
+    "NyrfdRdZaoDDfAxrPtucfTZqnAe",
+    "IyeIdrFeKoIPTsxXjOucLk0Hn5e",
+    "ADKLdrpOIovPvNxlZMGc3uSunXm",
+    "M7Jxdu2oOo3W2ExnSaGcrZNWnLe",
+    "AQqmd4WDHolWVIx0zY8cNagsndd",
+    "L9o3dzV78oFcLtxT92BcYM10nqc",
+    "Z7aBdaPlKoZgmPxAWlKcBAd3nNd",
+    "ZJ58dr4SzoJLM3xdH6fc4P9BnOe",
+    "F6EmdrRvkoXZqBxdLk9cI9Iung8"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap02-AI集成：风控模型与用户端登录"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "ZyHzdTzyPolc5NxCj5GcdH9Fn3d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.1. 存在的问题"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "IAHIdeMvHoLTCpxCwrMcGyM1nye": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.6. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IUEfd367xozJpIxHTAVcrJbhnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本项目依然采用 conda 来管理Python环境，这里使用的Python版本是：3.13.13 。如果没有安装 conda 的参考文档：Conda安装教程"
+   },
+   "runs": {
+    "0": "*0+8*0*1+5*0+4*0*1+6*0+8*0*1+6*0+4*0*1+7*0+l*0*2+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FLZpcwsyvmi0XofkmlUpcyfmLn5e"
+    ]
+   }
+  },
+  "KT3ldvfFSoPcLHxHkgpc4xx6nNg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "agent:\n  risk:\n    login: 1001"
+   },
+   "runs": {
+    "0": "*0|2+f*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "POgddrieZozvsRxUIlncnJ9qnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这意味着： 你只需要把 Agent 注册到 AGENTS 字典中，启动时框架会自动调用它的 init() 方法。不需要手动管理生命周期。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+h*0*1*2+6*0+i*0*1*2+6*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XfWLdyXZioZ5arxFkd9c2sernIg": {
+   "type": "image",
+   "align": "",
+   "src": "0997e41f3c38a93a7dc9ebe6.webp",
+   "width": 637,
+   "height": 694,
+   "caption": {}
+  },
+  "Xo3Tdrxx7oDpH6xbwmJcHTkNneh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ".3. 代码拉取与环境搭建"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "YkBmdkhIZooDFxxbqBdcK5q4nkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "B3VLdCmkDoV1m4x4rjoc2BN8nmu": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_sYQ1PC"
+  },
+  "AkdbdULRsoCNmFxaPgpcXfDgnNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解AI风控在登录场景中的核心价值与业务流程"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "RREndv88foPecHx5S2LcOLYqnTE": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": " chain-cloud-agent-server/ (stu 分支)\n ├── main.py                          ✅ 服务入口（已提供）\n ├── application.yml                  ✅ 配置文件（已提供）\n ├── environment.yml                  ✅ Conda 依赖（已提供）\n ├── .env.example                     ✅ 环境变量模板（已提供）\n │\n ├── agent/\n │   ├── __init__.py                  ✅ 导出 AGENTS（已提供）\n │   ├── BaseAgent.py                 ✅ 智能体抽象基类（已提供）\n │   ├── Agents.py                    ⚠️ 注册表空骨架（需填写）\n-│   ├── risk/                        ❌ 需创建：风控智能体模块\n-│   ├── prompts/                     ❌ 需创建：提示词配置模块\n-│   ├── carriage/ ...                ❌ 后续课程实现\n-│   ├── categorie/ ...               ❌ 后续课程实现\n-│   ├── dispatch/ ...                ❌ 后续课程实现\n-│   ├── service_scope/ ...           ❌ 后续课程实现\n-│   ├── transport/ ...               ❌ 后续课程实现\n-│   └── mcp/ ...                     ❌ 后续课程实现\n │\n ├── web/\n │   ├── __init__.py                  ✅ 导出 app（已提供）\n │   ├── WebApp.py                    ✅ FastAPI实例（已提供）\n │   └── routers/\n │       ├── ChatRouter.py            ✅ 对话路由（已提供）\n │       └── HelloRouter.py           ✅ 健康检查（已提供）\n │\n ├── config/                          ✅ 全部已提供\n ├── common/                          ✅ 全部已提供\n ├── util/                            ✅ 全部已提供\n-└── tools/                           ⚠️ 空骨架（后续课程填充）"
+   },
+   "runs": {
+    "0": "*0|t+wv*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FWggdxWGToVUymxJyxacdRKMnaf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "启动测试 /chat 接口"
+   },
+   "runs": {
+    "0": "*0+5*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H4SldRtFJoCf8YxZqvicBC8QnKc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "python main.py"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Inbmd9iRcoa1BAxKidwcLddUn7d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.2. 风控规则是什么？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "JEHadthmVoI653xru8Sch5PnnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AccessToken + RefreshToken 双Token机制设计"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "MvzSdrZFGoAWGGxJKXFcSnEdnud": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python Agent 服务调用与结果处理"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "P78zdfUXroF2D9xMYm4cwGXlnFc": {
+   "type": "bullet",
+   "children": [
+    "CPSbdSiQlo5t2kxaab4c4GO3nmd",
+    "X7BsdzrFsoauLjxkGwbcgH1snpb",
+    "MA4TdBFnuo2usNxlzKScXxoLnud"
+   ],
+   "align": "",
+   "text": {
+    "0": "选择 AI 的优势："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XkpvdvXvIoRCYCx4HfTcLFQCnwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录风控的业务场景与需求分析"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Bn0cdbpqIoWbDux33sDcY2ytn7b": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. Java集成AI风控服务"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Cw08dQrpGoJKsSxfwFTcVegYndh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7. 实现风控 AI Agent"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "GibKdoVWIoJ4aYxOZqvcZSCBnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在nacos中也注册了服务："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IswIdcsvKozRUqxhNYFcHRTOnkc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"question\": \"评估账号：admin，最近登录信息：[{...}, {...}]\",\n  \"sessionId\": \"1\",\n  \"userToken\": \"DEFAULT_USER_TOKEN\",\n  \"agentId\": 1001\n}"
+   },
+   "runs": {
+    "0": "*0|5+3j*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L9SKdaiYqoDehZxBiUNcB8VWnOc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.3. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VMLAdyNV3ovDmZxWwpKciHEUn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论： 接口确定后，Java 和 Python 可以并行开发。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZjVnd4Dl0obAlxxgTIkcxTy7nEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论： Java 端负责收集和存储这些数据，Python 端负责分析判断。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GEomdWWJLo2P8axrZFdcS7GnnKf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.2. 功能测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KeUFdbPCko7BfcxtLBlcC9binkd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.2. 风控流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XfESdyL5WoRCRWx6609cx0genS8": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在 Agents.py 注册智能体"
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZBFRdsgfwoKDmRxX7yCcx0zEngk": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.4. Step 3: 全链路测试"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Krh6dG2edooiSzx10jIcbRZInRd": {
+   "type": "image",
+   "align": "",
+   "src": "77c4a3b26b7f474b8cead29b.webp",
+   "width": 1064,
+   "height": 493,
+   "caption": {}
+  },
+  "LW3odqdksoD3YQxyZuSckBYZnjg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.1. main.py — 服务入口"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LbUwdyLlZo6kJexIigEcbofIn2b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认识双Token机制对系统安全性的提升作用"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "AhvHdlgQbof9fSxdPWMccbWlnj0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步，在提供的课程资料中，找到 cc_env_31313.tar.gz 压缩包，将其完全解压，全部覆盖拷贝到上述找到的目录中。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+k*0+b*0*2+6*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LAbkde4j1oZah7xAtLzc7NIBnDf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于规则引擎实现风控判断逻辑"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "YFcFdiAVNoJw7wxCLnKcKoYSnph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果 conda env create -f environment.yml 执行失败，可以尝试下面的离线方式构造环境："
+   },
+   "runs": {
+    "0": "*0+3*0*1+10*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FYoFdsN59oHnGqx2hs4cAuLHn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当你看到 Uvicorn running on http://0.0.0.0:28001 时，说明服务启动成功。"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+13*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FrwgdyQCfoSyClxqm00crpncnac": {
+   "type": "image",
+   "align": "center",
+   "src": "b6711615a407a30bd9550d2a.webp",
+   "width": 354,
+   "height": 735,
+   "caption": {}
+  },
+  "H2c3dQC8moADqoxzJ8McbOb7nOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天课程，将带领学生深入理解AI风控在物流系统中的实际应用，完成用户端（微信小程序）登录业务开发，掌握双Token三验证的安全解决方案，并实现统一网关的终端适配与刷新Token的AI风险控制。"
+   },
+   "runs": {
+    "0": "*0+2o"
+   },
+   "styles": {}
+  },
+  "JlIDd4IE7oEyOWxpvSwcxdh9nie": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.2. 创建风控Agent"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "N9OgdcZYmopUZPxQ8eKcn6Jjnbe": {
+   "type": "image",
+   "align": "",
+   "src": "b3941e1075e671cf5375acdc.webp",
+   "width": 944,
+   "height": 482,
+   "caption": {}
+  },
+  "NHrOdOjqgoUL8axhnKBccgv2ntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此外，文件下半部分提供了一些工具函数："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "QgNldllQzo3F8Yxd1f0cZNQRngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KZigdjRCCoKCQJxBiwKcdypQnqe": {
+   "type": "image",
+   "align": "",
+   "src": "729cd8d3e8b811f35ec46056.png",
+   "width": 992,
+   "height": 204,
+   "caption": {}
+  },
+  "Nd2qdXuT5oSBLJxu4V7cAm0VnAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "          └─ 新建 RiskControlServiceImpl + 编排 Controller"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "UZdQd2KCQoEBv9xH5yBcHFEJnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "N8kHdHIMvoaesQxQbRjcLVRunYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前系统三个端：管理端后台、快递员 APP、司机 APP，登录流程完全相同。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "QtGodHFCkoXx4GxgZg2clt8gnCe": {
+   "type": "image",
+   "align": "",
+   "src": "17db25c3394b0c1dc5b6bd06.webp",
+   "width": 1440,
+   "height": 668,
+   "caption": {}
+  },
+  "JZrLdz38SoEOL3x2dkucvyYjnae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解用户端登录的实现"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "LIzAdtknHokxXSx5fC7cM9bRnMp": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "parse_agent_response() — 重点函数，用于解析 LLM 的返回结果，提取结构化数据。它在 agent.ainvoke() 返回的原始结果中查找 structured_response 字段，如果有就返回，否则从消息列表中提取"
+   },
+   "runs": {
+    "0": "*0*1*2+m*0+3*0*1+4*0+r*0*1*2+f*0+c*0*1*2+j*0+l"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Meq1dKzp2oLdZJx8Nruc7Hjgnyf": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": true,
+   "text": {
+    "0": "Step 2: 各端登录集成风控"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "PjuEd1gn7ovDrnxuSgXcO1xXnQd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.3. 接口如何定义？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "TncCdVgQioNMn4xGh61cYEAfn9g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 功能需求"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "U7sRdxuCxoJiaKxpur5cSG6onBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更多的测试数据参考：👉 登录风控测试数据"
+   },
+   "runs": {
+    "0": "*0+d*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FU0TwwwfqsiCUv7kfnfEcd8aenvb"
+    ]
+   }
+  },
+  "UIOWdXE2CoSCMsxgS27cZkS8nLd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单Token方案的安全隐患"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DatZdDYbhoYEeYxxBlychoM2nee": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_oFS2jp"
+  },
+  "OBHgdfJrGoSOONxJPaLcCt5nntN": {
+   "type": "image",
+   "align": "center",
+   "src": "d4f4dbd02e0764f4d15c9d65.webp",
+   "width": 1374,
+   "height": 1148,
+   "caption": {}
+  },
+  "WskWdPkBcozrxfx6nh8cG5Fyn42": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Controller调用Service："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "CcthdXvBuoeZ5zxJ1dfcGocincf": {
+   "type": "image",
+   "align": "",
+   "src": "2703ae8a58ce26a2c439d155.webp",
+   "width": 1171,
+   "height": 286,
+   "caption": {}
+  },
+  "G1apdW0vwoO1egxb6gKcAvAYnMd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "登录请求发起\n    │\n    ▼\nController → HttpUtil 获取 IP + 设备信息\n    │\n    ▼\nService → AIGCFeign.assessLoginRisk(account, userType, loginIp, deviceInfo)\n    │\n    ▼\nAIGC 内部 → RiskControlController → RiskControlServiceImpl\n    │                                        │\n    │                                  查询登录记录(AuthFeign)\n    │                                  构造问题 → 调 Python(AgentServerClient)\n    │                                  解析 → 返回 RiskLoginResponse\n    ▼\nService 根据 riskLevel 决策：\n  ├─ HIGH   → 拒绝登录\n  ├─ MEDIUM → 标记需验证码\n  └─ LOW    → 正常登录"
+   },
+   "runs": {
+    "0": "*0|i+el*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JSgrdl791omhelxQ7Uxc8Ab0nCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拉取代码，git地址：https://gitee.com/itheima-chain-cloud/chain-cloud-agent-server.git"
+   },
+   "runs": {
+    "0": "*0+b*0*1+1u"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-chain-cloud%2Fchain-cloud-agent-server.git"
+    ]
+   }
+  },
+  "MwG2dYoGAorYsLxmjTMcXcatnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SlV8doe3LofyMoxQmEvcUioUnrc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "从 web模块导入 FastAPI 应用实例 app"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+3*0+i*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZzgMdcmIFohbpSxtjl5cQMc9nxf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 用户端登录"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NEbLdRNP3oChqwxVIVIcAkzHnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入apifox测试接口，进行功能测试：https://chain-cloud.apifox.cn/"
+   },
+   "runs": {
+    "0": "*0+k*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fchain-cloud.apifox.cn%2F"
+    ]
+   }
+  },
+  "VMYTdRaS2ort09xnGgJcaFCDnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是 理解 Agent 工作原理最关键的文件。请求的流转过程如下："
+   },
+   "runs": {
+    "0": "*0+3*0*1+j*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YcobdIvC1o9LyDxO0JLcG6LRnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent注册流程："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "YhlEdK6iCoESzex45eRcR58dnCc": {
+   "type": "image",
+   "align": "",
+   "src": "925520683542c0a9fe214b25.png",
+   "width": 1193,
+   "height": 289,
+   "caption": {}
+  },
+  "APeidV8lHoxefYxDnbSccE3mnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，由于网关中没有实现对于用户端请求的校验，所以，有些请求依然是失败的："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "OF4gdnW0XoH7COx53oGcMqFHnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QMw6dqVaaoU2spxXW2WcjRv5nbh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建 agent/risk/风控智能体模块"
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SYc6dgZgfofNdixfNJdcAVApnHc": {
+   "type": "image",
+   "align": "",
+   "src": "56f5901ced182910a0274aae.webp",
+   "width": 1453,
+   "height": 897,
+   "caption": {}
+  },
+  "VpFydrWZ8o4PPpxDo4cckWRHnBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 业务流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZxJEdxFKtobyqnxQg5bcYkh6nQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "common/Common.py 定义了所有配置项的 Key 常量。"
+   },
+   "runs": {
+    "0": "*0*1*2+g*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PYQHdI1yuooqujxqDKaczUS8nze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在bootstrap-local.yml中增加智能体id的配置："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "XJIZdj4whorDzxxHdYzcQQZxnRf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "YNbEdDYe0oTmgTx1zPXc0Dk5nCM": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "self.llm = super().init_llm(\"openai\")"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZnfqdUhOEoVVt3xy8JSczgRWnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动不报错，就说明运行环境搭建好了："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "CP2EdZqeBoYBXjxg32Ycoeowngf": {
+   "type": "image",
+   "align": "",
+   "src": "3c48644211452b47bb620e10.png",
+   "width": 1063,
+   "height": 145,
+   "caption": {}
+  },
+  "Fok9dRGsOoYcA7xiusrc2FlQnxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "逻辑流程图："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Ga7qdCv0CoMyB5xugZzcldCunYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将下面提示词写到到nacos的配置中心："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "CPSbdSiQlo5t2kxaab4c4GO3nmd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "灵活：修改提示词即可调整规则，无需改代码"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LDmed27wpouG7axSv6QckvHpnGK": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4.1. 代码生成"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XkUxd4HD7oonFRxMHldcikYOnIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握AI风控的Java端集成方法（Feign + 两步验证）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Z8egd8OGRokQfjx2OeecPR9jnBg": {
+   "type": "bullet",
+   "children": [
+    "UptsdJNdDoSKcsxJ8PxcBJdjn2e",
+    "Rp00dqzOaoKtfkxc4UEcczYrnsf",
+    "Mg6ydBcBNoXaEyxxdoVcvSetnHg"
+   ],
+   "align": "",
+   "text": {
+    "0": "不选择传统规则引擎的原因："
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CJzWdP0hPomwRUxxGK2caTv3n8d": {
+   "type": "image",
+   "align": "",
+   "src": "08a8937b0af8cea2280dacb8.webp",
+   "width": 2170,
+   "height": 1685,
+   "caption": {}
+  },
+  "J0HDdz66cocbd3xKQnJcmA3ynBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考： 前端部署文档 ，将前端系统跑起来，进行功能测试："
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+i"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FHsaOwbp6Tik922klrKscJoIBnzT"
+    ]
+   }
+  },
+  "NGzgdfjTDoxgdXxDn8rcCXgrn1c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.3. 提示词配置"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "WtMmdXbn0oL8HsxHutbcvaGIn0g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "assessLoginRisk(account, userType, loginIp, deviceInfo)\n    │\n    ├─ AuthFeign.queryRecordList() → 最近 10 条登录记录\n    │\n    ├─ 记录为空？ → return MEDIUM(\"首次登录\")\n    │\n    ├─ 构造 question：\n    │   \"评估账号：xxx，当前登录信息：loginIp:xxx, deviceInfo:xxx，最近登录信息：[...]\"\n    │\n    ├─ AgentServerClient.chat() → Python AI 服务\n    │\n    └─ JSONUtil.toBean() → RiskLoginResponse"
+   },
+   "runs": {
+    "0": "*0|b+8i*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MA4TdBFnuo2usNxlzKScXxoLnud": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可热更新：提示词存储在 Nacos，实现热更新"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "QwNHdJ5TqoLuz5xsoPCcPvJ5nob": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握Python Agent服务的调用方式与结果处理"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "BLgDdhkfcoqnXwxOZ5xcrh6unYd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service;\n\nimport com.itheima.chaincloud.domain.aigc.domain.RiskLoginResponse;\nimport com.itheima.chaincloud.domain.aigc.domain.RiskRefreshTokenResponse;\n\npublic interface RiskControlService {\n\n    /**\n     * 登录风险评估\n     *\n     * @param account  评估账号\n     * @param userType 用户类型，1-管理员 2-快递员 3-司机 4-用户\n     * @param loginIp    登录 IP 地址\n     * @param deviceInfo 设备信息\n     * @return 风险评估结果\n     */\n    RiskLoginResponse assessLoginRisk(String account, Integer userType, String loginIp, String deviceInfo);\n\n    /**\n     * refreshToken风险评估\n     *\n     * @param body 评估的信息\n     * @return 风险评估结果\n     */\n    RiskRefreshTokenResponse assessRefreshTokenRisk(String body);\n}"
+   },
+   "runs": {
+    "0": "*0|p+j7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LVjZd7clbowA6OxQaNHcd3Wan2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "          └─ 管理端/快递员/司机端，注入 AIGCFeign → 先风控 → 再登录"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "O5vxdwbaEoiVwyxMwadc8yItnJd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 运行前端系统"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ohx0d1hj0otDD5xmQHIcFYPCnFe": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": true,
+   "text": {
+    "0": "Step 1: 实现 AIGC 风控服务内部逻辑"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "GymCdZsmAoYBYxxYpNrcSuJxnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表结构："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B29OdoDAXoCkhmxPB7rchStnnYc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. Step 1: 实现 AIGC 风控服务内部逻辑"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "GueAdausHosJ8Px87gack9vSnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中有一行 SelectorEventLoop 是 Windows 系统下的兼容处理，Linux/Mac 上不需要。"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+h*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H9lrdu1xWo4hfkxjs1EcQxn4ntf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .RiskControlAgent import risk_control_agent"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PdgEdtkjAoFgAixhItVcXszFn6d": {
+   "type": "todo",
+   "children": [],
+   "align": "",
+   "done": true,
+   "text": {
+    "0": "Step 3: 全链路测试"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "VbNjdVHgNo6dmXxwdMNcO56ontf": {
+   "type": "image",
+   "align": "",
+   "src": "f7acf70ed37cfa31ef4ff130.webp",
+   "width": 1030,
+   "height": 645,
+   "caption": {}
+  },
+  "AXz2dWHaxoCjLnxQdcTcm72InLd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5. 核心代码解读"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "C90hduMsBoJ6Qwx7fx2ckxWenzf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private final AIGCFeign aigcFeign;\n\n    /**\n     * 登录\n     *\n     * @param login 用户登录信息\n     * @return 登录结果\n     */\n    @Override\n    public R<LoginDTO> login(LoginParamDTO login) {\n        //1. 进行风险评估\n        log.debug(\"【登录】开始进行风险评估，账号：{}\", login.getAccount());\n        // 获取客户端 IP 和设备信息\n        var clientIp = HttpUtil.getClientIp();\n        var deviceInfo = HttpUtil.getDeviceInfo();\n\n        var riskResponse = this.aigcFeign.assessLoginRisk(login.getAccount(), 1, clientIp, deviceInfo);\n        log.debug(\"【登录】风险评估结果：风险等级={}, 需要验证码={}, 原因={}\", riskResponse.getRiskLevel().getCode(), riskResponse.getNeedCaptcha(), riskResponse.getReason());\n\n        //2. 根据风险等级决定是否需要验证码\n        if(riskResponse.getNeedCaptcha() && StrUtil.isEmpty(login.getCode())){\n            return R.error(\"当前登录存在风险，需要验证码\");\n        }\n\n        if (riskResponse.getNeedCaptcha()) {\n            //需要验证码，校验验证码参数\n            if (ObjectUtil.hasEmpty(login.getCode(), login.getKey())) {\n                return R.error(\"验证码不能为空\");\n            }\n\n            //校验验证码\n            String redisKey = CAPTCHA_REDIS_PREFIX + login.getKey();\n            String redisValue = this.stringRedisTemplate.opsForValue().get(redisKey);\n            if (ObjectUtil.isEmpty(redisValue)) {\n                return R.error(\"验证码已过期\");\n            }\n            //验证码只能使用一次，所以需要将验证码删除\n            this.stringRedisTemplate.delete(redisKey);\n            boolean verify = captchaGenerator.verify(redisValue, login.getCode());\n            if (!verify) {\n                return R.error(\"验证码不正确\");\n            }\n            log.debug(\"【登录】验证码验证通过，账号：{}\", login.getAccount());\n        }\n\n        //3. 校验用户名密码（如果不需要验证码，则跳过上面的验证码校验）\n        if (ObjectUtil.hasEmpty(login.getAccount(), login.getPassword())) {\n            return R.error(\"用户名、密码不能为空\");\n        }\n\n\n        //4. 调用权限管家接口进行登录\n        log.debug(\"【登录】开始执行登录操作，账号：{}, IP: {}, 设备：{}\", login.getAccount(), clientIp, deviceInfo);\n        var loginDTO = this.authFeign.login(login.getAccount(), login.getPassword(), 1, clientIp, deviceInfo);\n\n        if (ObjectUtil.isNotEmpty(loginDTO)) {\n            //登录成功\n            log.debug(\"【登录】登录成功，账号：{}\", login.getAccount());\n            return R.success(loginDTO);\n        }\n\n        //登录失败\n        log.debug(\"【登录】登录失败，账号：{}\", login.getAccount());\n        return R.error(\"用户名或密码错误\");\n    }"
+   },
+   "runs": {
+    "0": "*0|1s+1sm*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Dml8dD2umoo5pvxPOX0cVVTonjd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.5. 配置 Nacos 提示词"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "F3OgdV38roiHDnxNW68c8sufnch": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "class SystemPromptConfig:\n    \"\"\"支持热更新（轮询）的系统提示词配置\"\"\"\n\n    chat_risk_message: str = \"\"\n\n    _config_map: dict = field(default_factory=lambda: {\n        PROMPT_RISK_CHAT_DATA_ID: \"chat_risk_message\",\n    })\n\n    _snapshots: dict = field(default_factory=dict)  # 用于存放 MD5 快照\n    _lock: threading.Lock = field(default_factory=threading.Lock)\n\n    def __post_init__(self):\n        self.client = nacos_config.get_config_client()\n\n        # 初次加载\n        self.load_all_configs()\n\n        # 启动热更新线程\n        threading.Thread(target=self._watch_loop, daemon=True).start()\n        logger.info(\"[HOT-UPDATE] 配置热更新线程已启动\")\n\n### 省略其他代码 ###"
+   },
+   "runs": {
+    "0": "*0|m+gy*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I7XudrEANoR50xxc8QGcSgianmg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "① 请求到达 POST /chat\n② ChatRouter 从请求体中取出 agentId（如 1001）\n③ 从 AGENTS 字典查找 agentId 对应的 Agent 实例\n   └─ AGENTS.get(1001) → 如果找不到，返回 \"Agent not found\"\n④ 调用 Agent 的 execute_one_shot() 方法\n⑤ 返回结果"
+   },
+   "runs": {
+    "0": "*0|5+4z*0+6"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZpdBdUXrmoditkxvin3cIuvJnOh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n\n}"
+   },
+   "runs": {
+    "0": "*0|5+2k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Go12d6gKboG13KxqqfMcbqyInac": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom enum import Enum\nfrom typing import Optional\n\nfrom langchain.agents import create_agent\nfrom langchain_core.language_models import BaseChatModel\nfrom langchain_core.messages import SystemMessage, HumanMessage\n\nfrom agent.BaseAgent import *\n\n\nclass RiskLevel(Enum):\n    \"\"\"风险等级枚举\"\"\"\n    LOW = \"LOW\"\n    MEDIUM = \"MEDIUM\"\n    HIGH = \"HIGH\"\n\n\n@dataclass\nclass RiskLoginResponse:\n    \"\"\"登录风险响应（LangChain结构化输出）\"\"\"\n    riskLevel: RiskLevel\n    needCaptcha: bool\n    reason: str\n\n\nclass RiskControlAgent(BaseAgent):\n\n    def __init__(self, provider: str = \"openai\"):\n        self.provider = provider\n        self.llm: Optional[BaseChatModel] = None\n        self.agent = None\n\n    async def init(self):\n        \"\"\"初始化：创建 LLM + 创建 LangChain Agent\"\"\"\n        # 1. 从 BaseAgent 继承的 LLM 初始化方法\n        self.llm = super().init_llm(self.provider)\n\n        # 2. 创建 Agent 并指定结构化输出格式\n        self.agent = create_agent(\n            model=self.llm\n        )\n\n    async def execute_one_shot(self, question, session_id, user_token):\n        \"\"\"非流式执行：调用LLM并解析结果\"\"\"\n        # 1. 构建消息：SystemMessage(提示词) + HumanMessage(问题)\n        prompts = [\n            SystemMessage(system_prompt_config.chat_risk_message),\n            HumanMessage(question)\n        ]\n\n        # 2. 调用 LLM\n        result = await self.agent.ainvoke({\"messages\": prompts})\n\n        # 3. 解析结构化结果\n        return parse_agent_response(result, RiskLoginResponse)\n\n    def id(self) -> int:\n        return 1001\n\n    def is_streaming(self) -> bool:\n        return False\n\n    async def execute(self, question, session_id, user_token):\n        raise NotImplementedError(\"暂不提供流式实现\")\n\n    async def session_detail(self, user_id, session_id):\n        raise NotImplementedError(\"暂不提供实现\")\n\n    async def delete_session(self, session_id):\n        raise NotImplementedError(\"暂不提供实现\")\n\n\n# 全局单例\nrisk_control_agent = RiskControlAgent()"
+   },
+   "runs": {
+    "0": "*0|22+1fl*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MbsXd150rofIlNxOq4XcBRzEnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java 端和 Python 端之间需要约定好接口格式："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "G7GkdPolHogpH3x4SpVcNRSPnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就说明已经登录成功了。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "KxN3dKVFJo28w9xjpahc2eernBg": {
+   "type": "bullet",
+   "children": [
+    "XkpvdvXvIoRCYCx4HfTcLFQCnwc",
+    "T3MAdqdubogCdWx0r7ecIXb3ntc",
+    "MvzSdrZFGoAWGGxJKXFcSnEdnud"
+   ],
+   "align": "",
+   "text": {
+    "0": "AI风控初步"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "TgvadkWjQoHsA6x9NiccooRQnOg": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_zXZHOp"
+  },
+  "FbIZd2x6Uo76ukxrJDOcChYfnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键代码讲解："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GNMZdzqmCogpVpx4LEhcx3Pnnvc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "##定义\n\n你是一个 **登录安全风控 AI**，需要根据用户当前登录信息与历史登录记录判断登录风险。\n\n历史登录数据主要字段：\n\n- account：账号\n- userType：用户类型（1管理员 2快递员 3司机 4用户）\n- loginIp：登录IP\n- deviceInfo：设备信息\n- loginStatus：登录状态（0失败 1成功）\n- failReason: 登录失败原因\n- loginTime：登录时间\n\n---\n\n## 风险等级\n\nLOW：正常  \nMEDIUM：需要验证码  \nHIGH：高风险登录\n\n如果命中多个规则，取最高风险等级。\n\n---\n\n## 风控规则\n\n1. **短时间登录失败**\n- 10分钟内失败 ≥5 次 → HIGH\n- 10分钟内失败 ≥3 次 → MEDIUM\n\n2. **新IP登录**\n- 当前 IP 从未出现 → MEDIUM\n\n3. **新设备登录**\n- device_info 从未出现 → MEDIUM\n\n4. **新IP + 新设备**\n- 同时出现 → HIGH\n\n5. **IP变化频繁**\n- 最近5次成功登录 IP ≥3 个 → MEDIUM\n\n---\n\n## 输出格式（必须是 JSON）\n{\n  \"riskLevel\": \"LOW | MEDIUM | HIGH\",\n  \"needCaptcha\": true | false,\n  \"reason\": \"风险原因\"\n}\n\n规则：\n- LOW → needCaptcha = false\n- MEDIUM / HIGH → needCaptcha = true\n- reason 用中文说明原因，多个原因用逗号分隔\n\n示例：\n{\"riskLevel\": \"MEDIUM\",\"needCaptcha\": true,\"reason\": \"新IP登录\"}"
+   },
+   "runs": {
+    "0": "*0|1n+k9*0+1p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Seu1dXnIUoEGktxCljmcyuh3n6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心代码只有四行："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TRMfdDGJKoej9Zx9pBFcC9EVnPf": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_r5WvZp"
+  },
+  "C2wHdEGHyoLT4xx9oBUc6ZetnBh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 整体架构设计"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IFt9dZRJXof5WNxripgc8b8unfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行方式："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "FQIAdIOgboYXdaxdkAUcJGqtnSe": {
+   "type": "bullet",
+   "children": [
+    "KRVwdcGTJomGFZxS0hPcOAGLn6c",
+    "UGf7dd8McowyRpxwxTfcDoQ6ngh"
+   ],
+   "align": "",
+   "text": {
+    "0": "Java系统集成刷新Token风控"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "L8obdDTZPoP0kFx3B8XcZIGKnId": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "遍历 AGENTS 字典中的所有 Agent\n  └─ 对每个 Agent 调用  await agent.destroy()\n从 Nacos 注销服务"
+   },
+   "runs": {
+    "0": "*0|2+1s*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O0VCdrdE1oiT2AxPHAac6GicnYc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三验证流程：令牌校验 + 用户状态 + Token状态"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Q2j2dASSxo0TJbxecVFcj5lDnOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新Token场景的风险分析"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QTr5d48EFoJPaOxgtSxcOpswnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果漏掉了某个环节："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BBzPdLBHeoed8gxfr3McfcOEnje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "          └─ 启动所有服务 → 功能测试"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "G2GWdkBGNoG3pExg0AacIxE0n8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个文件是整个 AI 服务的启动入口。主要做了三件事："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "KXp9dg5YXo0Y5fxFC0ncvaA2nQb": {
+   "type": "bullet",
+   "children": [
+    "UIOWdXE2CoSCMsxgS27cZkS8nLd",
+    "JEHadthmVoI653xru8Sch5PnnQc",
+    "O0VCdrdE1oiT2AxPHAac6GicnYc"
+   ],
+   "align": "",
+   "text": {
+    "0": "双Token三验证解决方案"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DjLPdDbQaoiJyCxYGEIcjqIwn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这串连接是：Common.py 定义 Key → ConfigManager 从 YAML 读值（risk-agent-system-message.txt）→ NacosConfig 用这个 Data ID 去 Nacos 拉取提示词内容。"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+9*0+a*0*1*2+d*0+b*0*1*2+t*0+3*0*1*2+b*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FOj2d0eD7o9XrexMei7c75PFnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你需要关注的是 lifespan 函数——它是 FastAPI 的启动/关闭钩子："
+   },
+   "runs": {
+    "0": "*0+8*0*1*2+8*0+p"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NZCmdugnvoAPGgx4WSdccyZ5nTc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在 Nacos 配置提示词"
+   },
+   "runs": {
+    "0": "*0+2*0*1+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "L6ESdHcKWoa6Zqxck9Nc2deTnVd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.7.4. 注册Agent"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LYoVdeVQ4ophzLx3EE9cW6dMnGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有Agent智能体 都继承自这个类，需要注意以下抽象方法 —— 编写的 Agent 必须实现它们："
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+5*0+p*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Vfobd4Q1UoPxr7x2FyuckAocnld": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 代码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HnoHd8nWJoI2LdxcHu6cRHbpnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "⚡存在的问题："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MiUBdTU0QoMxW3xAjgMcTIWanub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI 开发】"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QFGadzn0mohKDdxrfT0cuANFnld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是一个空的字典。它就是你在动手环节中需要填充的位置。 预期的最终状态是："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "XBh4dYuWCoSqJ3xaedTcRnB8nig": {
+   "type": "image",
+   "align": "",
+   "src": "a99007fd5b40925d3dcaf61b.png",
+   "width": 997,
+   "height": 164,
+   "caption": {}
+  },
+  "YcLednN3Bo1JxuxETXacGp8DnYe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.3. Step 2: 各端登录集成风控"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "ABhZdIUmMoCRpExkRPJc3kGanKh": {
+   "type": "image",
+   "align": "",
+   "src": "de6e99086f7f0ca3e8721788.webp",
+   "width": 1003,
+   "height": 772,
+   "caption": {}
+  },
+  "J8KndJr8Zoyjz2x5ekrcHJyQnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面将使用AI来编写一个测试Agent，帮助我们快速的理解项目的代码结构。完整对话：https://opncd.ai/share/5tNgUjzl"
+   },
+   "runs": {
+    "0": "*0+11*0*1+5*0*1*2+v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F5tNgUjzl"
+    ]
+   }
+  },
+  "K5HNd1QmSobaIMxBqxhcoBu9nke": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.controller;\n\nimport com.itheima.chaincloud.domain.aigc.domain.RiskLoginResponse;\nimport com.itheima.ms.aigc.service.RiskControlService;\nimport io.swagger.annotations.Api;\nimport io.swagger.annotations.ApiOperation;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RequestParam;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@Api(tags = \"AI 风控接口\")\n@RequestMapping(\"/aigc/risk\")\n@RequiredArgsConstructor\npublic class RiskControlController {\n\n    private final RiskControlService riskControlService;\n\n    /**\n     * 登录账号的风险评估\n     *\n     * @param account    评估账号\n     * @param userType   用户类型，1-管理员 2-快递员 3-司机 4-用户\n     * @param loginIp    登录 IP 地址\n     * @param deviceInfo 设备信息\n     * @return 风险评估结果\n     */\n    @PostMapping(\"/login\")\n    @ApiOperation(\"登录风险评估\")\n    public RiskLoginResponse assessLoginRisk(@RequestParam(\"account\") String account,\n                                             @RequestParam(\"userType\") Integer userType,\n                                             @RequestParam(\"loginIp\") String loginIp,\n                                             @RequestParam(\"deviceInfo\") String deviceInfo) {\n        return this.riskControlService.assessLoginRisk(account, userType, loginIp, deviceInfo);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|14+156*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MRfCdMpI6o8DKgxH3VQc3kgEnrc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.3. 运行环境"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "VpGGdSB4QobH4gxw0F3ckQbVntd": {
+   "type": "image",
+   "align": "",
+   "src": "d55c24d53513271472569507.png",
+   "width": 1591,
+   "height": 325,
+   "caption": {}
+  },
+  "BEwcdckGoo8wLbxTdVNc6T79nVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个端都能集成风控服务，由于快递员端和司机端的前端（APP）没有集成验证码功能，所以就只在管理员端集成了，实际上道理都是一样的。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "TeWBdF4ngovCMRxFgW4cf4nrnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "检查redis中是否写入用户登录信息："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "GPcUdPuqmojKmexYnwgcnGCunhb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6.1. 风控需要哪些数据？"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "HcoidpWfComyIHxRXs2cistLnr6": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"riskLevel\": \"LOW\",\n  \"needCaptcha\": false,\n  \"reason\": \"登录环境正常\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+1x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QZVdd2y4YoAluRxksJCcCEAhnKe": {
+   "type": "image",
+   "align": "",
+   "src": "8339db500e590c38d8d9eec3.webp",
+   "width": 923,
+   "height": 567,
+   "caption": {}
+  },
+  "YXPpdOSxHoGbmAxvAkWcbG6Xncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们让AI创建 git 的 test 分支进行编写代码，不要在 stu上直接修改："
+   },
+   "runs": {
+    "0": "*0+e*0*1+4*0+e*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IChSdBnP6ozqnbxUcsUc5udunJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动阶段做的事情："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TgLRdOUkkoGkOYxCLLncT7dNnFd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WSnpdtv2eoKG1ixUOofcLSKQnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步，创建一个空的环境：conda create --name ac_env_31313 python=3.13.13"
+   },
+   "runs": {
+    "0": "*0+d*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Hfupd8gkroxBtRxz4eFc7NatnAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解MCP（Model Context Protocol）在智能体中的应用"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "KBCPdg4XLoUvTsxEHKfcNjh4nfX": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_BLjnfU"
+  },
+  "CeFvd10Q3ocqnDxbW8RcizQVnob": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "stu分支   --> 骨架工程（删除了所有智能体实现，保留基础设施，上课中使用的分支）"
+   },
+   "runs": {
+    "0": "*0+z*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Evabdw10DoIKkTxgrKEchOeOndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是正常的，后面我将完善网关后这些请求就正常可以访问了。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "KRVwdcGTJomGFZxS0hPcOAGLn6c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Feign接口定义与服务调用"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QiD9dimFuo5jxixfoq2cRWphnyc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.6. config/ 和 common/Common.py — 配置体系"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "VLKkdAlCooVjabx6RQsc6vSWngf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "创建 agent/prompts/ 提示词配置模块"
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LyWhdNKdfoqtbjxq4TncU369nIf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.2. 为什么选择 AI 风控？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "SBkKdnHMxoCjWGxIsJScacCinsb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "风险维度：IP归属地、登录地点距离、设备指纹"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "VDOud59O4om4vwxswXhcGdLNnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务开发】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ReV5dN0YNot0TuxlSEccu0TJnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动 chain-cloud-agent-server 服务进行测试："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "VurNdi2nOockskx8SBPccnoDnpg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解三验证流程：令牌校验、用户状态校验、Token状态校验"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "ESi1dzgmEozgVJxN14BcSUEunzh": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_Dti9F9"
+  },
+  "OkcudWqoCoHCZDxETbOcb9EwnYf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "风控决策与登录策略调整（验证码校验）"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WEcjdAE5QoNHcBxL9Tzc4w9Bnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立完成微信小程序登录业务的开发"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "CgCzddoXEoGGaNxwBOGcRA1hngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要将 chain-cloud-ms-web-customer 运行起来："
+   },
+   "runs": {
+    "0": "*0+4*0*1+r*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Fv0BdYbHCoBLqgxXYIMczAdGnye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent智能体实现：高德MCP集成（IP定位、距离计算）"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Sox9dWvEWoMcsjx2V3FclWOtnBg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2. 代码结构说明"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UndhdWkl6oztBnxSF0xcfR7onDe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.4. agent/BaseAgent.py — 智能体抽象基类"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "EbS3dAZ77oVvKDxOHKic4BjAnMc": {
+   "type": "image",
+   "align": "",
+   "src": "679f916764f490eaebde69a8.webp",
+   "width": 1158,
+   "height": 486,
+   "caption": {}
+  },
+  "LynYdztKuoZLrTxx8pCcqZHNnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分支说明："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Mg6ydBcBNoXaEyxxdoVcvSetnHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出差换IP等正常场景易误报"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "O9Yndr09Lom4KBxoYxTcPqJcnJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🚨 确认 utils/env.js 文件中配置的后端url地址是否正确。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+c*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PC8Rd11ppoUafWxvgjBcw09Unkh": {
+   "type": "bullet",
+   "children": [
+    "JZrLdz38SoEOL3x2dkucvyYjnae",
+    "IDvodj3G9oZJBLxYSIbcka55nQh"
+   ],
+   "align": "",
+   "text": {
+    "0": "用户端的登录"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "BdxJdkjJvoYPQsxGR51chDtGnH7": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.3. web/routers/ChatRouter.py — 路由分发与 AGENTS 注册机制"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "EbWadNTpRo0GuWxIdFwcdPmhn7e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "你编写 RiskControlAgent.py\n  └─ 定义 class RiskControlAgent(BaseAgent)\n  └─ 实现 id() → return 1001\n  └─ 创建全局实例  risk_control_agent = RiskControlAgent()\n      │\n      ▼\n你编写 risk/__init__.py\n  └─ from .RiskControlAgent import risk_control_agent\n      │\n      ▼\n你修改 Agents.py\n  └─ from agent.risk import risk_control_agent\n  └─ AGENTS[risk_control_agent.id()] = risk_control_agent\n      │\n      ▼\n服务启动 → WebApp.py 遍历 AGENTS → 调用 risk_control_agent.init()\n      │\n      ▼\nJava 端发请求 POST /chat {agentId: 1001}\n  → ChatRouter 查 AGENTS → 找到 RiskControlAgent\n  → 调用 execute_one_shot() → AI 评估风控 → 返回结果"
+   },
+   "runs": {
+    "0": "*0|k+f5*0+16"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ke58d7wo9otyjdxNTwecl9h2nDd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "# 第一步：创建 Conda 环境（约5-10分钟，依赖网络）\nconda env create -f environment.yml\n\n# 第二步：激活环境\nconda activate cc_env_31313\n\n# 第三步：配置 .env（可在idea中手动复制）\ncp .env.example .env\n\n# 编辑 .env，配置 AI 模型（根据自己的实际情况配置，不强制使用哪一种模型）\nAI_OPENAI_MODEL=xxxx\nAI_OPENAI_API_KEY=sk-xxxxxxxx\nAI_OPENAI_BASE_URL=https://xxxxx/compatible-mode/v1\nAI_OPENAI_TEMPERATURE=0.8\nAI_OPENAI_TIMEOUT=30\nAI_OPENAI_MAX_TOKENS=4096\n# tokenhub 网关兼容模式：只透传 max_tokens，避免与网关补发的参数冲突导致 400\nAI_OPENAI_USE_MAX_TOKENS=true\nAMAP_MCP_URL=https://mcp.amap.com/mcp?key={your_key_here}\n\n# 第四步：验证启动（可在idea中启动）\npython main.py\n\n# 打开浏览器验证： http://localhost:28001/hello\n# 预期输出: \"hello world!\""
+   },
+   "runs": {
+    "0": "*0|o+gk*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LuxfdFsRYopowzxkxfBcpAsTnXe": {
+   "type": "image",
+   "align": "",
+   "src": "82bdccab3bf3ad8af23b888b.webp",
+   "width": 791,
+   "height": 740,
+   "caption": {}
+  },
+  "MxEvdSawyowizVxBHwAcr4uAnih": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6. 风控实现分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Opa7dE3brojP4wx9fH1ch5lUnmf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "master 分支 --> 完整代码（供参考/答案）"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "X3BhdDuUcoRg1KxEgWackGmSnVh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. AI风控"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CHmjditURo3C6nxZg0AcgzLXnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个文件创建了 FastAPI 应用，并配置了生命周期管理。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Cbu3dXiohowFdnxVCjIcxpO2njb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 实现步骤"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Q6zYdLWzDoMSBFxcnkqcKEVmngO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关闭阶段做的事情："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RpitdsUEkou7VKxd67hcDbewncg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首次登录，需要验证码："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "K2xwdyeEhosgmexFjrvcDIZqnZb": {
+   "type": "image",
+   "align": "",
+   "src": "23c2324d4c904fdb90a86ec7.png",
+   "width": 996,
+   "height": 150,
+   "caption": {}
+  },
+  "UGf7dd8McowyRpxwxTfcDoQ6ngh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "风控服务端实现"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GtjfdtOUEoQVF1x3VAocLL9nnLc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握网关自定义过滤器实现不同终端的认证鉴权"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HJB2dLCZboaJuGxrT4Mc12sRntd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.5. agent/Agents.py — 注册Agent"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "NKYedK7CvoBnb3xUGnic3TCOnPR": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\nfrom agent.risk import risk_control_agent  # 你自己编写的 Agent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n    risk_control_agent.id(): risk_control_agent,  # 1001\n    ............\n}"
+   },
+   "runs": {
+    "0": "*0|7+67*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OXNpdmoCOok8pAxsqU2c4wvEnqf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 功能测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MUKHdNZ5QoXl9kxwN9HcFFKJn2I": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 登录为什么需要风控？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "VAuydJhgHohyDqxBUx5clqKVnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RiskControlService的方法定义："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "WRTJdigqroqdLyxTxc5cPYNsnFs": {
+   "type": "image",
+   "align": "left",
+   "src": "4f654580b9c8c1cb0b4f4ec9.webp",
+   "width": 454,
+   "height": 532,
+   "caption": {}
+  },
+  "IDvodj3G9oZJBLxYSIbcka55nQh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在网关中进行用户端请求的校验"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "KPe4deYThoMp4mxZXCCc0s3en0d": {
+   "type": "image",
+   "align": "",
+   "src": "f17e128a5dd75ed4305822a5.webp",
+   "width": 345,
+   "height": 502,
+   "caption": {}
+  },
+  "S9lidcws0ouVYTxnLGuccPHLnfh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\nfrom agent.risk import risk_control_agent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n    risk_control_agent.id(): risk_control_agent,  # 1001\n}"
+   },
+   "runs": {
+    "0": "*0|6+5a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ss0ddzdMOoKxLDxCfwxchq8GnHh": {
+   "type": "image",
+   "align": "center",
+   "src": "6617feac326269a550647d30.webp",
+   "width": 992,
+   "height": 762,
+   "caption": {}
+  },
+  "X7BsdzrFsoauLjxkGwbcgH1snpb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能：能理解上下文，综合多条记录判断"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "UptsdJNdDoSKcsxJ8PxcBJdjn2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "规则写死在代码中，调整需重新部署"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WXhLdMf14otdCsxWuA2c9qXRnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AgfQd54PvozahGxcMUxc1gL2nkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Nacos中创建配置："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "F6EmdrRvkoXZqBxdLk9cI9Iung8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们是如何在 Java 后端中集成 AI 风控的？Feign 降级是怎么做的？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "MzzzdKJhToWqa8xCBQ0cBhbGn8e": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2.4. 增加Feign接口"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Ns8EdYd4AoTJqHxAFaBc31pin6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果不同，我们需要知道这两个IP之间的距离。距离越远，可疑程度越高。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+a*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QIW5d4qJ1oQ2iWxVjmOcwlkRn1e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "攻击者持续刷新，长期维持登录态"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "DZ7EdPW2ZokjJZxuaQhcZGMWnVI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整对话记录：https://opncd.ai/share/6pM0lqyB"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F6pM0lqyB"
+    ]
+   }
+  },
+  "HKtFdndbhoH7IrxJ2q1cEIg9njb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 作业二：为风控系统添加功能开关"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "KT8NdDLQuogqthxm2M8cySUanCU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们通过登录风控解决了登录环节的安全问题——识别异常IP、异常设备、暴力破解等风险。但是，攻击者不一定非要通过登录来攻破系统："
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M044d7yoCo7ILKxpGvKcFkG2nIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单看IP变化或设备变化可能误判，但两者同时异常时风险显著上升。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+6*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M7Jxdu2oOo3W2ExnSaGcrZNWnLe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有对接过微信小程序登录吗？说说集成的流程？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "VIRGdg6NSojo3Dx94U3cMA9FnOd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.3. 登录风控 vs 刷新token风控"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "AdpTdCXapoGSKtxbWLWcEVeanDb": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_CusHYJ"
+  },
+  "BOK6dDynXoWEWXxPBfmckZCZndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成高德MCP服务需要先注册开发者账号，如果没有注册过的同学，请自行注册，地址：https://lbs.amap.com/api/mcp-server/create-project-and-key"
+   },
+   "runs": {
+    "0": "*0+14*0*1+1m"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Flbs.amap.com%2Fapi%2Fmcp-server%2Fcreate-project-and-key"
+    ]
+   }
+  },
+  "EmYYdR29NoDResxw5hdckbBXnPe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "攻击者通过本地存储窃取refresh_token"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JGdldrkRXoy7XGxk1sQcwUNAn5b": {
+   "type": "image",
+   "align": "left",
+   "src": "8b091491840cbfbd3fb8eec8.png",
+   "width": 308,
+   "height": 586,
+   "caption": {}
+  },
+  "M41cdGwcdoRElDxdq03cuhCMnzc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "一个团队共享一个付费账号"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "NliAdGMOtoHa8rxsbwecw2lmnDf": {
+   "type": "image",
+   "align": "",
+   "src": "f0fc13e45f3b6be2f6efe5b0.webp",
+   "width": 1536,
+   "height": 1024,
+   "caption": {}
+  },
+  "QNADdmhXro8pDSx8o2vcVRyFnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这一方案的核心思想是：access_token短命降低泄露风险，refresh_token长命提升用户体验。"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+c*0*1+9*0*1*2+d*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P8KMdpmQAoiORMxEg14c2J9BnAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "否则，计算距离上次刷新的时间间隔："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Un5id8uH2oOyZWx6LNccptn3nQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://lbs.amap.com/api/mcp-server/summary"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Flbs.amap.com%2Fapi%2Fmcp-server%2Fsummary"
+    ]
+   }
+  },
+  "Dd0qdJlyWoMwjXxoyqqcJ2G1nzh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们完成了刷新 Token 风控的 AI Agent（ID 1002）以及对应的高德 MCP 服务，接下来需要在 Java 后端中将风控能力集成到业务链路中。"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "T9o3dMGnMoRZaOx5RnucZPEqnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 正常情况下，如果access_token有效期15分钟，用户15分钟后刷新一次是合理的。但如果1分钟刷新一次，基本可以断定是脚本在持续拉取token。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "CNFVdrTLooRyq8x0AxscgxrpnYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "攻击场景三：多设备分发"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CvszdDTJNoBPfix7ij6crPzln7c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.4. 代码实现Agent"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "D93Udm6uoo7lgFxqoGVcd7penjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 这是对\"IP变化大 + 刷新频率高\"组合场景的进一步惩罚。物理上不可能5分钟跨越500km。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "NyrfdRdZaoDDfAxrPtucfTZqnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：RiskControlServiceImpl 通过 AgentServerClient（Feign）调用外部的 Python AI 服务。当 AI 服务因网络问题、负载过高或宕机而不可用时，Feign 调用会抛出异常（如 RetryableException、HystrixTimeoutException），导致登录/刷新链路直接断裂。需要一个服务降级机制：AI 不可用时，以默认风险（低风险）返回，保证主流程可用。"
+   },
+   "runs": {
+    "0": "*0*1+3*0*2+m*0+4*0*2+h*0+1w*0*2+i*0+1*0*2+n*0+k*0*1+4*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WgrXdfmRHofqOTx2oyrcvwShnZf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import asyncio\n\nfrom langchain_mcp_adapters.client import MultiServerMCPClient\n\nfrom config import config_manager, logger\n\nclass MCPService:\n    \"\"\"\n    封装MCP服务的客户端\n    \"\"\"\n\n    def __init__(self):\n        servers_config = {}\n        for item in config_manager.get(\"mcp-servers\", []):\n            servers_config[item[\"name\"]] = {\n                \"transport\": item[\"transport\"],\n                \"url\": item[\"url\"]\n            }\n\n        self.client = MultiServerMCPClient(servers_config)\n\n    async def get_tools(self, server_name: str | None = None):\n        \"\"\"\n        获取所有工具列表\n        \"\"\"\n        return await self.client.get_tools(server_name = server_name)\n\n    async def get_tool(self, name: str):\n        \"\"\"\n        根据名字获取工具\n        \"\"\"\n        try:\n            tools = await self.get_tools()\n        except Exception as e:\n            # 记录日志或处理异常\n            logger.error(f\"获取工具列表失败: {str(e)}\")\n            return None\n\n        for tool in tools:\n            if tool.name == name:\n                return tool\n        return None\n\n\nmcp_service = MCPService()\n\nif __name__ == \"__main__\":\n    # 测试代码\n    tools = asyncio.run(mcp_service.get_tools())\n    print(f\"tools:{tools}\")\n\n    print(\"-\" * 100)\n\n    tools = asyncio.run(mcp_service.get_tools(\"amap_mcp\"))\n    print(f\"tools:{tools}\")\n\n    print(\"-\"*100)\n\n\n    tool = asyncio.run(mcp_service.get_tool(\"maps_ip_location\"))\n    print(f\"maps_ip_location:{tool}\")\n\n    tool = asyncio.run(mcp_service.get_tool(\"maps_distance\"))\n    print(f\"maps_distance:{tool}\")"
+   },
+   "runs": {
+    "0": "*0|1r+155*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XEXtdWAdpoI9nkxU5QecAyeNnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XFkOdBtnIotQAZxtPZmc0fDdnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application.yml 中已经配置好了映射关系："
+   },
+   "runs": {
+    "0": "*0*1+f*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YR1AdplUlodRXUxWw5icCo9Dnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "正常用户在同一设备同一网络下刷新 Token 是安全的，而 IP 和设备同时变化大概率是攻击行为。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "BBbZdcLrDoZkrux4wxMcSvHcn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整体流程如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CCNadhutZolbgaxigKycXn4BnWh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "系统无法区分\"合法用户\"和\"攻击者\""
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "FSFtdZy3joFgRZxMuLXczR2inoc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 维度一：IP变化风险"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IGY3dkvckowGOwxNruPcp3mVn8g": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "AuthServiceImpl(web-manager)\n  └─► AIGCFeign.assessLoginRisk()   ← Feign 调用\n       └─► RiskControlController     ← REST 端点\n            └─► RiskControlServiceImpl  ← 核心逻辑\n                 └─► AgentServerClient  ← 调用 AI Agent"
+   },
+   "runs": {
+    "0": "*0|4+4q*0+1h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MDOddcxetoyGD5xxsWfcmcRbnFb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "快速检查：如果刷新 IP 与登录 IP 不同，且刷新设备与登录设备也不同 → 直接判定为高风险（无需调用 AI）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g*0*1+2*0+b*0*1+3*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QIrDdlCnQoUxukxocUscgr5SnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AMAP_MCP_URL=https://mcp.amap.com/mcp?key={your_key_here}"
+   },
+   "runs": {
+    "0": "*0*1+1l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BP3AdnJoYo9v16x9uLtcjAtEnBe": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_Ymz7ux"
+  },
+  "IFLudbWetoOgtUxNTudchk4wnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SystemPromptConfig 在启动时会自动从Nacos加载并将内容赋值到 chat_refresh_token_risk_message 字段，供Agent使用。同时内置轮询线程实现热更新——修改Nacos中的提示词后最多60秒自动生效，无需重启服务。"
+   },
+   "runs": {
+    "0": "*0*1+i*0+o*0*1+v*0+n*0*2+3*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Knnjdz27eojdYaxxe2jcYPV9nyh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "get_tool(name)：遍历工具列表，根据 tool.name 匹配。这里输入的 maps_ip_location 必须与 MCP Server 返回的 name 完全一致。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+b*0*1+9*0+a*0*1+g*0+k*0*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YcSud4UAwoDhUsxbnlicQy3dnOG": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 作业三：为 AIGC 服务增加服务降级功能"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "CiJPdkChzoOGNIxS3WPcTQELn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键点解释："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GQfud93CQoygLDxZsEtc4D38nwr": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "用户端请求 /user/refresh\n  └─► TokenServiceImpl.refreshToken()\n       ├─► checkRefreshTokenRisk()\n       │    ├─ 快速检查：IP 和设备是否同时变化\n       │    └─ AI 评估：AIGCFeign.assessRefreshTokenRisk()\n       │         └─► RiskControlServiceImpl\n       │              └─► AgentServerClient(agentId=1002)\n       │\n       └─► 低风险 → 生成新 token\n           ► 高风险 → 抛出异常，要求重新登录"
+   },
+   "runs": {
+    "0": "*0|9+8w*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NZujdq958oVyeRxwavucutBlnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 refreshToken() 方法中调用："
+   },
+   "runs": {
+    "0": "*0+2*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P75rdYFJVou7xFx8BxLcc2oinWb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6. Java系统集成"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "SQQGdLQ6iohoWpxgiggc4LeYn1f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .MCPService import mcp_service"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SRYrd8FqIoEPDJxIcLtc6F3vnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "各字段含义："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "SuUwdDvKmobMh5xsIIoc5fE0nWd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "maps_ip_location:name='maps_ip_location' description='IP 定位根据用户输入的 IP 地址，定位 IP 的所在位置' args_schema={'type': 'object', 'properties': {'ip': {'type': 'string', 'description': 'IP地址'}}, 'required': ['ip']} response_format='content_and_artifact' coroutine=<function convert_mcp_tool_to_langchain_tool.<locals>.call_tool at 0x00000264BA8CF380>\nmaps_distance:name='maps_distance' description='测量两个经纬度坐标之间的距离,支持驾车、步行以及球面距离测量' args_schema={'type': 'object', 'properties': {'origins': {'type': 'string', 'description': '起点经度，纬度，可以传多个坐标，使用竖线隔离，比如120,30|120,31，坐标格式为：经度，纬度'}, 'destination': {'type': 'string', 'description': '终点经度，纬度，坐标格式为：经度，纬度'}, 'type': {'type': 'string', 'description': '距离测量类型,1代表驾车距离测量，0代表直线距离测量，3步行距离测量'}}, 'required': ['origins', 'destination']} response_format='content_and_artifact' coroutine=<function convert_mcp_tool_to_langchain_tool.<locals>.call_tool at 0x00000264BA8CF920>"
+   },
+   "runs": {
+    "0": "*0|1+9e*0+fg"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "URgAdHTmAogWaixQySncHLSinZg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 作业一：用户端登录功能实现"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WBRFdtdVGoqjfYxhpbpc9FBdnqe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 评估：未通过快速检查的，调用 AI Agent 进行精确评分"
+   },
+   "runs": {
+    "0": "*0*1+5*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WtRjdqheMoGiOuxXZKVclXD6nSc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.4. 维度三：IP+设备组合异常"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "XS2XdN2WhoEuQTxNQVFcGtpznxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 核心差异一句话总结：登录风控是\"准入控制\"，看你能不能进；刷新token风控是\"持续评估\"，看你是不是越来越可疑。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+6*0*1+6*0+3*0*1+4*0+b*0*1+6*0+3*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZJ58dr4SzoJLM3xdH6fc4P9BnOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在刷新 Token 时，你们是如何判断是否存在风险的？具体有哪些维度？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "IkoldYR0soVvvMxz2SUcDdNPnng": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private boolean checkRefreshTokenRisk(Long userId) {\n        // 根据用户id获取用户登录信息\n        var loginInfo = this.memberService.getLoginInfo(userId);\n\n        // 补充当前刷新ip和设备信息\n        loginInfo.setRefreshIP(HttpUtil.getClientIp());\n        loginInfo.setRefreshDeviceInfo(HttpUtil.getDeviceInfo());\n\n        // 第一步：快速检查 - IP 和设备是否都没有变化\n        if (StrUtil.equals(loginInfo.getLoginIP(), loginInfo.getRefreshIP())\n                && StrUtil.equals(loginInfo.getLoginDeviceInfo(), loginInfo.getRefreshDeviceInfo())) {\n            // ip和设备信息都与登录时一致，属于安全情况\n            return false;\n        }\n\n        // 第二步：快速检查 - IP 和设备是否同时变化\n        if (StrUtil.notEquals(loginInfo.getLoginIP(), loginInfo.getRefreshIP())\n                && StrUtil.notEquals(loginInfo.getLoginDeviceInfo(), loginInfo.getRefreshDeviceInfo())) {\n            // 刷新ip和登录ip不一致 并且 刷新设备信息和登录设备信息不一致，属于高风险情况\n            return true;\n        }\n\n        // 第三步：调用AI服务进行精确评估（仅IP或仅设备变化的情况）\n        var riskRefreshTokenResponse = this.aigcFeign.assessRefreshTokenRisk(JSONUtil.toJsonStr(loginInfo));\n        // 高风险，拒绝生成新的token\n        return riskRefreshTokenResponse.getRiskLevel() == RiskLevel.HIGH;\n    }"
+   },
+   "runs": {
+    "0": "*0|q+w0*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Lyg0de1HpoqcUvxCyGwczo9VnLB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★☆☆"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RFOMd60DjorKPTxp38LcmXesnBh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "MultiServerMCPClient：langchain-mcp-adapters 提供的客户端类。它内部维护了到多个 MCP Server 的连接，并将 MCP Server 暴露的工具转换为 LangChain 的 BaseTool 对象。这样这些工具就可以直接被 LangChain Agent 使用了。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+1*0*1+m*0+1h*0*2+g*0*1+8*0*2+3*0+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XunLdQ3dHoroIdxyoszc8k9Nnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考 刷新token风控测试数据 中的测试数据进行接口测试。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+d*0+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FKVnMwbKsHiqiDpkWYbac8Q3xnqg"
+    ]
+   }
+  },
+  "Cw9ndMvuzo9LDAxQMf0cgk5JnGf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.1. 高德地图MCP Server"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FtRjdKIZkoR0L8x2ugXcMZtpnvg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "你是登录风控AI，判断 refresh_token 刷新风险。\n\n输入字段：\nloginIP\nloginDeviceInfo\nloginTime\nlastRefreshTime\nrefreshCount\nrefreshIP\nrefreshDeviceInfo\n\n可用工具：\nmaps_ip_location → 返回经纬度\nmaps_distance → 返回两地距离(km)\n\n规则：\n\nIP风险\n\n若 refreshIP==loginIP → +0\n\n否则，基于tools进行计算：\n\n≤10km:+0\n10-100km:+0.1\n100-500km:+0.2\n500-2000km:+0.4\n>2000km:+0.6\n\n\n设备变化\n\nrefreshDeviceInfo==loginDeviceInfo:+0\n否则:+0.5\n\n\nIP+设备异常\n\n若 distance>500km 且 设备变化 → +0.2\n\n\n首次刷新\n\nrefreshCount==0:+0\n\n\n否则计算刷新间隔\ninterval = 当前时间-lastRefreshTime\n\n>15m:+0\n5-15m:+0.1\n1-5m:+0.3\n<1m:+0.7\n\n\n快速跨地域\n\n若 interval<5m 且 distance>500km → +0.3\n\n\n刷新次数 refreshCount\n\n≤200:+0\n201-288:+0.1\n289-350:+0.3\n>350:+0.6\n\n\n评分\n\nriskScore = 所有风险值之和\n若 >1 则按1计算\n\n\n等级\n\nriskScore <0.3 → LOW\n0.3 ≤ riskScore <0.7 → MEDIUM\nriskScore ≥0.7 → HIGH\n\n\n返回JSON\n\n{\"riskLevel\":\"\",\"riskScore\":0.00,\"reason\":\"\"}\n\n\n要求\n\n仅返回JSON\nriskScore保留2位\nreason≤40字"
+   },
+   "runs": {
+    "0": "*0|2i+n1*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K94EdiRumoUhaIxL3Zncz07RnXd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Group: DEFAULT_GROUP"
+   },
+   "runs": {
+    "0": "*0+7*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Kil2dlZQgomiY4xw3P0c14jznxc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "快速检查：如果刷新 IP 与登录 IP 相同，且刷新设备与登录设备也相同 → 直接判定为低风险（无需调用 AI）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g*0*1+2*0+b*0*1+3*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L9o3dzV78oFcLtxT92BcYM10nqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "refresh_token 是怎么保证安全的？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "SzOKddVkKo3oirxVf0zcX9xqn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "攻击场景二：session劫持后的持续性攻击"
+   },
+   "runs": {
+    "0": "*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Aw0Md8flooBS1txcvcccW1BvnGg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 登录功能实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ODAYdj9cQoVaUUxWTv0cV50CnMb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 整体流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PoyNdrR5CoGmoDx566GcLMfVnXe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.3.1. 设计思路"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RbMidBOM6oBkpuxfYR0cBZMFn2g": {
+   "type": "image",
+   "align": "",
+   "src": "a82212c8843b8ca7db0ada25.webp",
+   "width": 2006,
+   "height": 359,
+   "caption": {}
+  },
+  "W3I0dZPwSoGXtixVL2RcquzKnUf": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_WBWVFO"
+  },
+  "CyPPdSWX1ojGKHxf89ycZlOAnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果这是首次刷新（refreshCount == 0），说明是正常的单次刷新，风险为0。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+4*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J2fkdIynfoOwuoxo0eKcT5IxneH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回顾一下登录风控的集成方式："
+   },
+   "runs": {
+    "0": "*0+4*0*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KyjhdD0XCokQGSxj7OLcWbeLn59": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上一章实现的双token三验证解决方案中，我们引入了两个token："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "QWyJdKrlBoCciZx5Qm0cXOXcnDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备信息是判断身份的重要依据。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "TSN4dfCW9oZX9Vx0mIec1vE7nBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CHLfdoxQXortCkx1G1lcZUAZnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "采用三步验证法，减少对 AI 服务的无效调用："
+   },
+   "runs": {
+    "0": "*0+2*0*1+5*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NhXjdlgUdo4T29xJKU1cLsovnbY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于这些字段，我们设计了 5个风险维度 + 2个组合加分项。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QNb2d8wYJoO856xqGI3c60YYn2n": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_XcqYJA"
+  },
+  "QRqbd5cOToOnGDxURVxcotbinsb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "攻击者通过XSS、中间人攻击等手段获取用户的refresh_token "
+   },
+   "runs": {
+    "0": "*0+m*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T3H4dUYMCoRl2Lxr5Gkc8gmen4V": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步，在.env文件中进行配置："
+   },
+   "runs": {
+    "0": "*0*1+3*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DJeCd6sjKoBONHxusNjcfr4hnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行完成："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Dp2XdG70uo9finxyf8Vcj1fxn4b": {
+   "type": "image",
+   "align": "",
+   "src": "60d874e801f97caca4462585.png",
+   "width": 929,
+   "height": 200,
+   "caption": {}
+  },
+  "EPAGdP22FocXhUxGIYmcSdPjn8e": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "agent:\n  risk:\n    login: 1001\n    refreshToken: 1002       # 新增"
+   },
+   "runs": {
+    "0": "*0|3+v*0+x"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Fa4bd3WCKovtE8xaSthcSwr4nKd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.2. 存在的问题"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "LYokdlkgqoycifxisymcO8TPnMd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.gateway.filter;\n\nimport com.itheima.auth.sdk.dto.AuthUserInfoDTO;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.util.JwtUtils;\nimport com.itheima.gateway.config.MyConfig;\nimport com.itheima.gateway.properties.JwtProperties;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.cloud.gateway.filter.GatewayFilter;\nimport org.springframework.cloud.gateway.filter.factory.AbstractGatewayFilterFactory;\nimport org.springframework.stereotype.Component;\n\nimport javax.annotation.Resource;\n\n/**\n * 用户端token拦截处理\n * <p>\n * 用户端使用自定义 RSA-256 JWT（仅包含 userId），与 itcast-auth SDK 的 token 机制不同。\n * 从 access_token 请求头获取 token，使用 JwtUtils + RSA 公钥校验，\n * 不需要做角色权限校验。\n */\n@Slf4j\n@Component\npublic class CustomerTokenGatewayFilterFactory extends AbstractGatewayFilterFactory<Object> implements AuthFilter {\n\n    @Resource\n    private MyConfig myConfig;\n\n    @Resource\n    private JwtProperties jwtProperties;\n\n    @Override\n    public GatewayFilter apply(Object config) {\n        return new TokenGatewayFilter(myConfig, this);\n    }\n\n    @Override\n    public AuthUserInfoDTO check(String token) {\n        var claims = JwtUtils.checkToken(token, jwtProperties.getPublicKey());\n        if (claims == null) {\n            return null;\n        }\n        var userIdObj = claims.get(Constants.GATEWAY.USER_ID);\n        if (userIdObj == null) {\n            return null;\n        }\n        var userId = Long.valueOf(userIdObj.toString());\n        var userInfo = new AuthUserInfoDTO();\n        userInfo.setUserId(userId);\n        return userInfo;\n    }\n\n    @Override\n    public Boolean auth(String token, AuthUserInfoDTO authUserInfoDTO, String path) {\n        return true;\n    }\n\n    @Override\n    public String tokenHeaderName() {\n        return Constants.GATEWAY.ACCESS_TOKEN;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1p+1ev*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RQoWd7kYpo8dYLxiP1Gcf0Mpnfx": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 方案设计"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZmmSdgPpRo1Cf9xQRqlcwvs2nag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高德MCP Server目前提供 12 大核心能力，下面是本项目中用到的两个："
+   },
+   "runs": {
+    "0": "*0+h*0*1+8*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BmHIdMhqqo2p40xGy5xcoDNQnNc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2.5. 测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "F2XAd8xVNoWQBgxoys8cvf3fnPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新 Token 风控的集成模式完全相同，涉及 4 个文件的修改："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "LwwodUPZLoCoRYxIyGFcr6CKnOd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2. 完善AIGC服务"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "OfMQdjPORokEgnx7x5RcKU8Nnph": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 为什么需要刷新token风控？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "WQScdvvpIofKGoxw9TLcH6hNnyd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.1. 回顾双token三验证"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "BI01dIhrNoA7W0xS6GbcrDzznsV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动相关的服务进行测试："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Bxk3dgnyToWvqUxr3FEcAEyQnue": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过各种手段获取refresh_token"
+   },
+   "runs": {
+    "0": "*0+8*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DNQUdwLZ3oG7uUx5OtVcb3CQnGi": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_L8HH6e"
+  },
+  "E7k8dYPLAo0x9CxrvshcSmounHg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 刷新token AI风控"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LrjddcgUloVGJuxWCZHcpW0QnWu": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. 实现网关校验"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "T2fSdG56foMrlrxnbojcwr08nbg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.5. 注册智能体"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "TiCkdsgrUoFVnRxfZ4FclyUNnih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步，编写代码："
+   },
+   "runs": {
+    "0": "*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W798dLunToExKKxG767cGflVnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "refreshToken 是 agent.risk 下的平级属性，使用了驼峰命名，这与 YAML 的多级嵌套风格保持一致。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YaemdswTSoqcM2xc1HIcyeRInQd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.7. 组合加分：快速跨地域"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IK5od4Z4voUqEYxYD2FcZI1jnS5": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_eGJXIf"
+  },
+  "IyeIdrFeKoIPTsxXjOucLk0Hn5e": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "LAyzdKtLGoKeAJxAxXdcOwYmn0g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在多台设备上同时使用，系统无法约束"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "NE4MdOUYio1MjyxxLajceAQKn38": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新 Token 的核心逻辑在 TokenServiceImpl.refreshToken() 中。我们需要在生成新 Token 之前，先进行风险检测。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+v*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UcdNd6vVEojgvtxaA1tciwPrnCe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.8. 风险值的应用"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "V3VCdzGIYovqhxxtyImc5wwrnFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文档：👉 用户端登录的实现"
+   },
+   "runs": {
+    "0": "*0+6*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FWXbTw2QNniginikHXgBcyXYznCb"
+    ]
+   }
+  },
+  "D0LedYGb3oxpjoxUxyIcZXa8nld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个正常用户短期内刷新次数是有限的。刷新次数过多说明可能存在自动化行为。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Dlo6dAYaUoXBesx33WfcIIghn2d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic UserLoginVO refreshToken(String refreshToken) {\n    // ... 前置校验（refreshToken 为空、JWT 校验、Redis 校验）...\n\n    // 从claims中获取用户id\n    var userId = MapUtil.getLong(originClaims, Constants.GATEWAY.USER_ID);\n\n    // ★ 评估刷新token的风险\n    if (this.checkRefreshTokenRisk(userId)) {\n        throw new CCWebException(\"此次刷新token操作处于高风险等级，请重新登录\");\n    }\n\n    // 更新用户登录信息\n    this.memberService.updateLoginInfo(userId);\n\n    // 删除原token，重新生成长短令牌\n    // ...\n}"
+   },
+   "runs": {
+    "0": "*0|h+cm*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GuZLdrb7wobe4IxmbP8c0U20njg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "prompt:\n  refresh-token-risk: refresh-token-risk-agent-system-message.txt"
+   },
+   "runs": {
+    "0": "*0|1+8*0+1t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HHALd9eO9oleZsx1dyuc3vdJnGe": {
+   "type": "image",
+   "align": "",
+   "src": "d87348d556f235aee03c6e8f.webp",
+   "width": 1528,
+   "height": 928,
+   "caption": {}
+  },
+  "RdDLdwvhZoWuCxx4z0kcvHk8nad": {
+   "type": "image",
+   "align": "",
+   "src": "586fc1bff4609039923a572c.webp",
+   "width": 927,
+   "height": 200,
+   "caption": {}
+  },
+  "XEy7drx6NoDhIWx7UDxcyfo0n1e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * refreshToken风险评估\n     *\n     * @param body  评估的信息\n     * @return 风险评估结果\n     */\n    @ApiOperation(\"评估刷新令牌的风险\")\n    @PostMapping(\"/refreshToken\")\n    public RiskRefreshTokenResponse assessRefreshTokenRisk(@RequestBody String body) {\n        return riskControlService.assessRefreshTokenRisk(body);\n    }"
+   },
+   "runs": {
+    "0": "*0|a+8n*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ACDEdxQwhoDo9WxiR3AcZstVnob": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.6. 维度五：刷新次数风险"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ADKLdrpOIovPvNxlZMGc3uSunXm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BXIXdvWf8oRzrlxOBRkclpyunqd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "D0C8d7asYo77HKxLau7cAeM2nJe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "transport：传输协议，高德支持 streamable_http（推荐）和 stdio 两种"
+   },
+   "runs": {
+    "0": "*0*1+9*0+b*0*1+f*0+6*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H0zkdwllyoLfJjxRQvNc1LfQnch": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Value(\"${agent.risk.refreshToken}\")\n    private Long riskRefreshTokenAgentId;\n\n    @Override\n    public RiskRefreshTokenResponse assessRefreshTokenRisk(String body) {\n        log.debug(\"【AI风控服务(RefreshToken)】开始调用 AI 服务，body：{}\", body);\n\n        var question = StrUtil.format(\"分析 refresh_token 风险：{}\", body);\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(question)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.riskRefreshTokenAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        return JSONUtil.toBean(result, RiskRefreshTokenResponse.class);\n    }"
+   },
+   "runs": {
+    "0": "*0|h+kx*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KCgPdNZEoovrlUxJg1VcAI0RnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行测试，可以看到已经获取到了所需要的工具："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "TMQ1dG9BXoNswlxa4Ymc8ez9nKb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom enum import Enum\nfrom typing import Optional\n\nfrom langchain.agents import create_agent\nfrom langchain_core.language_models import BaseChatModel\nfrom langchain_core.messages import SystemMessage, HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\n\nfrom agent.BaseAgent import *\nfrom agent.mcp import mcp_service\nfrom agent.prompts import system_prompt_config\n\n\nclass RiskLevel(Enum):\n    \"\"\"风险等级枚举\"\"\"\n    LOW = \"LOW\"\n    MEDIUM = \"MEDIUM\"\n    HIGH = \"HIGH\"\n\n\n@dataclass\nclass RefreshTokenRiskResponse:\n    \"\"\"登录风险响应\"\"\"\n    riskLevel: RiskLevel\n    riskScore: float\n    reason: str\n\n\nclass RefreshTokenRiskControlAgent(BaseAgent):\n\n    def __init__(self, provider: str = \"openai\"):\n        self.provider = provider\n        self.llm: Optional[BaseChatModel] = None  # LLM 实例\n        self.agent: Optional[CompiledStateGraph] = None  # LangChain agent 实例\n\n    async def init(self):\n        \"\"\"\n        初始化 RiskControlAgent：\n        1. 创建 LLM 实例\n        2. 创建 LangChain Agent\n        \"\"\"\n        # 初始化 LLM（统一走 openai-compatible 接口）\n        self.llm = super().init_llm(self.provider)\n        \n        # 查询高德MCP工具\n        ip_tool = await mcp_service.get_tool(\"maps_ip_location\")\n        distance_tool = await mcp_service.get_tool(\"maps_distance\")\n\n        # 通用智能体(包含了2个工具)\n        self.agent = create_agent(\n            model=self.llm,\n            tools=[ip_tool, distance_tool]\n        )\n\n    async def execute(self, question: str, session_id: str, user_token: str) -> AsyncIterable[str]:\n        pass\n\n    async def execute_one_shot(self, question: str, session_id: str, user_token: str):\n        prompts = [\n            SystemMessage(system_prompt_config.chat_refresh_token_risk_message),\n            HumanMessage(question)\n        ]\n\n        result = await self.agent.ainvoke({\"messages\": prompts})\n        return parse_agent_response(result, RefreshTokenRiskResponse)\n\n    def is_streaming(self) -> bool:\n        return False\n\n    def id(self) -> int:\n        \"\"\"RefreshTokenRiskControlAgent 的唯一 ID，用于系统标识\"\"\"\n        return 1002\n\n    # --- 以下两个方法 RefreshTokenRiskControlAgent 不支持，会话不需要状态保存 ---\n\n   async def session_detail(self, user_id: int, session_id: str) -> list:\n        \"\"\"RefreshTokenRiskControlAgent 不进行会话持久化，因此无需实现 session_detail\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n   async def delete_session(self, session_id: str):\n        \"\"\"RefreshTokenRiskControlAgent 不具备持久化能力，因此无需删除会话\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n\n# 全局智能体实例\nrefresh_token_risk_control_agent = RefreshTokenRiskControlAgent()"
+   },
+   "runs": {
+    "0": "*0|2e+1xr*0+1t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Tk33dIuVqoxkFUxfgohcCjI5nYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关于用户端登录的实现，我们就不作为课堂内容讲解了，这部分作为学生自学内容，希望同学们能认真学习。（这部分内容还是很有含金量的）"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "Xgh8dJQ3hoiOiVxyBjkc243rnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：用户端（微信小程序）与管理端/快递员端/司机端的登录方式不同——它不依赖 itcast-auth 的账号密码体系，而是基于微信小程序登录（OAuth 2.0 授权码模式 + 手机号获取）。用户端登录的实现"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1p*0*1+7*0+q*0*2+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FWXbTw2QNniginikHXgBcyXYznCb"
+    ]
+   }
+  },
+  "AaaTdRqNqoKFHfxOokAcmwGAnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 例如：用户在北京登录，5分钟后刷新请求从美国IP发起，且设备从iPhone变成了Android——这极大概率是攻击。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "D9WTdmJY5olgb5xqgzAcBLeTnGW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 bootstrap-local.yml 中新增 refreshToken 风控的 Agent ID："
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Dha2d4jG0oJ2mvxyEy5chL1qnDh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * refreshToken 风险评估\n     *\n     * @param body 评估的信息\n     * @return 风险评估结果\n     */\n    @PostMapping(\"/risk/refreshToken\")\n    RiskRefreshTokenResponse assessRefreshTokenRisk(@RequestBody String body);"
+   },
+   "runs": {
+    "0": "*0|7+3q*0+26"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LD73dWipSosIirxla2ZczEgZnRD": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "mcp-servers:\n  - name: amap_mcp\n    transport: streamable_http\n    url: ${AMAP_MCP_URL}"
+   },
+   "runs": {
+    "0": "*0|3+1r*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RiVAdGWKyoT0VqxiZDZcc2AAn5Q": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_vQ1iuD"
+  },
+  "BtH0dgSyXoISMOxiLUqcCLG9nXb": {
+   "type": "image",
+   "align": "",
+   "src": "31da92cd55b3805948874dd5.webp",
+   "width": 1973,
+   "height": 958,
+   "caption": {}
+  },
+  "KwandLY6xodgumxEjzqcUw7hnCb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 代码实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LcP8dFlPpoYsDOx98yDc3xdNnBd": {
+   "type": "image",
+   "align": "",
+   "src": "b1cd7928d4593a00a838f380.webp",
+   "width": 1864,
+   "height": 652,
+   "caption": {}
+  },
+  "Pbaudx8bdoNcXaxJbhYcvc03nH4": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\nfrom agent.risk import risk_control_agent, refresh_token_risk_control_agent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n    risk_control_agent.id(): risk_control_agent,  # 1001\n    refresh_token_risk_control_agent.id(): refresh_token_risk_control_agent,  # 1002\n}"
+   },
+   "runs": {
+    "0": "*0|7+8l*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RoeFdQTjto0QCzx8j4XcmQzgnsd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "攻击者在自己的设备上调用刷新接口，获取新的access_token"
+   },
+   "runs": {
+    "0": "*0+l*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F7uzdGdYPo11d2xTxtEc03sVnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★★☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fp40dotWBo7j2bxREw2chWF4nLc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.3.2. 代码实现"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Go9Kdefbto7kdpxfVNscXWf0nae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：在开发和测试阶段，频繁调用 AI Agent 影响调试效率；生产环境中也可能会因为 AI 服务异常导致登录/刷新链路故障。因此需要一个功能开关来控制是否启用风控，关闭时直接放行，不影响主流程。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1v*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J1fldiqKdoIAPtxS71xcjyHhnub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们来实现网关对用户端请求的校验，这个的实现依然使用AI来完成："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "M4acd5uJ3oXgeKxvPFvc8tIXnF7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同时满足以下两个条件，说明攻击者在快速切换地域："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "NoOpddjaIorccNxYsMJcBfWnn8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Data ID: refresh-token-risk-agent-system-message.txt"
+   },
+   "runs": {
+    "0": "*0+9*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V4ugdzCqGoFVu0xFwIzcodkwnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，数据已经成功获取到了，说明请求经过网关已经校验通过了："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "WnhNdzRCwo8x9Fx7VCLcayTwnhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "riskScore = 所有维度风险值之和"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "YgK3diuJEop0z6xU9xRc7D5Fnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果刷新IP和登录IP相同，说明用户没有更换网络环境，风险为0。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ZCNWdo549oA0ZVxVU1kcO0OjnhV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "攻击场景一：refresh_token泄露"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fi5TdKCejovrG4xtp0Vctu2Tnec": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "servers_config 的构建：从 application.yml 的 mcp-servers 段读取配置，支持配置多个 MCP Server（但目前只有高德地图一个）"
+   },
+   "runs": {
+    "0": "*0*1+e*0*2+4*0+3*0*1+f*0+3*0*1+b*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J5bJdorXuoBC3Kxk8zoc0enAnze": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 风险维度分析"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RZPndm5B1oBVQjxtlJhcgCmbn6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "name：给这个MCP Server起的别名（随意命名，用于区分多个Server）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UPILdAEdGo5X7Yxgx2ocSToHnlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Common.py 中定义了常量："
+   },
+   "runs": {
+    "0": "*0*1+9*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A6SudxKCvo0wxBx5gYPc2CNynkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高德地图官方提供了MCP Server，将地图能力以工具的形式暴露给LLM。其官方文档地址："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "KDSWd2npEozPfYxMCmZcwpdMnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Pl61dSBqnoxjfdxQkfPcqZGInch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 要想计算出两个IP对应的地址之间的距离，就得引入三方地图服务，如：高德地图、百度地图，所以，我们就可以让AI大模型通过MCP来拥有地图能力。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "Qp4cdjX9Fo0arXxdSkucOSjgnqb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2.1. 添加配置"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RNP9d58igosWTKxF1A9cTogCnkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对应的 application.yml 配置："
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+f*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xl2sd1Y4MokraexcyqDciIAynTY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启 aigc 服务，进行接口测试：http://localhost:18200/doc.html"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+b*0*2+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18200%2Fdoc.html"
+    ]
+   }
+  },
+  "NCsndFFyRoaQ6CxRpDach34Rn6e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.3. 在刷新 Token 时调用风控"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "R7xsdiM0LoA7QTxT8FzcaRjmnDX": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3. 维度二：设备变化风险"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ELadd8RlTo1R8Px7Y6Mce5ijnTb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用户离开后，攻击者仍然可以用refresh_token操控账号"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "HpCPdTY6yoBVdxxeffXcVAp4nZd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 接口测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ItKZdXPUUo3E3pxZCB9cqsr1nEb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.3.3. 测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AjE1d2boRocgFFxVrFEcEnoJnRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新token场景下，我们可以捕获以下关键信息进行风险判断："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "DRzmd208WouaR6xILXQcIAtpnXc": {
+   "type": "image",
+   "align": "",
+   "src": "3654804546d079adfeb057a9.webp",
+   "width": 1017,
+   "height": 504,
+   "caption": {}
+  },
+  "I3E5dxj7to4XbYxTI0hcw3rynjg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2.2. 实现Service"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "MM03dHWjgok8IvxMAAscipEVnFf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.1. 集成思路"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UX0CdzbHsoAhh4xBWpkcBf5QnWf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.2. 集成高德MCP服务"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Z7aBdaPlKoZgmPxAWlKcBAd3nNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中的登录风控是怎么实现的？AI 在其中扮演什么角色？"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "AQqmd4WDHolWVIx0zY8cNagsndd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目中，用户登录成功后的token你们是怎么生成的？有效期是多久？有考虑过双token模式吗？谈谈你的想法。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "D91rdLw59ophX6xU5FCcSYpSnnd": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_S7HYqi"
+  },
+  "Faq5dW2nlotTcRx6a4fcstRFnGc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户在某公共场所（网吧、咖啡厅）登录系统"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "HWM1dzG9qorTNaxeZ1PcUHU0n9c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.6.2.3. 实现Controller"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PIbHdUztKo7VRFx0LMQcDlPenNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了在短时间内测试刷新token功能，可以将accessToken有效期设置的短一些，测试完成后改回去，这样方便测试一些："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "PKbidpk0BoOL3qx0E8zcRDrRn3g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.3. Agent系统提示词"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "BrC9dZzFLo8c00xINE2cJv6onle": {
+   "type": "image",
+   "align": "",
+   "src": "e6b8716fd6e0905dd489beee.webp",
+   "width": 981,
+   "height": 792,
+   "caption": {}
+  },
+  "CDtad5rK5opNmAxQPjpco5XsnOK": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_cV1mFO"
+  },
+  "J2h2dK6K3oxtHPxN8ptc8OqVndH": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "输入字段：\n  loginIP            - 登录时的IP\n  loginDeviceInfo    - 登录时的设备信息\n  loginTime          - 登录时间\n  lastRefreshTime    - 上次刷新token的时间\n  refreshCount       - 累计刷新次数\n  refreshIP          - 本次刷新请求的IP\n  refreshDeviceInfo  - 本次刷新请求的设备信息"
+   },
+   "runs": {
+    "0": "*0|7+5f*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LAhhd7vvvolMUjx8iZscLnGSnCf": {
+   "type": "sheet",
+   "sheet": "CgKCsYQ96hmzSrt2AHrcN4pQnIe_JxqfGO"
+  },
+  "O94AdLeXuoEMnDxX4pbcKclgnmf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.5. 维度四：刷新间隔风险"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "I4EKdrW9bozYCrxZlBqcaPNunJe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .RiskControlAgent import risk_control_agent\nfrom .RefreshTokenRiskControlAgent import refresh_token_risk_control_agent"
+   },
+   "runs": {
+    "0": "*0|1+1d*0+22"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QohBd31msouZIJxCAMfcrm8tnGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "url：高德MCP服务的访问地址，通过环境变量 AMAP_MCP_URL 传入（避免敏感信息硬编码）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+l*0*1+c*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S4JWd9oxroUTWYx2WhKcfik6nac": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "PROMPT_REFRESH_TOKEN_RISK_CHAT_DATA_ID = \"prompt.refresh-token-risk\""
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vx9XdybCQoYKbVxNPQxctfYLn1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成的代码return BeanUtil.toBean(MapUtil.of(Constants.GATEWAY.USER_ID, userId), AuthUserInfoDTO.class);中由于 AuthUserInfoDTO 中的userId字段添加了@Alias(\"sub\")注解，导致设置值失败，所以采用new对象的方式进行构造对象，改造完成的代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+2l*0+4*0*1+f*0+3*0*1+6*0+5*0*1+d*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,4162 @@
+{
+ "page": "WKaVd2snvobrFxxTqJ1cotHHn0d",
+ "blocks": {
+  "DOQRdjPfwoE5INx873UcPTDLn9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HGET key field                       获取存储在哈希表中指定字段的值"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JPIFdnmzRorFhrxwrgecIDsenby": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种多级指针的查询方式就避免了传统链表的逐个遍历导致的查询效率下降问题。在对有序数据做随机查询和排序时效率非常高。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "R2XtdVgQEohLY3xuzaicgDM8nDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TfrEdL4wdof00ExxGGscET8MnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SETNX key value 只有在 key    不存在时设置 key 的值"
+   },
+   "runs": {
+    "0": "*0*1+5*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UoE7diehqot21exNxswcg8BPnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BGJKdYFOJovQpjxYQK2cWPT5nve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步程序监听mq接收到数据变化的消息"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "DKWLdxMjLo84nqxLqI7cH6I8nng": {
+   "type": "image",
+   "align": "",
+   "src": "bc7a184407197ff69a5f6c62.webp",
+   "width": 936,
+   "height": 408,
+   "caption": {}
+  },
+  "LrMbd6TsZo7ms6xjtW8cE3ZPnof": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DEL key  该命令用于在 key 存在时删除 key"
+   },
+   "runs": {
+    "0": "*0*1+3*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P7nndX70GoRAMExCsn6czAOPnle": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "10这个元素的2级指针跨度为3，判断出目标元素为13，小于14，因此要基于元素13接着找"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "PzTHdBdFlofvBexMkbrcYkgJn1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "auth redis"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "C7G3dQ0LAodLj8xpq4qcqJeNnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它会在设置键的过期时间的同时，创建一个定时器， 当键到了过期时间，定时器会立即对键进行删除。  这个策略能够保证过期键的尽快删除，快速释放内存空间。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "QdW1dltWSoSPEoxtykScne1enof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SREM key member1 [member2]            移除集合中一个或多个成员"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Sx4fdfoUsovhpfxBkxEcTwaGnB2": {
+   "type": "image",
+   "align": "",
+   "src": "06a901bd17218ae03ce26860.webp",
+   "width": 1045,
+   "height": 1049,
+   "caption": {}
+  },
+  "AJUJddAEQonCTJxxMx7ciLbqnNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1向主数据库写，线程2向从数据库查询，流程如下："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Dj9Ed9S7SoY7XuxXg9ycW8yWnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1写入数据库（业务数据表，变化日志表）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LfJhd5ckxo9MWYxCyDCcxBGRnth": {
+   "type": "image",
+   "align": "left",
+   "src": "31bd1e33ba52023e53dc5eee.webp",
+   "width": 464,
+   "height": 582,
+   "caption": {}
+  },
+  "HCRYdolT1oCNwKxKv9scyMIZnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它不持续关注key的过期时间， 而是在获取key时，才会检查key是否过期，如果过期则删除该key。简单来说就是：平时我不关注你，我用到你了，我才关注你在不在。"
+   },
+   "runs": {
+    "0": "*0*1+1e*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NVimdRxX9opdALxsZ4icFYn5nSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O14DduG3PoFMHTxf2oOc8uBPnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虚拟机中redis的密码为：redis，通过下边的命令进行认证："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "PKVYdub2BoEfJkxlzgQcEw3xnFi": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "synchronized{\n    //同步代码块\n}"
+   },
+   "runs": {
+    "0": "*0|2+q*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Xkk7docQVojL9rxCGjKc6uZvnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果管理员在后台修改了商品信息保存在数据库，用户在购物车从缓存查询商品信息，数据库和缓存两者的数据如果不能保持一致将影响用户的体验性，比如：商品调价，原价是90元，调为100元，如果用户在购物车仍然查询到调价前的价格等用户去支付时却是调价后的价格，这个体验是非常差的。"
+   },
+   "runs": {
+    "0": "*0+3q"
+   },
+   "styles": {}
+  },
+  "I7xDdj2AFoVX0ExgnlncTUQhnlX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OXP4dlFv7oYw2exo5QJcBZiBnoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GET key                                        获取指定key的值"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rit1dkyOvoKPsTxHv8scfGqrn4c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "保证强一致性"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CyosdDG9EomfATxi3V2cbpawnxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1 写入缓存旧值X覆盖了新值Y"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "O5xsdiMoGoq84uxnIrccl5XInqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "延迟双删的目的也是为了保证最终一致性，即允许缓存短暂不一致，最终保证一致性。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "WlDpd4IZFodbuLx5oOOcow8Snxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们常用的Redis数据类型有5种：String、hash、list、set、zset，还有一些高级数据类型，比如Bitmap、HyperLogLog（简称HLL）、GEO等，其底层都是基于上述5种基本数据类型。因此在Redis的源码中，其实只有5种数据类型。"
+   },
+   "runs": {
+    "0": "*0+3m"
+   },
+   "styles": {}
+  },
+  "Z4FZdQ2t4oUM5Xx6OPUcEBezngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是多个进程的线程去争抢一个资源此时用synchronized是无法控制的，此时就需要用分布式锁，也就是独立于jvm进程部署一个分布式锁服务。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "EhZ6dZbNhogS55xBU27cPNmOnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "既然双写操作存在不一致，我们把写缓存改为删除缓存呢？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "HMObdbwldoSDvFxPUV1c5zkjnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在修改商品信息时去修改缓存信息不就保持一致了吗，如下代码："
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "OBYpdwUOKo4ZIXxsLZyctTyUnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1删除缓存"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ButYdM6EZonvr7xA8WTcbRnvnjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "canal读取binlog日志，将数据变化日志写入mq"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Jx0mdI9QjoIaWMxsbsOcXiNangK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总的来说：惰性删除对CPU足够友好，但是对内存空间非常不友好，会造成大量内存空间的浪费。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+12*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y4MLdy8hzoieSExU1S3caqjknkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我就来逐一学习这三种过期删除策略的工作机制。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "JP7GdlmqLouNk1x2W0Jc4JLNnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2先写入缓存Y"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "R6McdDRyFolT78xSJlXcW1aHnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SMEMBERS key                                         返回集合中的所有成员"
+   },
+   "runs": {
+    "0": "*0*1+8*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tz7ddRaezoXTjGxVtRpcgMfonZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XChUdaBUsoOXO4xmHkhcg7uInWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SDIFF key1 [key2]                                      返回给定所有集合的差集"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HoYFdJkQLo3gFCxrP5acEkbhnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是有得必有失。 Redis的操作频率是非常高的。绝大多数的键都是携带过期时间的，这样就会造成出现大量定时器执行，严重降低系统性能。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "LF04dq594o2oYpxOWntcUrOnn8d": {
+   "type": "image",
+   "align": "left",
+   "src": "f1d043a9320b7cf83f6d25dd.webp",
+   "width": 474,
+   "height": 192,
+   "caption": {}
+  },
+  "MhIBd0J8aol8OBxVnWHcOuyMnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2查询缓存没有数据，查询从数据库，得到旧数据"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "BmH6d1wEyoFwx3xA944cX37Pn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看到过期删除策略，大家现在脑袋里面可能会想为什么要学这个？ 这有什么好说的，之前不是已经学过EXPIRE命令了， 给key设置过期时间，到期了不就删除了吗？"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "ENATdv16PoUMoCxNv2Fc3Hl4nob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你的项目是怎么保证缓存一致性的？或  说一下双写不一致的解决方案。"
+   },
+   "runs": {
+    "0": "*0*1+x"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "MxFddbRfWoUt0UxOWsYcNiwenqW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1申请分布式锁，拿到锁。此时其它线程无法获取同一把锁。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "SyVwdnyjlooV2txyLH9cCmxKnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对操作异常问题仍需要解决：写数据库成功写缓存失败了，数据库需要回滚，此时就需要使用分布式事务组件。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "W8xOdotyFocCD3xbUuCcrCl8nOc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "对实时性要求不高可以采用定时任务方式："
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Bskad5Fp5oFpDMxCapGcjgZ0nVe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. SkipList"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "K6qcdGXL7oOdk3xiQsrc0GDynkq": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "元素按照升序排列存储"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "KmabdPJjVo7HiDxDud3cqWvpnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QIZUdJKwpoDbgUxllkxcXmqxnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证最终一致性的方案有很多，比如：通过MQ、定时任务都可以实现。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ASlJd0fOGobTRdxwTZ0coOOonce": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "typedef struct zskiplistNode {\n    sds ele; // 节点存储的字符串\n    double score;// 节点分数，排序、查找用\n    struct zskiplistNode *backward; // 前一个节点指针\n    struct zskiplistLevel {\n        struct zskiplistNode *forward; // 下一个节点指针\n        unsigned long span; // 索引跨度\n    } level[]; // 多级索引数组\n} zskiplistNode;"
+   },
+   "runs": {
+    "0": "*0|8+7m*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Cr8EdbCryoe8T1xI6TxcKPRxngd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定期删除"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "QiItdG6rdoodMfxtyaRcMkimnle": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public void updateItem(ItemDTO item){\n  //获取写锁\n  //修改数据库\n  //更新缓存\n  //释放锁\n}\n\n\npublic ItemDTO getItemById(Long id){\n  //获取读锁\n  //从缓存读取商品信息\n  //释放锁\n}"
+   },
+   "runs": {
+    "0": "*0|c+42*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WVB6d5HhRo0HTYxl52gcuIuJnIL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "列表(list)：按照插入顺序排序，可以有重复元素"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KkobdJmR9o1vEJxKZs6cjXcCnKc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.3. 异步同步"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UPHhdOl9oo6UpuxNRmLc1vNXnEV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到SkipList主要属性是header和tail，也就是头尾指针，因此它是支持双向遍历的。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "V6x3dJgD2oMoJxxR1TfcQr2cnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "造成缓存不一致的原因可能是在写数据库和写缓存两步存在异常，也可能是并发所导致。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "V8dGdj1Lkop0HUx3ziBctp9LnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如下图："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "AuN5dDWvmoOEwVxTeiNcvTlvnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "允许缓存和数据库的数据存在一段时间不一致，但最终数据会一致。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Dm0cdeS0DoZZgRxH2KwcWehznff": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "保证最终一致性"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N5xNdMkVnohjz2xEZdwcUQWsnld": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 解决方案"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OPQvd0b2Uoax3jxbGhTcyNFnn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZADD key score1 member1 [score2 member2]     向有序集合添加一个或多个成员，或者更新已存在成员的 分数"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RC51dvQx3o7Q8lx9npIcSa1Ince": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样的代码仍然会存在缓存不一致的问题。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "SeQIdTVr2ow4ohxwv0tciyZHn2b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "typedef struct zset {\n    dict *dict; // dict，底层就是HashTable\n    zskiplist *zsl; // 跳表\n} zset;"
+   },
+   "runs": {
+    "0": "*0|3+2e*0+7"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WsDddASFSokKR2x46J0cGZdlnPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HKEYS key                              获取哈希表中所有字段"
+   },
+   "runs": {
+    "0": "*0*1+5*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Cf8cdWYNDoBw8Txchs1ckHDBnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "FqXidx56qo6yUmxccaxcFMsKn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "GU14ddsi2opB4xxmyEHckCmOnGh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 惰性删除"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "J7nQdN7H5o6Un9xlmoUc6MN6nmb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先找元素1节点最高级指针，也就是4级指针，起始元素大小为1，指针跨度为9，可以判断出目标元素大小为10。由于14比10大，肯定要从10这个元素向下接着找。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "RlkfdnxRDoKjKxxOHqwcBncLnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同时向两个窗口发送:setnx mykey 1命令"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "U85wdtWGYoUNFNxVZAocxwrnn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有序集合(sorted set / zset)：集合中每个元素关联一个分数（score），根据分数升序排序，没有重复元素"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "B6qed0u1QooGSYxpvGycMMBon0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1写入数据库"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Daepd4M6RoUAIkxs035cUfz3nBA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是分布式锁？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "F6PFdM7vGodsqexSkEIcAzdBnec": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 定时删除"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "S2qPdQvqLo3lFvxLyAYcNneKnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跳表的结构体如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SWijdu8YUoFz4hxzANJc5McWnUk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1写数据库"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "VgHndH3ABoeEo7xBmCvcaCoZn2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2再写入缓存Y"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BgKod8Q3zobFugxcRkTceAZMnpg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "String：存储单个值，适用于缓存和键值存储，常用命令：SET用于设置值，GET用于获取值。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CXoDduTRZoydpnxaDCOcrAgjnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保存双写一致性的方案包括两个方向："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Gb7jdouuDoId5fxBTWgcPNU6nyb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "KEYS pattern  查找所有符合给定模式( pattern)的 key "
+   },
+   "runs": {
+    "0": "*0*1+4*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IUiads6Nqo4yCOxT1QEcN7oVnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说一下ZSet的底层结构？"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "MVIrdNJ3HoewlpxVXNGcyeQWnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RPOP key                                       移除并获取列表最后一个元素"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UK0FdC3Uxogy1nxiPUJczvPUnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "伪代码如下："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "H4s6dvASxoBmwTxPMdbcqrYenxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边对五种基本数据类型进行总结："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "LXDldmVgoomk8txtRvgcyspCnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决上边的问题采用延迟双删："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VoJwdqxYkoewmqxCDSzcYPu2nUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "S9Z1daQDaolUmXxTY30cZDq6nFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SINTER key1 [key2]                                   返回给定所有集合的交集"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WIUsd1cOooRoldxXyurcC1WGnae": {
+   "type": "image",
+   "align": "",
+   "src": "fb2fca2dcdf57ff16ac60677.webp",
+   "width": 1682,
+   "height": 556,
+   "caption": {}
+  },
+  "ZBg6dHsZhoXhifx2dgQc0K11nOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么会出现缓存不一致呢？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ZacMdZfUto4xTXxs9HrcqJ21nVk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定时删除"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "FtiudGiQ0oo4ssxtAhrcOPygnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总的来说：该策略对内存空间足够友好， 但对CPU非常不友好，会拉低系统性能，因此不建议使用。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P1C6dsrk7ormDGxvq3ecHKMKnBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PvzPdr940oZ7bVxJ4lRchM34nch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缓存一致性是指缓存和数据库两者的数据保持一致。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "S3KhdJZtbokNYhxy2Tbc7FjWnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据惰性删除来说，大家感觉它存在什么问题呢？"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "SvNEdGe2xoQmdwxd9fXc24UWnTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现只有一个窗口执行成功，这说明只会有一个线程执行SETNX成功"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "UWDVd61gioNF6mx5ySwcxkImnNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "传统链表只有指向前后元素的指针，因此只能顺序依次访问。如果查找的元素在链表中间，查询的效率会比较低。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "AA4fdgSiTo7MuZx0KrdcQVl9nsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是同一个进程内的线程去争抢资源可以用synchronized内存锁，因为都是同一个jvm中的线程去争抢同一个锁。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "FbxSdiDJgoP0fUxKsyycJ0V4nJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "延迟双删给了我们启发，那就是：要想保证缓存最终与数据库一致就是key必须加过期时间，即使一旦发生缓存不一致，当缓存过期后会重新加载，数据最终还是能保证一致。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+q*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GJHbdsXXxo60BuxXRbJcuZUNnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然它解决了定时删除会占用大量CPU资源的问题， 但是它又会造成内存空间的浪费。假设Redis中现在存在大量过期key，而这些过期key如果都不被使用，它们就会保留在redis中，造成内存空间一直被占用。"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "ZhXndoFNfoQadPxoEHocS7vYnae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "延迟主数据库向从数据库同步的时间间隔，如果延迟时间设置不合理也会导致数据不一致。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "OXQodDbLpotJIZxVJnZcNCY7nCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到1号元素就有指向3、5、10的多个指针，查询时就可以跳跃查找。例如我们要找大小为14的元素，查找的流程是这样的："
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "P7V0dgCD2ouMDsx6T76cZfGzn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Vd6MdNX7noTvVzxh96PcdBi7nCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZRANGE key start stop [WITHSCORES]                     通过索引区间返回有序集合中指定区间内的成员"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y3FqdNfsnogzhFxi6WCcUXXCnt3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BRPOP key1 [key2 ] timeout       移出并获取列表的最后一个元素， 如果列表没有元素会阻塞列表直到等待超时或发现可弹出元素为止"
+   },
+   "runs": {
+    "0": "*0*1+5*0+21"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HsgidOG0OogCQsxpNuzcRSc0ntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "开两个ssh窗口，并用redis-cli程序连接上redis"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "J3ahdPg7qoLnW1xGM4Mc0TWanaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1向主数据库写，数据向从数据库同步"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NiFMdyEVgoy0ApxtDJfcUTSrnFf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.4. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UPNAdpIUQohCwMx4OXVc5t0An9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HVALS key                              获取哈希表中所有值"
+   },
+   "runs": {
+    "0": "*0*1+5*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MuofdVsw5oDCgdxeURCc7t4snfx": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KRXmdLpWMov90axBcjmc01o5nJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上图中SETNX 是 Redis 中的一个命令，它的全称是 \"SET if not exists\"，即只有当键不存在时才设置键值对成功。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0+1o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QoEEdRfo5oSDtkxIeiGctbh5nJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HSET key field value             将哈希表 key 中的字段 field 的值设为 value"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W9sUdZh0hoGWi1x4X6Bcxu3Unbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SETEX key seconds value         设置指定key的值，并将 key 的过期时间设为 seconds 秒"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EW9tdRbDJoQnAPxhc3vc4Grpn0e": {
+   "type": "image",
+   "align": "left",
+   "src": "ea89fe8e7e0d91cc11d10e7b.webp",
+   "width": 538,
+   "height": 148,
+   "caption": {}
+  },
+  "L07MdYiRyoz7SgxRslscLXEsnZc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. key过期删除策略"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "NwYEd2M8woyydbx5k2HcJS78n4d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TTL key  返回给定 key 的剩余生存时间(TTL, time to live)，以秒为单位"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CWbyd7ka7oje6zxJgzUcsQEznlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2申请分布式锁成功，写数据库，写缓存。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Rx18dWGANogdeZxq59acJr4Ynxd": {
+   "type": "image",
+   "align": "",
+   "src": "c7dfaf6ac51cb340a11139b6.webp",
+   "width": 1152,
+   "height": 558,
+   "caption": {}
+  },
+  "XrOqdFzNDoNgWjxZDfNcGeh9nHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LPUSH key value1 [value2]         将一个或多个值插入到列表头部"
+   },
+   "runs": {
+    "0": "*0*1+5*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AIcgdyZv7oVMNhxfa6icc2EDn5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取锁的线程执行业务逻辑完成后删除mykey表示释放锁，删除mykey后其它线程再次执行SETNX才会成功。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "AIsNdb1x6olC8dxFpD2cSHcCnN9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "写数据库和写缓存导致不一致称为双写不一致，比如：先更新数据库成功了，更新缓存时失败了，最终导致不一致。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+5*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M8CndiJ3LouRQxx9cBacjGoHnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SCARD key                                                  获取集合的成员数"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NFRadpMjaotwurxZrn2cNTZRngc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TYPE key  返回 key 所储存的值的类型"
+   },
+   "runs": {
+    "0": "*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TNfodYYGRoQPSqxM9nFc8KpynPT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即使先写入缓存再写数据在并发环境也可能存在问题，如下图："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "YG49db1zroIuWLxf7lOcgoQunLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上图线程1的动作简化为下图："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "KSuOdiQsloBaDRxX6PtcerV6nnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SADD key member1 [member2]            向集合添加一个或多个成员"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OnTldnbr1oeaMExPfMrcf1IqnBg": {
+   "type": "image",
+   "align": "left",
+   "src": "322619e130bb8e1e3b9f704c.webp",
+   "width": 558,
+   "height": 175,
+   "caption": {}
+  },
+  "IZ30dQDEqoCmJDxCnYXcvdGKnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如下图："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "VPMSdCsIao0d9Uxe5wxc88IHnoh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JPbHdsPKQogEDRxElzCc13wDnrg": {
+   "type": "image",
+   "align": "",
+   "src": "cb084d3b3ee28313b20e7c23.webp",
+   "width": 1045,
+   "height": 804,
+   "caption": {}
+  },
+  "NOYddIZumonnnlxnh5dc0p8dnpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了解决定时删除会占用大量CPU资源的问题， 因此产生了惰性删除。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "QO5RdL6dSoTwxTxtRr8caRuPnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2再写入数据库Y"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "KGssdhwWioP0XHx5cwtcUiZ5n2b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "typedef struct zskiplist {\n    // 头尾节点指针\n    struct zskiplistNode *header, *tail;\n    // 节点数量\n    unsigned long length;\n    // 最大的索引层级\n    int level;\n} zskiplist;"
+   },
+   "runs": {
+    "0": "*0|7+46*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QZKSdjZApocZGDxEsfXcikB2nmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而SkipList则不同，它内部包含跨度不同的多级指针，可以让我们跳跃查找链表中间的元素，效率非常高。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "Z8bCdlsOmowMO1xawLec5yjFnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对双写的操作每个线程顺序执行。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "ZOwOd6Mdko30LSx6VpdcSjoOnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "S4h5doU7Eovov5xFyeXcAgg1nUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到10这个元素，发现10这个元素的最高级指针跨度为5，判断出目标元素大小为15，大于14，需要判断下级指针"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "APTIdA18Cof8yexxiQrcrOE3nSd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.1. 使用分布式锁"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "FJ0VdVFxyonQ02xqzJ8csNevnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多线程执行SETNX命令，同时只会有一个线程执行SETNX成功，执行成功的线程表示获取锁成功。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "K7QvdMJ2mogfASxoyceca8YonKc": {
+   "type": "image",
+   "align": "",
+   "src": "9c0320dda2f9b0075a5a855e.webp",
+   "width": 1045,
+   "height": 804,
+   "caption": {}
+  },
+  "MVipdXlykodvdkxBRx4cfqOmnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并发导致缓存不一致举例如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "No0PddxoVozO4xxChaacxIp3ncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QHQ9dtfYBoU7tRxI6J6cXShQnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "EXISTS key  检查给定 key 是否存在"
+   },
+   "runs": {
+    "0": "*0*1+6*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AcnTdX3VKohP8zxoRYEcKissn4R": {
+   "type": "image",
+   "align": "left",
+   "src": "ba13c73e91f7dcf5f4c4fb87.webp",
+   "width": 451,
+   "height": 436,
+   "caption": {}
+  },
+  "BCxod2ORiot1khx0wgZclQhwnyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还需要掌握Redis中的通用命令，主要是针对key进行操作的相关命令："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "OPEgd2JIPoqg1QxotOicNf7InPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "伪代码如下："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AaUedTOpfoAhlhxqqEDc2tmMnj6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么会有分布式锁，为什么不使用synchronized内存锁？"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Ji1od2sCXowzAsx6IfgcA4jgn9b": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 缓存一致性问题"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NusUdUkeYoKbZ4xRpgxcf5yfnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终数据库和缓存数据不一致。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YvntdPVNPoP2r2xPRMEcHZFUnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "synchronized是jvm内存锁，要执行synchronized代码块需要先获取锁，获取锁的线程执行完成并释放锁后其它线程才可以获取锁，同步代码块的代码是串行执行。"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "HTU9dJD8FoMHP1x9tW7cXdb5nSf": {
+   "type": "image",
+   "align": "",
+   "src": "d372eb282214d1ea08ee4dc6.webp",
+   "width": 1488,
+   "height": 644,
+   "caption": {}
+  },
+  "Iu4QdvFoYooTQbxO7nOcch5qn2f": {
+   "type": "image",
+   "align": "",
+   "src": "ff709569e93eadd44e069547.webp",
+   "width": 861,
+   "height": 488,
+   "caption": {}
+  },
+  "KhGcdVaMfoSmVOxTjbAcweJunoh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字符串(string)：普通字符串，常用"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Ls2pdN9HUoGiIGxbdJJcpvEancg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "惰性删除"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ZWFYd1hE6oHSTmxLfpocmNsznzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Set：无序、不可重复的字符串集合，适用于标签系统和好友关系等，常用命令：SADD用于向集合添加成员，SMEMBERS用于获取集合所有成员。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CNnIdfUwVo8ylkxQv3IcPWtLnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以使用延迟双删、定时任务异步同步的方式。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "UeRsdvSBvoGbWsxQE7TcKXvhnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HDEL key field                       删除存储在哈希表中的指定字段"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X9t0dpvHNo4WktxQRUycbADYnch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用分布式锁解决双写一致性不仅性能低下，复杂度增加。"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AhY3dl84yo0UrgxtOFCcGprqnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其结构如图："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "MzR5dPtwaoMp2XxTulLcLL3RnCe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public void updateItem(ItemDTO item){\n  //修改数据库\n  //更新缓存\n}"
+   },
+   "runs": {
+    "0": "*0|3+1l*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GphXddDKMoonihxoSi8cbyShnYb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "对实时性要求较高可以采用MQ异步同步："
+   },
+   "runs": {
+    "0": "*0*1+i*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Nv93dgOTzooSK6xCmGNczDHxnBo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "13这个元素最高级指针跨度为2，判断出目标元素为15，比14大，需要判断下级指针。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "PKJMdZoe5on5QHxexrPc37Sbnxh": {
+   "type": "image",
+   "align": "left",
+   "src": "c86551562198cdc9b984d520.png",
+   "width": 336,
+   "height": 881,
+   "caption": {}
+  },
+  "QAOSd6ULioMtakxhl4jck3SCn9W": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "zset的底层有两种结构：HashTable、跳表。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "W9ksdZejkomiryxaAVbcOZcfnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说一下Redis的常用数据类型？"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "Am6id7rUro2UeZxnIuLcIg7kn7c": {
+   "type": "image",
+   "align": "",
+   "src": "9edd8052883ae0d09585175e.webp",
+   "width": 1641,
+   "height": 543,
+   "caption": {}
+  },
+  "LOBIdMIBVowHzxxatJ4c1tIPnbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能很多同学的答案是： 到期了就直接被删除了。 但是这里告诉大家，这个答案是错误的。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+a*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P7w5dY3fGoaCS6xUwEYcwSBrncg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. Redis数据类型"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "YV1SdnqL1ojOQ4xEXfsc2NCxnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ZDrXdGlMDosRmTxpFUVc2QAMnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LRANGE key start stop                获取列表指定范围内的元素"
+   },
+   "runs": {
+    "0": "*0*1+6*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U3JWd3K6HonAHpxmdfJchquOnlW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1删除缓存"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "UKmFd0mRNodnu0xdCwycxuQlnAf": {
+   "type": "image",
+   "align": "",
+   "src": "242dcd1d810ab467d301538c.webp",
+   "width": 1045,
+   "height": 999,
+   "caption": {}
+  },
+  "X9oedhlgLoQGhcxdjXRcMiDMnJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2读缓存，发现没有数据，此时查询数据库，拿到旧数据写入缓存"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "AAzadAFb3omOImxn79Fc4LiOnbn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "大家这个想法是没有任何问题的， 但是，绝对没有大家想象的那么简单。我们现在思考一个问题：如果一个key过期了，那么它实际是在什么时候被删除的呢？"
+   },
+   "runs": {
+    "0": "*0+18*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gx9sdb1qooqm4ux3d0DcfxPwnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个节点中都包含ele和score两个属性，其中score是得分，也就是节点排序的依据。ele则是节点存储的字符串数据指针。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "I97gdaNQWodVu1xkp9xcBjXLndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLEN key                                        获取列表长度"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MhPgdzmP6o2ng9x6GdHc3cHHnMf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 五种数据类型"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OVm8dhHZdotKlWx27uycMVpCnQK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用分布式锁对缓存的读和写加锁控制，这样可以保证强一致性，但是这样影响了使用缓存的性能，可以设想当前如果线程01正在修改缓存，此时线程02去读缓存就需要等线程01修改完成释放锁后才能读到最新数据，这肯定会影响读数据的性能。"
+   },
+   "runs": {
+    "0": "*0*1+h*0+2m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FC2Kd73HYo7MLYx23VbcMOPbnLh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "FOeEd8mNUo3epKxXEWncv4uvnfb": {
+   "type": "image",
+   "align": "",
+   "src": "96813177797d3bd4340150c9.webp",
+   "width": 2230,
+   "height": 644,
+   "caption": {}
+  },
+  "WesTdT47xozjb5xFvnVciZJBngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过上边的解决方案分析可知："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "PKc6dvYDwonTpixTXJ1cYaP9njd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Hash：字段-值对的无序散列，适用于存储对象、缓存和计数器，常用命令：HSET用于设置字段值，HGETALL用于获取散列的所有字段和值。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Yv8Td97q7onEzsxNHGuc5osZn5d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "D6rddPGWUo4X8mxbZj9ckBbbnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2先写入数据库Y"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "DisMdL6cmosRk6xQhRxcBlpLnPs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，分布式锁区别于内存锁，分布式锁就是由第三方软件单独提供获取锁释放锁的服务，独立部署，应用程序通过网络接口请求分布式锁服务获取锁释放锁，比如：Redis可以作为分布式锁服务，如下图："
+   },
+   "runs": {
+    "0": "*0+2l"
+   },
+   "styles": {}
+  },
+  "IqzDdH1uUoO1aCxnSBpc0hBPnAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当mykey不存在时执行SETNX mykey 1 返回1表示执行成功，执行成功的线程表示获取锁成功。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+d*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mkvfdyk69ozPtWxh7fWc1vDdnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HGETALL key                         获取在哈希表中指定 key 的所有字段和值"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P9bIdnHQDoBKQvxJHB9cLFAanch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为我们的微服务实例都会部署多个jvm进程，至少是两个进程去保证高可用，所以不同的进程去修改同一份数据就相当于去争抢同一个资源，此时就需要用分布式锁。"
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "PAWUdpEthoPdXNxMOZpcx9enn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SET key value                                                  设置指定key的值"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BtUhdJnDnoF2bVxE14Bc4pivnrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1先写入数据库X，当去写入缓存X时网络卡顿"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "QGPOd7GmwoMuMAxBN5KcDlsyn6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步程序读取数据库（变化日志表），根据变化日志内容写入redis，同步完成删除变化日志。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "RB9gdD8iiohrDfxe4J5cq40Yn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1 写入数据库旧值X覆盖了新值Y"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "UP7AdK1RToPt2Nx23s9cE0XTnUg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.2. 延迟双删"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XolSdPTacoTT9yxmENCccDtdnmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "专门启动一个数据同步任务定时读取数据同步到redis，此方式适用于对数据实时性要求不强更新不频繁的数据。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "E3L7dwbNVo9ovKx5YKJc5dFnntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即使线程1删除缓存、写数据库操作后线程2再去查询缓存也可能存在问题，如下图："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "NctadNDOloiuNrxDbrbcsEp1nbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S57UdVzmGoDS0gx9Hz3crBqUnZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZREM key member [member ...]                                移除有序集合中的一个或多个成员"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SSJ3dJ1xuoowbVxGgFtcrwFhnyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1写数据库，写缓存，操作完成释放锁。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "SizrdPeIgoPNjPxf80Zcpc0snLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出现并发环境下双写不一致的主要原因就是多线程并发导致，只要把并行操作改为串行操作即可解决。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "SvNAdFZcToXuGCxHXTJciE0wnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跳表中节点的结构体如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "IsY3d6WezopWgPxX271cN4Linqi": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 问题描述"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QacydlbRvoPLEMxffehcpOKHnDd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "哈希(hash)：适合存储对象"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "QqmQdXPNhobMDRxUXdpch5CsnM7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis源码中zset(SortedSet)的结构体如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+1*0*1+9*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BDRedQ2dNo4Wbjx3XtpcobIGnNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说一下Redis的常用数据类型？"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SiNhdWIFho2njgxEjmYcwPLcnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Sn8EdGnnVoeMK9xDiD4cE1XknHf": {
+   "type": "image",
+   "align": "",
+   "src": "e0d264b32eba52565165e3a8.webp",
+   "width": 861,
+   "height": 691,
+   "caption": {}
+  },
+  "EWEedZv5UozB8CxelVIcW1UenRF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "docker exec -it redis redis-cli"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "MBvNdYnMkoFvczxFN9zcJivnnpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SUNION key1 [key2]                                 返回所有给定集合的并集"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QWkYdv7Sdotgmcx3RmQc6kHOnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZINCRBY key increment member                              有序集合中对指定成员的分数加上增量 increment"
+   },
+   "runs": {
+    "0": "*0*1+7*0+26"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VXD6d7KzkoidLYxW34McTehMn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如何解决并发环境下双写不一致的问题？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AksJdiVfHohNcAxTqrycqp8nnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先写数据库再删除缓存，如果删除缓存失败了缓存也就不一致了，那我们改为：先删除缓存再写数据库，如下图："
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "Cw9Dd0foiov4nNx4owpcHwkknuf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 回顾复习"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DeRrdQBJboMJ7axEz04cThJSn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis的SortedSet底层的数据结构是怎样的？"
+   },
+   "runs": {
+    "0": "*0+6*0*1+9*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Gq1hdVjIYowIGJx15aTcbwimnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KgIBd4Jh7oncEdx0Vu4c5tgPnYe": {
+   "type": "image",
+   "align": "",
+   "src": "b001ecaede434768ede9a0bf.webp",
+   "width": 1421,
+   "height": 256,
+   "caption": {}
+  },
+  "QyxMdSqMBoB5oZxgBxdctMQ5nwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BkU4dWZiro0OfsxWFYjcWucUnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "考察对Redis基本数据类型的掌握，要清楚每种数据类型的特点及常用的操作方法（增、删、查）。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "CvEwdKRjQoEvU2xihp2csSHWndb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "延迟多长时间呢？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "DRvTdnqoZo4NO4xhkuocArkcnlh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "节点可能包含多个指针，指针跨度不同。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "DbFDd5oFoopu6bxhdnMckMuFnUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们理解使用分布式锁解决双写不一致的方案："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "LWV2dpXrdobxiVx0CBLc9O2Ansb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步程序解析消息内容写入redis，写入redis成功正常消费完成，消息从mq删除。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "SWoodgVgboCU7Hx65kSch2Y2n1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程2将旧数据写入缓存"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Uc6HdKMnTogIinxw7nuc1fNonZc": {
+   "type": "image",
+   "align": "",
+   "src": "6c90101258b025672c593a48.webp",
+   "width": 1045,
+   "height": 944,
+   "caption": {}
+  },
+  "JtMJd6v4WoBoJJxZCltcknPDnFh": {
+   "type": "image",
+   "align": "left",
+   "src": "7b410dfa99809b74647e7653.webp",
+   "width": 486,
+   "height": 214,
+   "caption": {}
+  },
+  "OVrxdoG3zoQHnJxRRbZcHLcxnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SkipList（跳表）首先是链表，但与传统链表相比有几点差异："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "SHGGdF5qBosOnDxIhnccMrO7nDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WKaVd2snvobrFxxTqJ1cotHHn0d": {
+   "type": "page",
+   "children": [
+    "Ji1od2sCXowzAsx6IfgcA4jgn9b",
+    "IsY3d6WezopWgPxX271cN4Linqi",
+    "PvzPdr940oZ7bVxJ4lRchM34nch",
+    "Xkk7docQVojL9rxCGjKc6uZvnbb",
+    "V8dGdj1Lkop0HUx3ziBctp9LnHb",
+    "Rx18dWGANogdeZxq59acJr4Ynxd",
+    "ZBg6dHsZhoXhifx2dgQc0K11nOh",
+    "HMObdbwldoSDvFxPUV1c5zkjnOf",
+    "MzR5dPtwaoMp2XxTulLcLL3RnCe",
+    "RC51dvQx3o7Q8lx9npIcSa1Ince",
+    "QyxMdSqMBoB5oZxgBxdctMQ5nwd",
+    "CwnIdXRRbocoySxyeV8cQZAinof",
+    "V6x3dJgD2oMoJxxR1TfcQr2cnqg",
+    "AIsNdb1x6olC8dxFpD2cSHcCnN9",
+    "MVipdXlykodvdkxBRx4cfqOmnpg",
+    "K7QvdMJ2mogfASxoyceca8YonKc",
+    "UoE7diehqot21exNxswcg8BPnkd",
+    "BtUhdJnDnoF2bVxE14Bc4pivnrg",
+    "D6rddPGWUo4X8mxbZj9ckBbbnId",
+    "VgHndH3ABoeEo7xBmCvcaCoZn2c",
+    "CyosdDG9EomfATxi3V2cbpawnxh",
+    "NVimdRxX9opdALxsZ4icFYn5nSh",
+    "TNfodYYGRoQPSqxM9nFc8KpynPT",
+    "QoXrdqtZooMdA4x5qnWcvvbQnle",
+    "VoJwdqxYkoewmqxCDSzcYPu2nUe",
+    "E2IJdmuGWoK48HxRyYtcOMijn5d",
+    "JP7GdlmqLouNk1x2W0Jc4JLNnwf",
+    "QO5RdL6dSoTwxTxtRr8caRuPnUe",
+    "RB9gdD8iiohrDfxe4J5cq40Yn9d",
+    "N5xNdMkVnohjz2xEZdwcUQWsnld",
+    "VXD6d7KzkoidLYxW34McTehMn2g",
+    "SizrdPeIgoPNjPxf80Zcpc0snLh",
+    "APTIdA18Cof8yexxiQrcrOE3nSd",
+    "Daepd4M6RoUAIkxs035cUfz3nBA",
+    "YvntdPVNPoP2r2xPRMEcHZFUnwf",
+    "PKVYdub2BoEfJkxlzgQcEw3xnFi",
+    "AaUedTOpfoAhlhxqqEDc2tmMnj6",
+    "AA4fdgSiTo7MuZx0KrdcQVl9nsg",
+    "Iu4QdvFoYooTQbxO7nOcch5qn2f",
+    "Z4FZdQ2t4oUM5Xx6OPUcEBezngd",
+    "Sn8EdGnnVoeMK9xDiD4cE1XknHf",
+    "P9bIdnHQDoBKQvxJHB9cLFAanch",
+    "Tz7ddRaezoXTjGxVtRpcgMfonZd",
+    "DisMdL6cmosRk6xQhRxcBlpLnPs",
+    "KgIBd4Jh7oncEdx0Vu4c5tgPnYe",
+    "KRXmdLpWMov90axBcjmc01o5nJd",
+    "FJ0VdVFxyonQ02xqzJ8csNevnKg",
+    "IZ30dQDEqoCmJDxCnYXcvdGKnKc",
+    "IqzDdH1uUoO1aCxnSBpc0hBPnAf",
+    "AIcgdyZv7oVMNhxfa6icc2EDn5e",
+    "ZOwOd6Mdko30LSx6VpdcSjoOnWh",
+    "HsgidOG0OogCQsxpNuzcRSc0ntb",
+    "EWEedZv5UozB8CxelVIcW1UenRF",
+    "O14DduG3PoFMHTxf2oOc8uBPnLh",
+    "PzTHdBdFlofvBexMkbrcYkgJn1f",
+    "RlkfdnxRDoKjKxxOHqwcBncLnAe",
+    "SvNEdGe2xoQmdwxd9fXc24UWnTe",
+    "P7V0dgCD2ouMDsx6T76cZfGzn1b",
+    "DbFDd5oFoopu6bxhdnMckMuFnUd",
+    "Sx4fdfoUsovhpfxBkxEcTwaGnB2",
+    "FqXidx56qo6yUmxccaxcFMsKn5e",
+    "MxFddbRfWoUt0UxOWsYcNiwenqW",
+    "SSJ3dJ1xuoowbVxGgFtcrwFhnyb",
+    "UK0FdC3Uxogy1nxiPUJczvPUnvd",
+    "O5tIdu4TCoBgDbxeerIceD7rn6b",
+    "CWbyd7ka7oje6zxJgzUcsQEznlb",
+    "Z8bCdlsOmowMO1xawLec5yjFnAg",
+    "SyVwdnyjlooV2txyLH9cCmxKnYd",
+    "X9t0dpvHNo4WktxQRUycbADYnch",
+    "UP7AdK1RToPt2Nx23s9cE0XTnUg",
+    "EhZ6dZbNhogS55xBU27cPNmOnvd",
+    "AksJdiVfHohNcAxTqrycqp8nnOg",
+    "JPbHdsPKQogEDRxElzCc13wDnrg",
+    "YV1SdnqL1ojOQ4xEXfsc2NCxnYf",
+    "OBYpdwUOKo4ZIXxsLZyctTyUnxf",
+    "X9oedhlgLoQGhcxdjXRcMiDMnJc",
+    "B6qed0u1QooGSYxpvGycMMBon0e",
+    "NusUdUkeYoKbZ4xRpgxcf5yfnpd",
+    "SiNhdWIFho2njgxEjmYcwPLcnQh",
+    "E3L7dwbNVo9ovKx5YKJc5dFnntb",
+    "Uc6HdKMnTogIinxw7nuc1fNonZc",
+    "AJUJddAEQonCTJxxMx7ciLbqnNe",
+    "U3JWd3K6HonAHpxmdfJchquOnlW",
+    "J3ahdPg7qoLnW1xGM4Mc0TWanaf",
+    "MhIBd0J8aol8OBxVnWHcOuyMnke",
+    "SWoodgVgboCU7Hx65kSch2Y2n1c",
+    "P1C6dsrk7ormDGxvq3ecHKMKnBb",
+    "LXDldmVgoomk8txtRvgcyspCnHh",
+    "If38dOlZFoFv0bxy7VbctkVgnZb",
+    "UKmFd0mRNodnu0xdCwycxuQlnAf",
+    "YG49db1zroIuWLxf7lOcgoQunLh",
+    "PKJMdZoe5on5QHxexrPc37Sbnxh",
+    "CvEwdKRjQoEvU2xihp2csSHWndb",
+    "ZhXndoFNfoQadPxoEHocS7vYnae",
+    "KkobdJmR9o1vEJxKZs6cjXcCnKc",
+    "O5xsdiMoGoq84uxnIrccl5XInqc",
+    "QIZUdJKwpoDbgUxllkxcXmqxnKd",
+    "GphXddDKMoonihxoSi8cbyShnYb",
+    "FOeEd8mNUo3epKxXEWncv4uvnfb",
+    "Cf8cdWYNDoBw8Txchs1ckHDBnzb",
+    "SWijdu8YUoFz4hxzANJc5McWnUk",
+    "ButYdM6EZonvr7xA8WTcbRnvnjh",
+    "BGJKdYFOJovQpjxYQK2cWPT5nve",
+    "LWV2dpXrdobxiVx0CBLc9O2Ansb",
+    "I7xDdj2AFoVX0ExgnlncTUQhnlX",
+    "W8xOdotyFocCD3xbUuCcrCl8nOc",
+    "XolSdPTacoTT9yxmENCccDtdnmh",
+    "HTU9dJD8FoMHP1x9tW7cXdb5nSf",
+    "Dj9Ed9S7SoY7XuxXg9ycW8yWnzb",
+    "QGPOd7GmwoMuMAxBN5KcDlsyn6f",
+    "NiFMdyEVgoy0ApxtDJfcUTSrnFf",
+    "WesTdT47xozjb5xFvnVciZJBngd",
+    "CXoDduTRZoydpnxaDCOcrAgjnVd",
+    "Rit1dkyOvoKPsTxHv8scfGqrn4c",
+    "OVm8dhHZdotKlWx27uycMVpCnQK",
+    "OPEgd2JIPoqg1QxotOicNf7InPb",
+    "QiItdG6rdoodMfxtyaRcMkimnle",
+    "R2XtdVgQEohLY3xuzaicgDM8nDg",
+    "Dm0cdeS0DoZZgRxH2KwcWehznff",
+    "AuN5dDWvmoOEwVxTeiNcvTlvnwb",
+    "CNnIdfUwVo8ylkxQv3IcPWtLnZg",
+    "FbxSdiDJgoP0fUxKsyycJ0V4nJc",
+    "No0PddxoVozO4xxChaacxIp3ncb",
+    "Zo8zdVqYsoOItHxAqcUcyQMQnJQ",
+    "ENATdv16PoUMoCxNv2Fc3Hl4nob",
+    "P7w5dY3fGoaCS6xUwEYcwSBrncg",
+    "FC2Kd73HYo7MLYx23VbcMOPbnLh",
+    "W9ksdZejkomiryxaAVbcOZcfnjd",
+    "BkU4dWZiro0OfsxWFYjcWucUnYf",
+    "Gq1hdVjIYowIGJx15aTcbwimnaf",
+    "IUiads6Nqo4yCOxT1QEcN7oVnsf",
+    "MhPgdzmP6o2ng9x6GdHc3cHHnMf",
+    "Cw9Dd0foiov4nNx4owpcHwkknuf",
+    "WlDpd4IZFodbuLx5oOOcow8Snxc",
+    "H4s6dvASxoBmwTxPMdbcqrYenxb",
+    "KhGcdVaMfoSmVOxTjbAcweJunoh",
+    "PAWUdpEthoPdXNxMOZpcx9enn9b",
+    "OXP4dlFv7oYw2exo5QJcBZiBnoe",
+    "W9sUdZh0hoGWi1x4X6Bcxu3Unbb",
+    "TfrEdL4wdof00ExxGGscET8MnFc",
+    "QacydlbRvoPLEMxffehcpOKHnDd",
+    "EW9tdRbDJoQnAPxhc3vc4Grpn0e",
+    "QoEEdRfo5oSDtkxIeiGctbh5nJd",
+    "DOQRdjPfwoE5INx873UcPTDLn9c",
+    "UeRsdvSBvoGbWsxQE7TcKXvhnHd",
+    "WsDddASFSokKR2x46J0cGZdlnPg",
+    "UPNAdpIUQohCwMx4OXVc5t0An9e",
+    "Mkvfdyk69ozPtWxh7fWc1vDdnYg",
+    "WVB6d5HhRo0HTYxl52gcuIuJnIL",
+    "OnTldnbr1oeaMExPfMrcf1IqnBg",
+    "XrOqdFzNDoNgWjxZDfNcGeh9nHb",
+    "ZDrXdGlMDosRmTxpFUVc2QAMnsd",
+    "MVIrdNJ3HoewlpxVXNGcyeQWnCf",
+    "I97gdaNQWodVu1xkp9xcBjXLndh",
+    "Y3FqdNfsnogzhFxi6WCcUXXCnt3",
+    "TniBdO42RovaWNxm0VGc68dNnCd",
+    "LF04dq594o2oYpxOWntcUrOnn8d",
+    "KSuOdiQsloBaDRxX6PtcerV6nnh",
+    "R6McdDRyFolT78xSJlXcW1aHnSb",
+    "M8CndiJ3LouRQxx9cBacjGoHnwg",
+    "S9Z1daQDaolUmXxTY30cZDq6nFb",
+    "MBvNdYnMkoFvczxFN9zcJivnnpf",
+    "XChUdaBUsoOXO4xmHkhcg7uInWc",
+    "QdW1dltWSoSPEoxtykScne1enof",
+    "U85wdtWGYoUNFNxVZAocxwrnn0c",
+    "JtMJd6v4WoBoJJxZCltcknPDnFh",
+    "OPQvd0b2Uoax3jxbGhTcyNFnn6d",
+    "Vd6MdNX7noTvVzxh96PcdBi7nCe",
+    "QWkYdv7Sdotgmcx3RmQc6kHOnkd",
+    "S57UdVzmGoDS0gx9Hz3crBqUnZc",
+    "NctadNDOloiuNrxDbrbcsEp1nbc",
+    "BCxod2ORiot1khx0wgZclQhwnyb",
+    "Gb7jdouuDoId5fxBTWgcPNU6nyb",
+    "QHQ9dtfYBoU7tRxI6J6cXShQnQc",
+    "NFRadpMjaotwurxZrn2cNTZRngc",
+    "NwYEd2M8woyydbx5k2HcJS78n4d",
+    "LrMbd6TsZo7ms6xjtW8cE3ZPnof",
+    "Yv8Td97q7onEzsxNHGuc5osZn5d",
+    "BDRedQ2dNo4Wbjx3XtpcobIGnNd",
+    "DKWLdxMjLo84nqxLqI7cH6I8nng",
+    "BgKod8Q3zobFugxcRkTceAZMnpg",
+    "PWRTdPx1worw98xh6GfcIZ02n8d",
+    "ZWFYd1hE6oHSTmxLfpocmNsznzh",
+    "PKc6dvYDwonTpixTXJ1cYaP9njd",
+    "VsC9duS9LorEIrxYe7XcrVHTnVh",
+    "Bskad5Fp5oFpDMxCapGcjgZ0nVe",
+    "OVrxdoG3zoQHnJxRRbZcHLcxnxc",
+    "K6qcdGXL7oOdk3xiQsrc0GDynkq",
+    "DRvTdnqoZo4NO4xhkuocArkcnlh",
+    "UWDVd61gioNF6mx5ySwcxkImnNd",
+    "G5nRdqfrJo4HAExVnQ8c95mlntf",
+    "QZKSdjZApocZGDxEsfXcikB2nmh",
+    "AhY3dl84yo0UrgxtOFCcGprqnHc",
+    "WIUsd1cOooRoldxXyurcC1WGnae",
+    "OXQodDbLpotJIZxVJnZcNCY7nCe",
+    "MuofdVsw5oDCgdxeURCc7t4snfx",
+    "Am6id7rUro2UeZxnIuLcIg7kn7c",
+    "J7nQdN7H5o6Un9xlmoUc6MN6nmb",
+    "S4h5doU7Eovov5xFyeXcAgg1nUd",
+    "P7nndX70GoRAMExCsn6czAOPnle",
+    "Nv93dgOTzooSK6xCmGNczDHxnBo",
+    "VDtfdLX5ao2xeDxyC9ZcvamYncg",
+    "KmabdPJjVo7HiDxDud3cqWvpnnh",
+    "JPIFdnmzRorFhrxwrgecIDsenby",
+    "SHGGdF5qBosOnDxIhnccMrO7nDc",
+    "S2qPdQvqLo3lFvxLyAYcNneKnOf",
+    "KGssdhwWioP0XHx5cwtcUiZ5n2b",
+    "UPHhdOl9oo6UpuxNRmLc1vNXnEV",
+    "SvNAdFZcToXuGCxHXTJciE0wnxb",
+    "ASlJd0fOGobTRdxwTZ0coOOonce",
+    "Gx9sdb1qooqm4ux3d0DcfxPwnwe",
+    "VPMSdCsIao0d9Uxe5wxc88IHnoh",
+    "QqmQdXPNhobMDRxUXdpch5CsnM7",
+    "SeQIdTVr2ow4ohxwv0tciyZHn2b",
+    "QAOSd6ULioMtakxhl4jck3SCn9W",
+    "C2OPdbLOfosQ2Ux61HZc4yUFnRb",
+    "DeRrdQBJboMJ7axEz04cThJSn4f",
+    "L07MdYiRyoz7SgxRslscLXEsnZc",
+    "BmH6d1wEyoFwx3xA944cX37Pn1g",
+    "AAzadAFb3omOImxn79Fc4LiOnbn",
+    "LOBIdMIBVowHzxxatJ4c1tIPnbg",
+    "PYundiuDYoAHWUxHoH6cp73FnLf",
+    "ZacMdZfUto4xTXxs9HrcqJ21nVk",
+    "Ls2pdN9HUoGiIGxbdJJcpvEancg",
+    "Cr8EdbCryoe8T1xI6TxcKPRxngd",
+    "Y4MLdy8hzoieSExU1S3caqjknkd",
+    "F6PFdM7vGodsqexSkEIcAzdBnec",
+    "C7G3dQ0LAodLj8xpq4qcqJeNnsf",
+    "AcnTdX3VKohP8zxoRYEcKissn4R",
+    "HoYFdJkQLo3gFCxrP5acEkbhnic",
+    "FtiudGiQ0oo4ssxtAhrcOPygnsf",
+    "GU14ddsi2opB4xxmyEHckCmOnGh",
+    "NOYddIZumonnnlxnh5dc0p8dnpe",
+    "HCRYdolT1oCNwKxKv9scyMIZnnd",
+    "LfJhd5ckxo9MWYxCyDCcxBGRnth",
+    "S3KhdJZtbokNYhxy2Tbc7FjWnUb",
+    "GJHbdsXXxo60BuxXRbJcuZUNnvd",
+    "Jx0mdI9QjoIaWMxsbsOcXiNangK",
+    "X1HPdEJC5oPsVLxndBgcBRQUnYb",
+    "DzzBdEPr4oPdiUxSx1ncsFLRnAd",
+    "A84yd9YPwof0gzxASIkcRpu6n2d",
+    "CwQ4d3dPDoJsLwxHwNgcdHiNnce",
+    "MoE2di1YPo8PSExxOOIcUyRinyb",
+    "UenndEV5ioQ7Aqx1kUjcjHKtn2f",
+    "WeGKdZ2kSofgMYx2yUqcuK6JnVc",
+    "C70qdZt7Qowt0mxN7rycFwa7njc",
+    "XUtWdM1CDou9OfxxbuMc6WFDnye",
+    "IFLYdNu9bockryxnvKhcgHOznZc",
+    "JugMd3M1NoyZP1xfk3BcqMHRnad",
+    "EbUadeL2Go3ewMxyvyncAbODnSe",
+    "Qn0wdDlHroQv87xxHKDc3Y8Bnye",
+    "QFgudfHnuoFVRlxBbHecjGo7nid",
+    "IuJEdISYYoJgv1x4nu0cyfd0n5e",
+    "DjhFdMVe1ogZ4Bxe0aWc2cgSnXc",
+    "Ke8wdHlmuomBB9xs5CKc8mgVnAi",
+    "Kcw5dO8EvoE8aAxwTIdclC5snez",
+    "KhkjdJSHTookbsx4p3TcSFFTnPy",
+    "N83wdmjSVolWxIxY2uWcrdGKnfd",
+    "KqNPdhCo3oCpGlxvSlxc93vynZb",
+    "Dx61d4plIoEvSSxYYCQcIwnnnKe",
+    "OK3KdTD8XoAGhuxfjiUc0zmKnEc",
+    "EkEod9oC4oeXEYxJcOgcZHFPnfd",
+    "TJIQdFGbGoUzS6xAGLacCsoknNh",
+    "FK5udJ1yyoGfpixaXFEcQnM5n7c",
+    "J9PidDTsnoFAFrx6GDhc4ZhEn0g",
+    "MwNYdy8HfoYsX4x53khcXH2NnNd",
+    "VAIZd0cKzoTkJsxepj1c5VCUnfh",
+    "GWHCdkWv3os9w5xkmKBcrZF2nRh",
+    "Jzwzd2gZVo6kIzxHeopc2uH5nib",
+    "ZMoXdECmsoPbqoxwAUkcY2Ownkg",
+    "KdRYdg9zxoDgGfx2aYEcD1Y5nEb",
+    "TbvSdP40loQAdQxhIqPcWiFbnqb",
+    "Y7PmdouKBoz8mRxa3LXcdR9CnGe",
+    "LiKJdt4heoYzbRxKQYcc56QznQb",
+    "NkjjdHBl7oBencx7QPacmhJin8f",
+    "IDvydqNtHoc18yxaZsucPJYkntL",
+    "Asxzd0WZDo1sdbxZsvgchDkInWg",
+    "HJfWdzknuopzxAxGyKtcn64Wn7d",
+    "WEmZdFoRxoLpDyxzGYVcPvDFnjd",
+    "JpzudspgQoicIYxVYlZcm94Tnhh",
+    "BFdTdavQsopKPcxsRUScrcDany6",
+    "QkTadKneioEit9xv3IncNLinnxg",
+    "CA8hdgjqToKu2ZxpHkscFNL0nHg",
+    "KLucdhkYYoyydwxsMelcj0tfnwd",
+    "WuV6dFNI0oXcvuxUvhfcYGu0nNd",
+    "FwXidPWoso1F4HxsA76cCp12ntf",
+    "UGf1daIdtoeVZ6x5ZOvcKRuwn7g",
+    "TeFHdCf7CoXtBsxZI97cMfoSnNf",
+    "EevydOvfmonrAGxsfFGcDoDPnjc",
+    "U5C7dsURIof9zBx4PlhcSLXqnEb",
+    "BP8Od7tDCoBUrCxQPYLcU5mvn1d",
+    "StiadO9Z6o1sKGx8xEPcDtNanhf",
+    "BAKNdgeDUo8Bunxj4PQcb0M7noe",
+    "MOC5dPLA9oKMkPxCT5zcEdFZnif",
+    "KelDdfFz3olurdxNYf3coHTRnqc",
+    "AOEQdxILBo12mhxgKo6cTRUDnSc",
+    "Vl68dKp2doHzkQxfoB7c333xnm6"
+   ],
+   "align": "",
+   "text": {
+    "0": "Redis自学内容"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "C2OPdbLOfosQ2Ux61HZc4yUFnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CwnIdXRRbocoySxyeV8cQZAinof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们分析造成缓存不一致的原因："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "E2IJdmuGWoK48HxRyYtcOMijn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1先写入缓存X，当去写入数据库X时网络卡顿"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "G5nRdqfrJo4HAExVnQ8c95mlntf": {
+   "type": "image",
+   "align": "",
+   "src": "0bd831c1195bfc0ae8a62a2b.webp",
+   "width": 997,
+   "height": 611,
+   "caption": {}
+  },
+  "QoXrdqtZooMdA4x5qnWcvvbQnle": {
+   "type": "image",
+   "align": "",
+   "src": "f7cddb134346362f1868ddc8.webp",
+   "width": 1045,
+   "height": 804,
+   "caption": {}
+  },
+  "TniBdO42RovaWNxm0VGc68dNnCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集合(set)：无序集合，没有重复元素"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "O5tIdu4TCoBgDbxeerIceD7rn6b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public void updateItem(ItemDTO item){\n    //获取分布式锁\n    //修改数据库\n    //更新缓存\n    //释放锁\n}"
+   },
+   "runs": {
+    "0": "*0|5+2c*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PWRTdPx1worw98xh6GfcIZ02n8d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List：有序、可重复的字符串集合，适用于消息队列和发布/订阅系统，常用命令：LPUSH用于从列表左侧添加元素，LRANGE用于获取指定范围的元素。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VsC9duS9LorEIrxYe7XcrVHTnVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Sorted Set：有序的字符串集合，每个成员关联一个分数，适用于排行榜和按分数范围获取成员，常用命令：ZADD用于添加成员及其分数，ZRANGE用于获取指定范围的成员。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+23"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Zo8zdVqYsoOItHxAqcUcyQMQnJQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边尝试回答面试题："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "If38dOlZFoFv0bxy7VbctkVgnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线程1先删除缓存，再写入主数据库，延迟一定时间再删除缓存。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "PYundiuDYoAHWUxHoH6cp73FnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就需要给大家介绍下，Redis中对于过期键的过期删除策略："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "VDtfdLX5ao2xeDxyC9ZcvamYncg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "13的下级指针跨度为1，因此目标元素是14，刚好与目标一致，找到。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "Kcw5dO8EvoE8aAxwTIdclC5snez": {
+   "type": "image",
+   "align": "left",
+   "src": "0780bfa64e0e5632effd66dd.webp",
+   "width": 711,
+   "height": 408,
+   "caption": {}
+  },
+  "Qn0wdDlHroQv87xxHKDc3Y8Bnye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每次默认只会随机扫描20个key，同时删除这20个key中已经过期的key。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "EbUadeL2Go3ewMxyvyncAbODnSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认每秒运行10次会对具有过期时间的key进行一次扫描，但是并不会扫描全部的key，因为这样会大大延长扫描时间。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "EkEod9oC4oeXEYxJcOgcZHFPnfd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当大量插入到Redis，但内存空间不足时，Redis会如何处理呢？"
+   },
+   "runs": {
+    "0": "*0*1+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KqNPdhCo3oCpGlxvSlxc93vynZb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 为什么需要内存淘汰策略"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "OK3KdTD8XoAGhuxfjiUc0zmKnEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过惰性+定期删除，能不能百分百避免过期key没有被删除的情况？"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZMoXdECmsoPbqoxwAUkcY2Ownkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在64位操作系统中，如果未设置或设置0，代表无限制。而在32位系统中，默认内存大小为3GB。但是实际生产环境下，一般会设置物理内存的四分之三左右。"
+   },
+   "runs": {
+    "0": "*0+1p*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C70qdZt7Qowt0mxN7rycFwa7njc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果删除操作执行次数过多、执行时间过长，就会导致和定时删除同样的问题：占用大量CPU资源去进行删除操作。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+5*0+1*0*1+6*0+g*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IDvydqNtHoc18yxaZsucPJYkntL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于这些策略各自的含义，我们还需要一点前置知识的铺垫，这里我们可以看到两个名称：lru、lfu，他俩是什么意思呢？"
+   },
+   "runs": {
+    "0": "*0+14*0*1+3*0+1*0*1+3*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J9PidDTsnoFAFrx6GDhc4ZhEn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于这种问题的解决，就用到了内存淘汰策略。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KLucdhkYYoyydwxsMelcj0tfnwd": {
+   "type": "image",
+   "align": "left",
+   "src": "8bed950a408f5502f3a6c0f6.webp",
+   "width": 722,
+   "height": 255,
+   "caption": {}
+  },
+  "WeGKdZ2kSofgMYx2yUqcuK6JnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定期删除，顾名思义，就是每隔一段时间进行一次删除。 那么大家想一下，应该隔多久删一次？ 一次又删除多少过期key呢？"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "Asxzd0WZDo1sdbxZsvgchDkInWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "他们的学名叫做：数据驱逐策略。 其实所谓的驱逐就是将数据从内存中删除掉。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+6*0+7*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FK5udJ1yyoGfpixaXFEcQnM5n7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有一些已经过期的key，定期扫描一直都没有扫描到它，而且这些key也一直没有被使用。 那么它们就会一直在内存中存在。同时继续向Redis不断插入新数据，最终造成内存空间不足的问题。"
+   },
+   "runs": {
+    "0": "*0*1+2i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y7PmdouKBoz8mRxa3LXcdR9CnGe": {
+   "type": "image",
+   "align": "left",
+   "src": "6d9a47bb54af2a0fbcecc002.webp",
+   "width": 336,
+   "height": 513,
+   "caption": {}
+  },
+  "CwQ4d3dPDoJsLwxHwNgcdHiNnce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "惰性删除对CPU友好，对内存空间不友好。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Ke8wdHlmuomBB9xs5CKc8mgVnAi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当然是可以的，只需要修改redis.conf中的hz参数即可。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+a*0+2*0*1+2*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JugMd3M1NoyZP1xfk3BcqMHRnad": {
+   "type": "image",
+   "align": "left",
+   "src": "5f0d705d84bca46ba0664397.webp",
+   "width": 320,
+   "height": 691,
+   "caption": {}
+  },
+  "KhkjdJSHTookbsx4p3TcSFFTnPy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于hz参数，官方建议不要超过100，否则会对CPU造成比较大的压力。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "BAKNdgeDUo8Bunxj4PQcb0M7noe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "同时用于缓存和DB持久化，使用volatile。如商品详情页。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "HJfWdzknuopzxAxGyKtcn64Wn7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "lru：Least Recently Used，它是以时间为基准，删除最近最久未被使用的key。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+n*0*1+2*0+8*0*1+2*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DjhFdMVe1ogZ4Bxe0aWc2cgSnXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认每秒扫描10次，对于这个参数能不能手动调整呢？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "TbvSdP40loQAdQxhIqPcWiFbnqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当客户端执行命令，添加数据时，Redis会检查内存空间大小，如超过最大内存，则触发内存淘汰策略。"
+   },
+   "runs": {
+    "0": "*0*1+1b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N83wdmjSVolWxIxY2uWcrdGKnfd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 内存淘汰策略"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QFgudfHnuoFVRlxBbHecjGo7nid": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果这20个key中过期key的比例超过25%，则继续扫描。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "VAIZd0cKzoTkJsxepj1c5VCUnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么现在有的同学可能会想，那我把内存空间设置的很大不就可以了。 ok，你可以把它设置的大一些，但是怎么设置呢？"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "AOEQdxILBo12mhxgKo6cTRUDnSc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "根据超时时间长久淘汰数据，选择选用ttl。如微信过期好友请求。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "MwNYdy8HfoYsX4x53khcXH2NnNd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 最大内存参数配置"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BP8Od7tDCoBUrCxQPYLcU5mvn1d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.2. 不同策略的使用场景"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "MOC5dPLA9oKMkPxCT5zcEdFZnif": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "存在冷热数据区分，则选择LRU或LFU。如热点新闻，热搜话题等。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "KdRYdg9zxoDgGfx2aYEcD1Y5nEb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 策略详解"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QkTadKneioEit9xv3IncNLinnxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "知识小贴士："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BFdTdavQsopKPcxsRUScrcDany6": {
+   "type": "image",
+   "align": "",
+   "src": "cf9f3f674dd73528b5f6062e.webp",
+   "width": 1185,
+   "height": 410,
+   "caption": {}
+  },
+  "JpzudspgQoicIYxVYlZcm94Tnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那理解了lru和lfu之后，我们再回来看这三类八种内存淘汰策略各自的机制。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "DzzBdEPr4oPdiUxSx1ncsFLRnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据刚才的学习大家可以发现，不管是定时删除还是惰性删除优缺点都非常明显："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "MoE2di1YPo8PSExxOOIcUyRinyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那现在有没有一种策略，能够平衡这两者的优缺点呢？  因此出现了定期删除。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "UenndEV5ioQ7Aqx1kUjcjHKtn2f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 工作机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "A84yd9YPwof0gzxASIkcRpu6n2d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定时删除对内存空间友好，对CPU不友好。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Dx61d4plIoEvSSxYYCQcIwnnnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习完过期删除策略后， 大家思考两个问题："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "WEmZdFoRxoLpDyxzGYVcPvDFnjd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "lfu：Least Frequently Used，它是以频次为基准，删除最近最少未被使用的key。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+p*0*1+2*0+8*0*1+2*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KelDdfFz3olurdxNYf3coHTRnqc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "每个key被访问概率基本相同，选择使用random。如企业内部系统，访问量不大，删除谁对数据库也不会造成太大压力。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "UGf1daIdtoeVZ6x5ZOvcKRuwn7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于这两个问题，来给大家做一个一一解答："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "X1HPdEJC5oPsVLxndBgcBRQUnYb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 定期删除"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GWHCdkWv3os9w5xkmKBcrZF2nRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改redis.conf中的maxmemory  来设置最大内存。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+2*0*1+a*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IFLYdNu9bockryxnvKhcgHOznZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以定期删除最关键的就在于执行时长和频率的设置。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "NkjjdHBl7oBencx7QPacmhJin8f": {
+   "type": "image",
+   "align": "",
+   "src": "18155272843efac16f14a743.webp",
+   "width": 862,
+   "height": 420,
+   "caption": {}
+  },
+  "StiadO9Z6o1sKGx8xEPcDtNanhf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Redis只做缓存，不做DB持久化，使用allkeys。如状态性信息，经常被访问，但数据库不会修改。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "TJIQdFGbGoUzS6xAGLacCsoknNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举个例子："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "TeFHdCf7CoXtBsxZI97cMfoSnNf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4.1. 策略设置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XUtWdM1CDou9OfxxbuMc6WFDnye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果删除操作执行次数过少、执行时间过短，就会导致和惰性删除同样的问题：内存资源被持续占用，得不到释放。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+5*0+1*0*1+6*0+g*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Jzwzd2gZVo6kIzxHeopc2uH5nib": {
+   "type": "image",
+   "align": "left",
+   "src": "9715d9a2979a22ca4ec25546.webp",
+   "width": 711,
+   "height": 123,
+   "caption": {}
+  },
+  "LiKJdt4heoYzbRxKQYcc56QznQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Redis中默认提供了三类八种淘汰策略。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FwXidPWoso1F4HxsA76cCp12ntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刚才已经为大家介绍完了redis中的八种内存淘汰策略，那么此时大家可能在想，这些策略我应该如何设置？何时来选择哪种策略使用？"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "CA8hdgjqToKu2ZxpHkscFNL0nHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于LRU和TTL相关策略，每次触发时，redis会默认从5个key中选一个符合条件的key进行删除。如果要修改的话，可以修改redis.conf中maxmemory-samples属性值"
+   },
+   "runs": {
+    "0": "*0+2*0*1+3*0+1*0*1+3*0+1i*0*1+a*0+1*0*1+h*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EevydOvfmonrAGxsfFGcDoDPnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "redis默认使用noeviction，我们可以通过修改redis.conf中maxmemory-policy属性值设置不同的内存淘汰策略。"
+   },
+   "runs": {
+    "0": "*0*1+j*0+9*0*1+a*0+1*0*1+g*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IuJEdISYYoJgv1x4nu0cyfd0n5e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 参数配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "WuV6dFNI0oXcvuxUvhfcYGu0nNd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 生产环境下的策略设置&选择"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "U5C7dsURIof9zBx4PlhcSLXqnEb": {
+   "type": "image",
+   "align": "left",
+   "src": "13ac677b0ede09225dd1c881.webp",
+   "width": 682,
+   "height": 302,
+   "caption": {}
+  },
+  "Vl68dKp2doHzkQxfoB7c333xnm6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

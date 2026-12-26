@@ -1,0 +1,5135 @@
+{
+ "page": "ZYnIdDTRTodNxfxFfERcopHVnhe",
+ "blocks": {
+  "Hexpd6qhaowuWmxVLBWc9AQwnrg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    listener:\n      simple:\n        acknowledge-mode: auto # 自动ack"
+   },
+   "runs": {
+    "0": "*0|4+1c*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NFgydq6kloUVTyx5RSXck0KYnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置持久化后在队列列表会有一个\"D\"标识"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "CaeIdKXKcoBtlZx2zkhc02tbn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " RabbitMQ 的 Java 客户端（Spring AMQP 底层基于的 amqp-client）本身支持自动重连，建议直接开启，能覆盖很多瞬时网络抖动的场景：  "
+   },
+   "runs": {
+    "0": "*0+1j*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XBmMdxRnmoF2ULxLdlQczKvAnPd": {
+   "type": "image",
+   "align": "left",
+   "src": "4a4d2ee06bfe564999d99504.png",
+   "width": 274,
+   "height": 204,
+   "caption": {}
+  },
+  "SXS7dmKfLonPEXxny5tcA8Lrn6f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 生产消息可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "TUzWdrUzcohgMdxFj2TceEhinfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "delivery_mode=2 表示持久化"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "UjYGdrrjGoXh6gxiAUhc9UQRnug": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息接收后处理过程中抛出异常"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LVC6dra21oZamUxkS0TciRJDnNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重试达到最大次数后，Spring会返回reject，消息会被丢弃"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "MBpFdJI0hoZ5gBxIgBIcsuBgnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了确认消费者是否成功处理消息，RabbitMQ提供了消费者确认机制（Consumer Acknowledgement）。即：当消费者处理消息结束后，应该向RabbitMQ发送一个回执，告知RabbitMQ消息处理状态。"
+   },
+   "runs": {
+    "0": "*0+32"
+   },
+   "styles": {}
+  },
+  "H5n9dHpwAos1fvxzTL2cJtWYncb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "none：不处理。即消息投递给消费者后消息会立刻从MQ删除。非常不安全，不建议使用。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RsIedP7jHoh7a2xHkO2cojNwnnu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步，测试代码："
+   },
+   "runs": {
+    "0": "*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WOlGdPMqEovGS3xeFb4cevj7nUh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RejectAndDontRequeueRecoverer：重试耗尽后，直接reject，丢弃消息。默认就是这种方式 "
+   },
+   "runs": {
+    "0": "*0*1+t*0+9*0*1+6*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XXbmdEAguoVvJ0xX8djc4StGnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天的课程内容将基于这个代码编写。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "CsWeddaSSofggqxwnALcNKK6nud": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.2. auto模式测试"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LEzKdtjcVo47Xxx7kEUcXGiondj": {
+   "type": "bullet",
+   "children": [
+    "M7S8dmfyOoNyzaxWEBxcFPKznUe"
+   ],
+   "align": "",
+   "text": {
+    "0": "MQ导致消息丢失："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Ml9Jd9ZA6o6YVJxaBNOcx8FcnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从输出来看，已经重试了三次了。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "No45dNI3aoxCcNxh6JscrYdenuf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 未到达 Exchange → 返回 NACK"
+   },
+   "runs": {
+    "0": "*0+j*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SnvCdr0wFoILcuxKOy7c29XCnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）在consumer服务中定义处理失败消息的交换机和队列"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "U9vidC1zSoiorDxKfyZcn2h1nuc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "reject：消息处理失败并拒绝该消息，RabbitMQ从队列中删除该消息"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "DiN1dYUrLomoxax5uKycMZbHnkf": {
+   "type": "callout",
+   "children": [
+    "VJGNdPCiyoH46gxyQ5EcSVIqnXS"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "Doz7dCl8FovY8uxIxrVcuZernMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列持久化"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Xjxgd09ZjohARmx58s2cMA10nIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 只关注「生产者 → Exchange」这一步。 "
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "NiCBdRz1hoGIl4x2lcccZunWnkg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 消费消息可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "QSqHdGjRqol8WtxjTAHcLRQznRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "放行以后，由于抛出的是业务异常，消息处理失败后，会回到RabbitMQ，并重新投递到消费者。（一直往复执行）"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "Tee4dTqp6onjdwxcoghcQSxhn1e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.3. manual模式测试(自学)"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "A9q7dsMavo6BCIxFFrychWA2nsb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出保证消息的可靠性的完整方案"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "MV4Gddi4LoYXrhxP4SvcEJl3nNf": {
+   "type": "callout",
+   "children": [
+    "UOuRduEE4oQUUaxm919cxjDqn0d",
+    "Xj0ed5pnboatsax3CNGcDAfKnsf",
+    "VJ0od5gXeoRLcCxtXGBcV8bWnih"
+   ],
+   "emoji_value": "1f508",
+   "align": "left"
+  },
+  "OoBud2HtyoxXiYxT2khczOSJn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RGdxdMctdozSTyxCeB8cShvPnyb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确保MQ不会将消息弄丢"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XOYbdC2hyoK48kxipCccb1Apnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YIGjd21wpoGHPaxxWxWcSxT2nlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Zk8udANn5oQHq4xiKmwcz6Xgn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "回执有三种可选值："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F8fVdygcmoCYUxxeZj5cMKTonsF": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够实现自动取消超时未支付订单功能"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "M6XIdFoD3owL5Exa93hcakKUn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）定义一个RepublishMessageRecoverer，指定失败消息投递交换机的名称及routingkey"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "HKAfdQG43oeHu2xnTSFcitB7nje": {
+   "type": "bullet",
+   "children": [
+    "MNMnd4zmOoc8ElxqXPHcce6RnSy",
+    "AKG8d1GKAowTYvxbjf0crz7Knrb",
+    "MPpJd10PdoroeZxMZ4ZckmIlnfe",
+    "HHlOdRu6Poy0pJxqRYackrRYnmx"
+   ],
+   "align": "",
+   "text": {
+    "0": "发送消息时丢失："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "K4L3d8mIJopef8xoczMcajZdn2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改consumer服务的application.yml文件，添加内容："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "XHbOdNCFcow5FTxzH3kcOn6Gnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了提升性能，默认情况下MQ的数据都是在内存存储的临时数据，重启后就会消失。为了保证数据的可靠性，必须配置持久化，包括："
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "XuQCd3W3bo6KTyxjYcmcDvdmnRc": {
+   "type": "image",
+   "align": "left",
+   "src": "1df9e7626f170690615cda44.webp",
+   "width": 670,
+   "height": 191,
+   "caption": {}
+  },
+  "BwhhdXrD7oxToAxfS3tcF9I9nqk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们通常使用auto自动模式，业务处理完成没有异常则自动返回ack，如果存在业务异常则自动返回nack，如果在消息处理或消息校验异常时自动返回reject。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "Cbiid7ihgodgNwxPoGxcEfN9nqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试时，打印的错误日志："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "OypfdI7iwoUBPLxzf4qcIBBznPh": {
+   "type": "image",
+   "align": "",
+   "src": "004fb09d096230a8de37c7e0.webp",
+   "width": 1172,
+   "height": 634,
+   "caption": {}
+  },
+  "KS0Gdvj4NoQdnIx3taLcK6Ivn8f": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    listener:\n      simple:\n        retry:\n          enabled: true # 开启消费者失败重试\n          initial-interval: 1000ms # 初始的失败等待时长为1秒\n          multiplier: 1 # 失败的等待时长倍数，下次等待时长 = 上次等待时长 * multiplier\n          max-attempts: 3 # 最大重试次数"
+   },
+   "runs": {
+    "0": "*0|8+5y*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LbDwdUflpo7uXbxPXHdck8EKnLh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够测试消费者确认机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ULONddewCoS9W4xb036cORPinvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比较优雅的一种处理方案是RepublishMessageRecoverer，失败后将消息投递到一个固定交换机，通过交换机将消息转发到失败消息队列，程序监听失败消息队列，接收到失败消息，将失败消息存入失败消息表，通过定时任务进行处理。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+p*0+27"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TDBadvnL3odkc6xn4RIcJIZgnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台发送消息的时候，可以添加很多参数，而消息的持久化是要配置一个properties："
+   },
+   "runs": {
+    "0": "*0+y*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WvsJdYuProzrLux1OkycaUkEnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一种情况：消息发送到交换机（exchange），但是没有队列与交换机绑定，消息会丢失。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JkqZdZ3NsokgjlxrdDecRpjnnEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生产者发送消息，一般正常情况是这样的："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Ksw7dAen5oOOUnxRbEEcP6M9nqd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "能够测试生产者重试机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TXRsd6td0oGEzcxGvwZciYD1nrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者确认机制怎么实现？"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ChIidAAtDoYUgTxV3gmcNgaansf": {
+   "type": "callout",
+   "children": [
+    "SFtLdfAczoO8BkxoeHTcTsKvnLf",
+    "MsSddKwuzoqCr5x8owkcNkjhnth"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "RkMXd1yv1oAJTIxDG5JcYxvwncc": {
+   "type": "image",
+   "align": "left",
+   "src": "9fff1915f15279247211650d.webp",
+   "width": 659,
+   "height": 538,
+   "caption": {}
+  },
+  "FT4CdnfBponL7ixRWaYcNtxTnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦发生上述情况，消息也会丢失。因此，RabbitMQ必须知道消费者的处理状态，一旦消息处理失败能重新投递消息。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "JqCndAKMzoIW7Ex96vuc8patnbc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 消息持久化"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "ZBgOdJD7ZoW2bRxkxLdct3sfn1c": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 队列持久化"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Aw31dpdz3oWAUrxas3dctsNOnxh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "FJEddCLVWomfIZxApysc0dyjnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者处理消息结束后，应该向RabbitMQ发送一个回执，告知RabbitMQ消息处理状态："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "PJo8d8XaroZayBxi8K2caw6tnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置为Durable就是持久化模式，Transient就是临时模式。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+7*0+8*0*1+9*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YBnwdK4Wtod67OxNtVvcpFzlnje": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    template:\n      retry:\n        enabled: true # 开启超时重试机制\n        initial-interval: 1000ms # 第一次失败后，等 1 秒再重试\n        multiplier: 2 # 失败后下次的等待时长倍数，每次重试的等待时间是上一次的 2 倍\n        max-attempts: 3 # 总共尝试 3 次（第一次发送 + 2 次重试）"
+   },
+   "runs": {
+    "0": "*0|7+57*0+1d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "X1vNdBgGtoV4ajxG4dbc4cN7nPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了持久化以外，你可以看到队列还有很多其它参数，有一些我们会在后期学习。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "QPHkdRi28orugRxDHascsE5hnwR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们一起分析一下消息丢失的可能性有哪些。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WVWBdaS8SouyWTxGjBocQy6Wn8d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.4. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YTNcdyhIioQm61xTqg0cik5Qn3f": {
+   "type": "callout",
+   "children": [
+    "DiWXdjApbo7pHJxQ7dscjJcZnkd",
+    "EsHZdlsdsoubngxEJ0Wc2MuEnTd",
+    "RGdxdMctdozSTyxCeB8cShvPnyb",
+    "HmkBdqYbyoxoMrxe3L5cCHtunab"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "OHKxdMeGeo7tjsxpdFWcNywSnbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 路由失败（找不到匹配队列）→ 触发 Return 回调 "
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "GSQWdaJJKo0pKAx8DEscY6pOnMr": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是消息处理或校验异常，自动返回reject，返回的异常包括：MessageConversionException、MethodArgumentTypeMismatchException等"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+5*0*2+6*0+20"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J4cSdPnBQorZnSxIV5BcOC9gnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三种情况：由于网络、MQ服务宕机等原因导致消息没有发送到MQ服务器。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DTCOdYk6ZoV75Fx0VOFcxJnrnRz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "极端情况就是消费者一直无法执行成功，那么消息投递就会无限循环，导致mq的消息处理飙升，带来不必要的压力："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "H9w7djiIYoDCt1xW0hRcddmPn6o": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交换机持久化"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "KiU2dmwQ7oSipMxvaXQcWymnnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过下面的配置可以修改消息确认的处理方式为auto："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "RDKydKx2Vorar8x14WFcK6THnHd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    publisher-confirm-type: correlated # 开启publisher confirm机制"
+   },
+   "runs": {
+    "0": "*0|2+k*0+1q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RZVSdhoWxoL4CUxFXBGc6gMhnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ提供了生产者消息确认机制，有Confirm和Return两种。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+e*0*1+7*0+1*0*1+6*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xgb4djBrRoKWQ6xOYOzcj0fVnoe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BCvidGMf0oI5kixLoXgcJkVKnwb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 生产者确认机制"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "FPrLdKC7ZoiDYyxrKPEcA6XanDA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过 api指定是否重新入队，具体返回ack或nack通过手动编程实现。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "HkTzdHwR6o6HDuxxHDzcRP7rn9d": {
+   "type": "image",
+   "align": "",
+   "src": "a8300e163557a622f729619b.webp",
+   "width": 1186,
+   "height": 242,
+   "caption": {}
+  },
+  "RgQ0d72KMojBm9xWhzlcXlU8nUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在此方法内第一句打断点，我们向队列“simple.queue”发一条消息，此时进入断点"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "AKG8d1GKAowTYvxbjf0crz7Knrb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生产者发送消息到达MQ后未找到Exchange"
+   },
+   "runs": {
+    "0": "*0+f*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Bxn2dZsXloMKnHxDcuOcohG1nxh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "--------testConfirmCallbackAck()--------\nDEBUG 5956 --- [nectionFactory1] com.itheima.publisher.config.MQConfig    : 消息成功投递到交换机，correlationData：CorrelationData [id=order-20240601-001]\n\n--------testConfirmCallbackNack()--------\nERROR 23824 --- [nectionFactory2] com.itheima.publisher.config.MQConfig    : 消息投递到交换机失败，原因：channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no exchange 'non.existent.exchange' in vhost '/hmall', class-id=60, method-id=40)"
+   },
+   "runs": {
+    "0": "*0|4+6b*0+7e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Hz6fdiHgPof5hmx1fwQcKkMVnRc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 消息可靠性"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "JPZhd2LnRoY6vsxojF3cchQxnsd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出延迟消息方案"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Ve1YdsZVEonKGuxEzD6c0YGjnSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "WmM8dcQoVoXSmHxV4V0c1UFgnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面的配置，可以实现重试，但是重试之后，依然失败只能是抛异常了，但是，如果我们想保存消息数据，就需要对发送代码进行异常捕获了。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "BFMZdbYl4oEKLvx9L0Bc4hE8noX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看持久消息的内容："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "BocGdZjfhoD1Q6xbt8Bct7Nin0n": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "经过测试，会发现已经有失败数据保存起来了："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "XyAxduOzDoGIqKxwHbkcDvDFnmr": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "reject：消息处理失败并拒绝该消息，RabbitMQ从队列中删除该消息"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "ZYnIdDTRTodNxfxFfERcopHVnhe": {
+   "type": "page",
+   "children": [
+    "Aw31dpdz3oWAUrxas3dctsNOnxh",
+    "Ksw7dAen5oOOUnxRbEEcP6M9nqd",
+    "XKNwdcakloKTqXxQlOPcJbECn0f",
+    "P20vdSzXVoRDvLxKfDUcraXWnjb",
+    "Qf0BdLVXXoo7uqxV8Qocwu8bnPd",
+    "IdyUdkR3moHv23xuGkecKjnvn5b",
+    "LbDwdUflpo7uXbxPXHdck8EKnLh",
+    "CsefdMGArobzI6xuvjVcfkWOnwg",
+    "JPZhd2LnRoY6vsxojF3cchQxnsd",
+    "F8fVdygcmoCYUxxeZj5cMKTonsF",
+    "A9q7dsMavo6BCIxFFrychWA2nsb",
+    "Hz6fdiHgPof5hmx1fwQcKkMVnRc",
+    "Xgb4djBrRoKWQ6xOYOzcj0fVnoe",
+    "YEpFdjCEpoMOM2xR4jucbW8Rnec",
+    "DE3KdFXxyo819GxhO52cm6u5nhe",
+    "RWiodMRpXo15ovxNkp4czNNJnHe",
+    "QPHkdRi28orugRxDHascsE5hnwR",
+    "Zb74dik7coGBGjx2rjOc1OZ0nmd",
+    "U0FrdnVBOoXezUxzaqzcFlMRnTd",
+    "GxrPdgpMQoJpJNxtLfEcblB9nyh",
+    "HKAfdQG43oeHu2xnTSFcitB7nje",
+    "LEzKdtjcVo47Xxx7kEUcXGiondj",
+    "SiKkdHO4VowULZxIxHvcwkf8n2c",
+    "YTNcdyhIioQm61xTqg0cik5Qn3f",
+    "ChIidAAtDoYUgTxV3gmcNgaansf",
+    "DgNbdIprxoez9lxR0WzcxU7Xnxh",
+    "KFYRdtI8EovfFkxxYvkcrbxin5x",
+    "XBmMdxRnmoF2ULxLdlQczKvAnPd",
+    "XXbmdEAguoVvJ0xX8djc4StGnqe",
+    "SXS7dmKfLonPEXxny5tcA8Lrn6f",
+    "JkqZdZ3NsokgjlxrdDecRpjnnEc",
+    "R8sEdB7KgooTlmxY0UacLYbmnwf",
+    "QHLXdBCm0o2G8Ux8xOCcPmX2nMn",
+    "TQAvdo9REoo7MXxNzBTc5i5Snyf",
+    "WvsJdYuProzrLux1OkycaUkEnag",
+    "ZcDvdi1GhokbR9xuzoscJvEdn0c",
+    "EPWldCHAQorJcPxzgoxcmBYmntd",
+    "Qyc1doBUWouklSxqaaSc9QZynDf",
+    "J4cSdPnBQorZnSxIV5BcOC9gnah",
+    "XuQCd3W3bo6KTyxjYcmcDvdmnRc",
+    "BCvidGMf0oI5kixLoXgcJkVKnwb",
+    "RZVSdhoWxoL4CUxFXBGc6gMhnKh",
+    "Im0HdnKPEoai4gx4HjLcSLsrnSg",
+    "J1y8dndWeou5axxUlBJcj59gn19",
+    "MV4Gddi4LoYXrhxP4SvcEJl3nNf",
+    "YrYfdgvEBoBdppxRGMscQT16nQc",
+    "FXy1dEo6qopO29xU35gcyLDTnyf",
+    "CsYcdt6lSob6KjxRO86cvyDvnuf",
+    "I1j4dnsEyoXlxUxqTjqcQRxEnDe",
+    "Gy6VdF8rloqhcUxBfBrcWUuVnxc",
+    "UtMgdFHPSoHt6YxigmhcwFidnVc",
+    "BAXld2MXcoOkdxx9aV7cmGaLn4f",
+    "HYSkd4V7Mo6M9hxPpz2c2pY7n4f",
+    "RkMXd1yv1oAJTIxDG5JcYxvwncc",
+    "TqWrdLunBosydtxYeA2cIzIKnzf",
+    "Cbiid7ihgodgNwxPoGxcEfN9nqd",
+    "Y9hgdeGzOozkxdxlHLycmyUznzd",
+    "NdGydzGxEostM8xx6G9c1ipRnrc",
+    "GSzxdLUy5oqUORxr1nacXR8Vn7f",
+    "GVxvdDHIxozjWMxWYnKcv9L5nXR",
+    "RDKydKx2Vorar8x14WFcK6THnHd",
+    "I8VSdZnDcosqNbxCqIicujgVnsg",
+    "Ha7fd79miovxqnxvM8mcrjhDnme",
+    "RsIedP7jHoh7a2xHkO2cojNwnnu",
+    "VgQWdFBb7oykStxUa27ctJNMnXf",
+    "Bxn2dZsXloMKnHxDcuOcohG1nxh",
+    "M7rCdDDEeogW9mxp22FcksHPn7g",
+    "T4cxdT39Xot2Jzxp68HcrbQ2nKh",
+    "HlrYdSMI1oVqjgxinJ4cRMbgnbO",
+    "IdzrdDkTAoy6kWxb8GTcTb93nAg",
+    "CaeIdKXKcoBtlZx2zkhc02tbn7b",
+    "YBnwdK4Wtod67OxNtVvcpFzlnje",
+    "InfsdIwLXo3cKUxJiAbce8Z1nno",
+    "IMCzdE93uo092ixBIBlcWBAGnfd",
+    "OCkbd8RdEoefUUxl0iCcHSvJnGd",
+    "DSGodRdfXoHciPxT27mcIXyLnUe",
+    "ZTWMdbDIIoEmJtxmSOxct3bkn8f",
+    "Ml9Jd9ZA6o6YVJxaBNOcx8FcnRg",
+    "I18HdpMfIo4YLix93XzcjKVInBg",
+    "WmM8dcQoVoXSmHxV4V0c1UFgnUg",
+    "Wh8Jdej8povNTxx50GJcFjRRnDg",
+    "FNC2dBRLqobgZdx8sgvc07fYndT",
+    "AfAKdnr9eoNb1nxccOMcT8f6nmh",
+    "HbVhdCweCoauGUxEltTc125UnVe",
+    "WnAVd05H0ofjFmx6m8FcBYJCnpd",
+    "LUWidjuesoCFklxwmYGcFRzUncg",
+    "Lq4EdlyAUoQ8RTxzrzCcyTcNnBh",
+    "CnHWdk7oSozTgWxvqyScgpt6nta",
+    "POG0d614ooMLWhxGnnxcvnxin7f",
+    "C6YSdZgW6omhi0xFZh4cweYZnhg",
+    "FP4JdqwPCoSZvPx7ukkcZxwwnTg",
+    "BocGdZjfhoD1Q6xbt8Bct7Nin0n",
+    "BDtMdbNjVoGQ1QxpJvvcn0vlncc",
+    "P6rQddb2toQ9DFxKcMYc3op4nSA",
+    "XHbOdNCFcow5FTxzH3kcOn6Gnqc",
+    "H9w7djiIYoDCt1xW0hRcddmPn6o",
+    "Doz7dCl8FovY8uxIxrVcuZernMd",
+    "Jwf2dNJsLoBVQZxRN2tc7dMBnOg",
+    "EWlyd57gyoGS26xTavTc0zKKnih",
+    "XoBJdeLqOoYpFOxgVn7cNIPanwb",
+    "VJRXdRwR9oAI4HxE9UKccenPnDg",
+    "SblvdPnbEoeKeexWK9jcU3ZcnUf",
+    "NrjWd1vHkoJvFnxnAgZcTKQxnVh",
+    "Uk3ndt6AooKUOGxatIdcyBTVn6g",
+    "QYJ6dbom1oLFMxxvnUjcbj3knec",
+    "B93Gd5uHOoYEesxS4rkcXQdRn4b",
+    "PJo8d8XaroZayBxi8K2caw6tnKd",
+    "OxKVd2FCkoNAx2x3pd9cnsFgnIg",
+    "RBfidlGZDoH5MlxHhCacn5zKnKR",
+    "ZBgOdJD7ZoW2bRxkxLdct3sfn1c",
+    "VPqgdZw8domq9fxXVTecaFb6n4g",
+    "Mrbxd5oh9oG8hSxnlcccMJwPnFg",
+    "Dx3YdsH0toR4koxSkUbcQo9AnSh",
+    "DAsOdMgXMo1heKx50AOcMgcznFd",
+    "K4tWdhO2Ro7gWtxBrF5c9Q30ndc",
+    "X1vNdBgGtoV4ajxG4dbc4cN7nPf",
+    "NFgydq6kloUVTyx5RSXck0KYnPf",
+    "EnNhdp37NorpPfxMJhFcbLaAnxc",
+    "JqCndAKMzoIW7Ex96vuc8patnbc",
+    "FJYjdBOnWocce6xrGbLcgKR0nRb",
+    "TDBadvnL3odkc6xn4RIcJIZgnHh",
+    "OypfdI7iwoUBPLxzf4qcIBBznPh",
+    "BFMZdbYl4oEKLvx9L0Bc4hE8noX",
+    "TUzWdrUzcohgMdxFj2TceEhinfh",
+    "VvHYdfjJooAfr9xGIswcO7IjnGe",
+    "DiN1dYUrLomoxax5uKycMZbHnkf",
+    "NiCBdRz1hoGIl4x2lcccZunWnkg",
+    "MvuadTMJPoJmZFx3QvmcOGegnDg",
+    "WTZVdG8wsosUi2xMeEAct9VZnaf",
+    "DqGLdF8fjoRDOdx3HUFcYEyEn6d",
+    "BqB9dWayKoQ5RLxqbSXc5Ijjndc",
+    "Ve1YdsZVEonKGuxEzD6c0YGjnSg",
+    "FT4CdnfBponL7ixRWaYcNtxTnMb",
+    "H1C9d3hNPoEm0WxjLLgc69FcnMt",
+    "XOYbdC2hyoK48kxipCccb1Apnmg",
+    "WA9odVtflofL8px2kLsc21vlnZb",
+    "QhU5d6IjVonxTIxF0nfczy7Nnwg",
+    "NGkTdL6FSoDJpixIA6PcmaGSn1b",
+    "MBpFdJI0hoZ5gBxIgBIcsuBgnvg",
+    "SfpqdZa0pofrm0xnAXjc4IBRnXc",
+    "J8szdJCrloRFuExZdulcby0Unbd",
+    "AgbkdxpCzods2rx13lucCsBhnZc",
+    "L3XOdx11uo4LV4x5h31cxhQCntA",
+    "Pc01dTQ5uoekMSxM3QtcoeDlnQn",
+    "KZCnd7PUuohZ5BxpC5ucDnOYnPf",
+    "CsWXdRPzeoHxbjx3k6acakWXnVg",
+    "LqgYdNQPAo7eckxm79ociucJn3d",
+    "CsWeddaSSofggqxwnALcNKK6nud",
+    "KiU2dmwQ7oSipMxvaXQcWymnnth",
+    "Hexpd6qhaowuWmxVLBWc9AQwnrg",
+    "RwTqdSnRzonIzFxi5qEc09kSn4d",
+    "FmsIdM4EpogAuZxBVCscKtaOnnd",
+    "RgQ0d72KMojBm9xWhzlcXlU8nUg",
+    "HkTzdHwR6o6HDuxxHDzcRP7rn9d",
+    "FY0vdrF1Uoecvlx6UJ1cvMBJngd",
+    "WTnMddWduoDU4rxCRX1cP5fhnGb",
+    "QSqHdGjRqol8WtxjTAHcLRQznRc",
+    "Tee4dTqp6onjdwxcoghcQSxhn1e",
+    "CzmxdNwjUopipHxfuWdcjakenif",
+    "FPrLdKC7ZoiDYyxrKPEcA6XanDA",
+    "BinAdLYrzowgWaxqk9Ccl2FDn4b",
+    "OPWDdwqIDo7kRtxEm5ncexJznYc",
+    "ZahUdn4TlocF43x3ESKcdndRngd",
+    "XlfzdQQRDo7pesx4D5Yck9yAnke",
+    "WVWBdaS8SouyWTxGjBocQy6Wn8d",
+    "TXRsd6td0oGEzcxGvwZciYD1nrf",
+    "FJEddCLVWomfIZxApysc0dyjnug",
+    "HIYKdJPqxoWqkgx5noeceUAWnVh",
+    "PlxNdxp7AoNeRIxJccicuYxbnZf",
+    "XyAxduOzDoGIqKxwHbkcDvDFnmr",
+    "IudXdHSszonsl7xEFSDcVcuEn2b",
+    "T3GkdacIKoM5VuxlcgCc4l6ongd",
+    "H5n9dHpwAos1fvxzTL2cJtWYncb",
+    "DEGGdYCmEocpIgxGjoic8NlnnXb",
+    "UeOtdhxs7oJzxPx7EEpck6Zonlg",
+    "BwhhdXrD7oxToAxfS3tcF9I9nqk",
+    "YIGjd21wpoGHPaxxWxWcSxT2nlg",
+    "K35qdS6zpojPQuxJYSnc07tTnkh",
+    "MVg6dDT0QoWb7vxEEEscWKzcnHG",
+    "OUCGdbIhdoXH4rxwH9fcg5J8nxh",
+    "DkrmdBSznoNbx9xjQSSc7JDhnib",
+    "NfcPdZamDo6aRyxledhckAbnnEb",
+    "Ahj8dMifEop1LtxrJEMcU2WFnZh",
+    "OUVLdk11aofFpUxR9o7cdYVfnKc",
+    "ZiCgda2qyotyDXx6nOEc8d0enwf",
+    "DTCOdYk6ZoV75Fx0VOFcxJnrnRz",
+    "E6MXdxuqiogR9CxbmzEc2mlxnLb",
+    "XXgudXP7noGAURxcjzvcXl2FnRd",
+    "K4L3d8mIJopef8xoczMcajZdn2f",
+    "KS0Gdvj4NoQdnIx3taLcK6Ivn8f",
+    "N0b1dvNs6oGucPx4KXNck1YZnAe",
+    "X5CldxHYYoWgS1xAgutcX4WFnub",
+    "EyvsdU8uxoj8MUxpoXzc8v1AnHg",
+    "OoBud2HtyoxXiYxT2khczOSJn0d",
+    "KMBUdr3b5oksMYxDqJjcyjYknhh",
+    "LVC6dra21oZamUxkS0TciRJDnNb",
+    "TnXwdY07UoYtcwx6C4kch3UTndb",
+    "IXyLd1MqcolAl5xORAlc1mzSnZf",
+    "W0fvdCLgaoQLJzx54CpcySkXnLc",
+    "WOlGdPMqEovGS3xeFb4cevj7nUh",
+    "CzsJdz67MoYDzKx3CbncQnXInwh",
+    "LL6NdZzQmoeLROxLjqAc4ycwnGO",
+    "PcGRdGvbWoRoL1xYzqicUHTgngc",
+    "ULONddewCoS9W4xb036cORPinvh",
+    "SnvCdr0wFoILcuxKOy7c29XCnob",
+    "Z4r7dS6n8oTlRIxpJGIcvdbUnUh",
+    "N3IWd5YFEoyej9xCvQAcrRaWngf",
+    "M6XIdFoD3owL5Exa93hcakKUn4c",
+    "W5t0dnmOmootLPxlGddcq4hgnTb",
+    "PjsidVlmsokeXQxHWo4c9aPHnAg",
+    "LDv2dLRuIov6PlxTVB6cMhOpnGR",
+    "GaWAdhgBAo4PBcxeek5cWcnnnDh",
+    "HOZ8dD2tWoIWAPxkpMOcOmJQnwe",
+    "Ej8ad4N72oaLnQx0NNacYa8oncc",
+    "HgBbdliXOoTSd9xiZBnczSdBnfh",
+    "SVArdDdL0o5sq4xIGjzcmcXGnSb",
+    "LJlTdQwGio1kq1xLfnHcraNPnCc",
+    "Ywf0dEY2qoKWykxZovPcodKInAg",
+    "IpIod11b8obwI3xv476cpNQZnYd",
+    "OPU0dZQLtopkAJxxRk9cqzeRnFd",
+    "SRa7dxJp3oLrt5xjvHrcfVXRnq5",
+    "RLEWdkQ4goSZuqx4sNncEvd3nZd",
+    "U8SadCPctoZIxTx6CFxciADHnRf",
+    "LL5PdTpO4ontW5xC79aczn4ZnKf",
+    "Bv1kd9yUgoDF4GxsQlLcxY1wnbc",
+    "GiTBdv42ioxsSaxTo5ecvd9anYc",
+    "YYktd2zH0oKJopxpUIBcFBusnEg",
+    "ZsTEdUBYKo9FNSx4jk8cSwwwnze",
+    "XIqndiwctop9mXxBAKmc8yrTnLb",
+    "XTysdvtlToKDKhxewATcKKYRn9f",
+    "WGfGdl51DoB03txO4LkcyGhZnIf",
+    "CVSEdjfa4okvXfx8rU6cR6GCnyh",
+    "R78oddQ1FoKehyxjjzxcKNnjnWh",
+    "B7QmdI3WBo9zDTxNKYFcHUIcn2c",
+    "Yz7FdZMvLoxP0mxytYLcafw1nZb",
+    "RUYfdP6I3o3fsRxeafxckzPTnHd",
+    "HdmndzUohox8RSxXtmbcTN3Anbb",
+    "NtpKdewcxoNidrxlVAxcWqsnnrd",
+    "SGXLdtVkmoUH2Mx5PDTc5OgInBh",
+    "LXcEdo4C8oYI3yxfaXGcADf8nce",
+    "JgTvdptgEo8LsBxJ3pPcTuxPnQd",
+    "RgzldmLp1odWPFxJqc3cnzrMn6c",
+    "ZTMvdqhNgolSeQxiTvFcrRJenyb",
+    "MPW9duf2JonMPIxI9BRceAoDnNp",
+    "ISIVdCZZkoFYCexLnfXc2YCnnIf",
+    "CnbOdjMpjouyUKxgc3vc1B66nEg",
+    "WPXldwu7PoLdUDx5Ob1ccMqWnHe",
+    "S1tYdDoVqoZLZwxaGeFc7pXinic",
+    "YzrldY7CjouTGox0z6CcVHR7nld",
+    "AawodJcf7oNMtWx3TQycJMihnse",
+    "KOdydNE0OoXdcmxS7HKcEEX3nqe",
+    "TgH6de48No618XxpMgDcmp50nhd",
+    "WXlyd3cVWorluaxE5FUcp4N1n6b",
+    "IeyTdvofnoQ1UoxPpB2c9gS2nWg",
+    "Fi7ZdAcTQoTJPgxPyzyc7FFgnch",
+    "EsTRd0YnWoPjXWx9HZOciIpFnBf",
+    "T2YbdXVm0ofhtWxGzAWcylXtnnf",
+    "KMIldBa53oVVGSxJAJDc843anGc",
+    "SaF6dSTGMoAlCvxiFJOcboC4nhP",
+    "EfeCdJGpXo0ZePxKDfzcD3yOnqc",
+    "XxKtd7PyMoEG6cxkHBAcFvGLnre",
+    "OZMrdCB0ZoQ3iAxfTUvcwxkonHf",
+    "HcrddyJgho7jRqxMr6JcLtLqnVb",
+    "GHUOd5ZCWoWcbrx5Aq7c94v6nOc",
+    "W48cdGkxnoJjTZxlQLNccU1tnKf",
+    "UhWHdGtY2oHz64xN6ABcYAYGnog",
+    "Q3CJdIxAmojsr2xpZf5coInunhh",
+    "ZHUbdLXJCog4sixVUXKcf9Yansb",
+    "NNwZdKKSkoV8Mkx3NTycKga5ngc",
+    "R1u6dH8Hcos25ZxWVEGcA0Spnkh",
+    "AkDKd6P3MoQ8EcxU7EwcGmyynId",
+    "LdVldt4EgoJ8tOx8xt9cgTXWnmh",
+    "WAnxdrjs5oqa4CxPxZgc9NzLnXb",
+    "DUtpdXS7zorZRMxr9RGcWiPOnse",
+    "NekFdj2ZYo2lcmx0AsFc78sknoZ",
+    "KuUxdNNg6o0DI3xbpa7cYIronbl",
+    "TUgmdvoFsog8huxd68LcSzsbnqg",
+    "O0QXdjjdto3oCGx8n98cOVXqnSg",
+    "KSXld7NG2oRyPPxErVKc33xqnKh",
+    "RVQcd2rQ2ob0lRxE0rKc1Jpwnth",
+    "NGGqdwnhjoVbp4xd3dWcOdoPnzc",
+    "MwIUd5rBIouhblxvvzUcj1LYnOh",
+    "Lzlyd2GaOo5iF2xPGq1cJPiLnJe",
+    "Oh6ed48STorGAExZWa3cocjEnCh",
+    "H3XadfzDcoAcCBxadw5cvtzunbe",
+    "YJIId2QJNoSfNRxbA5tclCcNn1g",
+    "VtYPdSLRzoIDRuxctZUcB0OonPg",
+    "Er2Qdqi8SoR912x7A7GcOrCenSh",
+    "FJhQdbiJ1o3S3hxv8WXcfdTYnsd",
+    "Gjnhdo5P4oYPe4xzHhwcjpManSh",
+    "AKgsd2AT4obPdvxiv9UcovSHnId",
+    "JX8VdcuzjoOB7HxtZn7ccVw2nsu",
+    "UuOtdZ7XLoLbloxrlrPcjBgdnwf",
+    "Z1aHdTvX7oyT91x26XHcQYGknjg",
+    "HKN6dYzAloVAE9xdeV4cbl4Tn1A",
+    "SnR7dT4voosqhxxjqZgcu6c6nXd",
+    "Qr5ddmh6IoOWFuxwrPccdi4qnlf",
+    "FdWrdxek7oMmsuxgoHWcvdZwnuh",
+    "EJ6CdcN5Lo57i5xwsMQc5tjcnAb",
+    "O7FmddrZhoQSMcxxUowcvpVQnKc",
+    "Tpv8dg7cqodrCxxYurqcZTcJnic",
+    "YYG2dr2TzoACS2xghOgcs1gOnnd",
+    "V6zod0BNhoIyMLxHFP6c7wCWnrc",
+    "K6G0d7JUFo5eTexsggAcdm5Ingb",
+    "Nzchd9K9mo9Bd4x9uikcyXjOnpc",
+    "Ke5Ldkt0nog18Qxz7zLczUV1nCf",
+    "SAhrdKxp7oZQHpxR1PRc4DsynZe",
+    "TZZMdPp6DoiCcSxhiiPcfujPnrc",
+    "Uvp7dbPlvoFr5Ix6cFNcojhnnqb",
+    "O4IGdrZQ6oxI86xXsS9cGgfOnYg",
+    "NnSHdt9Pao7mpLxwBNOcPmYTn3g",
+    "MFOMdodPlo03GJxEfFecsF0Knob",
+    "Ge88dduw0oDNqhxdQeYcGD1Dnsh",
+    "GINGduS5zo7JphxVD2YcxT6kn7c",
+    "HyLhd9Kh4oGQFCxphWccll3pnAe",
+    "MoPEdvpCcoTgl9xksEMcgBexn9Y",
+    "WD3adQ2Sxoo1VkxSttCcOWsxnAe",
+    "IDJOdFvsPo9u0ixxQaqcrWl4nu4",
+    "EN3Vd89H6o1GJVx84iZc6GXWn5f",
+    "LDpcdqzRioH7qHx3yLqcV8i9nWd"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap05-MQ高级"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "LL6NdZzQmoeLROxLjqAc4ycwnGO": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RepublishMessageRecoverer：重试耗尽后，将失败消息投递到指定的交换机"
+   },
+   "runs": {
+    "0": "*0*1+p*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VvHYdfjJooAfr9xGIswcO7IjnGe": {
+   "type": "image",
+   "align": "",
+   "src": "da2c5dcc464612e74a819ce8.webp",
+   "width": 901,
+   "height": 482,
+   "caption": {}
+  },
+  "POG0d614ooMLWhxGnnxcvnxin7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将通过AI来实现这个操作，提示词："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "WTZVdG8wsosUi2xMeEAct9VZnaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息投递的过程中出现了网络故障"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "CzsJdz67MoYDzKx3CbncQnXInwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ImmediateRequeueMessageRecoverer：重试耗尽后，返回nack，消息重新入队 "
+   },
+   "runs": {
+    "0": "*0*1+w*0+9*0*1+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DiWXdjApbo7pHJxQ7dscjJcZnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "综上，我们要解决消息丢失问题，保证MQ的可靠性，就必须从3个方面入手："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "J8szdJCrloRFuExZdulcby0Unbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KFYRdtI8EovfFkxxYvkcrbxin5x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从git仓库拉取代码：https://gitee.com/itheima-micro-service/mq-demo-v2.git"
+   },
+   "runs": {
+    "0": "*0+b*0*1+1i"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fmq-demo-v2.git"
+    ]
+   }
+  },
+  "LUWidjuesoCFklxwmYGcFRzUncg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "22:13:14:993  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n22:13:17:010  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n22:13:20:026  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n22:13:21:043 ERROR 32956 --- [           main] c.i.p.service.MessageProducerService     : 消息发送失败，重试已耗尽，msgId=5f9ef7b12d5c49b8a1259f4cea923ee4, exchange=hmall.test, routingKey=test, message=hello from service\n\norg.springframework.amqp.AmqpIOException: java.net.SocketTimeoutException: Connect timed out"
+   },
+   "runs": {
+    "0": "*0|5+hb*0+2k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "C6YSdZgW6omhi0xFZh4cweYZnhg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@mq-demo-v2\\publisher\\  消息生产者确保发送消息的可靠性进行了配置，目前都是基于日志记录的\n\n接下来，需要对发送消息如果失败的情况，都需要存储起来，保存到MySQL表中，数据库使用hmall，表结构需要你自行设计\n\n需要编写定时任务，扫描失败表进行重试，重试成功后删除对应的数据，反之，保留\n\n生成的代码要符合现有代码风格，要有关键的注释，不要过渡设计"
+   },
+   "runs": {
+    "0": "*0+o*0*1+w*0|2+2*0*2+1n*0|2+2*0*1+11*0|2+2*0+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ha7fd79miovxqnxvM8mcrjhDnme": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher.config;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.beans.BeansException;\nimport org.springframework.context.ApplicationContext;\nimport org.springframework.context.ApplicationContextAware;\nimport org.springframework.context.annotation.Configuration;\n\n@Slf4j\n@Configuration\npublic class MQConfig implements ApplicationContextAware {\n    @Override\n    public void setApplicationContext(ApplicationContext applicationContext) throws BeansException {\n        // 获取RabbitTemplate\n        var rabbitTemplate = applicationContext.getBean(RabbitTemplate.class);\n        // 设置ReturnCallback\n        rabbitTemplate.setReturnsCallback(message -> {\n            // 投递失败，记录日志\n            log.error(\"消息没有投递到队列，应答码：{}，原因：{}，交换机：{}，路由键：{},消息：{}\",\n                    message.getReplyCode(), message.getReplyText(), message.getExchange(), message.getRoutingKey(), message.getMessage());\n        });\n        // 设置ConfirmCallback\n        rabbitTemplate.setConfirmCallback((correlationData, ack, cause) -> {\n            if (ack) {\n                log.debug(\"消息成功投递到交换机，correlationData：{}\", correlationData);\n            } else {\n                log.error(\"消息投递到交换机失败，原因：{}\", cause);\n            }\n        });\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|m+rh*0+8*0*1+k*0|1+1*0*1+24*0|1+1*0*1+m*0|1+1*0*1+24*0|1+1*0*1+k*0|1+1*0*1+1h*0|1+1*0*1+d*0|1+1*0*1+b*0|2+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IXyLd1MqcolAl5xORAlc1mzSnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地测试达到最大重试次数后，消息会被丢弃。这在某些对于消息可靠性要求较高的业务场景下，显然不太合适了。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "MVg6dDT0QoWb7vxEEEscWKzcnHG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回ack："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "SblvdPnbEoeKeexWK9jcU3ZcnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "若交换机不设置持久化，在RabbitMQ服务重启之后，相关的交换机元数据会丢失，但消息不会丢失，只是不能将消息发送到这个交换机中，所以通常要设置交换机持久化。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+8*0+1n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CzmxdNwjUopipHxfuWdcjakenif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通常在应用程序中会使用auto自动模式，手动模式在生产中不常用可以自行学习。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+4*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "E6MXdxuqiogR9CxbmzEc2mlxnLb": {
+   "type": "image",
+   "align": "left",
+   "src": "44d51c23f7a4c79836ef4e3c.webp",
+   "width": 988,
+   "height": 162,
+   "caption": {}
+  },
+  "FXy1dEo6qopO29xU35gcyLDTnyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种情况会触发Return机制。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+6*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QhU5d6IjVonxTIxF0nfczy7Nnwg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 消费者确认机制"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "ZahUdn4TlocF43x3ESKcdndRngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Channel：是消费端与MQ基于通道的操作对象。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ZcDvdi1GhokbR9xuzoscJvEdn0c": {
+   "type": "image",
+   "align": "left",
+   "src": "3c5f442a5fd198b905e6404c.webp",
+   "width": 1222,
+   "height": 257,
+   "caption": {}
+  },
+  "AgbkdxpCzods2rx13lucCsBhnZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般reject方式用的较少，除非是消息格式有问题，那就是开发问题了。因此大多数情况下我们需要将消息处理的代码通过try catch机制捕获，消息处理成功时返回ack，处理失败时返回nack."
+   },
+   "runs": {
+    "0": "*0+1l*0*1+9*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DE3KdFXxyo819GxhO52cm6u5nhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是大家思考一下，如果这里MQ通知失败，支付服务中支付流水显示支付成功，而交易服务中的订单状态却显示未支付，数据出现了不一致。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "HmkBdqYbyoxoMrxe3L5cCHtunab": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "保证消费消息的可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "T4cxdT39Xot2Jzxp68HcrbQ2nKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是一种和 Confirm/Return 完全不同层级的失败——Confirm 和 Return 的前提是连接已经建立成功，而连接不上 RabbitMQ（网络不通、Broker 宕机、认证失败等）是发生在更早的阶段，回调机制根本不会被触发，因为消息连发送的机会都没有。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+e*0+c*0*1+7*0+3*0*1+6*0+k*0*1+8*0+1m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VJGNdPCiyoH46gxyQ5EcSVIqnXS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🚨 需要注意的一点，在程序中，通过rabbitTemplate发出的消息，默认就是持久化的。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+e*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AfAKdnr9eoNb1nxccOMcT8f6nmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试用例："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "BvVkdVpnCoPCvWx6JA3cJf72niY": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 需要开启 mandatory=true。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HlrYdSMI1oVqjgxinJ4cRMbgnbO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以这个问题要在代码层面用同步异常捕获来处理，而不是异步回调。  "
+   },
+   "runs": {
+    "0": "*0+8*0*1+b*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IdyUdkR3moHv23xuGkecKjnvn5b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出消息持久化机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "K4tWdhO2Ro7gWtxBrF5c9Q30ndc": {
+   "type": "image",
+   "align": "",
+   "src": "7c1ac2b87b7b4a1ff8812fdd.webp",
+   "width": 1130,
+   "height": 366,
+   "caption": {}
+  },
+  "Pc01dTQ5uoekMSxM3QtcoeDlnQn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "none：不处理。即消息投递给消费者后消息会立刻从MQ删除。非常不安全，不建议使用"
+   },
+   "runs": {
+    "0": "*0*1+4*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DAsOdMgXMo1heKx50AOcMgcznFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台的Queues页面，添加队列时，同样可以配置队列的Durability参数："
+   },
+   "runs": {
+    "0": "*0+t*0*1+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EPWldCHAQorJcPxzgoxcmBYmntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二种情况：在消息的发送后进行确认，如果发送失败需要将消息持久化，例如：发送的交换机不存在的情况。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Lq4EdlyAUoQ8RTxzrzCcyTcNnBh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6. 消息不丢失"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "SfpqdZa0pofrm0xnAXjc4IBRnXc": {
+   "type": "callout",
+   "children": [
+    "Zk8udANn5oQHq4xiKmwcz6Xgn3e",
+    "YXmbdrn0Pov8zCxmbMVcm9Eunzd",
+    "U3YJddnQSomO2gxATnZcLGHYnSg",
+    "U9vidC1zSoiorDxKfyZcn2h1nuc"
+   ],
+   "emoji_value": "1f95b",
+   "align": "left"
+  },
+  "GSzxdLUy5oqUORxr1nacXR8Vn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种情况会触发Confirm机制。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+7*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KMBUdr3b5oksMYxDqJjcyjYknhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "开启本地重试时，消息处理过程中抛出异常，不会请求到队列，而是在消费者本地重试"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "P20vdSzXVoRDvLxKfDUcraXWnjb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出生产者确认机制的两种方式"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "TQAvdo9REoo7MXxNzBTc5i5Snyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常情况，通常有三种："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IudXdHSszonsl7xEFSDcVcuEn2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体实现方法："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "M7S8dmfyOoNyzaxWEBxcFPKznUe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息到达MQ，保存到队列后，尚未消费就突然宕机"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WTnMddWduoDU4rxCRX1cP5fhnGb": {
+   "type": "image",
+   "align": "",
+   "src": "084c1fe4984f693257d95423.webp",
+   "width": 1100,
+   "height": 241,
+   "caption": {}
+  },
+  "Y9hgdeGzOozkxdxlHLycmyUznzd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "ERROR 43080 --- [nectionFactory1] com.itheima.publisher.config.MQConfig    : 消息没有投递到队列，应答码：312，原因：NO_ROUTE，交换机：hmall.topic，路由键：test,消息：(Body:'hello topic' MessageProperties [headers={}, contentType=text/plain, contentEncoding=UTF-8, contentLength=0, receivedDeliveryMode=PERSISTENT, priority=0, deliveryTag=0])"
+   },
+   "runs": {
+    "0": "*0+8m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K35qdS6zpojPQuxJYSnc07tTnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了自动确认还要了解手动确认，手动确认是将返回ack或nack在程序中编码实现，举例如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "OCkbd8RdEoefUUxl0iCcHSvJnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试，在虚拟机中将MQ服务停掉，模拟服务宕机：docker stop hm-rabbitmq"
+   },
+   "runs": {
+    "0": "*0+n*0*1+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EyvsdU8uxoj8MUxpoXzc8v1AnHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地重试3次以后，查看RabbitMQ控制台，发现消息被删除了，说明最后SpringAMQP返回的是reject"
+   },
+   "runs": {
+    "0": "*0+1e*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FmsIdM4EpogAuZxBVCscKtaOnnd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.listener;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\n\n@Component\n@Slf4j\npublic class SpringRabbitListener {\n\n    @RabbitListener(queues = \"simple.queue\")\n    public void listenSimpleQueueMessage2(String msg) throws InterruptedException {\n        log.info(\"spring 消费者接收到消息：【\" + msg + \"】\");\n        if (true) {\n            throw new RuntimeException(\"故意的\");\n        }\n        log.info(\"消息处理完成\");\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|j+ex*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KZCnd7PUuohZ5BxpC5ucDnOYnPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "manual：手动模式。需要自己在业务代码中调用api，发送ack或reject，存在业务入侵，但更灵活"
+   },
+   "runs": {
+    "0": "*0*1+6*0+o*0*1+3*0+1*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MsSddKwuzoqCr5x8owkcNkjhnth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用MQ并不是所有场景对消息的可靠性要求都很高，比如上图中，支付成功短信通知的流程对消息可靠性要求就不高，通常都可以保证消息正常到达消费者，即使个别没有成功通知用户也不影响主体业务流程，所以在设计技术方案时一定要根据业务需求具体分析。"
+   },
+   "runs": {
+    "0": "*0+39"
+   },
+   "styles": {}
+  },
+  "BqB9dWayKoQ5RLxqbSXc5Ijjndc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者接收到消息后，因处理不当导致异常"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "DkrmdBSznoNbx9xjQSSc7JDhnib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回nack:"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Qyc1doBUWouklSxqaaSc9QZynDf": {
+   "type": "image",
+   "align": "",
+   "src": "8bf6c0ac9a20a60f1dbda90a.webp",
+   "width": 1013,
+   "height": 223,
+   "caption": {}
+  },
+  "RsybdboBdoKGkPx1haacc30Kn5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 路由成功 → 不触发 Return "
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "W5t0dnmOmootLPxlGddcq4hgnTb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Bean\npublic MessageRecoverer republishMessageRecoverer(RabbitTemplate rabbitTemplate){\nreturn new RepublishMessageRecoverer(rabbitTemplate, \"error.direct\", \"error\");\n}"
+   },
+   "runs": {
+    "0": "*0|3+4n*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZTWMdbDIIoEmJtxmSOxct3bkn8f": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "21:37:21:823  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n21:37:23:856  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n21:37:26:873  INFO 32956 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.88:5672]\n\norg.springframework.amqp.AmqpIOException: java.net.SocketTimeoutException: Connect timed out"
+   },
+   "runs": {
+    "0": "*0|4+bj*0+2k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Dx3YdsH0toR4koxSkUbcQo9AnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置队列持久化可以保证队列本身的元数据不会因异常情况而丢失，队列中存储的是消息的在队列中的位置、消息的ID、存储位置等，消息会存储在独立的rdq数据文件中，队列持久化不能保证消息数据不会丢失。"
+   },
+   "runs": {
+    "0": "*0+1x*0*1+3*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G19kdqaUAooVdtx6cYHc8RKUnFf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是业务异常，会自动返回nack；"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+6*0*2+4*0+1"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B93Gd5uHOoYEesxS4rkcXQdRn4b": {
+   "type": "image",
+   "align": "",
+   "src": "17a5f714455a20d010f8f370.webp",
+   "width": 922,
+   "height": 348,
+   "caption": {}
+  },
+  "OxKVd2FCkoNAx2x3pd9cnsFgnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置持久化后在交换机列表会有一个\"D\"标识"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "T3GkdacIKoM5VuxlcgCc4l6ongd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAMQP提供消息确认配置，有三种模式："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "MvuadTMJPoJmZFx3QvmcOGegnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当RabbitMQ向消费者投递消息以后，需要知道消费者的处理状态如何。因为消息投递给消费者并不代表就一定被正确消费了，可能出现的故障有很多，比如："
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "RBfidlGZDoH5MlxHhCacn5zKnKR": {
+   "type": "image",
+   "align": "",
+   "src": "34a6064336811493a85d8801.webp",
+   "width": 1106,
+   "height": 821,
+   "caption": {}
+  },
+  "NfcPdZamDo6aRyxledhckAbnnEb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": " //每个参数的意义：1.消息的标记 2.是否确认之前所有消息 3.是否重新入队\nchannel.basicNack(message.getMessageProperties().getDeliveryTag(), false, false);"
+   },
+   "runs": {
+    "0": "*0|1+15*0+29"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SFtLdfAczoO8BkxoeHTcTsKvnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YXmbdrn0Pov8zCxmbMVcm9Eunzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ack：成功处理消息，RabbitMQ从队列中删除该消息"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "FNC2dBRLqobgZdx8sgvc07fYndT": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher.service;\n\nimport cn.hutool.core.util.IdUtil;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.AmqpException;\nimport org.springframework.amqp.rabbit.connection.CorrelationData;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.stereotype.Service;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class MessageProducerService {\n\n    private final RabbitTemplate rabbitTemplate;\n\n    public void sendMessage(String exchange, String routingKey, Object message) {\n        // 生成消息id\n        var msgId = IdUtil.fastSimpleUUID();\n        try {\n            rabbitTemplate.convertAndSend(exchange, routingKey, message, new CorrelationData(msgId));\n        } catch (AmqpException e) {\n            //重试耗尽后到达此处，可以存储消息等操作，目前只是打印日志\n            log.error(\"消息发送失败，重试已耗尽，msgId={}, exchange={}, routingKey={}, message={}\", msgId, exchange, routingKey, message, e);\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|r+rd*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HYSkd4V7Mo6M9hxPpz2c2pY7n4f": {
+   "type": "image",
+   "align": "left",
+   "src": "cad6a9a4679c6bc3fb75adb3.png",
+   "width": 641,
+   "height": 267,
+   "caption": {}
+  },
+  "QYJ6dbom1oLFMxxvnUjcbj3knec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台的Exchanges页面，添加交换机时可以配置交换机的Durability参数："
+   },
+   "runs": {
+    "0": "*0+5*0*1+9*0+h*0*1+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XKNwdcakloKTqXxQlOPcJbECn0f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够测试生产者确认机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Xj0ed5pnboatsax3CNGcDAfKnsf": {
+   "type": "bullet",
+   "children": [
+    "HIsvdoG1HofsWxxf38nctpF2nhc",
+    "No45dNI3aoxCcNxh6JscrYdenuf",
+    "Xjxgd09ZjohARmx58s2cMA10nIg"
+   ],
+   "align": "",
+   "text": {
+    "0": "Confirm：用于确认消息是否成功到达 Exchange（交换机）。 "
+   },
+   "runs": {
+    "0": "*0*1+7*0+e*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HIsvdoG1HofsWxxf38nctpF2nhc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 到达 Exchange → 返回 ACK"
+   },
+   "runs": {
+    "0": "*0+i*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OUCGdbIhdoXH4rxwH9fcg5J8nxh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//返回ack,每个参数的意义：1.消息的标记 2.是否确认之前所有消息\nchannel.basicAck(message.getMessageProperties().getDeliveryTag(), false);"
+   },
+   "runs": {
+    "0": "*0|1+11*0+21"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EWlyd57gyoGS26xTavTc0zKKnih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们以控制台界面为例来说明。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "GxrPdgpMQoJpJNxtLfEcblB9nyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息从生产者到消费者的每一步都可能导致消息丢失："
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OUVLdk11aofFpUxR9o7cdYVfnKc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 本地重试机制"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "X5CldxHYYoWgS1xAgutcX4WFnub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者在失败后消息没有重新回到MQ无限重新投递，而是在本地重试了3次"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "BDtMdbNjVoGQ1QxpJvvcn0vlncc": {
+   "type": "image",
+   "align": "",
+   "src": "f0207c1bfd5b431dfb95767b.png",
+   "width": 1282,
+   "height": 118,
+   "caption": {}
+  },
+  "CsWXdRPzeoHxbjx3k6acakWXnVg": {
+   "type": "bullet",
+   "children": [
+    "G19kdqaUAooVdtx6cYHc8RKUnFf",
+    "GSQWdaJJKo0pKAx8DEscY6pOnMr"
+   ],
+   "align": "",
+   "text": {
+    "0": "auto：自动模式。当业务正常执行时则自动返回ack.  当业务出现异常时，根据异常判断返回不同结果："
+   },
+   "runs": {
+    "0": "*0*1+4*0+j*0*1+3*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RwTqdSnRzonIzFxi5qEc09kSn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改consumer服务的SpringRabbitListener类中的方法，模拟一个消息处理的异常："
+   },
+   "runs": {
+    "0": "*0+2*0*1+8*0+3*0*1+k*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HIYKdJPqxoWqkgx5noeceUAWnVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ack：成功处理消息，RabbitMQ从队列中删除该消息"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PcGRdGvbWoRoL1xYzqicUHTgngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I18HdpMfIo4YLix93XzcjKVInBg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.2. 第二层防护：捕获异常"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "I8VSdZnDcosqNbxCqIicujgVnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步：设置ConfirmCallback"
+   },
+   "runs": {
+    "0": "*0*1+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P6rQddb2toQ9DFxKcMYc3op4nSA": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 消息持久化"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "UtMgdFHPSoHt6YxigmhcwFidnVc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher.config;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.beans.BeansException;\nimport org.springframework.context.ApplicationContext;\nimport org.springframework.context.ApplicationContextAware;\nimport org.springframework.context.annotation.Configuration;\n\n@Slf4j\n@Configuration\npublic class MQConfig implements ApplicationContextAware {\n    @Override\n    public void setApplicationContext(ApplicationContext applicationContext) throws BeansException {\n        // 获取RabbitTemplate\n        var rabbitTemplate = applicationContext.getBean(RabbitTemplate.class);\n        // 设置ReturnCallback\n        rabbitTemplate.setReturnsCallback(message -> {\n            // 投递失败，记录日志\n            log.error(\"消息没有投递到队列，应答码：{}，原因：{}，交换机：{}，路由键：{},消息：{}\",\n                    message.getReplyCode(), message.getReplyText(), message.getExchange(), message.getRoutingKey(), message.getMessage());\n        });\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|n+rn*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EnNhdp37NorpPfxMJhFcbLaAnxc": {
+   "type": "image",
+   "align": "",
+   "src": "a9ba686ff3ee0c8bf785ea8e.webp",
+   "width": 1161,
+   "height": 742,
+   "caption": {}
+  },
+  "FJYjdBOnWocce6xrGbLcgKR0nRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要确保消息不会丢失需要将消息设置为持久化。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qf0BdLVXXoo7uqxV8Qocwu8bnPd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出发送失败处理机制"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EsHZdlsdsoubngxEJ0Wc2MuEnTd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "保证生产消息的可靠性"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "M7rCdDDEeogW9mxp22FcksHPn7g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 情况三：连接MQ服务失败"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WnAVd05H0ofjFmx6m8FcBYJCnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行日志："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "DqGLdF8fjoRDOdx3HUFcYEyEn6d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者接收到消息后突然宕机"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UeOtdhxs7oJzxPx7EEpck6Zonlg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "auto：自动模式。当业务正常执行时则自动返回ack.  当业务出现异常时会自动返回nack."
+   },
+   "runs": {
+    "0": "*0*1+4*0+j*0*1+3*0+g*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OPWDdwqIDo7kRtxEm5ncexJznYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Message：是spring AMQP封装的底层消息对象。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "PlxNdxp7AoNeRIxJccicuYxbnZf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nack：消息处理失败，RabbitMQ需要再次投递消息"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "QHcXdKCMyo33Cax2fNEcNhe5nHb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息接收后尚未处理突然宕机"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BAXld2MXcoOkdxx9aV7cmGaLn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试：（当前 MQ 环境有两个 exchange：无队列绑定的 hmall.topic 和绑定了 test.queue（路由 key *）的 hmall.test）"
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+8*0+8*0*1*2+b*0+6*0*1*2+a*0+8*0*1*2+1*0+3*0*1*2+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CnHWdk7oSozTgWxvqyScgpt6nta": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前面我们学习了RabbitMQ中，对于消息生产者，发送消息的可靠性有了一定的了解，现在的问题是，前面出错了都是打印日志，实际上，在真实的企业项目中，不仅仅是打印日志，还应该把消息数据存储起来（比如：存储到MySQL表中），后面可以使用定时任务进行对表进行扫描，对消息进行重试发送，如果发送成功，删除数据，反之，保留数据。"
+   },
+   "runs": {
+    "0": "*0+4g"
+   },
+   "styles": {}
+  },
+  "LqgYdNQPAo7eckxm79ociucJn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NdGydzGxEostM8xx6G9c1ipRnrc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 情况二：消息发送失败"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "RWiodMRpXo15ovxNkp4czNNJnHe": {
+   "type": "image",
+   "align": "",
+   "src": "d2a814b6832584e92c65b70c.webp",
+   "width": 2033,
+   "height": 1027,
+   "caption": {}
+  },
+  "Zb74dik7coGBGjx2rjOc1OZ0nmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息从发送者发送消息，到消费者处理消息，需要经过的流程是这样的："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Gy6VdF8rloqhcUxBfBrcWUuVnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步，编写代码处理回退消息（简单的处理就是打印日志，也可以将消息存储起来，避免丢失）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HbVhdCweCoauGUxEltTc125UnVe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Resource\n    private MessageProducerService messageProducerService;\n\n    @Test\n    public void testSendMessageWithService() throws InterruptedException {\n        // 通过 MessageProducerService 发送消息，内部依赖 YAML 级重试配置\n        // YAML 重试耗尽后 catch 块捕获 AmqpException，打印错误日志兜底\n        messageProducerService.sendMessage(\"hmall.test\", \"test\", \"hello from service\");\n        Thread.sleep(1000);\n    }"
+   },
+   "runs": {
+    "0": "*0|9+as*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VPqgdZw8domq9fxXVTecaFb6n4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列持久化也是将队列的定义信息(元数据)持久化到RabbitMQ的数据库中。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wh8Jdej8povNTxx50GJcFjRRnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将对发送消息的动作进行统一封装，封装成一个服务方法："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "FP4JdqwPCoSZvPx7ukkcZxwwnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI完整对话记录：https://opncd.ai/share/VWyJ0DF6"
+   },
+   "runs": {
+    "0": "*0+9*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FVWyJ0DF6"
+    ]
+   }
+  },
+  "Jwf2dNJsLoBVQZxRN2tc7dMBnOg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息持久化"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "NGkTdL6FSoDJpixIA6PcmaGSn1b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UOuRduEE4oQUUaxm919cxjDqn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 总结："
+   },
+   "runs": {
+    "0": "*0+3*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DgNbdIprxoez9lxR0WzcxU7Xnxh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 拉取代码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MPpJd10PdoroeZxMZ4ZckmIlnfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生产者发送消息到达MQ的Exchange后，未找到合适的Queue"
+   },
+   "runs": {
+    "0": "*0+c*0*1+8*0+8*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ahj8dMifEop1LtxrJEMcU2WFnZh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 失败重试机制"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "H1C9d3hNPoEm0WxjLLgc69FcnMt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但问题来了：RabbitMQ如何得知消费者的处理状态呢？"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "InfsdIwLXo3cKUxJiAbce8Z1nno": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行过程如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "U0FrdnVBOoXezUxzaqzcFlMRnTd": {
+   "type": "image",
+   "align": "",
+   "src": "106b2918253cee66894fe322.webp",
+   "width": 1938,
+   "height": 818,
+   "caption": {}
+  },
+  "W0fvdCLgaoQLJzx54CpcySkXnLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此Spring允许我们自定义重试次数耗尽后的消息处理策略，这个策略是由MessageRecovery接口来定义的，它有3个不同实现："
+   },
+   "runs": {
+    "0": "*0+10*0*1+f*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XlfzdQQRDo7pesx4D5Yck9yAnke": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @RabbitListener(queues = \"simple.queue\")\n    public void listenSimpleQueueMessage(String msg, Channel channel, Message message) throws InterruptedException, IOException {\n        log.info(\"spring 消费者接收到消息：【\" + msg + \"】\");\n        //返回nack\n        //每个参数的意义：1.消息的标记 2.是否确认之前所有未确认的消息 3.是否重新入队\n        channel.basicNack(message.getMessageProperties().getDeliveryTag(), false, true);\n//        log.info(\"消息处理完成\");\n//        //返回ack,每个参数的意义：1.消息的标记 2.是否确认之前所有消息\n//        channel.basicAck(message.getMessageProperties().getDeliveryTag(), false);\n    }"
+   },
+   "runs": {
+    "0": "*0|9+f5*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I1j4dnsEyoXlxUxqTjqcQRxEnDe": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    publisher-returns: true # 开启publisher return机制\n    template:\n      mandatory: true #消息路由失败时的策略， true：调用 ReturnCallback；false：丢弃消息"
+   },
+   "runs": {
+    "0": "*0|4+2d*0+1w"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IdzrdDkTAoy6kWxb8GTcTb93nAg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.1. 第一层防护：客户端自动连接恢复"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Z4r7dS6n8oTlRIxpJGIcvdbUnUh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Bean\npublic DirectExchange errorMessageExchange(){\n    return new DirectExchange(\"error.direct\");\n}\n@Bean\npublic Queue errorQueue(){\n    return new Queue(\"error.queue\", true);\n}\n@Bean\npublic Binding errorBinding(Queue errorQueue, DirectExchange errorMessageExchange){\n    return BindingBuilder.bind(errorQueue).to(errorMessageExchange).with(\"error\");\n}"
+   },
+   "runs": {
+    "0": "*0|b+9s*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZiCgda2qyotyDXx6nOEc8d0enwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当消费者出现异常后，消息会不断requeue（重入队）到队列，再重新发送给消费者。如果消费者再次执行依然出错，消息会再次返回到队列，再次投递，直到消息处理成功为止。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+7*0+1o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R8sEdB7KgooTlmxY0UacLYbmnwf": {
+   "type": "image",
+   "align": "",
+   "src": "4547c4463c05c3e7b0060869.webp",
+   "width": 1197,
+   "height": 239,
+   "caption": {}
+  },
+  "Uk3ndt6AooKUOGxatIdcyBTVn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置方法："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "L3XOdx11uo4LV4x5h31cxhQCntA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAMQP帮我们实现了消息确认，并可以通过配置文件设置消息确认的处理方式，有三种模式："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "MNMnd4zmOoc8ElxqXPHcce6RnSy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生产者发送消息时连接MQ失败"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VJ0od5gXeoRLcCxtXGBcV8bWnih": {
+   "type": "bullet",
+   "children": [
+    "RsybdboBdoKGkPx1haacc30Kn5f",
+    "OHKxdMeGeo7tjsxpdFWcNywSnbc",
+    "BvVkdVpnCoPCvWx6JA3cJf72niY"
+   ],
+   "align": "",
+   "text": {
+    "0": "Return：用于确认消息是否成功从 Exchange 路由到 Queue（队列）。 "
+   },
+   "runs": {
+    "0": "*0*1+6*0+d*0*1+m*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YEpFdjCEpoMOM2xR4jucbW8Rnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在昨天的练习作业中，我们改造了余额支付功能，在支付成功后利用RabbitMQ通知交易服务，更新业务订单状态为已支付。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "DSGodRdfXoHciPxT27mcIXyLnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进行发送消息测试："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GVxvdDHIxozjWMxWYnKcv9L5nXR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步：配置："
+   },
+   "runs": {
+    "0": "*0*1+3*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HHlOdRu6Poy0pJxqRYackrRYnmx": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息到达MQ后，处理消息的进程发生异常"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "IMCzdE93uo092ixBIBlcWBAGnfd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "第1次发送 失败\n  ↓ 等待 1000ms（初始间隔）\n第2次发送（重试1） 失败\n  ↓ 等待 1000ms × 2 = 2000ms\n第3次发送（重试2） 失败\n  ↓ 3次用完，抛出异常，重试结束"
+   },
+   "runs": {
+    "0": "*0|5+2c*0+i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FY0vdrF1Uoecvlx6UJ1cvMBJngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现此时有一条消息状态为unacked（未确定状态）："
+   },
+   "runs": {
+    "0": "*0+e*0*1+7*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J1y8dndWeou5axxUlBJcj59gn19": {
+   "type": "image",
+   "align": "",
+   "src": "1854d603c8fcf87665f468d5.webp",
+   "width": 1608,
+   "height": 978,
+   "caption": {}
+  },
+  "N0b1dvNs6oGucPx4KXNck1YZnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启consumer服务，重复之前的测试。可以发现："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "N3IWd5YFEoyej9xCvQAcrRaWngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U3YJddnQSomO2gxATnZcLGHYnSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nack：消息处理失败，RabbitMQ需要再次投递消息"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "XoBJdeLqOoYpFOxgVn7cNIPanwb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 交换机持久化"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CsYcdt6lSob6KjxRO86cvyDvnuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步，开启配置："
+   },
+   "runs": {
+    "0": "*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DEGGdYCmEocpIgxGjoic8NlnnXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "manual：手动模式。需要自己在业务代码中调用api，发送ack或reject。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+o*0*1+3*0+1*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NrjWd1vHkoJvFnxnAgZcTKQxnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台中声明交换机是默认设置持久化的。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "TqWrdLunBosydtxYeA2cIzIKnzf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@Slf4j\n@SpringBootTest\npublic class SpringAmqpTest {\n\n    @Resource\n    private RabbitTemplate rabbitTemplate;\n\n    @Test\n    public void testReturnCallback() throws InterruptedException {\n        // 1. 发送到 hmall.topic（无队列绑定）→ 触发 ReturnCallback，日志打印错误\n        rabbitTemplate.convertAndSend(\"hmall.topic\", \"test\", \"hello topic\");\n\n        Thread.sleep(1000);\n\n        // 2. 发送到 hmall.test（有 test.queue 绑定，路由key * 匹配 test）→ 正常投递，无 return\n        rabbitTemplate.convertAndSend(\"hmall.test\", \"test\", \"hello test\");\n\n        Thread.sleep(1000);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|s+mc*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VJRXdRwR9oAI4HxE9UKccenPnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交换机持久化是指，将交换机的定义信息(元数据)持久化到RabbitMQ的数据库（mnesia）中，RabbitMQ重启后交换机定义仍然存在。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+8*0+5*0*1+6*0+3*0*1+8*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YrYfdgvEBoBdppxRGMscQT16nQc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 情况一：消息发送成功，但路由失败"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "CsefdMGArobzI6xuvjVcfkWOnwg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出消费失败重试机制"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Mrbxd5oh9oG8hSxnlcccMJwPnFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果队列不设置持久化，在RabbitMQ重启后队列的元数据丢失。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+8*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QHLXdBCm0o2G8Ux8xOCcPmX2nMn": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 异常情况"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SiKkdHO4VowULZxIxHvcwkf8n2c": {
+   "type": "bullet",
+   "children": [
+    "QHcXdKCMyo33Cax2fNEcNhe5nHb",
+    "UjYGdrrjGoXh6gxiAUhc9UQRnug"
+   ],
+   "align": "",
+   "text": {
+    "0": "消费者处理消息时："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TnXwdY07UoYtcwx6C4kch3UTndb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 失败消息入队"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "VgQWdFBb7oykStxUa27ctJNMnXf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@Slf4j\n@SpringBootTest\npublic class SpringAmqpTest {\n\n    @Resource\n    private RabbitTemplate rabbitTemplate;\n\n    // 省略其他代码..........\n\n    @Test\n    public void testConfirmCallbackAck() throws InterruptedException {\n        // 发到存在的交换机 hmall.test → ConfirmCallback 返回 ack=true，日志记录成功\n        \n        // CorrelationData 相当于消息的快递单号。发消息时带上它，回调回来就能知道是哪条消息的确认结果。\n        // id 可以设成业务 ID（如订单号），在回调里通过 correlationData.getId() 追踪到具体业务。\n        CorrelationData cd = new CorrelationData(\"order-20240601-001\");\n        rabbitTemplate.convertAndSend(\"hmall.test\", \"test\", \"confirm ack test\", cd);\n        Thread.sleep(1000);\n    }\n\n    @Test\n    public void testConfirmCallbackNack() throws InterruptedException {\n        // 发到不存在的交换机 non.existent.exchange → ConfirmCallback 返回 ack=false，日志记录失败原因\n        CorrelationData cd = new CorrelationData(\"order-20240601-002\");\n        rabbitTemplate.convertAndSend(\"non.existent.exchange\", \"test\", \"confirm nack test\", cd);\n        Thread.sleep(1000);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|10+yp*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WA9odVtflofL8px2kLsc21vlnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本章我们就一起研究一下消费者处理消息时的可靠性解决方案。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "XXgudXP7noGAURxcjzvcXl2FnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当然，上述极端情况发生的概率还是非常低的，不过不怕一万就怕万一。为了应对上述情况Spring又提供了消费者失败重试机制：在消费者出现异常时利用本地重试，而不是无限制的投递到mq队列。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "BinAdLYrzowgWaxqk9Ccl2FDn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于手动模式需要通过api编程，需要在监听方法添加Channel、Message类型的参数，如下："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Im0HdnKPEoai4gx4HjLcSLsrnSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体如图所示："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LDv2dLRuIov6PlxTVB6cMhOpnGR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整代码如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "S1tYdDoVqoZLZwxaGeFc7pXinic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，不建议设置延迟时间过长的延迟消息。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SAhrdKxp7oZQHpxR1PRc4DsynZe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.3. Java代码创建仲裁队列"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ISIVdCZZkoFYCexLnfXc2YCnnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ社区提供了一个延迟消息插件来实现相同的效果。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "HcrddyJgho7jRqxMr6JcLtLqnVb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HgBbdliXOoTSd9xiZBnczSdBnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Tdo3dpaqaoFc51xe0J2cal6MnFh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建订单成功向“ttl.fanout”交换机发送消息，消息内容记录下单的订单信息，消息的TTL为30分钟"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "Tpv8dg7cqodrCxxYurqcZTcJnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "仲裁队列：仲裁队列是3.8版本以后才有的新功能，用来替代镜像队列，具备下列特征："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "HKN6dYzAloVAE9xdeV4cbl4Tn1A": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结构如图："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GHUOd5ZCWoWcbrx5Aq7c94v6nOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "KOdydNE0OoXdcmxS7HKcEEX3nqe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 使用延迟消息插件"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RgzldmLp1odWPFxJqc3cnzrMn6c": {
+   "type": "callout",
+   "children": [
+    "XOo9dezMAooVcGx4okJcUrXrnJe",
+    "Tdo3dpaqaoFc51xe0J2cal6MnFh",
+    "BAUudY1vCoeCZixTttTcpxOintd",
+    "OOwOdazQ7owMLdxswb3ckLtMnB3",
+    "VmzGdV8Iworri7xvdyacqn7Wnzf"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "T2YbdXVm0ofhtWxGzAWcylXtnnf": {
+   "type": "image",
+   "align": "left",
+   "src": "8e5c96c363d20f6907a3ac07.png",
+   "width": 685,
+   "height": 307,
+   "caption": {}
+  },
+  "WAnxdrjs5oqa4CxPxZgc9NzLnXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "普通集群：是一种分布式集群，将队列分散到集群的各个节点，从而提高整个集群的并发能力。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FdWrdxek7oMmsuxgoHWcvdZwnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考文档：RabbitMQ集群部署"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FFda8wGLPCizxEekrdjvcVXwwnrd"
+    ]
+   }
+  },
+  "Uvp7dbPlvoFr5Ix6cFNcojhnnqb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.4. SpringAMQP连接MQ集群"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "MFOMdodPlo03GJxEfFecsF0Knob": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "GINGduS5zo7JphxVD2YcxT6kn7c": {
+   "type": "image",
+   "align": "",
+   "src": "1c808998dcace9198ae3ff14.webp",
+   "width": 1508,
+   "height": 846,
+   "caption": {}
+  },
+  "HyLhd9Kh4oGQFCxphWccll3pnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理论上我们应该在下单时发送一条延迟消息，延迟时间为30分钟。这样就可以在接收到消息时检验订单支付状态，关闭未支付订单。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "U8SadCPctoZIxTx6CFxciADHnRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提供三种策略："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XTysdvtlToKDKhxewATcKKYRn9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在电商的支付业务中，对于一些库存有限的商品，为了更好的用户体验，通常都会在用户下单时立刻扣减商品库存。例如电影院购票、高铁购票，下单后就会锁定座位资源，其他人无法重复购买。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "CnbOdjMpjouyUKxgc3vc1B66nEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此方案实现过程非常简单，安装延迟消息插件，发送消息时指定延迟时间，到达延迟时间消息被消费。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "NGGqdwnhjoVbp4xd3dWcOdoPnzc": {
+   "type": "image",
+   "align": "left",
+   "src": "ff920edfc26681c91ca9301e.webp",
+   "width": 694,
+   "height": 560,
+   "caption": {}
+  },
+  "OZMrdCB0ZoQ3iAxfTUvcwxkonHf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Test\nvoid testPublisherDelayMessage() {\n    // 1.创建消息\n    String message = \"hello, delayed message\";\n    // 2.发送消息，利用消息后置处理器添加消息头\n    rabbitTemplate.convertAndSend(\"delay.direct\", \"delay\", message, new MessagePostProcessor() {\n        @Override\n        public Message postProcessMessage(Message message) throws AmqpException {\n            // 添加延迟消息属性\n            message.getMessageProperties().setDelay(5000);\n            log.info(\"发送消息\"+new String(message.getBody(), StandardCharsets.UTF_8)+ LocalDateTime.now());\n            return message;\n        }\n    });\n}"
+   },
+   "runs": {
+    "0": "*0|e+fm*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YJIId2QJNoSfNRxbA5tclCcNn1g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.2. 部署"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "H3XadfzDcoAcCBxadw5cvtzunbe": {
+   "type": "image",
+   "align": "",
+   "src": "4c8cbe8f4721602279aaf358.webp",
+   "width": 884,
+   "height": 523,
+   "caption": {}
+  },
+  "Lzlyd2GaOo5iF2xPGq1cJPiLnJe": {
+   "type": "image",
+   "align": "left",
+   "src": "2b84e634e75e30d4298c75f0.webp",
+   "width": 918,
+   "height": 519,
+   "caption": {}
+  },
+  "NekFdj2ZYo2lcmx0AsFc78sknoZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像集群虽然支持主从，但主从同步并不是强一致的，某些情况下可能有数据丢失的风险。因此在RabbitMQ的3.8版本以后，推出了新的功能：仲裁队列来代替镜像集群，底层采用Raft协议确保主从的数据一致性。"
+   },
+   "runs": {
+    "0": "*0+17*0*1+8*0+1*0*1+3*0+d*0*2+4*0+c*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Oh6ed48STorGAExZWa3cocjEnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列所在节点宕机，队列中的消息就会丢失"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Qr5ddmh6IoOWFuxwrPccdi4qnlf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.2. 部署"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SVArdDdL0o5sq4xIGjzcmcXGnSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动消费端程序："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "BAUudY1vCoeCZixTttTcpxOintd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "通过\"ttl.fanout\"将消息转发到\"ttl.queue\"队列"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "KM7MdYZA1ojA3dxx8sqcyzAWnGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当一个消息的TTL到期以后不一定会被移除或投递到死信交换机，而是在消息恰好处于队首时才会被处理。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+3*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KMIldBa53oVVGSxJAJDc843anGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于注解方式："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "OvJJdV1Two95c4xVA7icxd8fnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：发送延迟消息会触发ReturnCallback，这是因为延迟消息并没有发送到队列，而是在延迟时间到达才发送到队列，所以会触发ReturnCallback，需要在ReturnCallback方法中判断，如果是延迟消息不要向失败消息表插入记录。"
+   },
+   "runs": {
+    "0": "*0+3f"
+   },
+   "styles": {}
+  },
+  "AkDKd6P3MoQ8EcxU7EwcGmyynId": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 集群分类"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OPU0dZQLtopkAJxxRk9cqzeRnFd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(queues = \"error.queue\")\npublic void listenErrorQueue(String msg) throws InterruptedException {\n    System.out.println(\"接收失败消息：【\" + msg + \"】\" + LocalTime.now());\n    //存入数据库失败消息表...\n}"
+   },
+   "runs": {
+    "0": "*0|4+5h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VmzGdV8Iworri7xvdyacqn7Wnzf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "应用监听“direct.queue1”队列，收到未支付超时订单，执行取消订单并回滚库存。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Ge88dduw0oDNqhxdQeYcGD1Dnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：在交易服务中使用延迟消息，实现订单超时取消功能，假设订单未支付超时时间为30分钟，下单后30分钟内不支付将自动取消订单，其大概思路如下："
+   },
+   "runs": {
+    "0": "*0*1+3*0+1w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Er2Qdqi8SoR912x7A7GcOrCenSh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 镜像集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RVQcd2rQ2ob0lRxE0rKc1Jpwnth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "会在集群的各个节点间共享部分数据，包括：交换机、队列元信息。不包含队列中的消息。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "DUtpdXS7zorZRMxr9RGcWiPOnse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像集群：是一种主从集群，普通集群的基础上，添加了主从备份功能，提高集群的数据可用性。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PjsidVlmsokeXQxHWo4c9aPHnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MPW9duf2JonMPIxI9BRceAoDnNp": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1.2. 延迟消息插件"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "YYktd2zH0oKJopxpUIBcFBusnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "推荐使用RepublishMessageRecoverer，将失败消息投递到固定的交换机，通过交换机将消息转发到失败消息队列，程序监听失败消息队列，接收到失败消息，将失败消息存入失败消息表，通过定时任务进行处理。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+p*0+25"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yz7FdZMvLoxP0mxytYLcafw1nZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "像这种在一段时间以后才执行的任务，我们称之为延迟任务，而要实现延迟任务，最简单的方案就是利用MQ的延迟消息了。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+4*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B7QmdI3WBo9zDTxNKYFcHUIcn2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但问题来了：如何才能准确的实现在下单后第30分钟去检查支付状态呢？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "TZZMdPp6DoiCcSxhiiPcfujPnrc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Bean\npublic Queue quorumQueue() {\n    return QueueBuilder\n        .durable(\"quorum.queue\") // 持久化\n        .quorum() // 仲裁队列\n        .build();\n}"
+   },
+   "runs": {
+    "0": "*0|6+3z*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RUYfdP6I3o3fsRxeafxckzPTnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在RabbitMQ中实现延迟消息也有两种方案："
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HOZ8dD2tWoIWAPxkpMOcOmJQnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LDpcdqzRioH7qHx3yLqcV8i9nWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AKgsd2AT4obPdvxiv9UcovSHnId": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交换机、队列、队列中的消息会在各个mq的镜像节点之间同步备份。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "LXcEdo4C8oYI3yxfaXGcADf8nce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "假设需求是下单后30分钟对未支付订单自动取消订单，通过下图举例说明： "
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "ZTMvdqhNgolSeQxiTvFcrRJenyb": {
+   "type": "callout",
+   "children": [
+    "QexhdFUvao3CpuxK45ZcH4NlnAe",
+    "KM7MdYZA1ojA3dxx8sqcyzAWnGh",
+    "DLEIdeGRqoxrD4xop6UcIZGOnBc"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "HdmndzUohox8RSxXtmbcTN3Anbb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1.1. 死信交换机+TTL"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "IeyTdvofnoQ1UoxPpB2c9gS2nWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提供的虚拟机中的MQ服务已经安装好了此插件。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JX8VdcuzjoOB7HxtZn7ccVw2nsu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建队列的节点被称为该队列的主节点，备份到的其它节点叫做该队列的镜像节点。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+4*0+e*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Nzchd9K9mo9Bd4x9uikcyXjOnpc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.2. 部署"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Q3CJdIxAmojsr2xpZf5coInunhh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "观察发送程序日志中发送的消息的时间，观察监听程序的日志中接收消息时间的，判断是否是按延迟时间发送消息。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "UhWHdGtY2oHz64xN6ABcYAYGnog": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "执行发送程序"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Z1aHdTvX7oyT91x26XHcQYGknjg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主宕机后，镜像节点会替代成新的主节点"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "AawodJcf7oNMtWx3TQycJMihnse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对上述两个方案比较，实现延迟消息推荐使用延迟消息插件实现。"
+   },
+   "runs": {
+    "0": "*0+g*0*1*2+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "XOo9dezMAooVcGx4okJcUrXrnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程如下："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XxKtd7PyMoEG6cxkHBAcFvGLnre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送消息时，必须通过x-delay属性设定延迟时间："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "TUgmdvoFsog8huxd68LcSzsbnqg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 普通集群"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KuUxdNNg6o0DI3xbpa7cYIronbl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://blog.csdn.net/weixin_44911248/article/details/139102033"
+   },
+   "runs": {
+    "0": "*0*1+1r"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fblog.csdn.net%2Fweixin_44911248%2Farticle%2Fdetails%2F139102033"
+    ]
+   }
+  },
+  "SnR7dT4voosqhxxjqZgcu6c6nXd": {
+   "type": "image",
+   "align": "left",
+   "src": "166ce0ac9a56e5c1e81aeb10.webp",
+   "width": 522,
+   "height": 514,
+   "caption": {}
+  },
+  "W48cdGkxnoJjTZxlQLNccU1tnKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "启动消费端监听程序。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "KSXld7NG2oRyPPxErVKc33xqnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "普通集群，或者叫标准集群（classic cluster），具备下列特征："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "LJlTdQwGio1kq1xLfnHcraNPnCc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(queues = \"simple.queue\")\npublic void listenSimpleQueueMessage(String msg) throws InterruptedException {\n    log.info(\"spring 消费者接收到消息：【\" + msg + \"】\");\n    if (true) {\n        throw new RuntimeException(\"故意的\");\n    }\n    log.info(\"消息处理完成\");\n}"
+   },
+   "runs": {
+    "0": "*0|7+74*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "R78oddQ1FoKehyxjjzxcKNnjnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，订单支付超时时间为30分钟，则我们应该在用户下单后的第30分钟检查订单支付状态，如果发现未支付，应该立刻取消订单，释放库存。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MwIUd5rBIouhblxvvzUcj1LYnOh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当访问集群某节点时，如果队列不在该节点，会从数据所在节点传递到当前节点并返回"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "O4IGdrZQ6oxI86xXsS9cGgfOnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，这里用address来代替host、port方式"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "UuOtdZ7XLoLbloxrlrPcjBgdnwf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有操作都是主节点完成，然后同步给镜像节点"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "V6zod0BNhoIyMLxHFP6c7wCWnrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用非常简单，没有复杂的配置"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VtYPdSLRzoIDRuxctZUcB0OonPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考文档：RabbitMQ集群部署"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FFda8wGLPCizxEekrdjvcVXwwnrd"
+    ]
+   }
+  },
+  "WGfGdl51DoB03txO4LkcyGhZnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是这样就存在一个问题，假如用户下单后一直不付款，就会一直占有库存资源，导致其他客户无法正常交易，最终导致商户利益受损！"
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "GiTBdv42ioxsSaxTo5ecvd9anYc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RepublishMessageRecoverer：重试耗尽后，将失败消息投递到指定的交换机"
+   },
+   "runs": {
+    "0": "*0*1+p*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FJhQdbiJ1o3S3hxv8WXcfdTYnsd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.1. 集群结构和特征"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "K6G0d7JUFo5eTexsggAcdm5Ingb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "主从同步基于Raft协议，强一致"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "QexhdFUvao3CpuxK45ZcH4NlnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此方案的问题是："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YYG2dr2TzoACS2xghOgcs1gOnnd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与镜像队列一样，都是主从模式，支持主从数据同步"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Ywf0dEY2qoKWykxZovPcodKInAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "达到最大重试次数将会投递到失败消息队列。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "EsTRd0YnWoPjXWx9HZOciIpFnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "控制台方式："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "GaWAdhgBAo4PBcxeek5cWcnnnDh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.config;\n\nimport org.springframework.amqp.core.Binding;\nimport org.springframework.amqp.core.BindingBuilder;\nimport org.springframework.amqp.core.DirectExchange;\nimport org.springframework.amqp.core.Queue;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.amqp.rabbit.retry.MessageRecoverer;\nimport org.springframework.amqp.rabbit.retry.RepublishMessageRecoverer;\nimport org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\n@ConditionalOnProperty(name = \"spring.rabbitmq.listener.simple.retry.enabled\", havingValue = \"true\")\npublic class ErrorMessageConfig {\n    @Bean\n    public DirectExchange errorMessageExchange() {\n        return new DirectExchange(\"error.direct\");\n    }\n\n    @Bean\n    public Queue errorQueue() {\n        return new Queue(\"error.queue\", true);\n    }\n\n    @Bean\n    public Binding errorBinding(Queue errorQueue, DirectExchange errorMessageExchange) {\n        return BindingBuilder.bind(errorQueue).to(errorMessageExchange).with(\"error\");\n    }\n\n    @Bean\n    public MessageRecoverer republishMessageRecoverer(RabbitTemplate rabbitTemplate) {\n        return new RepublishMessageRecoverer(rabbitTemplate, \"error.direct\", \"error\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|z+122*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ke5Ldkt0nog18Qxz7zLczUV1nCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考文档：RabbitMQ集群部署"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FFda8wGLPCizxEekrdjvcVXwwnrd"
+    ]
+   }
+  },
+  "OOwOdazQ7owMLdxswb3ckLtMnB3": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "由于该队列并没有消费程序去监听，当到达30分钟时该消息变为死信，自动发给死信交换机“hmall.direct”，由死信交换机将消息转发到\"direct.queue1\"队列。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "SGXLdtVkmoUH2Mx5PDTc5OgInBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结合 TTL（Time To Live），你可以设定消息在队列中的存活时间，当消息在队列中停留的时间超过了设定的 TTL 后，消息就会成为死信。当消息变成死信时，会被发送到死信交换机中去，通过死信交换机转发到指定的队列，由应用程序去消费，进一步处理这些消息。"
+   },
+   "runs": {
+    "0": "*0+3l"
+   },
+   "styles": {}
+  },
+  "WD3adQ2Sxoo1VkxSttCcOWsxnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以把延迟消息的时间定为35分钟，当下单30分钟后用户无法支付，35分钟后自动取消订单避免取消订单后用户支付成功的问题。"
+   },
+   "runs": {
+    "0": "*0*1+1q"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "EfeCdJGpXo0ZePxKDfzcD3yOnqc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2.2. 发送延迟消息"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DLEIdeGRqoxrD4xop6UcIZGOnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当队列中消息堆积很多的时候，过期消息可能不会被按时处理，因此你设置的TTL时间不一定准确。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "NnSHdt9Pao7mpLxwBNOcPmYTn3g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    addresses: 192.168.150.88:8071, 192.168.150.88:8072, 192.168.150.88:8073\n    username: itheima\n    password: 123321\n    virtual-host: /"
+   },
+   "runs": {
+    "0": "*0|5+3w*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O0QXdjjdto3oCGx8n98cOVXqnSg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.1. 集群结构和特征"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "RLEWdkQ4goSZuqx4sNncEvd3nZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费消息失败重试机制是什么？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IDJOdFvsPo9u0ixxQaqcrWl4nu4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交互流程如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "NNwZdKKSkoV8Mkx3NTycKga5ngc": {
+   "type": "image",
+   "align": "",
+   "src": "74d507b4f019e22d46f1b189.png",
+   "width": 1482,
+   "height": 622,
+   "caption": {}
+  },
+  "NtpKdewcxoNidrxlVAxcWqsnnrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该方案利用死信交换机实现，死信交换机（Dead Letter Exchange, DLX）是一种处理消息队列中无法被消费的消息的方式。当消息因为某些原因（如消费者拒绝消费消息、消息过期等）而无法被正常消费时，这些消息就会成为“死信”。"
+   },
+   "runs": {
+    "0": "*0+39"
+   },
+   "styles": {}
+  },
+  "R1u6dH8Hcos25ZxWVEGcA0Spnkh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. MQ集群"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "TgH6de48No618XxpMgDcmp50nhd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官方文档说明："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "JgTvdptgEo8LsBxJ3pPcTuxPnQd": {
+   "type": "image",
+   "align": "left",
+   "src": "90a814f7b10e53eb5a21d217.webp",
+   "width": 1301,
+   "height": 422,
+   "caption": {}
+  },
+  "Fi7ZdAcTQoTJPgxPyzyc7FFgnch": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2.1. 声明延迟交换机"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "WXlyd3cVWorluaxE5FUcp4N1n6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://blog.rabbitmq.com/posts/2015/04/scheduling-messages-with-rabbitmq"
+   },
+   "runs": {
+    "0": "*0*1+21"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fblog.rabbitmq.com%2Fposts%2F2015%2F04%2Fscheduling-messages-with-rabbitmq"
+    ]
+   }
+  },
+  "EN3Vd89H6o1GJVx84iZc6GXWn5f": {
+   "type": "image",
+   "align": "",
+   "src": "4a282da66a0b04aae79af692.webp",
+   "width": 1149,
+   "height": 1016,
+   "caption": {}
+  },
+  "IpIod11b8obwI3xv476cpNQZnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "监听失败消息队列将失败消息写入数据库中，由人工定期处理。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "O7FmddrZhoQSMcxxUowcvpVQnKc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.1. 集群特征"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SaF6dSTGMoAlCvxiFJOcboC4nhP": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(bindings = @QueueBinding(\n        value = @Queue(name = \"delay.queue\", durable = \"true\"),\n        exchange = @Exchange(name = \"delay.direct\", delayed = \"true\",type = ExchangeTypes.DIRECT, durable = \"true\"),\n        key = \"delay\"\n))\npublic void listenDelayMessage(String msg){\n    log.info(\"接收到delay.queue的延迟消息：{}\", msg);\n}"
+   },
+   "runs": {
+    "0": "*0|7+9d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XIqndiwctop9mXxBAKmc8yrTnLb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 技术方案"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YzrldY7CjouTGox0z6CcVHR7nld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZsTEdUBYKo9FNSx4jk8cSwwwnze": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 延迟消息"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Ej8ad4N72oaLnQx0NNacYa8oncc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3.  测试失败消息入队"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EJ6CdcN5Lo57i5xwsMQc5tjcnAb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. 仲裁队列"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Gjnhdo5P4oYPe4xzHhwcjpManSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像集群：本质是主从模式，具备下面的特征："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "LL5PdTpO4ontW5xC79aczn4ZnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RejectAndDontRequeueRecoverer：重试耗尽后，直接reject，丢弃消息。默认就是这种方式 "
+   },
+   "runs": {
+    "0": "*0*1+t*0+9*0*1+6*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LdVldt4EgoJ8tOx8xt9cgTXWnmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ是基于Erlang语言编写，而Erlang又是一个面向并发的语言，天然支持集群模式。RabbitMQ的集群有两种模式："
+   },
+   "runs": {
+    "0": "*0*1+8*0+3*0*1+6*0+6*0*1+6*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SRa7dxJp3oLrt5xjvHrcfVXRnq5": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.4. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CVSEdjfa4okvXfx8rU6cR6GCnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，电商中通常的做法就是：对于超过一定时间未支付的订单会自动取消订单并释放占用的库存。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+t*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MoPEdvpCcoTgl9xksEMcgBexn9Y": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过大家设想，极端情况如果用户在下单后正好30分钟去支付了，此时延迟消息发送到交易服务，交易服务收到延迟消息后取消订单，用户支付成功，问题出现。"
+   },
+   "runs": {
+    "0": "*0*1+20"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "WPXldwu7PoLdUDx5Ob1ccMqWnHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "延迟消息插件内部会维护一个本地数据库表，同时使用Erlang Timers功能实现计时。如果消息的延迟时间设置较长，可能会导致堆积的延迟消息非常多，会带来较大的CPU开销，同时延迟消息的时间会存在误差。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+d*0+1s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZHUbdLXJCog4sixVUXKcf9Yansb": {
+   "type": "callout",
+   "children": [
+    "OvJJdV1Two95c4xVA7icxd8fnWc"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "Bv1kd9yUgoDF4GxsQlLcxY1wnbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ImmediateRequeueMessageRecoverer：重试耗尽后，返回nack，消息重新入队 "
+   },
+   "runs": {
+    "0": "*0*1+w*0+9*0*1+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

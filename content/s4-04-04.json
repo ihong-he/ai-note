@@ -1,0 +1,1381 @@
+{
+ "page": "INAFdaC2OoljxVxf0FFcWM5snxd",
+ "blocks": {
+  "doxcnOeosF1QiKNOiYnyYDwqBeK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注需要使用logback完成日志, 加上该注解后, 当然类会被添加一个名字叫做log的对象可以输出日志"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnQHvJGtDgWVEDHQO3vXVloc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@JsonFormat(pattern=\"yyyy-MM-dd HH:mm:ss\")"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnan57dEALWVyBQiztHmAkyo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解可以使用构造者设计模式实现对象的创建"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnmSEUKA4CKkMLgYTJyjrzTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决前端参数如果没有设置, 默认值的问题"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn2eP23uSOLJrAqjw6Y29Uwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Test"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQLIIxqYK1dmAqhZD734pjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@ExceptionHandler(异常类型) 该注解用于全局异常类的方法上, 标注要处理异常类型"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnbyOqvPxnEOSTccbTezWoOd": {
+   "type": "callout",
+   "children": [
+    "doxcn3ocKam4njtWNYdliJr4Y9b",
+    "doxcn3Gs8poNO8Y0mPreXOdeJ9f",
+    "doxcnU9NM7ZNPaNGzNDSVlHbZHh",
+    "doxcnmSEUKA4CKkMLgYTJyjrzTf"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnsxiMtvfIHkeyjA4BSQG4Eb": {
+   "type": "callout",
+   "children": [
+    "doxcnyG4zKLOFuD5MySnpfC1hgb",
+    "doxcnr5iRonMcPiAg4aLgh8NWVf"
+   ],
+   "emoji_value": "1f305",
+   "align": "left"
+  },
+  "doxcn3ocKam4njtWNYdliJr4Y9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解通用用于解决和前端接受键值对参数有关的设置其中包含了"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn8uPUJMu5IhcQGShBHoiOMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Aspect"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {}
+  },
+  "doxcnYGOodSpsr27cEHK9dXr9sA": {
+   "type": "callout",
+   "children": [
+    "doxcnA9HOLTjdB6mTBR4ZuNEgo7"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcnliCIJHBZEj8YqD4jNVhNzc": {
+   "type": "callout",
+   "children": [
+    "doxcnZUycjyNYSErStxwPNL88Ib"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "doxcnr5iRonMcPiAg4aLgh8NWVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是默认只会回滚RuntimeException和Error, 需要配置rollbackFor属性"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcndL6LZwV4PhhLpS0NZLnNvb": {
+   "type": "callout",
+   "children": [
+    "doxcn21TcYe29LOSDcM7RF8UYxb",
+    "doxcnQHvJGtDgWVEDHQO3vXVloc"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "doxcngwah2dDyxWdLe0umnHwvgg": {
+   "type": "sheet",
+   "sheet": "MuTlsCqEshvLYDtKdnVcKOBVns8_ZUz0UU"
+  },
+  "doxcn0HAkqMwesx1gD7cApNSkBJ": {
+   "type": "callout",
+   "children": [
+    "doxcnOeosF1QiKNOiYnyYDwqBeK"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "doxcn5MGjXQGkwR5qqGhI4Cvlgc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@GetMapping @PostMapping @DeleteMapping @PutMapping"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnIeB4NQHoEXXOeytqMq958c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要为了解决实体类和表名不一致的问题"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnSnrX5PHoeUIpNBQMaa51zc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要用于解决路径参数的问题"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnZUycjyNYSErStxwPNL88Ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解可以依赖注入, 可以从IOC容器中根据类型获取对应的bean并赋值"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnufJqo3VPdXC5moRTB0I8mf": {
+   "type": "callout",
+   "children": [
+    "doxcnN25L5ANFshNWwjH1miHaTh"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "doxcnN25L5ANFshNWwjH1miHaTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注当前测试类需要集成IOC容器, 需要注意的是测试必须在springboot启动类所在包或者其子包下才行, 否则需要手动设置启动类"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "doxcndC8c00JcD2FhYvuvBTqkEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "type属性值比较多, 下面表格中有展示"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnhWUuyZ3oO42RW5XiEH0ymc": {
+   "type": "callout",
+   "children": [
+    "doxcnluzOUHvt1RcZHzulRxNdhe"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnkeI6XoFpM0vRCmTxMTFl8b": {
+   "type": "callout",
+   "children": [
+    "doxcn7FIjFAzabufU5M23H6Ta2c"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "doxcnluzOUHvt1RcZHzulRxNdhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "标注该接口是一个对接数据库的接口, 需要被mybatis,以及mybatis-plus完成功能不全以及sql语句的填充"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnXqw2krjB5RdirqIurjuEqc": {
+   "type": "callout",
+   "children": [
+    "doxcnH6sfqrGLME03p1cMZABive",
+    "doxcnQLIIxqYK1dmAqhZD734pjd"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "doxcn3luaFHwdwfRypYK0EwlZRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这两个注解一般用于注入配置文件的内容到对象中"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn7T5OrVIVWqEMSpC7Mg8Log": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RequestParam"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnH6sfqrGLME03p1cMZABive": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RestControllerAdvice 该注解主要标注当前类是全局异常处理"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnsHMzbCwjhEYmtM4hz0AVzf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解用于控制层, 标注当前类是一个应用接口类"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcny2Bw21N9QxJ1xMdsxvFFXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注方法是一个测试方法, 可以独立运行"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnTxKixx59duR8JZe2brbuAd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Component @Service "
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcngN6r9gQJs1zCYakkPz5jvd": {
+   "type": "callout",
+   "children": [
+    "doxcndvyxXa6DVgEuhkvyRCJKxf"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "doxcngnP74z49LJOGkx1Pk8UyAf": {
+   "type": "callout",
+   "children": [
+    "doxcnMkHmNP1gYF0fWYQ4YI4j0d"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcnolkAsClYWzLyrtoWNT3pne": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@DateTimeFormat"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnyo6JvCudW445MOXuG4nlY8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@SpringBootTest"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnfHsi7ixE6kfIbQOIWba5KS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这四个注解是Restful风格, 可以通过请求方式匹配应用接口方法, 企业中比较常用"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnpDK09utbuBbQjnjPLvInCf": {
+   "type": "callout",
+   "children": [
+    "doxcnDJzGXYME4PvjihJ59x6erN"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  },
+  "doxcn7FIjFAzabufU5M23H6Ta2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解用于标注这个了是springboot项目的启动类"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnA9HOLTjdB6mTBR4ZuNEgo7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解可以帮我们生成实体类的有参构造"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnPxmfQqQ0ln9pckfjuHwQod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要标注当前类是一个配置类, 主要用于将其他第三方的核心bean放到ioc容器中用的"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnT3pXcSWrus65ggCQjc1Uxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@DateTimeFormat(pattern=\"yyyy-MM-dd HH:mm:ss\")"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnZqvPaQnvH4fO4aloYhDohg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注当前类是切面类, 里面主要编写的: 通知 + 织入类型 + 切入点表达式"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnYd6fcAqNgotmxe8VN3ktqf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Autowired"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnvoyc7tlwd8yw9bTF225CYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnw60qp16YukaxoOP43eBcXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Bean"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {}
+  },
+  "doxcnKDQVcRIExV8CElYJAdJ1xe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Around"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcncOIHCEk2iU5g0xHimvQype": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注这个方法是环绕增强, 需要设置返回值类型为Object, 需要通过ProceedingJoinPoint参数接受原有逻辑, 可以完成前置, 后置, 返回, 异常增强"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "doxcnd3dYXwnOcPN5bwvO7mRV9f": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "单元测试常见的注解"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnwQzpfA0u5vD2K1b75HoNce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Mapper"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnMkHmNP1gYF0fWYQ4YI4j0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解表示开启AOP, 只有开启AOP, 才会解析看过@Aspect的切面的类的逻辑帮我们自动代理"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnVUHxwUfY2BRlE2BdW3vqmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是应用接口方法? 能够被前端直接访问到方法我们称为应用接口方法"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnFaWvM5PGei0RsLHfP3IWPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RequestMapping(\"路径\")"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnRafAoZF8fvFJI1fZlE3Ygd": {
+   "type": "callout",
+   "children": [
+    "doxcn0gSBgHeLjClNVKnkLBkwjh"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnbnKJEGjM3ea9fkD6055jBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要是为了解决json格式参数的问题"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn9hNZRzlMQfSy4xMGVFiIab": {
+   "type": "callout",
+   "children": [
+    "doxcnSeqjPp9RXV70duxLT0Nibd"
+   ],
+   "emoji_value": "1f95b",
+   "align": "left"
+  },
+  "doxcnKFnTvXTe0ME1I4VRmybZRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FieldFill.INSERT_UPDATE: 修改和添加的时候自动填充"
+   },
+   "runs": {
+    "0": "*0+a*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnef0Pa6pmJudKL4Q6QenlR6": {
+   "type": "callout",
+   "children": [
+    "doxcnK1rCL3Hzx2yebjHrAHcvZf",
+    "doxcnT3pXcSWrus65ggCQjc1Uxb"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcntYiV8DLEWIpGezcYG5LhBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RestControllerAdvice , @ExceptionHandler(异常类型)"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcn6PqgrcTLgc6ONMqU0pTXGf": {
+   "type": "callout",
+   "children": [
+    "doxcnZqvPaQnvH4fO4aloYhDohg"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnK1rCL3Hzx2yebjHrAHcvZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解用于处理键值对参数, 路径参数中含有日期相关数据处理的问题, 需要配置日期模式,一般常用的模式如下:"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnTXSHgbHOrBhFgZZ6ht2i8n": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@PathVariable"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnHkBeyijkZ01yIdU2Xv0Rsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableId"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcndhyEo8YBDfcSbiheGLGHSh": {
+   "type": "callout",
+   "children": [
+    "doxcncOIHCEk2iU5g0xHimvQype"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "doxcnrtcH2Xr2Z6yiPmvDUr9lFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解和@Mapper作用一致, 这个标注该包下所有的接口都需要被mybatis,以及mybatis-plus完成功能不全以及sql语句的填充"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "doxcnDJzGXYME4PvjihJ59x6erN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解可以帮我们生成实体类的无参构造"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnEKKA7qOuy6urYgagOsx2ep": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Data"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnIl1ZJYobh955ARuQGTjMrL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableName"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnWO9VkuktMO7cnx5gtR2MOf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Builder"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcne5rsqwJAWLWKvuNYwM7qoc": {
+   "type": "callout",
+   "children": [
+    "doxcn6zqBlt90bYvYWUKtJCmUOf"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "doxcn6zqBlt90bYvYWUKtJCmUOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解用于设置应用接口类的访问路径, 或者应用接口方法的访问路径"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnG2L5bMCSJdGhmMZuO64MMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@ConfigurationProperties(prefix=\"配置前缀\") : 适合大量的复杂的配置的注入"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnozZGwBEpVe54lvPeCwSHaf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@AllArgsConstructor"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnutNFmXXj3rXil1a4QElbrf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@MapperScan(\"mapper所在的包\")"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnxLfvCVYod7TGNIDlCGuvnf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableField"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnsfK4HOy2vheKw9lEmZjeYf": {
+   "type": "callout",
+   "children": [
+    "doxcnbnKJEGjM3ea9fkD6055jBf"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "INAFdaC2OoljxVxf0FFcWM5snxd": {
+   "type": "page",
+   "children": [
+    "doxcnsa2rzpD9XowJsUkOFarasc",
+    "doxcn6VDHmH2rITPDir0fn2ZCKg",
+    "doxcnkeI6XoFpM0vRCmTxMTFl8b",
+    "doxcnaSpNCMGGbL7RvrSZJMzvce",
+    "doxcnLbXVWCQATjpgFSzKkSZO0d",
+    "doxcnFaWvM5PGei0RsLHfP3IWPf",
+    "doxcne5rsqwJAWLWKvuNYwM7qoc",
+    "doxcn5MGjXQGkwR5qqGhI4Cvlgc",
+    "doxcnc2nwAFwhLGZoCnf59zzwkf",
+    "doxcn7T5OrVIVWqEMSpC7Mg8Log",
+    "doxcnbyOqvPxnEOSTccbTezWoOd",
+    "doxcnTXSHgbHOrBhFgZZ6ht2i8n",
+    "doxcnTpKLVWUV3EHdxql6tLPPLb",
+    "doxcn6OMfZRbwLi4HboleO9HzNb",
+    "doxcnsfK4HOy2vheKw9lEmZjeYf",
+    "doxcnTxKixx59duR8JZe2brbuAd",
+    "doxcngN6r9gQJs1zCYakkPz5jvd",
+    "doxcnYd6fcAqNgotmxe8VN3ktqf",
+    "doxcnliCIJHBZEj8YqD4jNVhNzc",
+    "doxcnolkAsClYWzLyrtoWNT3pne",
+    "doxcnef0Pa6pmJudKL4Q6QenlR6",
+    "doxcnJ8YGg4gfZqZ6gK1HE9aAMg",
+    "doxcndL6LZwV4PhhLpS0NZLnNvb",
+    "doxcntYiV8DLEWIpGezcYG5LhBh",
+    "doxcnXqw2krjB5RdirqIurjuEqc",
+    "doxcnZVomfPYlGp10bn1jPrbKQd",
+    "doxcnBWqvOIxCRWZTK6TXVgLbce",
+    "doxcnw60qp16YukaxoOP43eBcXg",
+    "doxcnRafAoZF8fvFJI1fZlE3Ygd",
+    "doxcneEv8s5dQ9Z5RjZTJTw627b",
+    "doxcn78nbDGWKX3n6We76XCuPON",
+    "doxcn0MaDkdLFgb5qbaJLXPLrpc",
+    "doxcnsxiMtvfIHkeyjA4BSQG4Eb",
+    "doxcnGc0Zr1S80tdFvzeUlfggEc",
+    "doxcn0HAkqMwesx1gD7cApNSkBJ",
+    "doxcnzi9209YJTFoDPwxB5g2hWa",
+    "doxcngnP74z49LJOGkx1Pk8UyAf",
+    "doxcn8uPUJMu5IhcQGShBHoiOMg",
+    "doxcn6PqgrcTLgc6ONMqU0pTXGf",
+    "doxcnKDQVcRIExV8CElYJAdJ1xe",
+    "doxcndhyEo8YBDfcSbiheGLGHSh",
+    "doxcnd3dYXwnOcPN5bwvO7mRV9f",
+    "doxcnyo6JvCudW445MOXuG4nlY8",
+    "doxcnufJqo3VPdXC5moRTB0I8mf",
+    "doxcn2eP23uSOLJrAqjw6Y29Uwc",
+    "doxcnxHIz5FzCbkEjCSW9ckROdg",
+    "doxcnkl7yDlPkOixCPFxxir6fJg",
+    "doxcnIl1ZJYobh955ARuQGTjMrL",
+    "doxcn1r2ZSn3ifmTA9y4KMN1oOc",
+    "doxcnHkBeyijkZ01yIdU2Xv0Rsg",
+    "doxcnIIQbrAG72xBefMlhBHfLhf",
+    "doxcngwah2dDyxWdLe0umnHwvgg",
+    "doxcnxLfvCVYod7TGNIDlCGuvnf",
+    "doxcn9hNZRzlMQfSy4xMGVFiIab",
+    "doxcnwQzpfA0u5vD2K1b75HoNce",
+    "doxcnhWUuyZ3oO42RW5XiEH0ymc",
+    "doxcnutNFmXXj3rXil1a4QElbrf",
+    "doxcndedax5eQx1LiVTcd8rqsgI",
+    "doxcnvoyc7tlwd8yw9bTF225CYb",
+    "doxcndHwmlZBl7Rg20rEZJgeILd",
+    "doxcnEKKA7qOuy6urYgagOsx2ep",
+    "doxcngDTuvW5P5LUeCsu2xhipXk",
+    "doxcn95yF23hdXKlAGTgvl0BFDg",
+    "doxcnpDK09utbuBbQjnjPLvInCf",
+    "doxcnozZGwBEpVe54lvPeCwSHaf",
+    "doxcnYGOodSpsr27cEHK9dXr9sA",
+    "doxcnWO9VkuktMO7cnx5gtR2MOf",
+    "doxcnakbo5J4W2t9MapWqLqh1Og"
+   ],
+   "align": "",
+   "text": {
+    "0": "常用注解总结"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnyG4zKLOFuD5MySnpfC1hgb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解用于spring标注声明式事务, 可以保证一组sql相关的DML操作要么一起成功一起失败"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcn90GFfaeCC74Sha1nkzsSUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "exist : boolean值, 默认值是true, false代表该类在表中不存在"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnBWqvOIxCRWZTK6TXVgLbce": {
+   "type": "callout",
+   "children": [
+    "doxcnPxmfQqQ0ln9pckfjuHwQod"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "doxcnkl7yDlPkOixCPFxxir6fJg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Mybatis-plus常见的注解"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn3Gs8poNO8Y0mPreXOdeJ9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决应用接口参数名和前端参数名不匹配"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnLbXVWCQATjpgFSzKkSZO0d": {
+   "type": "callout",
+   "children": [
+    "doxcnsHMzbCwjhEYmtM4hz0AVzf",
+    "doxcnVUHxwUfY2BRlE2BdW3vqmf",
+    "doxcnRBggvutTEw2hOa180hBx0d"
+   ],
+   "emoji_value": "1f31f",
+   "align": "left"
+  },
+  "doxcnRBggvutTEw2hOa180hBx0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是应用接口类?  类中定义的功能都是用于对接前端的应用接口方法的类我们称为应用接口类"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnTpKLVWUV3EHdxql6tLPPLb": {
+   "type": "callout",
+   "children": [
+    "doxcnSnrX5PHoeUIpNBQMaa51zc"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "doxcn2QCFftzSfKaXPTGmWR3qXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解可以帮我们实现实体类的setter和getter , toString, equals&hashcode相关方法生成"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnOtolPk9W2QT4RwSzZBBWic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解标注当前字段为数据库主键,和配置主键生成策略"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnc2nwAFwhLGZoCnf59zzwkf": {
+   "type": "callout",
+   "children": [
+    "doxcnfHsi7ixE6kfIbQOIWba5KS"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "doxcnxYQdf45cMNrL2Ca0WLxCGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Value(\"${配置的键}\"): 适合简单的少量的配置的注入"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn21TcYe29LOSDcM7RF8UYxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要解决键值对参数中的日期格式的数据, 需要配置日期模式,一般常用的模式如下:"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnZVomfPYlGp10bn1jPrbKQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Configuration"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnm6wj4ozSbbfv7Z0AQ4f9Yf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FieldFill.INSERT : 添加的时候自动填充"
+   },
+   "runs": {
+    "0": "*0+a*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnspKbXeVqf3HLr21786lQhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FieldFill.UPDATE: 修改的时候自动填充"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnxHIz5FzCbkEjCSW9ckROdg": {
+   "type": "callout",
+   "children": [
+    "doxcny2Bw21N9QxJ1xMdsxvFFXg"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "doxcn6VDHmH2rITPDir0fn2ZCKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@SpringBootApplication"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn95yF23hdXKlAGTgvl0BFDg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@NoArgsConstructor"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnakbo5J4W2t9MapWqLqh1Og": {
+   "type": "callout",
+   "children": [
+    "doxcnan57dEALWVyBQiztHmAkyo"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "doxcnGc0Zr1S80tdFvzeUlfggEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Slf4j"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnU9NM7ZNPaNGzNDSVlHbZHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决要求前端参数必须设定"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnzi9209YJTFoDPwxB5g2hWa": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@EnableAspectJAutoProxy "
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn1r2ZSn3ifmTA9y4KMN1oOc": {
+   "type": "callout",
+   "children": [
+    "doxcnIeB4NQHoEXXOeytqMq958c",
+    "doxcn90GFfaeCC74Sha1nkzsSUe",
+    "doxcnT9DLKcWEAtaeRgET9tsnVe",
+    "doxcnm6wj4ozSbbfv7Z0AQ4f9Yf",
+    "doxcnspKbXeVqf3HLr21786lQhf",
+    "doxcnKFnTvXTe0ME1I4VRmybZRg"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "doxcnIIQbrAG72xBefMlhBHfLhf": {
+   "type": "callout",
+   "children": [
+    "doxcnOtolPk9W2QT4RwSzZBBWic",
+    "doxcndC8c00JcD2FhYvuvBTqkEe"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "doxcnSeqjPp9RXV70duxLT0Nibd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要为了处理普通属性和表中列的关系, 比如当普通属性和表中列的名字不对应, 或者普通属性在标注不存在的时候, 可以采用该注解解决"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnT9DLKcWEAtaeRgET9tsnVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "filll: 配置填充该数据的时机, 需要的是枚举"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcneEv8s5dQ9Z5RjZTJTw627b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@ConfigurationProperties(prefix=\"配置前缀\")  @Value(\"${配置的键}\")"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcn0MaDkdLFgb5qbaJLXPLrpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Transactional"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcn0gSBgHeLjClNVKnkLBkwjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解主要用于在IOC容器中的Bean的方法中, 标注方法需要被spring-web执行, 并且将方法执行的返回值放入到ioc容器中"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcn6OMfZRbwLi4HboleO9HzNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RequestBody"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn78nbDGWKX3n6We76XCuPON": {
+   "type": "callout",
+   "children": [
+    "doxcn3luaFHwdwfRypYK0EwlZRh",
+    "doxcnxYQdf45cMNrL2Ca0WLxCGb",
+    "doxcnG2L5bMCSJdGhmMZuO64MMh"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "doxcnaSpNCMGGbL7RvrSZJMzvce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@RestController"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnsa2rzpD9XowJsUkOFarasc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "spring-web常见的注解"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnJ8YGg4gfZqZ6gK1HE9aAMg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@JsonFormat"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcndHwmlZBl7Rg20rEZJgeILd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "lombok常见的注解"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcndedax5eQx1LiVTcd8rqsgI": {
+   "type": "callout",
+   "children": [
+    "doxcnrtcH2Xr2Z6yiPmvDUr9lFf"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcndvyxXa6DVgEuhkvyRCJKxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该注解是IOC相关的注解, 可以将我们的bean存放入到IOC容器中, 可以让我们通过依赖注入获取对应的Bean"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcngDTuvW5P5LUeCsu2xhipXk": {
+   "type": "callout",
+   "children": [
+    "doxcn2QCFftzSfKaXPTGmWR3qXd"
+   ],
+   "emoji_value": "1f4a1",
+   "align": "left"
+  }
+ }
+}

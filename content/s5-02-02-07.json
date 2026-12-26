@@ -1,0 +1,976 @@
+{
+ "page": "S23BdTkCzoOZp4x9y6mcgDdPnEe",
+ "blocks": {
+  "PGFTdQF4po8yRIxTD7fcs5lenbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job支持的路由策略非常丰富："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UtzndriPvorGSAxmRUhcaLKHn71": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_log：调度日志表： 用于保存XXL-JOB任务调度的历史信息，如调度结果、执行结果、调度入参、调度机器和执行器等等；"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "W5cUdDlP3ot17TxPda8cRdtRnEb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 分片式任务"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "WZCFdommYovJt4x5YzFcEkrRnFe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过PARAMS环境变量设置数据库链接参数"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "YKwzdImKiotZe5xCmi0cAb0mnGh": {
+   "type": "bullet",
+   "children": [
+    "WRpldtecMonZs7xgH5scMVadnyg"
+   ],
+   "align": "",
+   "text": {
+    "0": "高可用"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "AzBndWlo4otnqwxusnmcewG7nAh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.xxljob.job;\n\nimport cn.hutool.core.util.RandomUtil;\nimport com.xxl.job.core.context.XxlJobHelper;\nimport com.xxl.job.core.handler.annotation.XxlJob;\nimport org.springframework.stereotype.Component;\n\nimport java.time.LocalDateTime;\nimport java.util.Arrays;\nimport java.util.List;\n\n/**\n * 任务处理器\n */\n@Component\npublic class JobHandler {\n\n    private List<Integer> dataList = Arrays.asList(1, 2, 3, 4, 5);\n\n    /**\n     * 普通任务\n     */\n    @XxlJob(\"firstJob\")\n    public void firstJob() throws Exception {\n        System.out.println(\"firstJob执行了.... \" + LocalDateTime.now());\n        for (Integer data : dataList) {\n            XxlJobHelper.log(\"data= {}\", data);\n            Thread.sleep(RandomUtil.randomInt(100, 500));\n        }\n        System.out.println(\"firstJob执行结束了.... \" + LocalDateTime.now());\n    }\n\n    /**\n     * 分片式任务\n     */\n    @XxlJob(\"shardingJob\")\n    public void shardingJob() throws Exception {\n        // 分片参数\n        // 分片节点总数\n        int shardTotal = XxlJobHelper.getShardTotal();\n        // 当前节点下标，从0开始\n        int shardIndex = XxlJobHelper.getShardIndex();\n\n        System.out.println(\"shardingJob执行了.... \" + LocalDateTime.now());\n        for (Integer data : dataList) {\n            if (data % shardTotal == shardIndex) {\n                XxlJobHelper.log(\"data= {}\", data);\n                Thread.sleep(RandomUtil.randomInt(100, 500));\n            }\n        }\n        System.out.println(\"shardingJob执行结束了.... \" + LocalDateTime.now());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1g+156*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BzNBdSgF0oSlNexxyLYc4PRVnHc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.xxljob.config;\n\nimport com.xxl.job.core.executor.impl.XxlJobSpringExecutor;\nimport org.slf4j.Logger;\nimport org.slf4j.LoggerFactory;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n/**\n * xxl-job config\n */\n@Configuration\npublic class XxlJobConfig {\n    private Logger logger = LoggerFactory.getLogger(XxlJobConfig.class);\n\n    @Value(\"${xxl.job.admin.addresses}\")\n    private String adminAddresses;\n\n    @Value(\"${xxl.job.accessToken:}\")\n    private String accessToken;\n\n    @Value(\"${xxl.job.executor.appname}\")\n    private String appname;\n\n    @Value(\"${xxl.job.executor.address:}\")\n    private String address;\n\n    @Value(\"${xxl.job.executor.ip:}\")\n    private String ip;\n\n    @Value(\"${xxl.job.executor.port:0}\")\n    private int port;\n\n    @Value(\"${xxl.job.executor.logpath:}\")\n    private String logPath;\n\n    @Value(\"${xxl.job.executor.logretentiondays:}\")\n    private int logRetentionDays;\n\n\n    @Bean\n    public XxlJobSpringExecutor xxlJobExecutor() {\n        logger.info(\">>>>>>>>>>> xxl-job config init.\");\n        XxlJobSpringExecutor xxlJobSpringExecutor = new XxlJobSpringExecutor();\n        xxlJobSpringExecutor.setAdminAddresses(adminAddresses);\n        xxlJobSpringExecutor.setAppname(appname);\n        xxlJobSpringExecutor.setAddress(address);\n        xxlJobSpringExecutor.setIp(ip);\n        xxlJobSpringExecutor.setPort(port);\n        xxlJobSpringExecutor.setAccessToken(accessToken);\n        xxlJobSpringExecutor.setLogPath(logPath);\n        xxlJobSpringExecutor.setLogRetentionDays(logRetentionDays);\n        return xxlJobSpringExecutor;\n    }\n\n\n}"
+   },
+   "runs": {
+    "0": "*0|1l+1bl*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "D8lPdfkNOoerNwxXmN7cPbdNnmb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 编写任务代码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KD3sdj9qroTT1HxiEsecjl7yn6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装命令："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "MpbldLgxjoRSDhxD3w2ck1hvnrd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FAILOVER（故障转移）：按照顺序依次进行心跳检测，第一个心跳检测成功的机器选定为目标执行器并发起调度；"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "Od7IdAS5PoDvv9xwG30ciqKSnon": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分片式任务的测试："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Vn3BduzMNohYiOxPI4Ic6VFYnfd": {
+   "type": "image",
+   "align": "",
+   "src": "57d8a03d7201198ae78e3530.png",
+   "width": 346,
+   "height": 370,
+   "caption": {}
+  },
+  "CLkXdndQUoS2SBxgozIc8NQWnjh": {
+   "type": "image",
+   "align": "",
+   "src": "a4d6e345f1a60601004873ba.webp",
+   "width": 900,
+   "height": 767,
+   "caption": {}
+  },
+  "VSYOdhMLZowh2yxASvFcHyFJnka": {
+   "type": "image",
+   "align": "left",
+   "src": "7a29e58bc36c767155b26668.webp",
+   "width": 933,
+   "height": 889,
+   "caption": {}
+  },
+  "PBO8dUznnoh8k4xxSMYcPdo5nve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拉取编写任务的示例代码进行学习：https://gitee.com/itheima-chain-cloud/chain-cloud-xxl-job.git"
+   },
+   "runs": {
+    "0": "*0+g*0*2*1+1p"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-chain-cloud%2Fchain-cloud-xxl-job.git"
+    ]
+   }
+  },
+  "RmQddlENooJHbGxP4rwccNMknEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行之前，首先需要创建执行管理器："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "HVvTdYCImol0nTxzAA3clZmNngn": {
+   "type": "image",
+   "align": "",
+   "src": "63e5948d231df0f40078726d.webp",
+   "width": 1554,
+   "height": 824,
+   "caption": {}
+  },
+  "LFWjdmLNUoouHUxw0hicclomngg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BUSYOVER（忙碌转移）：按照顺序依次进行空闲检测，第一个空闲检测成功的机器选定为目标执行器并发起调度；"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "NUuFd0TEAoxbRqxla2gcq0WGnle": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "官网地址："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QtgMdjbXpo2NnwxzRMucRQXtnGe": {
+   "type": "bullet",
+   "children": [
+    "L8XZdNqt4o1esExTHric9k1mnDg",
+    "EFbydbp12o6PMexEc4Kc2Ukintf"
+   ],
+   "align": "",
+   "text": {
+    "0": "任务管理与监测"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "S06GdFQCqosO5CxO64hc8owqnnf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志挂载到/var/lib/docker/volumes/xxl-job-admin-applogs"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "XOCZdibgHoXOK0xYjfjcYzkenZc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_info：调度扩展信息表： 用于保存XXL-JOB调度任务的扩展信息，如任务分组、任务名、机器地址、执行器、执行入参和报警邮件等等；"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "EFbydbp12o6PMexEc4Kc2Ukintf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "让开发人员及运维人员能够时刻了解任务执行情况，从而做出快速的应急处理响应。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "EvAQdtGXIoiNvfxF9OQcWAosnhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们采用docker进行部署安装xxl-job的调度中心，目前已经安装完成，直接访问即可：http://xxl-job.chain-cloud.com/xxl-job-admin/"
+   },
+   "runs": {
+    "0": "*0+19*0*2*1+19"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "http%3A%2F%2Fxxl-job.chain-cloud.com%2Fxxl-job-admin%2F"
+    ]
+   }
+  },
+  "ITlTdmd6JoxBTmx4WxOcJzi2n1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LEAST_RECENTLY_USED（最近最久未使用）：最久未使用的机器优先被选举；"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "KDPwdQkSfom3y3x8l4dc3KWGnPb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 部署安装"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "NqITdeGpuoXiDLx1iLUcG76Pnyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在微服务架构体系中，服务之间通过网络交互来完成业务处理的，在分布式架构下，一个服务往往会部署多个实例来运行我们的业务，如果在这种分布式系统环境下运行任务调度，我们称之为分布式任务调度。"
+   },
+   "runs": {
+    "0": "*0+2c*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QplPdp5lBopp7fxlbNWcLy57neg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LEAST_FREQUENTLY_USED（最不经常使用）：使用频率最低的机器优先被选举；"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Sz6Md2aeXooUknxvdNDcXcV3nwe": {
+   "type": "bullet",
+   "children": [
+    "XBBrdQTywo7GZwxsymhco6vfnmf"
+   ],
+   "align": "",
+   "text": {
+    "0": "弹性扩容"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EjnidJttLof4MjxHoe8cNZUtncR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LAST（最后一个）：固定选择最后一个机器；"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "DVcxdknKWoijAxxxIZZcrEgWnz7": {
+   "type": "code",
+   "children": [],
+   "language": "Verilog",
+   "align": "",
+   "text": {
+    "0": "2026-06-05 12:31:06 [com.xxl.job.core.thread.JobThread#run]-[133]-[xxl-job, JobThread-8-1780633855438] \n----------- xxl-job job execute start -----------\n----------- Param:\n2026-06-05 12:31:06 [com.itheima.xxljob.job.JobHandler#shardingJob]-[47]-[xxl-job, JobThread-8-1780633855438] data= 2\n2026-06-05 12:31:07 [com.itheima.xxljob.job.JobHandler#shardingJob]-[47]-[xxl-job, JobThread-8-1780633855438] data= 4\n2026-06-05 12:31:07 [com.xxl.job.core.thread.JobThread#run]-[179]-[xxl-job, JobThread-8-1780633855438] \n----------- xxl-job job execute end(finish) -----------\n----------- Result: handleCode=200, handleMsg = null\n2026-06-05 12:31:07 [com.xxl.job.core.thread.TriggerCallbackThread#callbackLog]-[197]-[xxl-job, executor TriggerCallbackThread] \n----------- xxl-job job callback finish.\n\n[Load Log Finish]"
+   },
+   "runs": {
+    "0": "*0|b+m1*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FnHjdaUXtoJLbHxGj20cArYOnbk": {
+   "type": "image",
+   "align": "",
+   "src": "a91fff25e801ab2c2d12011f.webp",
+   "width": 262,
+   "height": 255,
+   "caption": {}
+  },
+  "I5RodaHXRo5i8ixfvuYcScoCnFh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_lock：任务调度锁表；"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "XkvzdGb9yo03mCx6ud2cE8cZnUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_user：系统用户表；"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "DTAJd5NfNoWHkIxj740cOn2anRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看出，2个节点共同完成的任务处理，并且没有重复，这样提高了任务处理能力。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "FD7zdf9WboGL22xM7dbcrGA7ntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job架构图（官图）："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "FpxTdKF7foWsLSxrbsUcjRyEnBf": {
+   "type": "image",
+   "align": "",
+   "src": "fa3d54ea6c9ed693657f3c20.webp",
+   "width": 1087,
+   "height": 500,
+   "caption": {}
+  },
+  "G78Ldumlso7AZfxiMgWcYKTJn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job共用到8张表，如下："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IqT5dk3rqowajrxm6VAc3GFanec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_registry：执行器注册表，维护在线的执行器和调度中心机器地址信息；"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "JyTwdZOnboA2tsxp0mBcdK7gnMe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 定时任务"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "R9ITdH1cOoIWYBxv4EQcKjRpnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般在项目中实现定时任务主要是两种技术方案，一种是Spring Task，另一种是xxl-job，其中Spring Task是适合单体项目中使用，而xxl-job是分布式任务调度框架，更适合在分布式项目中使用。"
+   },
+   "runs": {
+    "0": "*0+2x"
+   },
+   "styles": {}
+  },
+  "BGFId35swo6UddxVudSc0lshnSb": {
+   "type": "code",
+   "children": [],
+   "language": "Verilog",
+   "align": "",
+   "text": {
+    "0": "                \n2026-06-05 12:31:06 [com.xxl.job.core.thread.JobThread#run]-[133]-[xxl-job, JobThread-8-1780633855529] \n----------- xxl-job job execute start -----------\n----------- Param:\n2026-06-05 12:31:06 [com.itheima.xxljob.job.JobHandler#shardingJob]-[47]-[xxl-job, JobThread-8-1780633855529] data= 1\n2026-06-05 12:31:07 [com.itheima.xxljob.job.JobHandler#shardingJob]-[47]-[xxl-job, JobThread-8-1780633855529] data= 3\n2026-06-05 12:31:07 [com.itheima.xxljob.job.JobHandler#shardingJob]-[47]-[xxl-job, JobThread-8-1780633855529] data= 5\n2026-06-05 12:31:07 [com.xxl.job.core.thread.JobThread#run]-[179]-[xxl-job, JobThread-8-1780633855529] \n----------- xxl-job job execute end(finish) -----------\n----------- Result: handleCode=200, handleMsg = null\n2026-06-05 12:31:07 [com.xxl.job.core.thread.TriggerCallbackThread#callbackLog]-[197]-[xxl-job, executor TriggerCallbackThread] \n----------- xxl-job job callback finish.\n\n[Load Log Finish]"
+   },
+   "runs": {
+    "0": "*0|d+ps*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GH83dq4Floo3SoxQb9bcrxA2nCf": {
+   "type": "image",
+   "align": "",
+   "src": "9f751baa4cb60824ec41c00d.webp",
+   "width": 1895,
+   "height": 912,
+   "caption": {}
+  },
+  "OVg6dYgCqomMp7xOEd3c0M3Rnsb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_group：执行器信息表，维护任务执行器信息；"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "SJ15dPhKmopvRmxVu9Gc9I9rnib": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集群部署单个服务，这样就可以多台计算机共同去完成任务调度，我们可以将任务分割为若干个分片，由不同的实例并行执行，来提高任务调度的处理效率。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "BU8FdjRL6omn9axe3CWcBrr1nUg": {
+   "type": "image",
+   "align": "",
+   "src": "eaf782e0db3999dadf1281eb.webp",
+   "width": 600,
+   "height": 422,
+   "caption": {}
+  },
+  "D5isdpxB9oMZqgx2rhnc3SuSnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl-job配置："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "IsnOdQWCsog7rOxfxgGcFdf5nRb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 分布式任务调度"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "PZ1tdgsKWoeAnYxdluuctvCMn1f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SHARDING_BROADCAST(分片广播)：广播触发对应集群中所有机器执行一次任务，同时系统自动传递分片参数；可根据分片参数开发分片任务；"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "WXKldW5R8oW8jnxOEEoccmccnNf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库脚本：https://gitee.com/xuxueli0323/xxl-job/blob/2.3.0/doc/db/tables_xxl_job.sql"
+   },
+   "runs": {
+    "0": "*0+6*0*2*1+22"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fxuxueli0323%2Fxxl-job%2Fblob%2F2.3.0%2Fdoc%2Fdb%2Ftables_xxl_job.sql"
+    ]
+   }
+  },
+  "AfPRdnpSxok7DGxmbkBc0WEWnQh": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker run \\\n-e PARAMS=\"--spring.datasource.url=jdbc:mysql://192.168.150.101:3306/xxl_job?Unicode=true&characterEncoding=UTF-8 \\\n--spring.datasource.username=root \\\n--spring.datasource.password=123\" \\\n--restart=always \\\n-p 28080:8080 \\\n-v xxl-job-admin-applogs:/data/applogs \\\n--name xxl-job-admin \\\n-d \\\nxuxueli/xxl-job-admin:2.3.0"
+   },
+   "runs": {
+    "0": "*0|9+8h*0+r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "E0iPdqfDsoT8KUxCvKhcLAF6nFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://www.xuxueli.com/xxl-job/"
+   },
+   "runs": {
+    "0": "*1*2*0+w"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Fwww.xuxueli.com%2Fxxl-job%2F"
+    ]
+   }
+  },
+  "J1n9dVmeaotz2fxQR4tcxLjVnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建任务："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "KZ7ddWyayo5J14xKDcsc16lEnRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_logglue：任务GLUE日志：用于保存GLUE更新历史，用于支持GLUE的版本回溯功能；"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "NwErduVPPo6mysxnAzwc2jujnhf": {
+   "type": "image",
+   "align": "",
+   "src": "9a186e8f380fb00f44a6b394.webp",
+   "width": 1325,
+   "height": 711,
+   "caption": {}
+  },
+  "QjMIdKI2joU7ydxWogrc3iegnAy": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认端口映射到28080"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "STpsd4tPpo3TE0xKIobcfo3anyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分布式系统的特点，并且提高任务的调度处理能力："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "SXuTdfqNaoYmTaxr2LvcRs0cn1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FIRST（第一个）：固定选择第一个机器；"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SyxrdsbK4o8gu2xrCP3cZnM6nce": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "XXL-JOB是一个分布式任务调度平台，其核心设计目标是开发迅速、学习简单、轻量级、易扩展。现已开放源代码并接入多家公司线上产品线，开箱即用。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "L8XZdNqt4o1esExTHric9k1mnDg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对系统中存在的所有定时任务进行统一的管理及监测。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "N9VDdMx5xo8lTUxgsBxcbxn4nSb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. xxl-Job简介"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "QSffd48XBo7gVixLrStcUDVIndc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxl_job_log_report：调度日志报表：用户存储XXL-JOB任务调度日志的报表，调度中心报表功能页面会用到；"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "SoKodJ9o5oIL4Ix381uc6rTLnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WRpldtecMonZs7xgH5scMVadnyg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "若某一个实例宕机，不影响其他实例来执行任务。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Czwgdv4wToYluNxaQWecLrnGnVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ROUND（轮询）：在线的机器按照顺序一次执行一个"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "Lv7ddrw9sosPG0xl8sIcMDwNnBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 简单任务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OyNrdsQ8PoTnwZxRNZqcc3W0nXb": {
+   "type": "bullet",
+   "children": [
+    "SJ15dPhKmopvRmxVu9Gc9I9rnib"
+   ],
+   "align": "",
+   "text": {
+    "0": "并行任务调度"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Xpd4dxioVoaLOIxRVpXcHwLNnPc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CONSISTENT_HASH（一致性HASH）：每个任务按照Hash算法固定选择某一台机器，且所有任务均匀散列在不同机器上。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "BTAkdrppwoEdyDxav92cuJ2Knnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RANDOM（随机）：随机选择在线的机器；"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "ETXkd9EtFo2GhxxPOY4cipMZnye": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 调度流程"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RKUFdge2Zojafrxs0iFcU2Apnxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "任务代码："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "RutpdQebKolWZfxn4WDcc6opnYd": {
+   "type": "image",
+   "align": "",
+   "src": "5c901899276f5a55713620cb.webp",
+   "width": 1331,
+   "height": 387,
+   "caption": {}
+  },
+  "S23BdTkCzoOZp4x9y6mcgDdPnEe": {
+   "type": "page",
+   "children": [
+    "JyTwdZOnboA2tsxp0mBcdK7gnMe",
+    "R9ITdH1cOoIWYBxv4EQcKjRpnxb",
+    "IsnOdQWCsog7rOxfxgGcFdf5nRb",
+    "NqITdeGpuoXiDLx1iLUcG76Pnyc",
+    "FpxTdKF7foWsLSxrbsUcjRyEnBf",
+    "STpsd4tPpo3TE0xKIobcfo3anyd",
+    "OyNrdsQ8PoTnwZxRNZqcc3W0nXb",
+    "YKwzdImKiotZe5xCmi0cAb0mnGh",
+    "Sz6Md2aeXooUknxvdNDcXcV3nwe",
+    "QtgMdjbXpo2NnwxzRMucRQXtnGe",
+    "N9VDdMx5xo8lTUxgsBxcbxn4nSb",
+    "SyxrdsbK4o8gu2xrCP3cZnM6nce",
+    "NUuFd0TEAoxbRqxla2gcq0WGnle",
+    "E0iPdqfDsoT8KUxCvKhcLAF6nFd",
+    "FD7zdf9WboGL22xM7dbcrGA7ntd",
+    "HVvTdYCImol0nTxzAA3clZmNngn",
+    "KDPwdQkSfom3y3x8l4dc3KWGnPb",
+    "EvAQdtGXIoiNvfxF9OQcWAosnhb",
+    "GH83dq4Floo3SoxQb9bcrxA2nCf",
+    "KD3sdj9qroTT1HxiEsecjl7yn6e",
+    "AfPRdnpSxok7DGxmbkBc0WEWnQh",
+    "QjMIdKI2joU7ydxWogrc3iegnAy",
+    "S06GdFQCqosO5CxO64hc8owqnnf",
+    "WZCFdommYovJt4x5YzFcEkrRnFe",
+    "WXKldW5R8oW8jnxOEEoccmccnNf",
+    "G78Ldumlso7AZfxiMgWcYKTJn6d",
+    "FnHjdaUXtoJLbHxGj20cArYOnbk",
+    "I5RodaHXRo5i8ixfvuYcScoCnFh",
+    "OVg6dYgCqomMp7xOEd3c0M3Rnsb",
+    "XOCZdibgHoXOK0xYjfjcYzkenZc",
+    "UtzndriPvorGSAxmRUhcaLKHn71",
+    "QSffd48XBo7gVixLrStcUDVIndc",
+    "KZ7ddWyayo5J14xKDcsc16lEnRf",
+    "IqT5dk3rqowajrxm6VAc3GFanec",
+    "XkvzdGb9yo03mCx6ud2cE8cZnUd",
+    "D8lPdfkNOoerNwxXmN7cPbdNnmb",
+    "PBO8dUznnoh8k4xxSMYcPdo5nve",
+    "Vn3BduzMNohYiOxPI4Ic6VFYnfd",
+    "RmQddlENooJHbGxP4rwccNMknEc",
+    "BU8FdjRL6omn9axe3CWcBrr1nUg",
+    "Lv7ddrw9sosPG0xl8sIcMDwNnBc",
+    "J1n9dVmeaotz2fxQR4tcxLjVnXg",
+    "NwErduVPPo6mysxnAzwc2jujnhf",
+    "RutpdQebKolWZfxn4WDcc6opnYd",
+    "PGFTdQF4po8yRIxTD7fcs5lenbg",
+    "SXuTdfqNaoYmTaxr2LvcRs0cn1g",
+    "EjnidJttLof4MjxHoe8cNZUtncR",
+    "Czwgdv4wToYluNxaQWecLrnGnVh",
+    "BTAkdrppwoEdyDxav92cuJ2Knnb",
+    "Xpd4dxioVoaLOIxRVpXcHwLNnPc",
+    "QplPdp5lBopp7fxlbNWcLy57neg",
+    "ITlTdmd6JoxBTmx4WxOcJzi2n1b",
+    "MpbldLgxjoRSDhxD3w2ck1hvnrd",
+    "LFWjdmLNUoouHUxw0hicclomngg",
+    "PZ1tdgsKWoeAnYxdluuctvCMn1f",
+    "D5isdpxB9oMZqgx2rhnc3SuSnvb",
+    "BzNBdSgF0oSlNexxyLYc4PRVnHc",
+    "RKUFdge2Zojafrxs0iFcU2Apnxh",
+    "AzBndWlo4otnqwxusnmcewG7nAh",
+    "W5cUdDlP3ot17TxPda8cRdtRnEb",
+    "Od7IdAS5PoDvv9xwG30ciqKSnon",
+    "CLkXdndQUoS2SBxgozIc8NQWnjh",
+    "BGFId35swo6UddxVudSc0lshnSb",
+    "DVcxdknKWoijAxxxIZZcrEgWnz7",
+    "DTAJd5NfNoWHkIxj740cOn2anRg",
+    "ETXkd9EtFo2GhxxPOY4cipMZnye",
+    "VSYOdhMLZowh2yxASvFcHyFJnka",
+    "SoKodJ9o5oIL4Ix381uc6rTLnjg"
+   ],
+   "align": "",
+   "text": {
+    "0": "xxl-job快速入门"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XBBrdQTywo7GZwxsymhco6vfnmf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当集群中增加实例就可以提高并执行任务的处理效率。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  }
+ }
+}

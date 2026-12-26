@@ -1,0 +1,9284 @@
+{
+ "page": "MvmYdugJFo27bKxsLdGcPSosnde",
+ "blocks": {
+  "AdhgdgxwnoaKkuxv1pTcGLz4nPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么为什么一个叫做正向索引，一个叫做倒排索引呢？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "BKQNdPiQYo35jbxJP9GcgTp1nPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而Json文档中往往包含很多的字段（Field），类似于数据库中的列。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+9*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DbC0dupREoxXnBx8sb2cQm14nge": {
+   "type": "text",
+   "children": [
+    "FA1GdkPtaoKw7dxGo7dcWnSVnEg"
+   ],
+   "align": "",
+   "text": {
+    "0": "2）在IKAnalyzer.cfg.xml配置文件内容添加："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "DxkEdVnJAonBRaxdHW0cRMr1nig": {
+   "type": "image",
+   "align": "left",
+   "src": "3b4ef2d734cee4a51ed8e078.webp",
+   "width": 295,
+   "height": 502,
+   "caption": {}
+  },
+  "KBHddljgiouSKLx21zWcj6PFnJe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.2. 倒排索引"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PHNydquepo4re6xisR6cFkPxnnM": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日期：date"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ZD93d0nP1orZn3xMWiscXf0Jnkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DSL就是elasticsearch提供的特殊语法，基本格式如下："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "CB9OdMxfmo3Z6xxCu1dcybNMnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并不是如此，两者各自有自己的擅长之处："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "IdrYdiHqqooMNoxf24scicn3nBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两者再基于某种方式，实现数据的同步，保证一致性"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "PWIxd2FRuovimux6TQmc9F0Nn6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " "
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "Z39odl0PfoxF61xfss0cgJNNn2f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是以elasticsearch为核心的技术栈，包括beats、Logstash、kibana、elasticsearch"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "ZGQ4dPhR6ohmaSxm68gc28Knn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mapping是对索引库中文档的约束，常见的mapping属性包括："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "JReXdDgAroYKhNxR61VcdrkYnxc": {
+   "type": "bullet",
+   "children": [
+    "IUJIduRV3oCs8YxsOgHcRY2xnqh"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点： "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "JUE0dShJxo88qnxdoB7cMmcsnkd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.3. 正向和倒排"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "YL3YdXqnGonmkExlvdBcbseVnid": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.6. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PMahdRtHDoxfp0xe9bTcJ3LUnPc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户搜索时，对输入的内容分词"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "ABGpddL2coo9RsxS8UscBzlTnH4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch是一款非常强大的开源搜索引擎，具备非常多强大功能，可以帮助我们从海量数据中快速找到需要的内容"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "IBwQdXpTRozEkGxDv6Zc78Fmnlg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ik_smart：最少切分 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O3x9dra58ouZqwx7kO8cWuUon0d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.2. ELK技术栈"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "T063dmCFWociOfxtXv2cy1WvnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch中有很多独有的概念，与mysql中略有差别，但也有相似之处。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Shwqduw5Qo33pdxDqQPc0ODfn8u": {
+   "type": "text",
+   "children": [
+    "TU5md9wxWotB9FxbZYncfsPGnNc"
+   ],
+   "align": "",
+   "text": {
+    "0": "1）打开IK分词器config目录：/itheima/itheima-micro-service-vm-env/docker-compose/shared/elasticsearch/plugins/ik/config"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "FrRHdVUFKosSrYxRFMocBa7znBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "curl -X DELETE http://192.168.150.88:9200/.kibana*"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "HAkldGnIhoXeSAxi1r3cKrbXnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们要向es中存储数据，必须先创建“库”和“表”。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "I8QydWsjhomzrlx2ghUcjH7cnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch的发展历史："
+   },
+   "runs": {
+    "0": "*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KsxzdinFmo3YkhxkDQjcIdeZnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ES：http://192.168.150.88:9200/"
+   },
+   "runs": {
+    "0": "*0+3*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A9200%2F"
+    ]
+   }
+  },
+  "MHp5dtKPIoPx7KxppFcciQ8yn3b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.4. 安装使用"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RFhMdW9KqoXIYgx1qJ3cmketnVg": {
+   "type": "callout",
+   "children": [
+    "Fi1qdAALcooWzbxOjCOcHwr9nbb"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "RRimdcHcHoP1QfxpjU5cv0Lqn3g": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[请求方式] /[请求路径]\n{\n    [请求参数key1]: [请求参数value1]，\n    [请求参数key2]: [请求参数value2]\n}"
+   },
+   "runs": {
+    "0": "*0|4+24*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TSh4d2fjmoigz1xvRnacTGF4nbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "利用config目录的IkAnalyzer.cfg.xml文件添加拓展词典和停用词典"
+   },
+   "runs": {
+    "0": "*0+b*0*1+i*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WGXYd82V3o8VqvxVRzzccoZBn5e": {
+   "type": "image",
+   "align": "left",
+   "src": "ab97e5ec8ac7bef9ea098507.webp",
+   "width": 701,
+   "height": 377,
+   "caption": {}
+  },
+  "IITudE8fyor9Uux68jXcPJrRnYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们的词汇也需要不断的更新，IK分词器提供了扩展词汇的功能。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "VogxdQFHToQOs4xwLK5c5Ndhneh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建表，每行数据包括词条、词条所在文档id、位置等信息"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Qa3Idu69Ao5759xqXilcxQMNnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本语法："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ALAJdcN3qota0XxNukrcCpiEnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在互联网项目中，在网络间传输的速度很快，所以很多语言是不允许在网络上传递的，如：关于宗教、政治等敏感词语，那么我们在搜索时也应该忽略当前词汇。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "BRQfdwZdkozQDLxOahRcXlZfnkX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Lucene是一个Java语言的搜索引擎类库，是Apache公司的顶级项目，由DougCutting于1999年研发。官网地址：https://lucene.apache.org/ 。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1m*0*3*2+q*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "link",
+     "https%3A%2F%2Flucene.apache.org%2F"
+    ]
+   }
+  },
+  "NHBgdFAVcoKnsOxUqpocEWBSneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）拿着词条在倒排索引中查找，可以得到包含词条的文档id：1、2、3。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "PQLcdlAtAofecLxayrkc1IR1n07": {
+   "type": "bullet",
+   "children": [
+    "YSPSdF2Zmo8ZhrxfRjIcpCJwniW",
+    "A8r4d4xoPoc1uOxrSuYc44SEnyc"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点： "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EFRPdFClyoXPcJxHwepcTM9HnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器也提供了强大的停用词功能，让我们在索引时就直接忽略当前的停用词汇表中的内容。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Nc7VdTChXo2t02xpJOocECHrnxf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在打车软件搜索附近的车"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "IKHTd8QZtoFNTBxMSjQckcuPnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是elastic stack（ELK）？"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "UxY2dtUKpo0wq9x76o9c2CErnod": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 正向索引是最传统的，根据id索引的方式。但根据词条查询时，必须先逐条获取每个文档，然后判断文档中是否包含所需要的词条，是根据文档找词条的过程。 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+4*0+1k*0*1+a*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WGYnd12jWo9qkExc4UgcCruCnae": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出索引库的基本操作"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "YfDqdRAvJoAb9QxnnQYcICXvnef": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.1. elasticsearch的作用"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Cjb3dF00toNTI1xZlMtccN7mndc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有订单的文档，可以组织在一起，称为订单的索引；"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "FA1GdkPtaoKw7dxGo7dcWnSVnEg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE properties SYSTEM \"http://java.sun.com/dtd/properties.dtd\">\n<properties>\n        <comment>IK Analyzer 扩展配置</comment>\n        <!--用户可以在这里配置自己的扩展字典 *** 添加扩展词典-->\n        <entry key=\"ext_dict\">ext.dic</entry>\n</properties>"
+   },
+   "runs": {
+    "0": "*0|6+73*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FI01dBAb6oBRYbx7DxkcOiPnn8g": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /heima\n{\n  \"mappings\": {\n    \"properties\": {\n      \"info\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_smart\"\n      },\n      \"email\":{\n        \"type\": \"keyword\",\n        \"index\": \"false\"\n      },\n      \"name\":{\n        \"properties\": {\n          \"firstName\": {\n            \"type\": \"keyword\"\n          }\n        }\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|l+9f*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YlPqd8MaVofXIVx3rkZcKF67nWc": {
+   "type": "text",
+   "children": [
+    "VfDVdV0wzokQROxjKQWcOTCOnhc"
+   ],
+   "align": "",
+   "text": {
+    "0": "3）在 stopword.dic 添加停用词"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "BiUddHQPWo13lmxkiiIcdysFnIc": {
+   "type": "image",
+   "align": "",
+   "src": "f2fc06c658da0039aea029e3.webp",
+   "width": 892,
+   "height": 401,
+   "caption": {}
+  },
+  "PFDCd7OgpoWHYzxohEccqWeRnbc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/索引库名，可以自定义"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "BicVdIL2CoXrIOxGStbcNR7Lnlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么什么是正向索引呢？例如给下表（tb_goods）中的id创建索引："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "O3S7dooimoivPVxbg5Wc1meMnif": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够安装并启动elasticsearch"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "QOsfdzjFGoqv8Mxvl3Jcdqifnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如下面的json文档："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JrZldBSIrowByLxLC8NcTsE1nqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前比较知名的搜索引擎技术排名："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "K0AxdNdUzoyl7MxAY4Pc5ALFnXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gww6d0QK8okxcbx3WN0cBophnPc": {
+   "type": "text",
+   "children": [
+    "TBwHdp9c0oIMc8xXHJOc7LmYnhg"
+   ],
+   "align": "",
+   "text": {
+    "0": "4）重启elasticsearch"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Uee0dSxxUoiCLfxGITbc8gjKnDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对应的每个字段映射（mapping）："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "USnYdexeVoqc3KxuGhgcPe6JnYg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个开源的分布式搜索引擎，可以用来实现搜索、日志统计、分析、系统监控等功能"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "XLSTdhvRxo86LFxcz62cK6IRnde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器如何拓展词条？如何停用词条？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Z8QsdJo7fodmBBxsZNzcFGaZnob": {
+   "type": "text",
+   "children": [
+    "SfyDdWospod9fYxVyygcJfyNnue"
+   ],
+   "align": "",
+   "text": {
+    "0": "4）重启elasticsearch"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IupVdgRS4owxZVx40wWcYqYwnMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "weight：类型为float；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "NZ8nd7JvBoCh5cxp9KeccPOpnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "score：虽然是数组，但是我们只看元素的类型，类型为float；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "S3wJdhRcFo9tojx3OoNcTzBKnYd": {
+   "type": "bullet",
+   "children": [
+    "CEzodHMT2ooIG0xTD36c1AkgnMh",
+    "TZ7HdBs8Ao5wlFxSryBcVVIEngM"
+   ],
+   "align": "",
+   "text": {
+    "0": "优点： "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XKhvdprProSVr1xW3d4ctGPlnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XwLudbfm0oLFPDxkBOmccDtinSp": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有用户文档，就可以组织在一起，称为用户的索引；"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "AqXMdkYNeocKgCxyIzjcOFhHnVP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是不是说，我们学习了elasticsearch就不再需要mysql了呢？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "G7Fjd3fkcolTfTx3mRicux7AnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求方式：GET "
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "GNcpd0AQCo55i9x4mWUci2z4nhb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果符合则放入结果集，不符合则丢弃。回到步骤1"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "EJ7BdCnLpoRSgaxUvRrcuk5Gngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是不是恰好反过来了？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "GpusdNbRyocGNfxdWYAcwc7inTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）用户输入条件\"华为手机\"进行搜索。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+6*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IcCCdNIv6oLfCixwgfWc8sPLnAe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 索引库操作"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "InModzcN5ockcTxljxscacQ9ngg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.4. 为什么不是其他搜索技术？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "KK8ydm539o7mFmxXw4TcTXcWnfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据非索引字段，或者索引字段中的部分词条查找时，只能全表扫描。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "TwSxdnYcbo3eMYxZv7lc3iubnO0": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.2. 索引和映射"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "U5GQdfsw6ooeTKxhPfUc4qfbnVb": {
+   "type": "image",
+   "align": "left",
+   "src": "3500441264fea8a4509881ef.webp",
+   "width": 690,
+   "height": 342,
+   "caption": {}
+  },
+  "DNhndNiBJoyDU0xnjgEc8GfMngc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " Elasticsearch：擅长海量数据的搜索、分析、计算 "
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "F0XHdk0stoFT4NxmJXwctd69nJd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 索引库的CRUD"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Kc2CdXD9wo1jZQxFhprcEjDXngd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 了解ES"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UbESdlvY3oaPHBxnflYcselhnBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CEzodHMT2ooIG0xTD36c1AkgnMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以给多个字段创建索引"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JvAWd5w2UoHz58xD7FDc2LHnnlb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.5. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OvG7d03hEodYLJxkeyNc0U5Jndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器有几种模式？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TamGdG28JojmoYxEmuxcHvi2nh8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch底层是基于lucene来实现的。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+6*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WkUwdu3fOoo3IRxc3VMc0w2vnLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "E5bgdMfJ8o7YAPxUYrCcY9pEnqo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ie3EdZkwXoQzJtxScbucK4TPnQc": {
+   "type": "image",
+   "align": "",
+   "src": "a72013335c89b268e0bbcc43.webp",
+   "width": 959,
+   "height": 347,
+   "caption": {}
+  },
+  "LL32dKzKdoXhKtxemKKcny2Rngc": {
+   "type": "callout",
+   "children": [
+    "LZfFd7w6poFjHkx9jeNcRWSJnSc"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "NtozdVel1oI2wLxVTaRcSiU4nhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Zwzidjx71oEyZoxxinkchrVJndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "DdZUdMloEovnEXx6LgFcqGKdnQc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ik_smart：智能切分，粗粒度"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "JM08dhSN8oFm0txiZN4c6ILynwd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. mapping映射属性"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "V6TkdO1LxozoMvxonf7c4R1Hnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对象：object"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CdandwllvoF5VYxSNpCcCzepnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " ik_max_word：最细切分 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+b*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PkMBdtnQJoqSW4xEqQscSMn9nDh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在词典中添加拓展词条或者停用词条"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "TDS1dsDzGo6VKpxJJdocBNPAnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch结合kibana、Logstash、Beats，也就是elastic stack（ELK）。被广泛应用在日志数据分析、实时监控等领域："
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "WCbgdqp6toZ5nKxuyTIcPOsynKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）拿着文档id到正向索引中查找具体文档。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HiUUdR9UuofXpkxpV7acdQHInxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果kibana无法访问，可以尝试在虚拟机中执行如下命令："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "IauZd3igDobbXmxp4Twc13JMnAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个界面中可以编写DSL来操作elasticsearch。并且对DSL语句有自动补全功能。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "J3wgdaCwko6oGKxtjiOc8kwknpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "随着互联网的发展，“造词运动”也越发的频繁。出现了很多新的词语，在原有的词汇列表中并不存在。比如：“奥力给”，“传智播客” 等。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "M7sad0wBLoqjpDxpwJGcqq6UnBb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用DSL查询文档"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OiFtdKkC9ow8KBxEvOxcEQe9nKb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "analyzer：使用哪种分词器"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "T6HcdPQCRocG3ExFDrpcaIiKnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库的表会有约束信息，用来定义表的结构、字段的名称、类型等信息。因此，索引库中就有映射（mapping），是索引中文档的字段约束信息，类似表的结构约束。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+b*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XlSgd85EVo3e1AxS7r6czhA7nMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将每一个文档的数据利用算法分词，得到一个个词条"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Jt3AdvwLnooeb2xxqUScMZINnKh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "判断数据中的title是否符合用户搜索条件"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "KpBLdMtj1oFrX0xAIIgcykH9nng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建倒排索引是对正向索引的一种特殊处理，流程如下："
+   },
+   "runs": {
+    "0": "*0*1+6*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Jk6XdbsEiovF3Pxg7HdcxPjWnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们可以把索引当做是数据库中的表。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "OpJPdGKtqokOexxs5rhcyBVynIg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户搜索数据，条件是title符合\"%手机%\""
+   },
+   "runs": {
+    "0": "*0+h*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UKV7ddF0Mo0lDCxFP2gczOTDnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对安全性要求较高的写操作，使用mysql实现"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "CF2Zd02HeoYiYixbs0wcumKKnPc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "GET /索引库名"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Grb8d8rDzoeCATxOIS3c4L0in4B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果是根据id查询，那么直接走索引，查询速度非常快。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "H5PUdKjlIoQ8IKxxiyOcYtzZn8f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出文档的增删改查操作"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JLCAdS0aMo7EI9xbCJqcwuX1nbg": {
+   "type": "bullet",
+   "children": [
+    "SOQpd1BmMo2RNQxCRG7c25Ezngb",
+    "TARBd65uuoUjR9xsqkqccgBQnnb"
+   ],
+   "align": "",
+   "text": {
+    "0": "name：类型为object，需要定义多个子属性 "
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "PbrcdhXpvouW4ox6HcxcaBgYnuf": {
+   "type": "text",
+   "children": [
+    "H3IGdaJzbov1atxsuFscPgVPnEb",
+    "RFhMdW9KqoXIYgx1qJ3cmketnVg",
+    "InaldxQiToSqA8xR1IIcUJSwnge"
+   ],
+   "align": "",
+   "text": {
+    "0": "5）测试效果："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "U5mTd6PVaoPcgHx6xzkcElS8nie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana中提供了一个DevTools界面："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DYdRdqPEXov4vYx0GS3cbM1Knwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是Lucene？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Eaa9dlIxto7WB8xdsuicUmHFnMh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在GitHub搜索代码"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "LZfFd7w6poFjHkx9jeNcRWSJnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意当前文件的编码必须是 UTF-8 格式，严禁使用Windows记事本编辑"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "MG9CdP3UWo7AOuxpYS6cR2oMnwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "age：类型为 integer；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "SOQpd1BmMo2RNQxCRG7c25Ezngb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "name.firstName；类型为字符串，但是不需要分词，因此是keyword；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "SY4NdDuDEoryO2xxlSWcKXd3nHg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.3. elasticsearch和lucene"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "BBr8dbDPQotI5GxZUrpc1HLEnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是Apache的开源搜索引擎类库，提供了搜索引擎的核心API"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "GXpFdkrxAoXsYLxY0Wqczo2VnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "AZBodduGWocCLFxM05Dcc3LtnJd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"ik_max_word\",\n  \"text\": \"传智播客Java就业率超过95%,刘德华都点赞,奥力给！\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+2e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LffOdyZRuo3LUYxEQ68c3YgWnFe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 倒排索引"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MPRyd4Bs3o9qEfxM9mVc2oTRnPh": {
+   "type": "callout",
+   "children": [
+    "Uee0dSxxUoiCLfxGITbc8gjKnDd",
+    "MG9CdP3UWo7AOuxpYS6cR2oMnwc",
+    "IupVdgRS4owxZVx40wWcYqYwnMc",
+    "KtgIdbnKMoQpUHxrOcRc3ccUnFf",
+    "DHQMd9ZVzoa7hnxYusOcGFKFnDn",
+    "U104dguCYoFM49xa6afcES5Ynkf",
+    "NZ8nd7JvBoCh5cxp9KeccPOpnoe",
+    "JLCAdS0aMo7EI9xbCJqcwuX1nbg"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "S8O8d6GZZoKe9dx7stYcBxqan8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "curl -X DELETE http: /192.168.150.88:9200/.kibana_task_manager_1"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "DuG0dNyMaowqUVx6dAccsQrun9e": {
+   "type": "image",
+   "align": "",
+   "src": "1127dd1a23e8c81657fa7116.webp",
+   "width": 1428,
+   "height": 629,
+   "caption": {}
+  },
+  "Ne1hd72y8o0ydqxnRFacTPQBnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "逐行扫描，也就是全表扫描，随着数据量增加，其查询效率也会越来越低。当数据量达到数百万时，就是一场灾难。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "UnHod4Q6ZorOPZxO2K9cisTtnug": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.1. 扩展词词典"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "CDqGduNIfosCKCx3VSicgtRZn6d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "能够说出elasticsearch的作用"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "NVPqdfgAooLTQIxglfScQww1nKh": {
+   "type": "image",
+   "align": "",
+   "src": "d348be40a1320100aedebf3f.webp",
+   "width": 1420,
+   "height": 562,
+   "caption": {}
+  },
+  "QnhJdqaLWoQrjKxahlfcOecpnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " docker restart hm-kibana"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "RL0HdM3MzoSKfJxqZnXcscmsn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志中已经成功加载stopword.dic配置文件"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "RvfLdPIzVohL2oxQtL1cO612nSf": {
+   "type": "image",
+   "align": "left",
+   "src": "9390b88882f1e61d4970ac44.webp",
+   "width": 837,
+   "height": 474,
+   "caption": {}
+  },
+  "TZ7HdBs8Ao5wlFxSryBcVVIEngM": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据索引字段搜索、排序速度非常快"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "UT34dz5DxoncHkx2FHscMVmcnXf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " "
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "VS8AdObBMopebXxeRxbcOrRInxc": {
+   "type": "image",
+   "align": "",
+   "src": "4a526e8a052729f513cd89f1.webp",
+   "width": 1483,
+   "height": 582,
+   "caption": {}
+  },
+  "HEtHdLwKzoxU1ixOzgOca6ENnac": {
+   "type": "text",
+   "children": [
+    "V7X8d2QiIooW6QxTY0vcWcsOnlg"
+   ],
+   "align": "",
+   "text": {
+    "0": "1）IKAnalyzer.cfg.xml配置文件内容添加："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "TBwHdp9c0oIMc8xXHJOc7LmYnhg": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "docker restart hm-elasticsearch\n\n# 查看 日志\ndocker logs -f hm-elasticsearch"
+   },
+   "runs": {
+    "0": "*0|3+15*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "A7EldYTgdoQObfxHkJNcMotjn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IK分词器包含两种模式："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Et8Jd7WnHoNfYPxYVNCcdGTjn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "kibana：http://192.168.150.88:5601/"
+   },
+   "runs": {
+    "0": "*0+7*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A5601%2F"
+    ]
+   }
+  },
+  "XCo2dMx4FoQs77xcqn2cx1Dbnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求路径：/索引库名 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "BJdJdwSPSolCUUxh21Ac2o55nLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但如果是基于title做模糊查询，只能是逐行扫描数据，流程如下："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "DYr2dupbBoGOZtx6NXRcHXscnib": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. 查询索引库"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "FVwRdhc3CoJEvGxrKUFcDFSunvc": {
+   "type": "image",
+   "align": "",
+   "src": "3f7b12705bbf5bd19b7c4781.webp",
+   "width": 1050,
+   "height": 378,
+   "caption": {}
+  },
+  "LvrIdrjSioEiAjxEvbWcJ9tXnuc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建倒排索引时对文档分词"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "U3Yqdo8ZBoYOGcx8UF1cEPpEnRd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为词条唯一性，可以给词条创建索引，例如hash表结构索引"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "VfDVdV0wzokQROxjKQWcOTCOnhc": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "刘德华"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FmAwdvLXooKsUWxfQOCcjr1Anpb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.3. mysql与elasticsearch"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "M6E6dmqDXo2AFLxYP23chRBcn8e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.1. 正向索引"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "NCJBdSTXXod46rxdEH8cQtkEnOh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出精确查询和模糊查询的区别"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Q1zsdmnhWosyhwx9tYDcM0QMnDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新启动服务："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "TWVUdewJRovY0DxU1oncvwAVnyb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"age\": 21,\n    \"weight\": 52.1,\n    \"isMarried\": false,\n    \"info\": \"黑马程序员Java讲师\",\n    \"email\": \"zy@itcast.cn\",\n    \"score\": [99.1, 99.5, 98.9],\n    \"name\": {\n        \"firstName\": \"云\",\n        \"lastName\": \"赵\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+64*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IUJIduRV3oCs8YxsOgHcRY2xnqh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据词条搜索、模糊搜索时，速度非常快"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "KGpLd1MKSoO9ttxSFlgcel3jnde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面的测试中，可以看出，默认的分词器对中文分词是不友好的，实际上，在ES中，已经安装了IK分词器，专门针对中文进行分词的。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "LMDodofT6o4RKPxdpkQcrDHNnsh": {
+   "type": "image",
+   "align": "",
+   "src": "ad3e0534bc117eef70100c69.webp",
+   "width": 1158,
+   "height": 701,
+   "caption": {}
+  },
+  "LvRPdR6kmonJV3xWXIVcDArfnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们统一使用Kibana编写DSL的方式来演示。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Dvg6db1THo7uJHxAEODc68RLnGe": {
+   "type": "image",
+   "align": "",
+   "src": "e801cc0a541d7c8d073b1d36.webp",
+   "width": 929,
+   "height": 549,
+   "caption": {}
+  },
+  "KGPQdbrknoWZPmxMrRGcK6Usnvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2004年Shay Banon基于Lucene开发了Compass"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "LVsXdrXoVoFExfxxH6kcKXS5nSc": {
+   "type": "image",
+   "align": "",
+   "src": "591a65844718b37e8d2c3350.webp",
+   "width": 923,
+   "height": 304,
+   "caption": {}
+  },
+  "Yss0dfxQ1osJrkxfjDmcYXpbnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是elasticsearch？"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "BJuMdpkdLowcPjx79eYcWrsAnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在提供的虚拟机中已经安装好了ES和kibana，可以直接使用。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DHQMd9ZVzoa7hnxYusOcGFKFnDn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "info：类型为字符串，需要分词，因此是text；参与搜索，因此需要index为true；分词器可以用ik_smart"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "OrlCd2hftof74ixoCWFcKiJLnGe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用ElasticsearchClient操作索引库"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "TARBd65uuoUjR9xsqkqccgBQnnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "name.lastName；类型为字符串，但是不需要分词，因此是keyword；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "Ack1dmduHo4cK6xEcqFcJBJpnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZhtMdsoR5oBtbKxcpnoc0J7lnPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ga8jdrB3YoIismxTr8VcBVjun5e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在电商网站搜索商品"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Hse7dw5eOo9ZCtxG8Dcc3MmZnyd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ik_max_word：最细切分，细粒度"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "W9zQdaNiAoNfgIxM2FVcfuxVn9b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用布尔查询组合多个查询条件"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XwdVdQwSuodj1fx0jRHc5ZWbnuh": {
+   "type": "image",
+   "align": "",
+   "src": "3cf76ab958edc4ba6be7ce1a.webp",
+   "width": 1006,
+   "height": 816,
+   "caption": {}
+  },
+  "YAHrdNG9yoImt9xpiPVcPM5BnQg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出全文检索查询的用法"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "AO49dekJ4oPJ1jx76jocl7YanMi": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3.1. 文档和字段"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GTk6dKi90oXEtQxur3tciErZngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们统一的把mysql与elasticsearch的概念做一下对比："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "ITMPdlvjho9deNxzrXLcd3RPnUg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "index：是否创建索引，默认为true"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "L1ExdNqMLo2ApQxpzxacS2i1nud": {
+   "type": "image",
+   "align": "left",
+   "src": "e0c3582fa8f577cea32fc625.png",
+   "width": 545,
+   "height": 405,
+   "caption": {}
+  },
+  "ZESVd7lgborgS1x5uRucCNcrnRs": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "传智播客\n奥力给"
+   },
+   "runs": {
+    "0": "*0|1+5*0+3"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AQcUdgnz1oKg1MxKE3ncSNa7nBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布尔：boolean"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "ApQndlutGou5NdxGB36cUBRonqd": {
+   "type": "bullet",
+   "children": [
+    "FoAPdtic6oKpFhxe73scGAZNnWg",
+    "Bsx0dELEeoK09Kx87x8creHYntY",
+    "AQcUdgnz1oKg1MxKE3ncSNa7nBe",
+    "PHNydquepo4re6xisR6cFkPxnnM",
+    "V6TkdO1LxozoMvxonf7c4R1Hnqd"
+   ],
+   "align": "",
+   "text": {
+    "0": "type：字段数据类型，常见的简单类型有： "
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "DunadJdWwosQ8DxQ2SucUNIqngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本语法："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QHqhdWDJvoWwPBxjy1hcAk5EnTf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "词条（Term）：对文档数据或用户搜索数据，利用某种算法分词，得到的具备含义的词语就是词条。例如：我是中国人，就可以分为：我、是、中国人、中国、国人这样的几个词条"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+22"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XVMDdUGPkoSq5bxzDw1coyW4nXc": {
+   "type": "image",
+   "align": "",
+   "src": "e9b9b1db53e23cb2d5d44708.webp",
+   "width": 1253,
+   "height": 284,
+   "caption": {}
+  },
+  "A8r4d4xoPoc1uOxrSuYc44SEnyc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无法根据字段做排序"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "AFtkdx9oJoEBzpx8KimcRPPXn9b": {
+   "type": "bullet",
+   "children": [
+    "KK8ydm539o7mFmxXw4TcTXcWnfb"
+   ],
+   "align": "",
+   "text": {
+    "0": "缺点： "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "M0EMdiyMVo5wZdxBTmKcTwUQnHb": {
+   "type": "image",
+   "align": "left",
+   "src": "81e3655c36dabe5aa1b0ffa5.webp",
+   "width": 254,
+   "height": 913,
+   "caption": {}
+  },
+  "T9ZKdUsZJoABU2xxMr7chy15ndd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文档（Document）：用来搜索的数据，其中的每一条数据就是一个文档。例如一个网页、一个商品信息"
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TfrqdFd93oAOjFx98KFcxgQ6nvh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2010年Shay Banon 重写了Compass，取名为Elasticsearch。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "YQiQdUSLGoRtC7xEQspcMFxpnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然在早期，Apache Solr是最主要的搜索引擎技术，但随着发展elasticsearch已经渐渐超越了Solr，独占鳌头："
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "Fi1qdAALcooWzbxOjCOcHwr9nbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：当前文件的编码必须是 UTF-8 格式，严禁使用Windows记事本编辑"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "FoAPdtic6oKpFhxe73scGAZNnWg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字符串：text（可分词的文本）、keyword（精确值，例如：品牌、国家、ip地址）"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "InaldxQiToSqA8xR1IIcUJSwnge": {
+   "type": "image",
+   "align": "",
+   "src": "e8893d1cba26f2b553f5e813.webp",
+   "width": 1006,
+   "height": 816,
+   "caption": {}
+  },
+  "J6bLdyVqwooHdgxu1DIctrwenXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求参数：无 "
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "N4NLdhDQ2oHIKwx908ZcZgcunhg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5.2. 停用词词典"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "IlikdfKvFoJJYSxk8GdcWDjWnlc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WKv8dm0rNo4P5GxAanKcOj2AnXc": {
+   "type": "image",
+   "align": "left",
+   "src": "6d6e9e7ef9423197fad61414.webp",
+   "width": 951,
+   "height": 583,
+   "caption": {}
+  },
+  "XIwFdrxvGo1iuxx0nijcrHwbnOd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"standard\",\n  \"text\": \"黑马程序员\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+1o*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Cjn5dO70EoCNC8x2Egpc4YMZnDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "正向索引："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MxutdefEyo4sJgxJWEWcCogJnye": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用ElasticsearchClient操作文档"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "WFDvdaIwso5rxmxDijZcDOywnNh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数：mapping映射"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YKzodRoJQo4C35xofMyclQCcnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然要先查询倒排索引，再通过id到正向索引中查找文档数据，但是无论是词条、还是文档id都建立了索引，查询速度非常快！无需全表扫描。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "TU5md9wxWotB9FxbZYncfsPGnNc": {
+   "type": "image",
+   "align": "",
+   "src": "a3b03032e01ed4f22e3e10b1.webp",
+   "width": 794,
+   "height": 271,
+   "caption": {}
+  },
+  "DeH5dEyzSo5pvDx6i2Jcy3CmnHd": {
+   "type": "image",
+   "align": "",
+   "src": "38c09add276d3d592feb900d.webp",
+   "width": 1006,
+   "height": 816,
+   "caption": {}
+  },
+  "DiLFd10zyoxmvbxCcIRcl2W3nye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 而倒排索引则相反，是先找到用户要搜索的词条，根据词条得到保护词条的文档的id，然后根据id获取文档。是根据词条找文档的过程。 "
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+1a*0*1+a*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ei4Qdjfrpo0GlRxyVO6cEFjDnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此在企业中，往往是两者结合使用："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Eu3BdUVDoo1HnCxRkTKcBN1BnPc": {
+   "type": "text",
+   "children": [
+    "ZESVd7lgborgS1x5uRucCNcrnRs"
+   ],
+   "align": "",
+   "text": {
+    "0": "3）新建一个 ext.dic，可以参考config目录下复制一个配置文件进行修改"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "KtgIdbnKMoQpUHxrOcRc3ccUnFf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "isMarried：类型为boolean；参与搜索，因此需要index为true；无需分词器"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Nt7UdO0f7o74dLxl4Z8cLd6XnsE": {
+   "type": "image",
+   "align": "",
+   "src": "3fae0305fb138d162c411849.webp",
+   "width": 1357,
+   "height": 558,
+   "caption": {}
+  },
+  "Pmyzd4AnHoaLahxCty9c7aNrnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "索引库就类似数据库表，mapping映射就类似表的结构。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "ANj1dPxOSoxGnPxNxGjc5Zv4n8d": {
+   "type": "text",
+   "children": [
+    "AZBodduGWocCLFxM05Dcc3LtnJd",
+    "LL32dKzKdoXhKtxemKKcny2Rngc"
+   ],
+   "align": "",
+   "text": {
+    "0": "5）测试效果：（刘德华词被忽略了）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "MvmYdugJFo27bKxsLdGcPSosnde": {
+   "type": "page",
+   "children": [
+    "IlikdfKvFoJJYSxk8GdcWDjWnlc",
+    "CDqGduNIfosCKCx3VSicgtRZn6d",
+    "O3S7dooimoivPVxbg5Wc1meMnif",
+    "WGYnd12jWo9qkExc4UgcCruCnae",
+    "H5PUdKjlIoQ8IKxxiyOcYtzZn8f",
+    "OrlCd2hftof74ixoCWFcKiJLnGe",
+    "MxutdefEyo4sJgxJWEWcCogJnye",
+    "M7sad0wBLoqjpDxpwJGcqq6UnBb",
+    "YAHrdNG9yoImt9xpiPVcPM5BnQg",
+    "NCJBdSTXXod46rxdEH8cQtkEnOh",
+    "W9zQdaNiAoNfgIxM2FVcfuxVn9b",
+    "DR28dmdiSosfJJxWTFWc3H6fn5g",
+    "Kc2CdXD9wo1jZQxFhprcEjDXngd",
+    "YfDqdRAvJoAb9QxnnQYcICXvnef",
+    "ABGpddL2coo9RsxS8UscBzlTnH4",
+    "WkUwdu3fOoo3IRxc3VMc0w2vnLe",
+    "Eaa9dlIxto7WB8xdsuicUmHFnMh",
+    "LVsXdrXoVoFExfxxH6kcKXS5nSc",
+    "Ga8jdrB3YoIismxTr8VcBVjun5e",
+    "BiUddHQPWo13lmxkiiIcdysFnIc",
+    "NlE2d3oPtou38gx6ZoHcfiQynWd",
+    "WGXYd82V3o8VqvxVRzzccoZBn5e",
+    "PWIxd2FRuovimux6TQmc9F0Nn6f",
+    "Nc7VdTChXo2t02xpJOocECHrnxf",
+    "DxkEdVnJAonBRaxdHW0cRMr1nig",
+    "UT34dz5DxoncHkx2FHscMVmcnXf",
+    "O3x9dra58ouZqwx7kO8cWuUon0d",
+    "TDS1dsDzGo6VKpxJJdocBNPAnTf",
+    "RvfLdPIzVohL2oxQtL1cO612nSf",
+    "V47KdheOYoZOAyxnwPrcP3tTn2e",
+    "Dvg6db1THo7uJHxAEODc68RLnGe",
+    "SY4NdDuDEoryO2xxlSWcKXd3nHg",
+    "TamGdG28JojmoYxEmuxcHvi2nh8",
+    "BRQfdwZdkozQDLxOahRcXlZfnkX",
+    "BG7KdoOXGo6pLQxWBuLcRVbnnvh",
+    "I8QydWsjhomzrlx2ghUcjH7cnjc",
+    "KGPQdbrknoWZPmxMrRGcK6Usnvh",
+    "TfrqdFd93oAOjFx98KFcxgQ6nvh",
+    "NVPqdfgAooLTQIxglfScQww1nKh",
+    "InModzcN5ockcTxljxscacQ9ngg",
+    "JrZldBSIrowByLxLC8NcTsE1nqh",
+    "U5GQdfsw6ooeTKxhPfUc4qfbnVb",
+    "YQiQdUSLGoRtC7xEQspcMFxpnwg",
+    "WKv8dm0rNo4P5GxAanKcOj2AnXc",
+    "JvAWd5w2UoHz58xD7FDc2LHnnlb",
+    "Yss0dfxQ1osJrkxfjDmcYXpbnsg",
+    "USnYdexeVoqc3KxuGhgcPe6JnYg",
+    "IKHTd8QZtoFNTBxMSjQckcuPnog",
+    "Z39odl0PfoxF61xfss0cgJNNn2f",
+    "DYdRdqPEXov4vYx0GS3cbM1Knwh",
+    "BBr8dbDPQotI5GxZUrpc1HLEnoe",
+    "LffOdyZRuo3LUYxEQ68c3YgWnFe",
+    "NrnKdSHMgo3L1TxWu19cFJlsnIU",
+    "M6E6dmqDXo2AFLxYP23chRBcn8e",
+    "BicVdIL2CoXrIOxGStbcNR7Lnlh",
+    "DuG0dNyMaowqUVx6dAccsQrun9e",
+    "Grb8d8rDzoeCATxOIS3c4L0in4B",
+    "BJdJdwSPSolCUUxh21Ac2o55nLf",
+    "OpJPdGKtqokOexxs5rhcyBVynIg",
+    "RAludhz1LoxBJCxevwDcouP7nRd",
+    "Jt3AdvwLnooeb2xxqUScMZINnKh",
+    "GNcpd0AQCo55i9x4mWUci2z4nhb",
+    "Ne1hd72y8o0ydqxnRFacTPQBnGd",
+    "KBHddljgiouSKLx21zWcj6PFnJe",
+    "V5yXdKHJro9FHMx9uLCcVNeEnzc",
+    "T9ZKdUsZJoABU2xxMr7chy15ndd",
+    "QHqhdWDJvoWwPBxjy1hcAk5EnTf",
+    "KpBLdMtj1oFrX0xAIIgcykH9nng",
+    "XlSgd85EVo3e1AxS7r6czhA7nMh",
+    "VogxdQFHToQOs4xwLK5c5Ndhneh",
+    "U3Yqdo8ZBoYOGcx8UF1cEPpEnRd",
+    "Zwzidjx71oEyZoxxinkchrVJndh",
+    "FVwRdhc3CoJEvGxrKUFcDFSunvc",
+    "FhkEdAWkBoIDFPxB4LBcZqyOnsg",
+    "GpusdNbRyocGNfxdWYAcwc7inTb",
+    "HkJ2dpQkioXSS1xFRqgc4FPYnRc",
+    "NHBgdFAVcoKnsOxUqpocEWBSneh",
+    "WCbgdqp6toZ5nKxuyTIcPOsynKh",
+    "ZhtMdsoR5oBtbKxcpnoc0J7lnPe",
+    "LMDodofT6o4RKPxdpkQcrDHNnsh",
+    "YKzodRoJQo4C35xofMyclQCcnVg",
+    "JUE0dShJxo88qnxdoB7cMmcsnkd",
+    "AdhgdgxwnoaKkuxv1pTcGLz4nPe",
+    "UxY2dtUKpo0wq9x76o9c2CErnod",
+    "DiLFd10zyoxmvbxCcIRcl2W3nye",
+    "EJ7BdCnLpoRSgaxUvRrcuk5Gngg",
+    "Lppvd2coWoUERbxSYIwczkITn9e",
+    "Cjn5dO70EoCNC8x2Egpc4YMZnDh",
+    "S3wJdhRcFo9tojx3OoNcTzBKnYd",
+    "AFtkdx9oJoEBzpx8KimcRPPXn9b",
+    "Ack1dmduHo4cK6xEcqFcJBJpnug",
+    "JReXdDgAroYKhNxR61VcdrkYnxc",
+    "PQLcdlAtAofecLxayrkc1IR1n07",
+    "ZqQjdrD51ogYGxx27iWc72Pynle",
+    "T063dmCFWociOfxtXv2cy1WvnSd",
+    "AO49dekJ4oPJ1jx76jocl7YanMi",
+    "BnF6dVBDkoxmqix1KUXcO1QnnHg",
+    "Nt7UdO0f7o74dLxl4Z8cLd6XnsE",
+    "BKQNdPiQYo35jbxJP9GcgTp1nPf",
+    "TwSxdnYcbo3eMYxZv7lc3iubnO0",
+    "RD5ndaOmBok053xMFagcp8tCn8f",
+    "NtozdVel1oI2wLxVTaRcSiU4nhh",
+    "XwLudbfm0oLFPDxkBOmccDtinSp",
+    "WIb3doybAoPr12xDWHzcgOMAnah",
+    "Cjb3dF00toNTI1xZlMtccN7mndc",
+    "VS8AdObBMopebXxeRxbcOrRInxc",
+    "UbESdlvY3oaPHBxnflYcselhnBd",
+    "Jk6XdbsEiovF3Pxg7HdcxPjWnnc",
+    "T6HcdPQCRocG3ExFDrpcaIiKnZb",
+    "FmAwdvLXooKsUWxfQOCcjr1Anpb",
+    "GTk6dKi90oXEtQxur3tciErZngg",
+    "PeBodE087oAcoexRxigccirpnvc",
+    "AqXMdkYNeocKgCxyIzjcOFhHnVP",
+    "CB9OdMxfmo3Z6xxCu1dcybNMnWc",
+    "VD4Gdq6HMoCJraxoSXOcjvyPnGg",
+    "DNhndNiBJoyDU0xnjgEc8GfMngc",
+    "Ei4Qdjfrpo0GlRxyVO6cEFjDnDf",
+    "UKV7ddF0Mo0lDCxFP2gczOTDnEg",
+    "HTkfdY2wqoOx1bxkiU3chx2hncd",
+    "IdrYdiHqqooMNoxf24scicn3nBe",
+    "Ie3EdZkwXoQzJtxScbucK4TPnQc",
+    "MHp5dtKPIoPx7KxppFcciQ8yn3b",
+    "BJuMdpkdLowcPjx79eYcWrsAnbc",
+    "KsxzdinFmo3YkhxkDQjcIdeZnsg",
+    "L1ExdNqMLo2ApQxpzxacS2i1nud",
+    "Nn3bdwwdSomrwTxuMNQcjbYSnQe",
+    "XVMDdUGPkoSq5bxzDw1coyW4nXc",
+    "U5mTd6PVaoPcgHx6xzkcElS8nie",
+    "M0EMdiyMVo5wZdxBTmKcTwUQnHb",
+    "IauZd3igDobbXmxp4Twc13JMnAc",
+    "ZD93d0nP1orZn3xMWiscXf0Jnkf",
+    "RRimdcHcHoP1QfxpjU5cv0Lqn3g",
+    "GXpFdkrxAoXsYLxY0Wqczo2VnRd",
+    "XIwFdrxvGo1iuxx0nijcrHwbnOd",
+    "XwdVdQwSuodj1fx0jRHc5ZWbnuh",
+    "FLE4d7lbKo5sIpxbfECcTNaEnCb",
+    "KGpLd1MKSoO9ttxSFlgcel3jnde",
+    "DeH5dEyzSo5pvDx6i2Jcy3CmnHd",
+    "A7EldYTgdoQObfxHkJNcMotjn9b",
+    "IBwQdXpTRozEkGxDv6Zc78Fmnlg",
+    "CdandwllvoF5VYxSNpCcCzepnhh",
+    "UnHod4Q6ZorOPZxO2K9cisTtnug",
+    "J3wgdaCwko6oGKxtjiOc8kwknpf",
+    "IITudE8fyor9Uux68jXcPJrRnYb",
+    "Shwqduw5Qo33pdxDqQPc0ODfn8u",
+    "DbC0dupREoxXnBx8sb2cQm14nge",
+    "Eu3BdUVDoo1HnCxRkTKcBN1BnPc",
+    "Gww6d0QK8okxcbx3WN0cBophnPc",
+    "PbrcdhXpvouW4ox6HcxcaBgYnuf",
+    "N4NLdhDQ2oHIKwx908ZcZgcunhg",
+    "ALAJdcN3qota0XxNukrcCpiEnEg",
+    "EFRPdFClyoXPcJxHwepcTM9HnAd",
+    "HEtHdLwKzoxU1ixOzgOca6ENnac",
+    "YlPqd8MaVofXIVx3rkZcKF67nWc",
+    "Z8QsdJo7fodmBBxsZNzcFGaZnob",
+    "RL0HdM3MzoSKfJxqZnXcscmsn9d",
+    "ANj1dPxOSoxGnPxNxGjc5Zv4n8d",
+    "YL3YdXqnGonmkExlvdBcbseVnid",
+    "LDisdKk1poNxz6xDr66cIlfKnke",
+    "LvrIdrjSioEiAjxEvbWcJ9tXnuc",
+    "PMahdRtHDoxfp0xe9bTcJ3LUnPc",
+    "OvG7d03hEodYLJxkeyNc0U5Jndh",
+    "DdZUdMloEovnEXx6LgFcqGKdnQc",
+    "Hse7dw5eOo9ZCtxG8Dcc3MmZnyd",
+    "XLSTdhvRxo86LFxcz62cK6IRnde",
+    "TSh4d2fjmoigz1xvRnacTGF4nbb",
+    "PkMBdtnQJoqSW4xEqQscSMn9nDh",
+    "IcCCdNIv6oLfCixwgfWc8sPLnAe",
+    "Pmyzd4AnHoaLahxCty9c7aNrnjg",
+    "HAkldGnIhoXeSAxi1r3cKrbXnBf",
+    "JM08dhSN8oFm0txiZN4c6ILynwd",
+    "ZGQ4dPhR6ohmaSxm68gc28Knn3b",
+    "ApQndlutGou5NdxGB36cUBRonqd",
+    "ITMPdlvjho9deNxzrXLcd3RPnUg",
+    "OiFtdKkC9ow8KBxEvOxcEQe9nKb",
+    "NrYTdxeCPoxz49xJ5n8capxBnkd",
+    "QOsfdzjFGoqv8Mxvl3Jcdqifnsg",
+    "TWVUdewJRovY0DxU1oncvwAVnyb",
+    "MPRyd4Bs3o9qEfxM9mVc2oTRnPh",
+    "F0XHdk0stoFT4NxmJXwctd69nJd",
+    "LvRPdR6kmonJV3xWXIVcDArfnpg",
+    "VK8RdT2M1ovaSexURu1cOE5SnMe",
+    "Qa3Idu69Ao5759xqXilcxQMNnnf",
+    "MVNCdEfmVoKWJgxjKHCcpra4n3d",
+    "PFDCd7OgpoWHYzxohEccqWeRnbc",
+    "WFDvdaIwso5rxmxDijZcDOywnNh",
+    "E5bgdMfJ8o7YAPxUYrCcY9pEnqo",
+    "QIr1dz9Njo9NnLxEu0Cc9T87nxg",
+    "XKhvdprProSVr1xW3d4ctGPlnUh",
+    "FI01dBAb6oBRYbx7DxkcOiPnn8g",
+    "DYr2dupbBoGOZtx6NXRcHXscnib",
+    "DunadJdWwosQ8DxQ2SucUNIqngb",
+    "G7Fjd3fkcolTfTx3mRicux7AnBh",
+    "XCo2dMx4FoQs77xcqn2cx1Dbnqd",
+    "J6bLdyVqwooHdgxu1DIctrwenXg",
+    "K0AxdNdUzoyl7MxAY4Pc5ALFnXc",
+    "CF2Zd02HeoYiYixbs0wcumKKnPc",
+    "W9QvdiNpconOR2xxJvDcvIOMn1g",
+    "Od3LdR16HofFZ6xikuccaym1nKs",
+    "KfAidgH6QoIX2AxptGycE24Inpd",
+    "SzbrdgOeyoxNW8xHNeUcnHFZnif",
+    "V9bcdPv7roIw5yxaxBdcrozTnug",
+    "R9o8dIwi0omRcKxVRmwcOt7Pn4I",
+    "Wmp1d5YTbo81AMx7vj8crnUdn3d",
+    "F4aud3vBgoR89pxMgavcVNEknmd",
+    "XceedHSsLo7REtxyctPcvA5qnte",
+    "OdvQd59X9ov85TxsZLCc0fH4nUd",
+    "UiY0dMmqDoFcu7xSH91czXz2nUB",
+    "TbImdfprlo9OUrxZlRDcPyy6nlf",
+    "GI2UdxExBorAVVx7lXwcUD22nYb",
+    "MHvAdSgA1on9nvxTwR4cFA1rnNI",
+    "LDm3dvwf7owqJsxyJXOcTIEbnXh",
+    "XleAdTzZ7oaeihxj8hmcMJzJndc",
+    "UVksdGfIlo8q7Yxemscctjm8nTh",
+    "ZmQCdL9lRosZXQxxkN5cIgW0nNb",
+    "EIfJdNwk6o32DDx0Xu7chA4hnXg",
+    "Q91qdfhfPokWdSxtdFoc7ogrn6f",
+    "PjoJd0WA5oDqMsxUz80cIpUanNd",
+    "TQN9dpOo5ofuuUx192RcHdf6nRe",
+    "O1RpdC2wUoIu6WxOAUYc0PQpnIg",
+    "NihddrDRLo8NKQxEWkocy8bMnhh",
+    "R0fjdFafvodL6WxRhG4cX21knYe",
+    "WYpxdpURXon2DGxEhmDcxXCKnQh",
+    "HHw3dyfopoaUWSxZB7fcGeEcnKe",
+    "E08cdtMHDo7KFcxksVRcQCgInch",
+    "NGwJdBSpZokFuMx8tzOcls2znmd",
+    "DB7ndr30AoeMfRxTRgNcowShnMc",
+    "A6chdPGUIoW0iCxrcc2cHda6n1g",
+    "Kfryd66EuoGjRGxyPqtcdgKXnkh",
+    "EVZtdoMWJoybFPxk3ydcsww5nLe",
+    "YdFsdYOEFoaaOkx7T2vczq7Lnfc",
+    "MGJKd4PpDojIe0xvcVnceGjynig",
+    "EGcvdv3iNo9lwSxUMBzcyoYlnDf",
+    "S8hIdVqTyomDzixhZ8VcBDhrnrw",
+    "K8g9d6ov1oiEUDx5quxcfZGmnrd",
+    "AYVidgMYSoFubCxLoafc5lqQnls",
+    "PhBUdy7DUoHdc6xvJ4rc7KtHnVb",
+    "FlYXd6uinoWQHExlD34cSoHPn6d",
+    "PlFwdgXGWooJI1xgzbZcKiOxnTh",
+    "Am89dE2zxo4hKixBljHcu4agnye",
+    "Va6ldBoWkoRreVxIGjocuN0xnBh",
+    "EIU1dFpifo8o43xIkwwcStRsncc",
+    "TEJDdf23NovXFVxW69rc5T1cn9c",
+    "LRHedzBeGoL2m8xujLfcY4qHnjb",
+    "R7fDd91RNoiGYHxe6xXc13y2nZe",
+    "ShkldRH5aoUO8bx0IEpcIFJwngf",
+    "BaNIdTfbfoLN1ix6mfrcmO7An8b",
+    "RwlKd9eIioP0dhxF9nucmDoGnVR",
+    "I0T2dk3cQotuKXxeMn9c5cv2nQd",
+    "J31mdcI2uoNpw7xbKS3ccfWsnZg",
+    "YA0xdTahFoHgnoxD6uqcADtVn8g",
+    "YVkvdSHKxotvYRxvm0vcQVbBnj6",
+    "Ykf7dgu4soRpdvxY1MMcbtOtnac",
+    "MjncdabfPoCChMxywSScbqW0nMd",
+    "TgnHd8raNoZHroxvS7Rclig6nDd",
+    "Comkdg4I4oxjWJx1rgUcMn9Rnjg",
+    "PKxJdztlTolADExbXosce7W9njb",
+    "DlsKd6NJaoYVwWxjAK0cQ4z1nyf",
+    "IxwNdsBxWoWifAx6dEscBK3Dngg",
+    "WACVd30Khosj0jxBggicsMaVnOZ",
+    "YSkxdqUHborJnWxIfxbcxQ0rnjc",
+    "QfQEdmBrHozSvgx8PC3c0CSPnVg",
+    "BTc5dZXKxoqC7Tx24k6ccNt9nEc",
+    "NtfBdtNqwo4x87xEvoHcRLPLnVd",
+    "H0Yndoi00okDhRx1stucaZcgnRe",
+    "LX1mdsGpHoi1X5x7TiGcBPnTnkh",
+    "BkvDd6sSzosDV3xe9s9cOJbvnLg",
+    "O3Ycd00VMofxi6xqdIacbpc5nGe",
+    "ItsKdTdJAo9WKpxxhA3cJdq2nad",
+    "MfdSdkfR8osJBexULl3cJjk4nSf",
+    "QbMmdicgJoUd1MxBaB1cY6bQnMo",
+    "UceEdVlwtoTiJ5xa081cTc9Qnmd",
+    "BYbXdMfdRoITg2xwEJMcXVyjn0e",
+    "U3PGdkNblojo9txSEYfcW5eSnjf",
+    "TQoxdZsGjow08Rx6GKzc7rP4nja",
+    "CsPad2ISCoNxTSxz1iCcj2DRn7b",
+    "CIQJdYv7VoaKiMxnDRLcl3iznkc",
+    "Jtv0dF9KpobxNSxqAh1cJf1inJe",
+    "PIkfdxu9GoqyyaxDh6vcDxVYnkb",
+    "HK1hdQrL2o4ZSqx9q9QcKLmWnif",
+    "ANAcdta2PonodcxpxCDcEduPngg",
+    "E9izdUfSyoLQC1xI7G9crvgXnbe",
+    "KC9VdPpyzoM6raxpIwecF2LBnwg",
+    "ICELdlporoeOgUxbZ3pcWTFlngh",
+    "CyXFd3rShoCnEIxFnfDcPPVDnSc",
+    "PQgcdrrBAoftZqxDO78cpnXMn9d",
+    "KL4sdZvyFoHeKrxmekTcgsysnMd",
+    "KnzAdp3apoaBo6x4emlcynDunVQ",
+    "XZyVdpdvVojTx9x7LTOcfOz8nSg",
+    "Q1sDdinHkokrCmxrIALcjlEpntb",
+    "AqcIdTc2coCFaxxC8IJcrVYEnCh",
+    "X11GddgVIoyKK8xBkXdcnqhMnKK",
+    "IA7edxFSKoYHH8xEKADcZu9mnkg",
+    "WuKAdVemKoLakBx0JkWcsQdtn1e",
+    "FyHwd8edjo2RnCxDefZc03lsnZb",
+    "GtvcdEtobo2MPixX3rbcheDhn3b",
+    "DSGCdPLLqomaLixYe9xcB7XYnwh",
+    "KID5dpzOMoRJNcxjSzScqLRbnSG",
+    "QSsjdYPtOoon8nxgwNUcGy7Mnlb",
+    "VwKqdzRZvoYFJXxGegCcxoafn7f",
+    "JEgddG563o9yRvx4Pr1c3bWsn8b",
+    "Q2ULdAtEsoktzExamhZcS3QHnDe",
+    "YhM7dglCoomSpFxz9w2cVe4Qnhc",
+    "T5ScdKiqWoXZ4kxOR9ycYThunwc",
+    "EpgbdM8ymoKsn8xTSekccbHpnnb",
+    "Y8uZdCvgyopOq2xEPLIcmuEFnoh",
+    "YWM0dNjIMohIFYxZknCcn3rwnrd",
+    "PsKVdt4pSoFU53x9EqYcEG0rn8c",
+    "Qud8dXV09o4JMwxlKcoc2DhKnQe",
+    "NEvIdQgrMoXKZ0xypw3cOjtOnOe",
+    "YM5Dda4TuoNLvqxIz0Wc2WT3nfe",
+    "GqqUdbHXCoR67XxmPDGc0VgdnGc",
+    "XEuYdkAjho6cFzxJsICcGlnqnKe",
+    "Jmcdd1sZ3oYJk3xxBzDcMSnsn2b",
+    "Sb0RdUVkjouS82xZtX0cIFDanue",
+    "B826dZC7kova1Ox9HNGcygBFn0s",
+    "QfQ6dQAGkoAUB4xjSwGcHLAHnhg",
+    "VyKkdFlS6o6T3AxNa0Bc2qEkn8e",
+    "VCTJdN5sTobypsxWqwEcuSY5nHd",
+    "XUSQdY3X9opM0UxJjU7cpBl3nRb",
+    "Co5vdC9t0oeuaJxAYB6ccZoHnwd",
+    "KdPsdmNImorMZDxsQ0Ecgb8cnEw",
+    "L6lzdEnInovAm6xbDd4cNuC2nCd",
+    "Gy3sdRHYkow58TxWaRBc2TLCnJd",
+    "Ilvod5k1Io24Mwxf8n7c1Qmon0f",
+    "CYJgdNh3lorPOTxTk7RcMDXpnBo",
+    "XBzUdJKPpoXHmGxEdlFcglMynCh",
+    "JWPTdwRbmoJseSxSWttcW5MDn9c",
+    "QZuld5m1YotVF2xJwu8cMRO1nUg",
+    "Uj7AdCLPQoUFpdxdm6qc9d5LnMb",
+    "LBBydUhO7owG6OxJbodcaG2lnng",
+    "F415djvthoa5atxhh2acTtLQndh",
+    "X2j2dOmiSos5jxxk3oRcSf5Unob",
+    "IIQtdzhADo1AjgxNd8wcYooYnvc",
+    "RgCEdrZwHo6KbDxgOOIcw2iOndk",
+    "Cn72d8vgMoImPqxwaL0cLeFwncg",
+    "CI9AdGfTzoeVkQxxvKdcsduxnFd",
+    "XZX8dPbwQo2YmkxF4PZcpC0Knrh",
+    "VaeKdeFT3o9sIexKei0cis1OnWB",
+    "ONh3dcawrohxMyxUOWPcjXjpn6c",
+    "OzN1d6nuToAhDWxftOycWsEvn4c",
+    "A0aLd8vPsob6TOxM3HecqD4invd",
+    "XnMOdZUFKocYS6x68ZJczs4Jntc",
+    "Snxvd63mHobYUMxWPc8coT1anZb",
+    "ScT6dI0kvoxH5uxDURbcJe96ntd",
+    "J9k1dPouHomh6ixC8q3cTKsonhf",
+    "GcuTdaYGfow0xcxovfDcrKlvnVc",
+    "Aw9XdSlJFotCAPx4e14cIdkanjd",
+    "NtI8dkZ60osAsuxOTREcgXDInxe",
+    "SvpcdLdcDoACPvxik12cE5runCe",
+    "QkxIdii2voKL9Uxbfunc3cmSnZd",
+    "LXhZdmiLRokBS3xo1Qgc60afnte",
+    "UQ8Jd1C2qoSJZNx6cI6cxx7Bnxh",
+    "WVcZdY42TotenPx7lMPcY6IdnDc",
+    "GqwadcTSPouqyHxvyZZcYbSanBf",
+    "ZP5FdWMo4oA7fWxx15XcUyBOnqb",
+    "KuaLdlr2koqLu9xJaZHcHVvnnsb",
+    "LOz9d8qVWoqXQ3xeuvTcuqgAnvd",
+    "G49tdXdAAo163Kxlnamc8e1Qn1f",
+    "LtJQdNFtwo6HlRxK05ocZ9Ajnyu",
+    "RZAtdqyqSoarK3xZkN1c3IDunDh",
+    "CJL0dSMemoqAz7xbgBDcaxAZnBb",
+    "TOtYdpZMwoIOzQxusG4cNS80nbd",
+    "ImNBdqYVLo4g4Vx3D2OcXRPinKf",
+    "NrRvdhkseoPHlkxDgkdcPGAzn1f",
+    "Fl8DdLGG7oJcMbxNkivcxghDnju",
+    "IVgfdWfGroDLq9xS0oscx9CDneg",
+    "N4BndIWzNoqa4dx1dvNc8IuNn6h",
+    "Z5gNd95gBoeKMJxAo6HcE5Mmnfc",
+    "FXuhdXMYcoU9Bqxb7l1c2P2unlg",
+    "ZeNVdI4sLoCs94xIfT3czuFGn8e",
+    "AdHtdp7odoXy8GxEw2DcXzlmnnU",
+    "Q5IadafaPoC4oExxWBPcOtR8nHh",
+    "EEFgdsUDBoNhEMxl7pPcf5W9nVh",
+    "CldddWrhNoTiZJxEE3zc4Qo0nls",
+    "DAs0dpYIAo4s0ZxGGhZceqSRn6b",
+    "CXltdf8kNon5zvxZMuEclYDynYf",
+    "EPRad3gdqoAxykxaGX1cmODCnab",
+    "UMEkd4UKAoF8m0xgnzxcrf4unGb",
+    "R3XydiG3goicxQxIvKyc5prWnNI",
+    "FCUfdJJVooegNRxCAxmcAYPanMc",
+    "YzUadBFi7oRi03xFISicDL6HnEf",
+    "Pf7cdJXjwo4XkoxIDgOc0LfdnOb",
+    "YqQvdP2QloQVYGx96txcLBRZnEb",
+    "QZrddEXBOoUK2Mxh8hjck0P6nce",
+    "LkZwdqvPCoQvFGx3zfYcoY3Tnnf",
+    "EAeMdPhVdoXkobxqjNTcFQZZnEH",
+    "IRcVd9JSdoNusyxzUdVcee5DnTh",
+    "LSmWdEk5boBOdtxEypOcWfRfnIe",
+    "GQUDdn5L3oVTiNxoeGic9JwBnah",
+    "ZHRTdBcPUo4gvfxAXJScxwH8nRc",
+    "BiPjdVmXQo1ewXxwhNhcQRMAnyd",
+    "Ubl3dFmfUoYHAExIyGOcMrcYnsH",
+    "NQccdUDXho8wJLx9mQMcj5EAnsf",
+    "AEKFdlC0doq2HFxZEbrc2UCMn0b",
+    "G4VxdEMqVoah7axV9unc0RFOnTe",
+    "JQHmdVr0HoQI8sxqacqcrwdxnAb",
+    "J5tOdDIsvodLuExvHAXc8wEOnBc",
+    "SaVrdewpDo6fUDxZTEyc8lqPnQf",
+    "MPlBdihYToJsMXxvMEMcZ507nDe",
+    "EKaedImlkoIc9yxgKR6cfhKfnOd",
+    "Bg31dSmTuodJ1Axo7Wuc1JFxn2b",
+    "HAk0dyJJ2oxWCSxrfc8cO3VNn1e",
+    "EOjwd4EXoooX3gxmtAMcPNh8n2d",
+    "KdnAd4XljoMrQSxSH1Wc2YEtnuh",
+    "JhCYdMFIBo9EZMxV69scjW0ln4i",
+    "BrKbd6cAholtcpxRBaXc9AbWnNc",
+    "IRtudYn34oBt7rxXMeBcPcXnnMd",
+    "Jt0OdMORYoQLj7xyRoBcAe9Sn2e",
+    "Xu26drLoSosHA7xfDrpczgmyntb",
+    "PAyfd2eqPodowJxjVGwcIBQkn5g",
+    "Mtf6dLPtmobuyYxHQr2cpUMZnCf",
+    "RwBXddpoYoqBb6xbygIceBLcnKe",
+    "H1crdmTLHoiFSzxr9lLcT8runSc",
+    "YVhTddOQ4o4Vdfxz9tscaxB0nkf",
+    "UEckdtJAXoygAwxOFogcuM2knpd",
+    "CjpJdyFgooEtK2xXVEVcgWXDn2d",
+    "QRUldcgqsoT9LoxJG3qcESL0nNh",
+    "OYmwd86DCo5vSuxzW6AcDP2TnVm",
+    "S9HNdZoM2oxomVxgCJ1cYnhbnab",
+    "T2G0dPpmyo0xtNxEA4EcxkSwnwe",
+    "LSqMdiUJ4oVqbmxXeHIcL5yBnRh",
+    "EtxcdNkK2o0LAIx4RixcvMSCnle",
+    "EyendhozPoQ5Dmx2JX4cYVhqn5c",
+    "QdCddPAhDoD9Mbx8ZGWcWo7pnde",
+    "JUI8dRm7YoapcUxYgAHcTAogn2c",
+    "AKI2d8t5Ro7RXAxhFRQcDMD0nFg",
+    "TCBvdk9uGoFqqRx5WtNcT8wEn2d",
+    "L10gdsDcgoSpGexAU4kcbn2anVc",
+    "Xg73dV8oponkYGxdeXfckDJmn5b",
+    "H8fld5zyvoq0BixxGckc5su5nZb",
+    "NBnKdvxh8o8ssnxLC59ciMnKnVb",
+    "WzqBdPWJ0om65nxS29OcZg23nf7",
+    "JqJad1rcBoV4xExDxxScMWC3nUf",
+    "PEdddJpGRoeSEHxd14gcil9Vnhh",
+    "SN3udUlDCoNwaDxDprac6XsVnrf",
+    "LiV6dn2ZuoUmH3xoX2BcZhMUnCb",
+    "LsCgdOF6vo9knZxi1jQcgRt3nth",
+    "QH4vdxO1KowIfsxL06Ec1408nRh",
+    "Y9YkdpUqNocKnmxEJrRcnkNBnfb",
+    "UaZVdcRNsoETmbx3jk6ce4mvnaf",
+    "BCOfdANf6oeQ5kxHolDcR9JAnvQ",
+    "VozGdyNQyoPra1xvexDcGlL6nwg",
+    "WEsydOZidoo4AUxXVSNc48bgnac",
+    "Yb2pdAk5NoSgSxxbbFYcV7n3n76",
+    "GFyTdu5xQoeLrtxLtJgcaim4nwf",
+    "EhjedGf64odaq5xOfhqcrpIynbI",
+    "XXR2dqYqEoPLwuxfQY9clhl3nkh",
+    "MXovdqPsMoAHYGxUdM5cehdanKg",
+    "OZcjdtmJuoeFA9xPtDoconx3nxc",
+    "KYLcdJUcQoACQJxHjaRctXQDnvh",
+    "RwZXdH0YFoTzAhxkxZwcpcyqnib",
+    "JTl8daRrMoqq9gxOo8BclD7Ynpc",
+    "VoI3ddkLuo0853xcVAwcofkJnRc",
+    "Bi68drZAGoFELlxP04HcetS2nx5",
+    "B2uIdbSwdoc4gex6ddOcClvLnAe",
+    "XhjndhAfeo1H2hxQDsncuy9SnVh",
+    "XEuwdEF2NoXuswx2bPwcIHGsnV0",
+    "UNSndljMJoGH2ex1pATcm7UWnAe",
+    "ZITadApHdo7vmhx361Sc6DrZnde",
+    "TV1udg7C7ogeC4xQ7yncDjTanKg",
+    "Sg76dgAT3okJp2xxZS1cvgI4nYc",
+    "L6TYdTU3Uo5GFjxhObKco6n8nTp",
+    "GRWpdV3AXofBOOxJiy8cn6DinIc",
+    "WS9XdYwTTocejxxibXhcfIe9n9c",
+    "KasKdOxC4oRxrdxKTEjc2ay0n1d",
+    "R4htd4UPWomVLTxnXWMctzpknYb",
+    "HX7Qdiha4o4xiWxbSoecBOy8nVf",
+    "W4phdwAHsoAI8Lx9xDlc2eT0nTg",
+    "FndQdwE7RotBndxH7Aoc8WgPnYM",
+    "ZuR5dRLVAooa3txf3Ccc65DtnEb",
+    "Q1UlddpTQotg5RxHf7Wc3oeInru",
+    "IIjndtX9ioC2knx9kQOcsLd3nXe",
+    "WZn2dUo8soelbXxtEbHcgyomnOd",
+    "L320dOmnsoQzs3xT7dBcNFwUncd",
+    "JjJtdJcXFoFZ11xWzEjcNhuVnSh",
+    "AUuBdti3sou7ISxXx6lcHB0Vnqd",
+    "SksadrBxZozOEaxPDIPcH4sunRg",
+    "CnRJdwcCeoX85WxUNtWcVLT9nhO",
+    "D2dZdlfayoXKpmxurh7ciB1hnMb",
+    "YLZzdDf66og39jxD5bocgVusnWg",
+    "TUAddV4bMoCquPxFpfOcX6rSnre",
+    "OVkIdX1JqoYRYdxs7CdcStXonpc",
+    "H2ohdx6kGojFX3xfDyocI0XKnwf",
+    "M2ZGdjL5ro2GLMxInofc7jYJnfd",
+    "ZNEbd7oBxoh8orxtpbkcqnHInph",
+    "RVXOdq3UGoEwbLxDlKScL5GXnQe",
+    "VJTPdZRz4o6YB9xI0AfcIacmnRg",
+    "EusGdT1DxoQadzxEjMtccJF7nac",
+    "UY7adfu9Goj40jxpaIDcD880njf",
+    "RhwPdPGdwogl0cxlP0McifNTnKc",
+    "M1FPdKhxxo6omjxRb1Icf6bCnrc",
+    "Quhmd4F6YoDIHBx2Y4EcAFOqnnI",
+    "GkoldRXTdoSDDmxdPqxcKnmhnzs",
+    "CuGZdqL4qot2zzxUrQQcVgxvnWe",
+    "BMRYdTQF4ozjLNxZbEFcAPSDnJe",
+    "PD3ndqioBopPpxxjoa5cLieWnfU",
+    "VOnKd0a3so6QtQxl4KKc1zKOnUf",
+    "Zx1cdpw7ioJlk5xXHPbcJK1vnFd",
+    "DyqjdwJIgoGfPRxytPHc2zXHnWg",
+    "Kksndx02loEmH0xNq9Ucb8a1nOf",
+    "V9fHdZgwLoVFlLxCeK8cZNeAnvc",
+    "URoIdVZ5GoIFN3xEOgkcE82Hnqb",
+    "UxICdNddGo2AlTxA1FLcB7VRnCd",
+    "GMR9dbBtho0SOExFA2OcOELbncd",
+    "UBnMdGfxHodvT4xoxRscHscHnNh",
+    "YyqNdMG7BoBoudx2Y5YcihV2nfg",
+    "V9kCdnrk5ocgSHxVWoscQRQ9njg",
+    "RcRAd8qCJoHE9YxECOhctOU0ngd",
+    "W8t7dvwNeojQVJxRkE4cV7sOnEh",
+    "Og78daTaro03S3xGs3qccAnKn1e",
+    "JOixd1z81ol9BzxWcH8c3SHrnHd",
+    "GSDVdMwHIoqafgxOS26cfQWynvd",
+    "FWZWdQqZtoKEsWxIv2hckuD2nqc",
+    "ODLfdyjMFosGzVx4BLhctZYynlb",
+    "Nbbmdt0iZoJ2Wxxi0tycIkaVnaf",
+    "BZlqdSzcZo44PaxG1CPcZSKonQ4",
+    "UzzgdALQ4oFPWOxC4UTcz056nZf",
+    "Y2qqdBCgyoNpZ6xZlmEcChlCnfe",
+    "NkfJdEkVaoXs4JxywYzcWxsgnAc",
+    "AGOMd3Wd0oYbBHx9yzDcmGoMnsW",
+    "FaEidiOzWoYXl2xLa39c9taQn7g",
+    "DFySdysP9omgq2xHfOLcmSfynfe",
+    "Kxadd0HbooK5eQxqFBSccu79nDb",
+    "Sgh4dxlsUoLI12xOe8vc4omNneh",
+    "TjCVdsNReoYCRLx55iNcM99onzc",
+    "LxNZd2ID3oL1V7xOL34cmIFxnmN",
+    "Nevhdxi7EoIK3Px4WswcWFrwn0c",
+    "DjMIdOAeAo3KV2xWPeec7dnxn0c",
+    "FnCHd4YtVoIyPWxOiKQcKkQVnpe",
+    "KkPwdGiR8oIcvJxNK0GcWhwfnQg",
+    "ID8CdqKIdogdLyxGAgIcQWYInog",
+    "Yu92dPJdho09wYxoIDTcl1V4nEe",
+    "B9WHd1h6zoeFocxVyZJcvKPnnPg",
+    "NjCddi7x0ovCTNxUfPhc4GTrnrg",
+    "KQMqdHkcWokLPlxOLFgcn6Txnz9",
+    "CqAEdewt3ohv4Hxk8chcMMvnnOc",
+    "Q2yWdN6IJoZyaoxuG3Ic8Uuqn3b",
+    "BscjdNqOColI5wxSyRscTbkOnEe",
+    "QkO0d7kYKolWvPxsPTpc3egTnGd",
+    "GnNydY5TXoV7G3x6Ld3cvsaWnph",
+    "JzAQdMLMWowIivxaq4UcPGL3njT",
+    "F7FNdD9IcoEdlrxbEHDcUHLZnjf",
+    "UC19dEQmDoG4zZx2OVycN1pgnab",
+    "JkExdvOTAousP4xHeEScbYtEnhh",
+    "Sh3hdafXpo24aWxXNjzcLinynZz",
+    "KQELd5BPwousEtx4NmTcaF4rnyh",
+    "NsVkdHEAEoSdoqxEg3PcWDVWnUc",
+    "DfqedWrVaoWYwgxIVdrcqUXDnJf",
+    "V1rZdDRJRoNs6ixcwEzc2AXynIF",
+    "P72od95jYov4jUxdkmZcoC6tngh",
+    "OUeEdniPTopmLexD4NNc3wrSnEb",
+    "WYjEd0xc7o7r4uxxJswcQhjjnJe",
+    "SU7idfO9FoEkxGxU4yXc0Uw1ns0",
+    "SYskd0dwHox1S9xL8HCcDtCPn6g",
+    "XxFKdKr82o7SWFxWRpNcuSWJnce",
+    "VIZAdXz2QoKqy2xkI0Zcimy8nae",
+    "ITdodqBOooMiYXxdkAfcXn4NnAd",
+    "LFoMd4yNso0LidxN2Ytc6a94nRg",
+    "BGRIdN5BboL5pVxosE1cAZ1DnBc",
+    "SfkEdMMMJoQGalxmOOccZOtjndg",
+    "PLNjdFyDkolamSxGf70c0oainWd",
+    "CrWUdxtHRo78wRxp0Z3cv1mMnOc",
+    "DCMAdv1Gkoub3qxsC8ic6BkDnNf",
+    "WYTPdvhx6oK5JLxLswics2T1nXf",
+    "G2d5d8UueoyHPKxn4MkcepUUnGb",
+    "M6wOdA3Klo483QxzLjYceSEBnZe",
+    "JB0ndVThToT6e3xu0rHc9BXPnQb",
+    "FqxvdMQdwoUZDCxvYzlcyHjmntb",
+    "NgshdFu1yoNaygxVxr1cdxgOnRd",
+    "UcNpdQUcOoepcxxYm6XcwLNtnlN",
+    "SBEid30UNoch7oxJjPWcXUCfnKe",
+    "PSVBdY0jQoEjPqxUf6Ech7ZXnXc",
+    "SNyHdGqvwov6TpxEmoac0QPtn5d",
+    "ANHgdu4PcoX0esxxP0Mcay3rn3b",
+    "CxSOdW9xVoHPx5x0alwcWTnxn7e",
+    "JmyYda4hmo8zXfxDqsLcjabvn2I",
+    "JnLVd2ZxYotpHYxfeojcUPElnNe",
+    "TVoEdok7ZoH6FZx4fBkcpENCnLg",
+    "DlXHd8iWHoLGuExRkyXchhNmnDc",
+    "S3IkdPO6wowBfZxhORYc3GdBn1e",
+    "PNvBd6gF6oIs1mxRjqZc8H1lnnd",
+    "Kiz2dP6s9odzwHxegaXcwkHenNd",
+    "I0tKdISTOo0is4x9QmFcistonFb",
+    "VpUqdKZYLoz86sx1ZpDc1w4lnpe",
+    "Ubnqd60dhohPe9x8Nm4cijm7nlc",
+    "VJGYd4FIQowr9pxF7KtcNgIInnf",
+    "DnwtdvRzjoRBT8xCToLcuejPnMc",
+    "M3Shdl5bFoLA2bxymM4cnl2Ynwe",
+    "OI3xddAYhoxhb0x1KNgcQFqCn6d",
+    "RDl9dT140ozbDpxfv5Sc56qqnwe",
+    "H7c9dKTxGorszKxiGpMchQ9vnmd",
+    "EbwMd9crOodTh2x1WVycNdjynle",
+    "HacgdMBitoJJF8xOUlwclFYCn9x",
+    "HmxRdd2U6oqGVXxvHq8c0sQ7nle",
+    "OMIGdfHFaoaWw5xkrSacDYmhn9b",
+    "KQ9TdaFSlo6mwhxdjRYc3Wvdnze",
+    "ZLeBduKFdobIA3xJgVrcyKmkn9g",
+    "B6STd3GjeoOwpNxz61ycV35WnRb",
+    "SzBBdBAthospl3xDpbfcz1Epnjq",
+    "EIpsdpX8AoTSz6xr3MVcVJ1AnHT"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap06-分布式搜索引擎01"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NrnKdSHMgo3L1TxWu19cFJlsnIU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引的概念是基于MySQL这样的正向索引而言的。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "U104dguCYoFM49xa6afcES5Ynkf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "email：类型为字符串，但是不需要分词，因此是keyword；不参与搜索，因此需要index为false；无需分词器"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "V7X8d2QiIooW6QxTY0vcWcsOnlg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE properties SYSTEM \"http://java.sun.com/dtd/properties.dtd\">\n<properties>\n        <comment>IK Analyzer 扩展配置</comment>\n        <!--用户可以在这里配置自己的扩展字典-->\n        <entry key=\"ext_dict\">ext.dic</entry>\n         <!--用户可以在这里配置自己的扩展停止词字典  *** 添加停用词词典-->\n        <entry key=\"ext_stopwords\">stopword.dic</entry>\n</properties>"
+   },
+   "runs": {
+    "0": "*0|8+9p*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LDisdKk1poNxz6xDr66cIlfKnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分词器的作用是什么？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "VD4Gdq6HMoCJraxoSXOcjvyPnGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " Mysql：擅长事务类型操作，可以确保数据的安全和一致性 "
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "WIb3doybAoPr12xDWHzcgOMAnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有商品的文档，可以组织在一起，称为商品的索引；"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "FLE4d7lbKo5sIpxbfECcTNaEnCb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.5. IK分词器"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "H3IGdaJzbov1atxsuFscPgVPnEb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /_analyze\n{\n  \"analyzer\": \"ik_max_word\",\n  \"text\": \"传智播客Java就业超过90%,奥力给！\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+26*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BG7KdoOXGo6pLQxWBuLcRVbnnvh": {
+   "type": "image",
+   "align": "",
+   "src": "2ff51751935d226cec71d7d5.webp",
+   "width": 1446,
+   "height": 622,
+   "caption": {}
+  },
+  "VK8RdT2M1ovaSexURu1cOE5SnMe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 创建索引库和映射"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "HkJ2dpQkioXSS1xFRqgc4FPYnRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）对用户输入内容分词，得到词条：华为、手机。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+2*0+6*0*2+2*0+1*0*2+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MVNCdEfmVoKWJgxjKHCcpra4n3d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Nn3bdwwdSomrwTxuMNQcjbYSnQe": {
+   "type": "callout",
+   "children": [
+    "Et8Jd7WnHoNfYPxYVNCcdGTjn5g",
+    "HiUUdR9UuofXpkxpV7acdQHInxd",
+    "FrRHdVUFKosSrYxRFMocBa7znBd",
+    "S8O8d6GZZoKe9dx7stYcBxqan8d",
+    "Q1zsdmnhWosyhwx9tYDcM0QMnDb",
+    "QnhJdqaLWoQrjKxahlfcOecpnvg"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "SfyDdWospod9fYxVyygcJfyNnue": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 重启服务\ndocker restart hm-elasticsearch\n\n# 查看 日志\ndocker logs -f hm-elasticsearch"
+   },
+   "runs": {
+    "0": "*0|4+1c*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V5yXdKHJro9FHMx9uLCcVNeEnzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引中有两个非常重要的概念："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "DR28dmdiSosfJJxWTFWc3H6fn5g": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 初识elasticsearch"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "NrYTdxeCPoxz49xJ5n8capxBnkd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "properties：该字段的子字段"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "RD5ndaOmBok053xMFagcp8tCn8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "索引（Index），就是相同类型的文档的集合。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YSPSdF2Zmo8ZhrxfRjIcpCJwniW": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只能给词条创建索引，而不是字段"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "ZqQjdrD51ogYGxx27iWc72Pynle": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. es的一些概念"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Bsx0dELEeoK09Kx87x8creHYntY": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数值：long、integer、short、byte、double、float、"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "FhkEdAWkBoIDFPxB4LBcZqyOnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引的搜索流程如下（以搜索\"华为手机\"为例）："
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QIr1dz9Njo9NnLxEu0Cc9T87nxg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /索引库名称\n{\n  \"mappings\": {\n    \"properties\": {\n      \"字段名\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_smart\"\n      },\n      \"字段名2\":{\n        \"type\": \"keyword\",\n        \"index\": \"false\"\n      },\n      \"字段名3\":{\n        \"properties\": {\n          \"子字段\": {\n            \"type\": \"keyword\"\n          }\n        }\n      },\n      // ...略\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|m+9m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RAludhz1LoxBJCxevwDcouP7nRd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "逐行获取数据，比如id为1的数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Lppvd2coWoUERbxSYIwczkITn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么两者方式的优缺点是什么呢？"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "V47KdheOYoZOAyxnwPrcP3tTn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而elasticsearch是elastic stack的核心，负责存储、搜索、分析数据。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "BnF6dVBDkoxmqix1KUXcO1QnnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "elasticsearch是面向文档（Document）存储的，可以是数据库中的一条商品数据，一个订单信息。文档数据会被序列化为json格式后存储在elasticsearch中："
+   },
+   "runs": {
+    "0": "*0+g*0*1+c*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HTkfdY2wqoOx1bxkiU3chx2hncd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对查询性能要求较高的搜索需求，使用elasticsearch实现"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "NlE2d3oPtou38gx6ZoHcfiQynWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在百度搜索答案"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "PeBodE087oAcoexRxigccirpnvc": {
+   "type": "sheet",
+   "sheet": "BuIxs6SyvhfPqQtOluYcXQx6nwd_vMESbH"
+  },
+  "OG88dbYXOoXaFfxIhU6clEJXngd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "term"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "TbImdfprlo9OUrxZlRDcPyy6nlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求方式：DELETE "
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "G49tdXdAAo163Kxlnamc8e1Qn1f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 查询单个文档(使用对象接收)\n     *\n     * @throws IOException IO异常\n     */\n    @Test\n    void testGetDocumentById() throws IOException {\n        // 1.查询id为61083的文档\n        var response = this.elasticsearchClient.get(builder ->\n                builder.index(\"hotel\").id(\"61083\"), HotelDoc.class);\n\n        // 2.判断响应数据是否为空\n        if (response.found()) {\n            var hotelDoc = response.source();\n            assert hotelDoc != null;\n            log.info(\"hotel name \" + hotelDoc.getName());\n        } else {\n            log.info(\"hotel not found\");\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|j+fo*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Jtv0dF9KpobxNSxqAh1cJf1inJe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.2. 导入数据"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "F4aud3vBgoR89pxMgavcVNEknmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U3PGdkNblojo9txSEYfcW5eSnjf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.1. 导入项目"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CXltdf8kNon5zvxZMuEclYDynYf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.1. 语法说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CsPad2ISCoNxTSxz1iCcj2DRn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目结构如图："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QSsjdYPtOoon8nxgwNUcGy7Mnlb": {
+   "type": "image",
+   "align": "",
+   "src": "1b7f2b75a32bd463c237d4a1.webp",
+   "width": 1413,
+   "height": 233,
+   "caption": {}
+  },
+  "QZuld5m1YotVF2xJwu8cMRO1nUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo中的HotelIndexTest测试类中，编写单元测试，实现判断索引库是否存在："
+   },
+   "runs": {
+    "0": "*0+d*0*1+e*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q1sDdinHkokrCmxrIALcjlEpntb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是否参与搜索要分析业务来判断，例如图片地址，就无需参与搜索"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Q7xodinPAor3y8xth0Dcqp30nog": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量修改：POST /{索引库名}/_update/文档id { \"doc\": {字段}}"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Aw9XdSlJFotCAPx4e14cIdkanjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增文档的DSL语句如下："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "R3XydiG3goicxQxIvKyc5prWnNI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这个示例中，我们通过Bulk API执行了三个操作：索引文档、更新文档和删除文档。每个操作由两部分组成：操作类型和操作的内容。你可以将多个操作按照这种格式组合在一起，然后一次性提交到Elasticsearch中执行。"
+   },
+   "runs": {
+    "0": "*0+31"
+   },
+   "styles": {}
+  },
+  "WYpxdpURXon2DGxEhmDcxXCKnQh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 新增文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "AqcIdTc2coCFaxxC8IJcrVYEnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是否分词呢要看内容，内容如果是一个整体就无需分词，反之则要分词"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "CJL0dSMemoqAz7xbgBDcaxAZnBb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "DELETE /hotel/_doc/{id}"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KL4sdZvyFoHeKrxmekTcgsysnMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果分词，分词器是什么？"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "PlFwdgXGWooJI1xgzbZcKiOxnTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除使用DELETE请求，同样，需要根据id进行删除："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "YhM7dglCoomSpFxz9w2cVe4Qnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在elasticsearch提供的API中，与elasticsearch一切交互都封装在一个名为ElasticsearchClient的类中，必须先完成这个对象的初始化，建立与elasticsearch的连接。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+d*0+9*0*1+d*0+c*0*1+j*0+l*0*1+d*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZmQCdL9lRosZXQxxkN5cIgW0nNb": {
+   "type": "image",
+   "align": "",
+   "src": "19869b4ba9a7e10602b37350.webp",
+   "width": 1164,
+   "height": 191,
+   "caption": {}
+  },
+  "CjpJdyFgooEtK2xXVEVcgWXDn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如京东："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "I0T2dk3cQotuKXxeMn9c5cv2nQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量修改：修改文档中的部分字段"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LX1mdsGpHoi1X5x7TiGcBPnTnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文档操作有哪些？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "MjncdabfPoCChMxywSScbqW0nMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：如果根据id删除时，id不存在，第二步的新增也会执行，也就从修改变成了新增操作了。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OYmwd86DCo5vSuxzW6AcDP2TnVm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为是拿着词条去匹配，因此参与搜索的字段也必须是可分词的text类型的字段。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Sb0RdUVkjouS82xZtX0cIFDanue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建测试用例，创建索引库："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Snxvd63mHobYUMxWPc8coT1anZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "longitude和latitude需要合并为location"
+   },
+   "runs": {
+    "0": "*0*1+9*0+1*0*1+8*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B826dZC7kova1Ox9HNGcygBFn0s": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel;\n\nimport cn.hutool.core.io.resource.ResourceUtil;\nimport co.elastic.clients.elasticsearch.ElasticsearchClient;\nimport lombok.extern.slf4j.Slf4j;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\nimport java.io.IOException;\n\n@Slf4j\n@SpringBootTest\npublic class HotelIndexTest {\n\n    @Resource\n    private ElasticsearchClient elasticsearchClient;\n\n    /**\n     * 创建索引库\n     */\n    @Test\n    public void createHotelIndex() throws IOException {\n        // 读取文件中的DSL语句\n        var jsonStream = ResourceUtil.getStream(\"dsl/hotel.json\");\n        // 通过elasticsearchClient创建索引库\n        var response = this.elasticsearchClient.indices().create(builder -> builder\n                .withJson(jsonStream)\n                .index(\"hotel\"));\n\n        log.info(\"索引创建是否成功：{}\", response.acknowledged());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|w+ov*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EEFgdsUDBoNhEMxl7pPcf5W9nVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 利用mybatis-plus查询酒店数据 "
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "AEKFdlC0doq2HFxZEbrc2UCMn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Elasticsearch提供了基于JSON的DSL（Domain Specific Language）来定义查询。常见的查询类型包括："
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "YSkxdqUHborJnWxIfxbcxQ0rnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F415djvthoa5atxhh2acTtLQndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ElasticsearchClient操作elasticsearch的流程基本类似。核心是client.indices()方法来获取索引库的操作对象。"
+   },
+   "runs": {
+    "0": "*0*1+j*0+2*0*1+d*0+b*0*1+g*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NQccdUDXho8wJLx9mQMcj5EAnsf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. DSL查询分类"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Q91qdfhfPokWdSxtdFoc7ogrn6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "索引库操作有哪些？"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QZrddEXBOoUK2Mxh8hjck0P6nce": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "#无条件搜索数据\nGET /hotel/_search\n\n#查询数据总条数\nGET /hotel/_count\n\n#清空索引库\nPOST /hotel/_delete_by_query\n{\n  \"query\": {\n    \"match_all\": {}\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|c+3o*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UVksdGfIlo8q7Yxemscctjm8nTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在kibana中测试："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BTc5dZXKxoqC7Tx24k6ccNt9nEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Co5vdC9t0oeuaJxAYB6ccZoHnwd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式从PUT变为DELETE"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "PIkfdxu9GoqyyaxDh6vcDxVYnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在MySQL数据库中执行sql/tb_hotel.sql脚本文件，数据结构如下："
+   },
+   "runs": {
+    "0": "*0+1*0*1+5*0+6*0*1+g*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VCTJdN5sTobypsxWqwEcuSY5nHd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "DELETE /hotel"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "J31mdcI2uoNpw7xbKS3ccfWsnZg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.1. 全量修改"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JhCYdMFIBo9EZMxV69scjW0ln4i": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "// 查询所有\nGET /indexName/_search\n{\n  \"query\": {\n    \"match_all\": {\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|7+23*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "G4VxdEMqVoah7axV9unc0RFOnTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 查询所有：查询出所有数据，一般测试用。例如：match_all "
+   },
+   "runs": {
+    "0": "*0+1*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PhBUdy7DUoHdc6xvJ4rc7KtHnVb": {
+   "type": "image",
+   "align": "",
+   "src": "1680570583a93c53489ec48b.webp",
+   "width": 1207,
+   "height": 418,
+   "caption": {}
+  },
+  "Bg31dSmTuodJ1Axo7Wuc1JFxn2b": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /indexName/_search\n{\n  \"query\": {\n    \"查询类型\": {\n      \"查询条件\": \"条件值\"\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|7+2a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CldddWrhNoTiZJxEE3zc4Qo0nls": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 将查询到的酒店数据（Hotel）转换为文档类型数据（HotelDoc） "
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "QfQEdmBrHozSvgx8PC3c0CSPnVg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /{索引库名}/_update/文档id\n{\n    \"doc\": {\n         \"字段名\": \"新的值\",\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+1y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FCUfdJJVooegNRxCAxmcAYPanMc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.2. 代码实例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QfQ6dQAGkoAUB4xjSwGcHLAHnhg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 删除索引库"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "GI2UdxExBorAVVx7lXwcUD22nYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求路径：/索引库名 "
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GqqUdbHXCoR67XxmPDGc0VgdnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在resources目录下创建dsl目录，并且创建hotel.json文件："
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+5*0*1+3*0+7*0*1+a*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mtf6dLPtmobuyYxHQr2cpUMZnCf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据词条去倒排索引库中匹配，得到文档id"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "A6chdPGUIoW0iCxrcc2cHda6n1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DyfVd0OZ1oDH11xwSkqcADignJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "geo_bounding_box"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "RZAtdqyqSoarK3xZkN1c3IDunDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除的DSL为是这样的："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "XZyVdpdvVojTx9x7LTOcfOz8nSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字段名、字段数据类型，可以参考数据表结构的名称和类型"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "ZeNVdI4sLoCs94xIfT3czuFGn8e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5. 批量导入文档"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GtvcdEtobo2MPixX3rbcheDhn3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "location：地理坐标，里面包含经度、纬度"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "MPlBdihYToJsMXxvMEMcZ507nDe": {
+   "type": "bullet",
+   "children": [
+    "IriKdpaBUotCSYx0V6Xcbd5ynih",
+    "Syy9dAilkoGAgjxZVw5c8h2an1Y"
+   ],
+   "align": "",
+   "text": {
+    "0": " 复合（compound）查询：复合查询可以将上述各种查询条件组合起来，合并查询条件。例如： "
+   },
+   "runs": {
+    "0": "*0+1*0*1+e*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "A0aLd8vPsob6TOxM3HecqD4invd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Data\n@TableName(\"tb_hotel\")\npublic class Hotel {\n    @TableId(type = IdType.INPUT)\n    private Long id;\n    private String name;\n    private String address;\n    private Integer price;\n    private Integer score;\n    private String brand;\n    private String city;\n    private String starName;\n    private String business;\n    private String longitude;\n    private String latitude;\n    private String pic;\n}"
+   },
+   "runs": {
+    "0": "*0|g+b8*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LBBydUhO7owG6OxJbodcaG2lnng": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Q5IadafaPoC4oExxWBPcOtR8nHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "QkxIdii2voKL9Uxbfunc3cmSnZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写单元测试："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "J5tOdDIsvodLuExvHAXc8wEOnBc": {
+   "type": "bullet",
+   "children": [
+    "AnIjd3IU3o9JwGx31o5cNE8unYe",
+    "ZREudkEAHo3HgUxWnt2cOCBQnIh",
+    "OG88dbYXOoXaFfxIhU6clEJXngd"
+   ],
+   "align": "",
+   "text": {
+    "0": " 精确查询：根据精确词条值查找数据，一般是查找keyword、数值、日期、boolean等类型字段。例如： "
+   },
+   "runs": {
+    "0": "*0+1*0*1+4*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NEvIdQgrMoXKZ0xypw3cOjtOnOe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "elasticsearch:\n  host: 192.168.150.88\n  port: 9200"
+   },
+   "runs": {
+    "0": "*0|2+12*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "T5ScdKiqWoXZ4kxOR9ycYThunwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分为三步："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "EIU1dFpifo8o43xIkwwcStRsncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FXuhdXMYcoU9Bqxb7l1c2P2unlg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private static final String INDEX_NAME = \"hotel\";\n    /**\n     * 更新文档（使用对象，增量更新）\n     *\n     * @throws IOException IO异常\n     */\n    @Test\n    void testUpdateDoc() throws IOException {\n        var hotelDoc = new HotelDoc();\n        hotelDoc.setName(\"7天连锁酒店(上海宝山路地铁站店)111\");\n\n        var response = this.elasticsearchClient.update(builder -> builder\n                        .index(INDEX_NAME)\n                        .id(\"36934\")\n                        .doc(hotelDoc)\n                , HotelDoc.class);\n\n        System.out.println(response);\n    }"
+   },
+   "runs": {
+    "0": "*0|i+f5*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Fl8DdLGG7oJcMbxNkivcxghDnju": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.1. 语法说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IVgfdWfGroDLq9xS0oscx9CDneg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /{索引库名}/_update/文档id\n{\n    \"doc\": {\n         \"字段名\": \"新的值\",\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+1y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MGJKd4PpDojIe0xvcVnceGjynig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NrRvdhkseoPHlkxDgkdcPGAzn1f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4. 修改文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ONh3dcawrohxMyxUOWPcjXjpn6c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1.1. 索引库实体类"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "TQN9dpOo5ofuuUx192RcHdf6nRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询索引库：GET /索引库名"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "UMEkd4UKAoF8m0xgnzxcrf4unGb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /_bulk\n{\"index\":{\"_index\":\"my_index\",\"_id\":\"1\"}}  #创建文档操作\n{\"field1\":\"value1\"}\n{\"update\":{\"_index\":\"my_index\",\"_id\":\"2\"}}  #更新文档操作\n{\"doc\":{\"field2\":\"updated_value\"}}\n{\"delete\":{\"_index\":\"my_index\",\"_id\":\"3\"}}  #删除文档操作"
+   },
+   "runs": {
+    "0": "*0|5+4q*0+1f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HAk0dyJJ2oxWCSxrfc8cO3VNn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们以查询所有为例，其中："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "ImNBdqYVLo4g4Vx3D2OcXRPinKf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 删除文档\n     *\n     * @throws IOException IO异常\n     */\n    @Test\n    void testDeleteDocument() throws IOException {\n        var response = this.elasticsearchClient.delete(d -> d\n                .index(\"hotel\")\n                .id(\"61083\"));\n        log.info(response.toString());\n    }"
+   },
+   "runs": {
+    "0": "*0|b+84*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "J9k1dPouHomh6ixC8q3cTKsonhf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.pojo;\n\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\n\n@Data\n@NoArgsConstructor\npublic class HotelDoc {\n    private Long id;\n    private String name;\n    private String address;\n    private Integer price;\n    private Integer score;\n    private String brand;\n    private String city;\n    private String starName;\n    private String business;\n    private String location;\n    private String pic;\n\n    public HotelDoc(Hotel hotel) {\n        this.id = hotel.getId();\n        this.name = hotel.getName();\n        this.address = hotel.getAddress();\n        this.price = hotel.getPrice();\n        this.score = hotel.getScore();\n        this.brand = hotel.getBrand();\n        this.city = hotel.getCity();\n        this.starName = hotel.getStarName();\n        this.business = hotel.getBusiness();\n        this.location = hotel.getLatitude() + \", \" + hotel.getLongitude();\n        this.pic = hotel.getPic();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|x+px*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "S9HNdZoM2oxomVxgCJ1cYnhbnab": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.2. 基本语法"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EOjwd4EXoooX3gxmtAMcPNh8n2d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询类型为match_all"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IA7edxFSKoYHH8xEKADcZu9mnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "来看下酒店数据的索引库结构:"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "AnIjd3IU3o9JwGx31o5cNE8unYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ids"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ykf7dgu4soRpdvxY1MMcbtOtnac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增一个相同id的文档"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UuiLdsM0oophaXxEBQbcIeIsnTd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match_query"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Vm0udNTy4o9ulmxb9H9cUHTDnRD": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "geo_distance"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "X11GddgVIoyKK8xBkXdcnqhMnKK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分词器，我们可以统一使用ik_max_word"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YqQvdP2QloQVYGx96txcLBRZnEb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KID5dpzOMoRJNcxjSzScqLRbnSG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "地理坐标说明："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "NihddrDRLo8NKQxEWkocy8bMnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加字段：PUT /索引库名/_mapping"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "KdPsdmNImorMZDxsQ0Ecgb8cnEw": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径不变"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LSqMdiUJ4oVqbmxXeHIcL5yBnRh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match查询：单字段查询"
+   },
+   "runs": {
+    "0": "*0*1+5*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "N4BndIWzNoqa4dx1dvNc8IuNn6h": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.2. 代码实例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ubl3dFmfUoYHAExIyGOcMrcYnsH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Elasticsearch的查询依然是基于JSON风格的DSL来实现的。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "VyKkdFlS6o6T3AxNa0Bc2qEkn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除索引库的DSL语句非常简单："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "ZP5FdWMo4oA7fWxx15XcUyBOnqb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /hotel/_doc/{id}"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BrKbd6cAholtcpxRBaXc9AbWnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其它查询无非就是查询类型、查询条件的变化。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+4*0+1*0*1+4*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EVZtdoMWJoybFPxk3ydcsww5nLe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 查询文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EpgbdM8ymoKsn8xTSekccbHpnnb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "引入依赖："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GqwadcTSPouqyHxvyZZcYbSanBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询的DSL语句如下："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IRcVd9JSdoNusyxzUdVcee5DnTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注入ElasticsearchClient对象"
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QdCddPAhDoD9Mbx8ZGWcWo7pnde": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /indexName/_search\n{\n  \"query\": {\n    \"match\": {\n      \"FIELD\": \"TEXT\"\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|7+2d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "T2G0dPpmyo0xtNxEA4EcxkSwnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常见的全文检索查询包括："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "CyXFd3rShoCnEIxFnfDcPPVDnSc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是否参与搜索"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "DSGCdPLLqomaLixYe9xcB7XYnwh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "all：一个组合字段，其目的是将多字段的值 利用copy_to合并，提供给用户搜索"
+   },
+   "runs": {
+    "0": "*0+o*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S8hIdVqTyomDzixhZ8VcBDhrnrw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过kibana查看数据："
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AdHtdp7odoXy8GxEw2DcXzlmnnU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例需求：利用ES的bulk批量将数据库数据导入到索引库中。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+2*0+1*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JWPTdwRbmoJseSxSWttcW5MDn9c": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /hotel"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RgCEdrZwHo6KbDxgOOIcw2iOndk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送请求，完成ES的操作。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EyendhozPoQ5Dmx2JX4cYVhqn5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match查询语法如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Gy3sdRHYkow58TxWaRBc2TLCnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo中的HotelIndexTest测试类中，编写单元测试，实现删除索引："
+   },
+   "runs": {
+    "0": "*0+d*0*1+e*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QbMmdicgJoUd1MxBaB1cY6bQnMo": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. ElasticsearchClient操作索引库"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "YWM0dNjIMohIFYxZknCcn3rwnrd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "初始化ElasticsearchClient："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YdFsdYOEFoaaOkx7T2vczq7Lnfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据rest风格，新增是post，查询应该是get，不过查询一般都需要条件，这里我们把文档id带上。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "LDm3dvwf7owqJsxyJXOcTIEbnXh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NtfBdtNqwo4x87xEvoHcRLPLnVd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /heima/_update/1\n{\n  \"doc\": {\n    \"email\": \"ZhaoYun@itcast.cn\"\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|5+20*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "H0Yndoi00okDhRx1stucaZcgnRe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SzbrdgOeyoxNW8xHNeUcnHFZnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "倒排索引结构虽然不复杂，但是一旦数据结构改变（比如改变了分词器），就需要重新创建倒排索引，这简直是灾难。因此索引库一旦创建，无法修改mapping。"
+   },
+   "runs": {
+    "0": "*0+1l*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XEuYdkAjho6cFzxJsICcGlnqnKe": {
+   "type": "image",
+   "align": "left",
+   "src": "d594541c718740a258070eeb.png",
+   "width": 427,
+   "height": 228,
+   "caption": {}
+  },
+  "XnMOdZUFKocYS6x68ZJczs4Jntc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与我们的索引库结构存在差异："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Y8uZdCvgyopOq2xEPLIcmuEFnoh": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "        <!--spring boot与es整合依赖-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-data-elasticsearch</artifactId>\n        </dependency>\n        <!--es的java客户端依赖-->\n        <dependency>\n            <groupId>co.elastic.clients</groupId>\n            <artifactId>elasticsearch-java</artifactId>\n            <version>7.17.5</version>\n        </dependency>\n        <!--es的java客户端需要的jakarta.json依赖-->\n        <dependency>\n            <groupId>jakarta.json</groupId>\n            <artifactId>jakarta.json-api</artifactId>\n            <version>2.0.1</version>\n        </dependency>"
+   },
+   "runs": {
+    "0": "*0|g+hb*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KC9VdPpyzoM6raxpIwecF2LBnwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字段名"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "LSmWdEk5boBOdtxEypOcWfRfnIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "准备数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SaVrdewpDo6fUDxZTEyc8lqPnQf": {
+   "type": "bullet",
+   "children": [
+    "Vm0udNTy4o9ulmxb9H9cUHTDnRD",
+    "DyfVd0OZ1oDH11xwSkqcADignJg"
+   ],
+   "align": "",
+   "text": {
+    "0": " 地理（geo）查询：根据经纬度查询。例如： "
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YVhTddOQ4o4Vdfxz9tscaxB0nkf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "商城的输入框搜索"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "H1crdmTLHoiFSzxr9lLcT8runSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比较常用的场景包括："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "LOz9d8qVWoqXQ3xeuvTcuqgAnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo的HotelDocumentTest测试类中，编写单元测试："
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+1*0*1+h*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VwKqdzRZvoYFJXxGegCcxoafn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "copy_to说明："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "JQHmdVr0HoQI8sxqacqcrwdxnAb": {
+   "type": "bullet",
+   "children": [
+    "UuiLdsM0oophaXxEBQbcIeIsnTd",
+    "ZD0FdXyfboebr5x3zPlcnp4dnDe"
+   ],
+   "align": "",
+   "text": {
+    "0": " 全文检索（full text）查询：利用分词器对用户输入内容分词，然后去倒排索引库中匹配。例如： "
+   },
+   "runs": {
+    "0": "*0+1*0*1+h*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MHvAdSgA1on9nvxTwR4cFA1rnNI": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请求参数：无 "
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "OdvQd59X9ov85TxsZLCc0fH4nUd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.4. 删除索引库"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UceEdVlwtoTiJ5xa081cTc9Qnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Elasticsearch在7.17版本之后，启用了新的客户端，叫做ElasticsearchClient，废弃了原有的Java High Level REST Client，我们课程中以ElasticsearchClient的API学习为主。"
+   },
+   "runs": {
+    "0": "*0*1+d*0+1*0*1+4*0+g*0*1+j*0+7*0*1+r*0+7*0*1+j*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pf7cdJXjwo4XkoxIDgOc0LfdnOb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 批量导入数据\n     *\n     * @throws IOException IO异常\n     */\n    @Test\n    void testBulkRequest() throws IOException {\n        // 1.批量查询酒店数据\n        var hotels = this.hotelService.list();\n\n        // 2.流式处理，得到BulkOperation集合\n        var operationList = hotels.stream()\n                .map(HotelDoc::new)\n                .map(hotelDoc -> new BulkOperation.Builder()\n                        .index(builder -> builder\n                                .id(hotelDoc.getId().toString())\n                                .document(hotelDoc))\n                        .build()\n                ).collect(Collectors.toList());\n\n        // 3.批量新增\n        var bulkResponse = this.elasticsearchClient.bulk(builder -> builder\n                .index(\"hotel\")\n                .operations(operationList));\n\n        // 4.如果出现错误，输出所有错误信息\n        if (bulkResponse.errors()) {\n            log.error(\"Bulk had errors\");\n            for (var item : bulkResponse.items()) {\n                if (item.error() != null) {\n                    log.error(item.error().reason());\n                }\n            }\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|y+ug*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FyHwd8edjo2RnCxDefZc03lsnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "几个特殊字段说明："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LkZwdqvPCoQvFGx3zfYcoY3Tnnf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.6. 小结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RwlKd9eIioP0dhxF9nucmDoGnVR": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全量修改：直接覆盖原来的文档"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "PKxJdztlTolADExbXosce7W9njb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PsKVdt4pSoFU53x9EqYcEG0rn8c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel.config;\n\nimport co.elastic.clients.elasticsearch.ElasticsearchClient;\nimport co.elastic.clients.json.jackson.JacksonJsonpMapper;\nimport co.elastic.clients.transport.ElasticsearchTransport;\nimport co.elastic.clients.transport.rest_client.RestClientTransport;\nimport com.fasterxml.jackson.databind.ObjectMapper;\nimport lombok.Data;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.apache.http.HttpHost;\nimport org.elasticsearch.client.RestClient;\nimport org.springframework.boot.context.properties.ConfigurationProperties;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\nimport javax.annotation.Resource;\n\n@Data\n@Slf4j\n@Configuration\n@RequiredArgsConstructor\n@ConfigurationProperties(prefix = \"elasticsearch\")\npublic class ElasticSearchConfig {\n    \n    private String host;\n    private Integer port;\n    private final ObjectMapper objectMapper;\n\n    @Bean\n    public ElasticsearchClient elasticsearchClient() {\n        log.info(\"es连接ip：{}，端口：{}\", host, port);\n        // 基本的连接\n        var restClient = RestClient.builder(new HttpHost(host, port)).build();\n\n        // 使用自定义json序列化\n        var jacksonJsonpMapper = new JacksonJsonpMapper(objectMapper);\n\n        // 基于Jackson mapper创建ElasticsearchTransport\n        var transport = new RestClientTransport(restClient, jacksonJsonpMapper);\n\n        // 创建ElasticsearchClient客户端\n        return new ElasticsearchClient(transport);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|18+15s*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ANAcdta2PonodcxpxCDcEduPngg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.3. mapping映射分析"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Cn72d8vgMoImPqxwaL0cLeFwncg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. ElasticsearchClient操作文档（练习）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Jt0OdMORYoQLj7xyRoBcAe9Sn2e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.1. 使用场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "E08cdtMHDo7KFcxksVRcQCgInch": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /索引库名/_doc/文档id\n{\n    \"字段1\": \"值1\",\n    \"字段2\": \"值2\",\n    \"字段3\": {\n        \"子属性1\": \"值3\",\n        \"子属性2\": \"值4\"\n    },\n    // ...\n}"
+   },
+   "runs": {
+    "0": "*0|9+3n*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Jmcdd1sZ3oYJk3xxBzDcMSnsn2b": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"mappings\": {\n    \"properties\": {\n      \"id\": {\n        \"type\": \"keyword\"\n      },\n      \"name\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_max_word\",\n        \"copy_to\": \"all\"\n      },\n      \"address\":{\n        \"type\": \"keyword\",\n        \"index\": false\n      },\n      \"price\":{\n        \"type\": \"integer\"\n      },\n      \"score\":{\n        \"type\": \"integer\"\n      },\n      \"brand\":{\n        \"type\": \"keyword\",\n        \"copy_to\": \"all\"\n      },\n      \"city\":{\n        \"type\": \"keyword\",\n        \"copy_to\": \"all\"\n      },\n      \"starName\":{\n        \"type\": \"keyword\"\n      },\n      \"business\":{\n        \"type\": \"keyword\"\n      },\n      \"location\":{\n        \"type\": \"geo_point\"\n      },\n      \"pic\":{\n        \"type\": \"keyword\",\n        \"index\": false\n      },\n      \"all\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_max_word\"\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|1c+nq*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XceedHSsLo7REtxyctPcvA5qnte": {
+   "type": "image",
+   "align": "",
+   "src": "13f2469bfbcd11142975c26a.webp",
+   "width": 1036,
+   "height": 242,
+   "caption": {}
+  },
+  "KuaLdlr2koqLu9xJaZHcHVvnnsb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2.2. 代码实例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PQgcdrrBAoftZqxDO78cpnXMn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是否需要分词"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JEgddG563o9yRvx4Pr1c3bWsn8b": {
+   "type": "image",
+   "align": "",
+   "src": "26841f914fd6f6e539e41c6a.webp",
+   "width": 974,
+   "height": 374,
+   "caption": {}
+  },
+  "SvpcdLdcDoACPvxik12cE5runCe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1.3. 代码实例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZD0FdXyfboebr5x3zPlcnp4dnDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "multi_match_query"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "R7fDd91RNoiGYHxe6xXc13y2nZe": {
+   "type": "image",
+   "align": "",
+   "src": "9ffb229f804c064ef690d75f.webp",
+   "width": 1031,
+   "height": 338,
+   "caption": {}
+  },
+  "XBzUdJKPpoXHmGxEdlFcglMynCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "判断索引库是否存在，本质就是查询，对应的DSL是："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "O1RpdC2wUoIu6WxOAUYc0PQpnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除索引库：DELETE /索引库名"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "BkvDd6sSzosDV3xe9s9cOJbvnLg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建文档：POST /{索引库名}/_doc/文档id   { json文档 }"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "CIQJdYv7VoaKiMxnDRLcl3iznkc": {
+   "type": "image",
+   "align": "left",
+   "src": "97219938682e55abb4e52bdd.png",
+   "width": 494,
+   "height": 468,
+   "caption": {}
+  },
+  "W9QvdiNpconOR2xxJvDcvIOMn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZREudkEAHo3HgUxWnt2cOCBQnIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "BaNIdTfbfoLN1ix6mfrcmO7An8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改有两种方式："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "PjoJd0WA5oDqMsxUz80cIpUanNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建索引库：PUT /索引库名"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "X2j2dOmiSos5jxxk3oRcSf5Unob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "索引库操作的基本步骤："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Xu26drLoSosHA7xfDrpczgmyntb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全文检索查询的基本流程如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LXhZdmiLRokBS3xo1Qgc60afnte": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.hotel;\n\nimport cn.itcast.hotel.pojo.HotelDoc;\nimport cn.itcast.hotel.service.IHotelService;\nimport co.elastic.clients.elasticsearch.ElasticsearchClient;\nimport lombok.extern.slf4j.Slf4j;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\nimport java.io.IOException;\n\n@Slf4j\n@SpringBootTest\npublic class HotelDocumentTest {\n    @Resource\n    private IHotelService hotelService;\n\n    @Resource\n    private ElasticsearchClient elasticsearchClient;\n\n    /**\n     * 新增或更新文档(传参为函数)\n     * 注意：这里的更新是全量更新，原来没有的字段会增加，没有数据的字段会删掉\n     *\n     * @throws IOException IO异常\n     */\n    @Test\n    void createOrUpdateDoc() throws IOException {\n        // 1.根据id查询酒店数据\n        var hotel = hotelService.getById(61083L);\n        // 2.转换为文档类型\n        var hotelDoc = new HotelDoc(hotel);\n\n        // 3.新增或更新文档数据（构造函数，使用lambda表达式形式）\n        var response = elasticsearchClient.index(index -> index\n                .index(\"hotel\")\n                .id(hotelDoc.getId().toString())\n                // 此处传参也可以是map\n                .document(hotelDoc));\n\n        // 4.version为1表示新增，大于1表示更新\n        log.info(\"Indexed with version \" + response.version());\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|19+y4*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NtI8dkZ60osAsuxOTREcgXDInxe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /{索引库名}/_doc/1\n{\n    \"name\": \"Jack\",\n    \"age\": 21\n}"
+   },
+   "runs": {
+    "0": "*0|4+1k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YzUadBFi7oRi03xFISicDL6HnEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo的HotelDocumentTest测试类中，编写单元测试："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Am89dE2zxo4hKixBljHcu4agnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ShkldRH5aoUO8bx0IEpcIFJwngf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. 修改文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HHw3dyfopoaUWSxZB7fcGeEcnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TOtYdpZMwoIOzQxusG4cNS80nbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo的HotelDocumentTest测试类中，编写单元测试："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "CI9AdGfTzoeVkQxxvKdcsduxnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了与索引库操作分离，我们再次创建一个测试类，我们的酒店数据在数据库，需要利用IHotelService去查询，所以注入这个接口。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "GQUDdn5L3oVTiNxoeGic9JwBnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用ElasticsearchClient#.xxx()方法，xxx是index、get、update、delete、bulk"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "ScT6dI0kvoxH5uxDURbcJe96ntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，我们需要定义一个新的类型，与索引库结构吻合："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ZHRTdBcPUo4gvfxAXJScxwH8nRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取响应，如果有错误的话，进行错误处理。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "AYVidgMYSoFubCxLoafc5lqQnls": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看结果："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PAyfd2eqPodowJxjVGwcIBQkn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对用户搜索的内容做分词，得到词条"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "LRHedzBeGoL2m8xujLfcY4qHnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E9izdUfSyoLQC1xI7G9crvgXnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建索引库，最关键的是mapping映射，而mapping映射要考虑的信息包括："
+   },
+   "runs": {
+    "0": "*0+b*0*1+7*0+4*0*1+7*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EPRad3gdqoAxykxaGX1cmODCnab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Elasticsearch中，Bulk操作允许你一次性执行多个索引、更新或删除操作。这可以大大提高数据处理的效率。你可以使用Bulk API来提交一个包含多个操作的请求。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "CYJgdNh3lorPOTxTk7RcMDXpnBo": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 判断索引库是否存在"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IxwNdsBxWoWifAx6dEscBK3Dngg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2. 增量修改"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Syy9dAilkoGAgjxZVw5c8h2an1Y": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function_score"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YA0xdTahFoHgnoxD6uqcADtVn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全量修改是覆盖原来的文档，其本质是："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "YM5Dda4TuoNLvqxIz0Wc2WT3nfe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 创建索引库"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "MfdSdkfR8osJBexULl3cJjk4nSf": {
+   "type": "bullet",
+   "children": [
+    "FiCbdaDZcomVCkx5upMcpJr6n1f",
+    "Q7xodinPAor3y8xth0Dcqp30nog"
+   ],
+   "align": "",
+   "text": {
+    "0": "修改文档： "
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "NGwJdBSpZokFuMx8tzOcls2znmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KfAidgH6QoIX2AxptGycE24Inpd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.3. 修改索引库"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EtxcdNkK2o0LAIx4RixcvMSCnle": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "multi_match查询：多字段查询，任意一个字段符合条件就算符合查询条件"
+   },
+   "runs": {
+    "0": "*0*1+b*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HK1hdQrL2o4ZSqx9q9QcKLmWnif": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "CREATE TABLE `tb_hotel` (\n  `id` bigint(20) NOT NULL COMMENT '酒店id',\n  `name` varchar(255) NOT NULL COMMENT '酒店名称；例：7天酒店',\n  `address` varchar(255) NOT NULL COMMENT '酒店地址；例：航头路',\n  `price` int(10) NOT NULL COMMENT '酒店价格；例：329',\n  `score` int(2) NOT NULL COMMENT '酒店评分；例：45，就是4.5分',\n  `brand` varchar(32) NOT NULL COMMENT '酒店品牌；例：如家',\n  `city` varchar(32) NOT NULL COMMENT '所在城市；例：上海',\n  `star_name` varchar(16) DEFAULT NULL COMMENT '酒店星级，从低到高分别是：1星到5星，1钻到5钻',\n  `business` varchar(255) DEFAULT NULL COMMENT '商圈；例：虹桥',\n  `latitude` varchar(32) NOT NULL COMMENT '纬度；例：31.2497',\n  `longitude` varchar(32) NOT NULL COMMENT '经度；例：120.3925',\n  `pic` varchar(255) DEFAULT NULL COMMENT '酒店图片；例:/img/1.jpg',\n  PRIMARY KEY (`id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;"
+   },
+   "runs": {
+    "0": "*0|e+k0*0+14"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EKaedImlkoIc9yxgKR6cfhKfnOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询的语法基本一致："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "IIQtdzhADo1AjgxNd8wcYooYnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用elasticsearchClient的indices().xxx()方法，其中通过XxxxRequest.Builder对象构造相关的参数"
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+1*0*1+f*0+7*0*1+j*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TQoxdZsGjow08Rx6GKzc7rP4nja": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从git仓库检出代码，地址：https://gitee.com/itheima-micro-service/hotel-demo.git"
+   },
+   "runs": {
+    "0": "*0+e*0*1+1i"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fhotel-demo.git"
+    ]
+   }
+  },
+  "XZX8dPbwQo2YmkxF4PZcpC0Knrh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 新增文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YVkvdSHKxotvYRxvm0vcQVbBnj6": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据指定的id删除文档"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "DlsKd6NJaoYVwWxjAK0cQ4z1nyf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /heima/_doc/1\n{\n    \"info\": \"黑马程序员高级Java讲师\",\n    \"email\": \"zy@itcast.cn\",\n    \"name\": {\n        \"firstName\": \"云\",\n        \"lastName\": \"赵\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+44*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O3Ycd00VMofxi6xqdIacbpc5nGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询文档：GET /{索引库名}/_doc/文档id"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "R9o8dIwi0omRcKxVRmwcOt7Pn4I": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法说明："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z5gNd95gBoeKMJxAo6HcE5Mmnfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在hotel-demo的HotelDocumentTest测试类中，编写单元测试："
+   },
+   "runs": {
+    "0": "*0+1*0*1+a*0+1*0*1+h*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ICELdlporoeOgUxbZ3pcWTFlngh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "字段数据类型"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "KnzAdp3apoaBo6x4emlcynDunVQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "BiPjdVmXQo1ewXxwhNhcQRMAnyd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. DSL查询文档"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "R0fjdFafvodL6WxRhG4cX21knYe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 文档操作"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "IRtudYn34oBt7rxXMeBcPcXnnMd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 全文检索查询"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KdnAd4XljoMrQSxSH1Wc2YEtnuh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没有查询条件"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Od3LdR16HofFZ6xikuccaym1nKs": {
+   "type": "image",
+   "align": "",
+   "src": "0e7c7c5484f518f0f337c3cc.webp",
+   "width": 876,
+   "height": 494,
+   "caption": {}
+  },
+  "UEckdtJAXoygAwxOFogcuM2knpd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "百度输入框搜索"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "UQ8Jd1C2qoSJZNx6cI6cxx7Bnxh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 查询文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VaeKdeFT3o9sIexKei0cis1OnWB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们要将数据库的酒店数据查询出来，写入elasticsearch中。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Comkdg4I4oxjWJx1rgUcMn9Rnjg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /{索引库名}/_doc/文档id\n{\n    \"字段1\": \"值1\",\n    \"字段2\": \"值2\",\n    // ... 略\n}"
+   },
+   "runs": {
+    "0": "*0|5+1z*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EIfJdNwk6o32DDx0Xu7chA4hnXg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.5. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WVcZdY42TotenPx7lMPcY6IdnDc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2.1. 语法说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FiCbdaDZcomVCkx5upMcpJr6n1f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全量修改：PUT /{索引库名}/_doc/文档id { json文档 }"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "IriKdpaBUotCSYx0V6Xcbd5ynih": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "bool"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "DAs0dpYIAo4s0ZxGGhZceqSRn6b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 利用ElasticsearchClient中的bulk批处理，实现批量新增文档 "
+   },
+   "runs": {
+    "0": "*0+3*0*1+j*0+2*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DB7ndr30AoeMfRxTRgNcowShnMc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "POST /heima/_doc/1\n{\n    \"info\": \"黑马程序员Java讲师\",\n    \"email\": \"zy@itcast.cn\",\n    \"name\": {\n        \"firstName\": \"云\",\n        \"lastName\": \"赵\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+43*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LtJQdNFtwo6HlRxK05ocZ9Ajnyu": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 删除文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QRUldcgqsoT9LoxJG3qcESL0nNh": {
+   "type": "image",
+   "align": "",
+   "src": "42e87f87802f822855220d1c.webp",
+   "width": 1024,
+   "height": 186,
+   "caption": {}
+  },
+  "TEJDdf23NovXFVxW69rc5T1cn9c": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "# 根据id删除数据\nDELETE /heima/_doc/1"
+   },
+   "runs": {
+    "0": "*0|1+b*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WACVd30Khosj0jxBggicsMaVnOZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "增量修改是只修改指定id匹配的文档中的部分字段。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "XUSQdY3X9opM0UxJjU7cpBl3nRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与创建索引库相比："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XleAdTzZ7oaeihxj8hmcMJzJndc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "DELETE /索引库名"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BYbXdMfdRoITg2xwEJMcXVyjn0e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 导入Demo工程"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GcuTdaYGfow0xcxovfDcrKlvnVc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1.2. 语法说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Uj7AdCLPQoUFpdxdm6qc9d5LnMb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 判断索引库是否存在\n     */\n    @Test\n    public void existsIndex() throws IOException {\n        BooleanResponse response = this.elasticsearchClient.indices()\n                .exists(builder -> builder.index(\"hotel\"));\n        log.info(\"hotel索引是否存在：{}\", response.value());\n    }"
+   },
+   "runs": {
+    "0": "*0|8+7q*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K8g9d6ov1oiEUDx5quxcfZGmnrd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /heima/_doc/1"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OzN1d6nuToAhDWxftOycWsEvn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库查询后的结果是一个Hotel类型的对象。结构如下："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "TgnHd8raNoZHroxvS7Rclig6nDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UiY0dMmqDoFcu7xSH91czXz2nUB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WuKAdVemKoLakBx0JkWcsQdtn1e": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /hotel\n{\n  \"mappings\": {\n    \"properties\": {\n      \"id\": {\n        \"type\": \"keyword\"\n      },\n      \"name\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_max_word\",\n        \"copy_to\": \"all\"\n      },\n      \"address\":{\n        \"type\": \"keyword\",\n        \"index\": false\n      },\n      \"price\":{\n        \"type\": \"integer\"\n      },\n      \"score\":{\n        \"type\": \"integer\"\n      },\n      \"brand\":{\n        \"type\": \"keyword\",\n        \"copy_to\": \"all\"\n      },\n      \"city\":{\n        \"type\": \"keyword\",\n        \"copy_to\": \"all\"\n      },\n      \"starName\":{\n        \"type\": \"keyword\"\n      },\n      \"business\":{\n        \"type\": \"keyword\"\n      },\n      \"location\":{\n        \"type\": \"geo_point\"\n      },\n      \"pic\":{\n        \"type\": \"keyword\",\n        \"index\": false\n      },\n      \"all\":{\n        \"type\": \"text\",\n        \"analyzer\": \"ik_max_word\"\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|1d+o1*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EAeMdPhVdoXkobxqjNTcFQZZnEH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文档操作的基本步骤："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "FlYXd6uinoWQHExlD34cSoHPn6d": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. 删除文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "L6lzdEnInovAm6xbDd4cNuC2nCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无请求参数"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "V9bcdPv7roIw5yxaxBdcrozTnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然无法修改mapping中已有的字段，但是却允许添加新的字段到mapping中，因为不会对倒排索引产生影响。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "Va6ldBoWkoRreVxIGjocuN0xnBh": {
+   "type": "code",
+   "children": [],
+   "language": "JavaScript",
+   "align": "",
+   "text": {
+    "0": "DELETE /{索引库名}/_doc/id值"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ilvod5k1Io24Mwxf8n7c1Qmon0f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 删除索引库\n     */\n    @Test\n    public void deleteIndex() throws IOException {\n        var response = this.elasticsearchClient.indices()\n                .delete(builder -> builder.index(\"hotel\"));\n        log.info(\"删除索引是否成功：{}\", response.acknowledged());\n    }"
+   },
+   "runs": {
+    "0": "*0|8+7e*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Kfryd66EuoGjRGxyPqtcdgKXnkh": {
+   "type": "image",
+   "align": "",
+   "src": "2c4bb96b489edfd3ff2ec2ef.webp",
+   "width": 960,
+   "height": 350,
+   "caption": {}
+  },
+  "Qud8dXV09o4JMwxlKcoc2DhKnQe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "在application.yaml中增加ES的链接配置："
+   },
+   "runs": {
+    "0": "*0+1*0*1+g*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wmp1d5YTbo81AMx7vj8crnUdn3d": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "PUT /索引库名/_mapping\n{\n  \"properties\": {\n    \"新字段名\":{\n      \"type\": \"integer\"\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|7+2e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ItsKdTdJAo9WKpxxhA3cJdq2nad": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除文档：DELETE /{索引库名}/_doc/文档id"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Q2ULdAtEsoktzExamhZcS3QHnDe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.4. 初始化ElasticsearchClient"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "EGcvdv3iNo9lwSxUMBzcyoYlnDf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /{索引库名称}/_doc/{id}"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RwBXddpoYoqBb6xbygIceBLcnKe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据文档id找到文档，返回给用户"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "PD3ndqioBopPpxxjoa5cLieWnfU": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先搜索陆家嘴附近15km的酒店："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "SBEid30UNoch7oxJjPWcXUCfnKe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /hotel/_search\n{\n  \"query\": {\n    \"bool\": {\n      \"must\": [\n        {\"term\": {\"city\": \"上海\" }}\n      ],\n      \"should\": [\n        {\"term\": {\"brand\": \"皇冠假日\" }},\n        {\"term\": {\"brand\": \"华美达\" }}\n      ],\n      \"must_not\": [\n        { \"range\": { \"price\": { \"lte\": 500 } }}\n      ],\n      \"filter\": [\n        { \"range\": {\"score\": { \"gte\": 45 } }}\n      ]\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|j+a7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VIZAdXz2QoKqy2xkI0Zcimy8nae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "算分函数：如何计算function score"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DCMAdv1Gkoub3qxsC8ic6BkDnNf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "filter：必须匹配，不参与算分"
+   },
+   "runs": {
+    "0": "*0+c*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JOixd1z81ol9BzxWcH8c3SHrnHd": {
+   "type": "image",
+   "align": "",
+   "src": "9308f387caec3d278789b08e.webp",
+   "width": 851,
+   "height": 376,
+   "caption": {}
+  },
+  "JkExdvOTAousP4xHeEScbYtEnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：brand = \"如家\""
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ODLfdyjMFosGzVx4BLhctZYynlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TF-IDF算法有一个缺陷，就是词条频率越高，文档得分也会越高，单个词条对文档影响较大。而BM25则会让单个词条的算分有一个上限，曲线更加平滑："
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "P72od95jYov4jUxdkmZcoC6tngh": {
+   "type": "image",
+   "align": "",
+   "src": "92509b5415473fd841e0ea3e.webp",
+   "width": 1340,
+   "height": 444,
+   "caption": {}
+  },
+  "XEuwdEF2NoXuswx2bPwcIHGsnV0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "XXR2dqYqEoPLwuxfQY9clhl3nkh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "// term查询\nGET /indexName/_search\n{\n  \"query\": {\n    \"term\": {\n      \"FIELD\": {\n        \"value\": \"VALUE\"\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|a+3e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QH4vdxO1KowIfsxL06Ec1408nRh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match：根据一个字段查询"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UaZVdcRNsoETmbx3jk6ce4mvnaf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 精准查询"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XPpudBapeokXg5xBhYNcuEE5nRb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其它，例如：sum、avg、max、min"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "BGRIdN5BboL5pVxosE1cAZ1DnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "布尔查询是一个或多个查询子句的组合，每一个子句就是一个子查询。子查询的组合方式有："
+   },
+   "runs": {
+    "0": "*0+r*0*1+3*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BZlqdSzcZo44PaxG1CPcZSKonQ4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "小结：elasticsearch会根据词条和文档的相关度做打分，算法由两种："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "DlFfdBfrAoMKE2xFHGzcOWzEnOd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查找与中心点距离指定距离内的地理形状或地理点的文档。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "KkPwdGiR8oIcvJxNK0GcWhwfnQg": {
+   "type": "bullet",
+   "children": [
+    "E4SGdf8bOohZHBxEknNc8af1nEh",
+    "Fuv9dbYXvoZNrPxoVOhcTvMIn6l",
+    "XPpudBapeokXg5xBhYNcuEE5nRb"
+   ],
+   "align": "",
+   "text": {
+    "0": "运算模式：算分函数的结果、原始查询的相关性算分，两者之间的运算方式，包括： "
+   },
+   "runs": {
+    "0": "*0*1+4*0+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LiV6dn2ZuoUmH3xoX2BcZhMUnCb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.4. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "B9WHd1h6zoeFocxVyZJcvKPnnPg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "根据过滤条件，过滤文档"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JUI8dRm7YoapcUxYgAHcTAogn2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mulit_match语法如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "M6wOdA3Klo483QxzLjYceSEBnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每一个不同的字段，其查询的条件、方式都不一样，必须是多个不同的查询，而要组合这些查询，就必须用bool查询了。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "YLZzdDf66og39jxD5bocgVusnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "附近的车："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UcNpdQUcOoepcxxYm6XcwLNtnlN": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.3.1. 语法示例："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UxXPd1kMAoxswTxRvydcAjcFnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查找与指定地理形状相关的地理形状或地理点的文档。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "V9fHdZgwLoVFlLxCeK8cZNeAnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现，搜索到的酒店数量减少到了5家。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "AGOMd3Wd0oYbBHx9yzDcmGoMnsW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据相关度打分是比较合理的需求，但合理的不一定是产品经理需要的。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BCOfdANf6oeQ5kxHolDcR9JAnvQ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "精确查询一般是查找keyword、数值、日期、boolean等类型字段。所以不会对搜索条件分词。常见的有："
+   },
+   "runs": {
+    "0": "*0+12*0*1+2*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JqJad1rcBoV4xExDxxScMWC3nUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，两种查询结果是一样的，为什么？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "SNyHdGqvwov6TpxEmoac0QPtn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：搜索名字包含“如家”，价格不高于400，在坐标31.21,121.5周围10km范围内的酒店。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "TVoEdok7ZoH6FZx4fBkcpENCnLg": {
+   "type": "image",
+   "align": "",
+   "src": "e6b1e5649a92d3b36fd808c1.webp",
+   "width": 1559,
+   "height": 630,
+   "caption": {}
+  },
+  "FnCHd4YtVoIyPWxOiKQcKkQVnpe": {
+   "type": "bullet",
+   "children": [
+    "GzLxdKILCoCgSPxBNpNcpYjUnoq",
+    "FDREdRFA7omK7RxKskkc79XMnIc",
+    "PATmdsslLo9Bymx0a5TctLAUnjb",
+    "DBj2dofWeo33BzxwGj2cNHJuncb"
+   ],
+   "align": "",
+   "text": {
+    "0": "算分函数：符合filter条件的文档要根据这个函数做运算，得到的函数算分（function score），有四种函数 "
+   },
+   "runs": {
+    "0": "*0*1+4*0+s*0*1+4*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YyqNdMG7BoBoudx2Y5YcihV2nfg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.1. 相关性算分"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "H8fld5zyvoq0BixxGckc5su5nZb": {
+   "type": "image",
+   "align": "",
+   "src": "5c8bff29fa7c3d6ccf5e25a0.webp",
+   "width": 1817,
+   "height": 511,
+   "caption": {}
+  },
+  "JnLVd2ZxYotpHYxfeojcUPElnNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "周围10km范围内，用geo_distance查询，属于过滤条件，不参与算分。放到filter中"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "PNvBd6gF6oIs1mxRjqZc8H1lnnd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "must：必须匹配的条件，可以理解为“与”"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SksadrBxZozOEaxPDIPcH4sunRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微信：搜索我附近的人"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Yu92dPJdho09wYxoIDTcl1V4nEe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "根据原始条件查询搜索文档，并且计算相关性算分，称为原始算分（query score）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+j*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BMRYdTQF4ozjLNxZbEFcAPSDnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "HacgdMBitoJJF8xOUlwclFYCn9x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：使用AI工具来实现搜索功能，由于分页还没有讲，可以暂时不做分页。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Zx1cdpw7ioJlk5xXHPbcJK1vnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发现共有47家酒店。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AUuBdti3sou7ISxXx6lcHB0Vnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "滴滴：搜索我附近的出租车"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EIpsdpX8AoTSz6xr3MVcVJ1AnHT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OE8XdHizio61uSxrBupcgI4snIS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高德地图坐标拾取器：https://lbs.amap.com/tools/picker"
+   },
+   "runs": {
+    "0": "*0+a*0*1+x"
+   },
+   "styles": {}
+  },
+  "Ubnqd60dhohPe9x8Nm4cijm7nlc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "V1rZdDRJRoNs6ixcwEzc2AXynIF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试，在未添加算分函数时，如家得分如下："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "NgshdFu1yoNaygxVxr1cdxgOnRd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其它过滤条件，采用filter查询。不参与算分"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "RcRAd8qCJoHE9YxECOhctOU0ngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们搜索 \"虹桥如家\"，结果如下："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "XhjndhAfeo1H2hxQDsncuy9SnVh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "// range查询\nGET /indexName/_search\n{\n  \"query\": {\n    \"range\": {\n      \"FIELD\": {\n        \"gte\": 10, // 这里的gte代表大于等于，gt则代表大于\n        \"lte\": 20 // lte代表小于等于，lt则代表小于\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|b+51*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZNEbd7oBxoh8orxtpbkcqnHInph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询时，需要指定矩形的左上、右下两个点的坐标，然后画出一个矩形，落在该矩形内的都是符合条件的点。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+2*0+1*0*1+2*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QkO0d7kYKolWvPxsPTpc3egTnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运算模式：决定最终算分结果"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RhwPdPGdwogl0cxlP0McifNTnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "附近查询，也叫做距离查询（geo_distance）：查询到指定中心点小于某个距离值的所有文档。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+c*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UY7adfu9Goj40jxpaIDcD880njf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.3. 附近查询"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "D2dZdlfayoXKpmxurh7ciB1hnMb": {
+   "type": "image",
+   "align": "left",
+   "src": "9b5b2b0f4f2b887461222716.webp",
+   "width": 373,
+   "height": 398,
+   "caption": {}
+  },
+  "FvBSdhaahocqKQxdCu2cTlVqnXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与指定H3 bin相交的地理点"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "G2d5d8UueoyHPKxn4MkcepUUnGb": {
+   "type": "image",
+   "align": "",
+   "src": "d81ce9aa5cff184043385454.webp",
+   "width": 984,
+   "height": 265,
+   "caption": {}
+  },
+  "KYLcdJUcQoACQJxHjaRctXQDnvh": {
+   "type": "image",
+   "align": "",
+   "src": "86e72b82a378448e6047b835.webp",
+   "width": 1557,
+   "height": 557,
+   "caption": {}
+  },
+  "Og78daTaro03S3xGs3qccAnKn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在elasticsearch中，早期使用的打分算法是TF-IDF算法，公式如下："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "UxICdNddGo2AlTxA1FLcB7VRnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复合（compound）查询：复合查询可以将其它简单查询组合起来，实现更复杂的搜索逻辑。常见的有两种："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "ZuR5dRLVAooa3txf3Ccc65DtnEb": {
+   "type": "bullet",
+   "children": [
+    "WZ8CdIHJxoS5YixDCrSc2f85nYb",
+    "IeFadoqdNogba4xIhmfcai50nAh",
+    "FvBSdhaahocqKQxdCu2cTlVqnXe"
+   ],
+   "align": "",
+   "text": {
+    "0": "geo_grid查询"
+   },
+   "runs": {
+    "0": "*0*1+8*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CuGZdqL4qot2zzxUrQQcVgxvnWe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "// geo_distance 查询\nGET /indexName/_search\n{\n  \"query\": {\n    \"geo_distance\": {\n      \"distance\": \"15km\", // 半径\n      \"FIELD\": \"31.21,121.5\" // 圆心\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|9+4c*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HmxRdd2U6oqGVXxvHq8c0sQ7nle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "效果如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "JTl8daRrMoqq9gxOo8BclD7Ynpc": {
+   "type": "image",
+   "align": "",
+   "src": "4adb75d5b96dfa8d36ec650c.webp",
+   "width": 1307,
+   "height": 463,
+   "caption": {}
+  },
+  "L7mcd7TqJomNh9xE1Flcxkoqnxc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可指定的空间关系包括：相交、包含、在内和不相交。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "VpUqdKZYLoz86sx1ZpDc1w4lnpe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "filter：必须匹配的条件，不参与打分"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "PEdddJpGRoeSEHxd14gcil9Vnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为我们将brand、name、city值都利用copy_to复制到了all字段中。因此你根据三个字段搜索，和根据all字段搜索效果当然一样了。"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "SfkEdMMMJoQGalxmOOccZOtjndg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "must：必须匹配每个子查询，类似“与”"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "UBnMdGfxHodvT4xoxRscHscHnNh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "bool query：布尔查询，利用逻辑关系组合多个其它的查询，实现复杂搜索"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Kiz2dP6s9odzwHxegaXcwkHenNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "should：选择性匹配的条件，可以理解为“或”"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "Kxadd0HbooK5eQxqFBSccu79nDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要想认为控制相关性算分，就需要利用elasticsearch中的function score 查询了。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "NBnKdvxh8o8ssnxLC59ciMnKnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "multi_match查询示例："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NkfJdEkVaoXs4JxywYzcWxsgnAc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2. 算分函数查询"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "OMIGdfHFaoaWw5xkrSacDYmhn9b": {
+   "type": "image",
+   "align": "",
+   "src": "7dafdf5b7eb30386da456a66.webp",
+   "width": 1376,
+   "height": 875,
+   "caption": {}
+  },
+  "URoIdVZ5GoIFN3xEOgkcE82Hnqb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5. 复合查询"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "W8t7dvwNeojQVJxRkE4cV7sOnEh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[\n  {\n    \"_score\" : 17.850193,\n    \"_source\" : {\n      \"name\" : \"虹桥如家酒店真不错\",\n    }\n  },\n  {\n    \"_score\" : 12.259849,\n    \"_source\" : {\n      \"name\" : \"外滩如家酒店真不错\",\n    }\n  },\n  {\n    \"_score\" : 11.91091,\n    \"_source\" : {\n      \"name\" : \"迪士尼如家酒店真不错\",\n    }\n  }\n]"
+   },
+   "runs": {
+    "0": "*0|j+7a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HX7Qdiha4o4xiWxbSoecBOy8nVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支持的查询有："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "OI3xddAYhoxhb0x1KNgcQFqCn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🚨 作业要自己+AI工具独立完成，如果实在有困难，可查看实现文档：黑马旅游案例-实现指南"
+   },
+   "runs": {
+    "0": "*0+y*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FCSHcw6ujwiF5TCk8VOmc2wT2nbg"
+    ]
+   }
+  },
+  "Q1UlddpTQotg5RxHf7Wc3oeInru": {
+   "type": "bullet",
+   "children": [
+    "XctbdZIZ1o5yMuxcMsYcWCysnIe"
+   ],
+   "align": "",
+   "text": {
+    "0": "geo_polygon查询"
+   },
+   "runs": {
+    "0": "*0*1+b*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RDl9dT140ozbDpxfv5Sc56qqnwe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.1. 作业一：AI分析项目"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "TCBvdk9uGoFqqRx5WtNcT8wEn2d": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2.3. 示例"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TUAddV4bMoCquPxFpfOcX6rSnre": {
+   "type": "image",
+   "align": "left",
+   "src": "5a8f154cfa4aabb63f631925.webp",
+   "width": 295,
+   "height": 502,
+   "caption": {}
+  },
+  "WZn2dUo8soelbXxtEbHcgyomnOd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.1. 使用场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IIjndtX9ioC2knx9kQOcsLd3nXe": {
+   "type": "bullet",
+   "children": [
+    "UxXPd1kMAoxswTxRvydcAjcFnYb",
+    "L7mcd7TqJomNh9xE1Flcxkoqnxc"
+   ],
+   "align": "",
+   "text": {
+    "0": "geo_shape查询"
+   },
+   "runs": {
+    "0": "*0*1+9*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JmyYda4hmo8zXfxDqsLcjabvn2I": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "价格不高于400，用range查询，属于过滤条件，不参与算分。放到must_not中"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "LsCgdOF6vo9knZxi1jQcgRt3nth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match和multi_match的区别是什么？"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1*0*1+b*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NsVkdHEAEoSdoqxEg3PcWDVWnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此最终的DSL语句如下："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Sh3hdafXpo24aWxXNjzcLinynZz": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "算分函数：可以简单粗暴，直接给固定的算分结果，weight"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DnwtdvRzjoRBT8xCToLcuejPnMc": {
+   "type": "image",
+   "align": "left",
+   "src": "cf5352e0083d0c2cb5bc7204.webp",
+   "width": 1250,
+   "height": 816,
+   "caption": {}
+  },
+  "EhjedGf64odaq5xOfhqcrpIynbI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "V9kCdnrk5ocgSHxVWoscQRQ9njg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们利用match查询时，文档结果会根据与搜索词条的关联度打分（_score），返回结果时按照分值降序排列。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "Xg73dV8oponkYGxdeXfckDJmn5b": {
+   "type": "image",
+   "align": "",
+   "src": "9b20431605e8ab224675cfde.webp",
+   "width": 1758,
+   "height": 588,
+   "caption": {}
+  },
+  "Nbbmdt0iZoJ2Wxxi0tycIkaVnaf": {
+   "type": "image",
+   "align": "left",
+   "src": "b232f4f897ce5f1916c80728.webp",
+   "width": 589,
+   "height": 416,
+   "caption": {}
+  },
+  "ZLeBduKFdobIA3xJgVrcyKmkn9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：使用AI工具来实现酒店结果过滤。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CnRJdwcCeoX85WxUNtWcVLT9nhO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "附近的酒店："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "GFyTdu5xQoeLrtxLtJgcaim4nwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为精确查询的字段搜是不分词的字段，因此查询的条件也必须是不分词的词条。查询时，用户输入的内容该字段值完全匹配时才认为符合条件。如果用户输入的内容过多，反而搜索不到数据。"
+   },
+   "runs": {
+    "0": "*0+t*0*1+3*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H2ohdx6kGojFX3xfDyocI0XKnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "矩形范围查询，也就是geo_bounding_box查询，查询坐标落在某个矩形范围的所有文档："
+   },
+   "runs": {
+    "0": "*0+a*0*1+g*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LxNZd2ID3oL1V7xOL34cmIFxnmN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function score 查询中包含四部分内容："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "M1FPdKhxxo6omjxRb1Icf6bCnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "换句话来说，在地图上找一个点作为圆心，以指定距离为半径，画一个圆，落在圆内的坐标都算符合条件："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "IeFadoqdNogba4xIhmfcai50nAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与指定地图瓦片相交的地理形状或地理点"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "WzqBdPWJ0om65nxS29OcZg23nf7": {
+   "type": "image",
+   "align": "",
+   "src": "78cb917375647810681fbb10.webp",
+   "width": 1877,
+   "height": 653,
+   "caption": {}
+  },
+  "CrWUdxtHRo78wRxp0Z3cv1mMnOc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "must_not：必须不匹配，不参与算分，类似“非”"
+   },
+   "runs": {
+    "0": "*0+f*0*1+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GRWpdV3AXofBOOxJiy8cn6DinIc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. 地理坐标查询"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GzLxdKILCoCgSPxBNpNcpYjUnoq": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "weight：函数结果是常量"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "L10gdsDcgoSpGexAU4kcbn2anVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "match查询示例："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "DBj2dofWeo33BzxwGj2cNHJuncb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "script_score：自定义算分函数算法"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "FDREdRFA7omK7RxKskkc79XMnIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "field_value_factor：以文档中的某个字段值作为函数结果"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "GSDVdMwHIoqafgxOS26cfQWynvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后来的5.1版本升级中，elasticsearch将算法改进为BM25算法，公式如下："
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "L6TYdTU3Uo5GFjxhObKco6n8nTp": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range查询：根据数值范围查询，可以是数值、日期的范围"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "TV1udg7C7ogeC4xQ7yncDjTanKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "精确查询常见的有哪些？"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UNSndljMJoGH2ex1pATcm7UWnAe": {
+   "type": "image",
+   "align": "",
+   "src": "073fb8fc77700a8e79d90978.webp",
+   "width": 1482,
+   "height": 414,
+   "caption": {}
+  },
+  "W4phdwAHsoAI8Lx9xDlc2eT0nTg": {
+   "type": "bullet",
+   "children": [
+    "BE7PdnP9Jouk12xKEuUcXTbPnMd"
+   ],
+   "align": "",
+   "text": {
+    "0": "geo_bounding_box查询"
+   },
+   "runs": {
+    "0": "*0*1+g*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B6STd3GjeoOwpNxz61ycV35WnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "效果："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "CxSOdW9xVoHPx5x0alwcWTnxn7e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "名称搜索，属于全文检索查询，应该参与算分。放到must中"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "DjMIdOAeAo3KV2xWPeec7dnxn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：filter部分，符合该条件的文档才会重新算分"
+   },
+   "runs": {
+    "0": "*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I0tKdISTOo0is4x9QmFcistonFb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "must_not：必须不匹配的条件，不参与打分"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "OUeEdniPTopmLexD4NNc3wrSnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加了算分函数后，如家得分就提升了："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "OVkIdX1JqoYRYdxs7CdcStXonpc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4.2. 矩形范围查询"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "VJTPdZRz4o6YB9xI0AfcIacmnRg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET hotel/_search\n{\n  \"query\":{\n    \"geo_bounding_box\":{\n      \"location\":{\n        \"top_left\": {\n          \"lat\": 31.1,\n          \"lon\": 121.5\n        },\n        \"bottom_right\":{\n          \"lat\": 30.9,\n          \"lon\": 121.7\n        }\n      }\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|g+72*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VoI3ddkLuo0853xcVAwcofkJnRc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.2. range查询"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "B2uIdbSwdoc4gex6ddOcClvLnAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基本语法："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "E4SGdf8bOohZHBxEknNc8af1nEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "multiply：相乘"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FndQdwE7RotBndxH7Aoc8WgPnYM": {
+   "type": "bullet",
+   "children": [
+    "DlFfdBfrAoMKE2xFHGzcOWzEnOd"
+   ],
+   "align": "",
+   "text": {
+    "0": "geo_distance查询"
+   },
+   "runs": {
+    "0": "*0*1+c*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Fuv9dbYXvoZNrPxoVOhcTvMIn6l": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "replace：用function score替换query score"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "M3Shdl5bFoLA2bxymM4cnl2Ynwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是一个酒店搜索项目。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "WYjEd0xc7o7r4uxxJswcQhjjnJe": {
+   "type": "image",
+   "align": "",
+   "src": "026f7ad3b0fa70af2bf848d3.webp",
+   "width": 1402,
+   "height": 568,
+   "caption": {}
+  },
+  "RwZXdH0YFoTzAhxkxZwcpcyqnib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，当我搜索的内容不是词条，而是多个词语形成的短语时，反而搜索不到："
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "DFySdysP9omgq2xHfOLcmSfynfe": {
+   "type": "image",
+   "align": "left",
+   "src": "4a934c188473a6804da5397a.webp",
+   "width": 741,
+   "height": 332,
+   "caption": {}
+  },
+  "DyqjdwJIgoGfPRxytPHc2zXHnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后把半径缩短到3公里："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GMR9dbBtho0SOExFA2OcOELbncd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function score：算分函数查询，可以控制文档相关性算分，控制文档排名"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "OZcjdtmJuoeFA9xPtDoconx3nxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我搜索的是精确词条时，能正确查询出结果："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "PLNjdFyDkolamSxGf70c0oainWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "should：选择性匹配子查询，类似“或”"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Y9YkdpUqNocKnmxEJrRcnkNBnfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "multi_match：根据多个字段查询，参与查询字段越多，查询性能越差"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "KQELd5BPwousEtx4NmTcaF4rnyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运算模式：比如求和"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KasKdOxC4oRxrdxKTEjc2ay0n1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://www.elastic.co/guide/en/elasticsearch/reference/current/geo-queries.html"
+   },
+   "runs": {
+    "0": "*0*1+28"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.elastic.co%2Fguide%2Fen%2Felasticsearch%2Freference%2Fcurrent%2Fgeo-queries.html"
+    ]
+   }
+  },
+  "Q2yWdN6IJoZyaoxuG3Ic8Uuqn3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：决定哪些文档的算分被修改"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Sgh4dxlsUoLI12xOe8vc4omNneh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.1. 语法说明"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "VozGdyNQyoPra1xvexDcGlL6nwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "term：根据词条精确值查询"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "BscjdNqOColI5wxSyRscTbkOnEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "算分函数：决定函数算分的算法"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CqAEdewt3ohv4Hxk8chcMMvnnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，其中的关键点是："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FWZWdQqZtoKEsWxIv2hckuD2nqc": {
+   "type": "image",
+   "align": "",
+   "src": "d10303e6a080e75bebacd5c3.png",
+   "width": 912,
+   "height": 195,
+   "caption": {}
+  },
+  "M2ZGdjL5ro2GLMxInofc7jYJnfd": {
+   "type": "image",
+   "align": "left",
+   "src": "fa8096024e96ae4430487c28.gif",
+   "width": 336,
+   "height": 170,
+   "caption": {}
+  },
+  "UzzgdALQ4oFPWOxC4UTcz056nZf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "TF-IDF算法"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "WEsydOZidoo4AUxXVSNc48bgnac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "range：根据值的范围查询"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "XxFKdKr82o7SWFxWRpNcuSWJnce": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "过滤条件：哪些文档要加分"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "EbwMd9crOodTh2x1WVycNdjynle": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2. 作业二：AI编码：实现搜索功能"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "FaEidiOzWoYXl2xLa39c9taQn7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以百度为例，你搜索的结果中，并不是相关度越高排名越靠前，而是谁掏的钱多排名就越靠前。如图："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "FqxvdMQdwoUZDCxvYzlcyHjmntb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "搜索框的关键字搜索，是全文检索查询，使用must查询，参与算分"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "GkoldRXTdoSDDmxdPqxcKnmhnzs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "VJGYd4FIQowr9pxF7KtcNgIInnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动项目cn.itcast.hotel.HotelDemoApplication，浏览器访问地址：http://localhost:8089/，可以看到前端页面："
+   },
+   "runs": {
+    "0": "*0+4*0*1+10*0+9*0*2+m*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A8089%2F"
+    ]
+   }
+  },
+  "DfqedWrVaoWYwgxIVdrcqUXDnJf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /hotel/_search\n{\n  \"query\": {\n    \"function_score\": {\n      \"query\": {  .... }, // 原始查询，可以是任意条件\n      \"functions\": [ // 算分函数\n        {\n          \"filter\": { // 满足的条件，品牌必须是如家\n            \"term\": {\n              \"brand\": \"如家\"\n            }\n          },\n          \"weight\": 2 // 算分权重为2\n        }\n      ],\n      \"boost_mode\": \"sum\" // 加权模式，求和\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|i+9t*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GnNydY5TXoV7G3x6Ld3cvsaWnph": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.2. 示例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ITdodqBOooMiYXxdkAfcXn4NnAd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加权方式：function score 与 query score如何运算"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "PSVBdY0jQoEjPqxUf6Ech7ZXnXc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.3.2. 示例"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "WS9XdYwTTocejxxibXhcfIe9n9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所谓的地理坐标查询，其实就是根据经纬度查询，官方文档："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "WYTPdvhx6oK5JLxLswics2T1nXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如在搜索酒店时，除了关键字搜索外，我们还可能根据品牌、价格、城市等字段做过滤："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "BE7PdnP9Jouk12xKEuUcXTbPnMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查找与指定矩形相交的地理形状或地理点的文档。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JjJtdJcXFoFZ11xWzEjcNhuVnSh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "携程：搜索我附近的酒店"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "MXovdqPsMoAHYGxUdM5cehdanKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "示例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "NjCddi7x0ovCTNxUfPhc4GTrnrg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "符合过滤条件的文档，基于算分函数运算，得到函数算分（function score）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+6*0*1+4*0+5*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RVXOdq3UGoEwbLxDlKScL5GXnQe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ZITadApHdo7vmhx361Sc6DrZnde": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.3. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ANHgdu4PcoX0esxxP0Mcay3rn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ID8CdqKIdogdLyxGAgIcQWYInog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function score的运行流程如下："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JzAQdMLMWowIivxaq4UcPGL3njT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：给“如家”这个品牌的酒店排名靠前一些"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "L320dOmnsoQzs3xT7dBcNFwUncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常见的使用场景包括："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "PATmdsslLo9Bymx0a5TctLAUnjb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "random_score：以随机数作为函数结果"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Y2qqdBCgyoNpZ6xZlmEcChlCnfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BM25算法，elasticsearch5.1版本后采用的算法"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "Bi68drZAGoFELlxP04HcetS2nx5": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "范围查询，一般应用在对数值类型做范围过滤的时候。比如做价格范围过滤。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "DlXHd8iWHoLGuExRkyXchhNmnDc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.3.3. 小结"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KQMqdHkcWokLPlxOLFgcn6Txnz9": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "将原始算分（query score）和函数算分（function score）基于运算模式做运算，得到最终结果，作为相关性算分。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+4*0+e*0*1+4*0+i*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TjCVdsNReoYCRLx55iNcM99onzc": {
+   "type": "image",
+   "align": "",
+   "src": "ec3617c7c6f31635f25c328e.webp",
+   "width": 1409,
+   "height": 556,
+   "caption": {}
+  },
+  "VOnKd0a3so6QtQxl4KKc1zKOnUf": {
+   "type": "image",
+   "align": "",
+   "src": "4349c6b24b1d6b5caf1ec994.webp",
+   "width": 1283,
+   "height": 474,
+   "caption": {}
+  },
+  "Sg76dgAT3okJp2xxZS1cvgI4nYc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "term查询：根据词条精确匹配，一般搜索keyword类型、数值类型、布尔类型、日期类型字段"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "XctbdZIZ1o5yMuxcMsYcWCysnIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查找与指定多边形相交的地理形状或地理点的文档。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "EusGdT1DxoQadzxEjMtccJF7nac": {
+   "type": "callout",
+   "children": [
+    "OE8XdHizio61uSxrBupcgI4snIS"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "H7c9dKTxGorszKxiGpMchQ9vnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：使用AI工具分析项目，前端后端对接时，需要哪些接口，每个接口的输入输出是什么样。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KQ9TdaFSlo6mwhxdjRYc3Wvdnze": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.3. 作业三：AI编码：酒店结果过滤"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LFoMd4yNso0LidxN2Ytc6a94nRg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.3. 布尔查询"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SN3udUlDCoNwaDxDprac6XsVnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是，搜索字段越多，对查询性能影响越大，因此建议采用copy_to，然后单字段查询的方式。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "UC19dEQmDoG4zZx2OVycN1pgnab": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原始条件：不确定，可以任意变化"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "WZ8CdIHJxoS5YixDCrSc2f85nYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与指定geohash相交的地理形状或地理点"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Quhmd4F6YoDIHBx2Y4EcAFOqnnI": {
+   "type": "image",
+   "align": "left",
+   "src": "ba8c2f5394188eedf9ce275b.gif",
+   "width": 546,
+   "height": 323,
+   "caption": {}
+  },
+  "S3IkdPO6wowBfZxhORYc3GdBn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "bool查询有几种逻辑关系？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "SU7idfO9FoEkxGxU4yXc0Uw1ns0": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2.3. 小结"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SYskd0dwHox1S9xL8HCcDtCPn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function score query定义的三要素是什么？"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "SzBBdBAthospl3xDpbfcz1Epnjq": {
+   "type": "image",
+   "align": "",
+   "src": "4c713b12779571c6ed0e9c20.webp",
+   "width": 923,
+   "height": 797,
+   "caption": {}
+  },
+  "R4htd4UPWomVLTxnXWMctzpknYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Elasticsearch支持两种类型的地理数据：支持纬度/经度对的geo_point字段的查询，以及支持点、线、圆、多边形、多边形等的geo_shape字段的查询。"
+   },
+   "runs": {
+    "0": "*0+y*0*1+9*0+p*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yb2pdAk5NoSgSxxbbFYcV7n3n76": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3.1. term查询"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "AKI2d8t5Ro7RXAxhFRQcDMD0nFg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "GET /indexName/_search\n{\n  \"query\": {\n    \"multi_match\": {\n      \"query\": \"TEXT\",\n      \"fields\": [\"FIELD1\", \" FIELD2\"]\n    }\n  }\n}"
+   },
+   "runs": {
+    "0": "*0|8+3m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F7FNdD9IcoEdlrxbEHDcUHLZnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "翻译一下这个需求，转换为之前说的四个要点："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "JB0ndVThToT6e3xu0rHc9BXPnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，搜索时，参与打分的字段越多，查询的性能也越差。因此这种多条件查询时，建议这样做："
+   },
+   "runs": {
+    "0": "*0+d*0*1+g*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Kksndx02loEmH0xNq9Ucb8a1nOf": {
+   "type": "image",
+   "align": "",
+   "src": "73b4b83351249a83d4ca9210.webp",
+   "width": 1308,
+   "height": 470,
+   "caption": {}
+  },
+  "Nevhdxi7EoIK3Px4WswcWFrwn0c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原始查询条件：query部分，基于这个条件搜索文档，并且基于BM25算法给文档打分，原始算分（query score)"
+   },
+   "runs": {
+    "0": "*0*1+4*0+12*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  }
+ }
+}

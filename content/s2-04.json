@@ -1,0 +1,8525 @@
+{
+ "page": "UqHPdpqWPoXrskxHhWfcyk7dnXc",
+ "blocks": {
+  "Kf1kdXCKboIOQBxOdFJcERRWnIk": {
+   "type": "image",
+   "align": "left",
+   "src": "578a75260fd3e779aa9b8002.webp",
+   "width": 554,
+   "height": 638,
+   "caption": {}
+  },
+  "KwnSderYHoMViexw3JfcEEdUnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "*args：不定长位置参数，函数调用时，通过位置参数传递多个参数封装到一个元组(tuple)中"
+   },
+   "runs": {
+    "0": "*0*1+5*0+16"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZHSJdd0VIo43U6xHPpscbYkyncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VapfdOcYhoztVZxugDbcAJO2nMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y8FbdIelkoChi0x57Muci4pKnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数少（一般不超过3个），且顺序自然"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "B7LddZxWooZqHQxYwYwcNYl1nKS": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码样例："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "CscudoobqoWPp9xHGuvcl5KZn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实参（实际参数）：函数在实际调用时传入的参数。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "ONjEdgDNBoMOj6xZCtkc5b8unHf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "**kwargs：不定长关键字参数，函数调用时，通过关键字参数传递多个参数封装到一个字典(dict)"
+   },
+   "runs": {
+    "0": "*0*1+8*0+16"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Nul3dxMSvott5Px9JF3c2RVdnMc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "min_v, max_v, avg_v = calc_data(389, 39, 29, 105)\nmin_v, max_v, avg_v = calc_data(15, 18, 3, 27, 89, 35)\nmin_v, max_v, avg_v = calc_data(100, 45, 78，15, 183, 96，27，89, 35)"
+   },
+   "runs": {
+    "0": "*0+k*0*1+b*0|1+j*0+m*0*1+9*0|1+o*0+m*0*1+9*0+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QTpgdWmKUo0YSpxEBbBcDo7knNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：完成如下列表的排序操作, 按照每一个元素的字符个数, 从小到大排序 ;"
+   },
+   "runs": {
+    "0": "*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I2WydabSioJxB7xxI0Rcb5Xtnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K4Nhd65oUow9HRxHYb6ciPs6nY9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：如果位置参数与关键字参数混用, 关键字参数必须在位置参数之后(关键字参数之间,没有顺序要求)。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "MwuKdGBH8o9hKCx3s4Xc6D9hn2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MW6SdichBoZERLx7cHmc1iBEnUb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OkRAdCGFPo1ubLxfg6McCwP2nke": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "global主要用在程序的状态、配置和计数器等场景中"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "FFSDdROIkoe8mHx9I3Wc0bHwnsg": {
+   "type": "image",
+   "align": "left",
+   "src": "e12cc61d300cc5d0bd1e70ef.png",
+   "width": 355,
+   "height": 490,
+   "caption": {}
+  },
+  "TNXPdxYvvocjT4x2lTJcXDnhn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不定长位置参数指的是，通过位置参数形式传递进来的，长度不确定的参数。具体参数列表的书写形式如下："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "WwKVd5YpsozSmHxHgkMcAHsWnMT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码繁琐"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "A2sLdeT3VoYbZdxXAsdckXhVnrg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "Jf1fdl8DYoh1JnxZ2eacWPoGnUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数个数不确定，此时就可以使用不定长参数解决这类问题"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "PQsydl97poLnrmx9rxDcsjnCnmg": {
+   "type": "table_cell",
+   "children": [
+    "Y8FbdIelkoChi0x57Muci4pKnLg"
+   ]
+  },
+  "FbiXdf71SokZU7xHEYTcCWBbnBh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "函数定义时如果有多个参数，多个参数之间使用逗号（,）分隔 。"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "HkZHdCzcBoBQE6x6iZLch0wlnxb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全局变量：在函数、推导式之外定义的变量，称之为全局变量，在整个文件中（包括函数内）都可以使用（通常定义在文件的顶部）。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JSM9dtUDNom5QPxcOj7cTUx5nwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JUwydGSTpoQ9m6xViKsckRxhn4k": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义与调用样例："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NHUJdINLioJs2QxCn1sc6CnDnsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法对比："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "AurLdjy6ooeQ2oxPAU8c2nhynEb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "传参方式"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "DFdCdatGRoXcQuxcDs6cNySPn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数较多，或容易混淆的场景"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DnCidDF5yoKQeDxeI6ZcX1SmnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果我们需要在函数内部，需要使用全局变量 并 修改全局变量的值（对全局变量重新赋值），此时，就可以使用python中提供的关键字 global。"
+   },
+   "runs": {
+    "0": "*0+1u*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZVbedeIU8otH0gxMCRhcPd5onwe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "黄金法则：半年后回头看你今天写的代码，能否一眼看出每个参数的含义，如果不能，就应该使用关键字参数。"
+   },
+   "runs": {
+    "0": "*0*1*2+1d"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YN02d0C0AoxGOJxcYflcWgR7nng": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "IZQNd9k4DobtIDxY7z7cK1Rdnuh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 需求: 根据传入的这批数据, 计算这批数据的最小值, 最大值, 平均值\ndef calc_data(*args, **kwargs):\n    \"\"\"\n    根据传入的这批数据, 计算这批数据的最小值, 最大值, 平均值\n    :param args: 不定长位置参数, 需要计算的这批数据\n    :param kwargs: 不定长关键字参数\n         round: 保留的小数位个数\n         print: 是否打印输出\n    :return: 最小值, 最大值, 平均值\n    \"\"\"\n    min_data = min(args)\n    max_data = max(args)\n    avg_data = sum(args) / len(args)\n\n    if kwargs.get(\"round\") is not None:\n        avg_data = round(avg_data, kwargs.get(\"round\"))\n\n    if kwargs.get(\"print\"):\n        print(f\"计算出来的最小值: {min_data}, 最大值: {max_data}, 平均值:{avg_data}\")\n\n    return min_data, max_data, avg_data\n\n# 调用函数\nprint(calc_data(2, 7, 9, 10, 45, round=3, print=True))\n\nprint(calc_data(2, 7, 9, 10, 45, 73, 37, 93, 92, 111, 222, round=4, print=False))"
+   },
+   "runs": {
+    "0": "*0*1+11*0|1+1*0+l*0*2+8*0|1+3*0+4*0*1+3*0|1+1*0*1+z*0|1+1*0*1+z*0|1+1*0*1+r*0|1+1*0*1+o*0|1+1*0*1+m*0|1+1*0*1+q*0|1+1*0*1+7*0|1+1*0*1+4*0|c+8z*0*1+6*0|1+1*0*1+x*0*1*3+j*0*1+2*0|2+2*0+1n*0*3+k*0+2"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgb(98,210,86)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JRtCdGZS6o1k5mxyiAlcY2PsnKb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "global关键字"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Xps8d25fUoipJ1xOwrOc1B0KnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么接下来，我们要来详细的讲解一下函数，讲解如何来自己定义一个实现特定功能的函数，以及在函数调用时涉及到的一些细节。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "G1yxdOEs8obOPmxxmQKcbZsZnXc": {
+   "type": "image",
+   "align": "left",
+   "src": "e265b340922459416fc75230.webp",
+   "width": 897,
+   "height": 205,
+   "caption": {}
+  },
+  "K8CCdEJuvoDpTexlP0OcstkBnxd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 需求: 完成如下列表的排序操作, 按照每一个元素的字符个数, 从小到大排序 ;\ndata_list = [\"C++\", \"C\", \"Python\", \"Jack\", \"PHP\", \"Java\", \"Go\", \"JavaScript\", \"Rust\"]\nprint(data_list)\n\ndata_list.sort(key=lambda item : len(item)) # 匿名函数典型的应用场景 .\nprint(data_list)"
+   },
+   "runs": {
+    "0": "*0*1+15*0|4+2x*0+j*0*2+n*0+2*0*1+f*0|1+1*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V5rPdr3qnosPj6x6v8gcZL9snyg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef reg_stu(name, age, gender, city):\n    print(f\"注册成功,姓名:{name}, 年龄:{age}, 性别:{gender}, 城市:{city}\")\n    return {\"name\": name, \"age\": age, \"gender\": gender, \"city\": city}\n\n# 调用函数\nstu = reg_stu(name=\"张三\", age=18, gender=\"男\", city=\"北京\")\nprint(stu)\n\nstu2 = reg_stu(gender=\"男\", name=\"王武\", city=\"上海\", age=22)\nprint(stu2)\n\nstu2 = reg_stu(\"赵四\", 28, gender=\"男\", city=\"上海\")\nprint(stu2)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+4*0*3+7*0|1+r*0*4*1+4*0*2+5*0+1*0*5+a*0*2+1*0+4*0*2+3*0*5+3*0*2+1*0+3*0*2+3*0*5+3*0*2+1*0+6*0*2+3*0*5+3*0*2+1*0+4*0*2+1*0*5+1*0|1+2*0+4*0*2+7*0+1*0*5+6*0+8*0*5+5*0+7*0*5+8*0+a*0*5+6*0|2+9*0*1+6*0|1+1*0+j*0*5+4*0+6*0*3+2*0+9*0*5+3*0+7*0*5+4*0|1+2*0*2+5*0|2+7*0+m*0*5+3*0+7*0*5+4*0+7*0*5+4*0+1*0*5+1*0|1+8*0*2+5*0|2+8*0+f*0*5+4*0+d*0*5+3*0+7*0*5+4*0|1+2*0*2+5*0+6"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "italic",
+     "true"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I54MdR6BqoOGtixVtLmcI9v5nWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：函数定义时的参数列表与返回值语句是可有可无的(由需求确定)，函数必须先定义后调用执行（函数定义时，内部代码并未执行，在调用时才执行）。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GCjUd2tT0oEslExFzYPcWHWnn8z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O3hmdgLdSoObgIxuE22cSCnDnmF": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "样例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "SS6pd2x3doDe0axFlt5c0pKynVe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 全局变量 : 在函数外部 或 函数的内部都是可以访问的 ;\ntax_rate = 0.05\n\n# 定义函数\ndef cal_tax(total_price):\n    tax_rate = 0.08\n    if total_price > 10000:\n        tax = total_price * tax_rate\n    elif total_price >= 5000:\n        tax = total_price * tax_rate * 0.8\n    else:\n        tax = 0\n    return  tax\n\nmy_tax = cal_tax(10000)\nprint(f\"税前价格: 10000, 税: {my_tax}\")\nprint(tax_rate)"
+   },
+   "runs": {
+    "0": "*0*1+v*0|3+i*0*1+6*0|d+7z*0+f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "We6Zd5jM0obeY7xiXPGcSdstnRH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在定义函数时，关于函数的参数类型可以是普通参数，也可以是特殊参数。普通参数，比较常见的就是：float、int、bool、str、list、set、tuple、dict等。我们之前定义的函数，参数基本都是普通类型的参数，比如："
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "GM8bdvgv0oIsFyxYiMdc5SXknGd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef reg_stu(name, age, gender, city):\n    print(f\"注册成功,姓名:{name}, 年龄:{age}, 性别:{gender}, 城市:{city}\")\n    return {\"name\": name, \"age\": age, \"gender\": gender, \"city\": city}\n\n# 调用函数\nstu = reg_stu(\"张三\", 18, \"男\", \"北京\")\nprint(stu)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+4*0*3+7*0|1+r*0*4*1+4*0*2+5*0+1*0*5+a*0*2+1*0+4*0*2+3*0*5+3*0*2+1*0+3*0*2+3*0*5+3*0*2+1*0+6*0*2+3*0*5+3*0*2+1*0+4*0*2+1*0*5+1*0|1+2*0+4*0*2+7*0+1*0*5+6*0+8*0*5+5*0+7*0*5+8*0+a*0*5+6*0|2+9*0*1+6*0|1+1*0+e*0*5+4*0+2*0*3+2*0+2*0*5+3*0+2*0*5+4*0|1+2*0*2+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "italic",
+     "true"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Xi4jdep2NoE1raxGJk7c6I3anEi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "样例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "MTA3dbgdaopM17xZbb5cRhnGnqb": {
+   "type": "callout",
+   "children": [
+    "Tb9IdqHLCoGJUEx7Lc1cuYl2nkd",
+    "YNRndpRs5oZ6o9xvuSTcvn2Kn7f",
+    "RdQRdj9NQoA6HbxCKyZcR5Bunk3",
+    "F30ldNVb5oJksExu8YSc5cJYnOW",
+    "MwaQdfboWoT4WMxZwAYcijEEnah",
+    "OkRAdCGFPo1ubLxfg6McCwP2nke"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "RdQRdj9NQoA6HbxCKyZcR5Bunk3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SEbVdme6AoZBtVxCwAacWj9ynje": {
+   "type": "table_cell",
+   "children": [
+    "F36mdMF0aokHm4xhR15cumWznKs"
+   ]
+  },
+  "Wc8HdlRzYoTD2rxcHTlckNpLnXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CT1Cd1Zejoesr0xwJ1mcXLf8nxQ": {
+   "type": "table_cell",
+   "children": [
+    "Z5WYdwTlnoNd52xDVYbcnu4Fnue"
+   ]
+  },
+  "ITVddCl9JoCR1jxI9H6c3m9cn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MMmfdyaPKokA0SxPTmQcUxvknsS": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "传参方式指的是，在调用函数时，传递实参的方式，主要分为两类：位置参数 和 关键字参数。 "
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "XnfddnBFIoX4mpxadM3cgbZSnGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优先级：在使用变量时，优先在当前作用域范围内查找，如果未查询到，再到上一层作用域查询。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HbYudE9eHofYQJxf3HWcCOyCn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ka56dTsCdoHSqFxgWiYctur0nbc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "什么是不定长参数？"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MOXldsT2Focf1pxjgfDclWo8nlg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "参数详解"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "YuaTdzntDoOFPExxc8pcQFlznUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IVRmduyBcooVTkxOrgvcXex8nzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认参数必须放在没有默认值的参数列表的后面，一个函数在定义时是可以设置多个默认参数的。"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "RxV2d3Qh0o5YYLxjX1ncDOjfnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U5mgdmIxvoTDshx6e1wciYtanJf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数2: 计算长方形的面积 -- 长, 宽\ndef rectangle_area(l,w):\n    area = l * w\n    return area\n \nprint(rectangle_area(20, 10))"
+   },
+   "runs": {
+    "0": "*0*1+n*0|2+q*0*1+4*0|3+v*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EG0sdDulKo9S19xZtNRc2muWnkF": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "**kwargs 适用于处理数量不确定的选项（函数的配置参数，用来定制函数的行为）"
+   },
+   "runs": {
+    "0": "*0*1+8*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Jtt2dDtf3oMohnxdNQ8cIfzJnag": {
+   "type": "table_cell",
+   "children": [
+    "Zdj4dzXMVoI3LIxlZtlcT9nAnPY"
+   ]
+  },
+  "RtlRdtY2poTO23xUUaccnRWQnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "We7rdWHAaon0afxA2Wbc2wE0nlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wji2dI2oCothwexi9yjcWARHnEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "嵌套调用指的是在一个函数中，又调用了另外一个函数。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "BUS6dVwN0oq1HZxuFjxck41qnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IyJQdoBcLoMf7SxeX9Lci58Tnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SBgddJealoALFsxT39Lc9c5gnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GNcPdnlZtoblyCx2h5Zc46jPnue": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 输入\ngoods_name = input(\"请输入商品名称: \")\ngoods_price = float(input(\"请输入商品价格: \"))\ngoods_num = int(input(\"请输入商品数量: \"))\n\n# 输出\nprint(f\"{goods_name} : {goods_price} : {goods_num}\")"
+   },
+   "runs": {
+    "0": "*0|6+3b*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Va6ldtEXRorJ8Dx7lz4c12HRnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Bg8adtKdMo6RKWxXLk6csXdAnEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数调用时，如果为默认参数传递了值，则会使用传递进来的值；如果没有传递该参数，则直接使用默认值。"
+   },
+   "runs": {
+    "0": "*0*1+1c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Lcf7d1hl1odpp2xIJAxcdShUnAd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例1: 定义一个函数：计算传入的字符串中元音字母的个数（元音字母为 aeiouAEIOU）。\ndef count_aeiou(s):\n    \"\"\"\n    统计字符串中元音字母的个数\n    :param s: 字符串\n    :return: 元音字母的个数\n    \"\"\"\n    num = 0\n    for w in s:\n        if w in \"aeiouAEIOU\":\n            num += 1\n    return num\n\nprint(count_aeiou(\"Hello Python Hello World OK\"))"
+   },
+   "runs": {
+    "0": "*0*1+1d*0|2+l*0+4*0*1+3*0|1+1*0*1+h*0|1+1*0*1+h*0|1+1*0*1+k*0|1+1*0*1+7*0|1+1*0*1+4*0|6+2j*0+1d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Qn59dLhnkofgNkxzbtVcC7wnn9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简洁"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "FIlld1UBYotDZXx2BvZcIpqjnfg": {
+   "type": "callout",
+   "children": [
+    "PVitdiYVVocu38x0Vf0cpvg7n5b"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "G3qCdneOso9zwwxaWqjcRf0GnSb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "函数基础"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "PVitdiYVVocu38x0Vf0cpvg7n5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不定长参数也叫可变参数，用于函数定义及调用时参数个数不确定（0个或多个）的场景。对于不定长参数，根据传参方式的不同，又分为两类：位置参数 与 关键字参数。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+2*0*1+4*0+1u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MS55dVbYwoQLh9xuXaccSY7HnEh": {
+   "type": "table_cell",
+   "children": [
+    "Qn59dLhnkofgNkxzbtVcC7wnn9g"
+   ]
+  },
+  "Nq5GdJBMNohr9JxQCY0c0KjTnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "默认参数也称为缺省参数，用于在定义函数时，为参数提供默认值，调用函数时，可以不传递有默认值的参数。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3*0*1+4*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q2EadgQPCoJGjoxCxDsctfRLn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：函数逻辑比较简单(单行表达式)且只在一个地方使用时，可以考虑使用匿名函数，简化书写（通常作为高阶函数的参数使用）。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tb9IdqHLCoGJUEx7Lc1cuYl2nkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "U04qdGgjtobuY4xSSUdcdG1Dn2f": {
+   "type": "image",
+   "align": "left",
+   "src": "633b95d7429e974447554909.png",
+   "width": 439,
+   "height": 319,
+   "caption": {}
+  },
+  "F7pAdY34moNTTqx82nxcF9A2nTc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "函数中通过缩进来描述归属关系"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "H7LadBQWaoESWBxrF59czWNZnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可读性强、易维护和扩展"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "LdCYdpEd2opgVoxqCnpcwmM7nbh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "关键字参数"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XcQgdqXzzoj6GYx5xQrcYwwLnDh": {
+   "type": "table_cell",
+   "children": [
+    "DFdCdatGRoXcQuxcDs6cNySPn1d"
+   ]
+  },
+  "ZpYJd1FoXoAy1UxURDEcOzFAnOc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义命名函数\ndef 函数名(参数列表):\n    函数体..."
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0*2*3+3*0*1*3+1*0*3+a*0|1+1*0*3+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CSlVdqOP2oAJmLx1RS1cj8ifn2e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "缺点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Jr1ddPwa9oRAtVxaMqLcVinJnFf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "XV1tdcuEWoDxGBxE7lscmuyBn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数是组织好的、可重复使用的，用来实现特定功能的代码片段。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZM88dtOFaoL55Txpp3HcwpBGnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "EiE0dpuvgoWUfZxP7EkcfJ2hnNk": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def circle_area(r): # 参数是 int、float 类型\n    area = 3.14 * r ** 2\n    return area\n\narea = circle_area(10)\nprint(area)"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+b*0|1+o*0+b*0*2+5*0+7*0*2+1*0|1+1*0*2+4*0*1+7*0|2+6*0+j*0*2+2*0|1+2*0*1+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EykZdfEppoN8hlxelB0c3nQ5nyd": {
+   "type": "table_cell",
+   "children": [
+    "SURWdXr9YoDrPbxTu4ucADWKnib"
+   ]
+  },
+  "HmRxdnd9boLbgNx2N98cR7xpnwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "函数调用遵循栈结构，最后被调用的函数最先返回LIFO(Last In First Out，后进先出)"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "RW5Rdp5CCozIU1xR8ohcFvUonue": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "return语句只有返回功能，而没有输出打印的功能，如果要输出，需要结合print()函数来实现 。"
+   },
+   "runs": {
+    "0": "*0*1*2+6*0*2+u*0*1*2+7*0*2+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "A2X5dvEViooFOixRWZXcvkbInCd": {
+   "type": "table_cell",
+   "children": [
+    "H7LadBQWaoESWBxrF59czWNZnJf"
+   ]
+  },
+  "BC2udVPKgobNt8xFaXLcsWdlnPd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式一：通过help函数，比如 help(rectangle_area)"
+   },
+   "runs": {
+    "0": "*0+g*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Kru7ds3t9oc0LWxJ0j0cT24Unug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "global关键字用于明确的告诉Python解释器，在函数中要使用全局变量，使得可以在函数内部修改全局变量的值。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TsyqdRcxVo0JAUxIAsocg26Lni5": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数的参数类型\n# 加\ndef add(x, y):\n    return x + y\n# 减\ndef subtract(x, y):\n    return x - y\n# 乘\ndef multiply(x, y):\n    return x * y\n# 除\ndef divide(x, y):\n    return x / y\n# 计算\ndef calc(x, y, oper):\n    return oper(x, y)\n\nprint(calc(10, 20, multiply))"
+   },
+   "runs": {
+    "0": "*0*1+9*0|1+1*0*1+3*0|3+x*0*1+3*0|3+12*0*1+3*0|3+12*0*1+3*0|3+10*0*1+4*0|4+1a*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U99MdIy1uor3J7x1m3gccQefn5c": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "函数进阶"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XO8sdPZteohHyYxglZacAEYmnvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例中，调用的list列表的sort方法，是进行排序操作的，会根据key传入进来的函数进行排序，具体根据什么排序，是依据函数的返回值进行从小到大排序的。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "DKWcdfT4JoIOkOxT5ARcxetfnoJ": {
+   "type": "callout",
+   "children": [
+    "C5fIdgrGboPBiExEOYGcRjSQnJd"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "EYrfdgwXpoqikLxm8edcL7venSc": {
+   "type": "table_cell",
+   "children": [
+    "QY3mdxxCDoD0K5xjkp8cykL5nnf"
+   ]
+  },
+  "IgmCdWDCXoNmYox4ItQclSSxnuc": {
+   "type": "bullet",
+   "children": [
+    "SS6pd2x3doDe0axFlt5c0pKynVe",
+    "N1qrdwDgiofjamxGQtscsXlxnzd",
+    "HkZHdCzcBoBQE6x6iZLch0wlnxb",
+    "Ff14d2BijoL2ozxErJvcyYAon4g",
+    "XnfddnBFIoX4mpxadM3cgbZSnGg"
+   ],
+   "align": "",
+   "text": {
+    "0": "代码："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "CaCqdEgcloKz4dxblxWcSxqenJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在定义函数时，根据业务需要，可以指定参数与返回值，具体格式如下："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "NNMvd4mnJoWUe2xyExic2rpcnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Z8mFdoa0to5E2KxLXmJc5xNjnhQ": {
+   "type": "table_cell",
+   "children": [
+    "Wc8HdlRzYoTD2rxcHTlckNpLnXd"
+   ]
+  },
+  "IweEd6vMLoHjxpxB0rVcm1PInGf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码形式如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SPP5dIBJZodbQHxZ3Z0czVFRnUg": {
+   "type": "bullet",
+   "children": [
+    "BC2udVPKgobNt8xFaXLcsWdlnPd",
+    "Pn2Hd9nxVozuJAxKvlRc2im9nqe"
+   ],
+   "align": "",
+   "text": {
+    "0": "查看函数说明文档："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W1EPdmgtroRBD1xE7IpclPMSnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Bkr5drIqloPg6fxiXmtccsKUnLb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "GNZRdQPbWoBC4QxcJIacUTwdn8c": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数1: 计算圆的面积 -- 半径\ndef circle_area(r):\n    area = 3.14 * r ** 2\n    return area\n\narea = circle_area(10)\nprint(area)"
+   },
+   "runs": {
+    "0": "*0*1+j*0|6+2e*0+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Gpyyd4kEKoS45PxnVCXc0OkYnPe": {
+   "type": "table_cell",
+   "children": [
+    "CSlVdqOP2oAJmLx1RS1cj8ifn2e"
+   ]
+  },
+  "SURWdXr9YoDrPbxTu4ucADWKnib": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "形式"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Hlq0dugH6oZlMPxbzFYcwnAAnWf": {
+   "type": "callout",
+   "children": [
+    "ZM88dtOFaoL55Txpp3HcwpBGnOf",
+    "Bg8adtKdMo6RKWxXLk6csXdAnEc",
+    "IVRmduyBcooVTkxOrgvcXex8nzg"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "Q5pPdccCWoIMeMx10CycTX2gnEd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "参数与返回值"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "UXGKdoVvuots59xVAKUct1ianyn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "s = calc(math=87, chinese=68, english=92, computer=85)"
+   },
+   "runs": {
+    "0": "*0*1+e*0*1*2+2*0*1+a*0*1*2+2*0*1+a*0*1*2+2*0*1+b*0*1*2+2*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "PKt1dyPgRoNCpFxKL7Pc7hY6nme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "记住：好的文档，能让你的代码更容易理解、使用和维护！"
+   },
+   "runs": {
+    "0": "*0*1*2+q"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TDmddfFMAokK7wxBiRgc5zMRn6f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "out_line = lambda : print('-------------------------')\nadd = lambda x, y: x + y\n\nout_line()\nprint(add(100, 200))"
+   },
+   "runs": {
+    "0": "*0*1*2+1i*0|1+1*0*1*2+o*0|3+d*0*1+5*0+5*0*3+3*0+2*0*3+3*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AWfIdROLhoyRGhxAGQecvLPPnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ECp6dAtVtodJpDxQXFxcClUBnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function_b()函数执行完毕后，再执行function_a()函数的后半部分，输出 \"a ... after\""
+   },
+   "runs": {
+    "0": "*0*1+c*0+b*0*1+c*0+a*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Jub7dqW91owLR6xszgpcIqLCnif": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "匿名函数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "QlQGdLhvCoHXWcxmDLsc3AuonPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不定长关键字参数指的是，通过关键字参数形式传递进来的，长度不确定的参数。具体参数列表的书写形式如下："
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "CCa3dZ62coxM91x8OeRcrq4WnMh": {
+   "type": "table",
+   "columns_id": [
+    "cola857ae4e-b448-44b9-ba3a-fdc55d7be45f",
+    "col7347bf15-6115-49a9-b3d6-ad4b3ba75519",
+    "coldbe9edb5-4420-4a0d-98ca-843a0b00bf0f"
+   ],
+   "rows_id": [
+    "row4e60d9b6-5429-471b-a7e5-2d40f900bb8a",
+    "row4d199dd9-4a6f-48b6-b385-eb758a6f3c7a",
+    "row2117957e-56e6-45bf-9068-f000a2e11c69",
+    "rowfb4053b9-3c73-417d-a7d7-95c474c09c08",
+    "row615d89b2-78f0-471d-b25f-6a5f89839d9a",
+    "row8383d7cf-c5bd-4862-8585-ad2cd3aa3b63"
+   ],
+   "cell_set": {
+    "rowfb4053b9-3c73-417d-a7d7-95c474c09c08col7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "WKUydsLrZoqB7yx4GToc4V4Qnjf"
+    },
+    "row2117957e-56e6-45bf-9068-f000a2e11c69col7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "block_id": "MS55dVbYwoQLh9xuXaccSY7HnEh",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row4e60d9b6-5429-471b-a7e5-2d40f900bb8acola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "G0zPdls3Zo1D99xYGJpcfgRJnAu"
+    },
+    "row4e60d9b6-5429-471b-a7e5-2d40f900bb8acoldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "Dr7Cddk6monfo9xAcdzcohRYnqb"
+    },
+    "row615d89b2-78f0-471d-b25f-6a5f89839d9acol7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "PQsydl97poLnrmx9rxDcsjnCnmg"
+    },
+    "row2117957e-56e6-45bf-9068-f000a2e11c69cola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "CNJ8dLtXso9D2yxCXDqc9eNjnUf"
+    },
+    "row4d199dd9-4a6f-48b6-b385-eb758a6f3c7acol7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "SEbVdme6AoZBtVxCwAacWj9ynje"
+    },
+    "row615d89b2-78f0-471d-b25f-6a5f89839d9acola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Jtt2dDtf3oMohnxdNQ8cIfzJnag"
+    },
+    "rowfb4053b9-3c73-417d-a7d7-95c474c09c08coldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "block_id": "TnWzde2LsowYkFxiiIocYq0RnER",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row8383d7cf-c5bd-4862-8585-ad2cd3aa3b63col7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Z8mFdoa0to5E2KxLXmJc5xNjnhQ"
+    },
+    "row8383d7cf-c5bd-4862-8585-ad2cd3aa3b63cola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 3
+     },
+     "block_id": "KMnvdBLkeoDwDnxu4NhczdMqnLc"
+    },
+    "row8383d7cf-c5bd-4862-8585-ad2cd3aa3b63coldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "block_id": "EYrfdgwXpoqikLxm8edcL7venSc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row2117957e-56e6-45bf-9068-f000a2e11c69coldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "A2X5dvEViooFOixRWZXcvkbInCd"
+    },
+    "row4d199dd9-4a6f-48b6-b385-eb758a6f3c7acola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EykZdfEppoN8hlxelB0c3nQ5nyd"
+    },
+    "row4e60d9b6-5429-471b-a7e5-2d40f900bb8acol7347bf15-6115-49a9-b3d6-ad4b3ba75519": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "CT1Cd1Zejoesr0xwJ1mcXLf8nxQ"
+    },
+    "row615d89b2-78f0-471d-b25f-6a5f89839d9acoldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XcQgdqXzzoj6GYx5xQrcYwwLnDh"
+    },
+    "row4d199dd9-4a6f-48b6-b385-eb758a6f3c7acoldbe9edb5-4420-4a0d-98ca-843a0b00bf0f": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "ZEfYdO5J0ogSElxvFbtcHePTnlc"
+    },
+    "rowfb4053b9-3c73-417d-a7d7-95c474c09c08cola857ae4e-b448-44b9-ba3a-fdc55d7be45f": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "Gpyyd4kEKoS45PxnVCXc0OkYnPe"
+    }
+   }
+  },
+  "EoUndpaKZo99ayxT7BycE6WPnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ":param ：描述函数的参数"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MEGdd2HkMoFJSVx0lDOcKG0Znog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在调用函数的时候，传入的数据可能是4个、5个、9个..... n多个，那么此时，我们这个函数的参数列表是不就没法定义了呀，因为参数的个数是不固定的，那这个时候啊，就可以通过不定长参数来实现这个需求。"
+   },
+   "runs": {
+    "0": "*0+2g*0*1+5*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SJzud9TezojBPdx8yHccqApinko": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "记住：代码的可读性和可维护性比简洁性更重要"
+   },
+   "runs": {
+    "0": "*0*1*2+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "WJ69dHVP0oCufQxejTCcCOOZn1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数的说明文档（Docstring）是写在函数开头，用三个引号包裹的字符串，用于解释函数的功能、参数、返回值等信息，方便调用者清楚函数的具体作用及细节。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "EbfSdvRLno4cXUxliH0cTfIcnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：args 只是约定俗成的变量名，并不是关键字，这里可以使用任何合法的变量名（如 *data）。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+4*0+10*0*1+5*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G12ndCt6ro07Qax4kjXcD3L4nsf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义与调用语法："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O3ZgdOcmmoNvnax6xKrcauHQn6e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "定义一个函数：计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分(保留1位小数)，并返回。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "PYdQd9X2zoOwkMxurR2c9xHGnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UqHPdpqWPoXrskxHhWfcyk7dnXc": {
+   "type": "page",
+   "children": [
+    "RxV2d3Qh0o5YYLxjX1ncDOjfnqe",
+    "G3qCdneOso9zwwxaWqjcRf0GnSb",
+    "YN02d0C0AoxGOJxcYflcWgR7nng",
+    "XV1tdcuEWoDxGBxE7lscmuyBn2g",
+    "ZM93dCOF2oxNQ9xF6CLcxBtznWd",
+    "FI0HdTgjEomibpxpFmucUQ5fn7f",
+    "G1yxdOEs8obOPmxxmQKcbZsZnXc",
+    "QuxmdSTa0oHTcfxI7DscxLAgnPp",
+    "GNcPdnlZtoblyCx2h5Zc46jPnue",
+    "ILbkdoVXMoOpjzxhuGxcFgOnnZb",
+    "BUS6dVwN0oq1HZxuFjxck41qnUg",
+    "Xps8d25fUoipJ1xOwrOc1B0KnIf",
+    "HbYudE9eHofYQJxf3HWcCOyCn3e",
+    "BTqpdTukdopJuGxw2WucWOdRnib",
+    "F5NVdCBEZoyHP4x8XNVczI1hnvc",
+    "G12ndCt6ro07Qax4kjXcD3L4nsf",
+    "WTihdG9DUohLaYxg8TdcwkLSn5e",
+    "JUwydGSTpoQ9m6xViKsckRxhn4k",
+    "IOjVdKWUbotfbIxptEHcTSRgnOc",
+    "UopFdfUbwo6RQhxPLslcGDyunNb",
+    "OBBcdikewoyiBnxhDr1c9U4nnWc",
+    "PYdQd9X2zoOwkMxurR2c9xHGnFc",
+    "Q5pPdccCWoIMeMx10CycTX2gnEd",
+    "CaCqdEgcloKz4dxblxWcSxqenJe",
+    "VvlzdHWBwoNDDnxB4S5cJWIanxf",
+    "A17vdQJA2o0X1BxbUQ9cscg9nQs",
+    "CscudoobqoWPp9xHGuvcl5KZn5g",
+    "WlwwdgO7bo8CoQxU2Nhc0S9Dnch",
+    "Xi4jdep2NoE1raxGJk7c6I3anEi",
+    "GNZRdQPbWoBC4QxcJIacUTwdn8c",
+    "U5mgdmIxvoTDshx6e1wciYtanJf",
+    "EGz1dsAHgoMdLLxid2ycxaFinmc",
+    "UQnqd0oRKorUaLxPT2xcUBpJnTe",
+    "K9b4dAzc0oNU8vx8a7YcsiCWnxg",
+    "WJ69dHVP0oCufQxejTCcCOOZn1b",
+    "V8wldgMcHoZv2zx9SiNcJHdRnFd",
+    "HUG3dMX3CorjTkx1nbIcMVaHnPd",
+    "SPP5dIBJZodbQHxZ3Z0czVFRnUg",
+    "KKLVdFOezoODQXxA0OmcGntznZg",
+    "IV4Od4IGBoM3oBx6QkecDUAOnDh",
+    "Wji2dI2oCothwexi9yjcWARHnEb",
+    "HmRxdnd9boLbgNx2N98cR7xpnwg",
+    "O3hmdgLdSoObgIxuE22cSCnDnmF",
+    "HN7bdU8NaoJAiUxIIM6cjpqTnfg",
+    "V6nGdwngAoNFsqxbHOecyHXnnMc",
+    "Jr1ddPwa9oRAtVxaMqLcVinJnFf",
+    "PncKdxulOoyDNzxlnjjcLrspnHg",
+    "Lcf7d1hl1odpp2xIJAxcdShUnAd",
+    "ZHSJdd0VIo43U6xHPpscbYkyncb",
+    "O3ZgdOcmmoNvnax6xKrcauHQn6e",
+    "TZwSdAqeeoexKYxU60qcFo5An7d",
+    "U99MdIy1uor3J7x1m3gccQefn5c",
+    "Yh7qdeGuZoRrWExpXWUcH3AenLd",
+    "COvudDgzgoqdbrxpcBDcxIOanSf",
+    "ZAUtdUyTkoCTSexk3aycKW6inth",
+    "PAlRda7ewoecCSxlcITceJgYnid",
+    "IgmCdWDCXoNmYox4ItQclSSxnuc",
+    "VnHvdJT3Ro2AfKx23jkcUX7Bnnd",
+    "HBSZdytcHoZdygxyDpvcA5WonMf",
+    "ByJHd6JkXohHpcxWWoDcVeQBnYd",
+    "BM5HdnnZRoyFoqxo1fac1m8Wnhd",
+    "I2WydabSioJxB7xxI0Rcb5Xtnnf",
+    "JRtCdGZS6o1k5mxyiAlcY2PsnKb",
+    "DnCidDF5yoKQeDxeI6ZcX1SmnQb",
+    "Kru7ds3t9oc0LWxJ0j0cT24Unug",
+    "IweEd6vMLoHjxpxB0rVcm1PInGf",
+    "UKb6doyfzon2gSxblMmcp5frnPd",
+    "MTA3dbgdaopM17xZbb5cRhnGnqb",
+    "W1EPdmgtroRBD1xE7IpclPMSnsc",
+    "GCjUd2tT0oEslExFzYPcWHWnn8z",
+    "MOXldsT2Focf1pxjgfDclWo8nlg",
+    "AurLdjy6ooeQ2oxPAU8c2nhynEb",
+    "U04qdGgjtobuY4xSSUdcdG1Dn2f",
+    "MMmfdyaPKokA0SxPTmQcUxvknsS",
+    "SBgddJealoALFsxT39Lc9c5gnOb",
+    "SWBXdNHIXooC5wxPtyicLY98nKg",
+    "GM8bdvgv0oIsFyxYiMdc5SXknGd",
+    "YAH5dzbYgoZKc5xMFq6c77TInrf",
+    "OgmCdBB1coiERex8w7FcYhIonCb",
+    "AWfIdROLhoyRGhxAGQecvLPPnTg",
+    "NUEJdkUCeorb68xq1UkctIlfnUe",
+    "V5rPdr3qnosPj6x6v8gcZL9snyg",
+    "K4Nhd65oUow9HRxHYb6ciPs6nY9",
+    "JSM9dtUDNom5QPxcOj7cTUx5nwh",
+    "OBhhdANLBov1P7x4x6Bc7fnDnom",
+    "CCa3dZ62coxM91x8OeRcrq4WnMh",
+    "JyBWdXBksoA3K1xwmQ6cBEKOn8c",
+    "JNc5dXXJDoTbUgxsCGdckOZznOc",
+    "Nq5GdJBMNohr9JxQCY0c0KjTnag",
+    "GCehdaseAonbBZxQF0Lc1z5snrh",
+    "Hlq0dugH6oZlMPxbzFYcwnAAnWf",
+    "MW6SdichBoZERLx7cHmc1iBEnUb",
+    "CfVDdXjfSopE0QxqG9Ucuuvrnri",
+    "ZPHzdQVYUonnz8xq3C5cVyxEnwc",
+    "SuQzd30YkoXHKPxMLYvcmn2UnWg",
+    "LtsWdyYDSojWaQxE4qocd6ORnlg",
+    "A2sLdeT3VoYbZdxXAsdckXhVnrg",
+    "DL3zdvPojopU5Jx6rascH1zRnQc",
+    "CYnRd3fqGoU5OnxZVI3cvMWLnXg",
+    "IVB3d1t9koDlL0xdrwBcHOWPnVg",
+    "Nul3dxMSvott5Px9JF3c2RVdnMc",
+    "MEGdd2HkMoFJSVx0lDOcKG0Znog",
+    "IyJQdoBcLoMf7SxeX9Lci58Tnhc",
+    "FIlld1UBYotDZXx2BvZcIpqjnfg",
+    "Va6ldtEXRorJ8Dx7lz4c12HRnqh",
+    "Iuw6d4uM5oIL7cxWJOkcRaUunHb",
+    "OAGFduwSZoMfwZx2oLrcifjFn8c",
+    "TNXPdxYvvocjT4x2lTJcXDnhn3b",
+    "BJpxdfIQaoOeUbxOGMucSbFgnNe",
+    "MEBmdH6hqoFReox9Xt0c67FonHh",
+    "FA9fdZJWVoZAP2xMUvNcW2zInuf",
+    "MwuKdGBH8o9hKCx3s4Xc6D9hn2f",
+    "MbvZd8z4YomJkjxaQ8CczebNncb",
+    "QlQGdLhvCoHXWcxmDLsc3AuonPg",
+    "IZQNd9k4DobtIDxY7z7cK1Rdnuh",
+    "RkOXdg8z3oAaJRxTTtscdxGyn3e",
+    "DKWcdfT4JoIOkOxT5ARcxetfnoJ",
+    "We7rdWHAaon0afxA2Wbc2wE0nlh",
+    "JehFdS1XPobYgMxAfhvcHrcinUc",
+    "Gt0UdU1ELonYiXx9utNcIwu0nkd",
+    "AUbcdua71oli4WxqhIacER0snhg",
+    "We6Zd5jM0obeY7xiXPGcSdstnRH",
+    "EiE0dpuvgoWUfZxP7EkcfJ2hnNk",
+    "SU03doMoGo4eLGxuDFIc7V3TnCy",
+    "UXItd5wfWo1t5KxIAXGcFCYsnsd",
+    "PLRFd5W8iol98qxintSc3VS0nce",
+    "TsyqdRcxVo0JAUxIAsocg26Lni5",
+    "DguLdhEQnoJPVbxcg1lcwX8cnag",
+    "Jub7dqW91owLR6xszgpcIqLCnif",
+    "Rz2LdbuNoodhlkxzBTUcbELdnSg",
+    "NHUJdINLioJs2QxCn1sc6CnDnsg",
+    "ZpYJd1FoXoAy1UxURDEcOzFAnOc",
+    "HTxedW7i8ovG6RxuGC2ceYJvnIb",
+    "B7LddZxWooZqHQxYwYwcNYl1nKS",
+    "J68QdaXJLoqhWjxJMZhcYZvlnMf",
+    "TDmddfFMAokK7wxBiRgc5zMRn6f",
+    "Q2EadgQPCoJGjoxCxDsctfRLn7b",
+    "CHimd5ZRKo70jGx7ZS0c1TXXncd",
+    "ZtjzdMgXEog9sSxmOkWcBn1ynTd",
+    "QTpgdWmKUo0YSpxEBbBcDo7knNg",
+    "K8CCdEJuvoDpTexlP0OcstkBnxd",
+    "XO8sdPZteohHyYxglZacAEYmnvh",
+    "ITVddCl9JoCR1jxI9H6c3m9cn5g",
+    "JoBodjRBcoLfksxo9xtcoC3vnKf",
+    "BPkIdfOzYo0oAzxPx6XcLCOQnIg",
+    "Bkr5drIqloPg6fxiXmtccsKUnLb",
+    "GK60dy9dMoVAJAxcGUackLRwnee",
+    "L6dfdD6LeoMtJWx16L1cAYNqn2e",
+    "VZUydv8h3oeqZOxHzOVcllXSntg",
+    "AymQd3srRok3alxdc9kc6mNCneh",
+    "SqVzdufr2ojl5RxPD2ic0h9ynCe",
+    "Ci6RdRKr5oM2LLxmjD2c0yYBn4s",
+    "G5BPdElyEowAKAxRrJZcrsx3nkg",
+    "Z2HJdywZ0oGWjvxchTJcltOsnfh",
+    "OGCsd6cICoawc8x9IngcUtsXnPd",
+    "M9XDdjH8Oo5m3hxyCHmcGLx7njf",
+    "WH0cdesoeocSEZxSUfdceaKmnwc",
+    "T7g6dlPXqog0ahx3lphcMDYsn4b",
+    "RfQbdtL5HoTfm5xLRR0cL31lnAb",
+    "K5KudiDJDoHbo8xK24ScyMHlnih",
+    "HTIPdGjhgoPrGzxmrJCc6XQNnbd",
+    "Vh0RdJPdeoQ5AxxDf0AcLsEUnId",
+    "IaP8dwYPGoZ8FhxHSRfc5JiCnnf",
+    "CVWcdvsuqomkM1xIOpYcKdvjnLg",
+    "FaYfdtJWuoPHexxbRF8cb1ajnpf",
+    "FHfOdUTKqoV75IxncwwcK2RMnZe",
+    "WKfedhzNOoSvFgxLojDcvEnhn1b",
+    "RvS4dEGF4oQFKWxUnEUcap83nlb",
+    "LgN3dfm0Zod9awxVsvicVFW9nPe",
+    "IxyzdVrlJocMRSxj0arc3dQSnYe",
+    "BWsxdJdBBo8wGqxWimhc6cYyn7e",
+    "Se3TdrQWfoglBlx5Infcl5b8nhx",
+    "SC1Kd2F3jo7K5Fx2hrrcWg7Anzc",
+    "K1Budj8JDoGBmlxPdCScPEsdnjf",
+    "BJGvdZfMPoKwRvxymYpcSnLZnRc",
+    "TEoRdhWJYoUFZ3x4KWRcKJV9nWh",
+    "WZgmdQFqao4P3fxQovccUfgDn9d",
+    "HhlcdBWSgoNGp1xbJKxcCq7gnmc",
+    "IJRtdoF87oKfQRxKBM7cwrskn0f",
+    "A9badcvEGorfn9xqRcgcR7kWnnh",
+    "RG6wdtpztoFcdNxE0tqcWuYGnEe",
+    "DXPJdSZlto9rtZxCMtbcujvRn9e",
+    "Qt9rde7vboV1yrxfuS2cVf3Snhe",
+    "MUydd0pGLoGhc7xDltzcoGyFnrc",
+    "KKJfdsWbMoFIngxpqfhcywkwn3b",
+    "Nyr9d7U1PoQDxQxAxiMcRzyunte",
+    "KfrhdfTJBozH6QxQMPRcOtzFnHd",
+    "XxmGdCA12opfQ9xD8b4cYULEnkh",
+    "VAkTdE2KcoQ1Q6xYQ1IcXEiXnOd",
+    "EeD8dYfbLoCu6axgNTTcWltcnqg",
+    "K4UydYMh1otJeNx51tMcIBw2nrg",
+    "FU5XdwwQMoobDGxQlIhcYaOYnne",
+    "QGnwdwnHxoV2nqxZrZxcoGcdnah",
+    "F2jkd997ooFV2OxuTghcn6LXnad",
+    "LYuldlXfMoamMJxq2F7c3ZMan1g",
+    "LjltdZ4HAoD6WFxA5pzcpEitneb",
+    "DtsydlFHzohej4xtLevcOIyMn5d",
+    "SZPzdRRRdoksfix69EoclZE2nIb",
+    "Mq87dBl4doroK8xcYzvcI1xQnfe",
+    "JtGAdusOboF4r6xyhyscfEHhnHb",
+    "JhNXdH13RoRRyPxeOTicxZLTnDe",
+    "Kv3Bde1Ejo2JcqxjB14cyNPsnof",
+    "Rg8TdNP95oUQjhxWSvBcPgTcnqe",
+    "Vi5Ad8GSvoViGtxZLHSc984Mn3f",
+    "PHEzdqiHVot4ukx6eG4c5dRHnqb",
+    "MuzIdPxBNon2L2xEDWTcmWhCnFg",
+    "CxINd2l1somffMxNJx9c5tyGnza",
+    "TdiMdrikxoELLpxa85bcDLz1nle",
+    "PAgqdMC5eoC54kxctyEcqShCngF",
+    "CVVVdx3NLo7GdoxKDU3cJwUPnsh",
+    "GsL0dprFcowg1bxR2xUciCgKnic",
+    "TKQLdPc4PornPkx4XEIcPYgfnDg",
+    "LIRPdvchCo2TCdxGGKcc0G1mnwg",
+    "IVFVdzcnko6XuxxUNBTcYqYrnze",
+    "RrkvdyvujogNS7xCGavcX3Z5nvh",
+    "TxHydd7RmohlErxABwrcjkE3nnd",
+    "YVKVdsjHzo9LnvxNa6wcGlOGnie",
+    "PCNndxCaxo3f3xxMk18cg31YnZg",
+    "SpT4dGa4KoCiXXxD2yCckaS3nOf",
+    "A8qWd0RjNoAnSYxP5F5cksxhncd",
+    "PHNJdHDTVoiQ7bxfxLxcFiKznZb",
+    "Vv8Ed6PDeoCR16xazAbcvTohnIe",
+    "HLmgdUJIeolmRIx3LRVcDujxnAg",
+    "BMYbd2JamoIrToxmLo6c64dbnyb",
+    "R7bVdk1OroIyKFx7zvUciglcnfW",
+    "DzucdmRXkoC5JBxRS4GcXsclnHc",
+    "GtBsdKfvOo7z62x7K3Occq6HnNd",
+    "CjsJd8PdKoT5PuxAhz8c8WMZnne",
+    "Cuiid1ZptoDjznx8U9hcjjyInfd",
+    "E1t4d8ho0o9ANhxhBbHcUBron6f",
+    "HBKSd9eF3oXkUSxdFpwczljcnGd",
+    "OGB6daaJWo7RDOx9o4qce9l4ngf",
+    "UHQBdkcLGotpzexsUdLc8TGBntf",
+    "ZIX7dzRAwoHctoxpJv2cWvfVndd",
+    "PwlodhuJYouPnyxhEHKc3IYCnBg",
+    "J2DIdLIrGo78yOxuhN9cCqnDnoh",
+    "FA6gdcKExo6VBPxqjCscSJZInSd",
+    "Rqg0db4juofbh6xDu0Mcykxfn6b",
+    "H0Qfd0iPWobENSxMaVGcoW7hnKc",
+    "UFkuduY7qoEk7uxqlHvcvAqlncd",
+    "E8RLdqfvPo8pz7x145Cc9AwLnmc",
+    "WRTIdJZ6yoZnoyxrEeuc2KionLh",
+    "XsEBdFUk6oflunxUROOcul9Dnbe",
+    "AsQJdZlduoqtQqxIaUsctxOrnUd",
+    "Do8UdaOeKop1QcxVfdPcQkVEnCb",
+    "ZPJOdkX26olOIKxVh1CcBE0rnEh",
+    "CwBjdvAphoIqzDxvwI8cfmmtnXb",
+    "Rv0RdlIlCoormOxH2ffcX9JrnGd",
+    "T5sxdnohuoVlpfxpesccCyBlnxb",
+    "NeHjdAxsqoocwhxz56Hcd17Hn6g",
+    "EvTOdY0iNoClYHx3eUPchFH0noe",
+    "QkQld7fsmocD4hxYg74cPKe5nVb",
+    "TlAQddt54oJrLzx7ZQYcNbPUnse",
+    "UvbLdFhERoDrfDx0IFzc1G04nMe",
+    "OxItdKkppov43nxZJD6cVnGVnhe",
+    "MJDudT9GfodPboxt9cScUpIgn8d",
+    "ZviEd02Raobs1Kx4jvgcydKonvg",
+    "HDR3doKS8oW0YxxUAkzcjnlunCf",
+    "Mf3YdE3WdoMZplxEWCac9Oj7n0c",
+    "YZBfdYCA4oOrLUx77yNc2Gp4nML",
+    "UheAdyunfoXR8UxiCEscclbOnve",
+    "AMjFduiSyo3LrtxotRUcpStTned",
+    "OpOldfC79oRcr8xIjb3cNM6VnUe",
+    "MCX8d3xKVoxaYvx0FjucIGqKnpd",
+    "MdqGdAjgfo02r9xH4WNctYienEh",
+    "UoVgd1uxhoGx7fxrzE3cxidkn2f",
+    "L5jNdqlWKoUrthxPzYlcPS5unOc",
+    "I8nMdlu2PoU0UbxOxV0ch9tgn0g",
+    "S5ttdPZD7owzyWxELkccjyaTnCg",
+    "KURKdtMf8oNQYqxjTvfcZ454n2c",
+    "DEyedGSI2o4acRxb3JDc24uNnCf",
+    "RxxSdlyEnotEYmxM3YIcxQc2n9f",
+    "EpfadlrEfo9qBfxV0wOcSwBxnce",
+    "IkT3dfmspoHqb7xUnEIcNU4Hntd",
+    "NE1ndMZwtoZiuQxfarLcgcT9nsc",
+    "AViEdhfYvotuduxFhqCcoSWdntf",
+    "HgCLdaznMouInEx5d1ucxllln0g"
+   ],
+   "align": "",
+   "text": {
+    "0": "第四章-Python-函数"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "V6nGdwngAoNFsqxbHOecyHXnnMc": {
+   "type": "bullet",
+   "children": [
+    "S4MJdZdx7o0PFVx6ZarccQDsn5c",
+    "ZnrBdDEQAotQR2xyh4YcTSKxnlc",
+    "Efn7dYtOdo9VnFxCDFZcVaAQnbf",
+    "MUZXd7eNfoUPj5xOJmvct0ybnzh",
+    "ECp6dAtVtodJpDxQXFxcClUBnCh",
+    "Y3KkdKIBdoVDrNxuWbxckKxOn7g",
+    "FFSDdROIkoe8mHx9I3Wc0bHwnsg"
+   ],
+   "align": "",
+   "text": {
+    "0": "执行流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GCehdaseAonbBZxQF0Lc1z5snrh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef reg_stu(name, age, gender, city='北京'):\n    print(f\"注册成功,姓名:{name}, 年龄:{age}, 性别:{gender}, 城市:{city}\")\n    return {\"name\": name, \"age\": age, \"gender\": gender, \"city\": city}\n\n# 调用函数\nstu = reg_stu(\"张三\", 18, \"男\")\nprint(stu)\nstu = reg_stu(\"赵四\", 22, \"男\", \"深圳\")\nprint(stu)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+4*0*3+7*0+k*0*4+5*0*5*4+4*0|1+3*0*6*1+4*0*2+5*0+1*0*5+a*0*2+1*0+4*0*2+3*0*5+3*0*2+1*0+3*0*2+3*0*5+3*0*2+1*0+6*0*2+3*0*5+3*0*2+1*0+4*0*2+1*0*5+1*0|1+2*0+4*0*2+7*0+1*0*5+6*0+8*0*5+5*0+7*0*5+8*0+a*0*5+6*0|2+9*0*1+6*0|1+1*0+e*0*5+4*0+2*0*3+2*0+2*0*5+3*0|1+2*0*2+5*0|1+6*0+e*0*5+4*0+2*0*3+2*0+2*0*5+3*0+2*0*5+4*0|1+2*0*2+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "6": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ILbkdoVXMoOpjzxhuGxcFgOnnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只不过这些函数，并不是我们自己定义的，而是Python内部定义的，我们也将其称之为内置函数。那既然python内部都已经定好了，我们就可以直接调用使用了。 "
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "ZNwCdvgiWoSz8ExfqrqcSwJfnKe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "函数定义时，并不会执行，只有在调用函数时，函数体的逻辑才会运行"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "QY3mdxxCDoD0K5xjkp8cykL5nnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZM93dCOF2oxNQ9xF6CLcxBtznWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这就好比我们买了一个手机，手机中是不有很多的功能，而这些功能在手机中已经集成好了，就比如 打电话、发短信、拍照 等等，那就拿打电话这个功能来说，手机中已经集成好了，我们要想打电话，直接打开手机拨号，然后双方是不就可以通话了。 "
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "DguLdhEQnoJPVbxcg1lcwX8cnag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EGz1dsAHgoMdLLxid2ycxaFinmc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数3: 计算圆的面积, 周长 -- 半径 ----> 如果返回值有多个, 多个返回值之间逗号分隔 ---> 多个返回值会封装到元组之中\ndef circle_area_len(r):\n    return round(3.14 * r * r, 1), round(2 * 3.14 * r, 1)\n\nal = circle_area_len(10)\nprint(al)\nprint(type(al))\n\narea, length = circle_area_len(10) # 解包\nprint(area)\nprint(length)"
+   },
+   "runs": {
+    "0": "*0*1+1y*0|2+p*0*1+4*0|6+2z*0+z*0*1+4*0|2+d*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KKLVdFOezoODQXxA0OmcGntznZg": {
+   "type": "callout",
+   "children": [
+    "PKt1dyPgRoNCpFxKL7Pc7hY6nme"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "HN7bdU8NaoJAiUxIIM6cjpqTnfg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数的嵌套调用\ndef function_a():\n    print(\"a ... before\")\n    function_b()\n    print(\"a ... after\")\n\ndef function_b():\n    print(\"b ... before\")\n    function_c()\n    print(\"b ... after\")\n\ndef function_c():\n    print(\"c ...\")\n\nfunction_a()\n\nprint(\"函数调用完毕 ~\")"
+   },
+   "runs": {
+    "0": "*0*1+9*0|g+6b*0+h"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HTxedW7i8ovG6RxuGC2ceYJvnIb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义匿名函数\nlambda 参数列表 : 函数体"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0*2*3+6*0*3+b"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(205,178,250,0.7)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IOjVdKWUbotfbIxptEHcTSRgnOc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef out_line():\n    print('---------------------------')\n\n# 调用函数\nout_line()"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+3*0|3+1j*0*1+6*0|1+1*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OAGFduwSZoMfwZx2oLrcifjFn8c": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "不定长位置参数（*args）"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "OgmCdBB1coiERex8w7FcYhIonCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A17vdQJA2o0X1BxbUQ9cscg9nQs": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "形参（形式参数）：函数定义时括号里的参数，只能在函数内使用（局部变量）"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "G0zPdls3Zo1D99xYGJpcfgRJnAu": {
+   "type": "table_cell",
+   "children": [
+    "VzyKdP3YEopQhDxyDzycbNWnnBd"
+   ]
+  },
+  "Gt0UdU1ELonYiXx9utNcIwu0nkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PAlRda7ewoecCSxlcITceJgYnid": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据作用范围的不同，常见的变量作用域分为两类：全局变量 和 局部变量。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "Rz2LdbuNoodhlkxzBTUcbELdnSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "匿名函数指的是没有名称的函数，需要通过lambda表达式来声明函数，可以简化简单函数的编写（单行表达式）。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "BPkIdfOzYo0oAzxPx6XcLCOQnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JoBodjRBcoLfksxo9xtcoC3vnKf": {
+   "type": "callout",
+   "children": [
+    "AToNdpi9mo1QUtxrVuxcNdiBnKd",
+    "YuaTdzntDoOFPExxc8pcQFlznUg",
+    "SJzud9TezojBPdx8yHccqApinko"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "LIQWdKc7Io0qVhxOIjscbEqvn2f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ":return：描述函数的返回值"
+   },
+   "runs": {
+    "0": "*0*1+7*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JNc5dXXJDoTbUgxsCGdckOZznOc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "默认参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "VnHvdJT3Ro2AfKx23jkcUX7Bnnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZEfYdO5J0ogSElxvFbtcHePTnlc": {
+   "type": "table_cell",
+   "children": [
+    "UXGKdoVvuots59xVAKUct1ianyn"
+   ]
+  },
+  "JUNRdJ2iaoqDETx8gyxcnUJpnde": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数是可以定义多个返回值的，多个返回值会封装到一个元组中。"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "N1qrdwDgiofjamxGQtscsXlxnzd": {
+   "type": "image",
+   "align": "left",
+   "src": "76708917a43dd7448a24d52a.webp",
+   "width": 788,
+   "height": 511,
+   "caption": {}
+  },
+  "F5NVdCBEZoyHP4x8XNVczI1hnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数是组织好的、可重复使用的，用来实现特定功能的代码片段。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FA9fdZJWVoZAP2xMUvNcW2zInuf": {
+   "type": "callout",
+   "children": [
+    "EbfSdvRLno4cXUxliH0cTfIcnNf"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "HUG3dMX3CorjTkx1nbIcMVaHnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DL3zdvPojopU5Jx6rascH1zRnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好的，讲解完了函数的传参方式、默认参数之后，接下来，我们再思考一个需求：定义一个函数，根据传入的数据，计算这批数据中的最小值、最大值、平均值。"
+   },
+   "runs": {
+    "0": "*0+10*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Ff14d2BijoL2ozxErJvcyYAon4g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "局部变量：在函数、推导式内部定义的变量，称之为局部变量，只能在该函数内部使用，外部无法访问(执行完毕后，会自动销毁其内部局部变量) 。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VzyKdP3YEopQhDxyDzycbNWnnBd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CfVDdXjfSopE0QxqG9Ucuuvrnri": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如如下代码中，设置了多个默认参数："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "FI0HdTgjEomibpxpFmucUQ5fn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那下一次，我再想打电话，还是直接拿起手机拨号，是不就可以了。那这个与函数是非常类似的，都是提前组织好的，可以重复使用的，用来实现特定功能的。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "UXItd5wfWo1t5KxIAXGcFCYsnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UopFdfUbwo6RQhxPLslcGDyunNb": {
+   "type": "callout",
+   "children": [
+    "I54MdR6BqoOGtixVtLmcI9v5nWg"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "AToNdpi9mo1QUtxrVuxcNdiBnKd": {
+   "type": "ordered",
+   "children": [
+    "L3dGdMOByo6NMYxUw0tcTAW5nlc",
+    "XuMYdpWiNoA26ExUKioctnB2nEc"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "命名函数与匿名函数的选择？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BJpxdfIQaoOeUbxOGMucSbFgnNe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef calc_data(*args):\n    min_data = min(args)\n    max_data = max(args)\n    avg_data = sum(args) / len(args)\n    return min_data, max_data, round(avg_data,1)\n\n# 调用函数\ndata = calc_data(10, 20, 30, 40, 50, 60, 70, 80, 90, 100)\nprint(data)\n\n data = calc_data(100, 200, 300, 400, 500)\nprint(data)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+4*0*3+9*0+1*0*4+5*0|1+3*0*5*1+4*0+b*0*2+3*0|1+7*0+f*0*2+3*0|1+7*0+f*0*2+3*0+9*0*2+3*0|1+7*0+4*0*2+7*0+k*0*2+5*0|2+e*0*1+6*0|1+1*0+h*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+2*0*6+2*0*3*6+3*0|1+2*0*2+5*0|2+8*0+i*0*3*6+3*0*6+2*0*3*6+3*0*6+2*0*3*6+3*0*6+2*0*3*6+3*0*6+2*0*3*6+3*0|1+2*0*2+5*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgb(98,210,86)"
+    ],
+    "5": [
+     "italic",
+     "true"
+    ],
+    "6": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CXaWdv31pojwSKx1ADpcvtPDnuf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "*args 与 **kwargs 的应用场景?"
+   },
+   "runs": {
+    "0": "*0*1*2+5*0*1+3*0*1*2+8*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SlyEdPbqXoo8oQxMS6fc6yZvn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "C5fIdgrGboPBiExEOYGcRjSQnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：kwargs只是约定俗成的变量名，并不是关键字，这里可以使用任何合法的变量名（如 **options）。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+6*0+z*0*1+9*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JehFdS1XPobYgMxAfhvcHrcinUc": {
+   "type": "callout",
+   "children": [
+    "VapfdOcYhoztVZxugDbcAJO2nMd",
+    "Ka56dTsCdoHSqFxgWiYctur0nbc",
+    "Jf1fdl8DYoh1JnxZ2eacWPoGnUd",
+    "RtlRdtY2poTO23xUUaccnRWQnbb",
+    "P23OdlpMpozHt9xtYJAcS4FknNe",
+    "KwnSderYHoMViexw3JfcEEdUnLh",
+    "ONjEdgDNBoMOj6xZCtkc5b8unHf",
+    "GmKwdM3MroFCUtx4cThcV2aWn5f",
+    "CXaWdv31pojwSKx1ADpcvtPDnuf",
+    "KFBfds7xiogXN0xggFdcTth8nfd",
+    "EG0sdDulKo9S19xZtNRc2muWnkF"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "L3dGdMOByo6NMYxUw0tcTAW5nlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "建议使用匿名函数的情况：函数逻辑简单，只在一个地方调用（常作为高阶函数的参数）"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "J68QdaXJLoqhWjxJMZhcYZvlnMf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def out_line():\n    print('-------------------------')\n\ndef add(x, y):\n    return x + y\n\nout_line()\nprint(add(10, 20))"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+8*0|1+4*0+4*0*1+5*0+1*0*3+r*0|2+3*0*1+4*0*2+3*0|1+8*0+4*0*1+7*0|3+i*0*1+5*0+5*0*2+2*0+2*0*2+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JyBWdXBksoA3K1xwmQ6cBEKOn8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S4MJdZdx7o0PFVx6ZarccQDsn5c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用 function_a() 函数，输出 \"a ... before\" "
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+6*0*2+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "BTqpdTukdopJuGxw2WucWOdRnib": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "定义"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "CYnRd3fqGoU5OnxZVI3cvMWLnXg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef calc_data(参数列表):\n    ......"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+4*0*3+9*0|1+8*0*4*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PncKdxulOoyDNzxlnjjcLrspnHg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "定义一个函数：计算传入的字符串中元音字母的个数（元音字母为 aeiouAEIOU）。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "SuQzd30YkoXHKPxMLYvcmn2UnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GmKwdM3MroFCUtx4cThcV2aWn5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IVB3d1t9koDlL0xdrwBcHOWPnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那问题是，在定义calc_data函数时，参数列表中，我们要定义多少个参数呢 ？ "
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Iuw6d4uM5oIL7cxWJOkcRaUunHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QuxmdSTa0oHTcfxI7DscxLAgnPp": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实，对于函数，我们之前其实一直都在使用的，比如我们前面讲解的输入(input)、输出(print)、数据类型转换(int、float)时，都用到了函数。如下："
+   },
+   "runs": {
+    "0": "*0+z*0*1+5*0+5*0*1+5*0+9*0*1+3*0+1*0*1+5*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UKb6doyfzon2gSxblMmcp5frnPd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 全局变量 : 在函数外部 或 函数的内部都是可以访问的 ;\ntax_rate = 0.05\n\n# 定义函数\ndef cal_tax(total_price):\n    global tax_rate  # 告诉Python解释器, 函数中使用的是全局变量 tax_rate\n    tax_rate = 0.08  # 修改全局变量的值\n    if total_price > 10000:\n        tax = total_price * tax_rate\n    elif total_price >= 5000:\n        tax = total_price * tax_rate * 0.8\n    else:\n        tax = 0\n    return  tax\n\nmy_tax = cal_tax(10000)\nprint(f\"税前价格: 10000, 税: {my_tax}\")\nprint(tax_rate)"
+   },
+   "runs": {
+    "0": "*0*1+v*0|3+i*0*1+6*0|2+r*0+4*0*2+1g*0|c+7l*0+f"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F30ldNVb5oJksExu8YSc5cJYnOW": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "尽量避免在函数中使用全局变量，因为会使代码难以维护和调试"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "MUZXd7eNfoUPj5xOJmvct0ybnzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function_c()函数执行完毕后，再执行function_b()函数的后半部分，输出 \"b ... after\""
+   },
+   "runs": {
+    "0": "*0*1+c*0+b*0*1+c*0+a*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "MwaQdfboWoT4WMxZwAYcijEEnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "考虑使用函数参数和返回值来传递数据，而不是依赖全局变量"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "B8XvdGT40o5ZCkxwAdEc47vPnhc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数2: 计算长方形的面积 -- 长, 宽\ndef rectangle_area(l,w):\n    \"\"\"\n    根据长方形的长度和宽度, 计算长方形的面积\n    :param l: 长度\n    :param w: 宽度\n    :return: 长方形的面积\n    \"\"\"\n    area = l * w\n    return area\n\nprint(rectangle_area(20, 10))\nhelp(rectangle_area)"
+   },
+   "runs": {
+    "0": "*0*1+n*0|2+q*0+4*0*1+3*0|1+1*0*1+p*0|1+1*0*1+g*0|1+1*0*1+g*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|4+1o*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MEBmdH6hqoFReox9Xt0c67FonHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不定长位置参数的写法 *args ，传递的所有匹配的位置参数都会被 args 变量收集，这些参数会合并封装为一个元组tuple中，args是元组类型（注意并不会封装关键字参数）。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+5*0+i*0*1+4*0+r*0*1+4*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZtjzdMgXEog9sSxmOkWcBn1ynTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CymWdppSfoHzlMxfUDYcSarKn7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可读性差、易出错、维护难"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JDORd7ksbo73FGxHiMRcAGPvnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "函数必须先定义，在调用"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "ZnrBdDEQAotQR2xyh4YcTSKxnlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用 function_b()函数，输出 \"b ... before\""
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+6*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Dr7Cddk6monfo9xAcdzcohRYnqb": {
+   "type": "table_cell",
+   "children": [
+    "LdCYdpEd2opgVoxqCnpcwmM7nbh"
+   ]
+  },
+  "F36mdMF0aokHm4xhR15cumWznKs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "s = calc(87, 68, 92, 85)"
+   },
+   "runs": {
+    "0": "*0*1+9*0*1*2+2*0*1+2*0*1*2+2*0*1+2*0*1*2+2*0*1+2*0*1*2+2*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "KFBfds7xiogXN0xggFdcTth8nfd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "*args 适用于处理数量不确定的数据"
+   },
+   "runs": {
+    "0": "*0*1+5*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pn2Hd9nxVozuJAxKvlRc2im9nqe": {
+   "type": "bullet",
+   "children": [
+    "Kf1kdXCKboIOQBxOdFJcERRWnIk"
+   ],
+   "align": "",
+   "text": {
+    "0": "方式二：在pycharm中，鼠标悬浮在函数上，自动展示（推荐）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "TnWzde2LsowYkFxiiIocYq0RnER": {
+   "type": "table_cell",
+   "children": [
+    "WwKVd5YpsozSmHxHgkMcAHsWnMT"
+   ]
+  },
+  "WlwwdgO7bo8CoQxU2Nhc0S9Dnch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BM5HdnnZRoyFoqxo1fac1m8Wnhd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HBSZdytcHoZdygxyDpvcA5WonMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们在执行Python代码时，对应的优先级顺序为：优先在当前作用域范围内查找，如果未查找到，再到上一层作用域查询 。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "K9b4dAzc0oNU8vx8a7YcsiCWnxg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "函数说明文档"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "P23OdlpMpozHt9xtYJAcS4FknNe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "不定长参数的分类？"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SU03doMoGo4eLGxuDFIc7V3TnCy": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def calc_score(score_list): # 参数 是 list 列表类型\n    max_s = max(score_list)\n    min_s = min(score_list)\n    avg_s = round(sum(score_list) / len(score_list), 1)\n    return max_s, min_s, avg_s\n\ns_list = [589, 609, 605, 643, 677, 455, 477, 489, 503]\n max_score, min_score, avg_score = calc_score(s_list)"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+a*0|1+v*0*3*4+4*0+8*0*1+3*0|1+d*0+c*0*1+3*0|1+d*0+c*0*1+5*0+1*0*1+3*0+f*0*1+3*0+e*0*2+1*0|1+2*0+4*0*1+7*0|2+l*0+a*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0+2*0*2+3*0|1+2*0+1h"
+   },
+   "styles": {
+    "4": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "3": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UQnqd0oRKorUaLxPT2xcUBpJnTe": {
+   "type": "callout",
+   "children": [
+    "SlyEdPbqXoo8oQxMS6fc6yZvn9d",
+    "FbiXdf71SokZU7xHEYTcCWBbnBh",
+    "RW5Rdp5CCozIU1xR8ohcFvUonue",
+    "JUNRdJ2iaoqDETx8gyxcnUJpnde"
+   ],
+   "emoji_value": "1f514",
+   "align": "left"
+  },
+  "WKUydsLrZoqB7yx4GToc4V4Qnjf": {
+   "type": "table_cell",
+   "children": [
+    "CymWdppSfoHzlMxfUDYcSarKn7c"
+   ]
+  },
+  "Y3KkdKIBdoVDrNxuWbxckKxOn7g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "function_a()函数执行完毕"
+   },
+   "runs": {
+    "0": "*0*1+c*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CHimd5ZRKo70jGx7ZS0c1TXXncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：匿名函数中必须是一个表达式，会自动将表达式的运行结果作为返回值。如果执行的是 print() 这类无返回值的操作，lambda 会返回 None。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+5*0*1+8*0+1o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Efn7dYtOdo9VnFxCDFZcVaAQnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用 function_c()函数，输出 \"c ...\""
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+6*0*2+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "NUEJdkUCeorb68xq1UkctIlfnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 关键字参数：调用函数时以函数定义时形参名称作为关键字，以 \"键=值\" 的形式来传递参数(不要求顺序)。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z5WYdwTlnoNd52xDVYbcnu4Fnue": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "位置参数"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZAUtdUyTkoCTSexk3aycKW6inth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "变量的作用域指的是变量的作用范围，也就是说这个变量，在哪里可以使用，在哪儿不可以使用。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "AUbcdua71oli4WxqhIacER0snhg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "参数类型"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "TZwSdAqeeoexKYxU60qcFo5An7d": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例2: 定义一个函数：计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分(保留1位小数)，并返回。\ndef calc_score(score_list):\n    \"\"\"\n    计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分\n    :param score_list: 分数列表\n    :return: 最高分, 最低分, 平均分\n    \"\"\"\n    max_s = max(score_list)\n    min_s = min(score_list)\n    avg_s = round(sum(score_list) / len(score_list), 1)\n    return max_s, min_s, avg_s\n\ns_list = [589, 609, 605, 643, 677, 455, 477, 489, 503]\nmax_score, min_score, avg_score = calc_score(s_list)\nprint(\"最高分: \", max_score)\nprint(\"最低分: \", min_score)\nprint(\"平均分: \", avg_score)"
+   },
+   "runs": {
+    "0": "*0*1+1l*0|2+t*0+4*0*1+3*0|1+1*0*1+y*0|1+1*0*1+r*0|1+1*0*1+q*0|1+1*0*1+7*0|1+1*0*1+4*0|9+8c*0+p"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WTihdG9DUohLaYxg8TdcwkLSn5e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef 函数名(参数列表):\n    函数体\n    ......\n    return 返回值\n\n# 调用函数\n函数名(参数)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+3*0|3+v*0+4*0*2+6*0|2+6*0*1+6*0|1+1*0+7"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XuMYdpWiNoA26ExUKioctnB2nEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "建议使用命名函数的情况：函数逻辑复杂，需要多步操作，需要多个地方重复使用或需要加文档说明的场景"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "Yh7qdeGuZoRrWExpXWUcH3AenLd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "变量作用域"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "KMnvdBLkeoDwDnxu4NhczdMqnLc": {
+   "type": "table_cell",
+   "children": [
+    "ZVbedeIU8otH0gxMCRhcPd5onwe"
+   ]
+  },
+  "SWBXdNHIXooC5wxPtyicLY98nKg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1). 位置参数：调用函数时根据函数定义时的位置来传递参数。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VvlzdHWBwoNDDnxB4S5cJWIanxf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef 函数名(形参列表):\n    函数体\n    ......\n    return 返回值\n\n# 调用函数\n函数名(实参)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*2+3*0+5*0*3+4*0|3+m*0+4*0*2+6*0|2+6*0*1+6*0|1+1*0+4*0*4+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PLRFd5W8iol98qxintSc3VS0nce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特殊参数，比如：函数。 也就是说，我们是可以把一个函数作为参数，在调用另一个函数时，将其传递进入。比如："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "YNRndpRs5oZ6o9xvuSTcvn2Kn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在基于global声明全局变量时，要先声明，再使用。"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "IV4Od4IGBoM3oBx6QkecDUAOnDh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "嵌套调用"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "M0YodSPssoz95IxPXIPc4aDvnwc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "优点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OBhhdANLBov1P7x4x6Bc7fnDnom": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那针对于这两种传参方式，都可以完成参数传递，那我们在项目开发中，到底应该使用哪种方式呢？ 接下来，我们就通过一张表格对比一下："
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "V8wldgMcHoZv2zx9SiNcJHdRnFd": {
+   "type": "bullet",
+   "children": [
+    "B8XvdGT40o5ZCkxwAdEc47vPnhc",
+    "EoUndpaKZo99ayxT7BycE6WPnhh",
+    "LIQWdKc7Io0qVhxOIjscbEqvn2f"
+   ],
+   "align": "",
+   "text": {
+    "0": "样例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CNJ8dLtXso9D2yxCXDqc9eNjnUf": {
+   "type": "table_cell",
+   "children": [
+    "M0YodSPssoz95IxPXIPc4aDvnwc"
+   ]
+  },
+  "LtsWdyYDSojWaQxE4qocd6ORnlg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "不定长参数"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "MbvZd8z4YomJkjxaQ8CczebNncb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "不定长关键字参数（**kwargs）"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Zdj4dzXMVoI3LIxlZtlcT9nAnPY": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "场景"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RkOXdg8z3oAaJRxTTtscdxGyn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不定长关键字参数的写法是 **kwargs，传递的参数是以 \"键=值\" 形式传递的关键字参数，这些 \"键=值\" 参数都会被kwargs接收，并合并封装为一个字典类型 。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+8*0+9*0*1+5*0+f*0*1+5*0+6*0*1+6*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YAH5dzbYgoZKc5xMFq6c77TInrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：调用函数时参数顺序与定义函数时参数顺序完全一致。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "ZPHzdQVYUonnz8xq3C5cVyxEnwc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义函数\ndef reg_stu(name, age, gender=\"男\", city=\"北京\"):\n    print(f\"注册成功, 姓名: {name}, 年龄: {age}, 性别: {gender}, 城市: {city}\")\n    return {\"name\": name, \"age\": age, \"gender\": gender, \"city\": city}\n\n# 调用函数\nstu = reg_stu(\"王林\", 20)\nprint(stu)\n\nstu = reg_stu(\"李慕婉\", 18, \"女\")\nprint(stu)\n\nstu = reg_stu(\"韩立\", 22, city=\"上海\")\nprint(stu)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0+n*0*2+l*0|4+3y*0*1+6*0|8+36*0+a"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ByJHd6JkXohHpcxWWoDcVeQBnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就意味着，当我们在调用 cal_tax(1000) 这个函数的时候，用到 tax_rate 这个变量，那这个变量优先使用的是在函数内部所定义的这个局部变量 tax_rate = 0.08，而并非全局变量； 而如果在函数内部并未定义这个局部变量，此时才会使用全局变量 tax_rate 。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+d*0+c*0*1+8*0+x*0*1+f*0+14*0*1+8*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "COvudDgzgoqdbrxpcBDcxIOanSf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "OBBcdikewoyiBnxhDr1c9U4nnWc": {
+   "type": "callout",
+   "children": [
+    "NNMvd4mnJoWUe2xyExic2rpcnxd",
+    "JDORd7ksbo73FGxHiMRcAGPvnhh",
+    "ZNwCdvgiWoSz8ExfqrqcSwJfnKe",
+    "F7pAdY34moNTTqx82nxcF9A2nTc"
+   ],
+   "emoji_value": "1f514",
+   "align": "left"
+  },
+  "Bcgvdj870orEcmxBkjacCd1KnMg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "功能名"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "G5BPdElyEowAKAxRrJZcrsx3nkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述案例中，我们定义了一个函数 jc ，用来根据传入的整数数字，计算该数字对应的阶乘的。 但是目前其实我们在编写代码调用 jc 函数的时候，即使我们传入的是一个字符串 str ，或者一个布尔类型 bool ，开发工具也不会有任何的提示，但是最终运行的时候，肯定会报错。 "
+   },
+   "runs": {
+    "0": "*0+g*0*1+2*0+17*0*1+2*0+l*0*1+3*0+b*0*1+4*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Oj18debI0oaYMsxCCIzctvJBnyg": {
+   "type": "table_cell",
+   "children": [
+    "V1uodQXYEonpuYxMsicczZSEnid"
+   ]
+  },
+  "TKQLdPc4PornPkx4XEIcPYgfnDg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "session.py 主要定义项目会话操作"
+   },
+   "runs": {
+    "0": "*0*1*2*3+a*0+b"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XsEBdFUk6oflunxUROOcul9Dnbe": {
+   "type": "image",
+   "align": "left",
+   "src": "86e827440455794bd9e5182f.webp",
+   "width": 1296,
+   "height": 545,
+   "caption": {}
+  },
+  "EeD8dYfbLoCu6axgNTTcWltcnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 在另外一个python文件 main.py 中，我们要想调用 circle_area  或 circle_len 函数怎么办，能直接调用吗？ 是无法调用的，因为在 main.py 文件中并没有定义这两个函数。"
+   },
+   "runs": {
+    "0": "*0+w*0*1*2+b*0+4*0*1*2+a*0+q*0*1*2+7*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "SpT4dGa4KoCiXXxD2yCckaS3nOf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 常量(不会发生变化的数据 ; 常量的名称为全部大写)\nPI = 3.1415926\nNAME = \"黑马程序员\"\n\n# 函数\ndef log_separator1():\n    print(\"- \" * 30) # \"- \"重复输出30次\n\ndef log_separator2():\n    print(\"+ \" * 30)\n\ndef log_separator3():\n    print(\"# \" * 30)\n\ndef log_separator4():\n    print(\"* \" * 30)"
+   },
+   "runs": {
+    "0": "*0*1+s*0|4+w*0*1+4*0|2+n*0+l*0*1+d*0|9+34*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BMYbd2JamoIrToxmLo6c64dbnyb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 导入自定义模块中的功能\nfrom my_fun import log_separator1,log_separator3,PI,NAME\n\n# 使用模块中的功能\nprint(PI)\nprint(NAME)\n\nlog_separator1()\nlog_separator3()"
+   },
+   "runs": {
+    "0": "*0*1+d*0|3+1n*0*1+a*0|5+15*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JsutdW24EoyCCQxc6sOcsvk2n7e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "功能名"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "NdoAdMvhJobuJfxUK70cO7LDnlf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FJ94dOhuLoBTOnxfXeqcIz9ynFb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提前发现代码潜在问题"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Mq87dBl4doroK8xcYzvcI1xQnfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在项目开发中，如果我们需要用到这些模块，可以直接将其导入进来就可以直接使用了。比如："
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "CVVVdx3NLo7GdoxKDU3cJwUPnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们在开发一些复杂的项目时，为了让项目结构更清晰，更便于项目的管理维护 以及 代码的复用，通常会将一个项目拆分为若干个模块。每个模块负责不同的职责，比如像如下这样："
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "HhlcdBWSgoNGp1xbJKxcCq7gnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HrDadSPy7okpivxmkNFcmbG2nMb": {
+   "type": "table_cell",
+   "children": [
+    "VF6idUJW3oxep3xqSn1cGksCnPf"
+   ]
+  },
+  "WZgmdQFqao4P3fxQovccUfgDn9d": {
+   "type": "image",
+   "align": "left",
+   "src": "183a50562d389c71abf00a22.webp",
+   "width": 1191,
+   "height": 483,
+   "caption": {}
+  },
+  "FyNEdSWv6ouG4uxvXqHcaE1MnA0": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "5的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "HTIPdGjhgoPrGzxmrJCc6XQNnbd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义变量\na = 695\nscore = 98.5\nhobby = \"Python\"\nflag = True\npic = None\n\nnames = [\"A\", \"C\", \"E\"]\nphones = {\"13309091111\", \"15209109121\"}\noptions = {\"count\": 0, \"total\": 0}\ngoods = (\"手机\", 5999, 1)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0+4*0*2+3*0|1+1*0+8*0*2+4*0|1+1*0+8*0*3+8*0|4+p*0+9*0*3+3*0+2*0*3+3*0+2*0*3+3*0|1+2*0+a*0*3+d*0+2*0*3+d*0|1+2*0+b*0*3+7*0+5*0*3+7*0|1+5*0+9*0*3+4*0+2*0*2+4*0+2*0*2+1*0+1"
+   },
+   "styles": {
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LgN3dfm0Zod9awxVsvicVFW9nPe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类型推断是指Python解释器自动推断出变量、表达式或函数返回值的数据类型的能力，而无需开发者显式声明。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "Q62ldhUnyo69Agx06P4cRzownWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：Python是动态类型语言，添加的类型注解只是提示，并不是强制约束!!!"
+   },
+   "runs": {
+    "0": "*0*1*2+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "IJRtdoF87oKfQRxKBM7cwrskn0f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "样例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XqYTd8exnoabAmxQPHbchVyjnxg": {
+   "type": "table_cell",
+   "children": [
+    "U6ftdDAJqoFg6KxI9tkcITA9nAg"
+   ]
+  },
+  "J2DIdLIrGo78yOxuhN9cCqnDnoh": {
+   "type": "callout",
+   "children": [
+    "AM6IdVhGGoblvCxHJFtcMs32nFh",
+    "PB8GdDZn1olF9nxhpggclVmMnGg",
+    "LPzcdt9fsofzwWxQS7Lcq8EcnzL"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "TdiMdrikxoELLpxa85bcDLz1nle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UldPdALyMo6lAwxrkQdchoZwnsd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：在对变量进行直接赋值，或者涉及到变量的运算、容器的推导等场景时，解释器会自动推导出变量的类型 ，此时无需再指定变量的类型。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AO0UduwOLox7oVxWpCqcDIlNn0g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "BJGvdZfMPoKwRvxymYpcSnLZnRc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "函数类型注解"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "E1t4d8ho0o9ANhxhBbHcUBron6f": {
+   "type": "callout",
+   "children": [
+    "D6RIdsDZ5oOFURxNDKqcNOHanHb"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "KjYud90YCoegpuxkI5IctJbPnNh": {
+   "type": "table_cell",
+   "children": [
+    "IwTfdOvWTovfbJx83FzcG4dDnNc"
+   ]
+  },
+  "NwTQdSAvhojjt1xgkAlcb6DbnKz": {
+   "type": "table_cell",
+   "children": [
+    "XJ80d1715on4ezxpuVrcJweYnAQ"
+   ]
+  },
+  "Y1tvdqQXioymIJxZ8tRc7X0fn6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更准确的代码自动提示"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "IpzWd9w0Ioi1ZaxwQ2YcE39Ynxh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "if __name__ == \"__main__\""
+   },
+   "runs": {
+    "0": "*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NxOgdklv1o1uKix6T5kczNm0nB8": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   random import *"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "ORYkdRRwkoU8enxPBjDcpAqen1d": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "导入形式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U6ftdDAJqoFg6KxI9tkcITA9nAg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   random import randint,choice "
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Nyr9d7U1PoQDxQxAxiMcRzyunte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SOLNdpYW8o3rzXxcxGucOnSEnFb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "7 * 6!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "KkQzdTJDgo9f2PxOZyHchsojnmc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "1的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "VZUydv8h3oeqZOxHzOVcllXSntg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WBYXdmCwUon2SYxar7XctmtqnQf": {
+   "type": "ordered",
+   "children": [
+    "TzbkdhUkxor6ZOxXpFtciwjJnwf"
+   ],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "类型注解的写法？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "SqVzdufr2ojl5RxPD2ic0h9ynCe": {
+   "type": "callout",
+   "children": [
+    "L3thdoCRFoy45bxUGlccqFa4n0e"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "HLmgdUJIeolmRIx3LRVcDujxnAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "或者也可以导入模块中的功能。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VlV2d7A65olbPdxJwvOconeWnDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EZ7idZruuoZbLQxJJ8IcdvwTn9b": {
+   "type": "table_cell",
+   "children": [
+    "EcnGdXIrAofCjrxsO2Cc9cvYnMf"
+   ]
+  },
+  "JtGAdusOboF4r6xyhyscfEHhnHb": {
+   "type": "image",
+   "align": "left",
+   "src": "3f7138b71d015354b3967b48.webp",
+   "width": 1844,
+   "height": 787,
+   "caption": {}
+  },
+  "DPNqdRbp0o6OtyxFEtbcdeZinLc": {
+   "type": "table_cell",
+   "children": [
+    "EvEndZOv1ofaQXxrVrRcSzdFnJh"
+   ]
+  },
+  "V1uodQXYEonpuYxMsicczZSEnid": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "8 * 7 * 6 * 5 * 4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "DJPJdxJKFo1ypSxVGRJc4CJfnIb": {
+   "type": "table_cell",
+   "children": [
+    "KFXKdKSykoNNp9xRtPHc9syJnud"
+   ]
+  },
+  "E8RLdqfvPo8pz7x145Cc9AwLnmc": {
+   "type": "image",
+   "align": "left",
+   "src": "8a3631e1eb3478f92293f587.webp",
+   "width": 1310,
+   "height": 731,
+   "caption": {}
+  },
+  "JBPHdFAvboH317xBokDcm0RgnOf": {
+   "type": "table_cell",
+   "children": [
+    "KBZpdaqjboC4JFxsmPPcSiHvnTc"
+   ]
+  },
+  "PHEzdqiHVot4ukx6eG4c5dRHnqb": {
+   "type": "table",
+   "columns_id": [
+    "col673ab4b1-f3bb-446d-af83-0aa483974c35",
+    "col3cb868ca-11f1-446d-bd7e-4a4624f77f86",
+    "cola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf",
+    "col0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2"
+   ],
+   "rows_id": [
+    "row47ae6316-c9ae-4570-9945-386841d1dbd0",
+    "row9154d000-3bb2-4e64-9cee-ce368fb25c4f",
+    "row0e3d2235-5e92-4b6a-8807-1a37ffda6f1a",
+    "row7cf0a268-177c-48d1-a411-8c344b354c27",
+    "rowd3b26bfa-85aa-4315-8135-be3aae171798",
+    "row5ce40251-f017-4232-a6ad-fc7a93b0eebd"
+   ],
+   "cell_set": {
+    "row7cf0a268-177c-48d1-a411-8c344b354c27col0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "KBoOdAFFBott4qxF619cuAgbnzc"
+    },
+    "row7cf0a268-177c-48d1-a411-8c344b354c27cola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EeMvd8jmVocTb2xeW2qcEYwonkb"
+    },
+    "row9154d000-3bb2-4e64-9cee-ce368fb25c4fcol0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EdcXdoZBVouys8xY0secezkXnKg"
+    },
+    "rowd3b26bfa-85aa-4315-8135-be3aae171798col673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "QZspdScd1oxuwNxg0HycAsC8ndc"
+    },
+    "row0e3d2235-5e92-4b6a-8807-1a37ffda6f1acol3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "Y9XddWIA6o9nJIxJtDzcGgDGnef"
+    },
+    "row5ce40251-f017-4232-a6ad-fc7a93b0eebdcol0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "JBPHdFAvboH317xBokDcm0RgnOf"
+    },
+    "row5ce40251-f017-4232-a6ad-fc7a93b0eebdcol673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Rv2Wd651voHE4yxmX80cem6OnSg"
+    },
+    "row5ce40251-f017-4232-a6ad-fc7a93b0eebdcola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Qy7nd2bUgobLJSxH8NTcyC0jnMf"
+    },
+    "row9154d000-3bb2-4e64-9cee-ce368fb25c4fcol3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "block_id": "NJ4HdqOsgotphMxc1NncqfyCnyh",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row9154d000-3bb2-4e64-9cee-ce368fb25c4fcol673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "DmjMdQjL6oPqBFxxfkKcOUjWnGe"
+    },
+    "rowd3b26bfa-85aa-4315-8135-be3aae171798col3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "TEf8d5Owoo47WYxJHRbcuGpjnAB"
+    },
+    "row0e3d2235-5e92-4b6a-8807-1a37ffda6f1acol0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "DPNqdRbp0o6OtyxFEtbcdeZinLc"
+    },
+    "row47ae6316-c9ae-4570-9945-386841d1dbd0col0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "StD7dAKtjomhXex7G03comoonkc"
+    },
+    "row47ae6316-c9ae-4570-9945-386841d1dbd0col3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "block_id": "T2rgdvsmUoVOOTxh7DhctyHknLd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row47ae6316-c9ae-4570-9945-386841d1dbd0cola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "KjYud90YCoegpuxkI5IctJbPnNh"
+    },
+    "row7cf0a268-177c-48d1-a411-8c344b354c27col673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "HrDadSPy7okpivxmkNFcmbG2nMb"
+    },
+    "row0e3d2235-5e92-4b6a-8807-1a37ffda6f1acol673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "block_id": "AnL2dmi59onWccxVqULcq0hGnwb",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "row0e3d2235-5e92-4b6a-8807-1a37ffda6f1acola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "Uh41dhulWokJrYxVxmdcAp8QnZf"
+    },
+    "row47ae6316-c9ae-4570-9945-386841d1dbd0col673ab4b1-f3bb-446d-af83-0aa483974c35": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "RW1pdOqUSoyO31xccoucjO1wnjf"
+    },
+    "rowd3b26bfa-85aa-4315-8135-be3aae171798col0027fbd8-a84a-4781-8ef4-e7bbcfa3c4d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "TyM5dRHcZoarDsxIGOEcjUEmnvf"
+    },
+    "rowd3b26bfa-85aa-4315-8135-be3aae171798cola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "LZN2dOROwoYCntxQnWzct3VmnQg"
+    },
+    "row5ce40251-f017-4232-a6ad-fc7a93b0eebdcol3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XgHcdcSGgoOLsdxrOblcIIKmnRf"
+    },
+    "row7cf0a268-177c-48d1-a411-8c344b354c27col3cb868ca-11f1-446d-bd7e-4a4624f77f86": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XqYTd8exnoabAmxQPHbchVyjnxg"
+    },
+    "row9154d000-3bb2-4e64-9cee-ce368fb25c4fcola4bb45e7-c2e5-4e23-9eab-05d5c5087bbf": {
+     "block_id": "FqubdPLJYoDxlfxZgOwclGNDnIu",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    }
+   }
+  },
+  "RfQbdtL5HoTfm5xLRR0cL31lnAb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类型注解是Python中的一种语法特性，用于明确标识变量、函数参数和返回值的数据类型，从而使代码更清晰、更安全、更易维护。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "AsQJdZlduoqtQqxIaUsctxOrnUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "包：本质就是一个文件夹，该文件夹中可以包含若干python模块（.py文件），文件夹下还包含了一个__init__.py。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1b*0*2*3+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "DfxcdNIbboqAD5xTKm4cIBbfnSh": {
+   "type": "table_cell",
+   "children": [
+    "JXwidqHhSotYy5xwg37cQdD7nQe"
+   ]
+  },
+  "F5rCde1cuoUuxNxy0b8cibcdnld": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "QlOddzu0TouLo2xLgVXckx7UnTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "str | int"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Rg8TdNP95oUQjhxWSvBcPgTcnqe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "导入模块"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "PDL5d0WSfoW6VoxMPFDcpyvanXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果对变量直接赋值、变量运算等场景， Python会自动进行类型推断，此时无需指定变量的类型"
+   },
+   "runs": {
+    "0": "*0*1+1a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "WKfedhzNOoSvFgxLojDcvEnhn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IVFVdzcnko6XuxxUNBTcYqYrnze": {
+   "type": "image",
+   "align": "center",
+   "src": "4ad71af4e3c3fb4eaa5ae800.webp",
+   "width": 1185,
+   "height": 521,
+   "caption": {}
+  },
+  "KFXKdKSykoNNp9xRtPHc9syJnud": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "7 * 6 * 5 * 4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "RW1pdOqUSoyO31xccoucjO1wnjf": {
+   "type": "table_cell",
+   "children": [
+    "ORYkdRRwkoU8enxPBjDcpAqen1d"
+   ]
+  },
+  "VySVdOe32oD8L1xh0facFswpnkg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "6 * 5 * 4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WRTIdJZ6yoZnoyxrEeuc2KionLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了便于项目的管理和维护，我们可以把这些python文件，放在不同的目录下，那这个目录我们也称为软件包 package。比如 数据处理的相关模块，放在一个目录中，web应用相关模块，放在一个目录中；通用工具模块，放在一个目录中。"
+   },
+   "runs": {
+    "0": "*0+36"
+   },
+   "styles": {}
+  },
+  "HrSLdjNMuoOQgLxO35hcVX4BnSe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 模块名   import 功能名 as 别名"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "FlZ9drPm4oqpUbxht1wcLU1vncb": {
+   "type": "table_cell",
+   "children": [
+    "GfO4dkyC3oVVBJxeC19cg7Y8nvf"
+   ]
+  },
+  "PB8GdDZn1olF9nxhpggclVmMnGg": {
+   "type": "bullet",
+   "children": [
+    "SZSjdAFQ9ogRH3x15JKcX8rQnn8",
+    "IpzWd9w0Ioi1ZaxwQ2YcE39Ynxh"
+   ],
+   "align": "",
+   "text": {
+    "0": "当模块直接运行时：__name__的值为 \"__main__\" "
+   },
+   "runs": {
+    "0": "*0+9*0*1+8*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PxkXdTzVMoX9JFxW3sxc6fjnnlg": {
+   "type": "table_cell",
+   "children": [
+    "PM40dDuC4oMzG3xdeHDcSHeVn6b"
+   ]
+  },
+  "YGIxdtoe0ok7HgxRaVDc8wZCn9c": {
+   "type": "table_cell",
+   "children": [
+    "XwMudkLxroChRYxRiSpcjWT6nvh"
+   ]
+  },
+  "AM6IdVhGGoblvCxHJFtcMs32nFh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "__name__ 是Python中非常重要的内置变量，表示的是当前模块的名称"
+   },
+   "runs": {
+    "0": "*0*1+8*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B0g4dtykNojD62xiHwgcc8cynbd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "9 * 8!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "PTe0d4U1XoUJvhxOBBrcOiQfnNc": {
+   "type": "table_cell",
+   "children": [
+    "FyNEdSWv6ouG4uxvXqHcaE1MnA0"
+   ]
+  },
+  "RrkvdyvujogNS7xCGavcX3Z5nvh": {
+   "type": "callout",
+   "children": [
+    "Cm71dNhC9odzKExIq3scAaBnnWf"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "SC1Kd2F3jo7K5Fx2hrrcWg7Anzc": {
+   "type": "callout",
+   "children": [
+    "VlV2d7A65olbPdxJwvOconeWnDe",
+    "WBYXdmCwUon2SYxar7XctmtqnQf",
+    "GC2Fd0dJbohlB9xKHbacyACen6d",
+    "N2nVd1q1Do7X13xxkrccfyuknFd",
+    "MrcQd2J1qoSD60xbK3Rcz7w7njb",
+    "SZcFdbNmnoJkSexzWYScJhLOnId",
+    "X5WVdDhvFoUYYhxtGqUclU36nch",
+    "I3ZgdGCuVoWcnHxQvvjcePgEnTk"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "XJ80d1715on4ezxpuVrcJweYnAQ": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5 * 4!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "BBWKdsRTJo3YoLxxgKUcGbz1nAc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "别名.功能名"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "BMj6diN8qoDLaQx3OAGcpqZwnbd": {
+   "type": "table",
+   "columns_id": [
+    "col704943b3-22f7-4edf-9e48-fb802a296e2d",
+    "col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6",
+    "col14af0100-2281-4a14-81f1-7c97ae921d5b"
+   ],
+   "rows_id": [
+    "rowd9e45b6a-8c9f-4be6-a549-205ad195fe38",
+    "row2da666d5-c9f7-48b6-8cb8-a964db9fc880",
+    "rowdd01a869-3658-4da4-a6c0-f5c80fa39010",
+    "row63d7fd46-6b5f-4284-81f3-887d4a5bdf0d",
+    "row5923edee-3630-4947-a103-6403ba133d6a",
+    "row14ce50f8-365f-4fc4-b844-c1486bd7673b",
+    "rowcd3c378f-00c4-4b05-a7e5-692f4493db7f",
+    "rowef9fc056-0681-41a4-925e-6745aec6f239",
+    "row27ed2e70-64a2-4689-a743-c1e9849f03c2",
+    "row786150ec-f6f5-4465-bcb6-94ff97cecefe"
+   ],
+   "cell_set": {
+    "row63d7fd46-6b5f-4284-81f3-887d4a5bdf0dcol14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "CWJRdPEtzoGf0RxrUc9cHaWEnPc"
+    },
+    "row786150ec-f6f5-4465-bcb6-94ff97cecefecol27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "IQAedCFxao2h3hxhumgcb3MCnHf"
+    },
+    "row27ed2e70-64a2-4689-a743-c1e9849f03c2col704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "block_id": "ONDFdIMCFoBRGexowPycO0Avn5e",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row2da666d5-c9f7-48b6-8cb8-a964db9fc880col14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "AMWAdRGlGoPMRxx4uRkcV6oxnpg"
+    },
+    "row5923edee-3630-4947-a103-6403ba133d6acol14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "NwTQdSAvhojjt1xgkAlcb6DbnKz"
+    },
+    "row786150ec-f6f5-4465-bcb6-94ff97cecefecol14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Qf4gd2tT8oOt6SxlDFDcQUhdnnc"
+    },
+    "rowef9fc056-0681-41a4-925e-6745aec6f239col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Z35Pd0jSvoZnhGx950ncCNzyn8e"
+    },
+    "rowdd01a869-3658-4da4-a6c0-f5c80fa39010col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "block_id": "DJPJdxJKFo1ypSxVGRJc4CJfnIb",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowef9fc056-0681-41a4-925e-6745aec6f239col704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Kt1xdcVHPoGzIpx5whvcPmOen6e"
+    },
+    "row27ed2e70-64a2-4689-a743-c1e9849f03c2col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "NJVrdmvjWo2tHYxBfa4cBnqtnA9"
+    },
+    "row2da666d5-c9f7-48b6-8cb8-a964db9fc880col704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "block_id": "YGIxdtoe0ok7HgxRaVDc8wZCn9c",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowcd3c378f-00c4-4b05-a7e5-692f4493db7fcol27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "LdgFdeHJ9omyQGxf8tKcycg7nZe"
+    },
+    "rowd9e45b6a-8c9f-4be6-a549-205ad195fe38col14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "block_id": "GbJFdLPZcooREPxV4vpc1yjjnPg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row5923edee-3630-4947-a103-6403ba133d6acol27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "block_id": "GCYCdqcugoiJTKx6I7hcd96znKg",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "row63d7fd46-6b5f-4284-81f3-887d4a5bdf0dcol704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "GDIvd8fwiov57zxDSUVcqETWn1c"
+    },
+    "rowcd3c378f-00c4-4b05-a7e5-692f4493db7fcol14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XcKidXMIgo388Ex2dAocLPtcnVf"
+    },
+    "rowcd3c378f-00c4-4b05-a7e5-692f4493db7fcol704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "ILdydUIztoRzglxZOiXc0hlHndR"
+    },
+    "rowd9e45b6a-8c9f-4be6-a549-205ad195fe38col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "block_id": "OKFQdbkLZobsJmx2DX8cp9Grnsd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row27ed2e70-64a2-4689-a743-c1e9849f03c2col14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "IFzcd1pGHo92mwxHEYscBBuLnTb"
+    },
+    "row786150ec-f6f5-4465-bcb6-94ff97cecefecol704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 3
+     },
+     "block_id": "DfxcdNIbboqAD5xTKm4cIBbfnSh"
+    },
+    "rowd9e45b6a-8c9f-4be6-a549-205ad195fe38col704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "EZ7idZruuoZbLQxJJ8IcdvwTn9b"
+    },
+    "row14ce50f8-365f-4fc4-b844-c1486bd7673bcol14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "FlZ9drPm4oqpUbxht1wcLU1vncb"
+    },
+    "row14ce50f8-365f-4fc4-b844-c1486bd7673bcol704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Crk7dIxdboA5X5xl4Wic1V5qn3b"
+    },
+    "row2da666d5-c9f7-48b6-8cb8-a964db9fc880col27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "Oj18debI0oaYMsxCCIzctvJBnyg"
+    },
+    "row5923edee-3630-4947-a103-6403ba133d6acol704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "PTe0d4U1XoUJvhxOBBrcOiQfnNc"
+    },
+    "row63d7fd46-6b5f-4284-81f3-887d4a5bdf0dcol27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "block_id": "WDEVdm6JJoBYUQxoGVPcqexZnte",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowdd01a869-3658-4da4-a6c0-f5c80fa39010col14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "NHqCdKG0soMG8PxoKDicRGEinqe"
+    },
+    "rowdd01a869-3658-4da4-a6c0-f5c80fa39010col704943b3-22f7-4edf-9e48-fb802a296e2d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "XygIdqievouQD1xiX73ceLWTnpc"
+    },
+    "rowef9fc056-0681-41a4-925e-6745aec6f239col14af0100-2281-4a14-81f1-7c97ae921d5b": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "PxkXdTzVMoX9JFxW3sxc6fjnnlg"
+    },
+    "row14ce50f8-365f-4fc4-b844-c1486bd7673bcol27d10dd2-0153-4e03-bdd0-ddb83d4ac6e6": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "GeHfdvFOWoGwAax77vqcA5eInbd"
+    }
+   }
+  },
+  "OGCsd6cICoawc8x9IngcUtsXnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DtsydlFHzohej4xtLevcOIyMn5d": {
+   "type": "image",
+   "align": "left",
+   "src": "9606184d604ded20dc1db0fb.webp",
+   "width": 517,
+   "height": 664,
+   "caption": {}
+  },
+  "GtBsdKfvOo7z62x7K3Occq6HnNd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码演示2："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PwlodhuJYouPnyxhEHKc3IYCnBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TEf8d5Owoo47WYxJHRbcuGpjnAB": {
+   "type": "table_cell",
+   "children": [
+    "VZGNdQunVo0IvCxf1m0cThnpnth"
+   ]
+  },
+  "WH0cdesoeocSEZxSUfdceaKmnwc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "类型注解（Type Hints）"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "I3ZgdGCuVoWcnHxQvvjcePgEnTk": {
+   "type": "ordered",
+   "children": [
+    "WMPsdxcjYolTZGxg6nFceM5rnzg",
+    "PDL5d0WSfoW6VoxMPFDcpyvanXg"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "注意事项"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "IxyzdVrlJocMRSxj0arc3dQSnYe": {
+   "type": "image",
+   "align": "left",
+   "src": "26b04864c31121778c1ff0af.webp",
+   "width": 796,
+   "height": 566,
+   "caption": {}
+  },
+  "K4UydYMh1otJeNx51tMcIBw2nrg": {
+   "type": "image",
+   "align": "left",
+   "src": "1da9a23f5bca25718b555176.webp",
+   "width": 714,
+   "height": 965,
+   "caption": {}
+  },
+  "DmjMdQjL6oPqBFxxfkKcOUjWnGe": {
+   "type": "table_cell",
+   "children": [
+    "AhQed5sBGosmr6xTRZiczlqVnpO"
+   ]
+  },
+  "G6scd96JWoE3hbxqgoEclgFUnYk": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "别名"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "GK60dy9dMoVAJAxcGUackLRwnee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1：定义一个函数，根据传入的数字，计算该数字阶乘的结果。"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HBKSd9eF3oXkUSxdFpwczljcnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "N7Crd31oXoL0YMxNObLcWdJxn6f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 模块名   import *"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "QGnwdwnHxoV2nqxZrZxcoGcdnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YVKVdsjHzo9LnvxNa6wcGlOGnie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码演示1："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z2HJdywZ0oGWjvxchTJcltOsnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因为Python是动态类型的语言，并不是强类型语言，那怎么样才能够让我们在开发阶段就能够知道这一块代码调用可能有问题呢？ 那这个时候，我们就可以通过Python中提供的类型提示/类型注解 Type Hints 机制来解决这个问题。"
+   },
+   "runs": {
+    "0": "*0+2m*0*1*2+a*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Rv0RdlIlCoormOxH2ffcX9JrnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "包的导入方式："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TyM5dRHcZoarDsxIGOEcjUEmnvf": {
+   "type": "table_cell",
+   "children": [
+    "Jp5fdNt0SoYycwxKXuQcInJ0nMf"
+   ]
+  },
+  "KfDedJ6Rdou9OdxE7lbcmu0xnag": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "randint(10,   100)"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "LIRPdvchCo2TCdxGGKcc0G1mnwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在核心业务代码 ai_partner.py 中要想使用，就需要将其导入进来"
+   },
+   "runs": {
+    "0": "*0+8*0*1*2*3+d*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "VAkTdE2KcoQ1Q6xYQ1IcXEiXnOd": {
+   "type": "image",
+   "align": "left",
+   "src": "328a344b8051a9e1ba9ff87c.webp",
+   "width": 671,
+   "height": 814,
+   "caption": {}
+  },
+  "AMWAdRGlGoPMRxx4uRkcV6oxnpg": {
+   "type": "table_cell",
+   "children": [
+    "BlmVdgMPBoaWzixhx9ucWnVknAb"
+   ]
+  },
+  "GB9rdMT4IoSr5fx9bCPcAxFPn5g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "5 * 4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "GCYCdqcugoiJTKx6I7hcd96znKg": {
+   "type": "table_cell",
+   "children": [
+    "GB9rdMT4IoSr5fx9bCPcAxFPn5g"
+   ]
+  },
+  "ILdydUIztoRzglxZOiXc0hlHndR": {
+   "type": "table_cell",
+   "children": [
+    "EquRdw9Neox44FxuSnocd1LanWe"
+   ]
+  },
+  "ONDFdIMCFoBRGexowPycO0Avn5e": {
+   "type": "table_cell",
+   "children": [
+    "KkQzdTJDgo9f2PxOZyHchsojnmc"
+   ]
+  },
+  "TzbkdhUkxor6ZOxXpFtciwjJnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "变量: 数据类型 (如 a: int)"
+   },
+   "runs": {
+    "0": "*0+c*0*1*2+6*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZPJOdkX26olOIKxVh1CcBE0rnEh": {
+   "type": "image",
+   "align": "left",
+   "src": "eaeb92ab32dda192bca355d8.webp",
+   "width": 1037,
+   "height": 272,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GbJFdLPZcooREPxV4vpc1yjjnPg": {
+   "type": "table_cell",
+   "children": [
+    "B0g4dtykNojD62xiHwgcc8cynbd"
+   ]
+  },
+  "GfO4dkyC3oVVBJxeC19cg7Y8nvf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4 * 3!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Kt1xdcVHPoGzIpx5whvcPmOen6e": {
+   "type": "table_cell",
+   "children": [
+    "JiMCd06zEoEi9zxeaPlcOtM7nvc"
+   ]
+  },
+  "MrcQd2J1qoSD60xbK3Rcz7w7njb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OKFQdbkLZobsJmx2DX8cp9Grnsd": {
+   "type": "table_cell",
+   "children": [
+    "F5rCde1cuoUuxNxy0b8cibcdnld"
+   ]
+  },
+  "SZSjdAFQ9ogRH3x15JKcX8rQnn8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，如果这段测试代码，我们只想在模块直接运行的时候执行，模块被导入时不执行，就可以将测试代码放在if代码块中。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "A8qWd0RjNoAnSYxP5F5cksxhncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EdcXdoZBVouys8xY0secezkXnKg": {
+   "type": "table_cell",
+   "children": [
+    "IDsede0nUoSxLrx8tAscyxucnso"
+   ]
+  },
+  "HVEOdlW3bohjEnx0YOtcRvVEn2c": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "模块名.功能名"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SZcFdbNmnoJkSexzWYScJhLOnId": {
+   "type": "ordered",
+   "children": [
+    "Xp5SdNTI3okyhVxbky2cjtKzn8f",
+    "Y1tvdqQXioymIJxZ8tRc7X0fn6f",
+    "FJ94dOhuLoBTOnxfXeqcIz9ynFb"
+   ],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "为什么要使用类型注解，有什么好处呢？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Uh41dhulWokJrYxVxmdcAp8QnZf": {
+   "type": "table_cell",
+   "children": [
+    "BBWKdsRTJo3YoLxxgKUcGbz1nAc"
+   ]
+  },
+  "VZGNdQunVo0IvCxf1m0cThnpnth": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   random import randint as rint"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "Cuiid1ZptoDjznx8U9hcjjyInfd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# __all__ 指定 from ... import * 导入的是哪些功能\n__all__ = [\"log_separator1\", \"log_separator3\", \"PI\"]\n\n# 常量(不会发生变化的数据 ; 常量的名称为全部大写)\nPI = 3.1415926\nNAME = \"黑马☆涛哥\"\n\n# 函数\ndef log_separator1():\n    print(\"- \" * 30) # \"- \"重复输出30次\n\ndef log_separator2():\n    print(\"+ \" * 30)\n\ndef log_separator3():\n    print(\"# \" * 30)\n\ndef log_separator4():\n    print(\"* \" * 30)"
+   },
+   "runs": {
+    "0": "*0*1+13*0|3+1j*0*1+s*0|4+w*0*1+4*0|2+n*0+l*0*1+d*0|9+34*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FA6gdcKExo6VBPxqjCscSJZInSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K5KudiDJDoHbo8xK24ScyMHlnih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前我们编写的代码， 我们所定义的变量，都是没有指定任何类型的。比如如下这样："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "L6dfdD6LeoMtJWx16L1cAYNqn2e": {
+   "type": "bullet",
+   "children": [
+    "BMj6diN8qoDLaQx3OAGcpqZwnbd"
+   ],
+   "align": "",
+   "text": {
+    "0": "分析："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "StD7dAKtjomhXex7G03comoonkc": {
+   "type": "table_cell",
+   "children": [
+    "QXymd9zezolz7zxopYscPa5Qnhc"
+   ]
+  },
+  "Tn19d9aPNoh2oqxHzjUc9A7kn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：对于需要团队协作开发和长期维护的项目，推荐使用类型注解"
+   },
+   "runs": {
+    "0": "*0*1*2+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "BlmVdgMPBoaWzixhx9ucWnVknAb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "8 * 7!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LdgFdeHJ9omyQGxf8tKcycg7nZe": {
+   "type": "table_cell",
+   "children": [
+    "NdoAdMvhJobuJfxUK70cO7LDnlf"
+   ]
+  },
+  "Ci6RdRKr5oM2LLxmjD2c0yYBn4s": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Cm71dNhC9odzKExIq3scAaBnnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：每一个python文件都可以作为一个模块，模块的名字就是文件的名字（建议使用python标识符定义，规范命名） 。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+l*0*2+c*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "H0Qfd0iPWobENSxMaVGcoW7hnKc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "软件包(package)"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "IFzcd1pGHo92mwxHEYscBBuLnTb": {
+   "type": "table_cell",
+   "children": [
+    "BCyxdWbq1oKwVVxszgyc7MLpnCf"
+   ]
+  },
+  "IQAedCFxao2h3hxhumgcb3MCnHf": {
+   "type": "table_cell",
+   "children": [
+    "PmwrdlZxJos9C1xVgEHcA3Ynntd"
+   ]
+  },
+  "PeXidkOWaojJiHxps5BczM02n5d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2 * 1  "
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Rqg0db4juofbh6xDu0Mcykxfn6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S9WvdRcUkoUlNLxpSSicGukYnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UHQBdkcLGotpzexsUdLc8TGBntf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 导入自定义模块中的功能\nfrom my_fun import *\n\n# 使用模块中的功能\nprint(PI)\n\nlog_separator1()\nlog_separator3()"
+   },
+   "runs": {
+    "0": "*0*1+d*0|1+1*0*1*2+k*0|2+2*0*1+a*0|4+t*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UTeWdmzbNoqtkyxZ1UzcXqwXnpd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import   random as rd"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Jp5fdNt0SoYycwxKXuQcInJ0nMf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "rint(10,   100)"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "PUbrdlZzDoAIqCxLqUEccst1nVd": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "7的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Y0aidCv9hovSx9xBw72ciDvnnif": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3 * 2!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AhQed5sBGosmr6xTRZiczlqVnpO": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import 模块名"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "FaYfdtJWuoPHexxbRF8cb1ajnpf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义变量\na: int = 695\nscore: float = 98.5\nhobby: str = \"Python\"\nflag: bool = True\npic: None = None\n\nnames: list[str] = [\"A\", \"C\", \"E\"]\nphones: set[str] = {\"13309091111\", \"15209109121\"}\noptions: dict[str, int] = {\"count\": 0, \"total\": 0}\ngoods: tuple[str,int,int] = (\"手机\", 5999, 1)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0+1*0*2+5*0+3*0*3+3*0|1+1*0+5*0*2+7*0+3*0*3+4*0|1+1*0+5*0*2+5*0+3*0*4+8*0|1+1*0+4*0*2+6*0|1+8*0+3*0*2+6*0|2+9*0+5*0*2+b*0+4*0*4+3*0+2*0*4+3*0+2*0*4+3*0|1+2*0+6*0*2+a*0+4*0*4+d*0+2*0*4+d*0|1+2*0+7*0*2+g*0+4*0*4+7*0+5*0*4+7*0|1+5*0+5*0*2+k*0+4*0*4+4*0+2*0*3+4*0+2*0*3+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LYuldlXfMoamMJxq2F7c3ZMan1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python模块(module)：一个.py文件就是一个模块，模块是Python程序的基本组织单位。在模块中可以定义变量、函数、类，以及可执行的代码。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+3*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MuzIdPxBNon2L2xEDWTcmWhCnFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码演示："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "VQp5d2LkLo94BDx97xkcufSunXg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "6 * 5!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "DXPJdSZlto9rtZxCMtbcujvRn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个参数的类型指定方式也是一样，在每一个参数的名称后面加上 参数名: 类型"
+   },
+   "runs": {
+    "0": "*0+u*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EvEndZOv1ofaQXxrVrRcSzdFnJh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "rd.randint(10,   100)"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FU5XdwwQMoobDGxQlIhcYaOYnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里呢，就涉及到Python的模块操作了。接下来，我们就来讲解一下Python中的模块操作。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "Rv2Wd651voHE4yxmX80cem6OnSg": {
+   "type": "table_cell",
+   "children": [
+    "N7Crd31oXoL0YMxNObLcWdJxn6f"
+   ]
+  },
+  "TEoRdhWJYoUFZ3x4KWRcKJV9nWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "变量的类型注解如何指定，我们讲解完毕后，接下来，我们再来学习如何为函数来指定类型注解，那函数呢，就会涉及到函数的参数及返回值，具体语法为："
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "BWsxdJdBBo8wGqxWimhc6cYyn7e": {
+   "type": "callout",
+   "children": [
+    "UldPdALyMo6lAwxrkQdchoZwnsd"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "PM40dDuC4oMzG3xdeHDcSHeVn6b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2 * 1!"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Qf4gd2tT8oOt6SxlDFDcQUhdnnc": {
+   "type": "table_cell",
+   "children": [
+    "S9WvdRcUkoUlNLxpSSicGukYnMf"
+   ]
+  },
+  "WMPsdxcjYolTZGxg6nFceM5rnzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python是动态类型语言,添加的类型注解只是提示,并不是强制约束!!!"
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "X5WVdDhvFoUYYhxtGqUclU36nch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BDUSd4BNioQUkuxQ25PcrJd5nkh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "代码样例"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Crk7dIxdboA5X5xl4Wic1V5qn3b": {
+   "type": "table_cell",
+   "children": [
+    "G82Bd9aDwo4bWexmjkWcTZpknud"
+   ]
+  },
+  "IDsede0nUoSxLrx8tAscyxucnso": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "random.randint(10,   100)"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KKJfdsWbMoFIngxpqfhcywkwn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RvS4dEGF4oQFKWxUnEUcap83nlb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "类型推断"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SZPzdRRRdoksfix69EoclZE2nIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这个模块是我们自己定义的，那其实在Python中，还有很多的内置的模块，比如：数学计算模块 math、随机数模块 random、操作系统模块 os、系统参数模块 sys、日期时间模块 datetime、正则模块 re、csv文件操作模块 csv等等。"
+   },
+   "runs": {
+    "0": "*0+14*0*1+b*0+1*0*1+c*0+1*0*1+9*0+1*0*1+a*0+1*0*1+f*0+1*0*1+7*0+1*0*1+d*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T7g6dlPXqog0ahx3lphcMDYsn4b": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "XygIdqievouQD1xiX73ceLWTnpc": {
+   "type": "table_cell",
+   "children": [
+    "PUbrdlZzDoAIqCxLqUEccst1nVd"
+   ]
+  },
+  "ZIX7dzRAwoHctoxpJv2cWvfVndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时 import * 这个 * 导入进来的功能，就包括 log_separator1，log_separator3，PI ，这些都是在定义模块的时候，__all__ 这个变量中指定的。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+4*0*1+1*0+d*0*1+e*0+1*0*1+e*0+1*0*1+2*0+f*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AymQd3srRok3alxdc9kc6mNCneh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 案例1: 计算n的阶乘\n# 递归调用(先层层递进, 再逐层回归): 指的是在函数中自己调用自己的情况 ----> 一定得有终结点\n\"\"\"\njc(10) = 10 * jc(9)\njc(9) = 9 * jc(8)\njc(8) = 8 * jc(7)\njc(7) = 7 * jc(6) = 7 * 720 = 5040\njc(6) = 6 * jc(5) = 6 * 120 = 720\njc(5) = 5 * jc(4) = 5 * 24 = 120\njc(4) = 4 * jc(3) = 4 * 6 = 24\njc(3) = 3 * jc(2) = 3 * 2 = 6\njc(2) = 2 * jc(1) = 2 * 1 = 2\njc(1) = 1\n\"\"\"\n\ndef jc(n):\n    if n == 1:\n        return 1\n    else:\n        return n * jc(n - 1)\n\nresult = jc(10)\nprint(result)"
+   },
+   "runs": {
+    "0": "*0*1+d*0|1+1*0*1+1g*0|l+a8*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DzucdmRXkoC5JBxRS4GcXsclnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JXwidqHhSotYy5xwg37cQdD7nQe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "n的阶乘公式：f(n) = n * f(n-1)"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "M9XDdjH8Oo5m3hxyCHmcGLx7njf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D6RIdsDZ5oOFURxNDKqcNOHanHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "__all__是一个模块级别的特殊变量，用于指定 from 模块名 import * 时会导入哪些功能(*通配了哪些功能)。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+i*0*1*2+h*0*2+1*0+9*0*1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Do8UdaOeKop1QcxVfdPcQkVEnCb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "作用：模块文件较多时，用来管理多个模块。（包的本质也是一个模块）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GDIvd8fwiov57zxDSUVcqETWn1c": {
+   "type": "table_cell",
+   "children": [
+    "YwXbdKmIOoe3Gkx6ySLc0BmDnbf"
+   ]
+  },
+  "K1Budj8JDoGBmlxPdCScPEsdnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CwBjdvAphoIqzDxvwI8cfmmtnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 __init__.py 文件中就可以描述这个包的基本信息，包括版本、作者、import * 时导入的是哪些模块等。 定义好了包之后，在别的模块中要想使用，还是需要先将其导入进来。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "KBoOdAFFBott4qxF619cuAgbnzc": {
+   "type": "table_cell",
+   "children": [
+    "KfDedJ6Rdou9OdxE7lbcmu0xnag"
+   ]
+  },
+  "XwMudkLxroChRYxRiSpcjWT6nvh": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "8的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "A9badcvEGorfn9xqRcgcR7kWnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为函数的参数、返回值指定类型。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Qy7nd2bUgobLJSxH8NTcyC0jnMf": {
+   "type": "table_cell",
+   "children": [
+    "JsutdW24EoyCCQxc6sOcsvk2n7e"
+   ]
+  },
+  "AnL2dmi59onWccxVqULcq0hGnwb": {
+   "type": "table_cell",
+   "children": [
+    "I2IBdOG6So1kWBx4srncOcC4nVe"
+   ]
+  },
+  "FHfOdUTKqoV75IxncwwcK2RMnZe": {
+   "type": "callout",
+   "children": [
+    "Q62ldhUnyo69Agx06P4cRzownWh"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "MUydd0pGLoGhc7xDltzcoGyFnrc": {
+   "type": "callout",
+   "children": [
+    "Tn19d9aPNoh2oqxHzjUc9A7kn5g"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "N2nVd1q1Do7X13xxkrccfyuknFd": {
+   "type": "ordered",
+   "children": [
+    "MsUcdmaVtoCd5axLN4EcdJRen1g",
+    "QlOddzu0TouLo2xLgVXckx7UnTh"
+   ],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "常见类型的写法"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QXymd9zezolz7zxopYscPa5Qnhc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "调用方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FqubdPLJYoDxlfxZgOwclGNDnIu": {
+   "type": "table_cell",
+   "children": [
+    "HVEOdlW3bohjEnx0YOtcRvVEn2c"
+   ]
+  },
+  "J9vJdvGmRozheEx4nnMcEhCSnic": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4 * 3 * 2 * 1  "
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "BCyxdWbq1oKwVVxszgyc7MLpnCf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "GeHfdvFOWoGwAax77vqcA5eInbd": {
+   "type": "table_cell",
+   "children": [
+    "J9vJdvGmRozheEx4nnMcEhCSnic"
+   ]
+  },
+  "Kv3Bde1Ejo2JcqxjB14cyNPsnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NJVrdmvjWo2tHYxBfa4cBnqtnA9": {
+   "type": "table_cell",
+   "children": [
+    "AO0UduwOLox7oVxWpCqcDIlNn0g"
+   ]
+  },
+  "Se3TdrQWfoglBlx5Infcl5b8nhx": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VF6idUJW3oxep3xqSn1cGksCnPf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 模块名   import 功能名"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Vh0RdJPdeoQ5AxxDf0AcLsEUnId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这样，我们所定义的变量，其实可以存任何数据类型，Pycharm这类的IDE也不会在开发阶段有任何的提示和警告的。"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "F2jkd997ooFV2OxuTghcn6LXnad": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "IIIAdPS9XoCCbPxM0PJcHrIGnhh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import   random, os"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "IaP8dwYPGoZ8FhxHSRfc5JiCnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PCNndxCaxo3f3xxMk18cg31YnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 my_fun.py 文件中定义常量, 函数 "
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Qt9rde7vboV1yrxfuS2cVf3Snhe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "def calc_order_cost(*args:tuple[str, float, int], coupon:int=0, score:int=0, express:float=0.0) -> float:\n    \"\"\"\n    根据传入的一批商品信息（商品名、价格、数量）、优惠（优惠券、积分抵扣）、运费信息计算订单的总金额\n    :param args: 商品信息（商品名、价格、数量） ----> 如: (\"鼠标\", 188, 2) (\"键盘\", 388, 1)\n    :param coupon: 优惠券\n    :param score: 积分\n    :param express: 运费\n    :return: 订单的总金额\n    \"\"\"\n    # 订单的总金额 = 商品总金额 - 优惠券 - 积分抵扣 + 运费\n    # 1. 计算商品总金额\n    total_price = [goods[1] * goods[2] for goods in args]\n    total_cost = sum(total_price)\n\n    # 2. 扣减优惠券\n    if total_cost >= 5000 and coupon <= total_cost:\n        total_cost -= coupon\n\n    # 3. 扣减积分抵扣\n    if total_cost >= 5000 and score // 100 <= total_cost:\n        total_cost -= score // 100\n\n    # 4. 添加运费\n    total_cost += express\n    return total_cost\n\n\n# 测试\ntotal = calc_order_cost((\"鼠标\", 88.5, 2),(\"键盘\", 388, 1),(\"手机\", 6999, 1))\nprint(total)"
+   },
+   "runs": {
+    "0": "*0+p*0*1+n*0+8*0*1+4*0+9*0*1+4*0+b*0*1+6*0+6*0*1+8*0|1+2*0+4*0*2+3*0|1+1*0*2+1g*0|1+1*0*2+1z*0|1+1*0*2+m*0|1+1*0*2+k*0|1+1*0*2+m*0|1+1*0*2+j*0|1+1*0*2+7*0|1+1*0*2+12*0|1+1*0*2+g*0|1+1*0*2+4*0|3+2h*0+4*0*2+a*0|1+1*0*2+4*0|3+26*0+4*0*2+b*0|1+1*0*2+4*0|3+2i*0+4*0*2+9*0|1+1*0*2+4*0|4+1a*0*2+4*0|2+21*0+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vi5Ad8GSvoViGtxZLHSc984Mn3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们要使用Python官方提供的，或者第三方提供的模块，要想使用，比如得先导入才可以。 导入模块的具体语法如下："
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "CWJRdPEtzoGf0RxrUc9cHaWEnPc": {
+   "type": "table_cell",
+   "children": [
+    "VQp5d2LkLo94BDx97xkcufSunXg"
+   ]
+  },
+  "EcnGdXIrAofCjrxsO2Cc9cvYnMf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "9的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "GsL0dprFcowg1bxR2xUciCgKnic": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "config.py 主要定义一些项目的配置信息"
+   },
+   "runs": {
+    "0": "*0*1*2*3+9*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "KfrhdfTJBozH6QxQMPRcOtzFnHd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "模块"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "LjltdZ4HAoD6WFxA5pzcpEitneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那就比如，对于上面我们定义函数的这个python文件 circle_fun.py 就是一个模块。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+d*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I2IBdOG6So1kWBx4srncOcC4nVe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import 模块名   as 别名"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "L3thdoCRFoy45bxUGlccqFa4n0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "递归调用：指的是在函数中自己调用自己的情况，先层层递进, 再逐层回归 ----> 一定得有终结点（避免死循环）"
+   },
+   "runs": {
+    "0": "*0*1+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PAgqdMC5eoC54kxctyEcqShCngF": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义模块"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UFkuduY7qoEk7uxqlHvcvAqlncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在实际项目开发中，开发一个项目，会涉及到大量的模块，包括数据处理的相关模块、web应用相关模块、通用工具模块等等，涉及到的python文件也会比较多。"
+   },
+   "runs": {
+    "0": "*0+25"
+   },
+   "styles": {}
+  },
+  "WDEVdm6JJoBYUQxoGVPcqexZnte": {
+   "type": "table_cell",
+   "children": [
+    "VySVdOe32oD8L1xh0facFswpnkg"
+   ]
+  },
+  "YwXbdKmIOoe3Gkx6ySLc0BmDnbf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "6的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "IwTfdOvWTovfbJx83FzcG4dDnNc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "调用方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TxHydd7RmohlErxABwrcjkE3nnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XxmGdCA12opfQ9xD8b4cYULEnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那学完了函数之后，我们就可以将常用的一些功能代码封装成一个一个的函数，然后别人要想使用，直接调用我们现成的封装好的函数就可以了。 那此时大家想，如果我们在 circle_fun.py 文件中定义了两个函数。"
+   },
+   "runs": {
+    "0": "*0+26*0*1*2*3+d*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "CxINd2l1somffMxNJx9c5tyGnza": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 1. 导入模块 import ... [ as ... ] ---> 调用方式: 模块名.功能名 / 别名.功能名\n# import random\n# import random as rd\n\n# 2. 导入模块中的功能 from ... import .... ----> 调用方式: 功能名 / 别名\n# from random import randint\n# from random import randint as rint\nfrom random import *\n\n\n\n# for i in range(100):\n#     print(rd.randint(1, 100))\n\nfor i in range(100):\n    print(randint(1, 100))"
+   },
+   "runs": {
+    "0": "*0*1+1n*0|1+1*0*1+f*0|1+1*0*1+l*0|2+2*0*1+1j*0|1+1*0*1+s*0|1+1*0*1+10*0|5+p*0*1+m*0|1+1*0*1+v*0|3+n*0+q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JhNXdH13RoRRyPxeOTicxZLTnDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样呢，就可以大大的提高代码的复用性，并降低开发门槛，因为别人封装好的一些函数，我们就可以直接导入进来就可以直接使用了。 "
+   },
+   "runs": {
+    "0": "*0+a*0*1*2+g*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "JiMCd06zEoEi9zxeaPlcOtM7nvc": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "2的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "LZN2dOROwoYCntxQnWzct3VmnQg": {
+   "type": "table_cell",
+   "children": [
+    "G6scd96JWoE3hbxqgoEclgFUnYk"
+   ]
+  },
+  "MsUcdmaVtoCd5axLN4EcdJRen1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int、float、bool、str、None、list、set、tuple、dict"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*1+5*0+1*0*1+4*0+1*0*1+3*0+1*0*1+4*0+1*0*1+4*0+1*0*1+3*0+1*0*1+5*0+1*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Vv8Ed6PDeoCR16xazAbcvTohnIe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 导入自定义模块\nimport my_fun\n\n# 使用模块中的功能\nprint(my_fun.PI)\nprint(my_fun.NAME)\n\nmy_fun.log_separator1()\nmy_fun.log_separator3()"
+   },
+   "runs": {
+    "0": "*0*1+9*0|3+g*0*1+a*0|5+1q*0+n"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Xp5SdNTI3okyhVxbky2cjtKzn8f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码结构更清晰、代码逻辑更安全、易维护"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NHqCdKG0soMG8PxoKDicRGEinqe": {
+   "type": "table_cell",
+   "children": [
+    "SOLNdpYW8o3rzXxcxGucOnSEnFb"
+   ]
+  },
+  "PmwrdlZxJos9C1xVgEHcA3Ynntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "R7bVdk1OroIyKFx7zvUciglcnfW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "T5sxdnohuoVlpfxpesccCyBlnxb": {
+   "type": "table",
+   "columns_id": [
+    "coled229428-cebc-4160-aaad-1300331ba896",
+    "colfd204f35-9d12-4489-8aef-9c1fe2d467d2",
+    "cola2b1988e-2962-4d21-b4bc-b766a1157e54",
+    "col21348b8b-21d1-4871-b50d-96cb1708919c"
+   ],
+   "rows_id": [
+    "rowfdc6dfea-d9a2-497b-8d78-ad5536abfe3d",
+    "row1b040885-09b8-4a15-bc04-74d5e0b03c73",
+    "row925e087f-e25d-45cc-9294-4522761d205c",
+    "rowd381e6e8-5c51-4d6c-bc01-fbcba911dfc6",
+    "row1b651a9e-acfc-407c-91f0-e4cc73de85d4",
+    "rowd42ca036-09f1-48e7-bc0c-8afaf1ab6328"
+   ],
+   "cell_set": {
+    "rowd42ca036-09f1-48e7-bc0c-8afaf1ab6328colfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "V426dfsRnogmklx9GgicpvWcnaf"
+    },
+    "rowfdc6dfea-d9a2-497b-8d78-ad5536abfe3dcol21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "PqL0d3E0hoKmTIxn3KrcfkFsnWb"
+    },
+    "row1b651a9e-acfc-407c-91f0-e4cc73de85d4cola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "ZAzXdaOdAoQKkJxQ7UXcCbWynlh"
+    },
+    "row1b651a9e-acfc-407c-91f0-e4cc73de85d4coled229428-cebc-4160-aaad-1300331ba896": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "J4htdLoEFoBUP4xrfk9ck2t2nmf"
+    },
+    "row1b651a9e-acfc-407c-91f0-e4cc73de85d4colfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "MHH2dudrOox8c5xF1sKcYJEAnog"
+    },
+    "rowd42ca036-09f1-48e7-bc0c-8afaf1ab6328col21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "JMbhdN4c3oG0xMxrrofcGo0snke"
+    },
+    "row1b040885-09b8-4a15-bc04-74d5e0b03c73cola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "C5XedMLsmoXrIbxW7jpcQmnVnHh"
+    },
+    "row1b651a9e-acfc-407c-91f0-e4cc73de85d4col21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "block_id": "MtbEdGG95o3j2TxVb6vcBzqpnDc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowd381e6e8-5c51-4d6c-bc01-fbcba911dfc6cola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "block_id": "A5uGdPenjoYLeyxaV7mc58nenSc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row925e087f-e25d-45cc-9294-4522761d205ccolfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "ZJYLdNAwCoIBzkxHpT4cpCpAndY"
+    },
+    "rowd381e6e8-5c51-4d6c-bc01-fbcba911dfc6col21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "block_id": "CCYddNetlod4CvxsUCuchEo6nfb",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowd381e6e8-5c51-4d6c-bc01-fbcba911dfc6coled229428-cebc-4160-aaad-1300331ba896": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "N9XZdzm5voNiovxiJBhcN4UUnJc"
+    },
+    "rowd42ca036-09f1-48e7-bc0c-8afaf1ab6328cola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "AXHwd0wfCobGtLx1upncrHTEnox"
+    },
+    "row1b040885-09b8-4a15-bc04-74d5e0b03c73col21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "HgXLd8VsHon016xSEVKcpM4Xnmc"
+    },
+    "row1b040885-09b8-4a15-bc04-74d5e0b03c73colfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "FZ5JdqPJGoO5fEx9uDGckoDjnMU"
+    },
+    "row925e087f-e25d-45cc-9294-4522761d205ccola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "Zax9d0TZxoiAdLxnX8CcG9kbnXc"
+    },
+    "row925e087f-e25d-45cc-9294-4522761d205ccoled229428-cebc-4160-aaad-1300331ba896": {
+     "block_id": "OwtddVCEzoc0qlxxgKScWrUtnme",
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     }
+    },
+    "rowd42ca036-09f1-48e7-bc0c-8afaf1ab6328coled229428-cebc-4160-aaad-1300331ba896": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "FpGldX45SoU9mPx43jQcKV0Sn2c"
+    },
+    "rowfdc6dfea-d9a2-497b-8d78-ad5536abfe3dcola2b1988e-2962-4d21-b4bc-b766a1157e54": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "PlDad5hceoCgTxxHUdwcAlz1n6g"
+    },
+    "rowfdc6dfea-d9a2-497b-8d78-ad5536abfe3dcolfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "M1A0dVA2aox3erxJN93cOxEPnOc"
+    },
+    "row1b040885-09b8-4a15-bc04-74d5e0b03c73coled229428-cebc-4160-aaad-1300331ba896": {
+     "block_id": "IEh6dvbwiovfubxhDOmcJCUBnme",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row925e087f-e25d-45cc-9294-4522761d205ccol21348b8b-21d1-4871-b50d-96cb1708919c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "NhzkdDxdvoUG3axsIhfcmXIanQd"
+    },
+    "rowd381e6e8-5c51-4d6c-bc01-fbcba911dfc6colfd204f35-9d12-4489-8aef-9c1fe2d467d2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "MRJHd7vwVofQLBx8uaecdCvsn5i"
+    },
+    "rowfdc6dfea-d9a2-497b-8d78-ad5536abfe3dcoled229428-cebc-4160-aaad-1300331ba896": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "WtyUdJtsUoUaVmxpp7UcKW69n0f"
+    }
+   }
+  },
+  "Z35Pd0jSvoZnhGx950ncCNzyn8e": {
+   "type": "table_cell",
+   "children": [
+    "PeXidkOWaojJiHxps5BczM02n5d"
+   ]
+  },
+  "XcKidXMIgo388Ex2dAocLPtcnVf": {
+   "type": "table_cell",
+   "children": [
+    "Y0aidCv9hovSx9xBw72ciDvnnif"
+   ]
+  },
+  "PHNJdHDTVoiQ7bxfxLxcFiKznZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 main.py 文件中引入进来测试"
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y9XddWIA6o9nJIxJtDzcGgDGnef": {
+   "type": "table_cell",
+   "children": [
+    "UTeWdmzbNoqtkyxZ1UzcXqwXnpd"
+   ]
+  },
+  "CjsJd8PdKoT5PuxAhz8c8WMZnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 my_fun.py 文件中定义常量, 函数 "
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "LPzcdt9fsofzwWxQS7Lcq8EcnzL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当模块被导入时：__name__等于模块的文件名(不含.py后缀)"
+   },
+   "runs": {
+    "0": "*0+8*0*1+8*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NJ4HdqOsgotphMxc1NncqfyCnyh": {
+   "type": "table_cell",
+   "children": [
+    "IIIAdPS9XoCCbPxM0PJcHrIGnhh"
+   ]
+  },
+  "T2rgdvsmUoVOOTxh7DhctyHknLd": {
+   "type": "table_cell",
+   "children": [
+    "BDUSd4BNioQUkuxQ25PcrJd5nkh"
+   ]
+  },
+  "CVWcdvsuqomkM1xIOpYcKdvjnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果，我们想限定变量中存储的数据的类型，就可以为变量指定其数据类型，格式为：变量名: 数据类型，代码演示如下："
+   },
+   "runs": {
+    "0": "*0+13*0*1*2+9*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "EeMvd8jmVocTb2xeW2qcEYwonkb": {
+   "type": "table_cell",
+   "children": [
+    "Bcgvdj870orEcmxBkjacCd1KnMg"
+   ]
+  },
+  "GC2Fd0dJbohlB9xKHbacyACen6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OGB6daaJWo7RDOx9o4qce9l4ngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 main.py 文件中引入进来测试"
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RG6wdtpztoFcdNxE0tqcWuYGnEe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数类型注解\ndef circle_area_len(r: float) -> tuple[float, float]:\n    return round(3.14 * r * r, 1), round(2 * 3.14 * r, 1)\n\n\nal = circle_area_len(8.5)\nprint(al)"
+   },
+   "runs": {
+    "0": "*0*1+8*0|1+1*0+l*0*2+7*0+2*0*2+m*0|5+2g*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XgHcdcSGgoOLsdxrOblcIIKmnRf": {
+   "type": "table_cell",
+   "children": [
+    "NxOgdklv1o1uKix6T5kczNm0nB8"
+   ]
+  },
+  "EquRdw9Neox44FxuSnocd1LanWe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "3的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "G82Bd9aDwo4bWexmjkWcTZpknud": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "4的阶乘"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KBZpdaqjboC4JFxsmPPcSiHvnTc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "randint(10,   100)"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "QZspdScd1oxuwNxg0HycAsC8ndc": {
+   "type": "table_cell",
+   "children": [
+    "HrSLdjNMuoOQgLxO35hcVX4BnSe"
+   ]
+  },
+  "G8jQdLYpaolEoxxk6bWczO7Pn8e": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "包名.模块名.功能名"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "J4htdLoEFoBUP4xrfk9ck2t2nmf": {
+   "type": "table_cell",
+   "children": [
+    "GLtUdxECfoP0k0xWOL4c1Yxintg"
+   ]
+  },
+  "J7oidx72hoOsUuxuGW7cNWvdnTh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "log_separator1()"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "LMM1dzZ6lokkCvxL6hqcv0yinic": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 包名  import 模块名"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NhzkdDxdvoUG3axsIhfcmXIanQd": {
+   "type": "table_cell",
+   "children": [
+    "WMgMdreGConl4FxN1Fyc2z4tnFb"
+   ]
+  },
+  "AXHwd0wfCobGtLx1upncrHTEnox": {
+   "type": "table_cell",
+   "children": [
+    "UtYUdBzWvoQRWMxHOlkcQ98Nn4N"
+   ]
+  },
+  "OwtddVCEzoc0qlxxgKScWrUtnme": {
+   "type": "table_cell",
+   "children": [
+    "LMM1dzZ6lokkCvxL6hqcv0yinic"
+   ]
+  },
+  "U0madSsJYoJFjLxtoG2cfL8tnTe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "模块名.功能名"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SfVsdik0YoITszxUBGscOBwgnRh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "utils.my_fun.log_separator1()"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "V426dfsRnogmklx9GgicpvWcnaf": {
+   "type": "table_cell",
+   "children": [
+    "SrhAdDLH9oBItKxpBxLcmQtPnkg"
+   ]
+  },
+  "WMgMdreGConl4FxN1Fyc2z4tnFb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "my_fun.log_separator1()"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "A5uGdPenjoYLeyxaV7mc58nenSc": {
+   "type": "table_cell",
+   "children": [
+    "U0madSsJYoJFjLxtoG2cfL8tnTe"
+   ]
+  },
+  "GzrAdL9buoaa9vxRpnCcl7R1njg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   utils.my_fun import log_separator1"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Iowkd3YB0oYrFGxxMeBc9ra2n3P": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "my_fun.log_separator1()"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "MfdodZthoodb6KxLURScPoSnnHg": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "模块名.功能名"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MzSsd3MYPo6Px6xQ8Tqcjspznfd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "log_separator1()"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NtMJduXA9oVX2pxxfCEcBldtnsf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 包名.模块名 import   *"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "AEvHde3xqoBRp8xFDKKcxdmFnId": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "导入形式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IkT3dfmspoHqb7xUnEIcNU4Hntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式四：from 包名.模块 import 功能"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "MRJHd7vwVofQLBx8uaecdCvsn5i": {
+   "type": "table_cell",
+   "children": [
+    "EsLYdrm1CoX2sexnKTlcmzNMnzd"
+   ]
+  },
+  "PqL0d3E0hoKmTIxn3KrcfkFsnWb": {
+   "type": "table_cell",
+   "children": [
+    "A8K2dJGtdo6hrfx8NN4cqOXZnVf"
+   ]
+  },
+  "MtbEdGG95o3j2TxVb6vcBzqpnDc": {
+   "type": "table_cell",
+   "children": [
+    "MzSsd3MYPo6Px6xQ8Tqcjspznfd"
+   ]
+  },
+  "FpGldX45SoU9mPx43jQcKV0Sn2c": {
+   "type": "table_cell",
+   "children": [
+    "NtMJduXA9oVX2pxxfCEcBldtnsf"
+   ]
+  },
+  "JPUqdLC9MoIHRvxR0PHca4QVnhe": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "调用方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PlDad5hceoCgTxxHUdwcAlz1n6g": {
+   "type": "table_cell",
+   "children": [
+    "JPUqdLC9MoIHRvxR0PHca4QVnhe"
+   ]
+  },
+  "WtyUdJtsUoUaVmxpp7UcKW69n0f": {
+   "type": "table_cell",
+   "children": [
+    "AEvHde3xqoBRp8xFDKKcxdmFnId"
+   ]
+  },
+  "C5XedMLsmoXrIbxW7jpcQmnVnHh": {
+   "type": "table_cell",
+   "children": [
+    "G8jQdLYpaolEoxxk6bWczO7Pn8e"
+   ]
+  },
+  "EvTOdY0iNoClYHx3eUPchFH0noe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GHb2dWTZFoB2XPxkrbVc1ZoKnkf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "功能名"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ZviEd02Raobs1Kx4jvgcydKonvg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 常量(不会发生变化的数据 ; 常量的名称为全部大写)\nPI = 3.1415926\nNAME = \"黑马☆涛哥\""
+   },
+   "runs": {
+    "0": "*0*1+s*0|2+g*0+e"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "C7vtdltO4oXGHgxJxklchQlznPd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 包名   import *"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "HDR3doKS8oW0YxxUAkzcjnlunCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "my_fun.py 中定义了几个函数"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "NeHjdAxsqoocwhxz56Hcd17Hn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UvbLdFhERoDrfDx0IFzc1G04nMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 定义一个目录 utils , 并在目录下定义两个python文件(模块)"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N9XZdzm5voNiovxiJBhcN4UUnJc": {
+   "type": "table_cell",
+   "children": [
+    "C7vtdltO4oXGHgxJxklchQlznPd"
+   ]
+  },
+  "OpOldfC79oRcr8xIjb3cNM6VnUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 引入包的模块，进行测试"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R88kdfETmoWAtKxue1QcYN4Vnjb": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "代码样例"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UheAdyunfoXR8UxiCEscclbOnve": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 描述包信息\n__version__ = \"1.0.0\"\n__author__ = \"黑马程序员\"\n\n__all__ = [\"my_fun\", \"my_var\"]"
+   },
+   "runs": {
+    "0": "*0*1+7*0|4+19*0+u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YZBfdYCA4oOrLUx77yNc2Gp4nML": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后在 __init__.py 中描述一下这个包的基本信息"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DB2JdrSwQo7hTAxh4mAcDOaBn5g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import 包名.模块名"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EsLYdrm1CoX2sexnKTlcmzNMnzd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   utils import *"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "MHH2dudrOox8c5xF1sKcYJEAnog": {
+   "type": "table_cell",
+   "children": [
+    "GzrAdL9buoaa9vxRpnCcl7R1njg"
+   ]
+  },
+  "MdqGdAjgfo02r9xH4WNctYienEh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 1. 导入模块\nimport utils.my_fun\n\nutils.my_fun.log_separator1()\nutils.my_fun.log_separator2()"
+   },
+   "runs": {
+    "0": "*0*1+9*0|4+1g*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZJYLdNAwCoIBzkxHpT4cpCpAndY": {
+   "type": "table_cell",
+   "children": [
+    "GvxIdTDrboI7zfxQOPTcwWoDnCg"
+   ]
+  },
+  "UtYUdBzWvoQRWMxHOlkcQ98Nn4N": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "功能名"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "AMjFduiSyo3LrtxotRUcpStTned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FZ5JdqPJGoO5fEx9uDGckoDjnMU": {
+   "type": "table_cell",
+   "children": [
+    "Q0lXdJvH0ovUQ3xvksFcqhbSnaf"
+   ]
+  },
+  "HgCLdaznMouInEx5d1ucxllln0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IEh6dvbwiovfubxhDOmcJCUBnme": {
+   "type": "table_cell",
+   "children": [
+    "DB2JdrSwQo7hTAxh4mAcDOaBn5g"
+   ]
+  },
+  "KURKdtMf8oNQYqxjTvfcZ454n2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式三：from 包名 import *"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "MCX8d3xKVoxaYvx0FjucIGqKnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式一：import 包名.模块名"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "MJDudT9GfodPboxt9cScUpIgn8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "my_var.py 中定义两个常量"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "A8K2dJGtdo6hrfx8NN4cqOXZnVf": {
+   "type": "text",
+   "children": [],
+   "align": "center",
+   "text": {
+    "0": "调用方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M1A0dVA2aox3erxJN93cOxEPnOc": {
+   "type": "table_cell",
+   "children": [
+    "R88kdfETmoWAtKxue1QcYN4Vnjb"
+   ]
+  },
+  "SrhAdDLH9oBItKxpBxLcmQtPnkg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   utils.my_fun import *"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "Zax9d0TZxoiAdLxnX8CcG9kbnXc": {
+   "type": "table_cell",
+   "children": [
+    "MfdodZthoodb6KxLURScPoSnnHg"
+   ]
+  },
+  "DEyedGSI2o4acRxb3JDc24uNnCf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 注意: 如果要通过 from utils import * 导入包下的所有模块, 需要 __init__.py 文件中添加 __all__=[]\nfrom utils import *\n\nmy_fun.log_separator1()\nmy_fun.log_separator4()\n\nprint(my_var.PI)\nprint(my_var.NAME)"
+   },
+   "runs": {
+    "0": "*0*1+22*0|7+2g*0+i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JMbhdN4c3oG0xMxrrofcGo0snke": {
+   "type": "table_cell",
+   "children": [
+    "J7oidx72hoOsUuxuGW7cNWvdnTh"
+   ]
+  },
+  "L5jNdqlWKoUrthxPzYlcPS5unOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式二：from 包名 import 模块名"
+   },
+   "runs": {
+    "0": "*0*1+4*0*2+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Mf3YdE3WdoMZplxEWCac9Oj7n0c": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 函数\ndef log_separator1():\n    print(\"- \" * 30) # \"- \"重复输出30次\n\ndef log_separator2():\n    print(\"+ \" * 30)\n\ndef log_separator3():\n    print(\"# \" * 30)\n\ndef log_separator4():\n    print(\"* \" * 30)"
+   },
+   "runs": {
+    "0": "*0*1+4*0|2+n*0+l*0*1+d*0|9+34*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NE1ndMZwtoZiuQxfarLcgcT9nsc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from utils.my_fun import log_separator1, log_separator3\n\nlog_separator1()\nlog_separator3()"
+   },
+   "runs": {
+    "0": "*0|3+22*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RxxSdlyEnotEYmxM3YIcxQc2n9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：在通过 from 包名 import * 导入全部模块的时候，必须要在 __init__.py 文件中添加 __all__=[]，控制允许导入的模块列表 。"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+4*0*3*2+g*0*2+g*0*3*2+b*0*2+7*0*3*2+a*0*2+e"
+   },
+   "styles": {
+    "3": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "UoVgd1uxhoGx7fxrzE3cxidkn2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GvxIdTDrboI7zfxQOPTcwWoDnCg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from   utils import my_fun"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "HgXLd8VsHon016xSEVKcpM4Xnmc": {
+   "type": "table_cell",
+   "children": [
+    "SfVsdik0YoITszxUBGscOBwgnRh"
+   ]
+  },
+  "I8nMdlu2PoU0UbxOxV0ch9tgn0g": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from utils import my_fun\n\nmy_fun.log_separator1()\nmy_fun.log_separator2()\nmy_fun.log_separator3()"
+   },
+   "runs": {
+    "0": "*0|4+22*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QkQld7fsmocD4hxYg74cPKe5nVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S5ttdPZD7owzyWxELkccjyaTnCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TlAQddt54oJrLzx7ZQYcNbPUnse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示代码："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AViEdhfYvotuduxFhqCcoSWdntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "导入包中的模块 或 导入包中模块中的功能，是比较灵活的，写法方法有很多，这里大家可以根据实际的需求来决定。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "CCYddNetlod4CvxsUCuchEo6nfb": {
+   "type": "table_cell",
+   "children": [
+    "Iowkd3YB0oYrFGxxMeBc9ra2n3P"
+   ]
+  },
+  "EpfadlrEfo9qBfxV0wOcSwBxnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GLtUdxECfoP0k0xWOL4c1Yxintg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "from 包名.模块名 import   功能名"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OxItdKkppov43nxZJD6cVnGVnhe": {
+   "type": "image",
+   "align": "left",
+   "src": "b10fd01518a9c7217c88021e.png",
+   "width": 244,
+   "height": 96,
+   "caption": {}
+  },
+  "Q0lXdJvH0ovUQ3xvksFcqhbSnaf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "import   utils.my_fun"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "ZAzXdaOdAoQKkJxQ7UXcCbWynlh": {
+   "type": "table_cell",
+   "children": [
+    "GHb2dWTZFoB2XPxkrbVc1ZoKnkf"
+   ]
+  }
+ }
+}

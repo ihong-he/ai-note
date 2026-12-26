@@ -1,0 +1,4345 @@
+{
+ "page": "ByjfdFinpoMVWNxffxacQWMcnog",
+ "blocks": {
+  "doxcnH0w98FmrqKucxRYeu2OUxG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnATtaHO28zeLZ0LNiaMvclO": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n@FunctionalInterface\npublic interface B {\n\n    int method(int num);\n}"
+   },
+   "runs": {
+    "0": "*0|5+1x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFlAggwglyh1x8EuO8SIGGg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhDynopRmW6bgmBHmMzFNPe"
+   ]
+  },
+  "doxcnmKvsYm3cRGiEjFcVZsga1e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成自定义异常的编写"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn3IR1BNnIFfjz2JtL25fxTg": {
+   "type": "bullet",
+   "children": [
+    "doxcnBfBGyXgjzKkbHJPvvKKLSb"
+   ],
+   "align": "",
+   "text": {
+    "0": "依赖管理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn4N8yy0qc6aQFG2HMkwbsud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "toArray()  "
+   },
+   "runs": {
+    "0": "*0*1+9*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniUSPgxYv3vSsDP5x9DKung": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "如何快速创建子类对象"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnn6dcHR5SCq4dNYL44Trp3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装配置步骤："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnxcaoWa7p7aRhHiRRkV7V9b": {
+   "type": "image",
+   "align": "left",
+   "src": "55a3bf6bf7b2088af074bbb1.webp",
+   "width": 2096,
+   "height": 673,
+   "caption": {}
+  },
+  "doxcnBqlXq5zUbUU6i3PVrrPwTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniUirSQ7dh0NNsuP4ne1Vld": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "lambda简化进一步简化规则"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnuVgV00kzFtKe4nnbAhIRzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream<T> "
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnH0LZa6x5ZAxjfYiEvCxFje": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "异常"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnH39lR9Jlw189WlPc6jZYab": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标:\n        学会使用异常描述自己的问题 ===> 自己学会定义异常类型, 自定义异常\n    步骤:\n        1.定义一个异常类型继承 RuntimeException(常识性问题)或者Exception(专业性问题)\n        2.重写无参和带String原因的构造即可\n        3.通过throw 将创建的异常扔给调用者\n */\npublic class Test {\n\n    public static void main(String[] args) {\n\n        Student student = new Student();\n        student.setAge(1000);\n        student.setName(\"小明\");\n\n        System.out.println(student.getAge());\n\n    }\n} "
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+7*0|1+1*0*1+18*0|1+1*0*1+7*0|1+1*0*1+1q*0|1+1*0*1+t*0|1+1*0*1+t*0|1+1*0*1+3*0|9+4r*0+f*0*1+3*0|3+z*0+2"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnafTEazvbZK8TSJ8Ir21hNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单列集合底层接口Collection提供stream()方法可以将集合转成Stream\ndefault Stream<E> stream() "
+   },
+   "runs": {
+    "0": "*0|1+18*0+r"
+   },
+   "styles": {}
+  },
+  "doxcndp718z6krNvZAXPPfEn5ae": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 异常处理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnhKWK4QVzOHxz0BtB2dXCWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sorted(比较器)"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn4qu6NF8W5UVRjo8ZWQOCeb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法格式:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnp3gLWPKDPk8fFCR68hByWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时要注意的是，如果发生的是非运行时异常，需要在方法上明确使用throws关键字声明抛出"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnnZUA3f3AeGbV46ZXHhMzNW": {
+   "type": "table",
+   "columns_id": [
+    "col9fb15ff2-7c7a-4132-8e3a-76f6d478a908",
+    "cole82be6a1-6832-4f32-abb8-ba4b11cbe8e4",
+    "col790f4c69-0ea2-4e67-82d8-0c626e8f3921"
+   ],
+   "rows_id": [
+    "rowabc94673-6ceb-4905-912c-1bc3ae3746fb",
+    "row025e6238-32e5-405e-9115-ead6f6fb66a9",
+    "row33a704bb-ff1c-4ff6-9daa-c1f7d85c7dbe"
+   ],
+   "cell_set": {
+    "rowabc94673-6ceb-4905-912c-1bc3ae3746fbcol9fb15ff2-7c7a-4132-8e3a-76f6d478a908": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnz1aS4xLi85sTjlFKwVPIab"
+    },
+    "rowabc94673-6ceb-4905-912c-1bc3ae3746fbcole82be6a1-6832-4f32-abb8-ba4b11cbe8e4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnNVT4IKLZKdSCr8Eraj8ENf"
+    },
+    "row025e6238-32e5-405e-9115-ead6f6fb66a9col9fb15ff2-7c7a-4132-8e3a-76f6d478a908": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnnuM1MFf1IN0ZJPN6sbpIhe"
+    },
+    "row025e6238-32e5-405e-9115-ead6f6fb66a9cole82be6a1-6832-4f32-abb8-ba4b11cbe8e4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDYyPllvhVauUuwLjdYC6nc"
+    },
+    "row33a704bb-ff1c-4ff6-9daa-c1f7d85c7dbecol9fb15ff2-7c7a-4132-8e3a-76f6d478a908": {
+     "block_id": "doxcnHv61v6lFwRDWnE9Y21Zkmg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowabc94673-6ceb-4905-912c-1bc3ae3746fbcol790f4c69-0ea2-4e67-82d8-0c626e8f3921": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnaGkH7BtlCfRQhynphPzHbh"
+    },
+    "row025e6238-32e5-405e-9115-ead6f6fb66a9col790f4c69-0ea2-4e67-82d8-0c626e8f3921": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnyAR8sOMcyrbgeOu7IvvOCs"
+    },
+    "row33a704bb-ff1c-4ff6-9daa-c1f7d85c7dbecol790f4c69-0ea2-4e67-82d8-0c626e8f3921": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1M2eb9R2KdkutZysQJWuvg"
+    },
+    "row33a704bb-ff1c-4ff6-9daa-c1f7d85c7dbecole82be6a1-6832-4f32-abb8-ba4b11cbe8e4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcniDJV90FiQMGNdSHxa4JRwd"
+    }
+   }
+  },
+  "doxcn5IUXoZhRSaETgcDk2ZVjme": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5Njto1nnelNyBT01Mss8fe"
+   ]
+  },
+  "doxcn8TYBcMW9RhMje4uBgzOGNg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Stream流元素的操作\"不会影响\"原集合或者数组, "
+   },
+   "runs": {
+    "0": "*0+d*0*1*2+4*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnTxrTGmTiBG1PJ3mIqm38Mb": {
+   "type": "callout",
+   "children": [
+    "doxcnAFM9QGqTIUvPlZSDtYCUDc",
+    "doxcnkrYtWvjhelta88ZVdQHKae",
+    "doxcn557x8r6rpswSx55yWmxMLi"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "doxcnaGkH7BtlCfRQhynphPzHbh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhnBRHO43xuTzMteE0qXESh"
+   ]
+  },
+  "doxcnc3Ozjz3EzWFh8UnW8giEAd": {
+   "type": "image",
+   "align": "center",
+   "src": "9cfa96ed987b6a48b2099764.png",
+   "width": 1259,
+   "height": 469,
+   "caption": {}
+  },
+  "doxcn7feYFK8ghS4oRUmoLBOoPa": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_异常;\n\nimport java.text.ParseException;\nimport java.text.SimpleDateFormat;\n\n/*\n异常处理的方案2--捕获异常\n    直接在当前方法，发生异常的代码外使用try--catch--结构捕获并处理异常\n    异常处理后，后续的代码是可以继续执行的\n\n    捕获异常才是真正处理异常的方式,语法格式:\n    try{\n        可能出现问题的代码\n        出现问题后不需要执行的代码\n    }catch(异常类型1 异常名){\n        处理方式\n    }catch(异常类型2 异常名){\n        处理方式\n    }\n\n    执行流程:\n        首先先执行try中的代码, 一旦发现异常对象, try剩余的代码将不再执行, 就会找catch进行匹配,\n        一旦匹配成功则会执行对应catch中的语句体, 然后整个try catch结束, 如果try没有异常则catch不会执行   \n*/\npublic class Test {\n\n    public static void main(String[] args) {\n        // alt + ctrl + T  ==> 抓异常   alt + enter\n        try {\n            //遇到编译时异常我们可以通过try catch格式抓取异常\n            FileInputStream fis = new FileInputStream(\"F:\\\\b.jpeg\");\n            System.out.println(\"后续代码\");\n        }catch (FileNotFoundException e) {\n            System.out.println(\"文件不存在\");\n        }\n\n\n        System.out.println(\"啦啦啦\");\n\n\n    }"
+   },
+   "runs": {
+    "0": "*0|5+2o*0*1+2*0|1+1*0*1+e*0|1+1*0*1+17*0|1+1*0*1+n*0|2+2*0+4*0*1+l*0|1+1*0*1+8*0|1+1*0*1+h*0|1+1*0*1+l*0|1+1*0*1+m*0|1+1*0*1+c*0|1+1*0*1+m*0|1+1*0*1+c*0|1+1*0*1+5*0|2+2*0*1+9*0|1+1*0*1+1o*0|1+1*0*1+1w*0|1+4*0*1+2*0|4+1v*0+8*0*1+14*0|1+1*0*1+8*0|3+3a*0+j*0*1+3*0|2+1p*0+j*0*1+3*0|4+v*0+f*0*1+3*0|3+j*0+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMOpYcnolZ4pyGnPE5RgHBb": {
+   "type": "callout",
+   "children": [
+    "doxcn8TYBcMW9RhMje4uBgzOGNg",
+    "doxcntNA04MSfCIAjENCPCwPcRf",
+    "doxcnKFhq1wOe6nY3zbLs4cyhgf"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "doxcnNVT4IKLZKdSCr8Eraj8ENf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzXBOFauEsxOnNgOtVaq1cf"
+   ]
+  },
+  "doxcnguDDucvCiXMUznAmZxC4MA": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Lambda"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcns4Wstvk1dSBbOt7VbaSBtf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnU16c29QLmHLasMdMyotmrb"
+   ]
+  },
+  "doxcnJwMOzxOVgp0UxgKcIfFP6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "flatMap(Function<? super T,? extends Stream<? extends R>> mapper)"
+   },
+   "runs": {
+    "0": "*0*1+1t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnpr75LcFoIYzj9jXwNjQXWe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnp52IUeTDkdX0hGc2oyi6se"
+   ]
+  },
+  "doxcnyRfhlDLUx85w2gFuZNGJIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream "
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnvz7jIQF2IxBMnz5F7i1ORb": {
+   "type": "image",
+   "align": "center",
+   "src": "c3579689ab82e486ff97aa53.png",
+   "width": 1360,
+   "height": 709,
+   "caption": {}
+  },
+  "doxcndBU3xXWrPVsvJMDzI24WGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用: 用于简化函数式接口子类对象的创建"
+   },
+   "runs": {
+    "0": "*0+4*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcniOqMzOHLWs17pupMrxa7Ng": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不同开发的平台maven项目的结构是一样的, 可以跨平台开发  "
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "ByjfdFinpoMVWNxffxacQWMcnog": {
+   "type": "page",
+   "children": [
+    "doxcnxIgO8SiFarWpaytZ7w3C1c",
+    "doxcnOLhcH3te3y77iBngz7V4Ve",
+    "doxcndfSRqe1Ndrz4sMpp8pNRTe",
+    "doxcnRnIumrXE9SvEk0m4HAzdwX",
+    "doxcnKZsK2W75jURj7f29MWUcch",
+    "doxcnmKvsYm3cRGiEjFcVZsga1e",
+    "doxcnK8c6B0P8hm5USoyK88sw2f",
+    "doxcniUSPgxYv3vSsDP5x9DKung",
+    "doxcntpvoRor0bE3CsZ6wqtJlFh",
+    "doxcnYSNlvKKvACxlYG970AD74e",
+    "doxcn99PIAoLEdNpB3Z4UPRJ4Zf",
+    "doxcnZQbTVldmTKKbgx0gODHW3f",
+    "doxcnRV6FsMdKkmenm8K4dalyyf",
+    "doxcnO57MIrf17S9lGXSopTMFKZ",
+    "doxcnr9sYekxsnR4OtnpDhAAaLd",
+    "doxcn4qu6NF8W5UVRjo8ZWQOCeb",
+    "doxcnE0viFXGWxWsgTnQ8rb2xSc",
+    "doxcnpBlJmVfwjtqdKt1hgdlHEc",
+    "doxcnP4Gy4XglVOOPTnHhhl9I0B",
+    "doxcnUwKfcombAvvF4QXMoLkJwd",
+    "doxcnmOkeDWhRLtCE1rcokda6Fg",
+    "doxcnguDDucvCiXMUznAmZxC4MA",
+    "doxcnuuZL4PVOoprQxBfmvvAHJe",
+    "doxcndBU3xXWrPVsvJMDzI24WGb",
+    "doxcnU4WhjyAZ7VEQFcvErFd06g",
+    "doxcnuI5mrCx8CyDLmt5ehsft9e",
+    "doxcnxydAghr25ZhYRXuaXE4SjQ",
+    "doxcnc7yw6Ih7PFHFA0TaI9oUgh",
+    "doxcniUirSQ7dh0NNsuP4ne1Vld",
+    "doxcnoOUetgGLfgSxolmzXcGfrf",
+    "doxcnf33GbmNeqfhdjhEpr93Mlg",
+    "doxcnNu39eLKwRJd4GMjGTn67Tf",
+    "doxcnATtaHO28zeLZ0LNiaMvclO",
+    "doxcnmzMP2oAmveVI6OQ2jK6Yth",
+    "doxcnT2PaIYIJqmdx4bsdTbODmM",
+    "doxcnIFsmQtWE5H18LHyuNddF8f",
+    "doxcnGnhX3hQu3kiYHKZx1nF86d",
+    "doxcnul43AtAq4hVdC7iQtJ53Bc",
+    "doxcnrRy9D5d0cbekLH5pFk5kxd",
+    "doxcnBVmhnUKSPUpvUU0rt48u2e",
+    "doxcn5tj5hgJgaYiCeLXZ7e5KWw",
+    "doxcnOHzPtwiM9esD6l1aYi8HOg",
+    "doxcnafTEazvbZK8TSJ8Ir21hNb",
+    "doxcnp8tvRGOIDwhr0qHqxQOH0c",
+    "doxcn8kmtwLrz9rS8YTyL2sHI8d",
+    "doxcnQa860kbmkqdtzeGPMePgdc",
+    "doxcnuddrjumsSOB8g9KUzdb8hd",
+    "doxcn9mClfvqcYJD8s87HAfdXdc",
+    "doxcnUHNO9UiqknzO9gdogFNVXg",
+    "doxcni7kmjs0xNkvMeFGFaeDgng",
+    "doxcnHtHJNBCmt7RySarrMY9Hqd",
+    "doxcnrL0k4paS4cEpKGQgGyDHNb",
+    "doxcnBqlXq5zUbUU6i3PVrrPwTd",
+    "doxcnnZUA3f3AeGbV46ZXHhMzNW",
+    "doxcnE8caCkzWxL5yDgtqSvrDCg",
+    "doxcnv50UXjfW4wJ9ZYaF1qyqng",
+    "doxcnQqZmhX8G7FJ9kqRV9rO0ae",
+    "doxcnbG0W5vmNOHWOzyHUubRQyd",
+    "doxcnXNh0fNCRwl4sPhmIAMwdlg",
+    "doxcnzFtwoRtz25nq1EXrN05Fzb",
+    "doxcnFKkXLI1YQusCCRoBuI77Zc",
+    "doxcnFXPQfGM1xVL5JcIHM3lVWg",
+    "doxcnYnmXt2LwbEOEGxwEFSIP9c",
+    "doxcnMOpYcnolZ4pyGnPE5RgHBb",
+    "doxcnH0LZa6x5ZAxjfYiEvCxFje",
+    "doxcnMFZoaKercwU1fANCwGEt5e",
+    "doxcnGloGqpGKD4GtMh80Smv0Jh",
+    "doxcndKvB3e27wVHgN9VtPd4iae",
+    "doxcnH4vBf8jP4B1uZ56p2inKlc",
+    "doxcnx9SBhB73k2C37DP0Foh7oM",
+    "doxcn0OFsdA9vVtZ3Vf94WbwCeh",
+    "doxcnuihvUk1tfmCZX7INU9LY6g",
+    "doxcndp718z6krNvZAXPPfEn5ae",
+    "doxcnM2TMdMRSy8kyO8JfzayJjh",
+    "doxcn8TX2TLRO28SpOf03zerxWe",
+    "doxcnp3gLWPKDPk8fFCR68hByWd",
+    "doxcnlAc7Ce31HEjaQDAe7cqaOf",
+    "doxcnNFtt4JBmfhelh8tW00aYyg",
+    "doxcnvYeKbhR86HLNpJGsq8cp3g",
+    "doxcn2zajTNSS3gtXyVALFAANHg",
+    "doxcn7KTTIeLqtFT7MnODLhwhcd",
+    "doxcnTZVojXfeBQDpJR8tIkCPHc",
+    "doxcn7feYFK8ghS4oRUmoLBOoPa",
+    "doxcn1txUh7s5d0njgf283I17Lb",
+    "doxcnJWZdwh2c7STX7XgQswwjzg",
+    "doxcnNH3xGGgsXN7sr8jtcfKLpb",
+    "doxcnxcaoWa7p7aRhHiRRkV7V9b",
+    "doxcnMND9WfWawmYjPKgPTsFEmh",
+    "doxcnH39lR9Jlw189WlPc6jZYab",
+    "doxcnmPdqy3mkzUFCyL6QvgMv9o",
+    "doxcnVjN1pmmg09BNgqVuFrSRMh",
+    "doxcnfMlUIGSLMutJJrdrpJZAKg",
+    "doxcnNNwNwNeP9CfRmy7zrK4Hae",
+    "doxcn733iXtWth8pcKHLi7FYCod",
+    "doxcnhFOBNrq6M6F6mrVOgCtnCb",
+    "doxcnd3BBnTywFKIG0AZ7gMm2Cc",
+    "doxcnNce8LNlTlLLuGCLk0ESR1k",
+    "doxcnvd28zvRxzeyOkNlmSUCjjV",
+    "doxcnURiEHCXREtTVO6uxEuGRCc",
+    "doxcnqPA28YXdcJqASySgdZuZPe",
+    "doxcnmQaGPQgfwN2C1c8Iig1eJd",
+    "doxcnSx5H3qmPLWUzoq5IiJ9RRb",
+    "doxcnn6dcHR5SCq4dNYL44Trp3f",
+    "doxcnbYCzOMzKk0NjYmzqpy5vDg",
+    "doxcnvQgO0hi1Sk9iTPJ7OtOcKd",
+    "doxcnmRGbEdnS6QEWAcoTOSbVCg",
+    "doxcnYJ4NEgOksk7nE0QpTqbpVc",
+    "doxcnTxrTGmTiBG1PJ3mIqm38Mb",
+    "doxcnqDgduGW8c3XLD3MU7j3jue",
+    "doxcnqKlmcJIxt0pL2dNX7rflTf",
+    "doxcnhEG4agIPiEM457f33iu4Cg",
+    "doxcnkxfeIX6CG6iap1Bdd7UAvf",
+    "doxcnlPVqI4p9jkgx93pP0YloDl",
+    "doxcnYrYSWZAtHRc9XewNh8Ij8b",
+    "doxcnvz7jIQF2IxBMnz5F7i1ORb",
+    "doxcntKjeaCyld1iq7iHPB8UKmb",
+    "doxcnxc0bB4BjghRzRW9ob5k7fd",
+    "doxcnArlGtr8bvkXYX22bP1oWee",
+    "doxcnc3Ozjz3EzWFh8UnW8giEAd",
+    "doxcnH0w98FmrqKucxRYeu2OUxG",
+    "doxcn3yaMqWnEjcj1iDzqbYg6Je",
+    "doxcnZwmzmj5w2lYGt602gMjwah",
+    "doxcnGmTjhk8mOHEZhaMvI0R8jd",
+    "doxcnxxRK0R1kfcXvV4aEXDm2Ve",
+    "doxcnhsrdFwBnE9KzW1A5cxnRde",
+    "doxcnOT6KDYov3jW9LWOpfQVzJg",
+    "doxcnazAQrHybuF4WnuCkww10Ab",
+    "doxcnYcspOwwmMwp5NNOxY1d9sd",
+    "doxcnBTfCU55j6Hwvt5lpty0i8c",
+    "doxcnl4LwxxVZLjcCKHxb3rlhLg",
+    "doxcnqBSuObhhGPiEgB9ciGI6Wf",
+    "doxcnbbNk6LJ6xCzLIF6ZPTclLe",
+    "doxcnWK0q87LH4WKqd4HQSH0tnd",
+    "doxcnyCttBgWGC0pUVArBaH6Rde",
+    "doxcnN1QSBdfRbUi5VpC9hAE0Xg",
+    "doxcnzDPQ04Yqxsi9gnqsxVdBLd",
+    "doxcnjB2ntcOuTVLQBwyJ30fWWe",
+    "doxcn1KqDui3jHR6ThMVM1sYrgb",
+    "doxcniopOM7KLXrkiZiUPFhrHCd",
+    "doxcnxvXdnF8wzP63MlKilzzXsd",
+    "doxcnqgdIppKpN1BEmNrnmf5Zrc",
+    "doxcnSo1MzuE8HFtuBR8maM05vd",
+    "doxcnmULBgxTt9Sn9InqQky7bNf",
+    "doxcnLrLUuyfybBzs2FiGKGlgqe",
+    "doxcnfieru2QBkwvQOWoyon192e",
+    "doxcn7AkAuJiAvsryd5zFoN2e5b",
+    "doxcnznircq2m49itXF0D9v3D3d",
+    "doxcnMU90Awx2eqkUiLBkxUUjUb",
+    "doxcn1v0fMqY77vpNXp3xZNPlYb",
+    "doxcnJk0SKmvPwChWKL1tg93Mdd",
+    "doxcnCVUR6xQcKOirFsnQYm73hc",
+    "doxcnqUJrWcWNiyYO2O47XS4ITw",
+    "doxcn4HRN1OdWH6XquqNpVlxthg",
+    "doxcnlRlqX9epZRpLpmr3Cz3Neh",
+    "doxcnffzO6wNxglaqClSOefDvLg",
+    "doxcnZfsSx3BRIJphd9DAbVr7Fg",
+    "doxcnsp8SBG6lk17prnte3EL1Gc",
+    "doxcnidiumEBnNU5xYNPA4JYrZb",
+    "doxcnMirbl7XA4KQxjiEHxCyhYf",
+    "doxcnrg0XPfXzOYBOobZVPQCDOh",
+    "doxcnlEwSDK2BUDTlaPGeqsEHoo",
+    "doxcnCiBAgBIkgyGZssQdE8HCvg",
+    "doxcnqHpRVgFJpcP7sBGvW4cjtb",
+    "doxcnfq7ypGKMWInsKJpPrQcKWd",
+    "doxcnaZCj0WTT2nOBXhdLzlZdSd",
+    "doxcnJ6PnCc49aA4NxclbeHAAqc",
+    "doxcnCDIFmakb5TNYnzl3uIrreg",
+    "doxcnpFek10uO4ixurPmLTVlxHK",
+    "doxcnmeZXlrBc1KA8o0qCFKIgSc",
+    "doxcniUWPbDL4SXAjgDZOG7tCCe",
+    "doxcnkFfYKrYO76RWRn0XjCDZbb",
+    "doxcngFegdEfHYwA15nHY15E4de",
+    "doxcnsnsU9bnJGk6T2HeUnoL7yc",
+    "doxcn8iLIZFpROdMtOjtJMXynKg",
+    "doxcnlnV2EbpLQ0gFhHj43BUk7d",
+    "doxcnRdnW3ruAR7ZupSckF8Llwd",
+    "doxcnjYnLCAFQOnI5FTT6y8uYIk",
+    "doxcnTl0YOEKmbFwSWTIWMBPo8b",
+    "doxcnh0kiWimjel6xKIq2qWKJ6t",
+    "doxcn0th8eur7HiRB1MOHOfe2Gb",
+    "doxcn1qJjtGBq3o4JhSo8mW0Z8d",
+    "doxcnIbNCDbNnzHJNc4sckTYkN5",
+    "doxcns4K4jm99jZrVqpHB1fTis2",
+    "doxcnBP3pcqATvzJEqWPMUtyz1b",
+    "doxcnCwMrUgOkwo13WNteLC4uGg",
+    "doxcn36ylLTEDBoWbFfRc6Oy2qc"
+   ],
+   "align": "",
+   "text": {
+    "0": "第5章-匿名内部类、lambda、Stream、异常、Maven"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn733iXtWth8pcKHLi7FYCod": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 介绍"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnMND9WfWawmYjPKgPTsFEmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: 我们当时介绍属性的安全性的时候, 对于年龄这个不合法的操作就可以采用异常描述出来"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnOL8nsqjGWCHQ5QIN7sHg8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnSUgrvFgvkED7hsZaupVQSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream<R> "
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnOLhcH3te3y77iBngz7V4Ve": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握匿名内部类完成子类对象的创建"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnYrYSWZAtHRc9XewNh8Ij8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到maven的安装路径下conf/setting.xml , 在xml文件中配置阿里仓库"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnvd28zvRxzeyOkNlmSUCjjV": {
+   "type": "image",
+   "align": "left",
+   "src": "83b7d4d2aaddfc41738ef0c7.webp",
+   "width": 2213,
+   "height": 732,
+   "caption": {}
+  },
+  "doxcnzB5ygG9vTDRpPF3YGCzzsg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnE05Bfvu2ue2OWPQg0ZSlsc"
+   ]
+  },
+  "doxcnHpTnBhWKMiGK4v1aRcRD1f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnqUHgWQDPtz8tQQedMBI0Nc"
+   ]
+  },
+  "doxcnUwo75CExQ4bhX9B0FcKMxc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn0wFkCenGnJP3N7CGYcqPMe"
+   ]
+  },
+  "doxcndKvB3e27wVHgN9VtPd4iae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常（Exception）代表的是我们程序可能出现的问题，主要分为下面两类："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnuTYjTuEisxT2GMzJRDnZMd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJwMOzxOVgp0UxgKcIfFP6e"
+   ]
+  },
+  "doxcnxIgO8SiFarWpaytZ7w3C1c": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn8kmtwLrz9rS8YTyL2sHI8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "(2) 数组转Stream"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnE8caCkzWxL5yDgtqSvrDCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnM0RcJgDTZd6cL0CfqUsxWb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOfCG36pWYLtLh6oJD85O1l"
+   ]
+  },
+  "doxcnSx5H3qmPLWUzoq5IiJ9RRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载地址：https://maven.apache.org/download.cgi（在提供的资料中，已经提供了下载好的安装包）"
+   },
+   "runs": {
+    "0": "*0+5*0*1+11*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnhFOBNrq6M6F6mrVOgCtnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Maven是一款用于构建和管理Java项目的工具，好处是方便导入jar包和项目管理"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnXcVILlQ79lgEvglrBz66yd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnIL61i8Yfz0W8whN3ZukNdf"
+   ]
+  },
+  "doxcngaweMo8sNISSzFLwNJjKUf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果只有一个参数，小括号()也可以省略"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnQQ88ZYWoa4hz86QlWNLGgd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "参数类型可以省略不写"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnFKkXLI1YQusCCRoBuI77Zc": {
+   "type": "table",
+   "columns_id": [
+    "col790c1211-2cf6-49ee-bf58-715ef74229a2",
+    "colb6db916d-e5f1-4b67-88de-4285ede00aec",
+    "colcfa46c4d-400d-4b15-9d31-f093d29711ed"
+   ],
+   "rows_id": [
+    "row550eaafa-a275-4d1b-a180-451103a561c3",
+    "row2f77c986-3833-4a68-8778-65774aeaa750",
+    "row6c9f230f-4243-4281-abb1-deaf5a9d6f0b"
+   ],
+   "cell_set": {
+    "row2f77c986-3833-4a68-8778-65774aeaa750col790c1211-2cf6-49ee-bf58-715ef74229a2": {
+     "block_id": "doxcnxCi5ZvHdpz80IXF7MBJrSg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row2f77c986-3833-4a68-8778-65774aeaa750colb6db916d-e5f1-4b67-88de-4285ede00aec": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnCwtAdQJlA3LQ2m9RXss4F3"
+    },
+    "row550eaafa-a275-4d1b-a180-451103a561c3col790c1211-2cf6-49ee-bf58-715ef74229a2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnXcVILlQ79lgEvglrBz66yd"
+    },
+    "row550eaafa-a275-4d1b-a180-451103a561c3colb6db916d-e5f1-4b67-88de-4285ede00aec": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnazLMC8XQjnkXIhD7uWLnvb"
+    },
+    "row6c9f230f-4243-4281-abb1-deaf5a9d6f0bcol790c1211-2cf6-49ee-bf58-715ef74229a2": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIlknx915ovnJggubVjIZdk"
+    },
+    "row2f77c986-3833-4a68-8778-65774aeaa750colcfa46c4d-400d-4b15-9d31-f093d29711ed": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnUx7obfdcgwbpRxAns1Qnzd"
+    },
+    "row550eaafa-a275-4d1b-a180-451103a561c3colcfa46c4d-400d-4b15-9d31-f093d29711ed": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcntKa1Lvy9DC0XP4Tt2VuSBw"
+    },
+    "row6c9f230f-4243-4281-abb1-deaf5a9d6f0bcolb6db916d-e5f1-4b67-88de-4285ede00aec": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnlaQPsWebZlIjUjHsBSWn6d"
+    },
+    "row6c9f230f-4243-4281-abb1-deaf5a9d6f0bcolcfa46c4d-400d-4b15-9d31-f093d29711ed": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnd4hGpBtj6CO0689eYThMnd"
+    }
+   }
+  },
+  "doxcnc7yw6Ih7PFHFA0TaI9oUgh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "(抽象方法)->{\n    对唯一的抽象方法的重写\n}"
+   },
+   "runs": {
+    "0": "*0|2+q*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhsdQucslxkycc7nLwphIib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "void"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnqDgduGW8c3XLD3MU7j3jue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0wFkCenGnJP3N7CGYcqPMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "distinct()"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnUfkWxbk9VloZTdlX5Tgjjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跳过前几个元素"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnuuZL4PVOoprQxBfmvvAHJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Lambda表达式是JDK 8开始新增的一种语法形式，"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnvYeKbhR86HLNpJGsq8cp3g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 捕获异常（try…catch）"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcneHpq5cJFdicmt3zCJIikNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回值"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn0OFsdA9vVtZ3Vf94WbwCeh": {
+   "type": "image",
+   "align": "left",
+   "src": "6cbd6ef742689d98500bd706.webp",
+   "width": 981,
+   "height": 398,
+   "caption": {}
+  },
+  "doxcn3nRQP40x0R2mIYphSOeMvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据条件过滤元素"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnFXPQfGM1xVL5JcIHM3lVWg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "private static void demo4() {\n    List<String> list = new ArrayList<>();\n    list.add(\"林青霞\");\n    list.add(\"张学友\");\n    list.add(\"梅军建\");\n\n    //将流转成集合后, 主要的目的可以使用集合的方法\n    //List<String> collect = list.stream().filter(name -> name.startsWith(\"张\")).collect(Collectors.toList());\n   List<String> list1 = list.stream().toList(); //这个限制jdk16才有的功能\n}"
+   },
+   "runs": {
+    "0": "*0|6+3t*0+4*0*1+p*0|1+1*0*1+6*0+2l*0*1+6*0|2+1y*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMFZoaKercwU1fANCwGEt5e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 异常介绍"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZmn3zNcBM25tU9zPwOJVkc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3nRQP40x0R2mIYphSOeMvg"
+   ]
+  },
+  "doxcnMqPliLz4nIxpTUVWBarleg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream<R> "
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnx9SBhB73k2C37DP0Foh7oM": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编译时异常：编译阶段就会出现错误提醒的（如：日期解析异常）,通常描述的是专业性问题"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnypZnIYttu01wsdXfviEEre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本质:  创建了已知类或者已知接口的子类对象(实现类也叫子类)"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnBVmhnUKSPUpvUU0rt48u2e": {
+   "type": "image",
+   "align": "left",
+   "src": "397b0a9101bf70a2bfd0446d.webp",
+   "width": 2144,
+   "height": 775,
+   "caption": {}
+  },
+  "doxcnM2TMdMRSy8kyO8JfzayJjh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 抛出异常（throws）"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnUQzAILNSZroylM8lppIM0J": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "jdk16及之后才能使用"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnqPA28YXdcJqASySgdZuZPe": {
+   "type": "callout",
+   "children": [
+    "doxcn3IR1BNnIFfjz2JtL25fxTg",
+    "doxcnE2t3BJvfHcA3o5UB1Sm31b",
+    "doxcnUJd83myc22VQCzzqYW53fh"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "doxcnUJd83myc22VQCzzqYW53fh": {
+   "type": "bullet",
+   "children": [
+    "doxcniOqMzOHLWs17pupMrxa7Ng"
+   ],
+   "align": "",
+   "text": {
+    "0": "统一项目的目录结构  "
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnZwmzmj5w2lYGt602gMjwah": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "使用"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnf33GbmNeqfhdjhEpr93Mlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnfMlUIGSLMutJJrdrpJZAKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: 如果大家描述是一些专业性的问题可以定义成编译时异常, 其实只需我们的自定义异常去继承Exception即可, 剩余的步骤都一致"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "doxcnjzxofYSt9ntZhHGqYvNPTf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven支持按钮式一键编译,测试,打包,部署等操作"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcntKa1Lvy9DC0XP4Tt2VuSBw": {
+   "type": "table_cell",
+   "children": [
+    "doxcnWIqybAgoBTpczVfdzwYqkd"
+   ]
+  },
+  "doxcnGmTjhk8mOHEZhaMvI0R8jd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " idea配置maven环境"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnSSvjrATJEMfvohgquYCFzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "去重,采用的Hash去重"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnvQgO0hi1Sk9iTPJ7OtOcKd": {
+   "type": "image",
+   "align": "left",
+   "src": "e9a7414f5a3f19c152730073.webp",
+   "width": 418,
+   "height": 560,
+   "caption": {}
+  },
+  "doxcnyAR8sOMcyrbgeOu7IvvOCs": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXhvPRpkTCuO8YwuY1UBERd"
+   ]
+  },
+  "doxcnyKTSoBNZiecihGyxrx35Ff": {
+   "type": "table_cell",
+   "children": [
+    "doxcnqjj9Y0SJHfZiDFPCqqRQZc"
+   ]
+  },
+  "doxcnYJ4NEgOksk7nE0QpTqbpVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "仓库的分类:"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcne1wWFYi0d2v2ftdcYUxQxh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuVgV00kzFtKe4nnbAhIRzd"
+   ]
+  },
+  "doxcnlaQPsWebZlIjUjHsBSWn6d": {
+   "type": "table_cell",
+   "children": [
+    "doxcn4N8yy0qc6aQFG2HMkwbsud"
+   ]
+  },
+  "doxcnCwtAdQJlA3LQ2m9RXss4F3": {
+   "type": "table_cell",
+   "children": [
+    "doxcn4ngDRn7hjIohd853sLg8nv"
+   ]
+  },
+  "doxcnMcBkHO0wtd8rfgQZlK1Dbh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnIPNf2MVZaJYuElMzOANlmf"
+   ]
+  },
+  "doxcnhnBRHO43xuTzMteE0qXESh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcntpvoRor0bE3CsZ6wqtJlFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在遇到接口或者抽象类类型的变量, 我们需要给该类型赋值一个对象, 但是我们深知, 接口和抽象类是不能直接实例化对象的, 只能创建接口和抽象类的子类对象或者实现类对象才行, 那么除了传统的定义一个类继承抽象类或者实现接口之外还有其他方案简化子类对象的创建吗? 答案是有的, Java还提供了以下几种方式:"
+   },
+   "runs": {
+    "0": "*0+49"
+   },
+   "styles": {}
+  },
+  "doxcnvK3wkmp17C3Hc26Flr80Qd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnpNQxLOV1JU9XbCPnCywTNk"
+   ]
+  },
+  "doxcnmOkeDWhRLtCE1rcokda6Fg": {
+   "type": "callout",
+   "children": [
+    "doxcncPaQ5mX9FcLmDEMO9IWXCe"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcnFLxJ6nFpGUmok6rK7rdaGc": {
+   "type": "table_cell",
+   "children": [
+    "doxcncsBh0EsxnwScSuJ07md3Tt"
+   ]
+  },
+  "doxcnRN4MeWBbJ0uL48Gvhlshuc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSINxqueautnYj82QPwUym1"
+   ]
+  },
+  "doxcnU4WhjyAZ7VEQFcvErFd06g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "函数式接口: 指的是有且仅有一个抽象方法的接口（可以使用@FunctionalInterface注解来检查）"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnXNh0fNCRwl4sPhmIAMwdlg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "private static void demo3() {\n\n    List<String> list = new ArrayList<>();\n    list.add(\"林青霞\");\n    list.add(\"张学友\");\n    list.add(\"梅军建\");\n    // Stream<R> filter(Predicate<? super T> predicate)\n    //list.stream().filter(s -> s.length() > 3).forEach(s-> System.out.println(s));\n    // Stream limit(long maxSize) 限制maxSize个,只要前几个\n    //list.stream().limit(3).forEach(s -> System.out.println(s));\n    // Stream skip(long n) 不要前几个\n    //list.stream().skip(2).forEach(s-> System.out.println(s));\n    //Stream distinct() 利用的hash去重\n    //list.stream().distinct().forEach(s-> System.out.println(s));\n    //list.stream().sorted().forEach(s-> System.out.println(s));\n    //list.stream().sorted((o1, o2) -> o1.length() - o2.length()).forEach(s-> System.out.println(s));\n    //static Stream<T> concat(Stream<? extends T> a, Stream<? extends T> b)\n\n    /*List<String> list1 = new ArrayList<>();\n    list1.add(\"林青霞\");\n    list1.add(\"张学友\");\n    list1.add(\"梅军建\");\n\n    Stream.concat(list.stream(), list1.stream()).forEach(s -> System.out.println(s));*/\n    // Stream<R> map(Function<? super T,? extends R> mapper) (1) 可以将流的元素修改成另外一种类型\n    // list.stream().map(s -> new Student(s)).forEach(student-> System.out.println(student));\n    // list.stream().map(Student::new).forEach(System.out::println);\n    //list.stream().forEach(s->System.out.println(s.substring(1)));\n    //list.stream().map(s -> s.substring(1)).forEach(name-> System.out.println(name));\n\n    // Stream<R> flatMap(Function<? super T,? extends Stream<? extends R>> mapper) 处理嵌套循环的数据\n\n    String[][] arr = {\n            {\"张学友\", \"张三\", \"张伟\"},\n            {\"林青霞\", \"常昵\"},\n            {\"王祖蓝\", \"王伟\",\"王伟\"},\n    };\n\n    Arrays.stream(arr).flatMap((Function<String[], Stream<String>>) strings -> Arrays.stream(strings).map(name-> name.substring(1))).forEach(s-> System.out.println(s));\n}"
+   },
+   "runs": {
+    "0": "*0|6+3t*0+4*0*1+1f*0|1+1*0*1+2b*0|1+1*0*1+1e*0|1+1*0*1+1t*0|1+1*0*1+w*0|1+1*0*1+1r*0|1+1*0*1+x*0|1+1*0*1+1u*0|1+1*0*1+1s*0|1+1*0*1+2t*0|1+1*0*1+23*0|2+2*0*1+19*0|1+1*0*1+l*0|1+1*0*1+l*0|1+1*0*1+l*0|2+2*0*1+2f*0|1+1*0*1+29*0|1+1*0*1+2l*0|1+1*0*1+1w*0|1+1*0*1+1v*0|1+1*0*1+2e*0|2+2*0*1+2k*0|2+2*0*1+4*0|6+3b*0+b*0*1+6*0+1x*0*1+6*0+1o*0*1+3*0|1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniDJV90FiQMGNdSHxa4JRwd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnrKNoksq9oUVewXyoXTF1wh"
+   ]
+  },
+  "doxcnjfs5mkE3pvqwY0roozZc0b": {
+   "type": "table_cell",
+   "children": [
+    "doxcn7GHRM5a1jjalvUSApF1hKd"
+   ]
+  },
+  "doxcnQqZmhX8G7FJ9kqRV9rO0ae": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 中间方法"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnfc2GFYgDtxtNd4JvntzVVh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHWVLZ9LrGbmZqpoJC9dmQc"
+   ]
+  },
+  "doxcnhsrdFwBnE9KzW1A5cxnRde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "File --> Settings --> Build, Execution, Deployment --> Build Tools --> Maven"
+   },
+   "runs": {
+    "0": "*0*1+4*0+5*0*1+8*0+5*0*1+s*0+4*0*1+c*0+5*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuihvUk1tfmCZX7INU9LY6g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/*\n    目标: 理解异常是什么异常分类\n    异常: 程序中在编译和运行期间出现不正常的现象叫做异常\n    异常分类:\n        Throwable\n            Error: 大部分描述的是硬件相关的问题, 和我们的关系不大\n            Exception:\n                运行时异常: 描述常识性问题, 编译期间不会有错误提醒, 只有运行的时候发现有问题才会真的报错\n                编译时异常: 描述专业性问题, 在编译期间就会有错误提醒, 我们必须处理这个异常以后才能继续编码, 起到提醒强制的作用\n    \n */\npublic class Test {\n\n    public static void main(String[] args) {\n        // 编译时异常, 在编译期间就会有错误提醒, 必须手动处理\n        try {\n            FileInputStream fis = new FileInputStream(\"F:\\\\b.jpeg\");\n            System.out.println(\"后续代码\");\n        }catch (FileNotFoundException e) {\n            throw new RuntimeException(e);\n        }\n        System.out.println(\"啦啦啦\");\n\n    }\n\n    //演示运行时异常\n    private static void demo1() {\n        int[] arr = {1, 2, 3, 4};\n        // 运行时异常, 通常描述常识性问题, 编译期间不受检, 只有运行期间真的发现问题才会有将异常展示出来\n        System.out.println(arr[-100]); //底层创建一个异常对象, 将异常信息展示到控制台中,而且采用红色字体标注 , 终止程序\n        System.out.println(\"剩余的代码\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0*1+2*0|1+1*0*1+j*0|1+1*0*1+v*0|1+1*0*1+9*0|1+1*0*1+h*0|1+1*0*1+17*0|1+1*0*1+m*0|1+1*0*1+1r*0|1+1*0*1+23*0|1+1*0*1+4*0|1+1*0*1+3*0|4+1v*0+8*0*1+u*0|1+1*0*1+8*0|2+23*0+j*0*1+3*0|4+36*0+f*0*1+3*0|8+4o*0+f*0*1+3*0+l*0*1+18*0|1+1*0*1+8*0+7*0*1+3*0|1+j*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn557x8r6rpswSx55yWmxMLi": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地仓库: maven下载软件首先先从本地仓库中寻找, 然后在从私服中寻找, 然后在从中央仓库寻找, 这样jar只需要从私服或者中央仓库中下载一次, 提高jar包的下载速率"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "doxcnBfBGyXgjzKkbHJPvvKKLSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以帮我们管理第三方依赖的下载和冲突等相关的操作"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnXhvPRpkTCuO8YwuY1UBERd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "遍历Stream中的元素"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn7GHRM5a1jjalvUSApF1hKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "返回值"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn9UMuMUVbJfr2HJxN0yMFJf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnyRfhlDLUx85w2gFuZNGJIg"
+   ]
+  },
+  "doxcnp52IUeTDkdX0hGc2oyi6se": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "filter(Predicate<? super T> predicate)"
+   },
+   "runs": {
+    "0": "*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnNce8LNlTlLLuGCLk0ESR1k": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven就会自动去本地仓库中查找，如果查找不到，还会联网去中央仓库下载"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnmzMP2oAmveVI6OQ2jK6Yth": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n/*\n    目标: 学会lambda的语法\n    作用: 简化函数式接口的匿名内部类的书写,匿名内部类的作用快速创建子类\n    完整格式:\n        (唯一抽象方法的参数) ->{\n            方法重写\n        }\n    简化格式:\n        1.参数的数据类型可以省略\n        2.参数只有一个的时候()可以省略\n        3. 当方法体只有一行语句的时候 {}可以省略, 但是{}一旦省略 return 和 分号需要省略\n    大招:\n        alt + enter 可以实现 匿名内部类和lambda的互转!!!\n */\npublic class Test {\n    public static void main(String[] args) {\n        //匿名内部类方式完成子类创建\n        /*B b = new B() {\n            @Override\n            public int method(int num) {\n                return num * 2;\n            }\n        };*/\n\n        //lambda的完整格式完成子类创建\n        /*B b = (int num)-> {\n            return num * 2;\n        };*/\n        //lambda的简化格式完成子类创建\n        //B b =  num-> num * 2;\n\n        // alt + enter 可以实现 匿名内部类和lambda的互转!!!\n        B b = num -> num * 2;\n        int method = b.method(2);\n        System.out.println(method);\n    }\n\n    private static void demo() {\n        //1.匿名内部类方式\n       /* A a = new A() {\n            @Override\n            public void method() {\n                System.out.println(\"我是重写接口的方法\");\n            }\n        };*/\n        // lambda完整格式格式, lambda的理念是可推导的就可以省略\n        A a = () -> {\n            System.out.println(\"我是重写接口的方法\");\n        };\n        a.method();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+2*0|1+1*0*1+j*0|1+1*0*1+13*0|1+1*0*1+9*0|1+1*0*1+n*0|1+1*0*1+g*0|1+1*0*1+9*0|1+1*0*1+9*0|1+1*0*1+l*0|1+1*0*1+p*0|1+1*0*1+1l*0|1+1*0*1+7*0|1+1*0*1+17*0|1+1*0*1+3*0|4+2i*0+8*0*1+h*0|1+1*0*1+l*0|1+1*0*1+14*0|1+1*0*1+v*0|1+1*0*1+d*0|1+1*0*1+c*0|2+2*0*1+r*0|1+1*0*1+g*0*1*2+d*0|1+1*0*1*2+r*0|1+1*0*1*2+a*0*1+2*0|1+1*0*1+r*0|1+1*0*1+v*0|2+2*0*1+1a*0|1+1*0*1+8*0+6*0*2+f*0|2+z*0+f*0*1+3*0|4+1m*0+8*0*1+b*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+y*0|1+1*0*1+1c*0|1+1*0*1+d*0|1+1*0*1+c*0|1+1*0*1+18*0|1+1*0*1+8*0|1+e*0+j*0*1+3*0|4+1o*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnE2t3BJvfHcA3o5UB1Sm31b": {
+   "type": "bullet",
+   "children": [
+    "doxcnjzxofYSt9ntZhHGqYvNPTf"
+   ],
+   "align": "",
+   "text": {
+    "0": "一键构建"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnFIcZmhteQHwSlTeL43DOPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将流转成数组"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnmQaGPQgfwN2C1c8Iig1eJd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnz1aS4xLi85sTjlFKwVPIab": {
+   "type": "table_cell",
+   "children": [
+    "doxcneHpq5cJFdicmt3zCJIikNh"
+   ]
+  },
+  "doxcnNFtt4JBmfhelh8tW00aYyg": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_异常;\n\nimport java.text.ParseException;\nimport java.text.SimpleDateFormat;\n\n/*\n异常处理的方案1--抛异常\n    在Java的方法调用中，如果一个方法中出现了异常，本方法自己不处理，默认是会抛给调用方法去处理的\n    此时要注意的是，如果发生的是非运行时异常，需要在方法上明确使用throws关键字声明抛出\n\n格式\n    public void 方法名 throws 异常1 ，异常2 ，异常3 ..{\n        方法体\n    }\n*/\npublic class Test {\n\n    public static void main(String[] args) throws FileNotFoundException  {\n        //遇到编译时异常我们可以将异常通过throws关键字声明出去\n        FileInputStream fis = new FileInputStream(\"F:\\\\b.jpeg\");\n        // 但是后续代码依然会受到异常的影响,因为这个是将异常抛出去了, 并没有真正处理\n        System.out.println(\"啦啦啦\");\n\n    }\n }"
+   },
+   "runs": {
+    "0": "*0|5+2o*0*1+2*0|1+1*0*1+d*0|1+1*0*1+1g*0|1+1*0*1+1c*0|2+2*0*1+2*0|1+1*0*1+18*0|1+1*0*1+b*0|1+1*0*1+5*0|1+1*0*1+2*0|3+m*0+17*0*1+t*0|4+4e*0+f*0*1+3*0|3+o*0+2"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNH3xGGgsXN7sr8jtcfKLpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想通过异常来表示，以便用异常来管理该问题，那就需要自己来定义异常类了"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnmPdqy3mkzUFCyL6QvgMv9o": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class AgeOutOfBoundsException extends RuntimeException{\n\n    public AgeOutOfBoundsException() {\n    }\n\n    public AgeOutOfBoundsException(String message) {\n        super(message);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+5d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1M2eb9R2KdkutZysQJWuvg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSRERg14bGckAI8O5iSovCc"
+   ]
+  },
+  "doxcn8SbRGnb3BRpcuMDdxD1Dwc": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5uNKRjvpp2QDSmYPGVvKUl"
+   ]
+  },
+  "doxcnYXYtlYQfzzLkJ73asFOnZg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMqPliLz4nIxpTUVWBarleg"
+   ]
+  },
+  "doxcni7kmjs0xNkvMeFGFaeDgng": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " Stream流的功能"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn2zajTNSS3gtXyVALFAANHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此种方式是直接在当前方法，发生异常的代码外使用try--catch--结构捕获并处理异常"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnKFhq1wOe6nY3zbLs4cyhgf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Stream流对象只能使用一次, 但凡被操作了, 就不能再使用了, Stream主打的就是链式编程解决所有的问题, 所以不希望你分成两步, 所以禁止我们对流进行二次操作"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "doxcnNNwNwNeP9CfRmy7zrK4Hae": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Maven"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcncSYtUANqzZV1fFMJz5a4TU": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAnPKIMt417e7VoIRjg07eg"
+   ]
+  },
+  "doxcnxxRK0R1kfcXvV4aEXDm2Ve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为当前项目 和全局设置maven环境，即：在idea中配置maven软件、配置文件、本地仓库的位置"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnbYCzOMzKk0NjYmzqpy5vDg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "解压安装，要求路径没有中文、没有空格"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnOHzPtwiM9esD6l1aYi8HOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "(1) 集合转Stream"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn1txUh7s5d0njgf283I17Lb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 自定义异常"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnGnhX3hQu3kiYHKZx1nF86d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 概述"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnP4Gy4XglVOOPTnHhhl9I0B": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface A {\n\n    void method();\n}\npublic class Test {\n\n    public static void main(String[] args) {\n        //采用匿名内部类创建子类对象\n        A aa = new  A(){  // class XXX  implement A()\n            @Override\n            public void method() {\n                System.out.println(\"我是实现接口的方法\");\n            }\n        };\n        aa.method();\n    }\n}\n"
+   },
+   "runs": {
+    "0": "*0|8+3p*0+7*0*1+j*0*2*1+r*0|1+1*0*1+8*0*2*1+4*0*1+9*0|1+1*0*1+y*0|1+1*0*1+n*0*2*1+3*0*1+m*0|1+1*0*1+d*0|1+1*0*1+a*0|4+u"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUHNO9UiqknzO9gdogFNVXg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n    public static void main(String[] args) {     \n        String[] arr = { \"aaa\", \"bbb\", \"ccc\", \"ddd\"};\n        Stream<String> s2 = Arrays.stream(arr);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+3g*0+z*0*1+6*0|2+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnYnmXt2LwbEOEGxwEFSIP9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream流的注意事项:"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnGwkjl4OywpAznWpRnl8EAh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnPNlmXyAhMxPdwUJ11gDlLh"
+   ]
+  },
+  "doxcnyOLx0RWgQuj9Ydrf1UUffb": {
+   "type": "table_cell",
+   "children": [
+    "doxcniovNf9W3gQ0Neqz59ITyje"
+   ]
+  },
+  "doxcnYSNlvKKvACxlYG970AD74e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "匿名内部类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnArlGtr8bvkXYX22bP1oWee": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "  配置jdk,需要放入到<profiles>中(选择配置)"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTZVojXfeBQDpJR8tIkCPHc": {
+   "type": "image",
+   "align": "left",
+   "src": "55abc4bbc27fe5596a92746c.webp",
+   "width": 2044,
+   "height": 497,
+   "caption": {}
+  },
+  "doxcnU16c29QLmHLasMdMyotmrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "map(Function<? super T,? extends R> mapper)"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn5Njto1nnelNyBT01Mss8fe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " skip(long n)"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnIFsmQtWE5H18LHyuNddF8f": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Stream"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkrYtWvjhelta88ZVdQHKae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "私服: 自己搭建的私服, 比如阿里就搭建了私服, 镜像了中央仓库的大部分的相关的jar包, 我们后期可以配置阿里的私服取代中央仓库"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnv50UXjfW4wJ9ZYaF1qyqng": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "private static void demo2() {\n\n    List<String> list = new ArrayList<>();\n    list.add(\"aaa\");\n    list.add(\"bbbertertert\");\n    list.add(\"cccadsf\");\n    list.add(\"dddsdfgfdt\");\n\n    //遍历Stream的元素  foreach(Consumer<? super T> action)\n    list.stream().forEach(s -> System.out.println(s));\n    //求出流中元素的个数\n    long count = list.stream().count();\n    System.out.println(count);\n   \n}"
+   },
+   "runs": {
+    "0": "*0|8+4z*0+4*0*1+1e*0|1+1*0*1+4*0+y*0*1+3*0|1+e*0+4*0*1+b*0|1+1*0*1+4*0|1+10*0+b*0*1+3*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzFtwoRtz25nq1EXrN05Fzb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 转换方法"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnPktzQhygO36kNfIk7GJEra": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhKWK4QVzOHxz0BtB2dXCWb"
+   ]
+  },
+  "doxcnZQQVTxF2UYe7KtovXH91qv": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUfkWxbk9VloZTdlX5Tgjjc"
+   ]
+  },
+  "doxcnpBlJmVfwjtqdKt1hgdlHEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnuI5mrCx8CyDLmt5ehsft9e": {
+   "type": "image",
+   "align": "left",
+   "src": "801e76b7d281b6f0f49d2769.webp",
+   "width": 971,
+   "height": 390,
+   "caption": {}
+  },
+  "doxcnx8VKEPvqXwkeBynaprEOBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Object[]"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5uNKRjvpp2QDSmYPGVvKUl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "限制取前几个元素"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnAw5rjWpnhAAGUiJhwNsYVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法名 参数"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnDNGqlR5sOw2obcwpTKcXig": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSUgrvFgvkED7hsZaupVQSh"
+   ]
+  },
+  "doxcnUx7obfdcgwbpRxAns1Qnzd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUQzAILNSZroylM8lppIM0J"
+   ]
+  },
+  "doxcnfRGof81REdUyoEwq4PlDGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将两个流合并成一个流"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn9mClfvqcYJD8s87HAfdXdc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "static  Stream<E>  of(T ... element);"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcniovNf9W3gQ0Neqz59ITyje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "作用"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnRV6FsMdKkmenm8K4dalyyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中我们课上讲解: 匿名内部类, lambda 方式,  方法引用自习课或者有时间我们在补充即可"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcndfSRqe1Ndrz4sMpp8pNRTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握lambda完成函数式接口匿名内部类的简化"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnrpRUoIo58CZcARx3MQ4KWb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSSvjrATJEMfvohgquYCFzc"
+   ]
+  },
+  "doxcnJWZdwh2c7STX7XgQswwjzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java无法为这个世界上全部的问题都提供异常类来代表， 如果以后我们自己写的代码中的某种问题"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnSINxqueautnYj82QPwUym1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "static concat(Stream<? extends T> a, Stream<? extends T> b)"
+   },
+   "runs": {
+    "0": "*0*1+1n"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnkxfeIX6CG6iap1Bdd7UAvf": {
+   "type": "image",
+   "align": "left",
+   "src": "1c2667b5b84b9aaf49b6f586.webp",
+   "width": 1089,
+   "height": 320,
+   "caption": {}
+  },
+  "doxcnE0viFXGWxWsgTnQ8rb2xSc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "new 已知类型|已知接口(对参数赋值){\n    对方法进行重写\n}"
+   },
+   "runs": {
+    "0": "*0*1+l*0|1+1*0*1+b*0|1+1*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnO57MIrf17S9lGXSopTMFKZ": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 匿名内部类"
+   },
+   "runs": {
+    "0": "*0*1*2*3+1*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(242,243,245)"
+    ]
+   }
+  },
+  "doxcnVjN1pmmg09BNgqVuFrSRMh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Student {\n\n    private String name;\n    private int age;\n\n\n    public Student() {\n    }\n\n    public Student(String name, int age) {\n        this.name = name;\n        this.age = age;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    public int getAge() {\n        return age;\n    }\n\n    public void setAge(int age) {\n        if(age<0 || age > 150){\n           throw  new AgeOutOfBoundsException(\"年龄不合法哦, 你是人类吗?\");\n        }else {\n            this.age = age;\n        }\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|s+cj*0+b*0*1+1h*0|6+1q*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoOUetgGLfgSxolmzXcGfrf": {
+   "type": "callout",
+   "children": [
+    "doxcnQQ88ZYWoa4hz86QlWNLGgd",
+    "doxcngaweMo8sNISSzFLwNJjKUf",
+    "doxcnowVWh7BJiApN2gZJXgFUFc"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "doxcn8TX2TLRO28SpOf03zerxWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Java的方法调用中，如果一个方法中出现了异常，本方法自己不处理，默认是会抛给调用方法去处理的"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnGloGqpGKD4GtMh80Smv0Jh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "程序在编译或执行过程中出现的错误（如数组索引越界、除以 0、文件不存在）就是异常，异常若未处理会直接导致程序终止"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnnuM1MFf1IN0ZJPN6sbpIhe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhsdQucslxkycc7nLwphIib"
+   ]
+  },
+  "doxcnRnIumrXE9SvEk0m4HAzdwX": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成Stream的获取, 通过AI辅助调用Stream常见的功能"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnWIqybAgoBTpczVfdzwYqkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将流搜集成集合, 可以继续使用集合的功能"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnZQbTVldmTKKbgx0gODHW3f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法引用"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5tj5hgJgaYiCeLXZ7e5KWw": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 如何得到Stream流对象"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnPNlmXyAhMxPdwUJ11gDlLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnzXBOFauEsxOnNgOtVaq1cf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法名参数"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnrRy9D5d0cbekLH5pFk5kxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream流大量的结合了Lambda的语法风格来编程，提供了一种更加强大方式操作集合或者数组中的数据，代码更简洁，可读性更好"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "doxcn3yaMqWnEjcj1iDzqbYg6Je": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "   <profile>\n      <id>jdk-21</id>\n      <activation>\n      <activeByDefault>true</activeByDefault>\n      <jdk>21</jdk>\n      </activation>\n    <properties>\n      <maven.compiler.source>21</maven.compiler.source>\n      <maven.compiler.target>21</maven.compiler.target>\n      <maven.compiler.compilerVersion>21</maven.compiler.compilerVersion>\n    </properties>\n  </profile>"
+   },
+   "runs": {
+    "0": "*0|b+a1*0+c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnOfCG36pWYLtLh6oJD85O1l": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream "
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnURiEHCXREtTVO6uxEuGRCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven的三大作用:"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnazLMC8XQjnkXIhD7uWLnvb": {
+   "type": "table_cell",
+   "children": [
+    "doxcneTVIQyajSOqhaiwGUpJczh"
+   ]
+  },
+  "doxcngxrjme8rUQXln01wqHhRDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "forEach(Consumer<? super T> action) "
+   },
+   "runs": {
+    "0": "*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnrKNoksq9oUVewXyoXTF1wh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " count()"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcn99PIAoLEdNpB3Z4UPRJ4Zf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "lambda"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnIlknx915ovnJggubVjIZdk": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx8VKEPvqXwkeBynaprEOBe"
+   ]
+  },
+  "doxcnQa860kbmkqdtzeGPMePgdc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数组的工具类Arrays提供stream(数组)方法可以将数组转成Stream\nstatic <T> Stream<T> stream(T[] array)"
+   },
+   "runs": {
+    "0": "*0|1+14*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnd4hGpBtj6CO0689eYThMnd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnFIcZmhteQHwSlTeL43DOPg"
+   ]
+  },
+  "doxcnp8tvRGOIDwhr0qHqxQOH0c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        List<String> list = new ArrayList<>();\n        list.add(\"aaa\");\n        list.add(\"bbb\");\n        list.add(\"ccc\");\n        list.add(\"ddd\");\n        //将集合转成Stream\n        Stream<String> s1 = list.stream();\n    }\n}\n"
+   },
+   "runs": {
+    "0": "*0|8+5x*0+8*0*1+d*0|1+1*0*1+8*0|3+17"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn4ngDRn7hjIohd853sLg8nv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "toList()"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnKZsK2W75jURj7f29MWUcch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成异常的捕获和抛出"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnbG0W5vmNOHWOzyHUubRQyd": {
+   "type": "table",
+   "columns_id": [
+    "col29b21e89-6167-4258-aa47-d738c809918c",
+    "col1ad8f0c4-8c65-45c1-9c75-7ad8e95de323",
+    "colc0cadd28-2a50-453d-aebd-4f66908519ba"
+   ],
+   "rows_id": [
+    "rowcfaf1d95-a977-48d3-abd8-ccff1cdf25fd",
+    "row4471d445-c1f1-4fb3-a283-a78b60d2f023",
+    "rowcebcb985-d292-47c4-ae24-a832720781ee",
+    "row4a51ef0d-f4ff-484b-9699-36e77f1164f1",
+    "rowef0e4f7e-d231-4e4c-94c8-8f224809369a",
+    "row9c738461-3f3a-4907-9266-5dfd70c8fe36",
+    "row7bbbe82b-621c-4520-81a8-8eb6266e9c8a",
+    "row70c9f468-2303-4d32-8065-433a71ba215b",
+    "row5ffb3e7b-bbda-4142-84a0-bc0a7a8fcf5e",
+    "row7dd346fe-5b83-4bfa-a53d-0cb06fdf25bf"
+   ],
+   "cell_set": {
+    "row4a51ef0d-f4ff-484b-9699-36e77f1164f1col1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn5IUXoZhRSaETgcDk2ZVjme"
+    },
+    "row9c738461-3f3a-4907-9266-5dfd70c8fe36col1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnyKTSoBNZiecihGyxrx35Ff"
+    },
+    "rowcebcb985-d292-47c4-ae24-a832720781eecolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "block_id": "doxcn8SbRGnb3BRpcuMDdxD1Dwc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowcfaf1d95-a977-48d3-abd8-ccff1cdf25fdcol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnjfs5mkE3pvqwY0roozZc0b"
+    },
+    "row4471d445-c1f1-4fb3-a283-a78b60d2f023colc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnZmn3zNcBM25tU9zPwOJVkc"
+    },
+    "row7dd346fe-5b83-4bfa-a53d-0cb06fdf25bfcol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnuTYjTuEisxT2GMzJRDnZMd"
+    },
+    "row9c738461-3f3a-4907-9266-5dfd70c8fe36col29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn9UMuMUVbJfr2HJxN0yMFJf"
+    },
+    "rowef0e4f7e-d231-4e4c-94c8-8f224809369acolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnrpRUoIo58CZcARx3MQ4KWb"
+    },
+    "row5ffb3e7b-bbda-4142-84a0-bc0a7a8fcf5ecol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcns4Wstvk1dSBbOt7VbaSBtf"
+    },
+    "row70c9f468-2303-4d32-8065-433a71ba215bcol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcne1wWFYi0d2v2ftdcYUxQxh"
+    },
+    "row70c9f468-2303-4d32-8065-433a71ba215bcolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDzMYSn0SFwxFibDrFJst6g"
+    },
+    "row7bbbe82b-621c-4520-81a8-8eb6266e9c8acol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPktzQhygO36kNfIk7GJEra"
+    },
+    "row5ffb3e7b-bbda-4142-84a0-bc0a7a8fcf5ecolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfc2GFYgDtxtNd4JvntzVVh"
+    },
+    "row7dd346fe-5b83-4bfa-a53d-0cb06fdf25bfcol29b21e89-6167-4258-aa47-d738c809918c": {
+     "block_id": "doxcnYXYtlYQfzzLkJ73asFOnZg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row7bbbe82b-621c-4520-81a8-8eb6266e9c8acolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFlAggwglyh1x8EuO8SIGGg"
+    },
+    "rowcebcb985-d292-47c4-ae24-a832720781eecol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFLxJ6nFpGUmok6rK7rdaGc"
+    },
+    "row4471d445-c1f1-4fb3-a283-a78b60d2f023col1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "block_id": "doxcnpr75LcFoIYzj9jXwNjQXWe",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row4471d445-c1f1-4fb3-a283-a78b60d2f023col29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDNGqlR5sOw2obcwpTKcXig"
+    },
+    "row7bbbe82b-621c-4520-81a8-8eb6266e9c8acol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnvK3wkmp17C3Hc26Flr80Qd"
+    },
+    "rowcfaf1d95-a977-48d3-abd8-ccff1cdf25fdcol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "block_id": "doxcnF5YejpWxgXBkAVjbLGE9lf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowcfaf1d95-a977-48d3-abd8-ccff1cdf25fdcolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnyOLx0RWgQuj9Ydrf1UUffb"
+    },
+    "row5ffb3e7b-bbda-4142-84a0-bc0a7a8fcf5ecol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnHpTnBhWKMiGK4v1aRcRD1f"
+    },
+    "row70c9f468-2303-4d32-8065-433a71ba215bcol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnRN4MeWBbJ0uL48Gvhlshuc"
+    },
+    "row7dd346fe-5b83-4bfa-a53d-0cb06fdf25bfcolc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnMcBkHO0wtd8rfgQZlK1Dbh"
+    },
+    "row9c738461-3f3a-4907-9266-5dfd70c8fe36colc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcncSYtUANqzZV1fFMJz5a4TU"
+    },
+    "rowcebcb985-d292-47c4-ae24-a832720781eecol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnM0RcJgDTZd6cL0CfqUsxWb"
+    },
+    "rowef0e4f7e-d231-4e4c-94c8-8f224809369acol29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnzB5ygG9vTDRpPF3YGCzzsg"
+    },
+    "row4a51ef0d-f4ff-484b-9699-36e77f1164f1col29b21e89-6167-4258-aa47-d738c809918c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGwkjl4OywpAznWpRnl8EAh"
+    },
+    "row4a51ef0d-f4ff-484b-9699-36e77f1164f1colc0cadd28-2a50-453d-aebd-4f66908519ba": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnZQQVTxF2UYe7KtovXH91qv"
+    },
+    "rowef0e4f7e-d231-4e4c-94c8-8f224809369acol1ad8f0c4-8c65-45c1-9c75-7ad8e95de323": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnUwo75CExQ4bhX9B0FcKMxc"
+    }
+   }
+  },
+  "doxcnxCi5ZvHdpz80IXF7MBJrSg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOL8nsqjGWCHQ5QIN7sHg8d"
+   ]
+  },
+  "doxcnAnPKIMt417e7VoIRjg07eg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自然排序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnF5YejpWxgXBkAVjbLGE9lf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAw5rjWpnhAAGUiJhwNsYVh"
+   ]
+  },
+  "doxcnHv61v6lFwRDWnE9Y21Zkmg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGc0xhoyxyRX07MIkm0gMTd"
+   ]
+  },
+  "doxcncPaQ5mX9FcLmDEMO9IWXCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1)  匿名内部类也是类, 会在磁盘中形成物理.class文件\n2)  匿名内部类本质创建一个已知类或者已知接口的子类对象\n3) 当我们重写的方法超过4个时候不建议使用匿名内部类\n4) 当我们重写方法过于复杂, 内容比较多, 也不建议使用内部类\n5) 当子类对象很多地方都要使用的时候, 不建议使用匿名内部类,复用性很差"
+   },
+   "runs": {
+    "0": "*0*1+v*0|1+1*0*1+t*0|1+1*0*1+r*0|1+1*0*1+w*0|1+1*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnd3BBnTywFKIG0AZ7gMm2Cc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在maven项目中，如果需要jar包了，就不需要再去官方下载，只需要在maven指定的配置文件中声明需要那个jar包"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcntNA04MSfCIAjENCPCwPcRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注明: \"不会影响\"指的是不会影响集合元素个数, 如果操作元素地址内部的数据肯定会受影响"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+4*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnAFM9QGqTIUvPlZSDtYCUDc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "中央仓库: apache公司内部维护的, 是国外网站访问受限"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnE05Bfvu2ue2OWPQg0ZSlsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream "
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnUwKfcombAvvF4QXMoLkJwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcncsBh0EsxnwScSuJ07md3Tt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "limit(long maxSize)"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnmRGbEdnS6QEWAcoTOSbVCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven其实就是一个软件, 他内部并没有jar包, 我们需要给maven这个软件配置jar包的仓库"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnxc0bB4BjghRzRW9ob5k7fd": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": " <mirror>\n        <id>alimaven</id>\n        <name>aliyun maven</name>\n        <url>http://maven.aliyun.com/nexus/content/groups/public/</url>\n        <mirrorOf>central</mirrorOf>\n    </mirror> "
+   },
+   "runs": {
+    "0": "*0|5+4z*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHtHJNBCmt7RySarrMY9Hqd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 终结方法"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnK8c6B0P8hm5USoyK88sw2f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立安装Mavan并且创建Maven项目以及使用Maven完成基础的依赖管理"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnhEG4agIPiEM457f33iu4Cg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到maven的安装路径下conf/settings.xml , 在xml文件中配置本地仓库"
+   },
+   "runs": {
+    "0": "*0+d*0*1+c*2*1+1*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqjj9Y0SJHfZiDFPCqqRQZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sorted()"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnul43AtAq4hVdC7iQtJ53Bc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream流，是Jdk8开始新增的一套API (java.util.stream.*)，可以用于简化操作集合或者数组的"
+   },
+   "runs": {
+    "0": "*0+1f*0*1*2*3+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(242,243,245)"
+    ]
+   }
+  },
+  "doxcn7KTTIeLqtFT7MnODLhwhcd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常处理后，后续的代码是可以继续执行的"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnHWVLZ9LrGbmZqpoJC9dmQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将流的元素修改或者修改成另外一种类型"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnhDynopRmW6bgmBHmMzFNPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比较器排序"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnlPVqI4p9jkgx93pP0YloDl": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "配置阿里云私服，方便从国内源下载jar包，提升下载速度"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnrL0k4paS4cEpKGQgGyDHNb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特点: 调用结束后, 不在返回Stream对象, 不能继续使用Stream功能"
+   },
+   "runs": {
+    "0": "*0*1+13"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnowVWh7BJiApN2gZJXgFUFc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果方法体代码只有一行代码，可以省略花括号{}不写，同时要省略分号！此时，如果这行代码是return语句，也必须去掉return不写"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnqKlmcJIxt0pL2dNX7rflTf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "配置本地仓库"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnxydAghr25ZhYRXuaXE4SjQ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "lambda完整语法格式:"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnH4vBf8jP4B1uZ56p2inKlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行时异常：RuntimeException及其子类，编译阶段不会出现错误提醒，运行时出现的异常（如：数组索引越界异常）,一般描述的是常识性问题"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcnNu39eLKwRJd4GMjGTn67Tf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@FunctionalInterface\npublic interface A {\n    void method();\n}"
+   },
+   "runs": {
+    "0": "*0|3+1p*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnT2PaIYIJqmdx4bsdTbODmM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcneTVIQyajSOqhaiwGUpJczh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "collect(Collector<? super T,A,R> collector) "
+   },
+   "runs": {
+    "0": "*0*1+17*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnlAc7Ce31HEjaQDAe7cqaOf": {
+   "type": "image",
+   "align": "left",
+   "src": "96041a5a635de514d6b2d964.webp",
+   "width": 1107,
+   "height": 502,
+   "caption": {}
+  },
+  "doxcnIL61i8Yfz0W8whN3ZukNdf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "<R,A> R"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntKjeaCyld1iq7iHPB8UKmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一定将其配置到 <mirrors></mirros> 标签内部"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnDzMYSn0SFwxFibDrFJst6g": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfRGof81REdUyoEwq4PlDGh"
+   ]
+  },
+  "doxcnSRERg14bGckAI8O5iSovCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "获取流中元素的个数"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnuddrjumsSOB8g9KUzdb8hd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream里面的静态方法of也可以完成, 但是只限于引用类型的数组"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnDYyPllvhVauUuwLjdYC6nc": {
+   "type": "table_cell",
+   "children": [
+    "doxcngxrjme8rUQXln01wqHhRDg"
+   ]
+  },
+  "doxcnIPNf2MVZaJYuElMzOANlmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "处理嵌套集合或者数组,将所有元素处理成为一条流"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnqUHgWQDPtz8tQQedMBI0Nc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream<R> "
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnr9sYekxsnR4OtnpDhAAaLd": {
+   "type": "callout",
+   "children": [
+    "doxcnypZnIYttu01wsdXfviEEre"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "doxcnGc0xhoyxyRX07MIkm0gMTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "long"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnpNQxLOV1JU9XbCPnCywTNk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Stream "
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnN1QSBdfRbUi5VpC9hAE0Xg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在idea中创建Java项目时，选择maven模版，然后设置GroupId（组织名，一般为公司域名倒写）、ArtifactId（项目名）和Version（项目版本号）"
+   },
+   "runs": {
+    "0": "*0+u*0*1+1h"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnTl0YOEKmbFwSWTIWMBPo8b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "provided: 编译, 测试"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnBTfCU55j6Hwvt5lpty0i8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果大家电脑只安装一款JDK走完以上步骤，其实就已经配置好了， 如果电脑中有多款JDK建议设置如下的相关设置，否则可能会出现问题"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnHNoMTNSqc9v4jFx6PrQo0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项："
+   },
+   "runs": {
+    "0": "*0*1*2+5"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqHpRVgFJpcP7sBGvW4cjtb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@NoArgsConstructor：相当于无参构造方法"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnBP3pcqATvzJEqWPMUtyz1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有时候我们引入依赖, 但是不想要他的排除依赖的话, 可以通过排除依赖进行设置, 格式如下:"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnlRlqX9epZRpLpmr3Cz3Neh": {
+   "type": "callout",
+   "children": [
+    "doxcnHNoMTNSqc9v4jFx6PrQo0e",
+    "doxcnPGH5GENNjLXAa5yRYWvGtb",
+    "doxcnEJ3MnErBR6L9gFaFQAI9lb"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "doxcngFegdEfHYwA15nHY15E4de": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接依赖和间接依赖冲突,直接依赖优先"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnyCttBgWGC0pUVArBaH6Rde": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "创建maven项目"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnfieru2QBkwvQOWoyon192e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依赖指当前项目运行所需要的jar包，一个项目中可以引入多个依赖"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnkFfYKrYO76RWRn0XjCDZbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接依赖冲突, 则后面的依赖版本会将前面的依赖覆盖"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn0th8eur7HiRB1MOHOfe2Gb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过这个大家无需担心, jar的坐标出厂就已经设置解决好了依赖范围问题, 我们只需要知道这个概念即可:"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnazAQrHybuF4WnuCkww10Ab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意： 配置完毕当前工程, 需要关闭当前工程, 配置全局的maven环境， 保证之后所有新创建的项目都拥有maven环境"
+   },
+   "runs": {
+    "0": "*0*1+1o"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn7AkAuJiAvsryd5zFoN2e5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如在当前工程中，我们需要用到lombok，此时就可以在maven工程的pom.xml文件中入lombok的依赖"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnjYnLCAFQOnI5FTT6y8uYIk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "test: 测试"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnxvXdnF8wzP63MlKilzzXsd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "resources：以后会在此目录下放置项目的配置文件，例如数据库连接等等"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcn1KqDui3jHR6ThMVM1sYrgb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "main/test：main目录下方的正式内容，test目录下放的是测试内容"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcn1qJjtGBq3o4JhSo8mW0Z8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如后期介绍的junit单元测试, 他呢就只需要在测试环境下生效即可, 他的坐标自带范围,例如:"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcniUWPbDL4SXAjgDZOG7tCCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven除了依赖传递的特性之外, 其实还解决依赖冲突的问题此时分为如下情况"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnznircq2m49itXF0D9v3D3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体步骤如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn1v0fMqY77vpNXp3xZNPlYb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "在<dependencies>标签中使用<dependency>引入坐标"
+   },
+   "runs": {
+    "0": "*0+1*0*1*2+e*0+5*0*1*2+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnJ6PnCc49aA4NxclbeHAAqc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "依赖传递"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnjB2ntcOuTVLQBwyJ30fWWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目创建完毕之后，会出现如下的结构："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnrg0XPfXzOYBOobZVPQCDOh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "测试使用Lombok工具包"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnPGH5GENNjLXAa5yRYWvGtb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "如果引入的依赖，在本地仓库中不存在，将会连接远程仓库 / 中央仓库，然后下载依赖（这个过程会比较耗时，耐心等待）"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnffzO6wNxglaqClSOefDvLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcniopOM7KLXrkiZiUPFhrHCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "java：以后会在此目录下放置java的包和类"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnlnV2EbpLQ0gFhHj43BUk7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "maven还是设置jar存在阶段, 可以通过scope来设置,常见值的解释:"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnpFek10uO4ixurPmLTVlxHK": {
+   "type": "image",
+   "align": "center",
+   "src": "ec4018ad4ffad4c56856bbc0.webp",
+   "width": 1852,
+   "height": 1086,
+   "caption": {}
+  },
+  "doxcnqgdIppKpN1BEmNrnmf5Zrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "pom.xml：maven管理相关的配置，比如当前项目需要jar包都会在此文件中进行配置"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnEJ3MnErBR6L9gFaFQAI9lb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "如果不知道依赖的坐标信息，可以到mvn的中央仓库（https://mvnrepository.com/）中搜索 （见下图）。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+q*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnWK0q87LH4WKqd4HQSH0tnd": {
+   "type": "image",
+   "align": "center",
+   "src": "f26fb9df1e307665c63ae423.webp",
+   "width": 1472,
+   "height": 1109,
+   "caption": {}
+  },
+  "doxcnMU90Awx2eqkUiLBkxUUjUb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在pom.xml中编写<dependencies>标签"
+   },
+   "runs": {
+    "0": "*0+b*0*1*2+e*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnbbNk6LJ6xCzLIF6ZPTclLe": {
+   "type": "image",
+   "align": "center",
+   "src": "808a289ba50a65bb169fe57a.png",
+   "width": 1332,
+   "height": 1077,
+   "caption": {}
+  },
+  "doxcnh0kiWimjel6xKIq2qWKJ6t": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "runtime: 测试, 运行 "
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnidiumEBnNU5xYNPA4JYrZb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "测试:  使用Hutool工具包"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnl4LwxxVZLjcCKHxb3rlhLg": {
+   "type": "image",
+   "align": "center",
+   "src": "45974cdec6faff65cdcac65e.webp",
+   "width": 1390,
+   "height": 1088,
+   "caption": {}
+  },
+  "doxcnqUJrWcWNiyYO2O47XS4ITw": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "点击刷新按钮，引入最新加入的坐标"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn36ylLTEDBoWbFfRc6Oy2qc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCVUR6xQcKOirFsnQYm73hc": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--依赖管理: 可以引入多个依赖-->\n<dependencies>\n    <!--每个依赖都是一个dependency标签-->\n    <!--lombok依赖-->\n    <dependency>\n        <groupId>org.projectlombok</groupId> <!--组织名-->\n        <artifactId>lombok</artifactId><!--项目名-->\n        <version>1.18.38</version><!--版本号-->\n    </dependency>\n\n    <!--hutool依赖-->\n    <dependency>\n        <groupId>cn.hutool</groupId>\n        <artifactId>hutool-all</artifactId>\n        <version>5.8.44</version>\n    </dependency>\n</dependencies>"
+   },
+   "runs": {
+    "0": "*0+l*0*1|1+1*0+e*0*1|1+1*0+v*0*1|1+1*0+j*0*1|1+1*0+g*0*1|1+1*0+1j*0*1|1+1*0+1d*0*1|1+1*0+18*0*1|1+1*0+h*0*1|2+2*0+j*0*1|1+1*0+g*0*1|1+1*0+10*0*1|1+1*0+17*0*1|1+1*0+x*0*1|1+1*0+h*0*1|1+1*0+f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcns4K4jm99jZrVqpHB1fTis2": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "排除依赖"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnZfsSx3BRIJphd9DAbVr7Fg": {
+   "type": "image",
+   "align": "center",
+   "src": "7775c616b0fe5e0aba8b0eed.webp",
+   "width": 2091,
+   "height": 722,
+   "caption": {}
+  },
+  "doxcnCwMrUgOkwo13WNteLC4uGg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--导入spring-web的起步依赖-->\n<dependency>\n    <groupId>org.springframework.boot</groupId>\n    <artifactId>spring-boot-starter-web</artifactId>\n    <!-- 排除tomcat的传递依赖 -->\n    <exclusions>\n        <exclusion>\n            <artifactId>spring-boot-starter-tomcat</artifactId>\n            <groupId>org.springframework.boot</groupId>\n        </exclusion>\n    </exclusions>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0*1+o*0|5+3y*0+4*0*2+c*0|1+1*0*2+j*0|1+1*0*2+1r*0|1+1*0*2+1j*0|1+1*0*2+k*0|1+1*0*2+h*0|1+1*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLrLUuyfybBzs2FiGKGlgqe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "引入依赖"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnmeZXlrBc1KA8o0qCFKIgSc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "依赖冲突"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn4HRN1OdWH6XquqNpVlxthg": {
+   "type": "image",
+   "align": "left",
+   "src": "8cd831d882afc15d1bcfc39a.png",
+   "width": 98,
+   "height": 56,
+   "caption": {}
+  },
+  "doxcnCiBAgBIkgyGZssQdE8HCvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@Data：相当于getter/setter/toString/equals/hashCode方法"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "doxcnIbNCDbNnzHJNc4sckTYkN5": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--导入测试的起步依赖-->\n<dependency>\n    <groupId>org.springframework.boot</groupId>\n    <artifactId>spring-boot-starter-test</artifactId>\n    <scope>test</scope>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0*1+g*0|4+38*0+4*0*2+j*0|1+1*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqBSuObhhGPiEgB9ciGI6Wf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOT6KDYov3jW9LWOpfQVzJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYcspOwwmMwp5NNOxY1d9sd": {
+   "type": "image",
+   "align": "left",
+   "src": "68de5bcf9bbe75e47e111c76.png",
+   "width": 1487,
+   "height": 1095,
+   "caption": {}
+  },
+  "doxcnlEwSDK2BUDTlaPGeqsEHoo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Lombok是一款用于简化实体类书写的工具包，常用的注解有下面几个"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcnmULBgxTt9Sn9InqQky7bNf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 依赖管理"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnsnsU9bnJGk6T2HeUnoL7yc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间接依赖和间接依赖冲突, 如果层级一致, 则声明优先, 如果层级不一致层级浅的优先"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcn8iLIZFpROdMtOjtJMXynKg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "依赖范围"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnJk0SKmvPwChWKL1tg93Mdd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "定义坐标的 groupId、artifactId、version"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+7*0+1*0*1*2+a*0+1*0*1*2+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnRdnW3ruAR7ZupSckF8Llwd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "compile:  编译、测试、运行"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnSo1MzuE8HFtuBR8maM05vd": {
+   "type": "image",
+   "align": "left",
+   "src": "85f69153fc825e63ffb15d1a.png",
+   "width": 1673,
+   "height": 860,
+   "caption": {}
+  },
+  "doxcnaZCj0WTT2nOBXhdLzlZdSd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a;\n\nimport lombok.AllArgsConstructor;\nimport lombok.Data;\nimport lombok.NoArgsConstructor;\n\npublic class Demo2 {\n    public static void main(String[] args) {\n        User user = new User(\"张三\", 18);\n        System.out.println(user.getName());\n        System.out.println(user.getAge());\n        System.out.println(user);\n    }\n}\n\n@Data // 相当于getter/setter/toString/equals/hashCode方法\n@NoArgsConstructor // 无参构造方法\n@AllArgsConstructor // 全参构造方法\nclass User{\n    private String name;\n    private int age;\n}"
+   },
+   "runs": {
+    "0": "*0|9+62*0+f*0*1+3*0|1+q*0+f*0*1+3*0|1+p*0+f*0*1+3*0|4+p*0+6*0*1+1a*0|1+1*0+j*0*1+9*0|1+1*0+k*0*1+9*0|4+1n*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCDIFmakb5TNYnzl3uIrreg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依赖传递指的是当我们引入第三方依赖的时候, 该第三方相关的依赖也会被一并引入进来, 这样的特性帮我省去很多麻烦, 比如: 我们明天讲解的spring-web相关的起步依赖,就依赖传递了其关联的所有依赖"
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "doxcnMirbl7XA4KQxjiEHxCyhYf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a;\n\nimport cn.hutool.core.collection.CollectionUtil;\nimport cn.hutool.core.io.FileUtil;\nimport java.nio.file.Paths;\nimport java.util.ArrayList;\n\npublic class Demo1 {\n\n    public static void main(String[] args) {\n       \n        //使用Hutool工具包完成文件拷贝功能 \n        // 单文件拷贝\n        copySingleFile();\n        // 文件夹拷贝\n        copyDirectory();\n        \n    }\n   \n    /**\n     * 单文件拷贝（最常用）\n     * FileUtil.copy 核心API，一行代码实现\n     */\n    private static void copySingleFile() {\n        try {\n            // 源文件路径（替换为自己的文件路径）\n            String srcFile = Paths.get(\"D:/test/source.txt\").toString();\n            // 目标文件路径（拷贝后存放位置）\n            String destFile = Paths.get(\"D:/test/target.txt\").toString();\n\n            // 核心API：拷贝文件，第三个参数为true表示覆盖目标文件\n            FileUtil.copy(srcFile, destFile, true);\n            System.out.println(\"单文件拷贝成功\");\n        } catch (Exception e) {\n            System.err.println(\"单文件拷贝失败：\" + e.getMessage());\n        }\n    }\n\n    /**\n     * 文件夹拷贝（递归拷贝子文件/子文件夹）\n     * FileUtil.copyDir 核心API，一行代码实现\n     */\n    private static void copyDirectory() {\n        try {\n            // 源文件夹路径（替换为自己的文件夹路径）\n            Path srcDir = Paths.get(\"F:\\\\aaa\");\n            // 目标文件夹路径（拷贝后存放位置）\n            Path destDir = Paths.get(\"F:\\\\mjj\");\n        \n            // 核心API：递归拷贝整个文件夹，默认覆盖已存在文件\n            FileUtil.copy(srcDir , destDir);\n            System.out.println(\"文件夹拷贝成功\");\n        } catch (Exception e) {\n            System.err.println(\"文件夹拷贝失败：\" + e.getMessage());\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|18+ui*0+c*0*1+m*0|1+1*0+8*0*1+4*0+k*0*1+3*0|1+d*0+c*0*1+j*0|1+1*0+8*0*1+4*0+l*0*1+3*0|2+m*0+c*0*1+s*0|1+1*0+8*0*1+4*0+9*0*1+4*0|1+k*0+j*0*1+3*0|2+1h*0+j*0*1+3*0|3+1j*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzDPQ04Yqxsi9gnqsxVdBLd": {
+   "type": "image",
+   "align": "left",
+   "src": "4c3459d178d94bc4bf8c8a9a.webp",
+   "width": 1178,
+   "height": 1076,
+   "caption": {}
+  },
+  "doxcnfq7ypGKMWInsKJpPrQcKWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@AllArgsConstructor：相当于全参构造方法"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnsp8SBG6lk17prnte3EL1Gc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

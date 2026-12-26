@@ -1,0 +1,9092 @@
+{
+ "page": "LvyWd9S1Oowljzxrdedcnq1lnRg",
+ "blocks": {
+  "B8bRdyI3mo9grTxgQA5czARAnrc": {
+   "type": "callout",
+   "children": [
+    "DTh5dBtOtokYSnxUc4oc82h7n5e",
+    "NRP5dlNg4oH70QxO5IKc0CAln8c",
+    "Xve9dfV7poiALGxvmoUci1x4nFd",
+    "F50rd3oIOoIl2bxd1jSco1rRnTe",
+    "P6tCdVZceoKtryxhyQrcz1XQnp6",
+    "TGB2dQmNUoHzx2xB3RYc9HNJnVb",
+    "HtrkdLdB7oWYZaxbeEhc705Qnof",
+    "JWrNdoSDBo6nshxCx2ucfvLdnch",
+    "CWYPdTMx2oLnxUxiplsctYWPndd",
+    "DHAAd1MmloWMRqxoyFocZTE6nTg",
+    "DvUCdbYcWoiNwBxCeNlcLVGen3g",
+    "LyKwdVjT4oWcgMxaolDcjLrFnVh",
+    "N3v7dazBto5G7dxHPCScGCVtnEf",
+    "FxRTdk9q7oBqVcxCJacckOVtnAg"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "CB4FdpyYtoDfZSxUyfwcIpU9nK2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 目前比较常见的MQ实现："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "NkW6dUUGpoPcrtxvI22cSqLRnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适合场景："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QlT2ddlmtogCuMxl3H9cXYzenUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V9p9dZW1DobQ5rxXdN2c9S69n9W": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要处理耗时操作，例如网络请求、文件I/O等。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "VnFldE9GsoYK7kx9y8QcbC7KnWb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于注解的监听器模式，异步接收消息"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "OkSfdxphVo1WIKx6aWlcSJ1Dngc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "余额扣减成功后支付服务更新数据库中的交易流水状态为已支付。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "PurodB2KRo4cAmxRg55chUMIn7b": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    host: 192.168.150.88 # 你的虚拟机IP\n    port: 5672 # 端口\n    virtual-host: / # 虚拟主机\n    username: itheima # 用户名\n    password: 123321 # 密码"
+   },
+   "runs": {
+    "0": "*0|6+3m*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AFc8du6Gio7vgoxEPoIcbrVynad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先配置MQ地址，在publisher服务的application.yml中添加配置："
+   },
+   "runs": {
+    "0": "*0+a*0*1+9*0+3*0*1+f*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Oiu9dn6lyoaTKmx6FQ8cusTxnvh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ScTtdeLrJorDC8x4faxchUvQnth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "virtual host：虚拟主机，起到数据隔离的作用。每个虚拟主机相互独立，有各自的exchange、queue"
+   },
+   "runs": {
+    "0": "*0*1+c*0+19"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TSbYdInrXoY0x6xXze3cRymxnkf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出如何解决MQ消息堆积问题"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "TkTvdvaamoYmoIxPwIicb3Dtnze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拿订单支付功能举例："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "EFoPdPxO3ozxCexzzH6cTceJngh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ支持多租户，多个系统可以同时使用一个RabbitMQ。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "KggWd6ai3o5xNYxdtMEcGGDQn5b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 初识MQ"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MQgpdRlvxo5Qwaxn0V5cQ0LwnpK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们用hmall用户及新创建虚拟主机。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+5*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QLUSdhhrQoZYlJx1x2dc73ZdnOH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "打开控制台，可以看到消息已经发送到队列中："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SUcCdAIcqoKdy5xmjHScvboXnHe": {
+   "type": "callout",
+   "children": [
+    "Ietgd8uxQoM13wxSWgJcAbo0n4c",
+    "XvcbdMpn3oDL9axBRjacXYxzn9g",
+    "OkSfdxphVo1WIKx6aWlcSJ1Dngc",
+    "AbfhdS0EroN5YcxumOOcNRhDnVc",
+    "AprWdGlc5oyNQ1xPJx4cAnAjnXc",
+    "IxZadgn7nozMS2xAVEycWhXTnze"
+   ],
+   "emoji_value": "1f373",
+   "align": "left"
+  },
+  "UtBvdcwbjoYG9Bxk8Lyc4f56npb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你会发现此时hmall用户没有任何virtual host的访问权限："
+   },
+   "runs": {
+    "0": "*0+6*0*1+5*0+6*0*1+c*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XU1UdTPf4onfTzxQOM0cZBtzngR": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 搭建环境"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "LGAwdHbS5oIYx0xtSikcDAjtnff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ安装成功后下边我们编写消息发送与消息接收程序实现收发消息，如下图：publisher即消息发送者将消息发送到MQ的队列中，consumer即消息消费者从MQ中接收消息。"
+   },
+   "runs": {
+    "0": "*0+2k"
+   },
+   "styles": {}
+  },
+  "M3P0dvqFCosD0exM1cOc225ZnWe": {
+   "type": "ordered",
+   "children": [
+    "THMIdt5e8omPVNxeTxIc2SsDnyc",
+    "HE8idgmn5ow0xfxHGZmcDFm3ncb",
+    "EnuhdlUTNoyf8ixpNI8cuarjnYd"
+   ],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "异步处理："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UJ3KdprCNoThS9xLCCjcZaKVnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "KjVHd7yrEolhkdxvvMbcIbA2nWf": {
+   "type": "image",
+   "align": "",
+   "src": "c045f32413494a081228a520.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "RJutdQpwmonh1Ux3fQmc5cQAn4f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. RabbitMQ入门"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "S2hldElj7ojNmNxZ3rucnShinIf": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project xmlns=\"http://maven.apache.org/POM/4.0.0\"\n         xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n         xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd\">\n    <modelVersion>4.0.0</modelVersion>\n\n    <groupId>cn.itcast.demo</groupId>\n    <artifactId>mq-demo</artifactId>\n    <version>1.0-SNAPSHOT</version>\n    <modules>\n        <module>publisher</module>\n        <module>consumer</module>\n    </modules>\n    <packaging>pom</packaging>\n\n    <parent>\n        <groupId>org.springframework.boot</groupId>\n        <artifactId>spring-boot-starter-parent</artifactId>\n        <version>2.7.12</version>\n        <relativePath/>\n    </parent>\n\n    <properties>\n        <maven.compiler.source>17</maven.compiler.source>\n        <maven.compiler.target>17</maven.compiler.target>\n    </properties>\n\n    <dependencies>\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n        </dependency>\n        <!--AMQP依赖，包含RabbitMQ-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-amqp</artifactId>\n        </dependency>\n        <!--单元测试-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-test</artifactId>\n        </dependency>\n    </dependencies>\n</project>"
+   },
+   "runs": {
+    "0": "*0|17+143*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SuizdHCXMoHNNPxK2Nfcbj98nhh": {
+   "type": "image",
+   "align": "",
+   "src": "cbd97ae8ff14eb11d6334dd6.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "UzUmdUsD4o5hh9xStyycQ8uHngf": {
+   "type": "image",
+   "align": "left",
+   "src": "8cdcf584ff3a3bb4a21f5074.png",
+   "width": 208,
+   "height": 189,
+   "caption": {}
+  },
+  "VptZdJjARokIydxDMrbc4o0UnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们给黑马商城创建一个新的用户，命名为hmall,密码123，注意选择administrator"
+   },
+   "runs": {
+    "0": "*0+l*0*1+5*0+3*0*1+3*0+5*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Af8HdmtxKoNtKwxQ0U7cre6vn0n": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加成功："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Ebx3dBGlCol6QkxqKGmcYgnEnGg": {
+   "type": "image",
+   "align": "",
+   "src": "b69cfa3439d5a3589673edd3.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "HE8idgmn5ow0xfxHGZmcDFm3ncb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 减少了用户的等待时间，提高了用户体验。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JYzEdw28FoPXydxf5RschR5Vnsg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.6. 推模式与拉模式"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "K8T0dAXICoaDfSx96OHcYBVwnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MhKTdil7UoXXyIx37T5cG1efnRh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对系统性能和响应时间有较高要求的应用场景。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "SQASdUr9moEiXZxGQqNcWdPanVg": {
+   "type": "ordered",
+   "children": [
+    "ICObdtajfo9p3fxAZ01ckZmanXb",
+    "BfUAdjhpioFw2gxNYJxcqWxDn5b"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "流量削峰："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZnCgd46JzoKqFZxBGH0cVtkdnXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步点餐（效率低下）\n你：服务员，我要一份牛排！\n服务员：好的，请您跟我到厨房门口等着。\n→ 你只能干站着看厨师煎牛排，期间不能离开、不能聊天。\n→ 直到牛排出锅，你才能回到座位。"
+   },
+   "runs": {
+    "0": "*0*1+a*0|4+1r*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H7YAdtiHWoQ2lyxzGIHczshBncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后在publisher服务的test下编写测试类SpringAmqpTest，并利用RabbitTemplate实现消息发送："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+3*0*1+4*0+6*0*1+e*0+4*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T1ted2kdroVz2uxnq2NcXWw5nQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "像这种每一步调用者必须等待被调用方完全执行完毕并返回结果之后才能继续执行后续代码，叫同步调用。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TnWCdi2hBoS8C8xLrBicLQz9nab": {
+   "type": "image",
+   "align": "",
+   "src": "dec66b9ac9f0bbeb9917ecf7.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "XiKzd6G34omEkoxwNYncOvMrnib": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "能够说出MQ的应用场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GO6UdMIy7oa3MKxyviwc2iLIn2e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "GRsmdhrwDoHXqoxC9IccgvO6nob": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "餐厅点餐"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ISF1d9ft5ocQe4xkNS1cqcdJnOc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 数据隔离"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "M4JrdFyEUotSJBxFAsZcdyvHnWh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "支付服务调用用户服务扣减余额。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "D1TydOW7pouKuzxxlYFcTrYynIK": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息队列的应用场景"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "JWrNdoSDBo6nshxCx2ucfvLdnch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用简单且执行快速的操作。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "PA5IdmSAQohB14xGibOcOGQsnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为用户设置权限："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Ythidmru5o4Yy3xlRhjcn9MKnce": {
+   "type": "callout",
+   "children": [
+    "WC78dJGJMoNxy6xJaEQcRq2nnWf",
+    "PSQTdYG77oQFOExXGbgcW1i2nBg",
+    "FPrXdakCro6olTxusGDcaYKUnxh",
+    "QgPOdgXuqoyoKExO8FDcaSi4nJe",
+    "V2j7dumL9ogEaTxOGHBcCoSlnWd",
+    "ScTtdeLrJorDC8x4faxchUvQnth"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "PwDDdYHM6oc36xx03cZcO3TCn8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以在创建队列时选择虚拟主机："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "UNxCdAJ9UoMhGvxvrufczrsWnhc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    host: 192.168.150.88 # 你的虚拟机IP\n    port: 5672 # 端口\n    virtual-host: / # 虚拟主机\n    username: itheima # 用户名\n    password: 123321 # 密码"
+   },
+   "runs": {
+    "0": "*0|6+3m*0+p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ClPAdIX9ToXetuxMTnOcmQ15nqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在RabbitMQ中，消息传递给消费者的方式有两种：推模式（Push）和拉模式（Pull）。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "DvUCdbYcWoiNwBxCeNlcLVGen3g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "易于调试：由于执行顺序明确，调试起来相对容易。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "FnyXd9dGUoalVuxjlzbcX3IZnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D6AddPxoGoJbUvxIp2Kc7ALYnHf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步点餐（更高效）\n你：服务员，我要一份牛排和一杯咖啡！\n服务员：好的，马上帮您下单！（转身去厨房）\n→ 这时你不用盯着厨房等，可以继续和朋友聊天、刷手机。\n→ 等牛排煎好了，服务员会自动端上来。"
+   },
+   "runs": {
+    "0": "*0*1+9*0|4+1y*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XyasdFcvXoLbLZxC3zecEdLYnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在入门程序中实现的是一种最简单的工作队列模型,消费者直接绑定到队列上，如下图: "
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "YNmKdZmejojdQ2xNlVDcapb1nOf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提高效率：异步调用可以使得程序在等待某些耗时操作完成的同时执行其他任务，提高了整体的执行效率。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "BhyudY0XOo3DEXxTXhBce6Rinif": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 创建队列"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GuGadPS9ZoXA4hxTQG8cH4l2n1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自动声明队列、交换机及其绑定关系"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NRP5dlNg4oH70QxO5IKc0CAln8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H6KOd7ssnoUnywxD08rcq813nbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "consumer：消息的消费者"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "PzswdJlxkoZBp0x51YmcPalBned": {
+   "type": "image",
+   "align": "",
+   "src": "da7670a8e0bd697e012c66f4.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "RcibdZCKGoHpVexSKTecmZPGnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付的交互流程如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Wbumdl8ckoYes9xVbf6cDcoAnDc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "推模式（Push）：这是最常用的模式，在这种模式下，一旦消费者订阅了一个队列，RabbitMQ就会自动将队列中的消息发送给消费者，这种方式不需要消费者持续地询问是否有新的消息，而是由Broker在有消息时主动发送给消费者。"
+   },
+   "runs": {
+    "0": "*0+33"
+   },
+   "styles": {}
+  },
+  "XUIXdQMueo9xfUxftUDcAwcSnmg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "F50rd3oIOoIl2bxd1jSco1rRnTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "控制流是线性的，即程序按照顺序执行每个操作。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "GoIrdfQmGowSbjxvtHvc9mOln5c": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 初识MQ"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KgWRdRJstoL3bgx1T6lcnOsQnSd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Kafka"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Xnj4d2qvKoipPCxykQ2cJL6Rn5c": {
+   "type": "image",
+   "align": "",
+   "src": "6c137333f5dd985aa869298e.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "ICObdtajfo9p3fxAZ01ckZmanXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景：在许多互联网应用和服务中，尤其是那些具有明显周期性流量特征的应用（如电商平台、社交网络等），常常会遇到流量突增的情况。例如，在电商促销期间，大量的用户会在短时间内访问网站并提交订单，这种短时间内产生的巨大流量可能会导致服务器过载，影响用户体验甚至导致服务不可用。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+3n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Nnh8dUKldoIx6CxFLzpcZEaWnSe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步挂号（耗时）\n你：您好，我想挂王医生的号！\n工作人员：请稍等，我正在系统查询……（等待10秒）\n工作人员：还有号，帮您约到下午3点，记得准时来。\n→ 这通电话你必须全程拿着手机等结果，不能做其他事。"
+   },
+   "runs": {
+    "0": "*0*1+8*0|4+1v*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OA6TdKoeJorPtCxJkaVcLLXqnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先进入RabbitMQ控制台创建队列，新建一个队列：simple.queue"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "RQO4dbO0goQBz0xI6XNcjM0ynWb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TGB2dQmNUoHzx2xB3RYc9HNJnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "适合场景："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CCRTdm1m0o08M5xYxBXc8KN6nLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新进行收发消息的测试，发现消息发发放到了virtual-host: /hmall 下的队列，如下图："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "DTh5dBtOtokYSnxUc4oc82h7n5e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步调用："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FPrXdakCro6olTxusGDcaYKUnxh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "consumer：消费者，也就是消费消息的应用程序"
+   },
+   "runs": {
+    "0": "*0*1+8*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FxRTdk9q7oBqVcxCJacckOVtnAg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "资源浪费：在等待长时间操作完成时，CPU和其他资源可能会处于空闲状态。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "N3v7dazBto5G7dxHPCScGCVtnEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阻塞执行：如果一个操作需要很长时间来完成，那么整个程序会被阻塞，不能执行其他任务。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "RbKxdWcIbomMSxx6jpncbDgQnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边学习用户管理和虚拟主机的配置。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "EnuhdlUTNoyf8ixpNI8cuarjnYd": {
+   "type": "image",
+   "align": "",
+   "src": "013aee7786e11de87219446b.webp",
+   "width": 1114,
+   "height": 415,
+   "caption": {}
+  },
+  "GwwZdSevSoXUMexU08DcKkOznzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以利用Java代码收发消息了。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "M1IBdMNLyoJ81xxFmkEc9KUynj8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前边我们学习了微服务之间远程调用方式，通常服务端提供HTTP RESTful接口，客户端通过HTTP Client工具进行远程调用，远程调用工具有RestTemplate、OpenFeign、OkHttp等技术，这些技术实现的都是一种类型即同步调用，微服务之间通信还有一种异步调用，什么是同步调用？什么是异步调用？"
+   },
+   "runs": {
+    "0": "*0+4d"
+   },
+   "styles": {}
+  },
+  "OxxPdyOB9oU1Vyx2VRfcZTBFnfb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 收发消息"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RE9YdjiyxoN5SLx9GtmcTAgcnwc": {
+   "type": "image",
+   "align": "left",
+   "src": "baf7fcd5ab0bf04f48d645b3.webp",
+   "width": 453,
+   "height": 439,
+   "caption": {}
+  },
+  "S6modtigmofENqxoKPNcRsuynJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们再来实现消息接收。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "SKzwdTCUDoSMmcx2ZXKcPFK4nMc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://spring.io/projects/spring-amqp"
+   },
+   "runs": {
+    "0": "*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fspring.io%2Fprojects%2Fspring-amqp"
+    ]
+   }
+  },
+  "VGNLdN8c9ombE1x0OeZc62LCnme": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "余额扣减成功后支付服务更新数据库中的交易流水状态为已支付。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "AbfhdS0EroN5YcxumOOcNRhDnVc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "更新交易流水成功支付服务向消息中间件发了一条消息（XX订单支付成功），此时支付服务程序执行结束"
+   },
+   "runs": {
+    "0": "*0+d*0*1+5*0+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "B6hId1drLoHZS7xzrD2cf8X3nVh": {
+   "type": "image",
+   "align": "",
+   "src": "f7b40be25e9d8839b16f7b94.webp",
+   "width": 2033,
+   "height": 813,
+   "caption": {}
+  },
+  "BwJtdYvQNofI3axqnzhcsD0dnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 当一个系统由多个组件组成时，这些组件之间可以使用消息队列进行通信。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L7oudAJ7fo6U1nxJn1VcJGtRnKe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "追求消息低延迟：RabbitMQ、Kafka"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Lmded1C5Poi0xOxZ0Flcqg0Dnrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在生活中异步调用的例子很多："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "StHQdg7zPo1eJfxltPAcNmhDnXc": {
+   "type": "image",
+   "align": "",
+   "src": "26dd209600ea93acd3bdcce7.webp",
+   "width": 1272,
+   "height": 816,
+   "caption": {}
+  },
+  "XNmvdHX7DoFeTXxKscacsvVcn8d": {
+   "type": "image",
+   "align": "",
+   "src": "4bb1a235d7a6ec4674517479.webp",
+   "width": 1458,
+   "height": 614,
+   "caption": {}
+  },
+  "ENfCdGNaxogHooxakhYcSMrEnQQ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 单个组件的变化不会直接影响到其他组件，提高了系统的可扩展性。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HtKIdeggEoOnW3xiy0scr5PvnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击Admin选项卡，首先会看到RabbitMQ控制台的用户管理界面："
+   },
+   "runs": {
+    "0": "*0+2*0*1+5*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZApddBMzYoav2TxuydtcWdw1nag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述这些东西都可以在RabbitMQ的管理控制台来管理，下一节我们就一起来学习控制台的使用。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "APcPds11ToI05rxmLuHcrZtRnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步调用方式其实就是基于消息通知的方式，一般包含三个角色："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "BcH4dyZhIoQiTQxbS2zcdEPHnbg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. RabbitMQ介绍"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "VGnJdzfqIohJmNxpjNvcly0Tnuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付服务向消息中间件发过消息后不用等继续执行其它操作，这就是异步调用。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WC78dJGJMoNxy6xJaEQcRq2nnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中包含几个概念："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WdTPdX8dQoKMC2xQkuRcWI16nkc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RocketMQ"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "EkoedErJOoyZLIxnJThcqQ1fnSe": {
+   "type": "image",
+   "align": "",
+   "src": "4f3563da68342bf58aa11633.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "GepkdmWsNonLXix4lX3cMHwhncd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.listener;\n\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\n\n@Component\npublic class SpringRabbitListener {\n    \n    // 利用RabbitListener来声明要监听的队列信息\n    // 将来一旦监听的队列中有了消息，就会推送给当前服务，调用当前方法，处理消息。\n    // 可以看到方法体中接收的就是消息体的内容\n    @RabbitListener(queues = \"simple.queue\")\n    public void listenSimpleQueueMessage(String msg) throws InterruptedException {\n        System.out.println(\"spring 消费者接收到消息：【\" + msg + \"】\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|f+e6*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JvGadziEHogyhTxGRf5cNZ1pnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，在 /hmall 下创建 simple.queue 队列："
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+5*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TSwDd6WE6o5pQtx76i4cfnmYnDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于绑定队列的消费者只有一个所以处理消息的能力就比较弱，下边情况将不适合这种方式："
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Ubeldg9JxoqDqXxQodrcAkQvnFd": {
+   "type": "ordered",
+   "children": [
+    "BwJtdYvQNofI3axqnzhcsD0dnvc",
+    "ENfCdGNaxogHooxakhYcSMrEnQQ"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "解耦："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AabXdHQvGoPZEkxU9K6cpuYanSb": {
+   "type": "image",
+   "align": "",
+   "src": "caa4f7683259cc26c159e521.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "LRo7dUWEXoPEMQx0acAcJj0wncf": {
+   "type": "image",
+   "align": "",
+   "src": "89906d47ec93a2b9b551ff4d.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "VUj0dDvASoe87oxoRHKcAYOCnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后在consumer服务的com.itheima.consumer.listener包中新建一个类SpringRabbitListener，代码如下："
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+3*0*1+t*0+7*0*1+k*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CkGRdU994okKVfxn9t9c0ZjMnvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ默认采用的是推模式，但同时也提供了拉模式的支持，以满足不同的应用场景需求。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "Kzp9djE6WopJiSxYE15csc33ngf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.1. 用户管理"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UhHGdlk7torfr8xJzG2caXO9nOh": {
+   "type": "callout",
+   "children": [
+    "Lmded1C5Poi0xOxZ0Flcqg0Dnrb",
+    "GRsmdhrwDoHXqoxC9IccgvO6nob",
+    "D6AddPxoGoJbUvxIp2Kc7ALYnHf",
+    "ZnCgd46JzoKqFZxBGH0cVtkdnXe",
+    "NPCndzJUToB2qNxsGXJcAfCrnkg",
+    "Ihvjd2ezSo9HdBxzcA4cbQR7nFc",
+    "VT1mdN9DuocRaDxgF3GcY7afnnc",
+    "Nnh8dUKldoIx6CxFLzpcZEaWnSe",
+    "FWO9dc9LLoB5zRxExXWcxGnsn0e"
+   ],
+   "emoji_value": "1f514",
+   "align": "left"
+  },
+  "XFpkdy4p7oGEI3x2v57c07Yxnee": {
+   "type": "divider"
+  },
+  "XftVdi3F0oHaESxuhrMcqvicnPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是异步调用？"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "EEv0dpXnkovQpWxoU8UcdKhQnrg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ是基于Erlang语言开发的开源消息通信中间件，官网地址：https://www.rabbitmq.com/"
+   },
+   "runs": {
+    "0": "*0+11*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.rabbitmq.com%2F"
+    ]
+   }
+  },
+  "FWO9dc9LLoB5zRxExXWcxGnsn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对比：异步是“先挂电话等通知”，同步是“必须在线等结果”。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LTwQdLIdRoj4Gsxf5mBcPByKn2b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.5. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VAnUdG7vzoRpIwxs62ecoVksnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步调用是调用者发出调用后无需等待被调用方完成就可以继续执行其他任务。"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XMoJdAXulog4NLx3gxhcIB3lnVd": {
+   "type": "image",
+   "align": "",
+   "src": "bd5723f3967b75a576f620d9.webp",
+   "width": 2033,
+   "height": 1027,
+   "caption": {}
+  },
+  "XvcbdMpn3oDL9axBRjacXYxzn9g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "支付服务调用用户服务扣减余额。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "DHAAd1MmloWMRqxoyFocZTE6nTg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简单直观：代码易于理解和编写，因为它是按顺序执行的。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "G3PvdoLgOodjfGxiuOjcwM3Znwh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. RabbitMQ工作模型"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NAyMd5TXko4p3mxPcoXcjozCnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NPCndzJUToB2qNxsGXJcAfCrnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对比：异步就像“点完菜该干嘛干嘛”，同步就像“必须盯着厨师做饭”。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q4CBd1hqbsW26abX5sbcjVSCnuh": {
+   "type": "synced_source",
+   "children": [
+    "D1TydOW7pouKuzxxlYFcTrYynIK",
+    "M3P0dvqFCosD0exM1cOc225ZnWe",
+    "Ubeldg9JxoqDqXxQodrcAkQvnFd",
+    "SQASdUr9moEiXZxGQqNcWdPanVg",
+    "Kge6d6Q0AobiOlxSx1qc4dU2nJh"
+   ],
+   "align": "left",
+   "text": {
+    "0": "同步块"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "VE4SdTmBAoDmRtx1RwRc4dX8ntD": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出Topic交换机的特性"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "CZvVdtKuuosX3dxPPJ8c3ufKnhf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Boot默认支持AMQP协议，RabbitMQ支持AMQP协议 。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "ChLddDgN0oEWOLxpbIgclRPZnMg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限已经设置好了："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Gv26dSPUVohui4x6le2ctPvgn3A": {
+   "type": "divider"
+  },
+  "C6Z2dNZ4yoiNbZxkQ2IccBNCnng": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Tags：administrator，说明itheima用户是超级管理员，拥有所有权限"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*1+d*0+3*0*1+7*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DCI4dXUlqo7sbOxZ7wLcNjI8neB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在mq-demo这个父工程中，已经配置好了SpringAMQP相关的依赖："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "KiQ0dIVyxoF4e2xBZtbcCbM5nQA": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "追求可靠性：RabbitMQ、RocketMQ"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YfoJdXBuQo3j7JxUAGMchkh2nag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与RabbitMQ通信采用了AMQP (Advanced Message Queuing Protocol) 协议，因此它具备跨语言的特性，任何语言只要遵循AMQP协议都可以使用RabbitMQ收发消息。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+2l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EanvdDB3so4jwfxeI4ncmSIPneh": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    host: 192.168.150.88 # 你的虚拟机IP\n    port: 5672 # 端口\n    virtual-host: /hmall # 虚拟主机\n    username: hmall # 用户名\n    password: 123 # 密码"
+   },
+   "runs": {
+    "0": "*0|6+3p*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FXr3dAtIIoG0m8xHDsfceRefnig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边使用SpringAMQP实现消息收发，上图是RabbitMQ最简单的工作模型，我们仅作测试使用，这种模式一般很少在生产中使用。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "PSQTdYG77oQFOExXGbgcW1i2nBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "publisher：生产者，也就是发送消息的应用程序"
+   },
+   "runs": {
+    "0": "*0*1+9*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BfUAdjhpioFw2gxNYJxcqWxDn5b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处：当流量激增时接收到请求会被暂时存储在消息队列中，而不是直接发送到后端服务进行处理。这样做可以避免后端服务因为短时间内处理大量请求而过载。后端服务可以从消息队列中按需拉取消息进行处理。这种异步处理机制可以有效地分散流量峰值，确保后端服务的稳定运行。如下图："
+   },
+   "runs": {
+    "0": "*0*1+3*0+3j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P6tCdVZceoKtryxhyQrcz1XQnp6": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果被调用方执行时间较长，那么整个程序会处于等待状态，直到该调用完成。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "CWYPdTMx2oLnxUxiplsctYWPndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FMtHduDrso6ESVxPDm7cFqnwnwg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这四种的MQ在市场都是非常流行，本课程讲解RabbitMQ。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GqlddtkR0o6DM9xj6vxc2Xetnfg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 安装使用"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "HtPEdlbQAoJedPxht4mc8CYtnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改publisher及consumer的application.yml"
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+1*0*1+8*0+1*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IxZadgn7nozMS2xAVEycWhXTnze": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "由消息中间件去通知短信服务通知用户订单支付成功啦"
+   },
+   "runs": {
+    "0": "*0+1*0*1+5*0+i"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "V8fodb1uFoRShfxMuQXcjSEhnNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAmqp的官方地址："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Dd3ldeMZ6oddvjxNBYIcPwrInIc": {
+   "type": "callout",
+   "children": [
+    "CUNQdUEVhopDRLxdeiwcXaNonfg",
+    "Dw9zdyzZfo2Wy4xzTtKc8LGnnzh",
+    "ILpfdLayvo76WoxstI2cIAj8nvg",
+    "H6KOd7ssnoUnywxD08rcq813nbb"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "HdFLdtPPpoDFpwxwnqXcE30NnL0": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息接收者：接收和处理消息的人，就是原来的服务提供方"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Hiqgdx9TAoXKFyxySXSc5JwanSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ的架构如图："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Opbjd0ziloB4GzxxNS6cQXHRnff": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出优先级队列的特性"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "AprWdGlc5oyNQ1xPJx4cAnAjnXc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "由消息中间件去通知交易服务更新订单状态"
+   },
+   "runs": {
+    "0": "*0+1*0*1+5*0+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "TTPadWq79ouitWxaFYsccDm4n5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UEWZdxZ2jok1bzxkoqFcb2Slnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再启动consumer服务接收消息。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "L3DPd6lcqojVgLxcllLcy1KtnJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "公司内的多个不同项目同时使用。这个时候为了避免互相干扰， 我们会利用虚拟主机进行隔离，将不同项目隶属不同的虚拟主机。一般会做两件事情："
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "Mg6adx6tloojZexUd2BcB01wn9b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Can access virtual host： /，可以访问的virtual host，这里的/是默认的virtual host"
+   },
+   "runs": {
+    "0": "*0*1+n*0+2*0*1+1*0+6*0*1+c*0+4*0*1+1*0+4*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RXoldNO9aoJFC9xDYKfchfPPnwh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出惰性队列的特性"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AOGYdHrZWoXypHxIlgGcigxynSX": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够编写RabbitMQ收发消息的入门程序"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Aea3d0Phko8AlMxDER7cTYWVn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "添加成功："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "E2vCdcVX5oIGWexQAZmcsssRnad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试流程：启动consumer服务，在publisher服务中运行测试代码，发送MQ消息。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+8*0+4*0*1+9*0+c*0*1+2*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EDt3d9HJSovSERx9SZmcJ1jRnDc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.publisher.amqp;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.amqp.rabbit.core.RabbitTemplate;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.context.SpringBootTest;\n\n@SpringBootTest\n@Slf4j\npublic class SpringAmqpTest {\n\n    @Autowired\n    private RabbitTemplate rabbitTemplate;\n\n    @Test\n    public void testSimpleQueue() {\n        // 队列名称\n        String queueName = \"simple.queue\";\n        // 消息\n        String message = \"hello, spring amqp!\";\n        // 发送消息\n        rabbitTemplate.convertAndSend(queueName, message);\n        log.info(\"消息发送成功:{}\",message);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|p+j7*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OIgRdpNogoS7PNxmld5cspXsnzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里的用户都是RabbitMQ的管理或运维人员。目前只有安装RabbitMQ时添加的itheima这个用户。仔细观察用户表格中的字段，如下："
+   },
+   "runs": {
+    "0": "*0+16*0*1+7*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W5xIdijXhowpjox2lLRcgkxUnXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以在RabbitMQ的控制台去查看消息"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "ZRekd8z5loEXjDxUTjecDX3unZc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在异步调用中，发送者不再直接同步调用接收者的业务接口，而是发送一条消息投递给消息Broker。然后接收者根据自己的需求从消息Broker那里订阅消息。每当发送方发送消息后，接收者都能获取消息并处理。"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "BlD6d6T0Po2PewxXIh9cKom9nqf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出发布订阅模型的交换机类型"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Bvl9dfpdaokBrhxaEZJcVJOLnZe": {
+   "type": "image",
+   "align": "",
+   "src": "455245a06ffabd4ca63947f0.webp",
+   "width": 1560,
+   "height": 230,
+   "caption": {}
+  },
+  "C7PydftPEo15yXxpQIuceGD7nnb": {
+   "type": "callout",
+   "children": [
+    "HMcHdNdJGoAn4yxHsy3ciivgnec",
+    "T50wdBd9LoSrHlxwdqjcyAzfnTe",
+    "I4EfdmOrIouhgTxCGvzcGIz6nye",
+    "WZTydS2vMoS0fRxqvaKcEkbwnbf",
+    "YsPidwIXboNHOjxF60Ectinhnwb",
+    "NkW6dUUGpoPcrtxvI22cSqLRnWc",
+    "V9p9dZW1DobQ5rxXdN2c9S69n9W",
+    "HUCfdaVApoHd0dxMHiYclhUwnQg",
+    "MhKTdil7UoXXyIx37T5cG1efnRh",
+    "QlT2ddlmtogCuMxl3H9cXYzenUd",
+    "YNmKdZmejojdQ2xNlVDcapb1nOf",
+    "OFXRdytnooaH9mxepHCckI04n5f",
+    "W0ITdBz3tocso0xc11ocJnNRnOf",
+    "NAyMd5TXko4p3mxPcoXcjozCnGg",
+    "UdsddssrsoJNl2x6Z23c79szn8f",
+    "BdOBdrnqyoUS1gxZWApc5a4UnEv"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "IhzkdfJ68oPApJxogt8cjhxKnmf": {
+   "type": "image",
+   "align": "",
+   "src": "d024321c38754e32008dffcd.webp",
+   "width": 1560,
+   "height": 488,
+   "caption": {}
+  },
+  "WUEsdpGk3oJGtqxSJl4cvi5hnIN": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. 工作队列模型（WorkQueues）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "CJTfdsUKpoLOaDxqzHUcPAQTnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PgP7dY4OVolrqbxvcC0cpTo1nvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上边交互流程中前3步为同步调用，后2步为异步调用。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+4*0+5*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ILpfdLayvo76WoxstI2cIAj8nvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "publisher：消息的发送者"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "TD4fd1P5homNoWxbja7ciVD6nyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种方式实现最基本的异步通信，一个生产者，一个队列，一个消费者，生产者将消息发到队列，消费者从队列接收消息。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "VT1mdN9DuocRaDxgF3GcY7afnnc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步挂号（省时间）\n你：您好，我想挂王医生的号！\n工作人员：信息已登记，稍后短信通知您是否成功。\n→ 挂断电话后，你可以去忙其他事，短信来了再查看。"
+   },
+   "runs": {
+    "0": "*0*1+9*0|3+14*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Il18dNRIUowTzaxBVlecFsxpn2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息Broker(消息代理/消息中间件)：管理、暂存、转发消息，你可以把它理解成微信服务器"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "J1ZfdWx2Ao91DnxRB4oc8FSSnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "几种常见MQ的对比："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "J5VQd2OsEoQ6NDxzaRucEXJmnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先配置MQ地址，在consumer服务的application.yml中添加配置："
+   },
+   "runs": {
+    "0": "*0+a*0*1+8*0+3*0*1+f*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WqAwdeOt9o4EYMx00Bic7MgInke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在提供的虚拟机中已经安装好了RabbitMQ，访问地址：http://192.168.150.88:15672/  首次访问需要登录，默认的用户名：itheima，密码：123321"
+   },
+   "runs": {
+    "0": "*0+s*0*1+s*0+z"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A15672%2F"
+    ]
+   }
+  },
+  "Dw9zdyzZfo2Wy4xzTtKc8LGnnzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mq-demo：父工程，管理项目依赖"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "HtrkdLdB7oWYZaxbeEhc705Qnof": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对实时性要求较高的场景，例如用户界面操作。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "MyQbdbHa2oERmTxRbYzcmY3qnHB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们来给hmall用户授权。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T87fdsln4o4Ti1x3sEvcj389nDd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Name：itheima，也就是用户名"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HUCfdaVApoHd0dxMHiYclhUwnQg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个操作之间不存在严格的依赖关系。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "UmPrdyUg5on8A0xTSoxc3CGyn7c": {
+   "type": "image",
+   "align": "left",
+   "src": "792911b557c60c0eb944fa13.png",
+   "width": 298,
+   "height": 89,
+   "caption": {}
+  },
+  "XSJYdW4PooYJqqxncLscaWPznsg": {
+   "type": "image",
+   "align": "",
+   "src": "0a6f91f7759a8b7c63bd3e80.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "V2j7dumL9ogEaTxOGHBcCoSlnWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "exchange：交换机，负责消息路由。生产者发送的消息由交换机决定投递到哪个队列。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YIPydWfVFouhKwxyfFbcoHjznhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "给每个项目创建独立的运维账号，将管理权限分离。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "BdOBdrnqyoUS1gxZWApc5a4UnEv": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调试困难：由于执行路径不是线性的，调试起来相对困难。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "KGqpdPVUNo2ytAxs4OVcvUlPnsc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "拉模式（Pull）：在这种模式下，消费者需要主动请求Broker来获取消息。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "OHjcdCqnJoA5RAxgtxsc5dU0nsg": {
+   "type": "image",
+   "align": "",
+   "src": "c6f4ce649bcd7f82a50ac797.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "QkJSd65Faod2RKxYKYTcCGqSncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "给每个项目创建不同的虚拟主机，将每个项目的数据隔离。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "BMuGd37qgoK9ssxOcn6c7E4BnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步调用就是顺序执行，执行完一步再执行下一步。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "LyKwdVjT4oWcgMxaolDcjLrFnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "缺点"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WYkxdaLDcosg5sxE9kwcm8tAnIo": {
+   "type": "image",
+   "align": "",
+   "src": "c302878e56829b219fd0442c.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "Ihvjd2ezSo9HdBxzcA4cbQR7nFc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "医院挂号"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Kge6d6Q0AobiOlxSx1qc4dU2nJh": {
+   "type": "image",
+   "align": "",
+   "src": "13b141c82bebd3ab282cc16c.webp",
+   "width": 1234,
+   "height": 467,
+   "caption": {}
+  },
+  "KsRcd3IMNoSTjMxGCVgcHlmQnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Lb1od0tLXo8cScx6XoqchNBQnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "观察consumer控制台日志收到消息："
+   },
+   "runs": {
+    "0": "*0+2*0*1+8*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OFXRdytnooaH9mxepHCckI04n5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "资源利用率高：在等待耗时操作时，可以释放资源给其他任务使用，避免了资源浪费。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "WWIXdptyooM1emxCBswcaBvinNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从git仓库拉取代码：https://gitee.com/itheima-micro-service/mq-demo.git"
+   },
+   "runs": {
+    "0": "*0+b*0*1+1f"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fmq-demo.git"
+    ]
+   }
+  },
+  "C7CUdtG6koNK6jx2LoEcYZfrnAh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 消息发送"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EQt4dncKnob3fExK6RAc1ltCnDk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MQ有什么应用场景？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "HltKdSb99oazwMxVt8gcm3H1nPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在实践中，推模式更常见，因为它可以减少消费者的网络负载，并且可以让Broker更好地控制消息的传递速率。然而，拉模式也有其应用场景，比如当消费者想要精确控制消息获取的时候。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "SHHndlmigolJl2xPj3wcEvT0nSg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "封装了RabbitTemplate工具，用于发送消息"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "I4EfdmOrIouhgTxCGvzcGIz6nye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在异步调用中，调用者发出调用后无需等待被调用方完成就可以继续执行其他任务。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "JiDddQi2fo4SegxFjPKceJSMnWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ActiveMQ"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "LvyWd9S1Oowljzxrdedcnq1lnRg": {
+   "type": "page",
+   "children": [
+    "XUIXdQMueo9xfUxftUDcAwcSnmg",
+    "XiKzd6G34omEkoxwNYncOvMrnib",
+    "AOGYdHrZWoXypHxIlgGcigxynSX",
+    "JQlCdmLBFo4R0txhINvcaQ05nnf",
+    "BlD6d6T0Po2PewxXIh9cKom9nqf",
+    "V52TdlTbsoxVpSx7rgGc50l8nug",
+    "BeTYdpKp3oVbc4xBpFfc3G97n7g",
+    "VE4SdTmBAoDmRtx1RwRc4dX8ntD",
+    "RXoldNO9aoJFC9xDYKfchfPPnwh",
+    "Opbjd0ziloB4GzxxNS6cQXHRnff",
+    "TSbYdInrXoY0x6xXze3cRymxnkf",
+    "ZnPOdo8d3oDQWIxmGGCcEw3nnld",
+    "GoIrdfQmGowSbjxvtHvc9mOln5c",
+    "FWu3dRPHWoLQHoxMW8oczRXOnBg",
+    "M1IBdMNLyoJ81xxFmkEc9KUynj8",
+    "TkTvdvaamoYmoIxPwIicb3Dtnze",
+    "KysPdOENWo0bu8xDLwTcdDqvn0f",
+    "B6hId1drLoHZS7xzrD2cf8X3nVh",
+    "RcibdZCKGoHpVexSKTecmZPGnIc",
+    "M4JrdFyEUotSJBxFAsZcdyvHnWh",
+    "VGNLdN8c9ombE1x0OeZc62LCnme",
+    "KAndd30gFoomhuxRIzHccyzpnJq",
+    "T1ted2kdroVz2uxnq2NcXWw5nQd",
+    "BMuGd37qgoK9ssxOcn6c7E4BnGc",
+    "CJTfdsUKpoLOaDxqzHUcPAQTnkb",
+    "XftVdi3F0oHaESxuhrMcqvicnPg",
+    "VAnUdG7vzoRpIwxs62ecoVksnxf",
+    "KsRcd3IMNoSTjMxGCVgcHlmQnXb",
+    "XMoJdAXulog4NLx3gxhcIB3lnVd",
+    "SUcCdAIcqoKdy5xmjHScvboXnHe",
+    "PgP7dY4OVolrqbxvcC0cpTo1nvb",
+    "VGnJdzfqIohJmNxpjNvcly0Tnuc",
+    "UhHGdlk7torfr8xJzG2caXO9nOh",
+    "XFpkdy4p7oGEI3x2v57c07Yxnee",
+    "B8bRdyI3mo9grTxgQA5czARAnrc",
+    "Gv26dSPUVohui4x6le2ctPvgn3A",
+    "C7PydftPEo15yXxpQIuceGD7nnb",
+    "KggWd6ai3o5xNYxdtMEcGGDQn5b",
+    "APcPds11ToI05rxmLuHcrZtRnDf",
+    "TUKhdqd7loGGkWxvaZMck5KhnHb",
+    "Il18dNRIUowTzaxBVlecFsxpn2g",
+    "HdFLdtPPpoDFpwxwnqXcE30NnL0",
+    "IhzkdfJ68oPApJxogt8cjhxKnmf",
+    "ZRekd8z5loEXjDxUTjecDX3unZc",
+    "BswwdKKl8o7z5Wx3F4KclJ6fnlg",
+    "K8T0dAXICoaDfSx96OHcYBVwnNc",
+    "QkKPdmbnLoXy54xe0uVcWAARnjb",
+    "Q4CBd1hqbsW26abX5sbcjVSCnuh",
+    "CB4FdpyYtoDfZSxUyfwcIpU9nK2",
+    "JiDddQi2fo4SegxFjPKceJSMnWf",
+    "UJ3KdprCNoThS9xLCCjcZaKVnYb",
+    "WdTPdX8dQoKMC2xQkuRcWI16nkc",
+    "KgWRdRJstoL3bgx1T6lcnOsQnSd",
+    "J1ZfdWx2Ao91DnxRB4oc8FSSnxc",
+    "KiQ0dIVyxoF4e2xBZtbcCbM5nQA",
+    "EZcOdzq3sozzgrx5JtecixZBn9d",
+    "L7oudAJ7fo6U1nxJn1VcJGtRnKe",
+    "FMtHduDrso6ESVxPDm7cFqnwnwg",
+    "CZvVdtKuuosX3dxPPJ8c3ufKnhf",
+    "GO6UdMIy7oa3MKxyviwc2iLIn2e",
+    "EQt4dncKnob3fExK6RAc1ltCnDk",
+    "RJutdQpwmonh1Ux3fQmc5cQAn4f",
+    "BcH4dyZhIoQiTQxbS2zcdEPHnbg",
+    "EEv0dpXnkovQpWxoU8UcdKhQnrg",
+    "Hiqgdx9TAoXKFyxySXSc5JwanSe",
+    "XNmvdHX7DoFeTXxKscacsvVcn8d",
+    "Ythidmru5o4Yy3xlRhjcn9MKnce",
+    "ZApddBMzYoav2TxuydtcWdw1nag",
+    "GqlddtkR0o6DM9xj6vxc2Xetnfg",
+    "WqAwdeOt9o4EYMx00Bic7MgInke",
+    "TnWCdi2hBoS8C8xLrBicLQz9nab",
+    "OxxPdyOB9oU1Vyx2VRfcZTBFnfb",
+    "XU1UdTPf4onfTzxQOM0cZBtzngR",
+    "LGAwdHbS5oIYx0xtSikcDAjtnff",
+    "YfoJdXBuQo3j7JxUAGMchkh2nag",
+    "Bvl9dfpdaokBrhxaEZJcVJOLnZe",
+    "GAUydpHIUo7EcrxN4KccMywpn9b",
+    "TTPadWq79ouitWxaFYsccDm4n5g",
+    "V8fodb1uFoRShfxMuQXcjSEhnNd",
+    "SKzwdTCUDoSMmcx2ZXKcPFK4nMc",
+    "Bo8AdfiIgoKuqGxbZJ6cCsrpnQg",
+    "GuGadPS9ZoXA4hxTQG8cH4l2n1g",
+    "VnFldE9GsoYK7kx9y8QcbC7KnWb",
+    "SHHndlmigolJl2xPj3wcEvT0nSg",
+    "FXr3dAtIIoG0m8xHDsfceRefnig",
+    "WWIXdptyooM1emxCBswcaBvinNc",
+    "UzUmdUsD4o5hh9xStyycQ8uHngf",
+    "Dd3ldeMZ6oddvjxNBYIcPwrInIc",
+    "DCI4dXUlqo7sbOxZ7wLcNjI8neB",
+    "S2hldElj7ojNmNxZ3rucnShinIf",
+    "XZCKdYW7coR82qxXWqBc1qQ8nHg",
+    "BhyudY0XOo3DEXxTXhBce6Rinif",
+    "OA6TdKoeJorPtCxJkaVcLLXqnic",
+    "Xnj4d2qvKoipPCxykQ2cJL6Rn5c",
+    "Aea3d0Phko8AlMxDER7cTYWVn1e",
+    "LRo7dUWEXoPEMQx0acAcJj0wncf",
+    "GwwZdSevSoXUMexU08DcKkOznzb",
+    "C7CUdtG6koNK6jx2LoEcYZfrnAh",
+    "AFc8du6Gio7vgoxEPoIcbrVynad",
+    "UNxCdAJ9UoMhGvxvrufczrsWnhc",
+    "H7YAdtiHWoQ2lyxzGIHczshBncb",
+    "EDt3d9HJSovSERx9SZmcJ1jRnDc",
+    "RE9YdjiyxoN5SLx9GtmcTAgcnwc",
+    "QLUSdhhrQoZYlJx1x2dc73ZdnOH",
+    "PzswdJlxkoZBp0x51YmcPalBned",
+    "W5xIdijXhowpjox2lLRcgkxUnXd",
+    "StHQdg7zPo1eJfxltPAcNmhDnXc",
+    "S6modtigmofENqxoKPNcRsuynJf",
+    "FQ1qdCY78oRhHixcsw1c4UpunXf",
+    "J5VQd2OsEoQ6NDxzaRucEXJmnSh",
+    "PurodB2KRo4cAmxRg55chUMIn7b",
+    "VUj0dDvASoe87oxoRHKcAYOCnyd",
+    "GepkdmWsNonLXix4lX3cMHwhncd",
+    "LTwQdLIdRoj4Gsxf5mBcPByKn2b",
+    "E2vCdcVX5oIGWexQAZmcsssRnad",
+    "Lb1od0tLXo8cScx6XoqchNBQnkh",
+    "NO0TdDXvIocT7WxaCBzc3eTWnQd",
+    "JYzEdw28FoPXydxf5RschR5Vnsg",
+    "ClPAdIX9ToXetuxMTnOcmQ15nqb",
+    "Wbumdl8ckoYes9xVbf6cDcoAnDc",
+    "KGqpdPVUNo2ytAxs4OVcvUlPnsc",
+    "HltKdSb99oazwMxVt8gcm3H1nPb",
+    "CkGRdU994okKVfxn9t9c0ZjMnvf",
+    "ISF1d9ft5ocQe4xkNS1cqcdJnOc",
+    "Kzp9djE6WopJiSxYE15csc33ngf",
+    "EFoPdPxO3ozxCexzzH6cTceJngh",
+    "L3DPd6lcqojVgLxcllLcy1KtnJg",
+    "YIPydWfVFouhKwxyfFbcoHjznhb",
+    "QkJSd65Faod2RKxYKYTcCGqSncc",
+    "RbKxdWcIbomMSxx6jpncbDgQnJf",
+    "HtKIdeggEoOnW3xiy0scr5PvnSc",
+    "EkoedErJOoyZLIxnJThcqQ1fnSe",
+    "OIgRdpNogoS7PNxmld5cspXsnzd",
+    "T87fdsln4o4Ti1x3sEvcj389nDd",
+    "C6Z2dNZ4yoiNbZxkQ2IccBNCnng",
+    "Mg6adx6tloojZexUd2BcB01wn9b",
+    "FnyXd9dGUoalVuxjlzbcX3IZnUf",
+    "VptZdJjARokIydxDMrbc4o0UnBf",
+    "XSJYdW4PooYJqqxncLscaWPznsg",
+    "UtBvdcwbjoYG9Bxk8Lyc4f56npb",
+    "SuizdHCXMoHNNPxK2Nfcbj98nhh",
+    "MyQbdbHa2oERmTxRbYzcmY3qnHB",
+    "UGOqdKdYSoOt3NxYHlZckVrinzc",
+    "QMRtdXSqaoZ1qfxGKkrct2urnRd",
+    "SyYqdagIuoW0hxxnuIicstsWnYe",
+    "Af8HdmtxKoNtKwxQ0U7cre6vn0n",
+    "OHjcdCqnJoA5RAxgtxsc5dU0nsg",
+    "PA5IdmSAQohB14xGibOcOGQsnxd",
+    "Ebx3dBGlCol6QkxqKGmcYgnEnGg",
+    "WCU8drz2joQ2oKxPbVQcyJKknfc",
+    "ChLddDgN0oEWOLxpbIgclRPZnMg",
+    "AabXdHQvGoPZEkxU9K6cpuYanSb",
+    "T1iDdYsm5ot90qxsMpOcQSGUnfF",
+    "PwDDdYHM6oc36xx03cZcO3TCn8c",
+    "KjVHd7yrEolhkdxvvMbcIbA2nWf",
+    "Oiu9dn6lyoaTKmx6FQ8cusTxnvh",
+    "MQgpdRlvxo5Qwaxn0V5cQ0LwnpK",
+    "JvGadziEHogyhTxGRf5cNZ1pnDf",
+    "QrpvdtisQozrrlxaYxlc8bYrn2f",
+    "HtPEdlbQAoJedPxht4mc8CYtnTf",
+    "EanvdDB3so4jwfxeI4ncmSIPneh",
+    "CCRTdm1m0o08M5xYxBXc8KN6nLf",
+    "WYkxdaLDcosg5sxE9kwcm8tAnIo",
+    "UEWZdxZ2jok1bzxkoqFcb2Slnxb",
+    "G3PvdoLgOodjfGxiuOjcwM3Znwh",
+    "WUEsdpGk3oJGtqxSJl4cvi5hnIN",
+    "RQO4dbO0goQBz0xI6XNcjM0ynWb",
+    "XyasdFcvXoLbLZxC3zecEdLYnge",
+    "UmPrdyUg5on8A0xTSoxc3CGyn7c",
+    "TD4fd1P5homNoWxbja7ciVD6nyb",
+    "TSwDd6WE6o5pQtx76i4cfnmYnDe",
+    "PF5PdDdivoS4rQxW23ocr1sJnpb",
+    "Tm5BdsD3co1hB4xqN3IcXHkhnsh",
+    "SfPkdR3TyoSzIDxlYy3cSjVwnbb",
+    "DLLDdXNesoVQfKxwaKlcshk9nQh",
+    "Gd0vdCCPaoWdKtxLS7rcF9t2nbf",
+    "C9L3dAEiKorzyuxVpAwcymsqnMg",
+    "YwD6dkuEfoHodbxcnrKc4eunngf",
+    "RvtMdFxwaoV088xg9GdcgQAUnch",
+    "EmRNdCL34ocZh3xZ9yKcGaCCnLf",
+    "U8LIdivjaoC9AexhpXjcQbj0njh",
+    "Fo1YdwoV9oBa82xVmokcOycfnug",
+    "EQ0EdjzyGo97orxtcJTctP3dnAd",
+    "XvMjd3KWoozr69xTcTccLyeynYg",
+    "MiUddqsRNok4Ssxsb1Ccp9PpnsJ",
+    "ZEbxdBHcRoOIjbxfsbrcAnaLnEe",
+    "PIUQdXtxyoCV8Dx486ucMESnnAe",
+    "IdEAdDaiZogYEmxgEHvcTPjPnGY",
+    "CwAldurO6oHXnexw5EKc6nZFnEf",
+    "GcTMdtV9iojfMIxhftOc3CIJnph",
+    "RcdNddLMRo7DMXx0x56c9T93nif",
+    "BgbwdvrmnozABixdVUOcfkkCnKh",
+    "PreodrbFio9TxzxAK3ZcI7jEnQh",
+    "VoEDdKpw7ozm7RxfxnicAqlQnEg",
+    "NtMndpXf7ojJiQxy1JIc6KSJnzh",
+    "UpnydDul8oLYq3xZWNvc649vnsh",
+    "SNqBd4mX7oYYkbxCVzCcabuPnAe",
+    "WbkId8amLoTKXtxfmgVcKSUBnbF",
+    "QPypdRL7to4bV7xBUFVcTeimn3f",
+    "QnnvdWQkAoBtZUxIpjDcoFdxnsf",
+    "FdSod0A4NotmyoxUZkCcK2uvnKg",
+    "QnOTdZM00ogBqsxO98RciIpMnHb",
+    "PjZ2dnCh0oAkZDxqNyJc6DfrnND",
+    "McGsdkQ1IogeoJxPQz9cWcZ7nnc",
+    "SAYSdUZ6Qo4DhJxcW2nchiksnyg",
+    "YHPpdSpbPosOPuxofjxcH0GXngc",
+    "EZNodXnl9o41fJxGeyVcaJnxnId",
+    "DFo1dCxEmoW3LkxwEdvc3xPen3F",
+    "Kkond0hcyoxhUQxjVY7cO1q1nwg",
+    "LLxydaDYPoVQTfxupsBcmIe3nQd",
+    "U9KLdC0ufoVd0sxbwLpcHlhynKd",
+    "D6a7dMW0doExnbxZnpOcXgrjnQM",
+    "GzB8ddk2ToQQsixcAHtcuu20nER",
+    "NoDZdnSyVoW5HAxDDF6cd5uVnIf",
+    "G8OLdzw10oelw6x0aTIcaGcZn3g",
+    "M3fAdrJdSorh9gxXOtfckhKHnac",
+    "BHV9djJ9mo4YBfxEjiqcC9KMnxb",
+    "Q9FvdfVrIozdjbxKswtc9dlMn7b",
+    "Nvg9dNWlooow7zxbP29c6dZTnng",
+    "GBaxdGidroMsgTx2RNCcuQcLn0f",
+    "S5djdsU76ov8epxGRRHcQs16nbc",
+    "OycIdfBNWo0rvHx6vB7caTkantd",
+    "WMzQdIxWboMpGuxX4uBctD0Fnzb",
+    "H3MTdYZ8coPZOdxuZgbcB8JinSb",
+    "Pc9jdkyvco0mhdxLLDrcs8bZnxf",
+    "OMtwdWsW5osuNXx431XcHxfnnph",
+    "B3B0dmrg7oNzgYxA87bc0rijntb",
+    "NDCCdEt62oQALOxDfsXcGM60nvb",
+    "QW8KdQDT1oLL5PxFAB5cw8Cjnxe",
+    "DWkSdjgm4oA8n8xeaB8cnDTPnAf",
+    "JBJWdAF9eooqZ9x9M7icBuCNnBh",
+    "Ao8FdyI95oewONxmkLzcbYi0nDb",
+    "HJewd4unaofYrWxk0YRcpWGdnDY",
+    "NDb5dakaAodZnyxkPgJcoJWRnKf",
+    "TmNpdDycSoCL7XxUe6HcNq4Cnih",
+    "K9EcdsZQko9hXXx3MPccUj3Anaf",
+    "QyobdO5MEoSgiHxfHTgcSRBpn6e",
+    "ImprdH5q1oaGWjxIbZJcqeDNnrh",
+    "QbIAdwuJKoNALAxmeGtccbGBnXb",
+    "XWDEdsPpzoYcrkxovMzcqiaonnc",
+    "DsstdIa6Soxw8ZxTQ2YcL9Wrnjc",
+    "LKrPd6xdDoQPxDxjLoac7YdVnYb",
+    "SkFcdIkcUoDWwRxqxjdccEPWnNh",
+    "CVwBdLkcZoxPZwxfrn9cmdTNnTh",
+    "CnGTdrG3GozfihxDopScI4TAnUh",
+    "CdSOdZoUgodkwzx0MeIcklj5nZf",
+    "AgWcdnT7nobsnZxinmycQV4Pnbc",
+    "MBFFdabi3o7p02xRuuNcTWmuncb",
+    "OlQJd4jlAoMFz6xsU5QcUlIMnee",
+    "I52HdEGqeo9SXgx3vpjcL86on0f",
+    "H6qQdlFtEoLMMLxL22ScwtS6nUd",
+    "BH1ud9RNhoY1iextom8cbphZnIg",
+    "SYfidprG8ovXMyxfEjMcbPw8nxb",
+    "AF2fdrJl7oHyHMxvX1ncWpatnxh",
+    "JMQWdy6EJoiAKLxO0eEccLuDnug",
+    "WxDwdhEbFovmKHxIgWZcnW5onFh",
+    "AvRnd3cyCo2RmExeVfZcgsginqh",
+    "J32gdfZ8to1vPEx4q10c0jLVnUV",
+    "U8vtdNLPgom1E9xHl9Nc7jSIn5d",
+    "IVdQd8VvdoJ6G8xH6XgcQEKyn6e",
+    "Tw52dPFvnoi20sxDD6QcZLYDnvc",
+    "BQnQdI4RjoAFAYxAeySc7IxBnVc",
+    "PFJYdje9Eom1uaxG6nlcEzL2n3f",
+    "SWQ0dq43Joeoy0xPmLXcOKzUn0e",
+    "R0oKdNzh9osQTpxkNSjcbINGnRt",
+    "LnpfdtFNZoSXnNxcr0ycUdTBnc2",
+    "PxjtdqLHaoUAeJxKRBJciJOanCg",
+    "VmftdB8oDokaOixE3PYcHJVlnwc",
+    "RVmXd6T6xoQJ3wxiyTJcURnHnlh",
+    "JdJmd7S7YoMTU5xTSK1c2n3InYo",
+    "N9CWdM5pdoxIB5xSnXKcWSclnOf",
+    "FbNSdXB2joOJiJx4EZEcikt6n2f",
+    "R1ZQdTwIfoIfkNxMjyHcl9hLnjd",
+    "Y7FydeMa9oL3x2xuPfZcr8HcnN7",
+    "Qp8ndx6egoczALx5kLRcNJtHnCe",
+    "B58Adw3cPozSh6xVBi6cOcV3nhC",
+    "BQ8Pdw7ivo0pFVxXCjMc9QdInae",
+    "ReN4dr9qroCCdbxufPJchQ99n9c",
+    "MjBSdQETyod6y0xIvq6coZXMnZe",
+    "P0JwdYOc1oEHRkxZBOAc0MP8ngh",
+    "AXmhdyauJoGVA9xuXo4cwye0noG",
+    "MgVhdZWlNoEPJKx4OF0cji8inef",
+    "ZBF1dbPYjoBxJBxdajGctGTDnYg",
+    "NmkIdGJvaoJCMKxkayRcuC9qnXb",
+    "CqVedPqa2ovvDXxTrsjcycJ2nve",
+    "FImtdNo8YoqGj1xk90Vcu1kwn1g",
+    "NdEkd9zgookwlFxmNr3cikb7n9b",
+    "WD0BdHxw2oc6KDxOVk8cSJ7hnIh",
+    "Ols0dondgo11prxotRucQhl4n6f",
+    "OYzUdes9lo0LfPxicmxcIzVsnGg",
+    "O9bIdQBOjoZutKxjFQVcdInQn8c",
+    "IfnTdwiT7oltiGxnLzAcBiCUnZg",
+    "ONBpd6XTXo6O1OxhxEUcw6Lln8b",
+    "OUi1dxx1howENyxQQRbcyJwzn6K",
+    "H9vldHgYVoLkqwxp7CcctitWnBf",
+    "Cc51dp6ctoFIC2x1C5TcbftMngc",
+    "WQuhdzBrpotnqHxiSP5cs8een9b",
+    "UOoyd3KPcoGPkFxfnHfcKSMDnOf",
+    "THHVdJCzTopLUUx0xySc578lncw",
+    "IdVSdHdtuo43EtxRMxAciVjYnwe",
+    "MpyddxTtVoJc2IxKbAYc1dMmncd",
+    "GPBSdzV92ofqyQxx0tdcklr0ngg",
+    "Z7HmdZ9HEoV20IxFbf8cZFOsnld",
+    "S95ndaj5yoDgu3xcqCMc4KYinre",
+    "EY1TdBoSOol6ISx8B1scC5CpnJh",
+    "TJhKdsqKQo5gWoxGqE9cEXWknyd",
+    "QywDdOKvLoclHRx6hfUcNWBEnQc",
+    "Re92dUwGUoJJovxPfj0c8OtGn7c",
+    "VR54d634joc76dxBBCFcKAiHnre",
+    "DMhSdT10NoW8xgxvo17cHvN3nXd",
+    "O45ddhjn1odbr7x27YncFcl6nZd",
+    "JTTqdpz6AoRd4lxwS4QctIEOnsh",
+    "JPYIdw2maoh4FFxhhbYch3Ben3b",
+    "SpoNdLW4roTZehxVJuac4WTan2g",
+    "DweQda4NeojGg3x0YdocSxWInZf",
+    "IcBfd2hhRo0KzExYZiTckqtCnWe",
+    "SfbMdxGz1ofz3TxWYiJcpOt2noc",
+    "BEF9dJynWoLehLxzSiDc6NrHnfb",
+    "LLiAd4weboUUPQxD81Tcu6GHngf",
+    "R5aNdqTdjojkqQx8zkNcbFklncb",
+    "D5XVd2p3xoTxnZx36AScIE6Fnnf",
+    "HcoudKMVSob7NlxNyBrcGyu8ndd",
+    "UPZqdg4pZobCKdx5icoc53YJnDg",
+    "LK2jdn3GBo8UJZx8XvhcGlDpn8b",
+    "FjztdlxitoIQorxRll2crnW3nod",
+    "DDeId9HzDoPsjcxWpt9cXYRJnuh",
+    "ZRzRd8tGxoiQOnxpQAMcM0RwnOg",
+    "FNyVdMmTaoVHdFxd07OcYUdynsg",
+    "P6XadV4Fnopp8YxEuC1csomznzf",
+    "KRVfdXhRgolu3BxQXFhcoE1cnue",
+    "VAH7dawomoEWPux6z5ccqSrYnwd",
+    "E5ird3tTMolVj2x6LOOcHhqyn0b",
+    "HXEidUFqfoJR4FxdXvfctxaPn0d",
+    "F5PQd7HLPoJBGmxW5AhcJiFNnec",
+    "ArPkd4z5uo6Wkzx6vxoc3TAxnig",
+    "MDNId6IozosCMGxl0xJc4OQsnff",
+    "QntWddW6xobjIAxnuqRcwUY6nLg",
+    "YJiqdUDSJoE88exdrcwcVeQ2nxb",
+    "Kwujd7srToJ8qnxyjCOcwsRlnge",
+    "U9ZudM1YqovBZsxJYgFc0ACQnug",
+    "AOF1dV18PojEdFx5q2RcRMyZnRf",
+    "LzOfdZFRWoBQBUxSj1ncbYA3nGg",
+    "DqZFdKh1wowyilxKszwcW9Ecnns",
+    "Nthdd0D7CoAGn6xylpbceBhrnOX",
+    "VJMVdMtIMoAL11xjUa3cyZfAnhc",
+    "InJedPuj4o625uxofc1cTGnIn0c",
+    "Ocdudbot6ohSvIxPq1ScuVw1nqf",
+    "Zud7dKAmyoXg3UxjyqMcQrtinYd",
+    "NQ6ndLHw2ozv2NxyXfdceZv8n1d",
+    "VBaFdzn6Lo6L2wx6ZtZcVh9AnTg",
+    "IbF2dg7Rno0Wxdx1a77cMQUNnlf",
+    "Da9HdLh9gogaLOxGR4mcQhVSnUe",
+    "AMy5dvlN9ou1TRxU8r8c1qiWnwd",
+    "EBpHdRagaoe988xOrnpceJRPnRc",
+    "H9szdOtRuoSwWwxPjcpcvuMwnKb",
+    "UaA9dpwV0o5kibxNKDyc4Ledndb",
+    "VewzdMhVBoUe01xpBeSc146anXe",
+    "BhePdQB7AoJMHCx7tolckHG6nTe",
+    "JmLTdt1nyodaWix41kfcWbhZnYc",
+    "TzqwdxpZLoM5Hexx7cncp3yanub",
+    "Us5sddzquoNTyExRbdtcawNZnUb",
+    "FRemdfeGbogsWzx6jEDc6j5SnWf",
+    "N2oVdedqioo0pLxvlnMcTppEn0b",
+    "JMOZdd5g5o1Lo0x5X1jcIdvenag",
+    "SQbtdktSTo7DknxToqncuq45nqg",
+    "WZr1dUrOAozYkkx6jkAcxekonvb",
+    "OWUedAF05otrrCx5CzWci9hdnBg",
+    "RdjQdSzk8ophhVxJ7jscXJ95nIe",
+    "YZDyd0ZbyogLKYxyQogcvCDLnff",
+    "FsnMddC9Mo4C5Dxbbtlc3B4jnxg",
+    "XdJzdPazRof942xwT7ecfGQJnQg",
+    "ZRKsdkEWao1i5hxT59WcilQLnId",
+    "UftWdfDteoH78Nxhk4QcYKvnnGb",
+    "DvXudpCUAoHQoTxuFOScfybcnqc",
+    "J4stdAPO6oQ5PHx4ccocmgC6njf",
+    "QYrFd9eylo2u4hxLJogct8YEnPe",
+    "Az8ud0V4koxDrQxGcMTcdZuHn7f",
+    "Zscudck1EoIVjExeZSPcgIp8nwc",
+    "Cc10dQtKJogE7ZxyZmmcv8Knnng",
+    "AOKPdhctcoE4KxxiGPFcGbm4nUe",
+    "OQi6dindJoygqxxKAAfc5AQfn1g",
+    "RZrQdJWAXoW660x0oIXcCYIynIb",
+    "AdzPdDDbsoEoSjxYfl1cQ9Mbnhe",
+    "Pik6dWVOQoMCq5xAsoicKP2Mnjf",
+    "K9OedUbK7oP6Bmx3XtHcBJGWnxf",
+    "Vuz7dwoSvowI0Fxe3Y6clJGhnrd",
+    "HFZMdsTNFoVl4mx5GbXc2qBJnhg",
+    "B29ydhQM1obLwJx0fVDcw7tJn9X",
+    "UOfjdb008otgQIxx058cdz3cnJ9",
+    "CrVZdUuyioPEF7xM7szch1CBn0M",
+    "SUpVdaSNOoUdKpxl6PvcfMQCnTc",
+    "VQYldXTfkohi4lxXm3Kcr5GcnAd",
+    "SYUAdfEh4opf3xxjruUcLBi6n3g",
+    "NammdiLT6o8zdVxfiSGcTvcNnyb",
+    "MTuwdsPbeoP5OUxNVIMcS5jOnFf",
+    "V5Jgd14UNonotUxberncaOpPnfV",
+    "X2tgddlAZoFqG3x6ObhcAhuMnwe",
+    "FqGSd8eQiouvaPx1u3XcyBwknER",
+    "PAaCdgOjao8ambxrj8jcPr5NnCe",
+    "RdOldojp2oocFMx2vu1cx6A9nxh",
+    "QVTadBdhyo13RGxpq3wcFeGjnmc",
+    "JH7sdamwqoK05lxCjQjcjcfXnjd",
+    "Qx4MdiamRo20zqxTcGtcVWXgn5d",
+    "KgGFdoVqzopYc6xNbCpcGR1Cnrb",
+    "HUiWdykTsofbQzxbFsDcvlAZnNh",
+    "WGqydi8e5oY6EJxAkMfcLVCwnRg",
+    "KYDed31kEozui8xFdgZcWZNmnuh",
+    "EwTcd9MCjoVKFlxJtvLcQY9XnBe",
+    "KRgedWYsXo3llfxhJVcc4DjCnKe",
+    "ZZL0d1oWVorlbvxQtc9cTNCgnLg",
+    "M6cldMAwkoHoJqxZ5c0cQwlznaf",
+    "MJ32dovkkoyPdJxZEGVc35donLh",
+    "IjJIdpr3Ho7gxoxU3T3cnHTMnLg",
+    "L3f9dIGbGoTybCxs3J9cwxoQnnf",
+    "R6MTdW1oAonhysxDA8QcYKPlnld",
+    "NHqhdaLMooFeqfxl3wTcEAJmnsc",
+    "EYzrd1zZEoJ1kIxA1Dzc2YJynRb",
+    "MUpUdHyi1olGmrxu1C5cFwYVnIb",
+    "IiMidqUQ8oNiwexebTncIIepnSf",
+    "NciZdPlLAoWK1fxx6EBc9NU6nae",
+    "GVandlt5KoQ9R9x6ujBcOJHdnce",
+    "OFlqdH11PogQjlxw8blcBdE0nte",
+    "AFnEdeyTPo1A2GxsYxxcWGQsngk",
+    "R75QdIBNloDIrixyhwscrlndnPh",
+    "TnoldDL8QoIHYrxmKotcCUC5nOg",
+    "IdCNd33M7opILHxVkr5c4chKnld",
+    "XQNXdJCRXokYxMxesAMc9M2Qnfg",
+    "RHkFdAnSyoDr5PxGPPYcaOoAnqg",
+    "IRmdd3GLZo4jFOx5439cYk0NnOh",
+    "RdhydLsgPoNC1txqIHFcMg3on2f",
+    "DEHydNDUfoBZunxB3ADcve9fnch",
+    "KHEjdcnWWoIWt9xCTqWcejKinNg",
+    "A5BCdwcboo0RDUxmq6ccv9pEnEb",
+    "LhLCd6vTlojNz4x2mODcvEUwnZg",
+    "VDpTdLJC7oRWQvxzHAxc3iAznWf",
+    "J9v7dW9KfoEVjDx6Bxbc7mQnneg",
+    "F6rOd2SbIokBpFxSmI4cxP3Onke",
+    "VROKdw7gwohDM7xMLO2cBDccnSd",
+    "QEnXdvVHYohwDpxBkXNcuTF0ndc",
+    "XWvndPZDHo4N1vxG8YYcIzE4nag",
+    "Pydid05Ylom4XlxCPoocJ6PQnPf",
+    "A9UydIFn1oUbOkxvRRvcJ4zonhe",
+    "JH18d7wbQoigyQxzvH4cthNAnPP",
+    "P5T4d2CMuoWBmTxRCDPc733nn6g",
+    "CKavdsmI9oTnSvxjDprc1yTOnVf",
+    "WdZqdFRjNo7yg8xQzbLc1FwYnKc",
+    "EjwLd5I1ZofmaRxLmR0c8LdXnwb",
+    "SYgGdxdYuo5nWgxZMyPcVbRNnIc",
+    "RYuDd3uaDoSPDTxzXrIcvXFOnBc",
+    "JQVRdRpCZomdYRxIdW7cc4kLnBd",
+    "Szsydpwg9o5FIAxuBeRcK86Xnuh",
+    "DwmRdhCH7ojbsTxQc9Gcy58mnbg",
+    "SkaFdz98XoDBg7xQBIvc1gvsnRx",
+    "TII7dbT75ohErqxoyx8cdH0PnOg",
+    "JgbbdGb1gopzLQxXY2BcMGYRnIg",
+    "KMpydUCQao5XytxwfEqcmpWYnPh",
+    "FOcedu14GoGX5rxlSQ9cleZInhb",
+    "NeUld46tAoHrhoxbiQXcogodn8d",
+    "MEchdBja5ounzaxvkDtcJvw9nPe",
+    "WEo7dpJO9oi3BFxd5Vhc2MNdnQd",
+    "ZOIMdbRBuo4INmxdtjvcni4jnEe",
+    "DjMIdyLnDo5DSZxwf1zcHktonuc",
+    "Tvz8dwSWsoJ9TAxd1RIckNWcnog",
+    "EhU5drMUWol3zlxq9CXcQSrInYc",
+    "Hp8pdypJno8LvdxnqOJcGIZdn2z",
+    "WgwAdgIoRodQAZxUIN6ch4ENnud",
+    "R2dWdxQ0JoCyu8xWT8McdkbBnuf",
+    "Hd1PdfGmJoEAqNxN3qqceul9nsb",
+    "GmL5dFtDBouIimx6FzHc3bifn9c",
+    "SHdfdRUPloybm7xIBgYcE3Kcnjc",
+    "TBx2dJuNMoZXNoxcAiicvRdXnwc",
+    "ISPCdUmKvoxl3ex9VXlcjhqannb",
+    "Tst1dwYqXoDYjdxaq53ccvyFnxc",
+    "TqukdBj7xoq4cIxmgE7cxBLSnGb",
+    "E3B5dNqlDopjmzxNZ3ica2A9nNg",
+    "EDStdMvrSoaHtkxlRwzcZIeOn5b",
+    "EwfMdfvXOoWL5jxxaUHcJoqWnhb",
+    "QVRcdK1rIoy2jVxfNuZcliGpnUe",
+    "S4BqdF2wvo1lSzxjoTYcyZJenth",
+    "ZPpLdCv3bo9OkLx4wCAcNE8xnQe",
+    "WXAmdM6QTom8uWxpYarc4TUMnlg",
+    "SGXvdRIVfoGB3UxYwdDcs69wnui",
+    "SB0adBiCXoFuiLxqdGCcrFeenLd",
+    "FtZCdUcYYoTHy2xoOEpcopLsnrf",
+    "B51NdVX0DouQmpx0qOZcIZimnSf",
+    "VTYBdrUGgoUEvFxeJ9zcQwmWnxc",
+    "O7JVdOd8aofIbXxFtuccJvien3c",
+    "ZNXydWUMooS0ayxZitacw7UAnIh",
+    "JvKmdyq2Po7STWxlPcFcLJMEnZg",
+    "KML3dJqk2oqzqQx26Z3cxKSsnle",
+    "IsA4d7M4zo3tNLxbIDUcw3SonvM",
+    "IFeFdyDFeoxqN3xOMG5cPlClnJd",
+    "TNK2dnMD6o4OqtxtGOAc7lC4n8b",
+    "CPtNdJVQyojZNExsBdFcMEOvnmb",
+    "RDZBd9fBtoTUgUx9J4dcImjBnsa",
+    "B1qOdynLMo1pEkxa22zcbCmcnZg",
+    "Fb5jdGMwJoz7SbxSN5ucsOZsnNc",
+    "XioXdsFMjoDMm8x7W4VcDUo3nue",
+    "T4y4dKyrDokgIhxrdzLcCXOZnev",
+    "Mv7sdYr8no3oZvxIzAscLBITnle",
+    "ZmJ4dlVwsodYYWxigBgcjQs5ncf",
+    "Ddb3daGoLowhAvx7mb7c0nARnjy",
+    "GKZWdeGw6oXwQbxMXlPcVpfXn3e",
+    "HGNKd8qS6ocoxPxSuPvcNmxCnnc",
+    "Z124dlZxMoi1xJxmtmncWsNXnYb",
+    "Qcj0dWBENoJPh0xaNVDc3h5vnsg",
+    "Jyr9dhEwfoRbNzx0memciF2Mnee",
+    "X9ggdYxbPopIWKxHrToc2NhbnRe",
+    "JI6bdDZ7bo0p1Cx3Q9LcyuhLn2f",
+    "BqjLdg4pLo3rLHxN5uzcT9C8nLb",
+    "JLICdcBNYof6fGxvAjycmtHOnzh",
+    "Yw85d4AMSohvCixsigOcJzIpn6d",
+    "RCwxd9ymqoR2Bxx1qLWcGp6Fndg",
+    "M9iFdjszOoWXGWx3qgIcYZcBnrA",
+    "SEfBdG1IDoDcqrxrymTcsJFUnEg",
+    "M9nmd6nWYoihfpxT8l7cfqA4nAe",
+    "AvEvdYeFUoayoQxSRTicTrUtnmd"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap04-MQ基础"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UdsddssrsoJNl2x6Z23c79szn8f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "复杂性增加：异步编程通常比同步编程更复杂，因为它涉及更多的控制结构和错误处理逻辑。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "WZTydS2vMoS0fRxqvaKcEkbwnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "被调用方完成操作后，通常会通过回调函数、事件通知或者完成信号等方式告知调用者。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "CUNQdUEVhopDRLxdeiwcXaNonfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "包括三部分："
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EZcOdzq3sozzgrx5JtecixZBn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "追求吞吐能力：RocketMQ、Kafka"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "GAUydpHIUo7EcrxN4KccMywpn9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ官方也提供了各种不同语言的客户端API，RabbitMQ官方提供的Java客户端编码相对复杂，一般生产环境下我们更多会结合Spring来使用。而Spring的官方刚好基于RabbitMQ提供了这样一套消息收发的模板工具：SpringAMQP。并且还基于SpringBoot对其实现了自动装配，使用起来非常方便。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+4b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T1iDdYsm5ot90qxsMpOcQSGUnfF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前只拥有/hmall，并没有 / 的权限。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+5*0*1+1*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JQlCdmLBFo4R0txhINvcaQ05nnf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出工作队列模型的特点"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "TUKhdqd7loGGkWxvaZMck5KhnHb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息发送者：投递消息的人，就是原来的调用方"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "V52TdlTbsoxVpSx7rgGc50l8nug": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出fanout交换机的特性"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WCU8drz2joQ2oKxPbVQcyJKknfc": {
+   "type": "image",
+   "align": "",
+   "src": "c96de8dbf456f31142940739.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "Xve9dfV7poiALGxvmoUci1x4nFd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在同步调用中，调用者必须等待被调用方完全执行完毕并返回结果之后才能继续执行后续代码。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "HMcHdNdJGoAn4yxHsy3ciivgnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异步调用："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NO0TdDXvIocT7WxaCBzc3eTWnQd": {
+   "type": "image",
+   "align": "",
+   "src": "7f42c400d3ed4f0daa97f23d.png",
+   "width": 1140,
+   "height": 563,
+   "caption": {}
+  },
+  "T50wdBd9LoSrHlxwdqjcyAzfnTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "特点："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KAndd30gFoomhuxRIzHccyzpnJq": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "更新成功后支付服务调用交易服务更新订单状态为已支付。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "THMIdt5e8omPVNxeTxIc2SsDnyc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 当应用程序需要执行耗时的操作（如发送电子邮件、文件上传或下载等）时，可以将这些任务发送到消息队列中，由专门的任务处理程序异步执行。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "Ietgd8uxQoM13wxSWgJcAbo0n4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付的交互流程如下："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QgPOdgXuqoyoKExO8FDcaSi4nJe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "queue：队列，存储消息的缓冲区。生产者投递的消息会暂存在消息队列中，等待消费者处理"
+   },
+   "runs": {
+    "0": "*0*1+5*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SyYqdagIuoW0hxxnuIicstsWnYe": {
+   "type": "image",
+   "align": "",
+   "src": "b0716d40d5e233e3ba9e3806.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "YsPidwIXboNHOjxF60Ectinhnwb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以提高程序的并发能力和响应速度。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ZnPOdo8d3oDQWIxmGGCcEw3nnld": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够在商城项目应用MQ"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BeTYdpKp3oVbc4xBpFfc3G97n7g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出Direct交换机的特性"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "QMRtdXSqaoZ1qfxGKkrct2urnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在RabbitMQ中，可以根据不同的虚拟机主机（virtual host），来设定不同的权限，默认的虚拟主机是/，下面我们将为hmall用户创建/hmall虚拟主机，并且设置权限。"
+   },
+   "runs": {
+    "0": "*0+o*0*1+c*0+j*0*1+1*0+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QkKPdmbnLoXy54xe0uVcWAARnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息Broker，目前常见的实现方案就是消息队列（MessageQueue），简称为MQ."
+   },
+   "runs": {
+    "0": "*0*1+19"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "UGOqdKdYSoOt3NxYHlZckVrinzc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.2. 虚拟主机"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "W0ITdBz3tocso0xc11ocJnNRnOf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更好的用户体验：在网络应用中，用户不必等待页面加载完成就能进行其他操作，提高了用户体验。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Bo8AdfiIgoKuqGxbZJ6cCsrpnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAMQP提供了三个功能："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "FWu3dRPHWoLQHoxMW8oczRXOnBg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 同步调用与异步调用"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QrpvdtisQozrrlxaYxlc8bYrn2f": {
+   "type": "image",
+   "align": "",
+   "src": "c64b5e8a3df20adbd1c69331.webp",
+   "width": 1294,
+   "height": 816,
+   "caption": {}
+  },
+  "BswwdKKl8o7z5Wx3F4KclJ6fnlg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样，发送消息的人和接收消息的人就完全解耦了。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "KysPdOENWo0bu8xDLwTcdDqvn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下图表示了同步调用"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XZCKdYW7coR82qxXWqBc1qQ8nHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，子工程中就可以直接使用SpringAMQP了。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "FQ1qdCY78oRhHixcsw1c4UpunXf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.4. 消息接收"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "BhePdQB7AoJMHCx7tolckHG6nTe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "消费者1接收到topic.queue1的消息：【喜报！孙悟空大战哥斯拉，胜!】"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Dw7OdRi6oof9dfx25apcHhbjnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Direct模型下："
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O45ddhjn1odbr7x27YncFcl6nZd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Test\npublic void testSendDirectExchange() {\n    // 交换机名称\n    String exchangeName = \"hmall.direct\";\n    // 消息\n    String message = \"红色警报！日本乱排核废水，导致海洋生物变异，惊现哥斯拉！\";\n    // 发送消息\n    rabbitTemplate.convertAndSend(exchangeName, \"red\", message);\n}"
+   },
+   "runs": {
+    "0": "*0|8+6o*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OMtwdWsW5osuNXx431XcHxfnnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Topic：通配符类型（主题类型），与Direct类似，只不过RoutingKey可以使用通配符"
+   },
+   "runs": {
+    "0": "*0*1+5*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SYfidprG8ovXMyxfEjMcbPw8nxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后绑定两个队列到交换机："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "AOF1dV18PojEdFx5q2RcRMyZnRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建队列：topic.queue1、topic.queue2"
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+1*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EGnUdrCAHoeLkixFWebcVAMjnXW": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "声明队列direct.queue2，绑定hmall.direct，bindingKey为yellow和red"
+   },
+   "runs": {
+    "0": "*0+4*0*1+d*0+3*0*1+c*0+1*0*1+a*0+1*0*1+6*0+1*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y7FydeMa9oL3x2xuPfZcr8HcnN7": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "消费者1接收到Fanout消息：【hello, everyone!】\n消费者2接收到Fanout消息：【hello, everyone!】"
+   },
+   "runs": {
+    "0": "*0|1+z*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Z7HmdZ9HEoV20IxFbf8cZFOsnld": {
+   "type": "image",
+   "align": "",
+   "src": "93eb8dbfa3e6c9f4b1d195a0.webp",
+   "width": 874,
+   "height": 582,
+   "caption": {}
+  },
+  "CwAldurO6oHXnexw5EKc6nZFnEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者1 sleep了20毫秒，相当于每秒钟处理50个消息"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "P0JwdYOc1oEHRkxZBOAc0MP8ngh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时的结果相当于下图："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QnnvdWQkAoBtZUxIpjDcoFdxnsf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2.5. 能者多劳"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Gd0vdCCPaoWdKtxLS7rcF9t2nbf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Ocdudbot6ohSvIxPq1ScuVw1nqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终结果如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "HXvid6fJLo5hgixxQOhcpz2Mnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述下Direct交换机与Topic交换机的差异？"
+   },
+   "runs": {
+    "0": "*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HcoudKMVSob7NlxNyBrcGyu8ndd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Topic类型的Exchange与Direct相比，都是可以根据RoutingKey把消息路由到不同的队列。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+3*0*1+8*0+1*0*1+6*0+9*0*1+a*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IdEAdDaiZogYEmxgEHvcTPjPnGY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意到这两消费者，都设置了Thread.sleep，模拟任务耗时："
+   },
+   "runs": {
+    "0": "*0+d*0*1+c*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JmLTdt1nyodaWix41kfcWbhZnYc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Vbc6d1rudoegXCxz7VwcLgDrntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Work模型的使用："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H9vldHgYVoLkqwxp7CcctitWnBf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PjZ2dnCh0oAkZDxqNyJc6DfrnND": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再次测试，发现结果如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "R5aNdqTdjojkqQx8zkNcbFklncb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. Topic交换机(自行测试)"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "C9L3dAEiKorzyuxVpAwcymsqnMg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2.1. 创建队列"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "H3MTdYZ8coPZOdxuZgbcB8JinSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Fanout：广播类型，将消息交给所有绑定到交换机的队列。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IdVSdHdtuo43EtxRMxAciVjYnwe": {
+   "type": "image",
+   "align": "",
+   "src": "3d376cbf2445800722a8f7cb.webp",
+   "width": 871,
+   "height": 409,
+   "caption": {}
+  },
+  "M3fAdrJdSorh9gxXOtfckhKHnac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Publisher：生产者，不再发送消息到队列中，而是发给交换机"
+   },
+   "runs": {
+    "0": "*0*1+9*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NQ6ndLHw2ozv2NxyXfdceZv8n1d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.2.2. 消息接收"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XWDEdsPpzoYcrkxovMzcqiaonnc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.1. 创建队列"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GYLJdMOJJoNG5QxaSdscQyeNn4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "japan.news"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LdcfdCOAQo6auCxmKSScOU22n2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FanoutExchange的会将消息路由到每个绑定的队列"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "McGsdkQ1IogeoJxPQz9cWcZ7nnc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "消费者1接收到消息：【hello, message_0】21:12:51.659664200\n消费者2........接收到消息：【hello, message_1】21:12:51.680610\n消费者1接收到消息：【hello, message_2】21:12:51.703625\n消费者1接收到消息：【hello, message_3】21:12:51.724330100\n消费者1接收到消息：【hello, message_4】21:12:51.746651100\n消费者1接收到消息：【hello, message_5】21:12:51.768401400\n消费者1接收到消息：【hello, message_6】21:12:51.790511400\n消费者1接收到消息：【hello, message_7】21:12:51.812559800\n消费者1接收到消息：【hello, message_8】21:12:51.834500600\n消费者1接收到消息：【hello, message_9】21:12:51.857438800\n消费者1接收到消息：【hello, message_10】21:12:51.880379600\n消费者2........接收到消息：【hello, message_11】21:12:51.899327100\n消费者1接收到消息：【hello, message_12】21:12:51.922828400\n消费者1接收到消息：【hello, message_13】21:12:51.945617400\n消费者1接收到消息：【hello, message_14】21:12:51.968942500\n消费者1接收到消息：【hello, message_15】21:12:51.992215400\n消费者1接收到消息：【hello, message_16】21:12:52.013325600\n消费者1接收到消息：【hello, message_17】21:12:52.035687100\n消费者1接收到消息：【hello, message_18】21:12:52.058188\n消费者1接收到消息：【hello, message_19】21:12:52.081208400\n消费者2........接收到消息：【hello, message_20】21:12:52.103406200\n消费者1接收到消息：【hello, message_21】21:12:52.123827300\n消费者1接收到消息：【hello, message_22】21:12:52.146165100\n消费者1接收到消息：【hello, message_23】21:12:52.168828300\n消费者1接收到消息：【hello, message_24】21:12:52.191769500\n消费者1接收到消息：【hello, message_25】21:12:52.214839100\n消费者1接收到消息：【hello, message_26】21:12:52.238998700\n消费者1接收到消息：【hello, message_27】21:12:52.259772600\n消费者1接收到消息：【hello, message_28】21:12:52.284131800\n消费者2........接收到消息：【hello, message_29】21:12:52.306190600\n消费者1接收到消息：【hello, message_30】21:12:52.325315800\n消费者1接收到消息：【hello, message_31】21:12:52.347012500\n消费者1接收到消息：【hello, message_32】21:12:52.368508600\n消费者1接收到消息：【hello, message_33】21:12:52.391785100\n消费者1接收到消息：【hello, message_34】21:12:52.416383800\n消费者1接收到消息：【hello, message_35】21:12:52.439019\n消费者1接收到消息：【hello, message_36】21:12:52.461733900\n消费者1接收到消息：【hello, message_37】21:12:52.485990\n消费者1接收到消息：【hello, message_38】21:12:52.509219900\n消费者2........接收到消息：【hello, message_39】21:12:52.523683400\n消费者1接收到消息：【hello, message_40】21:12:52.547412100\n消费者1接收到消息：【hello, message_41】21:12:52.571191800\n消费者1接收到消息：【hello, message_42】21:12:52.593024600\n消费者1接收到消息：【hello, message_43】21:12:52.616731800\n消费者1接收到消息：【hello, message_44】21:12:52.640317\n消费者1接收到消息：【hello, message_45】21:12:52.663111100\n消费者1接收到消息：【hello, message_46】21:12:52.686727\n消费者1接收到消息：【hello, message_47】21:12:52.709266500\n消费者2........接收到消息：【hello, message_48】21:12:52.725884900\n消费者1接收到消息：【hello, message_49】21:12:52.746299900"
+   },
+   "runs": {
+    "0": "*0|1d+1tt*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Nthdd0D7CoAGn6xylpbceBhrnOX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "topic.queue1：绑定的是china.#"
+   },
+   "runs": {
+    "0": "*0*1+c*0+5*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UPZqdg4pZobCKdx5icoc53YJnDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只不过Topic类型Exchange可以让队列在绑定BindingKey 的时候使用通配符！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+5*0+2*0*1+8*0+8*0*1+a*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FgL7doNLmooQ0RxDhdKcpjeSnlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "china.news"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EY1TdBoSOol6ISx8B1scC5CpnJh": {
+   "type": "image",
+   "align": "left",
+   "src": "624432ed7d1a9df8d24e5b93.webp",
+   "width": 834,
+   "height": 575,
+   "caption": {}
+  },
+  "IcBfd2hhRo0KzExYZiTckqtCnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你会发现，只有消费者1收到了消息："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "TjUTd1FdFoQiu9xZNDtcykbHnbg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交换机的作用是什么？"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VJMVdMtIMoAL11xjUa3cyZfAnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "topic.queue2：绑定的是#.news"
+   },
+   "runs": {
+    "0": "*0*1+c*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AMy5dvlN9ou1TRxU8r8c1qiWnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在publisher服务的SpringAmqpTest类中添加测试方法："
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+3*0*1+e*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OycIdfBNWo0rvHx6vB7caTkantd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交换机是如何实现将消息推送给所有队列，还是有针对性的将消息推送给某几个队列呢？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "QnOTdZM00ogBqsxO98RciIpMnHb": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  rabbitmq:\n    listener:\n      simple:\n        prefetch: 1 # 每次只能获取一条消息，处理完成才能获取下一个消息"
+   },
+   "runs": {
+    "0": "*0|4+1c*0+1a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RcdNddLMRo7DMXx0x56c9T93nif": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2.4. 测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HJewd4unaofYrWxk0YRcpWGdnDY": {
+   "type": "image",
+   "align": "",
+   "src": "762795b4994a4de54066f1d5.webp",
+   "width": 1598,
+   "height": 482,
+   "caption": {}
+  },
+  "LdEvdW8XToIM8VxbnuDcZE1XnPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果多个队列具有相同的RoutingKey，则与Fanout功能类似"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "GzB8ddk2ToQQsixcAHtcuu20nER": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用发布订阅模型可以实现上图的需求，发布订阅模型可以实现一条消息发给多个队列，每个队列绑定到同一个交换机，最终实现了向多个消费者发送一条消息,这种模式称为“发布/订阅”模型。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "DsstdIa6Soxw8ZxTQ2YcL9Wrnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们的计划是这样的："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NAijdyCKkoRWemxIjaKc9Pspnjc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不能缓存消息，路由失败，消息丢失"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NdEkd9zgookwlFxmNr3cikb7n9b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PF5PdDdivoS4rQxW23ocr1sJnpb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "如果有大量的任务就需要多个消费者去共同处理。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "SfPkdR3TyoSzIDxlYy3cSjVwnbb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了解决上边的问题可以使用到下边的方式，让多个消费者绑定到一个队列，共同消费队列中的消息。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZHymdndH0oCKc0xEQd8cPc9xnfd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "队列与交换机的绑定，不能是任意绑定了，而是要指定一个RoutingKey（路由key）"
+   },
+   "runs": {
+    "0": "*0+q*0*1+a*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "D6a7dMW0doExnbxZnpOcXgrjnQM": {
+   "type": "image",
+   "align": "",
+   "src": "bd5723f3967b75a576f620d9.webp",
+   "width": 2033,
+   "height": 1027,
+   "caption": {}
+  },
+  "BQnQdI4RjoAFAYxAeySc7IxBnVc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.5. 接收消息"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EQ0EdjzyGo97orxtcJTctP3dnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在publisher服务中的SpringAmqpTest类中添加一个测试方法："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "ZRzRd8tGxoiQOnxpQAMcM0RwnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "假如此时publisher发送的消息使用的RoutingKey共有四种："
+   },
+   "runs": {
+    "0": "*0+4*0*1+9*0+8*0*1+a*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AgWcdnT7nobsnZxinmycQV4Pnbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在创建一个队列fanout.queue2："
+   },
+   "runs": {
+    "0": "*0+7*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FdSod0A4NotmyoxUZkCcK2uvnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在spring中有一个简单的配置，可以解决这个问题。我们修改consumer服务的application.yml文件，添加配置："
+   },
+   "runs": {
+    "0": "*0+1*0*1+6*0+n*0*1+8*0+3*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Us5sddzquoNTyExRbdtcawNZnUb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6. 基于注解声明队列和交换机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "ArPkd4z5uo6Wkzx6vxoc3TAxnig": {
+   "type": "bullet",
+   "children": [
+    "IeMXdepbdo5g0axhFbsczzaTnth",
+    "GYLJdMOJJoNG5QxaSdscQyeNn4f"
+   ],
+   "align": "",
+   "text": {
+    "0": "topic.queue2：绑定的是#.news ，凡是以 .news结尾的 routing key 都会被匹配。包括:"
+   },
+   "runs": {
+    "0": "*0*1+c*0+5*0*1+6*0+6*0*1+5*0+4*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ac8NdgUVPoqbn4xHVh5caVeBnod": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Direct交换机根据RoutingKey判断路由给哪个队列"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "P6XadV4Fnopp8YxEuC1csomznzf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "china.weather 代表中国的天气消息；"
+   },
+   "runs": {
+    "0": "*0*1+d*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DweQda4NeojGg3x0YdocSxWInZf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Test\npublic void testSendDirectExchange() {\n    // 交换机名称\n    String exchangeName = \"hmall.direct\";\n    // 消息\n    String message = \"最新报道，哥斯拉是居民自治巨型气球，虚惊一场！\";\n    // 发送消息\n    rabbitTemplate.convertAndSend(exchangeName, \"blue\", message);\n}"
+   },
+   "runs": {
+    "0": "*0|8+6k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JBJWdAF9eooqZ9x9M7icBuCNnBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Fanout，英文翻译是扇出，我觉得在MQ中叫广播更合适。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Nvg9dNWlooow7zxbP29c6dZTnng": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Consumer：消费者，与以前一样，订阅队列，没有变化"
+   },
+   "runs": {
+    "0": "*0*1+8*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PFJYdje9Eom1uaxG6nlcEzL2n3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边实现消息接收："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CVwBdLkcZoxPZwxfrn9cmdTNnTh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建两个队列fanout.queue1和fanout.queue2，绑定到交换机hmall.fanout"
+   },
+   "runs": {
+    "0": "*0+6*0*1+d*0+1*0*1+d*0+7*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F9D7dm8Z2oLyQpx9OugcgqV5njc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "*：代表1个词"
+   },
+   "runs": {
+    "0": "*0*1+1*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JMQWdy6EJoiAKLxO0eEccLuDnug": {
+   "type": "image",
+   "align": "",
+   "src": "916ed3a63f3901fd40522bc8.webp",
+   "width": 985,
+   "height": 599,
+   "caption": {}
+  },
+  "MjBSdQETyod6y0xIvq6coZXMnZe": {
+   "type": "image",
+   "align": "",
+   "src": "4f84bef04cedae222889d4b5.webp",
+   "width": 1182,
+   "height": 143,
+   "caption": {}
+  },
+  "N2oVdedqioo0pLxvlnMcTppEn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此推荐的做法是由程序启动时检查队列和交换机是否存在，如果不存在自动创建。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "SNqBd4mX7oYYkbxCVzCcabuPnAe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "观察消费端控制台中消费消息的情况"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WZr1dUrOAozYkkx6jkAcxekonvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAMQP提供了一个Queue类，用来创建队列："
+   },
+   "runs": {
+    "0": "*0*1+a*0+5*0*1+5*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BHV9djJ9mo4YBfxEjiqcC9KMnxb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Exchange：交换机，一方面，接收生产者发送的消息。另一方面，将消息推送给队列，是将消息推送给某个特别队列、递交给所有队列、或是将消息丢弃，到底如何操作，取决于交换机的类型。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+29"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IfnTdwiT7oltiGxnLzAcBiCUnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例需求如图："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JTTqdpz6AoRd4lxwS4QctIEOnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于使用的red这个key，所以两个消费者都收到了消息："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "ONBpd6XTXo6O1OxhxEUcw6Lln8b": {
+   "type": "image",
+   "align": "",
+   "src": "26c7e49bbf9abe9f0d28e543.webp",
+   "width": 1362,
+   "height": 533,
+   "caption": {}
+  },
+  "Pc9jdkyvco0mhdxLLDrcs8bZnxf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Direct：直接类型，基于RoutingKey（路由key）发送给订阅了消息的队列，交换机根据routingkey去判断消息应该转发到哪个队列"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I52HdEGqeo9SXgx3vpjcL86on0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后再创建一个交换机hmall.fanout："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DjtzdV2ALodbkjxvWbmc4NgXnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个队列默认采用轮询的方式向消费者推送消息。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JMOZdd5g5o1Lo0x5X1jcIdvenag": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.1. 基本API的方式（了解）"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NhAZdeCaJoiKACxoNxBct4Zhnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到消费者1和消费者2竟然每人消费了25条消息："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SQbtdktSTo7DknxToqncuq45nqg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.1.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YHPpdSpbPosOPuxofjxcH0GXngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "正所谓能者多劳，这样充分利用了每一个消费者的处理能力，可以有效避免消息积压问题。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "Da9HdLh9gogaLOxGR4mcQhVSnUe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.2.3. 消息发送"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "LK2jdn3GBo8UJZx8XvhcGlDpn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BindingKey 一般都是有一个或多个单词组成，多个单词之间以.分割，例如： item.insert"
+   },
+   "runs": {
+    "0": "*0*1+a*0+n*0*1+1*0+7*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LaIVdUIVGodYP1xVM5ScDTR0n2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "#：匹配零个或多个词"
+   },
+   "runs": {
+    "0": "*0*1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UpnydDul8oLYq3xZWNvc649vnsh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "执行publisher服务中刚刚编写的发送方法testWorkQueue。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+c*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IVdQd8VvdoJ6G8xH6XgcQEKyn6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送成功查看mq控制台消息转发到了绑定此交换机的两个队列"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "WxDwdhEbFovmKHxIgWZcnW5onFh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.4. 发送消息"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "J32gdfZ8to1vPEx4q10c0jLVnUV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在publisher服务的SpringAmqpTest类中添加测试方法："
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+3*0*1+e*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GBaxdGidroMsgTx2RNCcuQcLn0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：Exchange（交换机）只负责转发消息，不具备存储消息的能力，因此如果没有任何队列与Exchange绑定，或者没有符合路由规则的队列，那么消息会丢失！"
+   },
+   "runs": {
+    "0": "*0+3*0*1+v*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GPBSdzV92ofqyQxx0tdcklr0ngg": {
+   "type": "image",
+   "align": "",
+   "src": "3cf955ce5098288a753ca354.webp",
+   "width": 942,
+   "height": 583,
+   "caption": {}
+  },
+  "Kkond0hcyoxhUQxjVY7cO1q1nwg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. 发布订阅模型(Publish/Subscribe)"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "MiUddqsRNok4Ssxsb1Ccp9PpnsJ": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2.3. 接收消息程序"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NoDZdnSyVoW5HAxDDF6cd5uVnIf": {
+   "type": "image",
+   "align": "left",
+   "src": "32347d592dfe2cee2f82a202.png",
+   "width": 349,
+   "height": 177,
+   "caption": {}
+  },
+  "SAYSdUZ6Qo4DhJxcW2nchiksnyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以发现，由于消费者1处理速度较快，所以处理了更多的消息；消费者2处理速度较慢，只处理了6条消息。而最终总的执行耗时也在1秒左右，大大提升。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "SpoNdLW4roTZehxVJuac4WTan2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们再切换为blue这个key："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "DqZFdKh1wowyilxKszwcW9Ecnns": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "绑定队列："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Re92dUwGUoJJovxPfj0c8OtGn7c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @RabbitListener(queues = \"direct.queue1\")\n    public void listenDirectQueue1(String msg) {\n        System.out.println(\"消费者1接收到direct.queue1的消息：【\" + msg + \"】\");\n    }\n\n    @RabbitListener(queues = \"direct.queue2\")\n    public void listenDirectQueue2(String msg) {\n        System.out.println(\"消费者2接收到direct.queue2的消息：【\" + msg + \"】\");\n    }"
+   },
+   "runs": {
+    "0": "*0|8+9b*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EBpHdRagaoe988xOrnpceJRPnRc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * topicExchange\n */\n@Test\npublic void testSendTopicExchange() {\n    // 交换机名称\n    String exchangeName = \"hmall.topic\";\n    // 消息\n    String message = \"喜报！孙悟空大战哥斯拉，胜!\";\n    // 发送消息\n    rabbitTemplate.convertAndSend(exchangeName, \"china.news\", message);\n}"
+   },
+   "runs": {
+    "0": "*0|b+74*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FRemdfeGbogsWzx6jEDc6j5SnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在之前我们都是基于RabbitMQ控制台来创建队列、交换机。但是在实际开发时，队列和交换机是程序员定义的，将来项目上线，又要交给运维去创建。那么程序员就需要把程序中运行的所有队列和交换机都写下来，交给运维。在这个过程中是很容易出现错误的。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+8*0+2u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GcTMdtV9iojfMIxhftOc3CIJnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者2 sleep了200毫秒，相当于每秒处理5个消息"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "LKrPd6xdDoQPxDxjLoac7YdVnYb": {
+   "type": "image",
+   "align": "",
+   "src": "2cf07006b6c548ed91c78412.webp",
+   "width": 1314,
+   "height": 308,
+   "caption": {}
+  },
+  "NtMndpXf7ojJiQxy1JIc6KSJnzh": {
+   "type": "image",
+   "align": "",
+   "src": "299a1c1cfb8f207952e7bcd8.webp",
+   "width": 1603,
+   "height": 466,
+   "caption": {}
+  },
+  "O9bIdQBOjoZutKxjFQVcdInQn8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OUi1dxx1howENyxQQRbcyJwzn6K": {
+   "type": "callout",
+   "children": [
+    "H601d4Nf3oTA8BxtY0pcmHt4nbd",
+    "Rba0dlPaJoLikAx3URScELfJn0b",
+    "EGnUdrCAHoeLkixFWebcVAMjnXW",
+    "Tpz1dXH66o7u6KxAbHlc7e9JnHe",
+    "Mm1tdOc6hoIdygxRlw1c2hq8nEc"
+   ],
+   "emoji_value": "1f305",
+   "align": "left"
+  },
+  "DWcyd8DWZo4XIHxdfBActRGDn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也就是说消息是平均分配给每个消费者，并没有考虑到消费者的处理能力。导致1个消费者空闲，另一个消费者忙的不可开交。没有充分利用每一个消费者的能力，最终消息处理的耗时远远超过了1秒。这样显然是有问题的。"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "RVmXd6T6xoQJ3wxiyTJcURnHnlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进入队列界面，查看consumers，下图表示fanout.queue1队列有一个监听者。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "THHVdJCzTopLUUx0xySc578lncw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后声明一个direct类型的交换机，命名为hmall.direct:"
+   },
+   "runs": {
+    "0": "*0+m*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PxjtdqLHaoUAeJxKRBJciJOanCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进入队列界面，点击fanout.queue1："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "GZmedJuCHopn4vx6uincYXR2n8c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者2却在缓慢的处理自己的25条消息。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "HXEidUFqfoJR4FxdXvfctxaPn0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解释："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ols0dondgo11prxotRucQhl4n6f": {
+   "type": "image",
+   "align": "",
+   "src": "e159edc73bff100e2e0327f8.webp",
+   "width": 1686,
+   "height": 533,
+   "caption": {}
+  },
+  "R5tRdm4mPoSWkyxwQ6ncIO21nDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "item.#：能够匹配item.spu.insert 或者 item.spu"
+   },
+   "runs": {
+    "0": "*0*1+6*0+5*0*1+f*0+4*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DDeId9HzDoPsjcxWpt9cXYRJnuh": {
+   "type": "image",
+   "align": "",
+   "src": "5d02407a838a2f73b7c79839.webp",
+   "width": 1337,
+   "height": 378,
+   "caption": {}
+  },
+  "HBdSdGGDHoCNGAx4ibAc8eASnbd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个消费者绑定到一个队列，同一条消息只会被一个消费者处理"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "R0oKdNzh9osQTpxkNSjcbINGnRt": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @RabbitListener(queues = \"fanout.queue1\")\n    public void listenFanoutQueue1(String msg) {\n        System.out.println(\"消费者1接收到Fanout消息：【\" + msg + \"】\");\n    }\n\n    @RabbitListener(queues = \"fanout.queue2\")\n    public void listenFanoutQueue2(String msg) {\n        System.out.println(\"消费者2接收到Fanout消息：【\" + msg + \"】\");\n    }"
+   },
+   "runs": {
+    "0": "*0|8+8v*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VR54d634joc76dxBBCFcKAiHnre": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2.3. 消息发送"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CdSOdZoUgodkwzx0MeIcklj5nZf": {
+   "type": "image",
+   "align": "",
+   "src": "89d557b78346f50c5637b4d4.webp",
+   "width": 1117,
+   "height": 424,
+   "caption": {}
+  },
+  "Cc51dp6ctoFIC2x1C5TcbftMngc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2.1. 创建队列和交换机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "WEEkdD5ymoepM5xi5nZcuSdMnbf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "#：代表0个或多个词"
+   },
+   "runs": {
+    "0": "*0*1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TmNpdDycSoCL7XxUe6HcNq4Cnih": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "每个队列都要绑定到Exchange（交换机）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "S5djdsU76ov8epxGRRHcQs16nbc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.2. 交换机类型"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "N9CWdM5pdoxIB5xSnXKcWSclnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同样的方法可以查看fanout.queue2队列的监听情况。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "ZEbxdBHcRoOIjbxfsbrcAnaLnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要模拟多个消费者绑定同一个队列，我们在consumer服务的SpringRabbitListener中添加2个新的方法："
+   },
+   "runs": {
+    "0": "*0+u*0*1+k*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VmftdB8oDokaOixE3PYcHJVlnwc": {
+   "type": "image",
+   "align": "",
+   "src": "430312553fe0367f2a2aa3ec.webp",
+   "width": 1229,
+   "height": 517,
+   "caption": {}
+  },
+  "H6qQdlFtEoLMMLxL22ScwtS6nUd": {
+   "type": "image",
+   "align": "",
+   "src": "8f411b5e4ce06e053499b9dd.webp",
+   "width": 886,
+   "height": 401,
+   "caption": {}
+  },
+  "LLiAd4weboUUPQxD81Tcu6GHngf": {
+   "type": "callout",
+   "children": [
+    "LENNdvtlmo8nSFxRjvKcXUbanJc",
+    "PKT8dNkqqoLEsFxt1YucvIeGnzg",
+    "Ac8NdgUVPoqbn4xHVh5caVeBnod",
+    "LdEvdW8XToIM8VxbnuDcZE1XnPb"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "NDCCdEt62oQALOxDfsXcGM60nvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课堂中，我们讲解前面的三种交换机模式。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "UMZJdHg6TomM53xxUzhcERGpnMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过设置prefetch来控制消费者预取的消息数量"
+   },
+   "runs": {
+    "0": "*0+4*0*1+8*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VoEDdKpw7ozm7RxfxnicAqlQnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "观察mq控制台点击“work.queue”发现消费者程序和mq建立了两个通道（连接），在监听队列。"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "H601d4Nf3oTA8BxtY0pcmHt4nbd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "声明一个名为hmall.direct的交换机"
+   },
+   "runs": {
+    "0": "*0+6*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OYzUdes9lo0LfPxicmxcIzVsnGg": {
+   "type": "callout",
+   "children": [
+    "Dw7OdRi6oof9dfx25apcHhbjnsh",
+    "ZHymdndH0oCKc0xEQd8cPc9xnfd",
+    "EQjrdD2A6olnCPxfv9vcPpANnXc",
+    "QJFfdMEiXoW9C3xERhHcPCrJngb"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "FbNSdXB2joOJiJx4EZEcikt6n2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "fanout.queue1和fanout.queue2每个队列都有一个监听者。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "LLxydaDYPoVQTfxupsBcmIe3nQd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "R1ZQdTwIfoIfkNxMjyHcl9hLnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边执行发送消息程序，观察控制台，下图说明每个消费者成功收到消息。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "WD0BdHxw2oc6KDxOVk8cSJ7hnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Fanout模式中，一条消息，会被所有订阅的队列都消费。但是，在某些场景下，我们希望不同的消息被不同的队列消费。这时就要用到Direct类型的Exchange。"
+   },
+   "runs": {
+    "0": "*0+1r*0*1+6*0+3*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DLLDdXNesoVQfKxwaKlcshk9nQh": {
+   "type": "image",
+   "align": "left",
+   "src": "b1170b00260b00fbb3271c63.png",
+   "width": 317,
+   "height": 169,
+   "caption": {}
+  },
+  "Kwujd7srToJ8qnxyjCOcwsRlnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，在控制台按照图示例子创建队列、交换机，并利用通配符绑定队列和交换机。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "S95ndaj5yoDgu3xcqCMc4KYinre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同理，使用red和yellow作为key，绑定direct.queue2到hmall.direct，步骤略，最终结果："
+   },
+   "runs": {
+    "0": "*0+5*0*1+3*0+1*0*1+6*0+8*0*1+d*0+1*0*1+c*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VewzdMhVBoUe01xpBeSc146anXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更改routingKey为china.weather，只可以匹配到topic.queue1，日志输出："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "ZBF1dbPYjoBxJBxdajGctGTDnYg": {
+   "type": "callout",
+   "children": [
+    "PuJ8dnSHso7DibxqQ5mcLaZEnwg",
+    "VVcRdiXN1oaU0jx8wcccaFiGnPf",
+    "DjtzdV2ALodbkjxvWbmc4NgXnye"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "EmRNdCL34ocZh3xZ9yKcGaCCnLf": {
+   "type": "image",
+   "align": "",
+   "src": "926073b270f00122368847d3.webp",
+   "width": 1180,
+   "height": 398,
+   "caption": {}
+  },
+  "MgVhdZWlNoEPJKx4OF0cji8inef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时执行发送消息程序后四个消息者都可以收到消息吗？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "MpyddxTtVoJc2IxKbAYc1dMmncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后使用red和blue作为key，绑定direct.queue1到hmall.direct："
+   },
+   "runs": {
+    "0": "*0+4*0*1+3*0+1*0*1+4*0+8*0*1+d*0+1*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QntWddW6xobjIAxnuqRcwUY6nLg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.2.1. 创建队列和交换机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "BEF9dJynWoLehLxzSiDc6NrHnfb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LENNdvtlmo8nSFxRjvKcXUbanJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述下Direct交换机与Fanout交换机的差异？"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SWQ0dq43Joeoy0xPmLXcOKzUn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在consumer服务的SpringRabbitListener中添加两个方法，作为消费者："
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+3*0*1+k*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ao8FdyI95oewONxmkLzcbYi0nDb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在广播模式下，消息发送流程是这样的："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "LzOfdZFRWoBQBUxSj1ncbYA3nGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建交换机：hmall.topic"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Qp8ndx6egoczALx5kLRcNJtHnCe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.6. 启动多个消费者实例"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "CqVedPqa2ovvDXxTrsjcycJ2nve": {
+   "type": "callout",
+   "children": [
+    "TjUTd1FdFoQiu9xZNDtcykbHnbg",
+    "Rn0idh677oTYOfx6VsvczF1snVo",
+    "J1CzdvWStoW87axfAiDc6QnXnWf",
+    "NAijdyCKkoRWemxIjaKc9Pspnjc",
+    "LdcfdCOAQo6auCxmKSScOU22n2g"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "LnpfdtFNZoSXnNxcr0ycUdTBnc2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将consumer服务启动起来后可以通过rabbitmq控制台查看消费者监听情况"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "Zud7dKAmyoXg3UxjyqMcQrtinYd": {
+   "type": "image",
+   "align": "",
+   "src": "ce737eaa6b2d5573d77d8f96.webp",
+   "width": 879,
+   "height": 468,
+   "caption": {}
+  },
+  "DWkSdjgm4oA8n8xeaB8cnDTPnAf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OWUedAF05otrrCx5CzWci9hdnBg": {
+   "type": "image",
+   "align": "",
+   "src": "0d7d697af28fc3eaf07d050f.webp",
+   "width": 930,
+   "height": 269,
+   "caption": {}
+  },
+  "QywDdOKvLoclHRx6hfUcNWBEnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在consumer服务的SpringRabbitListener中添加方法："
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "UOoyd3KPcoGPkFxfnHfcKSMDnOf": {
+   "type": "image",
+   "align": "",
+   "src": "9cdbdce1c2c5e2920f00f50f.webp",
+   "width": 1157,
+   "height": 450,
+   "caption": {}
+  },
+  "NDb5dakaAodZnyxkPgJcoJWRnKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "可以有多个队列"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QbIAdwuJKoNALAxmeGtccbGBnXb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UaA9dpwV0o5kibxNKDyc4Ledndb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "消费者1接收到topic.queue1的消息：【喜报！孙悟空大战哥斯拉，胜!】\n消费者2接收到topic.queue2的消息：【喜报！孙悟空大战哥斯拉，胜!】"
+   },
+   "runs": {
+    "0": "*0|1+14*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Y6ExdQP0nomSbZxBzY7chDg9ntd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者1很快完成了自己的25条消息"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "PreodrbFio9TxzxAK3ZcI7jEnQh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "启动ConsumerApplication。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U8vtdNLPgom1E9xHl9Nc7jSIn5d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Test\n    public void testFanoutExchange() {\n        // 交换机名称\n        String exchangeName = \"hmall.fanout\";\n        // 消息\n        String message = \"hello, everyone!\";\n        rabbitTemplate.convertAndSend(exchangeName, \"\", message);\n    }"
+   },
+   "runs": {
+    "0": "*0|7+6l*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QJFfdMEiXoW9C3xERhHcPCrJngb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Exchange不再把消息交给每一个绑定的队列，而是根据消息的Routing Key进行判断，只有队列的Routingkey与消息的 Routing key完全一致，才会接收到消息"
+   },
+   "runs": {
+    "0": "*0+v*0*1+b*0+a*0*1+a*0+5*0*1+b*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "InJedPuj4o625uxofc1cTGnIn0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D5XVd2p3xoTxnZx36AScIE6Fnnf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DMhSdT10NoW8xgxvo17cHvN3nXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在publisher服务的SpringAmqpTest类中添加测试方法："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "E5ird3tTMolVj2x6LOOcHhqyn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "FjztdlxitoIQorxRll2crnW3nod": {
+   "type": "callout",
+   "children": [
+    "TXrpdNdBmoymVIx7Z3IcH6BVnKg",
+    "LaIVdUIVGodYP1xVM5ScDTR0n2g",
+    "EMpXdnJVEoAo9ExSLoZcfdgknAI",
+    "ZJnNdMprPouuB9xaQNtc1OFNnwb",
+    "R5tRdm4mPoSWkyxwQ6ncIO21nDe",
+    "PMu8d8d0EoEkGLxOyvRcl5T0nHb"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "JPYIdw2maoh4FFxhhbYch3Ben3b": {
+   "type": "image",
+   "align": "",
+   "src": "e2dc64e11d4975b408fb41ae.webp",
+   "width": 1410,
+   "height": 168,
+   "caption": {}
+  },
+  "AxXCdwg1ZodzVpxE8hgcnbHcnne": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Topic交换机接收的消息RoutingKey必须是多个单词，以 . 分割"
+   },
+   "runs": {
+    "0": "*0+x*0*1+1*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Tpz1dXH66o7u6KxAbHlc7e9JnHe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在consumer服务中，编写两个消费者方法，分别监听direct.queue1和direct.queue2 "
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TzqwdxpZLoM5Hexx7cncp3yanub": {
+   "type": "callout",
+   "children": [
+    "HXvid6fJLo5hgixxQOhcpz2Mnug",
+    "AxXCdwg1ZodzVpxE8hgcnbHcnne",
+    "LGmZdsuJ6ozeqIx2noYc7Wllnii",
+    "WEEkdD5ymoepM5xi5nZcuSdMnbf",
+    "F9D7dm8Z2oLyQpx9OugcgqV5njc"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "G8OLdzw10oelw6x0aTIcaGcZn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发布订阅模型里，生产者只能将消息发送到交换机，由交换机将消息推送到队列，交换机可以将消息推送给绑定它的所有队列，也可以有针对性的将消息推送给某几个队列，这就相当于有一批消费者订阅了消息，交换机根据各自的订阅去推送消息，组成部分如下："
+   },
+   "runs": {
+    "0": "*0*1+1k*0+1o"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "ZJnNdMprPouuB9xaQNtc1OFNnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "K9EcdsZQko9hXXx3MPccUj3Anaf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "生产者发送的消息，只能发送到交换机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "LGmZdsuJ6ozeqIx2noYc7Wllnii": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Topic交换机与队列绑定时的bindingKey可以指定通配符"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "EQjrdD2A6olnCPxfv9vcPpANnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息的发送方在 向 Exchange发送消息时，也必须指定消息的 RoutingKey。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BQ8Pdw7ivo0pFVxXCjMc9QdInae": {
+   "type": "image",
+   "align": "left",
+   "src": "2990043c2232b22f9286e71c.png",
+   "width": 391,
+   "height": 136,
+   "caption": {}
+  },
+  "BgbwdvrmnozABixdVUOcfkkCnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "NmkIdGJvaoJCMKxkayRcuC9qnXb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PMu8d8d0EoEkGLxOyvRcl5T0nHb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "item.*：只能匹配item.spu"
+   },
+   "runs": {
+    "0": "*0*1+6*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QyobdO5MEoSgiHxfHTgcSRBpn6e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "交换机把消息发送给绑定过的所有队列"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "AXmhdyauJoGVA9xuXo4cwye0noG": {
+   "type": "image",
+   "align": "",
+   "src": "ca8a50ad57b5b8cd30bbb69c.webp",
+   "width": 1718,
+   "height": 486,
+   "caption": {}
+  },
+  "JdJmd7S7YoMTU5xTSK1c2n3InYo": {
+   "type": "image",
+   "align": "",
+   "src": "0b1fe705def3c48f84b03923.webp",
+   "width": 1213,
+   "height": 131,
+   "caption": {}
+  },
+  "QPypdRL7to4bV7xBUFVcTeimn3f": {
+   "type": "callout",
+   "children": [
+    "NhAZdeCaJoiKACxoNxBct4Zhnqc",
+    "Y6ExdQP0nomSbZxBzY7chDg9ntd",
+    "GZmedJuCHopn4vx6uincYXR2n8c",
+    "DWcyd8DWZo4XIHxdfBActRGDn8b"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "QW8KdQDT1oLL5PxFAB5cw8Cjnxe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. fanout交换机"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "WQuhdzBrpotnqHxiSP5cs8een9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先在控制台声明两个队列direct.queue1和direct.queue2，这里不再展示过程："
+   },
+   "runs": {
+    "0": "*0+c*0*1+d*0+1*0*1+d*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AvRnd3cyCo2RmExeVfZcgsginqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边实现消息发送："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PIUQdXtxyoCV8Dx486ucMESnnAe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @RabbitListener(queues = \"work.queue\")\n    public void listenWorkQueue1(String msg) throws InterruptedException {\n        System.out.println(\"消费者1接收到消息：【\" + msg + \"】\" + LocalTime.now());\n        Thread.sleep(20);\n    }\n\n    @RabbitListener(queues = \"work.queue\")\n    public void listenWorkQueue2(String msg) throws InterruptedException {\n        System.err.println(\"消费者2........接收到消息：【\" + msg + \"】\" + LocalTime.now());\n        Thread.sleep(200);\n    }"
+   },
+   "runs": {
+    "0": "*0|a+ci*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PuJ8dnSHso7DibxqQ5mcLaZEnwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过测试我们发现："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "U9KLdC0ufoVd0sxbwLpcHlhynKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "工作队列模型一次只能将消息发给一个队列，绑定队列的多个消息者只能有一个消费者处理消息。如果一条消息要发给多个应用程序使用工作队列模型将无法实现。举例，下图中支付成功后支付服务将消息发给交易服务和通知服务，使用工作队列模型将无法实现。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "BH1ud9RNhoY1iextom8cbphZnIg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.3. 绑定队列到交换机"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "F5PQd7HLPoJBGmxW5AhcJiFNnec": {
+   "type": "bullet",
+   "children": [
+    "FgL7doNLmooQ0RxDhdKcpjeSnlb",
+    "ZrXSdovIPokabDxhqZ1cTvG1nwc"
+   ],
+   "align": "",
+   "text": {
+    "0": "topic.queue1：绑定的是china.# ，凡是以 china.开头的routing key 都会被匹配到，包括："
+   },
+   "runs": {
+    "0": "*0*1+c*0+5*0*1+7*0+6*0*1+6*0+3*0*1+b*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IbF2dg7Rno0Wxdx1a77cMQUNnlf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(queues = \"topic.queue1\")\npublic void listenTopicQueue1(String msg){\n    System.out.println(\"消费者1接收到topic.queue1的消息：【\" + msg + \"】\");\n}\n\n@RabbitListener(queues = \"topic.queue2\")\npublic void listenTopicQueue2(String msg){\n    System.out.println(\"消费者2接收到topic.queue2的消息：【\" + msg + \"】\");\n}"
+   },
+   "runs": {
+    "0": "*0|8+8b*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PKT8dNkqqoLEsFxt1YucvIeGnzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Fanout交换机将消息路由给每一个与之绑定的队列"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "TJhKdsqKQo5gWoxGqE9cEXWknyd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4.2.2. 监听队列"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "B3B0dmrg7oNzgYxA87bc0rijntb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Headers：头匹配类型，基于MQ的消息头匹配，用的较少。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Tm5BdsD3co1hB4xqN3IcXHkhnsh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当生产者发送消息的速度远远大于消费者处理任务的速度此时由于消费者只有一个将造成消息堆积。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "U9ZudM1YqovBZsxJYgFc0ACQnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MDNId6IozosCMGxl0xJc4OQsnff": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SkFcdIkcUoDWwRxqxjdccEPWnNh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个名为 hmall.fanout的交换机，类型是Fanout"
+   },
+   "runs": {
+    "0": "*0+6*0*1+d*0+8*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EMpXdnJVEoAo9ExSLoZcfdgknAI": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "*：匹配不多不少恰好1个词"
+   },
+   "runs": {
+    "0": "*0*1+1*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EZNodXnl9o41fJxGeyVcaJnxnId": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "MBFFdabi3o7p02xRuuNcTWmuncb": {
+   "type": "image",
+   "align": "",
+   "src": "abf71f6c16b9c1c347d07d04.webp",
+   "width": 916,
+   "height": 424,
+   "caption": {}
+  },
+  "U8LIdivjaoC9AexhpXjcQbj0njh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1.2.2. 发送消息程序"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "VBaFdzn6Lo6L2wx6ZtZcVh9AnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在consumer服务的SpringRabbitListener中添加方法："
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+3*0*1+k*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WMzQdIxWboMpGuxX4uBctD0Fnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现不同的需求要选用不同类型的交换机，可用的交换机类型：direct, topic, headers 和fanout."
+   },
+   "runs": {
+    "0": "*0+s*0*1+6*0+2*0*1+5*0+2*0*1+7*0+2*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DFo1dCxEmoW3LkxwEdvc3xPen3F": {
+   "type": "callout",
+   "children": [
+    "Vbc6d1rudoegXCxz7VwcLgDrntd",
+    "HBdSdGGDHoCNGAx4ibAc8eASnbd",
+    "UMZJdHg6TomM53xxUzhcERGpnMf"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "FNyVdMmTaoVHdFxd07OcYUdynsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "china.news 代表有中国的新闻消息；"
+   },
+   "runs": {
+    "0": "*0*1+b*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Fo1YdwoV9oBa82xVmokcOycfnug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这次我们循环发送，模拟大量消息堆积现象。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "XvMjd3KWoozr69xTcTccLyeynYg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * workQueue\n     * 向队列中不停发送消息，模拟消息堆积。\n     */\n    @Test\n    public void testWorkQueue() throws InterruptedException {\n        // 队列名称\n        String queueName = \"work.queue\";\n        // 消息\n        String message = \"hello, message_\";\n        for (int i = 0; i < 50; i++) {\n            // 发送消息，每20毫秒发送一次，相当于每秒发送50条消息\n            rabbitTemplate.convertAndSend(queueName, message + i);\n            Thread.sleep(20);\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|f+c3*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZrXSdovIPokabDxhqZ1cTvG1nwc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "china.weather"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CnGTdrG3GozfihxDopScI4TAnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在控制台创建队列fanout.queue1:"
+   },
+   "runs": {
+    "0": "*0+8*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ReN4dr9qroCCdbxufPJchQ99n9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时再观察fanout.queue1和fanout.queue2的监听者，发现每个队列有两个监听者"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "TXrpdNdBmoymVIx7Z3IcH6BVnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通配符规则："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "YwD6dkuEfoHodbxcnrKc4eunngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们测试工作队列模型。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FImtdNo8YoqGj1xk90Vcu1kwn1g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. Direct交换机"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VVcRdiXN1oaU0jx8wcccaFiGnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在每个队列的消费者中，发送一条消息只会有一个消费者接收到消息。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "YJiqdUDSJoE88exdrcwcVeQ2nxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就按照上图所示，来演示一下Topic交换机的用法。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "SfbMdxGz1ofz3TxWYiJcpOt2noc": {
+   "type": "image",
+   "align": "",
+   "src": "962190116c3d0487768881de.webp",
+   "width": 1237,
+   "height": 217,
+   "caption": {}
+  },
+  "Q9FvdfVrIozdjbxKswtc9dlMn7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Queue：消息队列也与以前一样，接收消息、缓存消息。不过队列一定要与交换机绑定。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rn0idh677oTYOfx6VsvczF1snVo": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接收publisher发送的消息"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "VAH7dawomoEWPux6z5ccqSrYnwd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "japan.weather 代表日本的天气消息；"
+   },
+   "runs": {
+    "0": "*0*1+d*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WbkId8amLoTKXtxfmgVcKSUBnbF": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "消费者1接收到消息：【hello, message_0】21:06:00.869555300\n消费者2........接收到消息：【hello, message_1】21:06:00.884518\n消费者1接收到消息：【hello, message_2】21:06:00.907454400\n消费者1接收到消息：【hello, message_4】21:06:00.953332100\n消费者1接收到消息：【hello, message_6】21:06:00.997867300\n消费者1接收到消息：【hello, message_8】21:06:01.042178700\n消费者2........接收到消息：【hello, message_3】21:06:01.086478800\n消费者1接收到消息：【hello, message_10】21:06:01.087476600\n消费者1接收到消息：【hello, message_12】21:06:01.132578300\n消费者1接收到消息：【hello, message_14】21:06:01.175851200\n消费者1接收到消息：【hello, message_16】21:06:01.218533400\n消费者1接收到消息：【hello, message_18】21:06:01.261322900\n消费者2........接收到消息：【hello, message_5】21:06:01.287003700\n消费者1接收到消息：【hello, message_20】21:06:01.304412400\n消费者1接收到消息：【hello, message_22】21:06:01.349950100\n消费者1接收到消息：【hello, message_24】21:06:01.394533900\n消费者1接收到消息：【hello, message_26】21:06:01.439876500\n消费者1接收到消息：【hello, message_28】21:06:01.482937800\n消费者2........接收到消息：【hello, message_7】21:06:01.488977100\n消费者1接收到消息：【hello, message_30】21:06:01.526409300\n消费者1接收到消息：【hello, message_32】21:06:01.572148\n消费者1接收到消息：【hello, message_34】21:06:01.618264800\n消费者1接收到消息：【hello, message_36】21:06:01.660780600\n消费者2........接收到消息：【hello, message_9】21:06:01.689189300\n消费者1接收到消息：【hello, message_38】21:06:01.705261\n消费者1接收到消息：【hello, message_40】21:06:01.746927300\n消费者1接收到消息：【hello, message_42】21:06:01.789835\n消费者1接收到消息：【hello, message_44】21:06:01.834393100\n消费者1接收到消息：【hello, message_46】21:06:01.875312100\n消费者2........接收到消息：【hello, message_11】21:06:01.889969500\n消费者1接收到消息：【hello, message_48】21:06:01.920702500\n消费者2........接收到消息：【hello, message_13】21:06:02.090725900\n消费者2........接收到消息：【hello, message_15】21:06:02.293060600\n消费者2........接收到消息：【hello, message_17】21:06:02.493748\n消费者2........接收到消息：【hello, message_19】21:06:02.696635100\n消费者2........接收到消息：【hello, message_21】21:06:02.896809700\n消费者2........接收到消息：【hello, message_23】21:06:03.099533400\n消费者2........接收到消息：【hello, message_25】21:06:03.301446400\n消费者2........接收到消息：【hello, message_27】21:06:03.504999100\n消费者2........接收到消息：【hello, message_29】21:06:03.705702500\n消费者2........接收到消息：【hello, message_31】21:06:03.906601200\n消费者2........接收到消息：【hello, message_33】21:06:04.108118500\n消费者2........接收到消息：【hello, message_35】21:06:04.308945400\n消费者2........接收到消息：【hello, message_37】21:06:04.511547700\n消费者2........接收到消息：【hello, message_39】21:06:04.714038400\n消费者2........接收到消息：【hello, message_41】21:06:04.916192700\n消费者2........接收到消息：【hello, message_43】21:06:05.116286400\n消费者2........接收到消息：【hello, message_45】21:06:05.318055100\n消费者2........接收到消息：【hello, message_47】21:06:05.520656400\n消费者2........接收到消息：【hello, message_49】21:06:05.723106700"
+   },
+   "runs": {
+    "0": "*0|1d+1xz*0+1j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "H9szdOtRuoSwWwxPjcpcvuMwnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行测试方法，routingKey为china.news可以匹配topic.queue1和topic.queue2，日志输出："
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "ImprdH5q1oaGWjxIbZJcqeDNnrh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "订阅队列的消费者接收消息，每个队列订阅的消费者只有一个能拿到消息。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "OlQJd4jlAoMFz6xsU5QcUlIMnee": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3.2.2. 创建交换机"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Rba0dlPaJoLikAx3URScELfJn0b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "声明队列direct.queue1，绑定hmall.direct，bindingKey为blue和red"
+   },
+   "runs": {
+    "0": "*0+4*0*1+d*0+3*0*1+c*0+1*0*1+a*0+1*0*1+4*0+1*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Tw52dPFvnoi20sxDD6QcZLYDnvc": {
+   "type": "image",
+   "align": "",
+   "src": "b45618e06957b3f931ebcd7b.webp",
+   "width": 797,
+   "height": 134,
+   "caption": {}
+  },
+  "AF2fdrJl7oHyHMxvX1ncWpatnxh": {
+   "type": "image",
+   "align": "",
+   "src": "f43d72bdd8aa2c8ac7580137.webp",
+   "width": 978,
+   "height": 588,
+   "caption": {}
+  },
+  "IeMXdepbdo5g0axhFbsczzaTnth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "china.news"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mm1tdOc6hoIdygxRlw1c2hq8nEc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在publisher中编写测试方法，向hmall.direct发送消息"
+   },
+   "runs": {
+    "0": "*0+j*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B58Adw3cPozSh6xVBi6cOcV3nhC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们把consumer服务启动两个实例"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "KRVfdXhRgolu3BxQXFhcoE1cnue": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "japan.news 则代表日本新闻"
+   },
+   "runs": {
+    "0": "*0*1+a*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RvtMdFxwaoV088xg9GdcgQAUnch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，我们在控制台创建一个新的队列，命名为work.queue："
+   },
+   "runs": {
+    "0": "*0+l*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J1CzdvWStoW87axfAiDc6QnXnWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将消息按照规则路由到与之绑定的队列"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "FOcedu14GoGX5rxlSQ9cleZInhb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.4. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RdOldojp2oocFMx2vu1cx6A9nxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UOfjdb008otgQIxx058cdz3cnJ9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再试试Topic模式："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XdJzdPazRof942xwT7ecfGQJnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以自己创建队列和交换机，不过SpringAMQP还提供了ExchangeBuilder来简化这个过程："
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "B1qOdynLMo1pEkxa22zcbCmcnZg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "C4ENdhfZioGjNSxGQ3zcUCvKn6d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将cart.clear.queue与trade.topic绑定，BindingKey为order.create"
+   },
+   "runs": {
+    "0": "*0+1*0*1+g*0+1*0*1+b*0+3*0*1+a*0+1*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VQYldXTfkohi4lxXm3Kcr5GcnAd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.1. 测试默认转换器"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "ZZL0d1oWVorlbvxQtc9cTNCgnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到消息格式非常不友好。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "O7JVdOd8aofIbXxFtuccJvien3c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TII7dbT75ohErqxoyx8cdH0PnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在利用SpringAMQP声明队列的时候，添加x-queue-mod=lazy参数也可设置队列为Lazy模式，"
+   },
+   "runs": {
+    "0": "*0+n*0*1+g*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JLICdcBNYof6fGxvAjycmtHOnzh": {
+   "type": "image",
+   "align": "",
+   "src": "470efcc51fce80687016d048.webp",
+   "width": 965,
+   "height": 834,
+   "caption": {}
+  },
+  "RYuDd3uaDoSPDTxzXrIcvXFOnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当消息队列非常大并且消息数量非常多时，使用 Lazy Queue 可以显著减少内存使用量，从而提高系统性能。例如，在日志聚合系统中，需要处理大量的日志消息，使用 Lazy Queue 可以有效管理内存资源。"
+   },
+   "runs": {
+    "0": "*0+2v"
+   },
+   "styles": {}
+  },
+  "GVandlt5KoQ9R9x6ujBcOJHdnce": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.2.3. 测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HUiWdykTsofbQzxbFsDcvlAZnNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在publisher模块的SpringAmqpTest中新增一个消息发送的代码，发送一个Map对象："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+3*0*1+e*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DQ43dA32zo4AzUxAqmacykg2nVf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义topic类型交换机，命名为trade.topic"
+   },
+   "runs": {
+    "0": "*0+g*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ISPCdUmKvoxl3ex9VXlcjhqannb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自从 RabbitMQ 3.5.0 版本起，引入了优先级队列的功能，允许开发者根据消息的重要程度来设定不同的优先级。这在处理紧急或重要的消息时非常有用。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "J20vd5yhboAIV0x3KaIcFPuDnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即使在处理大量消息的情况下，Lazy Queue 也能保持较高的性能。通过减少内存占用，可以避免频繁的垃圾回收操作，从而提高整体性能。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "Pik6dWVOQoMCq5xAsoicKP2Mnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "R75QdIBNloDIrixyhwscrlndnPh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.3. 消费者接收Object"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "RCwxd9ymqoR2Bxx1qLWcGp6Fndg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 作业一：改造下单功能"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "A5BCdwcboo0RDUxmq6ccv9pEnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在默认情况下，RabbitMQ会将接收到的信息先保存在内存中然后再保存至磁盘，以降低消息收发的延迟。但在某些特殊情况下，这会导致消息积压，比如："
+   },
+   "runs": {
+    "0": "*0+7*0*1+8*0+1l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CHxVdaCYaoNIXSxCOxNchnqRntg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将pay.success.queue与pay.direct绑定，BindingKey为pay.success"
+   },
+   "runs": {
+    "0": "*0+1*0*1+h*0+1*0*1+a*0+3*0*1+a*0+1*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZmJ4dlVwsodYYWxigBgcjQs5ncf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. AI编码"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Zscudck1EoIVjExeZSPcgIp8nwc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.config;\n\nimport org.springframework.amqp.core.Binding;\nimport org.springframework.amqp.core.BindingBuilder;\nimport org.springframework.amqp.core.FanoutExchange;\nimport org.springframework.amqp.core.Queue;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class FanoutConfig {\n    /**\n     * 声明交换机\n     * @return Fanout类型交换机\n     */\n    @Bean\n    public FanoutExchange fanoutExchange(){\n        return new FanoutExchange(\"hmall.fanout\");\n    }\n\n    /**\n     * 第1个队列\n     */\n    @Bean\n    public Queue fanoutQueue1(){\n        return new Queue(\"fanout.queue1\");\n    }\n\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue1(Queue fanoutQueue1, FanoutExchange fanoutExchange){\n        return BindingBuilder.bind(fanoutQueue1).to(fanoutExchange);\n    }\n\n    /**\n     * 第2个队列\n     */\n    @Bean\n    public Queue fanoutQueue2(){\n        return new Queue(\"fanout.queue2\");\n    }\n\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue2(Queue fanoutQueue2, FanoutExchange fanoutExchange){\n        return BindingBuilder.bind(fanoutQueue2).to(fanoutExchange);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1f+xk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KMpydUCQao5XytxwfEqcmpWYnPh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//掌握注解方式\n@RabbitListener(queuesToDeclare = @Queue(\n        name = \"lazy.queue\",\n        durable = \"true\",\n        arguments = @Argument(name = \"x-queue-mode\", value = \"lazy\")\n))\npublic void listenLazyQueue(String msg){\n    log.info(\"接收到 lazy.queue的消息：{}\", msg);\n}"
+   },
+   "runs": {
+    "0": "*0|8+7a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SUpVdaSNOoUdKpxl6PvcfMQCnTc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7. 消息转换器"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "IRmdd3GLZo4jFOx5439cYk0NnOh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如何解决MQ消息堆积问题？"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JQVRdRpCZomdYRxIdW7cc4kLnBd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.2. 控制台配置Lazy模式"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "RdjQdSzk8ophhVxJ7jscXJ95nIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JH7sdamwqoK05lxCjQjcjcfXnjd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建测试队列:object.queue"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NammdiLT6o8zdVxfiSGcTvcNnyb": {
+   "type": "image",
+   "align": "",
+   "src": "0316ad9fc686028431a1b2c3.webp",
+   "width": 1448,
+   "height": 488,
+   "caption": {}
+  },
+  "MEchdBja5ounzaxvkDtcJvw9nPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个惰性队列，一次写入100条消息"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Pa6NdAEKpoAFOyxcJ2dcFG9snHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LazyQueue应用场景："
+   },
+   "runs": {
+    "0": "*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QVTadBdhyo13RGxpq3wcFeGjnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们来测试一下。"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "RZ6zd08kNoj5fsxmIyqcHB4rnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Lazy Queue 惰性队列将大部分消息存储在磁盘上而不是内存中来减少内存占用。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Az8ud0V4koxDrQxGcMTcdZuHn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在consumer中创建一个类，声明队列和交换机："
+   },
+   "runs": {
+    "0": "*0+1*0*1+8*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FqGSd8eQiouvaPx1u3XcyBwknER": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有安全漏洞"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "GmL5dFtDBouIimx6FzHc3bifn9c": {
+   "type": "callout",
+   "children": [
+    "G4Y4dQa1KoYCOYx94RBcyApQnod",
+    "RZ6zd08kNoj5fsxmIyqcHB4rnqg",
+    "J20vd5yhboAIV0x3KaIcFPuDnGc",
+    "Pa6NdAEKpoAFOyxcJ2dcFG9snHb",
+    "FgOOdjJbSo47KRxt50bc7DsCnsb"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "NHqhdaLMooFeqfxl3wTcEAJmnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，如果项目中引入了spring-boot-starter-web依赖，则无需再次引入Jackson依赖。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+n*0+a*0*1+7*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VROKdw7gwohDM7xMLO2cBDccnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦出现消息堆积问题，RabbitMQ的内存占用就会越来越高，直到触发内存预警上限。此时RabbitMQ会将内存消息刷到磁盘上，这个行为称为PageOut. PageOut会耗费一段时间，并且会阻塞队列进程。因此在这个过程中RabbitMQ不会再处理新的消息，生产者的所有请求都会被阻塞。"
+   },
+   "runs": {
+    "0": "*0+1y*0*1+7*0+2*0*1+7*0+1m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JI6bdDZ7bo0p1Cx3Q9LcyuhLn2f": {
+   "type": "image",
+   "align": "",
+   "src": "d4e38f6cfc0a4d42dc6ad85e.webp",
+   "width": 2040,
+   "height": 661,
+   "caption": {}
+  },
+  "JvKmdyq2Po7STWxlPcFcLJMEnZg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//向优先级队列发100条消息\n@Test\npublic void testPriorityQueue() {\n    for (int i = 0; i < 100; i++) {\n        // 队列名称\n        String queueName = \"priority.queue\";\n        //优先级随机数为1到10\n        int priority = new Random().nextInt(10) + 1;\n        // 消息\n        String message = \"hello, spring amqp!\"+priority;\n        // 向优先级队列发送消息\n        rabbitTemplate.convertAndSend(queueName, message, msg -> {\n            MessageProperties messageProperties = msg.getMessageProperties();\n            //设置优先级\n            messageProperties.setPriority(priority);\n            return msg;\n        });\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|j+g6*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Tst1dwYqXoDYjdxaq53ccvyFnxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过设置 x-max-priority 参数，可以实现这一功能。然而，在消费速度远高于生产速度且消息队列中没有积压消息的情况下，优先级的作用就不那么明显了。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+e*0+1n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZPpLdCv3bo9OkLx4wCAcNE8xnQe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 在一个任务调度系统中，可能存在不同优先级的任务需要被处理。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "SGXvdRIVfoGB3UxYwdDcs69wnui": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 保证了重要任务能够被及时处理，提高了系统的响应能力和可靠性。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "TNK2dnMD6o4OqtxtGOAc7lC4n8b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//监听优先级队列\n@RabbitListener(queuesToDeclare = @Queue(\n        name=\"priority.queue\",\n        durable = \"true\",\n        arguments = @Argument(name = \"x-max-priority\", value = \"10\",type=\"java.lang.Integer\")))\npublic void listenPriorityQueue(String msg) throws InterruptedException {\n  System.out.println(\"消费者接收到priority.queue消息：【\" + msg + \"】\");\n}"
+   },
+   "runs": {
+    "0": "*0|7+9h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GKZWdeGw6oXwQbxMXlPcVpfXn3e": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "@hmall-micro  改造微服务间的调用，说明如下：\n\n● 定义direct类型交换机，命名为pay.direct\n● 定义消息队列，命名为pay.success.queue\n● 将pay.success.queue与pay.direct绑定，BindingKey为pay.success\n● 支付成功时不再调用交易服务更新订单状态的接口，而是发送一条消息到pay.direct，发送消息的RoutingKey  为pay.success，消息内容是订单id\n● 交易服务监听pay.success.queue队列，接收到消息后更新订单状态为已支付\n\n要求，队列名等不能硬编码，要在common中定义常量类\n\nRabbitMQ的配置如下：\nspring:\n  rabbitmq:\n    host: 192.168.150.88 # 你的虚拟机IP\n    port: 5672 # 端口\n    virtual-host: /hmall # 虚拟主机\n    username: hmall # 用户名\n    password: 123 # 密码"
+   },
+   "runs": {
+    "0": "*0|h+co*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Im78d2aCOozthQxdzkncXN8knkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：基于RabbitMQ来接收支付成功的消息，进行加积分的操作，积分模块自行设计（包括代码、表结构）。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SkaFdz98XoDBg7xQBIvc1gvsnRx": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.3. 代码配置Lazy模式"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "T4y4dKyrDokgIhxrdzLcCXOZnev": {
+   "type": "image",
+   "align": "",
+   "src": "c4be73ada7a551240803779b.webp",
+   "width": 1445,
+   "height": 698,
+   "caption": {}
+  },
+  "Tvz8dwSWsoJ9TAxd1RIckNWcnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "100条消息全部在磁盘，内存消息个数为0."
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "AdzPdDDbsoEoSjxYfl1cQ9Mbnhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于@Bean的方式声明队列和交换机比较麻烦，Spring还提供了基于注解方式来声明。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+5*0+g*0*1+6*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B29ydhQM1obLwJx0fVDcw7tJn9X": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是不是简单多了。"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "G4Y4dQa1KoYCOYx94RBcyApQnod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LazyQueue的特点："
+   },
+   "runs": {
+    "0": "*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Hd1PdfGmJoEAqNxN3qqceul9nsb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.5. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "IsA4d7M4zo3tNLxbIDUcw3SonvM": {
+   "type": "image",
+   "align": "",
+   "src": "e0bd2c14b4d7206904e1c8a7.png",
+   "width": 1101,
+   "height": 34,
+   "caption": {}
+  },
+  "J9v7dW9KfoEVjDx6Bxbc7mQnneg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者处理业务发生阻塞"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "YZDyd0ZbyogLKYxyQogcvCDLnff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringAMQP还提供了一个Exchange接口，来表示所有不同类型的交换机："
+   },
+   "runs": {
+    "0": "*0*1+a*0+6*0*1+8*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AOKPdhctcoE4KxxiGPFcGbm4nUe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "direct模式由于要绑定多个KEY，会非常麻烦，每一个Key都要编写一个binding："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "CM5tdTqrqohjQRxDen4cYD00nLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造下单功能，将基于OpenFeign的清理购物车同步调用，改为基于RabbitMQ的异步通知："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "KRgedWYsXo3llfxhJVcc4DjCnKe": {
+   "type": "image",
+   "align": "",
+   "src": "5db308ed47eea246dfa034ee.webp",
+   "width": 1244,
+   "height": 654,
+   "caption": {}
+  },
+  "KYDed31kEozui8xFdgZcWZNmnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，这里我们先不要给这个队列添加消费者，我们要查看消息体的格式。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "NciZdPlLAoWK1fxx6EBc9NU6nae": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.config;\n\nimport org.springframework.amqp.support.converter.Jackson2JsonMessageConverter;\nimport org.springframework.amqp.support.converter.MessageConverter;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class MessageConfig {\n\n    @Bean\n    public MessageConverter messageConverter() {\n        // 定义消息转换器\n        var jackson2JsonMessageConverter = new Jackson2JsonMessageConverter();\n        //设置消息id,自动生成一个id，可用于消息幂等性处理\n        jackson2JsonMessageConverter.setCreateMessageIds(true);\n        return jackson2JsonMessageConverter;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|i+i6*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VTYBdrUGgoUEvFxeJ9zcQwmWnxc": {
+   "type": "image",
+   "align": "",
+   "src": "247803fccc5bcaaed6ae4ae9.webp",
+   "width": 1142,
+   "height": 369,
+   "caption": {}
+  },
+  "WEo7dpJO9oi3BFxd5Vhc2MNdnQd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Test\npublic void testLazyQueue() {\n    for (int i = 0; i < 100; i++) {\n        // 队列名称\n        String queueName = \"lazy.queue\";\n        // 消息\n        String message = \"hello, spring amqp!\"+i;\n        // 发送消息\n        rabbitTemplate.convertAndSend(queueName, message);\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|b+7n*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BqjLdg4pLo3rLHxN5uzcT9C8nLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "手动在Nacos中创建文件："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "K9OedUbK7oP6Bmx3XtHcBJGWnxf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如，我们同样声明Direct模式的交换机和队列："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "FsnMddC9Mo4C5Dxbbtlc3B4jnxg": {
+   "type": "image",
+   "align": "",
+   "src": "fdf4fd991a0d98e07c56a098.webp",
+   "width": 1469,
+   "height": 470,
+   "caption": {}
+  },
+  "GKuIdY0aHoxstsxMPtwcfldrntg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交易服务监听pay.success.queue队列，接收到消息后更新订单状态为已支付"
+   },
+   "runs": {
+    "0": "*0+6*0*1+h*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "H7bjdcykao13B8xJ5lNcwQzxncf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义消息队列，命名为cart.clear.queue"
+   },
+   "runs": {
+    "0": "*0+a*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UftWdfDteoH78Nxhk4QcYKvnnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在绑定队列和交换机时，则需要使用BindingBuilder来创建Binding对象："
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "DwmRdhCH7ojbsTxQc9Gcy58mnbg": {
+   "type": "image",
+   "align": "left",
+   "src": "bf7287ba925751d599008b94.webp",
+   "width": 1127,
+   "height": 447,
+   "caption": {}
+  },
+  "F6rOd2SbIokBpFxSmI4cxP3Onke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SB0adBiCXoFuiLxqdGCcrFeenLd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 创建优先级队列"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CPtNdJVQyojZNExsBdFcMEOvnmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "观察控制台，按优先级消费消息，优先级高的最先消费。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "M9iFdjszOoWXGWx3qgIcYZcBnrA": {
+   "type": "callout",
+   "children": [
+    "H2OgdvLgJoCLDIxptK7cPMVJn8e",
+    "CM5tdTqrqohjQRxDen4cYD00nLc",
+    "DQ43dA32zo4AzUxAqmacykg2nVf",
+    "H7bjdcykao13B8xJ5lNcwQzxncf",
+    "C4ENdhfZioGjNSxGQ3zcUCvKn6d",
+    "YJlIdSIZxo7untxdVuRc0gnNn9f",
+    "UMdSd8W1Eohevtx8Fo1cTVYunRb"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "Jyr9dhEwfoRbNzx0memciF2Mnee": {
+   "type": "image",
+   "align": "",
+   "src": "c9e3f3dfc869ee3a1b151646.webp",
+   "width": 2050,
+   "height": 635,
+   "caption": {}
+  },
+  "MTuwdsPbeoP5OUxNVIMcS5jOnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在数据传输时，它会把你发送的消息序列化为字节发送给MQ，接收消息的时候，还会把字节反序列化为Java对象。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "RdhydLsgPoNC1txqIHFcMg3on2f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 高级队列(自学)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SYUAdfEh4opf3xxjruUcLBi6n3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring的消息发送代码接收的消息体是一个Object："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "Z124dlZxMoi1xJxmtmncWsNXnYb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "1.基于注解的方式完成订阅，不使用MqConfig方式申明\n2.放到nacos，新建 shared-rabbit.yaml\n3.原有的 TradeClient  逻辑，将代码注释掉，不需要兼容"
+   },
+   "runs": {
+    "0": "*0|2+1q*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DEHydNDUfoBZunxB3ADcve9fnch": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. LazyQueue"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FgOOdjJbSo47KRxt50bc7DsCnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当消息队列非常大并且消息数量非常多时，使用 Lazy Queue 可以显著减少内存使用量，从而提高系统性能。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "M6cldMAwkoHoJqxZ5c0cQwlznaf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.2. 配置JSON转换器"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "OJ0TdvhcgouB44xYXnUc3iDln1r": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义direct类型交换机，命名为pay.direct"
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+9*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yw85d4AMSohvCixsigOcJzIpn6d": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "ZRKsdkEWao1i5hxT59WcilQLnId": {
+   "type": "image",
+   "align": "left",
+   "src": "d0fbddbf95a65d9a42b055ba.webp",
+   "width": 781,
+   "height": 310,
+   "caption": {}
+  },
+  "EDStdMvrSoaHtkxlRwzcZIeOn5b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景: 在金融交易系统中，需要处理不同类型的交易请求，如紧急交易和常规交易。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "KML3dJqk2oqzqQx26Z3cxKSsnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送成功观察控制台："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "EYzrd1zZEoJ1kIxA1Dzc2YJynRb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.2.2. 配置消息转换器"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Pydid05Ylom4XlxCPoocJ6PQnPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接收到消息后直接存入磁盘而非内存"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SHdfdRUPloybm7xIBgYcE3Kcnjc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 优先级队列"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "TnoldDL8QoIHYrxmKotcCUC5nOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在consumer服务中定义一个新的消费者，publisher是用Map发送，那么消费者也一定要用Map接收，格式如下："
+   },
+   "runs": {
+    "0": "*0+3*0*1+8*0+d*0*1+9*0+2*0*1+3*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A9UydIFn1oUbOkxvRRvcJ4zonhe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者要消费消息时才会从磁盘中读取并加载到内存（也就是懒加载）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "AFnEdeyTPo1A2GxsYxxcWGQsngk": {
+   "type": "image",
+   "align": "",
+   "src": "40a390e6aad38d9576e8cf84.webp",
+   "width": 990,
+   "height": 535,
+   "caption": {}
+  },
+  "IFeFdyDFeoxqN3xOMG5cPlClnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行消费程序"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "SEfBdG1IDoDcqrxrymTcsJFUnEg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 作业二：新增积分模块"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "E3B5dNqlDopjmzxNZ3ica2A9nNg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "交易处理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EhU5drMUWol3zlxq9CXcQSrInYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DvXudpCUAoHQoTxuFOScfybcnqc": {
+   "type": "image",
+   "align": "left",
+   "src": "91e7d8d8813808792f9a4b4d.webp",
+   "width": 659,
+   "height": 162,
+   "caption": {}
+  },
+  "FtZCdUcYYoTHy2xoOEpcopLsnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建优先级队列：priority.queue"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "R2dWdxQ0JoCyu8xWT8McdkbBnuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "100条消息分别在内存和磁盘存储。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "X9ggdYxbPopIWKxHrToc2NhbnRe": {
+   "type": "image",
+   "align": "",
+   "src": "8fa30b0e1e578f2f6f1d18ea.webp",
+   "width": 1882,
+   "height": 795,
+   "caption": {}
+  },
+  "YJlIdSIZxo7untxdVuRc0gnNn9f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单成功时不再调用清理购物车接口，而是发送一条消息到trade.topic，发送消息的RoutingKey  为order.create，消息内容是下单的具体商品、当前登录用户信息"
+   },
+   "runs": {
+    "0": "*0+q*0*1+b*0+6*0*1+a*0+3*0*1+c*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B51NdVX0DouQmpx0qOZcIZimnSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设置x-max-priority ，定义优先级的最大值"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Cc10dQtKJogE7ZxyZmmcv8Knnng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边是direct示例"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qcj0dWBENoJPh0xaNVDc3h5vnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI完整对话记录：https://opncd.ai/share/5qi7lRlr"
+   },
+   "runs": {
+    "0": "*0+9*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F5qi7lRlr"
+    ]
+   }
+  },
+  "TBx2dJuNMoZXNoxcAiicvRdXnwc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WXAmdM6QTom8uWxpYarc4TUMnlg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现: 使用优先级队列，高优先级的任务（如紧急任务或关键任务）会被优先处理。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "KgGFdoVqzopYc6xNbCpcGR1Cnrb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "发送消息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "LhLCd6vTlojNz4x2mODcvEUwnZg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费者宕机或出现网络故障"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "QVRcdK1rIoy2jVxfNuZcliGpnUe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处: 确保紧急交易能够被优先处理，提高了交易系统的响应速度。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "XWvndPZDHo4N1vxG8YYcIzE4nag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了解决消息堆积问题，从RabbitMQ的3.6.0版本开始，就增加了Lazy Queues的模式，也就是惰性队列。惰性队列的特征如下："
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "J4stdAPO6oQ5PHx4ccocmgC6njf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.1.2. API方式声明举例"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "L3f9dIGbGoTybCxs3J9cwxoQnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引入依赖："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "IjJIdpr3Ho7gxoxU3T3cnHTMnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "显然，JDK序列化方式并不合适。我们希望消息体的体积更小、可读性更高，因此可以使用JSON方式来做序列化和反序列化。"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "JgbbdGb1gopzLQxXY2BcMGYRnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于注解来声明队列并设置为Lazy模式："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "MJ32dovkkoyPdJxZEGVc35donLh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.7.2.1. 引入依赖"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "NeUld46tAoHrhoxbiQXcogodn8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试流程："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "S4BqdF2wvo1lSzxjoTYcyZJenth": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "任务调度"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SYgGdxdYuo5nWgxZMyPcVbRNnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LazyQueue应用场景："
+   },
+   "runs": {
+    "0": "*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EjwLd5I1ZofmaRxLmR0c8LdXnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即使在处理大量消息的情况下，Lazy Queue 也能保持较高的性能。通过减少内存占用，可以避免频繁的垃圾回收操作，从而提高整体性能。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "Fb5jdGMwJoz7SbxSN5ucsOZsnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例需求：改造余额支付功能，将支付成功后基于OpenFeign远程调用交易服务更新订单状态接口由同步调用改为基于RabbitMQ的异步通知。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "WGqydi8e5oY6EJxAkMfcLVCwnRg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Test\n    public void testSendMap() throws InterruptedException {\n        // 准备消息\n        var msg = Map.of(\"name\", \"柳岩\", \"age\", 21);\n        // 发送消息\n        rabbitTemplate.convertAndSend(\"object.queue\", msg);\n    }"
+   },
+   "runs": {
+    "0": "*0|6+5x*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RHkFdAnSyoDr5PxGPPYcaOoAnqg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "RabbitMQ 的工作模型有哪些？"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "EwTcd9MCjoVKFlxJtvLcQY9XnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送消息后查看控制台："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QEnXdvVHYohwDpxBkXNcuTF0ndc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "M9nmd6nWYoihfpxT8l7cfqA4nAe": {
+   "type": "callout",
+   "children": [
+    "D36mdYroPonPSWxV0BFczPuoncX",
+    "Im78d2aCOozthQxdzkncXN8knkc"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "OQi6dindJoygqxxKAAfc5AQfn1g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.consumer.config;\n\nimport org.springframework.amqp.core.*;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class DirectConfig {\n\n    /**\n     * 声明交换机\n     * @return Direct类型交换机\n     */\n    @Bean\n    public DirectExchange directExchange(){\n        return ExchangeBuilder.directExchange(\"hmall.direct\").build();\n    }\n\n    /**\n     * 第1个队列\n     */\n    @Bean\n    public Queue directQueue1(){\n        return new Queue(\"direct.queue1\");\n    }\n\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue1WithRed(Queue directQueue1, DirectExchange directExchange){\n        return BindingBuilder.bind(directQueue1).to(directExchange).with(\"red\");\n    }\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue1WithBlue(Queue directQueue1, DirectExchange directExchange){\n        return BindingBuilder.bind(directQueue1).to(directExchange).with(\"blue\");\n    }\n\n    /**\n     * 第2个队列\n     */\n    @Bean\n    public Queue directQueue2(){\n        return new Queue(\"direct.queue2\");\n    }\n\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue2WithRed(Queue directQueue2, DirectExchange directExchange){\n        return BindingBuilder.bind(directQueue2).to(directExchange).with(\"red\");\n    }\n    /**\n     * 绑定队列和交换机\n     */\n    @Bean\n    public Binding bindingQueue2WithYellow(Queue directQueue2, DirectExchange directExchange){\n        return BindingBuilder.bind(directQueue2).to(directExchange).with(\"yellow\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1r+17d*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Qx4MdiamRo20zqxTcGtcVWXgn5d": {
+   "type": "image",
+   "align": "",
+   "src": "11b398b6b73f4cd059a37b70.webp",
+   "width": 1196,
+   "height": 565,
+   "caption": {}
+  },
+  "R6MTdW1oAonhysxDA8QcYKPlnld": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "        <dependency>\n            <groupId>com.fasterxml.jackson.dataformat</groupId>\n            <artifactId>jackson-dataformat-xml</artifactId>\n        </dependency>"
+   },
+   "runs": {
+    "0": "*0|3+41*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RZrQdJWAXoW660x0oIXcCYIynIb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.6.2. 基于注解声明"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "V5Jgd14UNonotUxberncaOpPnfV": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只不过，默认情况下Spring采用的序列化方式是JDK序列化。众所周知，JDK序列化存在下列问题："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "HGNKd8qS6ocoxPxSuPvcNmxCnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "补充要求："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "KHEjdcnWWoIWt9xCTqWcejKinNg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1.1. 介绍"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VDpTdLJC7oRWQvxzHAxc3iAznWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息发送量激增，超过了消费者处理速度"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "OFlqdH11PogQjlxw8blcBdE0nte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们到MQ控制台删除object.queue中的旧的消息。然后再次执行刚才的消息发送的代码，到MQ的控制台查看消息结构："
+   },
+   "runs": {
+    "0": "*0+b*0*1+2*0*2+c*0+12"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P5T4d2CMuoWBmTxRCDPc733nn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在3.12版本之后，LazyQueue已经成为所有队列的默认格式。因此官方推荐升级MQ为3.12版本或者所有队列都设置为LazyQueue模式。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "QYrFd9eylo2u4hxLJogct8YEnPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边是fanout示例"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Vuz7dwoSvowI0Fxe3Y6clJGhnrd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = \"direct.queue1\"),\n            exchange = @Exchange(name = \"hmall.direct\", type = ExchangeTypes.DIRECT),\n            key = {\"red\", \"blue\"}\n    ))\n    public void listenDirectQueue1(String msg){\n        System.out.println(\"消费者1接收到direct.queue1的消息：【\" + msg + \"】\");\n    }\n\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = \"direct.queue2\"),\n            exchange = @Exchange(name = \"hmall.direct\", type = ExchangeTypes.DIRECT),\n            key = {\"red\", \"yellow\"}\n    ))\n    public void listenDirectQueue2(String msg){\n        System.out.println(\"消费者2接收到direct.queue2的消息：【\" + msg + \"】\");\n    }"
+   },
+   "runs": {
+    "0": "*0|g+j9*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "M9ajdCm6AoFNafxdygqcQ5sunbe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支付成功时不再调用交易服务更新订单状态的接口，而是发送一条消息到pay.direct，发送消息的RoutingKey  为pay.success，消息内容是订单id"
+   },
+   "runs": {
+    "0": "*0+w*0*1+a*0+6*0*1+a*0+3*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MUpUdHyi1olGmrxu1C5cFwYVnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置消息转换器，在publisher和consumer两个服务中添加一个Bean即可："
+   },
+   "runs": {
+    "0": "*0+9*0*1+9*0+1*0*1+8*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RDZBd9fBtoTUgUx9J4dcImjBnsa": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 业务改造"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "WdZqdFRjNo7yg8xQzbLc1FwYnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Lazy Queue 通过将大部分消息存储在磁盘上而不是内存中来减少内存占用。它使用内存映射文件技术来实现高效的磁盘访问。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "XQNXdJCRXokYxMxesAMc9M2Qnfg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.8. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ZNXydWUMooS0ayxZitacw7UAnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "向优先级队列发100条消息，优先级用随机数生成，最大为10，优先级越大越优先出队。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "ZOIMdbRBuo4INmxdtjvcni4jnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "写入成功观察队列信息："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HFZMdsTNFoVl4mx5GbXc2qBJnhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试方法非常简单，把hmall.direct交换机及绑定的队列通过rabbitmq控制台删除，重启consumer服务后hmall.direct交换机及绑定的队列会自动创建。"
+   },
+   "runs": {
+    "0": "*0+2f"
+   },
+   "styles": {}
+  },
+  "IiMidqUQ8oNiwexebTncIIepnSf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：MessageConverter要导入org.springframework.amqp.support.converter.MessageConverter"
+   },
+   "runs": {
+    "0": "*0*1+29"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "PAaCdgOjao8ambxrj8jcPr5NnCe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可读性差"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "TqukdBj7xoq4cIxmgE7cxBLSnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "应用场景："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "WgwAdgIoRodQAZxUIN6ch4ENnud": {
+   "type": "image",
+   "align": "",
+   "src": "733da19c08eedd0dc5660a60.webp",
+   "width": 1781,
+   "height": 209,
+   "caption": {}
+  },
+  "X2tgddlAZoFqG3x6ObhcAhuMnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据体积过大"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "CrVZdUuyioPEF7xM7szch1CBn0M": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(bindings = @QueueBinding(\n    value = @Queue(name = \"topic.queue1\"),\n    exchange = @Exchange(name = \"hmall.topic\", type = ExchangeTypes.TOPIC),\n    key = \"china.#\"\n))\npublic void listenTopicQueue1(String msg){\n    System.out.println(\"消费者1接收到topic.queue1的消息：【\" + msg + \"】\");\n}\n\n@RabbitListener(bindings = @QueueBinding(\n    value = @Queue(name = \"topic.queue2\"),\n    exchange = @Exchange(name = \"hmall.topic\", type = ExchangeTypes.TOPIC),\n    key = \"#.news\"\n))\npublic void listenTopicQueue2(String msg){\n    System.out.println(\"消费者2接收到topic.queue2的消息：【\" + msg + \"】\");\n}"
+   },
+   "runs": {
+    "0": "*0|g+g8*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JH18d7wbQoigyQxzvH4cthNAnPP": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "支持数百万条的消息存储"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "SPGMd3Vwwo06VxxTADGciakQnZm": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明：目前没有通知服务和积分服务，因此我们只关注交易服务，步骤如下："
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "Szsydpwg9o5FIAxuBeRcK86Xnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在添加队列的时候，添加x-queue-mod=lazy参数即可设置队列为Lazy模式："
+   },
+   "runs": {
+    "0": "*0+b*0*1+g*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CKavdsmI9oTnSvxjDprc1yTOnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LazyQueue的特点："
+   },
+   "runs": {
+    "0": "*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EwfMdfvXOoWL5jxxaUHcJoqWnhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现: 使用优先级队列，将紧急交易请求设置为最高优先级，常规交易设置为较低优先级。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "H2OgdvLgJoCLDIxptK7cPMVJn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ijvbd62XLob0hOxoFzGcZlRQnQe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义消息队列，命名为pay.success.queue"
+   },
+   "runs": {
+    "0": "*0+a*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mv7sdYr8no3oZvxIzAscLBITnle": {
+   "type": "callout",
+   "children": [
+    "SPGMd3Vwwo06VxxTADGciakQnZm",
+    "OJ0TdvhcgouB44xYXnUc3iDln1r",
+    "Ijvbd62XLob0hOxoFzGcZlRQnQe",
+    "CHxVdaCYaoNIXSxCOxNchnqRntg",
+    "M9ajdCm6AoFNafxdygqcQ5sunbe",
+    "GKuIdY0aHoxstsxMPtwcfldrntg"
+   ],
+   "emoji_value": "1f947",
+   "align": "left"
+  },
+  "UMdSd8W1Eohevtx8Fo1cTVYunRb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "购物车服务监听cart.clear.queue队列，接收到消息后清理指定用户的购物车中的指定商品"
+   },
+   "runs": {
+    "0": "*0+7*0*1+g*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AvEvdYeFUoayoQxSRTicTrUtnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D36mdYroPonPSWxV0BFczPuoncX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：设计用户的积分模块，在用户支付成功后，加分+2"
+   },
+   "runs": {
+    "0": "*0*1+3*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Hp8pdypJno8LvdxnqOJcGIZdn2z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "再向非惰性队列写入100条消息观察消息存储情况"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "IdCNd33M7opILHxVkr5c4chKnld": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RabbitListener(queues = \"object.queue\")\npublic void listenSimpleQueueMessage(Map<String, Object> msg) throws InterruptedException {\n    System.out.println(\"消费者接收到object.queue消息：【\" + msg + \"】\");\n}"
+   },
+   "runs": {
+    "0": "*0|3+5f*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XioXdsFMjoDMm8x7W4VcDUo3nue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "Ddb3daGoLowhAvx7mb7c0nARnjy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们将基于AI进行代码生成，提示词："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "DjMIdyLnDo5DSZxwf1zcHktonuc": {
+   "type": "image",
+   "align": "",
+   "src": "d78716f906fa269f4fded3be.webp",
+   "width": 1775,
+   "height": 228,
+   "caption": {}
+  }
+ }
+}

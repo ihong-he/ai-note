@@ -1,0 +1,765 @@
+{
+ "page": "AT8Rd269vobbc2xKr7ecqMNZn5b",
+ "blocks": {
+  "doxcniu7mKeLhAJgyfK00LRQu3d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        //1.匿名内部类的方式\n      /*  B b = new B() {\n            @Override\n            public Student fun() {\n                return new Student();\n            }\n        };*/\n        //2.采用lambda简化\n        /*B b = () -> new Student();\n        Student fun = b.fun();\n        System.out.println(fun);*/\n\n        //3.采用方法引用简化\n        B b = Student::new;\n        Student fun = b.fun(\"小明\",18);\n        System.out.println(fun);\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1u*0+8*0*1+c*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+y*0|1+1*0*1+11*0|1+1*0*1+d*0|1+1*0*1+c*0|1+1*0*1+m*0|1+1*0*1+10*0|1+1*0*1+u*0|1+1*0*1+y*0|2+2*0*1+k*0|1+1*0*1+8*0|2+1m*0+f*0*1+3*0|3+m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqUWTq6dCmCqXSDjbbR1dOh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class SecondCarSeller {\n\n    public void introduceCar(String state, String brand, double price) {\n        System.out.println(\"这是一台\" + brand + \"的车\");\n        System.out.println(\"新车价格是\" + price + \"元,目前跳楼价\" + price * 0.4 + \"折处理\");\n        System.out.println(\"该车状况是:\"+state);\n        System.out.println(\"保证安全无重大事故, 无泡水, 无火烧,假一赔十~~~~\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+2x*0+f*0*1+3*0|1+x*0+f*0*1+3*0|1+1p*0+f*0*1+3*0|1+q*0+f*0*1+3*0|2+1c*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBmnT9AXRpntNF4HFj47Y4e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface B {\n\n    void fun();\n}"
+   },
+   "runs": {
+    "0": "*0|3+12*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDlr8Io3SVtQBF8qOJxmnXA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEAXeeSEqZvfYurr94g8F7I": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例4 :  已知学生类, 函数式接口B, 要求创建接口的实现类, 引用Student的构造函数"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnQAQgTvzTKLfhHNr62yZ3t9": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 引用特殊方法"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnWsNgCCEC14Y6aJstlF39Yd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例3 :  已知一个SecondCarSeller 类,  一个函数数接口B,  要求创建B接口的实现类对象, 要求引用SecondCarSeller 中的introduceCar方法作为自己的方法体"
+   },
+   "runs": {
+    "0": "*0+2t"
+   },
+   "styles": {}
+  },
+  "doxcnfF0YLEIshT1u48oAaA36rh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnmEAlJ9cVR3mkR8WA2RgAg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 引用成员方法"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnKADSE7917jFgvzOEXBIrSf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class A {\n\n    public void method(){\n        for (int i = 0; i < 10; i++) {\n            System.out.println(\"我爱java\");\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+2b*0+j*0*1+3*0|3+10*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLg4AxfrASwFG401mxj2KCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2: 已知一个A类, 函数式接口B, 请创建函数式接口的实现类, 引用A中的静态方法"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnRvKwHFL6DKD9vxsKnal9zf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface B {\n\n    void fun(SecondCarSeller secondCarSeller, String state, String brand, double price);\n}"
+   },
+   "runs": {
+    "0": "*0|3+33*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVinh9Uz9R2fX20YIsO7kHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndtgpBEssxiO9p5WCs0ZOLb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 引用构造函数"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnnSFbW0NTpgU9uYZiJCfyye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求函数式接口的抽象方法的返回值必须是一个拥有构造函数的类型才行"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnp0J1hjU6cYkdtyujvB99Re": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 引入静态方法"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnuBjkFonLF0wazQ1ShTwjWc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "引用特殊方法"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnCEDXzL5GHxiwt6DTsfdZOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFt1lMtVCGzMCip6jqANC9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式: 类名::new"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnOUZw4RmwIWeRhBZymyT8Rd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方法引用是jdk8出现的用来简化lambda的语法, 本质也是简化创建子类对象"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnP04HTFfdaIWkjNUg0DDbcK": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Student {\n\n    private String name;\n    private int age;\n\n    public Student() {\n    }\n\n    public Student(String name, int age) {\n        this.name = name;\n        this.age = age;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    public int getAge() {\n        return age;\n    }\n\n    public void setAge(int age) {\n        this.age = age;\n    }\n\n    @Override\n    public String toString() {\n        return \"Student{\" +\n                \"name='\" + name + '\\'' +\n                \", age=\" + age +\n                '}';\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|10+hb*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlSQFcbuNNF42rw3zC3JZSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分类:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnLjveMpqN0HGlTR0uv5UpOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnN7Fb25DlplYsLGmRiUkaab": {
+   "type": "callout",
+   "children": [
+    "doxcnOUZw4RmwIWeRhBZymyT8Rd"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "doxcnRrz7hMREjjYqvEezCl813f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        //1.传统方式\n        /*B b = new B() {\n            @Override\n            public void fun() {\n                for (int i = 0; i < 10; i++) {\n                    System.out.println(\"我爱java\");\n                }\n            }\n        };\n        b.fun();*/\n        //2.采用lambda简化\n       /* B b = () -> {\n            for (int i = 0; i < 10; i++) {\n                System.out.println(\"我爱java\");\n            }\n        };*/\n        //3.方法引用的解释\n       /* B b = () -> A.method();\n        b.fun();*/\n        //4.采用方法引用简化\n        B b = A::method;\n        b.fun();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1u*0+8*0*1+8*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+v*0|1+1*0*1+1a*0|1+1*0*1+1d*0|1+1*0*1+h*0|1+1*0*1+d*0|1+1*0*1+a*0|1+1*0*1+i*0|1+1*0*1+m*0|1+1*0*1+n*0|1+1*0*1+16*0|1+1*0*1+19*0|1+1*0*1+d*0|1+1*0*1+c*0|1+1*0*1+j*0|1+1*0*1+x*0|1+1*0*1+i*0|1+1*0*1+k*0|1+1*0*1+8*0+9*0*1+6*0|3+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniknP4xYRp6AmKI883Zn0ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1: 已知一个A类, 函数式接口B, 请创建函数式接口的实现类, 引用A中的成员方法"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnccGBSXJod8Ftrdkf5Sw3Fd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式:  类名::方法名"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnpakyCCyzhkfDkwC1cRmeAc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "引用成员方法"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnrUXmIsPDflDtjylANEYsvo": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "引用静态方法"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn6nmUOA6TBr7CDXftNSIf3d": {
+   "type": "callout",
+   "children": [
+    "doxcnxi6HF6rLxGkzGhsB80RApd"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "doxcnQ3vcxmvLUpMxoyOCmDJq5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当我们对\"函数式接口\"的抽象方法进行重写时, 发现方法体在别的地方已经存在了, 那么我们就不用再写了, 直接引用别人的方法体作为自己的方法即可"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+5*0+16*0*1*2+a*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnaoaxmryoBZRpX9zsZBrySf": {
+   "type": "callout",
+   "children": [
+    "doxcnjdcKC2lekwiGKPiBzcz9mb"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "doxcnb6BqQNmQvXclQ1wX3gQzvf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnhDc9c2lP6hrA0hqZwKtD8f": {
+   "type": "callout",
+   "children": [
+    "doxcnEWJOkbGoakZQT6O4aom5xM",
+    "doxcnccGBSXJod8Ftrdkf5Sw3Fd"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "doxcnjdcKC2lekwiGKPiBzcz9mb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式:  类名::方法名"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnxi6HF6rLxGkzGhsB80RApd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "引入格式:  对象::成员方法名;"
+   },
+   "runs": {
+    "0": "*0*1*2+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "AT8Rd269vobbc2xKr7ecqMNZn5b": {
+   "type": "page",
+   "children": [
+    "doxcnWwXR4RU9v00372Ea5a6hrh",
+    "doxcnN7Fb25DlplYsLGmRiUkaab",
+    "doxcnOthKNBNXiHO7yfK8ImmUwg",
+    "doxcn6GT7OGeeuFZnSc7xnABXgf",
+    "doxcnlSQFcbuNNF42rw3zC3JZSc",
+    "doxcnpakyCCyzhkfDkwC1cRmeAc",
+    "doxcnrUXmIsPDflDtjylANEYsvo",
+    "doxcnuBjkFonLF0wazQ1ShTwjWc",
+    "doxcnE2XrLx5TWTIK0JZjzsESuL",
+    "doxcnCEDXzL5GHxiwt6DTsfdZOh",
+    "doxcnnmEAlJ9cVR3mkR8WA2RgAg",
+    "doxcnLjveMpqN0HGlTR0uv5UpOb",
+    "doxcn6nmUOA6TBr7CDXftNSIf3d",
+    "doxcnfF0YLEIshT1u48oAaA36rh",
+    "doxcniknP4xYRp6AmKI883Zn0ib",
+    "doxcnKADSE7917jFgvzOEXBIrSf",
+    "doxcnBmnT9AXRpntNF4HFj47Y4e",
+    "doxcn0SKVU9RDgpcYfDTOilPpCd",
+    "doxcnVinh9Uz9R2fX20YIsO7kHb",
+    "doxcnp0J1hjU6cYkdtyujvB99Re",
+    "doxcnaoaxmryoBZRpX9zsZBrySf",
+    "doxcnLg4AxfrASwFG401mxj2KCc",
+    "doxcnHfQ9CuMsvdPcb5HG4qm5uc",
+    "doxcnONpJoCTnlQfB6sRb0QqSgd",
+    "doxcnRrz7hMREjjYqvEezCl813f",
+    "doxcnuYKWBOXrRYqNS4xvjJPG5b",
+    "doxcnQAQgTvzTKLfhHNr62yZ3t9",
+    "doxcnhDc9c2lP6hrA0hqZwKtD8f",
+    "doxcnWsNgCCEC14Y6aJstlF39Yd",
+    "doxcnqUWTq6dCmCqXSDjbbR1dOh",
+    "doxcnRvKwHFL6DKD9vxsKnal9zf",
+    "doxcnUtT2KpQxdXdDcyzW7TA5Gh",
+    "doxcndtgpBEssxiO9p5WCs0ZOLb",
+    "doxcnrWzYKoXI66OSxKIWmxmODh",
+    "doxcn4q40Ox0q6xQrv93o8Qinuc",
+    "doxcnb6BqQNmQvXclQ1wX3gQzvf",
+    "doxcn17UmhOpa8UrlusFrLekmCe",
+    "doxcnEAXeeSEqZvfYurr94g8F7I",
+    "doxcnP04HTFfdaIWkjNUg0DDbcK",
+    "doxcnV6w4PrtaFPloCePTo4N2fg",
+    "doxcniu7mKeLhAJgyfK00LRQu3d",
+    "doxcnDlr8Io3SVtQBF8qOJxmnXA"
+   ],
+   "align": "",
+   "text": {
+    "0": "方法引用"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnEWJOkbGoakZQT6O4aom5xM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前提:  我们要对函数式接口的抽象方法进行重写的时候, 发现想要的方法体刚好和第一个参数里面的某一个方法吻合, 抽象方法的剩余参数和要引用的方法的参数吻合, 此时才能满足特殊方法引用"
+   },
+   "runs": {
+    "0": "*0+13*0*1*2+5*0+h*0*1*2+g*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnOthKNBNXiHO7yfK8ImmUwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前提和思想:"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnUtT2KpQxdXdDcyzW7TA5Gh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n\n        //1.传统方式\n       /* B b = new B() {\n            @Override\n            public void fun(SecondCarSeller secondCarSeller, String state, String brand, double price) {\n                System.out.println(\"这是一台\" + brand + \"的车\");\n                System.out.println(\"新车价格是\" + price + \"元,目前跳楼价\" + price * 0.4 + \"折处理\");\n                System.out.println(\"该车状况是:\"+state);\n                System.out.println(\"保证安全无重大事故, 无泡水, 无火烧,假一赔十~~~~赶紧来买\");\n            }\n        };\n        b.fun(new SecondCarSeller(), \"二年准新车,5万公里无调表, 车主一手车,女司机比较爱车\",\"吉利帝豪gs\",120000);*/\n        //2.采用lambda简化\n       /* B b = (secondCarSeller, state, brand, price) -> {\n            System.out.println(\"这是一台\" + brand + \"的车\");\n            System.out.println(\"新车价格是\" + price + \"元,目前跳楼价\" + price * 0.4 + \"折处理\");\n            System.out.println(\"该车状况是:\"+state);\n            System.out.println(\"保证安全无重大事故, 无泡水, 无火烧,假一赔十~~~~赶紧来买\");\n        };\n        b.fun(new SecondCarSeller(), \"二年准新车,5万公里无调表, 车主一手车,女司机比较爱车\",\"吉利帝豪gs\",120000);*/\n        //3.方法应用解释\n   /*     B b = (secondCarSeller, state, brand, price) -> secondCarSeller.introduceCar(state,brand,price);\n        b.fun(new SecondCarSeller(), \"二年准新车,5万公里无调表, 车主一手车,女司机比较爱车\",\"吉利帝豪gs\",120000);*/\n        //4.采用方法引用简化\n        B b = SecondCarSeller::introduceCar;\n        b.fun(new SecondCarSeller(), \"二年准新车,5万公里无调表, 车主一手车,女司机比较爱车\",\"吉利帝豪gs\",120000);\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+1v*0+8*0*1+8*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+2w*0|1+1*0*1+1m*0|1+1*0*1+2e*0|1+1*0*1+1f*0|1+1*0*1+1z*0|1+1*0*1+d*0|1+1*0*1+a*0|1+1*0*1+2f*0|1+1*0*1+m*0|1+1*0*1+1n*0|1+1*0*1+1i*0|1+1*0*1+2a*0|1+1*0*1+1b*0|1+1*0*1+1v*0|1+1*0*1+a*0|1+1*0*1+2f*0|1+1*0*1+i*0|1+1*0*1+2y*0|1+1*0*1+2f*0|1+1*0*1+k*0|1+1*0*1+8*0|4+3m*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnV6w4PrtaFPloCePTo4N2fg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface B {\n    Student fun(String name, int age);\n}"
+   },
+   "runs": {
+    "0": "*0|1+l*0*1+4*0|1+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWwXR4RU9v00372Ea5a6hrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "概念:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnuYKWBOXrRYqNS4xvjJPG5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0SKVU9RDgpcYfDTOilPpCd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        //1.传统方式\n        /*B b = new B() {\n            @Override\n            public void fun() {\n                for (int i = 0; i < 10; i++) {\n                    System.out.println(\"我爱java\");\n                }\n            }\n        };\n\n        b.fun();*/\n\n        //2.采用lambda简化\n      /*  B b = () -> {\n            for (int i = 0; i < 10; i++) {\n                System.out.println(\"我爱java\");\n            }\n        };\n\n        b.fun();*/\n        //3.方法引用道理解释\n\n       /* B b = () -> new A().method();\n        b.fun();*/\n\n        //4.采用方法引用简化\n        B b = new A()::method;\n        b.fun();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1u*0+8*0*1+8*0|1+1*0*1+p*0|1+1*0*1+l*0|1+1*0*1+v*0|1+1*0*1+1a*0|1+1*0*1+1d*0|1+1*0*1+h*0|1+1*0*1+d*0|1+1*0*1+a*0|2+2*0*1+i*0|2+2*0*1+m*0|1+1*0*1+n*0|1+1*0*1+16*0|1+1*0*1+19*0|1+1*0*1+d*0|1+1*0*1+a*0|2+2*0*1+i*0|1+1*0*1+k*0|2+2*0*1+13*0|1+1*0*1+i*0|2+2*0*1+k*0|1+1*0*1+8*0|3+1a*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn4q40Ox0q6xQrv93o8Qinuc": {
+   "type": "callout",
+   "children": [
+    "doxcnnSFbW0NTpgU9uYZiJCfyye"
+   ],
+   "emoji_value": "26a0-fe0f",
+   "align": "left"
+  },
+  "doxcn6GT7OGeeuFZnSc7xnABXgf": {
+   "type": "callout",
+   "children": [
+    "doxcnQ3vcxmvLUpMxoyOCmDJq5b"
+   ],
+   "emoji_value": "1f96d",
+   "align": "left"
+  },
+  "doxcnHfQ9CuMsvdPcb5HG4qm5uc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class A {\n\n    public static void method(){\n        for (int i = 0; i < 10; i++) {\n            System.out.println(\"我爱java\");\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+2i*0+j*0*1+3*0|3+10*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn17UmhOpa8UrlusFrLekmCe": {
+   "type": "callout",
+   "children": [
+    "doxcnFt1lMtVCGzMCip6jqANC9b"
+   ],
+   "emoji_value": "26a0-fe0f",
+   "align": "left"
+  },
+  "doxcnE2XrLx5TWTIK0JZjzsESuL": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "引用构造方法"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnONpJoCTnlQfB6sRb0QqSgd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface B {\n\n    void fun();\n}"
+   },
+   "runs": {
+    "0": "*0|3+12*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnrWzYKoXI66OSxKIWmxmODh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前提:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  }
+ }
+}

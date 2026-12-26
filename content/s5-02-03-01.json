@@ -1,0 +1,1226 @@
+{
+ "page": "HT44dWeYnoadklx2JnMckk9Kndg",
+ "blocks": {
+  "H6rqdLNxIo0wryxmcx4c5DEyngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JxDCd0wU6oiwtYxWay7c2Esdnoh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前IP已出现 → 正常"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "SBQgdJc2ooF641xrmcFccxJSnBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "四、规则优先级与边界场景"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "VpXJd2b9novv9AxKrWscKnsrnZc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新IP + 新设备 → 同时满足 → HIGH"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "YofndAty1oh6zmxp80Gcm6rCnVb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景5：短时间登录失败3次"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "DnELdu5DUo5D8ZxxYvscV2KmnDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = HIGH, needCaptcha = true, reason = \"新IP登录, 新设备登录\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HfaFdPKHxoUUryxP8P3cW52Pnwd": {
+   "type": "divider"
+  },
+  "JXIudprEQouTU2xgO3ccJTeCnef": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-001\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:221.219.150.100, deviceInfo:Chrome/Windows/DeviceID-001,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:30:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+lu*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JYGjdjhwJo1SlWx6Uj9cSluan7c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前时间约为 09:00，最近10分钟内（08:50~09:00）有3次失败记录 → 短时间失败≥3次 → MEDIUM"
+   },
+   "runs": {
+    "0": "*0+17*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N5CmdQuXsoh5V4xL30BcPjawnLc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前IP已出现过 → 不触发「新IP登录」"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Onmud5HUroEJnZxFmzbcSKGfnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = HIGH, needCaptcha = true, reason = \"短时间内登录失败5次, 新IP登录, 新设备登录\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+23"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U3Z4dVd6PotOBuxlJp9cUrz9nie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录风控使用规则引擎，不需要调用高德MCP，不依赖任何外部工具"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "V2stdBraBo7OqFxhzGAcs9I2n3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多条规则命中，取最高：HIGH"
+   },
+   "runs": {
+    "0": "*0+b*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AsYFdkq0mopakXxQ5EfcfXpMnNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多条规则同时命中时取最高风险等级"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "BuC9dHIl6oNSKExNjircXv3rnMM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = HIGH, needCaptcha = true, reason = \"短时间内登录失败5次\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EHvmdpQ2SoG7DGxUHQHcmEQFnEd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最近5次成功登录 IP共有5个不同 → ≥3个 → IP变化频繁 → MEDIUM"
+   },
+   "runs": {
+    "0": "*0+q*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TIM9dh7vhodKnoxqBCscZv9Bn0e": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三、HIGH 风险场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "JYnjdLReWoJl78x0dvDcpASxnMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP和设备已出现过 → 正常"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "NsUbdMH2KozCUhxdVU7cAuMyn1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前时间约 10:00，最近10分钟内有3次失败 → MEDIUM（≥3次但<5次）"
+   },
+   "runs": {
+    "0": "*0+r*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ps7edzwZ4oge1Nxy0iac2Nctnzf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景11：规则优先级 — HIGH覆盖MEDIUM"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "H3fBdSlmNoG71pxIPs8cNELgnAp": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最近5次成功记录 IP=1个 → 正常"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "KAYhd83tgok6Ffx5i1dcQNo2ngc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口：POST /chat（非流式）\nagentId: 1001\n所有IP仅供参考，实际判断由Agent根据规则计算"
+   },
+   "runs": {
+    "0": "*0+8*0*1+5*0|2+k*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UfNCdACPlojiQKxFSn6cxBQJnEg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前IP 60.205.98.200 是新IP → 先命中「新IP登录」→ MEDIUM"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NBsEdFLXQoX3tUxKUevcHewDnyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最近10分钟内无失败 → 正常"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "R8iCdJs6PomgPexyrpKckJBpnbf": {
+   "type": "divider"
+  },
+  "Sd39dACAioCE1zxsgg9cMoANn02": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前设备 OnePlus-13/Android15/DeviceID-999 从未出现 → 新设备"
+   },
+   "runs": {
+    "0": "*0+5*0*1+x*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DL5OdAiA1ovsYrxRuJ9cXi11nWg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景9：综合攻击 — 新环境 + 暴力破解"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "HT44dWeYnoadklx2JnMckk9Kndg": {
+   "type": "page",
+   "children": [
+    "WUBhd8WJ8oHxamx5db1cDzk6nne",
+    "Vt5hd1zh3oIqbixWchncTL8dnpg",
+    "EH1DdyI6HoCXpxxsPAuc4HJQnTh",
+    "QipTdfnIRoGz3ZxAcqvc8Ab3ncb",
+    "JXIudprEQouTU2xgO3ccJTeCnef",
+    "N5CmdQuXsoh5V4xL30BcPjawnLc",
+    "FiOEdRFDdoxgR6xPWDAcSKmnn7c",
+    "JymcdbUFUoPpnExJo88cVgLQnCe",
+    "B6XodtrfPo5gLexNLnNckRvsnxg",
+    "EzvrdfVosom5zlxFrPDcSaefnxg",
+    "WFOfd6d4doTkQ8xlZSfcTJD9n9b",
+    "ROdldopmAok86ZxQgIoc55Qgn2d",
+    "JxDCd0wU6oiwtYxWay7c2Esdnoh",
+    "RryTdV6xcoc72FxsQxjcb5lVn6T",
+    "H3fBdSlmNoG71pxIPs8cNELgnAp",
+    "NBsEdFLXQoX3tUxKUevcHewDnyh",
+    "Uat6dezIIoA6a6xszpPcEXUFnBe",
+    "HfaFdPKHxoUUryxP8P3cW52Pnwd",
+    "GKzIdQudSo2YmTxJpu3cMVuDnHc",
+    "CC2DdfFpGox7nixUUBVcPxYAnHd",
+    "Zbvhdf8fJoB00px64ZxcKK2YnCS",
+    "Wj4XdXmjHoRxMxx7qnrc2B5Xn5f",
+    "Du2qdfFa3o84k7xOvdScOhy9ncc",
+    "M4q5dcsOHoQPChxf6omcdqDGnEh",
+    "Rb4hdTuq0oBngVxahDCcfmWYnAf",
+    "SFfXdoUNVodNVFxYUWZcpukVnRg",
+    "FOuGdXKiJoAKchxs6yScm6FgnEg",
+    "KsRHd67D6oMJ2Qx4pw5cPuasnYb",
+    "Yd0sdv35oojWm6xXEANcjU2znKh",
+    "RlELdqroHogW3nxlRCfcEJrvnXc",
+    "Lvi7dOQVhoxTDtxiYpncFQ1DnOb",
+    "YofndAty1oh6zmxp80Gcm6rCnVb",
+    "Vd7WdWjsEoCxZJxXYnkcRJR4ngh",
+    "JYGjdjhwJo1SlWx6Uj9cSluan7c",
+    "JYnjdLReWoJl78x0dvDcpASxnMf",
+    "EH6fdT2E0ocNsOxYjzLctzvEnVf",
+    "UWigd9mOjoHCaAxDpOsclpnunXb",
+    "RLltdyM6GoizOtxtb0BcNIE4ntd",
+    "UfNCdACPlojiQKxFSn6cxBQJnEg",
+    "DPlQdJp36oF7NWx6H5Wc8jXZnXg",
+    "EHvmdpQ2SoG7DGxUHQHcmEQFnEd",
+    "LqNSdOs9royT8Zx20aWc31p9nNh",
+    "HLgtdhCnKoX7JexWJdJcWW72nhd",
+    "TIM9dh7vhodKnoxqBCscZv9Bn0e",
+    "EfpndPaOqo0A1wxEN08c8zDun3c",
+    "PkWPdIDZ1of2wZxEH3lcu4dwn7g",
+    "McxvdACjTopt29xZYKicfo0knEb",
+    "BuC9dHIl6oNSKExNjircXv3rnMM",
+    "OOnidxamToSkUZxBF66coXc1nQg",
+    "EcfjdtHfjoWbIoxkHJRcBUtinzg",
+    "JqmUdm9IMosUmYxf7GacwNrWnEf",
+    "Sd39dACAioCE1zxsgg9cMoANn02",
+    "J6tYdYJG2oX63ZxslhYcQ2rFnie",
+    "DnELdu5DUo5D8ZxxYvscV2KmnDd",
+    "DL5OdAiA1ovsYrxRuJ9cXi11nWg",
+    "U9aod5TdzoQmenxQgk3cHiRGnAf",
+    "RD6YdGdfRoEieOx1z8Ecy3OLnrb",
+    "VpXJd2b9novv9AxKrWscKnsrnZc",
+    "V2stdBraBo7OqFxhzGAcs9I2n3b",
+    "Onmud5HUroEJnZxFmzbcSKGfnvc",
+    "AV0Vd6zGloJMfmxfgi3cXZZ8nLf",
+    "SBQgdJc2ooF641xrmcFccxJSnBc",
+    "Cv2kdpdrooOOCHxraLUcfe69nmh",
+    "D5T6dwK8co2v5ix15m7c2qOMn2f",
+    "NsUbdMH2KozCUhxdVU7cAuMyn1b",
+    "ElzTdsNRPoUJISxE8GScsQYhnVF",
+    "XdJ4dlQOdo71Wrx2MarcNQuFnGg",
+    "Ps7edzwZ4oge1Nxy0iac2Nctnzf",
+    "OkGwdJPvwo6wHExIIgjcCiiNnTd",
+    "QfIQdupsOoQaOgxo21ecdRuNnVc",
+    "JeqQdCfKFoJ6t9xFZeAcGNJ4n3c",
+    "I579dn28uomIgixdIV4cuYQHnkg",
+    "KIgidsGbWofQU4xGivYcFmK1ngg",
+    "R8iCdJs6PomgPexyrpKckJBpnbf",
+    "TGUldBd7XoDBS8xdJd5cMxgunyd",
+    "TgT0dW6n3oTrFExYyJPcPTomnyf",
+    "H6rqdLNxIo0wryxmcx4c5DEyngg"
+   ],
+   "align": "",
+   "text": {
+    "0": "登录风控测试数据"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "KsRHd67D6oMJ2Qx4pw5cPuasnYb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前设备 Huawei-P70/HarmonyOS5/DeviceID-008 从未出现 → 新设备登录 → MEDIUM"
+   },
+   "runs": {
+    "0": "*0+5*0*1+y*0+8*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KIgidsGbWofQU4xGivYcFmK1ngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = HIGH, needCaptcha = true, reason = \"新IP登录, 新设备登录\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NxJ5dqkbNoQT7QxCHZWcqkkon1D": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HIGH/MEDIUM → needCaptcha=true，LOW → needCaptcha=false"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "EH1DdyI6HoCXpxxsPAuc4HJQnTh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一、LOW 风险场景"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "GKzIdQudSo2YmTxJpu3cMVuDnHc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "二、MEDIUM 风险场景"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "HLgtdhCnKoX7JexWJdJcWW72nhd": {
+   "type": "divider"
+  },
+  "PkWPdIDZ1of2wZxEH3lcu4dwn7g": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-007\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:221.219.150.100, deviceInfo:Chrome/Windows/DeviceID-001,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:51:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:53:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:55:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:57:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:59:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+12k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TgT0dW6n3oTrFExYyJPcPTomnyf": {
+   "type": "sheet",
+   "sheet": "PH8asGdznh4V9UtTag6cz9Wtnob_hVYnN2"
+  },
+  "Uat6dezIIoA6a6xszpPcEXUFnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = LOW, needCaptcha = false"
+   },
+   "runs": {
+    "0": "*0*1+2*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Vt5hd1zh3oIqbixWchncTL8dnpg": {
+   "type": "divider"
+  },
+  "EcfjdtHfjoWbIoxkHJRcBUtinzg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-008\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:12.34.56.78, deviceInfo:OnePlus-13/Android15/DeviceID-999,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+gi*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JeqQdCfKFoJ6t9xFZeAcGNJ4n3c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "10分钟内只有1次失败 → 未触发登录失败规则"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "M4q5dcsOHoQPChxf6omcdqDGnEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "组合不触发"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Rb4hdTuq0oBngVxahDCcfmWYnAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = MEDIUM, needCaptcha = true, reason = \"新IP登录\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RryTdV6xcoc72FxsQxjcb5lVn6T": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前设备已出现 → 正常"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "UWigd9mOjoHCaAxDpOsclpnunXb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景6：IP变化频繁"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Vd7WdWjsEoCxZJxXYnkcRJR4ngh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-005\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:221.219.150.100, deviceInfo:Chrome/Windows/DeviceID-001,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:55:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:57:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 08:59:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+rk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WFOfd6d4doTkQ8xlZSfcTJD9n9b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景2：老用户稳定环境"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EfpndPaOqo0A1wxEN08c8zDun3c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景7：短时间登录失败5次"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JqmUdm9IMosUmYxf7GacwNrWnEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前IP 12.34.56.78 从未出现 → 新IP"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Lvi7dOQVhoxTDtxiYpncFQ1DnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = MEDIUM, needCaptcha = true, reason = \"新设备登录\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Yd0sdv35oojWm6xXEANcjU2znKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP已出现过 → 正常"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "FiOEdRFDdoxgR6xPWDAcSKmnn7c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前设备已出现过 → 不触发「新设备登录」"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "I579dn28uomIgixdIV4cuYQHnkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多条规则命中，取最高：HIGH"
+   },
+   "runs": {
+    "0": "*0+b*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SFfXdoUNVodNVFxYUWZcpukVnRg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景4：新设备登录"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CBwQdl0gpoaTm9xhGokcN7cVn3f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "历史登录记录中的 loginStatus：0=失败，1=成功"
+   },
+   "runs": {
+    "0": "*0+9*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Du2qdfFa3o84k7xOvdScOhy9ncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备已出现过 → 正常"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EzvrdfVosom5zlxFrPDcSaefnxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = LOW, needCaptcha = false"
+   },
+   "runs": {
+    "0": "*0*1+2*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RlELdqroHogW3nxlRCfcEJrvnXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "组合不触发"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "WUBhd8WJ8oHxamx5db1cDzk6nne": {
+   "type": "callout",
+   "children": [
+    "KAYhd83tgok6Ffx5i1dcQNo2ngc",
+    "HCRld8n72otxwhxj8Vuc1oqwn4e",
+    "U3Z4dVd6PotOBuxlJp9cUrz9nie",
+    "CBwQdl0gpoaTm9xhGokcN7cVn3f",
+    "AsYFdkq0mopakXxQ5EfcfXpMnNg",
+    "NxJ5dqkbNoQT7QxCHZWcqkkon1D"
+   ],
+   "emoji_value": "1f514",
+   "align": "left"
+  },
+  "Zbvhdf8fJoB00px64ZxcKK2YnCS": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-003\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:61.129.42.100, deviceInfo:Chrome/Windows/DeviceID-001,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+ge*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "B6XodtrfPo5gLexNLnNckRvsnxg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最近10分钟内无失败记录 → 不触发「短时间登录失败」"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "J6tYdYJG2oX63ZxslhYcQ2rFnie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新IP + 新设备 → HIGH"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QfIQdupsOoQaOgxo21ecdRuNnVc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新IP + 新设备 → HIGH"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XdJ4dlQOdo71Wrx2MarcNQuFnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = MEDIUM, needCaptcha = true, reason = \"短时间内登录失败3次\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ElzTdsNRPoUJISxE8GScsQYhnVF": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "验证失败3次触发MEDIUM，而不是直接跳到HIGH"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "HCRld8n72otxwhxj8Vuc1oqwn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "JymcdbUFUoPpnExJo88cVgLQnCe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最近5次成功记录 IP=1个 → 不触发「IP变化频繁」"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "OkGwdJPvwo6wHExIIgjcCiiNnTd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-011\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:12.34.56.78, deviceInfo:OnePlus-13/Android15/DeviceID-999,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"12.34.56.78\\\",\\\"deviceInfo\\\":\\\"OnePlus-13/Android15/DeviceID-999\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:59:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+go*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Wj4XdXmjHoRxMxx7qnrc2B5Xn5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前IP 61.129.42.100 从未在历史记录中出现 → 新IP登录 → MEDIUM"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+e*0*2+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AV0Vd6zGloJMfmxfgi3cXZZ8nLf": {
+   "type": "divider"
+  },
+  "Cv2kdpdrooOOCHxraLUcfe69nmh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景10：MEDIUM与HIGH的边界 — 短时间失败3次 vs 5次"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "D5T6dwK8co2v5ix15m7c2qOMn2f": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-010\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:221.219.150.100, deviceInfo:Chrome/Windows/DeviceID-001,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:55:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:57:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:59:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 09:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+rk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RD6YdGdfRoEieOx1z8Ecy3OLnrb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前时间约 10:00，最近10分钟内有5次失败 → ≥5次 → HIGH"
+   },
+   "runs": {
+    "0": "*0+r*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RLltdyM6GoizOtxtb0BcNIE4ntd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-006\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：driver01,\\n当前登录信息：loginIp:60.205.98.200, deviceInfo:Samsung-S24/Android15/DeviceID-004,\\n最近登录信息：[{\\\"account\\\":\\\"driver01\\\",\\\"userType\\\":3,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Samsung-S24/Android15/DeviceID-004\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 09:00:00\\\"},{\\\"account\\\":\\\"driver01\\\",\\\"userType\\\":3,\\\"loginIp\\\":\\\"61.129.42.100\\\",\\\"deviceInfo\\\":\\\"Samsung-S24/Android15/DeviceID-004\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:30:00\\\"},{\\\"account\\\":\\\"driver01\\\",\\\"userType\\\":3,\\\"loginIp\\\":\\\"114.114.114.114\\\",\\\"deviceInfo\\\":\\\"Samsung-S24/Android15/DeviceID-004\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"},{\\\"account\\\":\\\"driver01\\\",\\\"userType\\\":3,\\\"loginIp\\\":\\\"222.66.88.100\\\",\\\"deviceInfo\\\":\\\"Samsung-S24/Android15/DeviceID-004\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:30:00\\\"},{\\\"account\\\":\\\"driver01\\\",\\\"userType\\\":3,\\\"loginIp\\\":\\\"218.75.80.30\\\",\\\"deviceInfo\\\":\\\"Samsung-S24/Android15/DeviceID-004\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+y1*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TGUldBd7XoDBS8xdJd5cMxgunyd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "速查表"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "U9aod5TdzoQmenxQgk3cHiRGnAf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-009\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:8.8.8.8, deviceInfo:Linux-X64/UnknownBrowser/DeviceID-HACK,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"8.8.8.8\\\",\\\"deviceInfo\\\":\\\"Linux-X64/UnknownBrowser/DeviceID-HACK\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:51:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"8.8.8.8\\\",\\\"deviceInfo\\\":\\\"Linux-X64/UnknownBrowser/DeviceID-HACK\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:53:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"8.8.8.8\\\",\\\"deviceInfo\\\":\\\"Linux-X64/UnknownBrowser/DeviceID-HACK\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:55:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"8.8.8.8\\\",\\\"deviceInfo\\\":\\\"Linux-X64/UnknownBrowser/DeviceID-HACK\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:57:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"8.8.8.8\\\",\\\"deviceInfo\\\":\\\"Linux-X64/UnknownBrowser/DeviceID-HACK\\\",\\\"loginStatus\\\":0,\\\"failReason\\\":\\\"密码错误\\\",\\\"loginTime\\\":\\\"2026-05-22 09:59:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+132*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FOuGdXKiJoAKchxs6yScm6FgnEg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-004\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：admin,\\n当前登录信息：loginIp:221.219.150.100, deviceInfo:Huawei-P70/HarmonyOS5/DeviceID-008,\\n最近登录信息：[{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"},{\\\"account\\\":\\\"admin\\\",\\\"userType\\\":1,\\\"loginIp\\\":\\\"221.219.150.100\\\",\\\"deviceInfo\\\":\\\"Chrome/Windows/DeviceID-001\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 07:30:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+gn*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "McxvdACjTopt29xZYKicfo0knEb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前时间约为 09:00，最近10分钟内（08:50~09:00）有5次失败记录 → 短时间失败≥5次 → HIGH"
+   },
+   "runs": {
+    "0": "*0+17*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OOnidxamToSkUZxBF66coXc1nQg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景8：新IP + 新设备"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "LqNSdOs9royT8Zx20aWc31p9nNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = MEDIUM, needCaptcha = true, reason = \"新IP登录, IP变化频繁\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QipTdfnIRoGz3ZxAcqvc8Ab3ncb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景1：完全正常 — 同IP同设备，历史记录正常"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "ROdldopmAok86ZxQgIoc55Qgn2d": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1001,\n    \"sessionId\": \"test-session-002\",\n    \"userToken\": \"test-token\",\n    \"question\": \"评估账号：courier01,\\n当前登录信息：loginIp:114.114.114.114, deviceInfo:Safari/MacOS/DeviceID-002,\\n最近登录信息：[{\\\"account\\\":\\\"courier01\\\",\\\"userType\\\":2,\\\"loginIp\\\":\\\"114.114.114.114\\\",\\\"deviceInfo\\\":\\\"Safari/MacOS/DeviceID-002\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 09:00:00\\\"},{\\\"account\\\":\\\"courier01\\\",\\\"userType\\\":2,\\\"loginIp\\\":\\\"114.114.114.114\\\",\\\"deviceInfo\\\":\\\"Safari/MacOS/DeviceID-002\\\",\\\"loginStatus\\\":1,\\\"failReason\\\":null,\\\"loginTime\\\":\\\"2026-05-22 08:00:00\\\"}]\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+gm*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CC2DdfFpGox7nixUUBVcPxYAnHd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景3：新IP登录"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DPlQdJp36oF7NWx6H5Wc8jXZnXg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前设备已出现过 → 正常"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "EH6fdT2E0ocNsOxYjzLctzvEnVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskLevel = MEDIUM, needCaptcha = true, reason = \"短时间内登录失败3次\""
+   },
+   "runs": {
+    "0": "*0*1+2*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  }
+ }
+}

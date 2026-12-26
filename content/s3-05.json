@@ -1,0 +1,6558 @@
+{
+ "page": "Q1MmdpGE1ovn6QxsXbDcEP01nhf",
+ "blocks": {
+  "doxcnNzUIaweA97G1L202sbxWSe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "类型"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnOsZlDeqd99ysc5zRZkW4Hh": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6uGc1SdBzJmoRFmRtkhFed"
+   ]
+  },
+  "doxcnVR6noWXiApm8NVNnLI5evc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnVsHt6Z9IAEDmqIuUBkubNc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "POST"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkEdy7Lk18vGTPdDOLlMVKh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnhaAb532UEgeazFYw8mrT9b"
+   ]
+  },
+  "doxcnAJA18tkK3ldMYMUpejXvMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEGaJp4viMS9yV5JmOPL7Cg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.main.py，导入并注册会话路由："
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEdF634Yrr6DUWVoyHtMVuc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx14K2L6Dwblo75RtiHyyLR"
+   ]
+  },
+  "doxcnkI5YTEJkbkdHjp6W4nc4kb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.modules.chat_thread.router import router as chat_thread_router\n\napp.include_router(chat_thread_router)"
+   },
+   "runs": {
+    "0": "*0|2+21*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnx14K2L6Dwblo75RtiHyyLR": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "默认值"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnV7iGzEXcCpHeBH9POui12f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnv09pCuAHfsyHTejpJGVKQg"
+   ]
+  },
+  "doxcnXJxbTfWAoEBfJKmQciDDEO": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnha53OeWn2LvFlwtTzQ7rMd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUGALrW7QmULx9vcgBvkeOf"
+   ]
+  },
+  "doxcnQzjhA7vWniilRoGt9BQE2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnjT3S9i3aM9gBa4JafeRyde": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求示例："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3cgssEpNgHNsHZb4uBuEmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCn7GaYGonCyfMBMR6SRrNd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "是否需要登录"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnQ3HqdMyXr0XHKMqlSW1stg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnyatVzSaMuM5CTvwEeiVvDh"
+   ]
+  },
+  "doxcnI5kHAbeylCIKlrvmkKxJwe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkrPhZMotarwx4nFGJKZADc"
+   ]
+  },
+  "doxcnMoxBPHlto3YcavHQH9xcvc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyx96fAWMPn9ihbjwjHFShc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYgDyKJBNlOxp2VZcDA4OUb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTGcMM3B31QMwfFzRWgj9Zb"
+   ]
+  },
+  "doxcnZMJi5bzdHzjTlXAN2djolA": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVurKADWABKpJOEJEqbDsee"
+   ]
+  },
+  "doxcnlc8hK9CmJA8Dh8zr5bCsTh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNfhhiF8QKZiijcOz1MmBZg"
+   ]
+  },
+  "doxcnylbRbdsMatKOzSYV0vKn5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnGS7q0lnY4gwMTBkSRzmzRb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTcSI0DmHSqqQ1Uj1f5Mjfg"
+   ]
+  },
+  "doxcnNilj2hbILdjEmSnVO1fVFh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "title"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnq5ZvH8kXlyvozKkutf2ULf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "created_at"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6R0nhjg5sAZKE0K4hy8NKb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应字段："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWVwPKn7kY4Qbp189N3Z2gb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkyzc4PIOZGZzX6uMPIXJ6p": {
+   "type": "image",
+   "align": "center",
+   "src": "ab6646e7a1b963aa88ab49be.webp",
+   "width": 1731,
+   "height": 1189,
+   "caption": {}
+  },
+  "doxcnPvHbk8wfGhdKqqrFONthFg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本章专注于会话管理功能。"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnYiTFwi8uISNx2utiVagEkg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMJazYrBrWrqmsUd3DmEWDf"
+   ]
+  },
+  "doxcnqT4Z3Lu90mrzudx2U1MaJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSetcYeciu1vSCVEzUj7rXg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnVurKADWABKpJOEJEqbDsee": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "更新时间"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcng5j9dJDEFs9HSlMMcErbmd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMiyo0fUEE5INrttaKXEyWb"
+   ]
+  },
+  "doxcnlZaElWDzJYXLNbxZrd0Utg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnswJ9a2nXUVHB2DIjHJB8Je": {
+   "type": "table_cell",
+   "children": [
+    "doxcneKS9grsHWUozKFQjoHrv7e"
+   ]
+  },
+  "doxcn2WqwANEutfpAgTpkmAUpAh": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3rsfqEOlgvmc7pNHwfdtOg"
+   ]
+  },
+  "doxcn5ePFsSWL7p256wKU3hyLtf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnsTgTiHWLWIGj6cHYz5xDRd"
+   ]
+  },
+  "doxcnUnGVTCtqG70RtJkjSl9JPf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "title"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuNA2lFWzG4XDUKwnlNlt1d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "类型"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn5tOIKox4KwPEAbgk5CEZuf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "array"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZ4d57q9yqpqpjLtciaNk8f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "updated_at"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqn9HkMVb3nQeYv31Eqdo7e": {
+   "type": "table_cell",
+   "children": [
+    "doxcn3CUmzTZtuGP8sxoz0mOEIN"
+   ]
+  },
+  "doxcnqv3fxmsdxR0kxKjmSVb7Tb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "功能"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnshAO9cnKg284iSoeROmqDc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "POST"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnOG9Ssg1zSHXhHJVNJuXbAd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "重命名会话"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnaTh4DZrhYbIvKa37EWnxJ1": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnnBYNODOJCjVkFJisP98Ske": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Repository"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnn2jf9Yh1mZZiQGIvKzPbue": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnrb5xfXoetzPPipJScyCVWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnNf0xEZ4CfzOmZZCB5Iy9Sf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "新会话"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnSqleDaaMRDm4PHL6XJLpfe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnaTh4DZrhYbIvKa37EWnxJ1"
+   ]
+  },
+  "doxcnjOWQqtantp2vonynz9rlXf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "app/modules/chat_thread/\n├── __init__.py\n├── models.py\n├── repository.py\n├── router.py\n├── schemas.py\n└── service.py"
+   },
+   "runs": {
+    "0": "*0|6+2u*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn8I0w5lzfVO14uJREOK2pni": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话标题"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnGnRKgv8m5MhrnXcCExvdve": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUaBmAu1YuBgbmwbrGex6Th"
+   ]
+  },
+  "doxcnQqULHRqFZDBUWFiVv1vUgf": {
+   "type": "table",
+   "columns_id": [
+    "colc9b245aa-8499-4741-b03c-64c705d4b338",
+    "col1afbd3d7-d90a-4009-93ea-4e4bf7cc7096",
+    "col8388a9bd-d815-40fc-989d-2d225febedc4"
+   ],
+   "rows_id": [
+    "rowd482f10c-4e35-4b7a-8968-3e3947d84d17",
+    "row1cf23726-0b60-4f6e-90f8-427d030dd9d9",
+    "row0444433f-6fc4-493d-ac15-b103b81474ec",
+    "row0972ca56-3576-47c1-9c11-66f75e075aa1",
+    "row2b3fba4d-b194-4b6e-9f63-99222770400b"
+   ],
+   "cell_set": {
+    "row1cf23726-0b60-4f6e-90f8-427d030dd9d9col1afbd3d7-d90a-4009-93ea-4e4bf7cc7096": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn5Imq95I26yIxYjguabhzAc"
+    },
+    "row1cf23726-0b60-4f6e-90f8-427d030dd9d9col8388a9bd-d815-40fc-989d-2d225febedc4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnqK1VIyjgklKwMSJy65VXzb"
+    },
+    "rowd482f10c-4e35-4b7a-8968-3e3947d84d17col1afbd3d7-d90a-4009-93ea-4e4bf7cc7096": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnI5kHAbeylCIKlrvmkKxJwe"
+    },
+    "row0444433f-6fc4-493d-ac15-b103b81474eccol1afbd3d7-d90a-4009-93ea-4e4bf7cc7096": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnMAxchbBnH14Rq3mZUwLeDe"
+    },
+    "row0444433f-6fc4-493d-ac15-b103b81474eccol8388a9bd-d815-40fc-989d-2d225febedc4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnkjPoWo4rRym8MhxZYOblhW"
+    },
+    "rowd482f10c-4e35-4b7a-8968-3e3947d84d17col8388a9bd-d815-40fc-989d-2d225febedc4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnxjCtc1ONwEN840QRfDCiDf"
+    },
+    "row1cf23726-0b60-4f6e-90f8-427d030dd9d9colc9b245aa-8499-4741-b03c-64c705d4b338": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn2WqwANEutfpAgTpkmAUpAh"
+    },
+    "row2b3fba4d-b194-4b6e-9f63-99222770400bcol1afbd3d7-d90a-4009-93ea-4e4bf7cc7096": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnGnRKgv8m5MhrnXcCExvdve"
+    },
+    "row2b3fba4d-b194-4b6e-9f63-99222770400bcolc9b245aa-8499-4741-b03c-64c705d4b338": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndsg05zuxo1FmqRn4ffl4Ef"
+    },
+    "rowd482f10c-4e35-4b7a-8968-3e3947d84d17colc9b245aa-8499-4741-b03c-64c705d4b338": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnkOgcsnhpBVfa4S4z3vw60b"
+    },
+    "row0444433f-6fc4-493d-ac15-b103b81474eccolc9b245aa-8499-4741-b03c-64c705d4b338": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn6yqj9GjFFvmGNldsgsZCqG"
+    },
+    "row0972ca56-3576-47c1-9c11-66f75e075aa1colc9b245aa-8499-4741-b03c-64c705d4b338": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcny5VmHUYIPwIujW6HNyGxjg"
+    },
+    "row2b3fba4d-b194-4b6e-9f63-99222770400bcol8388a9bd-d815-40fc-989d-2d225febedc4": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcn5ePFsSWL7p256wKU3hyLtf"
+    },
+    "row0972ca56-3576-47c1-9c11-66f75e075aa1col1afbd3d7-d90a-4009-93ea-4e4bf7cc7096": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWOIQS5wfeVY36cFb6SXugb"
+    },
+    "row0972ca56-3576-47c1-9c11-66f75e075aa1col8388a9bd-d815-40fc-989d-2d225febedc4": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnSStOmwfWptLa5NBJcuw1Ed"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnkjPoWo4rRym8MhxZYOblhW": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXJxbTfWAoEBfJKmQciDDEO"
+   ]
+  },
+  "doxcnSStOmwfWptLa5NBJcuw1Ed": {
+   "type": "table_cell",
+   "children": [
+    "doxcnCZck7z3dfubHiiSXn4M2Ze"
+   ]
+  },
+  "doxcnkrPhZMotarwx4nFGJKZADc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnxHXnvHlzHuMCLTyZd5mhfc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMoxBPHlto3YcavHQH9xcvc"
+   ]
+  },
+  "doxcn2OGrEZOLxJjEhIznbHdXxt": {
+   "type": "table_cell",
+   "children": [
+    "doxcnbgJG3saS6lVTCtKiEGqFQg"
+   ]
+  },
+  "doxcn7FVALfXJwux0woSuFu6iOg": {
+   "type": "table",
+   "columns_id": [
+    "colae618d3e-c76a-43e0-b924-1eface6d6a19",
+    "col37ea3e8d-7d37-43d6-a72f-f760101b95ac",
+    "col123e8b05-4019-45cb-a81c-8b183021d5bb",
+    "col20ae327e-334a-488f-8aa4-737c9132ed2f",
+    "colf429ba7f-b40e-4466-b63b-2400e941c36a"
+   ],
+   "rows_id": [
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68b",
+    "row4eab73b0-867a-45d8-b65c-362209958a55"
+   ],
+   "cell_set": {
+    "row4eab73b0-867a-45d8-b65c-362209958a55col123e8b05-4019-45cb-a81c-8b183021d5bb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnN02QfNdAWTA2PqD2GItQG0"
+    },
+    "row4eab73b0-867a-45d8-b65c-362209958a55col20ae327e-334a-488f-8aa4-737c9132ed2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnUUYZELpgLo4OIOQAuj0lUe"
+    },
+    "row4eab73b0-867a-45d8-b65c-362209958a55colae618d3e-c76a-43e0-b924-1eface6d6a19": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcncW6d8Z2quXENeweP6pzWbc"
+    },
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68bcol20ae327e-334a-488f-8aa4-737c9132ed2f": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnEdF634Yrr6DUWVoyHtMVuc"
+    },
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68bcol37ea3e8d-7d37-43d6-a72f-f760101b95ac": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcntiGeXUz84hLHorOYiqbGEF"
+    },
+    "row4eab73b0-867a-45d8-b65c-362209958a55col37ea3e8d-7d37-43d6-a72f-f760101b95ac": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn2OGrEZOLxJjEhIznbHdXxt"
+    },
+    "row4eab73b0-867a-45d8-b65c-362209958a55colf429ba7f-b40e-4466-b63b-2400e941c36a": {
+     "block_id": "doxcnMMalRPzSTfJYonGAupSYvg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68bcol123e8b05-4019-45cb-a81c-8b183021d5bb": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnOsZlDeqd99ysc5zRZkW4Hh"
+    },
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68bcolae618d3e-c76a-43e0-b924-1eface6d6a19": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnRBD9aJjeumsW61pFJct7Zd"
+    },
+    "rowa6236f06-5119-42d7-b6e5-f16df3dad68bcolf429ba7f-b40e-4466-b63b-2400e941c36a": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnfNfBI9gxfiS9FfiYtsbsJg"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnYrkNXwnSg0cjKF4Isr6ytM": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "PATCH"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnTS0X33PPVC4P9rbUuTACOb": {
+   "type": "table_cell",
+   "children": [
+    "doxcn9sHza3ntS1NOIqhGbAa2Sg"
+   ]
+  },
+  "doxcn9sHza3ntS1NOIqhGbAa2Sg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "[].created_at"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnCZck7z3dfubHiiSXn4M2Ze": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads/{thread_id}"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnSDs1pYnsAvJEXKkqwrpCyg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求体字段"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K43td3tutoklXUxv412cODFLnib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改app.common.schemas.py 文件，添加统一基类"
+   },
+   "runs": {
+    "0": "*0*1+2*0*1*2+l*0*1+a"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn9vai2B71lIUAg8Q4DqhkEc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "[].title"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkJ4opzXPD8fdZdBFxnVHIg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "[].updated_at"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOTc6261OIUnjVdR1tlWKph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnj6r67bglFCvaQ6R7OQAZh7": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "接口设计"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyatVzSaMuM5CTvwEeiVvDh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "id"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn67t0hjfApDsBFd4NEJU2eg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话数据分成两部分："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnMFq5QIxK4fcs0rFBgdDB6b": {
+   "type": "table_cell",
+   "children": [
+    "doxcnDmizRRNa38u6nfK2ojiuHe"
+   ]
+  },
+  "doxcnitdNlc8k48PUtNRT0m7Irg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "删除会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn0k81yFlhM2EcaFp9ZE4O8d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXsHESoSmOqThhDwNW2p3Zr": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建时间"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnoZIykWwnCE2xphgWwljDGg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "UUID"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnQLPzxz4wRISIP5aDUGsjfg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "会话标题、所属用户、创建时间等元数据保存在 chat_threads 表中；"
+   },
+   "runs": {
+    "0": "*0+m*0*1+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnu2nEuFJKGX2XaZNkoLwHMe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "首先实现创建会话接口。完成这一章后，项目会具备完整的会话模块骨架，后面三个接口都在这个模块中继续补充。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcn0yRInVcwsat4fj6Kfz7Gbl": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n  \"id\": \"11111111-1111-1111-1111-111111111111\",\n  \"title\": \"保险咨询\",\n  \"created_at\": \"2026-06-28T10:00:00.000000+08:00\",\n  \"updated_at\": \"2026-06-28T10:00:00.000000+08:00\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+4s*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1plictREk7uiyHCwjmZaEb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话 ID，也是 LangGraph 的 thread_id"
+   },
+   "runs": {
+    "0": "*0+l*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3CUmzTZtuGP8sxoz0mOEIN": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "datetime"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnCQNgKHuAbPOyV5aOq2PvNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Q1MmdpGE1ovn6QxsXbDcEP01nhf": {
+   "type": "page",
+   "children": [
+    "doxcnm9QLM4pAY6pbNawwxrj7te",
+    "doxcnGPNbafY85snNY5jTHD6qEf",
+    "doxcnOTc6261OIUnjVdR1tlWKph",
+    "doxcn67t0hjfApDsBFd4NEJU2eg",
+    "doxcnQLPzxz4wRISIP5aDUGsjfg",
+    "doxcnqdL9qQgO67BgHnTjVo0QNc",
+    "doxcnGczElhy5tU3ALMOqdOfuVf",
+    "doxcnPvHbk8wfGhdKqqrFONthFg",
+    "doxcnOHiKLXSl6zNkk0iLDQdpZg",
+    "doxcnviuk38OpjTiE2fGncJbV2c",
+    "doxcnVpa3IdHaFwOZILca0b0Tuf",
+    "doxcnnMEDBVCtUVZaM23fJj0oQd",
+    "doxcnCQNgKHuAbPOyV5aOq2PvNc",
+    "doxcnpCVZCeMl8B0ksJIiHZsPie",
+    "doxcnQqULHRqFZDBUWFiVv1vUgf",
+    "doxcnnowyYKUwtZxdBJmXN1rrnG",
+    "doxcnYCkCWjYAyYfwhMo3gs3QP8",
+    "doxcnu2nEuFJKGX2XaZNkoLwHMe",
+    "doxcnj6r67bglFCvaQ6R7OQAZh7",
+    "doxcnt3Zkyd6eVmn2U1LL1VIYVd",
+    "doxcnR0djdIqg8HdljRjNi8falc",
+    "doxcnSDs1pYnsAvJEXKkqwrpCyg",
+    "doxcn7FVALfXJwux0woSuFu6iOg",
+    "doxcnbbxpIxeYGLbaGAjTP0jHs1",
+    "doxcnCd1cTaNdtgWXx39vzhm3he",
+    "doxcnjT3S9i3aM9gBa4JafeRyde",
+    "doxcnFArTEltCa8537Oprek7KXg",
+    "doxcnXhg7J8iIP0ShTDApIq4S2b",
+    "doxcn0yRInVcwsat4fj6Kfz7Gbl",
+    "doxcnrS3SDfT1sf39KG36Nmfy4f",
+    "doxcnq5l2xFt6pkfZk7Fgc30dUg",
+    "doxcnWVwPKn7kY4Qbp189N3Z2gb",
+    "doxcnewaEHoEhV3SwrBAf5J8Jeb",
+    "doxcnikXe9bnsfOb3yOhI5metlb",
+    "doxcnjOWQqtantp2vonynz9rlXf",
+    "doxcnrb5xfXoetzPPipJScyCVWf",
+    "doxcnylbRbdsMatKOzSYV0vKn5f",
+    "doxcni72U3RYxQQltAmFNMC79Sb",
+    "doxcnbNRLHvBZtjyp4qnv6Zvdsc",
+    "doxcnAJA18tkK3ldMYMUpejXvMd",
+    "doxcnglLJyBDACTydGIIIIqDAMc",
+    "doxcnlAn0tsvy8EX0ifaFGFTvCd",
+    "doxcnVnGVxiFulilqJbrgLmWBjg",
+    "doxcn5UUVuB1ufMhYb7ThOgVw8c",
+    "doxcnlZaElWDzJYXLNbxZrd0Utg",
+    "doxcnTlfCV39W3rcbKretQloldg",
+    "K43td3tutoklXUxv412cODFLnib",
+    "BdLnd3ubkoqHm8xjKF6cFRkrn9e",
+    "DcWzd5KPzorC3exT45Yc25GIn5b",
+    "doxcnLHZPZa0SMHi0hHmYqkNwcu",
+    "doxcnoaSKTR1OhI6CX9Ud5Rzb0g",
+    "doxcnXRXUAnGulXJ4XG3r4EZvof",
+    "doxcnqT4Z3Lu90mrzudx2U1MaJd",
+    "doxcnnBYNODOJCjVkFJisP98Ske",
+    "doxcncemXmEh6obgOUzLv9sPlkf",
+    "doxcnzK8s0gOwyIPQ0ull2HtMkd",
+    "doxcnjnMMayy9SV0JK81m6iB0Vb",
+    "doxcnDRUuzGRWAILSe0mlljTYmg",
+    "doxcnaH5zjMnk4E5AGbJUtYTkId",
+    "doxcnfUXaodRCJuDipj6h5pBuvg",
+    "doxcndqdP5SxkqkhYvoAbslOnve",
+    "doxcn06i4AZmF5IDOP4Zp0tCzth",
+    "doxcnccSBvTH8sqyt6QoxCzvTVf",
+    "doxcnVGwgy71GTT16XBJm4bVd9f",
+    "doxcn2XbFAtVr4DyZh5M50kPPyc",
+    "doxcnb4rkxCyKzVacl4HQ5r8i3d",
+    "doxcn4o4xDhvueWBBzca1vIoAdf",
+    "doxcnYqyXpa020z3gV9fWnhQ9ed",
+    "doxcn7MZFV5Pli1AvU8FkLO2iLh",
+    "doxcnzdPPZ4f45ab8l1U1bEvQNf",
+    "doxcnmeFS86myNoFBhGwxA2Lpxh",
+    "doxcnLtxWlJCgqWnJa7cojWjiPN",
+    "doxcn0k81yFlhM2EcaFp9ZE4O8d",
+    "doxcneLUtGS3SxJJ7C4b2jNqWbT",
+    "doxcn1RkJq0zGDfag9PMVibT30f",
+    "doxcnEGaJp4viMS9yV5JmOPL7Cg",
+    "doxcnkI5YTEJkbkdHjp6W4nc4kb",
+    "doxcnyx96fAWMPn9ihbjwjHFShc",
+    "doxcnyJwZgBzz9nNkwLR1vLWuXg",
+    "doxcnYwS9KbbjJiNrX9EZYaEcfh",
+    "doxcnkyzc4PIOZGZzX6uMPIXJ6p",
+    "doxcnWOaEItvifZHD9nmkLtPurh",
+    "doxcnes1XdjuYccPMc7Dqn3SmcF",
+    "doxcn0SvdOcbIy1Agu2jrGaNc5c",
+    "doxcn3cgssEpNgHNsHZb4uBuEmf",
+    "doxcn3oeJGiEYZuj93joon0Vdqg",
+    "doxcn9cgBvHU7DDd51mMdRUm67g",
+    "doxcnq3lZ79I6nqF87br7yo4Xfe",
+    "doxcnQzjhA7vWniilRoGt9BQE2e",
+    "doxcn0GJMIW7BnoEHdZPTutmfpf",
+    "doxcnZ6mMojnqTWwLjhbemWc9Sb",
+    "doxcnQTdhVLTOk8iaVFasZkouMf",
+    "doxcn6R0nhjg5sAZKE0K4hy8NKb",
+    "doxcnzAjhKA7KyiAPwy0twttzUe",
+    "doxcnml4Anv7OU7cV6r7QpvP4Qu",
+    "doxcnemiMkZyA4ACf5RUMxeFeqc",
+    "doxcnVXTATNxmBGvYS5K4qdpfFh",
+    "doxcnwFB20E3jzDQX1UhY3hXzzh",
+    "doxcn1MfgJFr1Var7mzlquhiA4f",
+    "doxcn2IeuWTNQJKU4etmDgacmSg",
+    "doxcnWkWWT47Ist6holyYzkfTfe",
+    "doxcnvBeZodvQVp05PofAtbHRKf",
+    "doxcnz8SZ3pkUpMlPLJgrpFpRzb",
+    "doxcnbk4GlihTutiXMhefqeV0wh",
+    "doxcnx46LSxolmKUR5jOCo6Sgif",
+    "doxcnjSkwijtteUeZyXUHg1kYLf",
+    "doxcn7tOfHBeU9eUefJEFJv6vFt",
+    "doxcnQnmwSkls6tGXQanfnGrx9c",
+    "doxcnlHI4rKaZF0HTaXgl24eF0f",
+    "doxcnsJeL6nmQCka65V0m0FCZ6d",
+    "doxcnc4kGUOhUnEh7JoZfLedWmg",
+    "doxcnx086pxzQSVH9gSHG0bedVg",
+    "doxcndUBA6lVkwCWq9sDwn2oZ7e",
+    "doxcnLneM8vdS4zTmnLUKIRGIWg",
+    "doxcnjJkXqskvU728agiXDKOVJb",
+    "doxcnRLi2pkov8cY8mOjJwJet0e",
+    "doxcn5iMQWkiPoV9qp5D9Uu1dGh",
+    "doxcnYFvjZ97Gt8wA6yW6Rd1dWd",
+    "doxcnCSVKNX4OFg8nULerWRADkh",
+    "doxcnTpJs5AeqEY5EquuyqMIFDg",
+    "doxcnVDT6bzt5KTW6eVLxq3rbNb",
+    "doxcnrIdHCY56TJ4m69pxKYA9sd",
+    "doxcnUCdpwwUIWoqgebsGzGfA7g",
+    "doxcnMdybnJdV4k2psZn2M8YpVg",
+    "doxcnTgPoj08WPaZKmq1EuIa0gA",
+    "doxcnyl8hEmweHqywZlxdIFeRje",
+    "doxcn4q7BGvUg5uE1GcycV8lw4g",
+    "doxcnGeIVph4CmJJJRiJOprYCsb",
+    "doxcnFB4YPvSxRxG5z1gdbPuUwe",
+    "doxcnlS0zKH1MMHhGhzHSsmN3Fb",
+    "doxcnHqeEOCvWsdb2Yk6ULNvybf",
+    "doxcntPuTh6ICyTSpN865nbOb2q",
+    "doxcnkoRO97zAtudOv1NPDm7occ",
+    "doxcnaJsggF1hGIWi0JYISFPc4g",
+    "doxcn4QONIdYveHuctmjSAe5hxh",
+    "doxcnSx2IWpOKODYNQW60GqFvte",
+    "doxcntZ4x0dWxpAYAz1qMEo5gbl",
+    "doxcnCSZCgtStr3vndvztAyeYvh",
+    "doxcn84P0mwGdJzw5C2hfq6dshh",
+    "doxcnZ6CEyOlbbpZm6DoquupWqc",
+    "doxcnTt3MOhxjl1I0CrrjGUozrG",
+    "doxcnt14scVT3QlI7GYphvF9Zvg",
+    "doxcnLbiz3wW2rkpwmqlXAzD7JX",
+    "doxcnN80erysfzfT49p77Hdtw3d",
+    "doxcnDYw4Z2JP6LQvhAW7R89FOd",
+    "doxcnZJPy2LtUBVfSLCJjmnFw5c",
+    "doxcnYUYLielbawc4ixEjyUsQib",
+    "doxcnRw8YV278VtQQeQKp2KUZMh",
+    "doxcnAhcmPpSLnmv7E9vGA3Tgrf",
+    "doxcnhSmzid2PbzR6o60q9FStu3",
+    "doxcn6gEA8vrMla0lCOcoXXGiY1",
+    "doxcnh9C3UWcvVoWzfQe5yXy3bb",
+    "doxcnLuA2U1ENU3jlIwEDQric1d",
+    "doxcnM2E3yF6eMmpPyI5dcFVnoh",
+    "doxcnYiUr2an41q4JbCinlGNjVf",
+    "doxcnfZwLaOVpUn6bXAVgY9LuUc",
+    "doxcnibZOwQX79nsU2W1WtgsIJc",
+    "doxcnHPx2oUtaqDlh1t6p7wvwUd",
+    "doxcniBc6y6uBwtVRVFzCaySrse",
+    "doxcnFkVsBOfa0Pdogb4ZZQwFpR",
+    "doxcnfPmWYeuhu0h33QPp7BCDOg",
+    "doxcnzrT9vDipk6zj7B4dT5P5fh",
+    "doxcn5IABL2i7iyVjld1NUimDhf",
+    "doxcnwQa2kG1SXw3ic3YzgEtgoe",
+    "doxcnKVnZunJaZID3xTVpvMfE0d",
+    "doxcnD61F99a3tbXwaUbW74Icjf",
+    "doxcnCq4QPkWHCQW5SXp2savB2d",
+    "doxcnmAyN31qrwmtcSqCcJIEIrh",
+    "doxcn0Agba9oaTXlJulQ0xL2BIh",
+    "doxcn3ydBurcuY6NOBLHx8lDn2d",
+    "doxcn7mJesQa8MEqkR90R9ZmmGg",
+    "doxcnCbZrguvG0KI3BZY6TGASkd",
+    "doxcnFZkH2BRHmoR4rMO5CIYzMe",
+    "doxcnbxxJtkJbXg8trx5IDWBDne",
+    "doxcnPIHuotqYiTiaDour6i8Hke",
+    "doxcnz4yzcbBpSoihdIIDfsY7fb",
+    "doxcnKsxZueth0gfult3MmjcOkf",
+    "doxcnQDAjLlZpWh9kHNKzJc5nob",
+    "doxcnbR0ZIx2kf51LqG4dev9ejb",
+    "doxcnoutFn0FdUcoWxDZKrRmuMf",
+    "doxcnLHJYDlwMGY4U3TQozZxHgh",
+    "doxcnKfLLo2QkRMVbhUuGYSn4te",
+    "doxcnTZJgpXyfMX6yIFAjd26jyd",
+    "doxcnlXv2YDljyv5n4ao7oj1WWh",
+    "doxcnlcNzd937eVlTWCUVbmaS0c",
+    "doxcnnA3bouceSmmkgYD1TGPSJh",
+    "doxcnfEJt5hwBGoMW5tmdxWNNIh",
+    "doxcnAxqg5UZWb5tEkGzuSf4wLr",
+    "doxcnQLJHEkoG6IxgzsAC1xDQlL",
+    "doxcnge9cYxUr6SFTsa22wvmyWh",
+    "doxcnB5aMqgOLQUExFVbC2ilctf",
+    "doxcnBxXCj95NIhLi9JnkqW1wye",
+    "doxcnAKSWDupgvRKKYyjMttlvsg",
+    "doxcnCF0cV0UsCeIHtzMvAAUPTg",
+    "doxcn3eOLh9hD9aYIMkjmbxjAmh",
+    "doxcnjJbgJwoH9TkGAaSGZZA2Oc",
+    "doxcnYSaGqRc04uA6Ont2R491hf",
+    "doxcnetmb3FEsroiPqe4TiQzYUh",
+    "doxcnshbeIxNwkQnYupsP0dKiod",
+    "doxcn9NChZPufbr3OGDMxjdkrNf",
+    "doxcniVmM2cQPsZNo6Anf2KoGxb",
+    "doxcnz7kuqtSD12EQQSIk7zccsg",
+    "doxcnoF4ll9RtPeQKHyOC9bACwd",
+    "doxcnxxjR2Mj9SsrnwD1qbk0ZZe",
+    "doxcnWU0DilJpcW31GF4blPR5Ch",
+    "doxcn1HK4VqZHWVDSEyn1KjJ6ld",
+    "doxcnemizx9M6ERdihUbRskkPud",
+    "doxcnPwT7H6Iw33v8AU2Gv6mLcg",
+    "doxcnuLFoub0haBd0eFSsqvWuRe",
+    "doxcnzHl3OhPMDkP9XoPFCbG2Ic",
+    "doxcnFLcn6B1gBaZkDNfJ5RiJpg",
+    "doxcnxkEyM5pKKcoJggp1KJqMqc",
+    "doxcnNJvpQaFNTSyKrc6w9Da5ef",
+    "doxcnHB8IlGTOSlhNugcwRhplYd",
+    "doxcnnk6cTL0L66eFLBSImGpX9g",
+    "doxcntcKxS5000E15kuVuzx2LJb",
+    "doxcnGImEUdsmhN0OJMTcDMA8Ih",
+    "doxcnrGF8YzFccKByCA8zAmT9AP",
+    "doxcnepMEGv0niuAFATn3hgyq7c",
+    "doxcnnVdyuzbpcwCzmc3W0tCoSc",
+    "doxcnYB7SPmtuiHKGpfT0Ef6ZQb",
+    "doxcnMerhLktpo2LhTFsOARoWVh",
+    "doxcn2kYJfh38Aptl59GlPp3m8e",
+    "doxcnSD9ED8s2cfnr5DFhknOhuf",
+    "doxcngDoYrqzRpWms1NOcMNu1Nc",
+    "doxcnL3KM87QfRnQDnDJN3Xnrhb",
+    "doxcnbvWyYTQvuq2uNfaCQ4kvEg",
+    "doxcnWXrWlEJrb9XJKXCJUYIMde",
+    "doxcn2Cv1akKkzmE7gGAlJiuyPg",
+    "doxcn8GQHvnkci6owcGsbc4Ej8g",
+    "doxcnKgsYudNKdlsozBzLgeCvBb",
+    "doxcnnw6RknLce7aXgJGFCmlfUh",
+    "doxcn1YPW4GNLnZ7AlJLYVZwLje",
+    "doxcnxqcjoMPSDkGjLwNCimSxFe",
+    "doxcnUl9xqpoyRXTM1USLk0qHXg",
+    "doxcn7mYOOq99B7J66QZglfcdlf",
+    "doxcnX2IV7Q2J36YTEcHO3bJRte",
+    "doxcnnMjscIxjjHx3Mu1dh2zcOb",
+    "doxcnSi0s8enovEAX0zaYAIE5JG",
+    "doxcn3YTMp4Z4pHwTNViNSoQDzb"
+   ],
+   "align": "left",
+   "text": {
+    "0": "Day04.会话管理"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn0AYPdcbCJ8xnDJDoxCZK3d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "是否需要登录"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn5Imq95I26yIxYjguabhzAc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnshAO9cnKg284iSoeROmqDc"
+   ]
+  },
+  "doxcnnowyYKUwtZxdBJmXN1rrnG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3rsfqEOlgvmc7pNHwfdtOg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcneKS9grsHWUozKFQjoHrv7e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnsZXHGWXW8kWM3sEWxasywb": {
+   "type": "table_cell",
+   "children": [
+    "doxcn0wPktXyM2V5o9WZXcDkztg"
+   ]
+  },
+  "doxcn0wPktXyM2V5o9WZXcDkztg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "字段"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnOSUmFhxjZa3hLWBzxL2pSg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn1plictREk7uiyHCwjmZaEb"
+   ]
+  },
+  "doxcnfUXaodRCJuDipj6h5pBuvg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy.ext.asyncio import AsyncSession\n\nfrom .repository import ChatThreadRepository\nfrom .models import ChatThread\n\nclass ChatThreadService:\n\n    def __init__(self, session: AsyncSession):\n        self.session = session\n        self.repository = ChatThreadRepository(session)\n\n    async def add(self, user_id: int , title: str):\n        # 用上下文管理，开启事务，运行完成，自动commit，出现异常，自动rollback\n        async with self.session.begin():\n            # 创建对象，对象 映射 到数据库 一条数据\n            chat_thread = ChatThread(user_id = user_id, title = title)\n            # 新增对象，就是插入一条数据\n            await self.repository.add(chat_thread)\n\n            return chat_thread"
+   },
+   "runs": {
+    "0": "*0|c+9f*0+8*0*1+17*0|1+1*0*1+8*0|1+x*0+c*0*1+m*0|1+1*0*1+c*0|1+1n*0+c*0*1+f*0|1+1*0*1+c*0|2+14*0+u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLHZPZa0SMHi0hHmYqkNwcu": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.schemas.py，先定义创建请求和会话响应："
+   },
+   "runs": {
+    "0": "*0+3*0*1+y*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndqdP5SxkqkhYvoAbslOnve": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcngKXrE9VmFTD7gkdpWMU9zQ": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnqK1VIyjgklKwMSJy65VXzb": {
+   "type": "table_cell",
+   "children": [
+    "doxcngKXrE9VmFTD7gkdpWMU9zQ"
+   ]
+  },
+  "doxcn6uGc1SdBzJmoRFmRtkhFed": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "必填"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnbbxpIxeYGLbaGAjTP0jHs1": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应字段："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnes1XdjuYccPMc7Dqn3SmcF": {
+   "type": "image",
+   "align": "center",
+   "src": "aba2edb3256b3f5d666c1978.webp",
+   "width": 1734,
+   "height": 652,
+   "caption": {}
+  },
+  "doxcnLtxWlJCgqWnJa7cojWjiPN": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Annotated\n\nfrom fastapi import APIRouter, Depends, Header\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.infra.database import get_session\nfrom .schemas import *\nfrom .service import ChatThreadService\n\nrouter = APIRouter(prefix = \"/api/v1/chat-threads\", tags=[\"会话管理的接口\"])\n\ndef get_service(session:AsyncSession = Depends(get_session)):\n    return ChatThreadService(session)\n\n@router.post(\"\", response_model=ChatThreadResponse)\nasync def create_chat_thread(\n    request: ChatThreadCreate,\n    user_id: Annotated[int, Header(alias=\"x-user-id\")],\n    service:ChatThreadService = Depends(get_service),\n):\n    \"\"\"创建会话\"\"\"\n    \n    return await service.add(user_id, request.title)"
+   },
+   "runs": {
+    "0": "*0|h+ed*0+4*0*1+1f*0|3+1m*0+4*0*2+a*0|1+1*0*2+4*0|1+1*0*2+4*0+1c"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMD2YJ42zj4qg9qrdXNyXUg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话标题，长度 1 到 200，首尾空格会被去除"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcnXmVINSQjNuSY5agI9O4KSb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnq5ZvH8kXlyvozKkutf2ULf"
+   ]
+  },
+  "doxcngCTQx5NxpWKqWOxvdmBPbf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnHKyhwSwDJTaCmbHTmR85Qe"
+   ]
+  },
+  "doxcnhaAb532UEgeazFYw8mrT9b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "更新时间"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnsTgTiHWLWIGj6cHYz5xDRd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads/{thread_id}"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn0GJMIW7BnoEHdZPTutmfpf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "查询当前用户拥有的全部对话会话。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnDmizRRNa38u6nfK2ojiuHe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话标题"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnewaEHoEhV3SwrBAf5J8Jeb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建会话模块"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnYnyYnPHCPcTotHqANkVZze": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "类型"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnikXe9bnsfOb3yOhI5metlb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在 app/modules 下新建 chat_thread 包，并创建本章需要的文件："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+5*0*1+b*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqdL9qQgO67BgHnTjVo0QNc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "会话历史消息属于消息数据，将来用LangChain来管理。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnaH5zjMnk4E5AGbJUtYTkId": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.service.py，实现创建业务："
+   },
+   "runs": {
+    "0": "*0+3*0*1+y*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOHiKLXSl6zNkk0iLDQdpZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUGALrW7QmULx9vcgBvkeOf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVXTATNxmBGvYS5K4qdpfFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnVpa3IdHaFwOZILca0b0Tuf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcndsg05zuxo1FmqRn4ffl4Ef": {
+   "type": "table_cell",
+   "children": [
+    "doxcnitdNlc8k48PUtNRT0m7Irg"
+   ]
+  },
+  "doxcnemiMkZyA4ACf5RUMxeFeqc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[\n  {\n    \"id\": \"11111111-1111-1111-1111-111111111111\",\n    \"title\": \"保险咨询\",\n    \"created_at\": \"2026-06-28T10:00:00.000000+08:00\",\n    \"updated_at\": \"2026-06-28T10:10:00.000000+08:00\"\n  }\n]"
+   },
+   "runs": {
+    "0": "*0|7+58*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNCCV27qtMcQp636Z9bJCSc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNzUIaweA97G1L202sbxWSe"
+   ]
+  },
+  "doxcnT6Zj6PpB1oLBlgyxWs9tPI": {
+   "type": "table_cell",
+   "children": [
+    "doxcnoZIykWwnCE2xphgWwljDGg"
+   ]
+  },
+  "doxcnTlfCV39W3rcbKretQloldg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Schemas"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnHKyhwSwDJTaCmbHTmR85Qe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcneLUtGS3SxJJ7C4b2jNqWbT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn08qXXay1BjyLaFg0pgZw0p": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话数组"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWOIQS5wfeVY36cFb6SXugb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYrkNXwnSg0cjKF4Isr6ytM"
+   ]
+  },
+  "doxcnnMEDBVCtUVZaM23fJj0oQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，我们暂时不实现登录认证。前端在每次请求中固定携带 x-user-id 请求头，用它模拟当前登录用户，这里默认使用用户 ID 1，后续接入真实认证时再替换。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+9*0+s*0*1+1*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnSYtHHuGOmaiZfMHfqheE0c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnxjCtc1ONwEN840QRfDCiDf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSetcYeciu1vSCVEzUj7rXg"
+   ]
+  },
+  "doxcnhzOhvVafVqTgbt1wYnAU9g": {
+   "type": "table_cell",
+   "children": [
+    "doxcn0AYPdcbCJ8xnDJDoxCZK3d"
+   ]
+  },
+  "doxcnVKVmzOmauMSN7vpHCBsp4f": {
+   "type": "table_cell",
+   "children": [
+    "doxcntxyweiba9WpbUmo8UbFTec"
+   ]
+  },
+  "doxcnYCkCWjYAyYfwhMo3gs3QP8": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "创建会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnbgJG3saS6lVTCtKiEGqFQg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkOgcsnhpBVfa4S4z3vw60b": {
+   "type": "table_cell",
+   "children": [
+    "doxcnqv3fxmsdxR0kxKjmSVb7Tb"
+   ]
+  },
+  "doxcnviuk38OpjTiE2fGncJbV2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要注意的是，保险商城有用户的概念，不同用户查看到的会话列表是不一样的，所以会话是与用户绑定的。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcnN02QfNdAWTA2PqD2GItQG0": {
+   "type": "table_cell",
+   "children": [
+    "doxcndWuGJc15gp2cWvQ6H4EwIb"
+   ]
+  },
+  "doxcnThjdVxMHfzNxcNBiXfy06b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "会话 ID"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnUUYZELpgLo4OIOQAuj0lUe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNf0xEZ4CfzOmZZCB5Iy9Sf"
+   ]
+  },
+  "doxcnzdPPZ4f45ab8l1U1bEvQNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnglLJyBDACTydGIIIIqDAMc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Models"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnjnMMayy9SV0JK81m6iB0Vb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "add() 只负责把对象加入当前 Session，事务由 Service 统一管理。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBELhabY9bME1JldtqqC6sh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnUnGVTCtqG70RtJkjSl9JPf"
+   ]
+  },
+  "doxcncemXmEh6obgOUzLv9sPlkf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.repository.py，先实现新增："
+   },
+   "runs": {
+    "0": "*0+3*0*1+11*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndKeCdc5ljJyY1F84hy2sog": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnq3lZ79I6nqF87br7yo4Xfe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "接口设计"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnzK8s0gOwyIPQ0ull2HtMkd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy.ext.asyncio import AsyncSession\n\nfrom .models import ChatThread\n\n\nclass ChatThreadRepository:\n\n    def __init__(self, session:AsyncSession):\n        self.session = session\n\n    async def add(self, chat_thread: ChatThread):\n        self.session.add(chat_thread)"
+   },
+   "runs": {
+    "0": "*0|b+6n*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6yqj9GjFFvmGNldsgsZCqG": {
+   "type": "table_cell",
+   "children": [
+    "doxcnJLAcNhN1aivPflOccVAKWe"
+   ]
+  },
+  "doxcnGPNbafY85snNY5jTHD6qEf": {
+   "type": "image",
+   "align": "center",
+   "src": "32688aa3e278cfd4d575e962.webp",
+   "width": 1759,
+   "height": 932,
+   "caption": {}
+  },
+  "doxcnmeFS86myNoFBhGwxA2Lpxh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.router.py，添加创建会话的逻辑。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+x*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcntxyweiba9WpbUmo8UbFTec": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建时间"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn7MZFV5Pli1AvU8FkLO2iLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDRUuzGRWAILSe0mlljTYmg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Service"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnVnGVxiFulilqJbrgLmWBjg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from uuid import UUID, uuid4\n\nfrom sqlalchemy import BigInteger, String\nfrom sqlalchemy.dialects.postgresql import UUID as PG_UUID\nfrom sqlalchemy.orm import Mapped, mapped_column\n\nfrom app.common.models import Base, CreateAtMixin, UpdateAtMixin\n\n\nclass ChatThread(Base, CreateAtMixin, UpdateAtMixin):\n    \"\"\"客服会话\"\"\"\n\n    __tablename__ = \"chat_threads\"\n\n    id: Mapped[UUID] = mapped_column(\n        PG_UUID(as_uuid=True),\n        primary_key=True,\n        default=uuid4,\n    )\n    user_id: Mapped[int] = mapped_column(BigInteger)\n    title: Mapped[str] = mapped_column(\n        String(200),\n        default=\"新会话\",\n        server_default=\"新会话\",\n    )"
+   },
+   "runs": {
+    "0": "*0|o+hx*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnQTdhVLTOk8iaVFasZkouMf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求参数：无。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTcSI0DmHSqqQ1Uj1f5Mjfg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "[]"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnb4rkxCyKzVacl4HQ5r8i3d": {
+   "type": "image",
+   "align": "center",
+   "src": "4b1904e83b23ecdf0c318018.webp",
+   "width": 981,
+   "height": 676,
+   "caption": {}
+  },
+  "doxcndi3IknKl93z3mCuPJCylKd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnL5LuV1Cwk8T0pzZCcw7UMf"
+   ]
+  },
+  "doxcny5VmHUYIPwIujW6HNyGxjg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOG9Ssg1zSHXhHJVNJuXbAd"
+   ]
+  },
+  "doxcn4o4xDhvueWBBzca1vIoAdf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要想获取请求头中的user_id，必须使用FastAPI提供的Header函数："
+   },
+   "runs": {
+    "0": "*0+9*0*1+7*0+f*0*1+6*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnC62585GMHC0C2N7u3NMN9c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "[].id"
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFArTEltCa8537Oprek7KXg": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "curl -X POST http://127.0.0.1:8002/api/v1/chat-threads \\\n  -H \"Authorization: Bearer <access_token>\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"title\":\"保险咨询\"}'"
+   },
+   "runs": {
+    "0": "*0|3+3z*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoaSKTR1OhI6CX9Ud5Rzb0g": {
+   "type": "code",
+   "children": [],
+   "language": "python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom uuid import UUID\n\nfrom pydantic import BaseModel, Field, field_validator\n\n\nclass ChatThreadCreate(BaseModel):\n    \"\"\"创建会话请求\"\"\"\n\n    title: str = Field(default=\"新会话\", min_length=1, max_length=200)\n\n    @field_validator(\"title\", mode=\"before\")\n    @classmethod\n    def normalize_title(cls, value: str) -> str:\n        return value.strip()\n\n\nclass ChatThreadResponse(BaseModel):\n    \"\"\"会话响应\"\"\"\n\n    id: UUID\n    title: str\n    created_at: datetime\n    updated_at: datetime"
+   },
+   "runs": {
+    "0": "*0|n+dc*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpCVZCeMl8B0ksJIiHZsPie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本章我们要实现的功能包括："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnyJwZgBzz9nNkwLR1vLWuXg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn3oeJGiEYZuj93joon0Vdqg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "查询会话列表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnYwS9KbbjJiNrX9EZYaEcfh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开页面，访问http://localhost:5173，点击【让顾问帮我选】后，点击【登录】，即可看到咨询顾问页面"
+   },
+   "runs": {
+    "0": "*0+7*0*1+l*0+4*0*2+6*0+6*0*2+2*0+c"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ]
+   }
+  },
+  "doxcnbNRLHvBZtjyp4qnv6Zvdsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn9cgBvHU7DDd51mMdRUm67g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建会话后，前端需要查询当前用户的全部会话，用于展示左侧会话列表。本章在现有模块中逐层补充查询能力。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnj6ExH4NL2LcszXJs4zbCAg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYnyYnPHCPcTotHqANkVZze"
+   ]
+  },
+  "doxcnutYki3Hy3zKYrRTBAhwdRd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnCn7GaYGonCyfMBMR6SRrNd"
+   ]
+  },
+  "doxcnG7rlBIKgufL1PRWthcmtne": {
+   "type": "table_cell",
+   "children": [
+    "doxcn5tOIKox4KwPEAbgk5CEZuf"
+   ]
+  },
+  "doxcnMMalRPzSTfJYonGAupSYvg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMD2YJ42zj4qg9qrdXNyXUg"
+   ]
+  },
+  "doxcnMiyo0fUEE5INrttaKXEyWb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn0SvdOcbIy1Agu2jrGaNc5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFVtJqKxMeMCtyYnPXY9tPg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn8I0w5lzfVO14uJREOK2pni"
+   ]
+  },
+  "doxcnMJazYrBrWrqmsUd3DmEWDf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "GET"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTGcMM3B31QMwfFzRWgj9Zb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnxhsXxbrweYuFVePYFwa1cf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnZ4d57q9yqpqpjLtciaNk8f"
+   ]
+  },
+  "doxcnzAjhKA7KyiAPwy0twttzUe": {
+   "type": "table",
+   "columns_id": [
+    "cola66356fe-ec97-40ad-b1a6-c06461a8ed65",
+    "colf5ae881e-38cb-498a-8661-028d68762880",
+    "col9473716a-e086-46f6-a028-340c22adfcb1"
+   ],
+   "rows_id": [
+    "row2da09683-ed6a-4407-a488-29ed303e2e9b",
+    "rowf0caa69b-e0ff-4fd2-a9d6-1c63151f58b5",
+    "rowcf155680-1a88-4906-a4f0-c8458759c911",
+    "rowb08a0b67-6b07-41d3-801f-39b1f6ce6313",
+    "row732323a8-2554-4fbb-94f3-7deca1f2c9fd",
+    "row68ba6006-ed80-4192-89ec-169496d7fb22"
+   ],
+   "cell_set": {
+    "rowf0caa69b-e0ff-4fd2-a9d6-1c63151f58b5col9473716a-e086-46f6-a028-340c22adfcb1": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnwxRDjjA52CwftBmr1OcLKd"
+    },
+    "row2da09683-ed6a-4407-a488-29ed303e2e9bcolf5ae881e-38cb-498a-8661-028d68762880": {
+     "block_id": "doxcnNCCV27qtMcQp636Z9bJCSc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row732323a8-2554-4fbb-94f3-7deca1f2c9fdcol9473716a-e086-46f6-a028-340c22adfcb1": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnKLz1MHoPRwPqI5k62HTMQe"
+    },
+    "rowcf155680-1a88-4906-a4f0-c8458759c911cola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnySLAHe3lrcoQQcDa94i2rb"
+    },
+    "row2da09683-ed6a-4407-a488-29ed303e2e9bcola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsZXHGWXW8kWM3sEWxasywb"
+    },
+    "row68ba6006-ed80-4192-89ec-169496d7fb22cola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnWGM2LdkSvuH7mVYxYIbt4o"
+    },
+    "row68ba6006-ed80-4192-89ec-169496d7fb22colf5ae881e-38cb-498a-8661-028d68762880": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcndi3IknKl93z3mCuPJCylKd"
+    },
+    "rowb08a0b67-6b07-41d3-801f-39b1f6ce6313colf5ae881e-38cb-498a-8661-028d68762880": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnSqleDaaMRDm4PHL6XJLpfe"
+    },
+    "row732323a8-2554-4fbb-94f3-7deca1f2c9fdcola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnTS0X33PPVC4P9rbUuTACOb"
+    },
+    "row732323a8-2554-4fbb-94f3-7deca1f2c9fdcolf5ae881e-38cb-498a-8661-028d68762880": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcngCTQx5NxpWKqWOxvdmBPbf"
+    },
+    "rowb08a0b67-6b07-41d3-801f-39b1f6ce6313col9473716a-e086-46f6-a028-340c22adfcb1": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFVtJqKxMeMCtyYnPXY9tPg"
+    },
+    "rowcf155680-1a88-4906-a4f0-c8458759c911col9473716a-e086-46f6-a028-340c22adfcb1": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnHDPsCCuYREyTj2xLqcDpHg"
+    },
+    "rowcf155680-1a88-4906-a4f0-c8458759c911colf5ae881e-38cb-498a-8661-028d68762880": {
+     "block_id": "doxcnS4vQMB20wCUwk92rTPSPFc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowf0caa69b-e0ff-4fd2-a9d6-1c63151f58b5cola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGS7q0lnY4gwMTBkSRzmzRb"
+    },
+    "rowf0caa69b-e0ff-4fd2-a9d6-1c63151f58b5colf5ae881e-38cb-498a-8661-028d68762880": {
+     "block_id": "doxcnG7rlBIKgufL1PRWthcmtne",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row2da09683-ed6a-4407-a488-29ed303e2e9bcol9473716a-e086-46f6-a028-340c22adfcb1": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnU2DrV2WUdqa6BsjuKze8wz"
+    },
+    "row68ba6006-ed80-4192-89ec-169496d7fb22col9473716a-e086-46f6-a028-340c22adfcb1": {
+     "block_id": "doxcnZMJi5bzdHzjTlXAN2djolA",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "rowb08a0b67-6b07-41d3-801f-39b1f6ce6313cola66356fe-ec97-40ad-b1a6-c06461a8ed65": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbCeSFib5W2cC1EyXlepmCh"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnAUFxLgSWtIz23AV0UDowwc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "字段"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnR0djdIqg8HdljRjNi8falc": {
+   "type": "table",
+   "columns_id": [
+    "cole9bd4d6b-a108-4d4e-ad8a-67d5bb203a81",
+    "colb167d7d5-5dad-48fd-bef7-549f80793e34",
+    "cola9eab92d-339f-4c04-85cb-246db6747d51"
+   ],
+   "rows_id": [
+    "row24e9cd6d-8e34-41c7-b7eb-eef27822e37d",
+    "rowbc237996-7fbe-4250-999e-e20a823b0ab8"
+   ],
+   "cell_set": {
+    "row24e9cd6d-8e34-41c7-b7eb-eef27822e37dcolb167d7d5-5dad-48fd-bef7-549f80793e34": {
+     "block_id": "doxcnV27Gz8Gh0qsnGoU4pBPbMc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row24e9cd6d-8e34-41c7-b7eb-eef27822e37dcole9bd4d6b-a108-4d4e-ad8a-67d5bb203a81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnYgDyKJBNlOxp2VZcDA4OUb"
+    },
+    "rowbc237996-7fbe-4250-999e-e20a823b0ab8cola9eab92d-339f-4c04-85cb-246db6747d51": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn6bsAQUnb1QaGh4hDR50L0d"
+    },
+    "rowbc237996-7fbe-4250-999e-e20a823b0ab8colb167d7d5-5dad-48fd-bef7-549f80793e34": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnswJ9a2nXUVHB2DIjHJB8Je"
+    },
+    "rowbc237996-7fbe-4250-999e-e20a823b0ab8cole9bd4d6b-a108-4d4e-ad8a-67d5bb203a81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnDtBxTQEiZKA67JqBEqNsgg"
+    },
+    "row24e9cd6d-8e34-41c7-b7eb-eef27822e37dcola9eab92d-339f-4c04-85cb-246db6747d51": {
+     "block_id": "doxcnutYki3Hy3zKYrRTBAhwdRd",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    }
+   },
+   "header_row": true
+  },
+  "doxcnrS3SDfT1sf39KG36Nmfy4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnHDPsCCuYREyTj2xLqcDpHg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnThjdVxMHfzNxcNBiXfy06b"
+   ]
+  },
+  "doxcnWOaEItvifZHD9nmkLtPurh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在咨询顾问页面，默认就会创建一个新会话，也可以点击【新建咨询】，创建更多会话："
+   },
+   "runs": {
+    "0": "*0+q*0*1*2+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ]
+   }
+  },
+  "DcWzd5KPzorC3exT45Yc25GIn5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1RkJq0zGDfag9PMVibT30f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "注册会话路由"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnDtBxTQEiZKA67JqBEqNsgg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVsHt6Z9IAEDmqIuUBkubNc"
+   ]
+  },
+  "doxcnZ6mMojnqTWwLjhbemWc9Sb": {
+   "type": "table",
+   "columns_id": [
+    "col424c9ba4-9a26-413a-a1ea-7d443a0c2aaf",
+    "colef933bd5-a802-42d8-bf7f-e75a5119e4eb",
+    "coledaba740-fa90-4813-9584-4d970efc421c"
+   ],
+   "rows_id": [
+    "rowb27ea7f7-fc36-46e9-88a4-8f860a1088cb",
+    "row1905c14f-ecec-4f8c-a4a3-37bd7774ff4c"
+   ],
+   "cell_set": {
+    "rowb27ea7f7-fc36-46e9-88a4-8f860a1088cbcolef933bd5-a802-42d8-bf7f-e75a5119e4eb": {
+     "block_id": "doxcnV7iGzEXcCpHeBH9POui12f",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1905c14f-ecec-4f8c-a4a3-37bd7774ff4ccol424c9ba4-9a26-413a-a1ea-7d443a0c2aaf": {
+     "block_id": "doxcnYiTFwi8uISNx2utiVagEkg",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1905c14f-ecec-4f8c-a4a3-37bd7774ff4ccoledaba740-fa90-4813-9584-4d970efc421c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnlc8hK9CmJA8Dh8zr5bCsTh"
+    },
+    "row1905c14f-ecec-4f8c-a4a3-37bd7774ff4ccolef933bd5-a802-42d8-bf7f-e75a5119e4eb": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnha53OeWn2LvFlwtTzQ7rMd"
+    },
+    "rowb27ea7f7-fc36-46e9-88a4-8f860a1088cbcol424c9ba4-9a26-413a-a1ea-7d443a0c2aaf": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnxHXnvHlzHuMCLTyZd5mhfc"
+    },
+    "rowb27ea7f7-fc36-46e9-88a4-8f860a1088cbcoledaba740-fa90-4813-9584-4d970efc421c": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnhzOhvVafVqTgbt1wYnAU9g"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnfXg7xtQBp0SZCuXZRTiSUb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "字段"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcni72U3RYxQQltAmFNMC79Sb": {
+   "type": "image",
+   "align": "center",
+   "src": "a213576f6b114a8907d1a269.webp",
+   "width": 1159,
+   "height": 632,
+   "caption": {}
+  },
+  "doxcnwRsAa2jY8wPdGhuXSMtCSc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "datetime"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnwxRDjjA52CwftBmr1OcLKd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn08qXXay1BjyLaFg0pgZw0p"
+   ]
+  },
+  "doxcnCd1cTaNdtgWXx39vzhm3he": {
+   "type": "table",
+   "columns_id": [
+    "col060d2267-fbd6-4a28-a4e6-1ad575b28678",
+    "col8f0e60cb-5a2f-43bc-a88a-a96f7aa45857",
+    "col194ccdcf-b630-4216-83c1-f25599bf9d18"
+   ],
+   "rows_id": [
+    "row3f10ed11-1cf8-4236-90b4-960cead9b3da",
+    "row917f1284-e167-439c-b322-9c5d1a1d02c8",
+    "rowcdb94322-0101-4611-b85b-d3bcdd1efa6a",
+    "row62ef160c-b277-499d-bada-ee97558e1444",
+    "row2006653a-d963-4055-8d6f-44b745ccaff3"
+   ],
+   "cell_set": {
+    "row62ef160c-b277-499d-bada-ee97558e1444col8f0e60cb-5a2f-43bc-a88a-a96f7aa45857": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnqn9HkMVb3nQeYv31Eqdo7e"
+    },
+    "row917f1284-e167-439c-b322-9c5d1a1d02c8col060d2267-fbd6-4a28-a4e6-1ad575b28678": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQ3HqdMyXr0XHKMqlSW1stg"
+    },
+    "row917f1284-e167-439c-b322-9c5d1a1d02c8col194ccdcf-b630-4216-83c1-f25599bf9d18": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnOSUmFhxjZa3hLWBzxL2pSg"
+    },
+    "rowcdb94322-0101-4611-b85b-d3bcdd1efa6acol060d2267-fbd6-4a28-a4e6-1ad575b28678": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnBELhabY9bME1JldtqqC6sh"
+    },
+    "row2006653a-d963-4055-8d6f-44b745ccaff3col194ccdcf-b630-4216-83c1-f25599bf9d18": {
+     "block_id": "doxcnkEdy7Lk18vGTPdDOLlMVKh",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row3f10ed11-1cf8-4236-90b4-960cead9b3dacol060d2267-fbd6-4a28-a4e6-1ad575b28678": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnFbrU55wgjkgBI4MpMg1sxe"
+    },
+    "row3f10ed11-1cf8-4236-90b4-960cead9b3dacol8f0e60cb-5a2f-43bc-a88a-a96f7aa45857": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnj6ExH4NL2LcszXJs4zbCAg"
+    },
+    "row62ef160c-b277-499d-bada-ee97558e1444col060d2267-fbd6-4a28-a4e6-1ad575b28678": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnXmVINSQjNuSY5agI9O4KSb"
+    },
+    "row62ef160c-b277-499d-bada-ee97558e1444col194ccdcf-b630-4216-83c1-f25599bf9d18": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnVKVmzOmauMSN7vpHCBsp4f"
+    },
+    "row917f1284-e167-439c-b322-9c5d1a1d02c8col8f0e60cb-5a2f-43bc-a88a-a96f7aa45857": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnT6Zj6PpB1oLBlgyxWs9tPI"
+    },
+    "row3f10ed11-1cf8-4236-90b4-960cead9b3dacol194ccdcf-b630-4216-83c1-f25599bf9d18": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcng5j9dJDEFs9HSlMMcErbmd"
+    },
+    "rowcdb94322-0101-4611-b85b-d3bcdd1efa6acol194ccdcf-b630-4216-83c1-f25599bf9d18": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnMFq5QIxK4fcs0rFBgdDB6b"
+    },
+    "rowcdb94322-0101-4611-b85b-d3bcdd1efa6acol8f0e60cb-5a2f-43bc-a88a-a96f7aa45857": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnOh8bjWepWpe4dzVpZGiAbd"
+    },
+    "row2006653a-d963-4055-8d6f-44b745ccaff3col060d2267-fbd6-4a28-a4e6-1ad575b28678": {
+     "block_id": "doxcnxhsXxbrweYuFVePYFwa1cf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row2006653a-d963-4055-8d6f-44b745ccaff3col8f0e60cb-5a2f-43bc-a88a-a96f7aa45857": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIFk4CtthsXTcenYgE8jXgT"
+    }
+   },
+   "header_row": true
+  },
+  "doxcnFbrU55wgjkgBI4MpMg1sxe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnfXg7xtQBp0SZCuXZRTiSUb"
+   ]
+  },
+  "doxcnMAxchbBnH14Rq3mZUwLeDe": {
+   "type": "table_cell",
+   "children": [
+    "doxcn9xAviHoDBGpY0Ppbp4jEjb"
+   ]
+  },
+  "doxcnm9QLM4pAY6pbNawwxrj7te": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "智能客服需要支持多轮对话。用户可以同时拥有多个会话："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnMX81x4RWTP7z24E3CwbWMe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "是"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnS4vQMB20wCUwk92rTPSPFc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnVR6noWXiApm8NVNnLI5evc"
+   ]
+  },
+  "doxcnlAn0tsvy8EX0ifaFGFTvCd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "数据库初始化脚本已经创建了 chat_threads 表，因此不需要修改数据库 Schema。打开 app.modules.chat_thread.models.py："
+   },
+   "runs": {
+    "0": "*0+e*0*1+c*0+o*0*1+x*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRBD9aJjeumsW61pFJct7Zd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAUFxLgSWtIz23AV0UDowwc"
+   ]
+  },
+  "doxcnccSBvTH8sqyt6QoxCzvTVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端发起的创建会话请求只传递了title参数："
+   },
+   "runs": {
+    "0": "*0+f*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcndWuGJc15gp2cWvQ6H4EwIb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "否"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnxY02ynWPqq2Ed1Lus6drKb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcntiGeXUz84hLHorOYiqbGEF": {
+   "type": "table_cell",
+   "children": [
+    "doxcnuNA2lFWzG4XDUKwnlNlt1d"
+   ]
+  },
+  "doxcnv09pCuAHfsyHTejpJGVKQg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5UUVuB1ufMhYb7ThOgVw8c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "id 既是会话表主键，也是后续传给 LangGraph 的 thread_id。user_id 标记会话属于哪个用户。created_at 和 updated_at 由已有的 Mixin 提供。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+s*0*1+9*0+1*0*1+7*0+c*0*1+a*0+3*0*1+a*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnNfhhiF8QKZiijcOz1MmBZg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "是"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnml4Anv7OU7cV6r7QpvP4Qu": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应示例："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BdLnd3ubkoqHm8xjKF6cFRkrn9e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from pydantic import BaseModel, ConfigDict\n\n# 数据校验的基类\nclass BaseSchema(BaseModel):\n    # 可以让BaseModel校验字段时不仅可以基于dict获取属性，还可以基于类的字段来获取属性\n    # 因此只要类A和类B的属性一样，就可以把类A的对象直接赋值给类B\n    model_config = ConfigDict(from_attributes=True)"
+   },
+   "runs": {
+    "0": "*0*1*2+5*0*1+9*0*1*2+7*0*1+l*0|2+2*0*1+9*0|1+1*0*1*2+6*0*1+m*0|1+1*0*1+1g*0|1+1*0*1+11*0|1+1*0*1+u*0*1*2+f*0*1+1*0*1*2+4*0*1+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnV27Gz8Gh0qsnGoU4pBPbMc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnn2jf9Yh1mZZiQGIvKzPbue"
+   ]
+  },
+  "doxcnbCeSFib5W2cC1EyXlepmCh": {
+   "type": "table_cell",
+   "children": [
+    "doxcn9vai2B71lIUAg8Q4DqhkEc"
+   ]
+  },
+  "doxcnWGM2LdkSvuH7mVYxYIbt4o": {
+   "type": "table_cell",
+   "children": [
+    "doxcnkJ4opzXPD8fdZdBFxnVHIg"
+   ]
+  },
+  "doxcn6bsAQUnb1QaGh4hDR50L0d": {
+   "type": "table_cell",
+   "children": [
+    "doxcnMX81x4RWTP7z24E3CwbWMe"
+   ]
+  },
+  "doxcnIFk4CtthsXTcenYgE8jXgT": {
+   "type": "table_cell",
+   "children": [
+    "doxcnwRsAa2jY8wPdGhuXSMtCSc"
+   ]
+  },
+  "doxcnUaBmAu1YuBgbmwbrGex6Th": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "DELETE"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnGczElhy5tU3ALMOqdOfuVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKLz1MHoPRwPqI5k62HTMQe": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXsHESoSmOqThhDwNW2p3Zr"
+   ]
+  },
+  "doxcnt3Zkyd6eVmn2U1LL1VIYVd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "为当前用户创建一个新的对话会话。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnq5l2xFt6pkfZk7Fgc30dUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "虽然请求参数只有一个title，但有一个隐含的参数，就是user_id。当前登录用户是谁，当前会话就必须属于谁，前端会通过请求头传递user_id给后端，我们必须通过请求头拿到user_id，组装会话数据，写入数据库。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+5*0+d*0*1+7*0+1h*0*1+7*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwFB20E3jzDQX1UhY3hXzzh": {
+   "type": "table",
+   "columns_id": [
+    "col0e892e45-2a2f-4c4f-a55a-dca4a02a69a3",
+    "col4a252864-fdad-4ba6-bac2-224e78852b31"
+   ],
+   "rows_id": [
+    "rowbc8a4034-86bc-4b36-b56e-8918acb887bd",
+    "row1a0a3f0c-a383-4941-ab17-d4701e2f19f2",
+    "row142204d2-b685-4ff2-8ac0-28cd70dccb2b",
+    "row8007dcdb-aae3-4d1d-a65f-a0d41f2049f5",
+    "row80800246-9e53-4726-b836-44862033d704"
+   ],
+   "cell_set": {
+    "row8007dcdb-aae3-4d1d-a65f-a0d41f2049f5col0e892e45-2a2f-4c4f-a55a-dca4a02a69a3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnKguO18frrCNrfhtnD3KbAg"
+    },
+    "row8007dcdb-aae3-4d1d-a65f-a0d41f2049f5col4a252864-fdad-4ba6-bac2-224e78852b31": {
+     "block_id": "doxcnEGV6sHUz59oBxjwfaIKnFc",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row80800246-9e53-4726-b836-44862033d704col0e892e45-2a2f-4c4f-a55a-dca4a02a69a3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcneF6E6J9Kbq4vc4KzIgfEXN"
+    },
+    "rowbc8a4034-86bc-4b36-b56e-8918acb887bdcol0e892e45-2a2f-4c4f-a55a-dca4a02a69a3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmvjwhfDByiYB3iPkds7X4e"
+    },
+    "row1a0a3f0c-a383-4941-ab17-d4701e2f19f2col0e892e45-2a2f-4c4f-a55a-dca4a02a69a3": {
+     "block_id": "doxcnFHa7fH7sMrPgCYIbWHtksf",
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     }
+    },
+    "row1a0a3f0c-a383-4941-ab17-d4701e2f19f2col4a252864-fdad-4ba6-bac2-224e78852b31": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn37QNevTh43ynWakqyXASbf"
+    },
+    "row80800246-9e53-4726-b836-44862033d704col4a252864-fdad-4ba6-bac2-224e78852b31": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnnBTIoQXiPxLLEefWEEoOxC"
+    },
+    "rowbc8a4034-86bc-4b36-b56e-8918acb887bdcol4a252864-fdad-4ba6-bac2-224e78852b31": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnbgz76cYoJj3jvh0pQgDZXd"
+    },
+    "row142204d2-b685-4ff2-8ac0-28cd70dccb2bcol0e892e45-2a2f-4c4f-a55a-dca4a02a69a3": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn2LrMgAvNI0qyH4qOpvzn8f"
+    },
+    "row142204d2-b685-4ff2-8ac0-28cd70dccb2bcol4a252864-fdad-4ba6-bac2-224e78852b31": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnJp9I8cYG43hlUbsMRAw7nd"
+    }
+   }
+  },
+  "doxcnL5LuV1Cwk8T0pzZCcw7UMf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "string"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnVGwgy71GTT16XBJm4bVd9f": {
+   "type": "image",
+   "align": "center",
+   "src": "f5b33916fec3af54e4d7cb60.webp",
+   "width": 908,
+   "height": 424,
+   "caption": {}
+  },
+  "doxcncW6d8Z2quXENeweP6pzWbc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnNilj2hbILdjEmSnVO1fVFh"
+   ]
+  },
+  "doxcnXRXUAnGulXJ4XG3r4EZvof": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建会话时可以不传 title，默认使用“新会话”。校验器会先去掉标题两端空格，再检查长度。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+5*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXhg7J8iIP0ShTDApIq4S2b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应示例："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnySLAHe3lrcoQQcDa94i2rb": {
+   "type": "table_cell",
+   "children": [
+    "doxcnC62585GMHC0C2N7u3NMN9c"
+   ]
+  },
+  "doxcn2XbFAtVr4DyZh5M50kPPyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而写入数据库时还需要知道user_id，这个信息不是通过参数传递，而是在请求头中："
+   },
+   "runs": {
+    "0": "*0+c*0*1+7*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn9xAviHoDBGpY0Ppbp4jEjb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "GET"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnJLAcNhN1aivPflOccVAKWe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "查询会话列表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn06i4AZmF5IDOP4Zp0tCzth": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Router"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnOh8bjWepWpe4dzVpZGiAbd": {
+   "type": "table_cell",
+   "children": [
+    "doxcndKeCdc5ljJyY1F84hy2sog"
+   ]
+  },
+  "doxcnYqyXpa020z3gV9fWnhQ9ed": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "async def create_chat_thread(\n    request: ChatThreadCreate,\n    user_id: Annotated[int, Header(alias=\"x-user-id\")],\n    service:ChatThreadService = Depends(get_service),\n)"
+   },
+   "runs": {
+    "0": "*0|2+1p*0+4*0*1+1f*0|2+1j*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnU2DrV2WUdqa6BsjuKze8wz": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxY02ynWPqq2Ed1Lus6drKb"
+   ]
+  },
+  "doxcnfNfBI9gxfiS9FfiYtsbsJg": {
+   "type": "table_cell",
+   "children": [
+    "doxcnSYtHHuGOmaiZfMHfqheE0c"
+   ]
+  },
+  "doxcnpo1KqGviPCbOuXaFvJwhpd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn37QNevTh43ynWakqyXASbf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnq7q1VEZ59W87dsdq1UwQIe"
+   ]
+  },
+  "doxcn4QONIdYveHuctmjSAe5hxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKsxZueth0gfult3MmjcOkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSi0s8enovEAX0zaYAIE5JG": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "curl -i -X DELETE \"http://localhost:8001/api/v1/chat-threads/{thread_id}\" -H \"x-user-id: 1\""
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnTpJs5AeqEY5EquuyqMIFDg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "重命名会话"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnbR0ZIx2kf51LqG4dev9ejb": {
+   "type": "image",
+   "align": "center",
+   "src": "06d67e301a59290802c8ea07.webp",
+   "width": 1153,
+   "height": 296,
+   "caption": {}
+  },
+  "doxcnSD9ED8s2cfnr5DFhknOhuf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "接口设计"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnWXrWlEJrb9XJKXCJUYIMde": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "async def delete(self, thread: ChatThread) -> None:\n    await self.session.delete(thread)"
+   },
+   "runs": {
+    "0": "*0|1+1g*0+11"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnYbKDNvPnlokPXv9L5QhFgf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnM7Qs6QrHFS9zQyXjWbqwuf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求头"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnWkWWT47Ist6holyYzkfTfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxxjR2Mj9SsrnwD1qbk0ZZe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "class ApplicationError(Exception):\n    \"\"\"应用业务异常基类\"\"\"\n\n    status_code: int = 500                # 默认状态码\n    code: str = \"APPLICATION_ERROR\"       # 默认异常code\n    message: str = \"服务器内部错误\"        # 默认异常提示"
+   },
+   "runs": {
+    "0": "*0|1+z*0+4*0*1+e*0|2+2*0*1+4*0+12*0*1+7*0|1+1*0*1+4*0+12*0*1+a*0|1+1*0*1+4*0+w*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMerhLktpo2LhTFsOARoWVh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "删除会话（课下实战）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnQUKRvqaWFln2tmgp1UAsqf": {
+   "type": "table_cell",
+   "children": [
+    "doxcney6AeHbaUnZJj4mxZxp5dg"
+   ]
+  },
+  "doxcnYSaGqRc04uA6Ont2R491hf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnnpEjEVQ8mJnqLKXDXPbjAC": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "status_code 表示 HTTP 状态码"
+   },
+   "runs": {
+    "0": "*0*1+b*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnx086pxzQSVH9gSHG0bedVg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.router.py，添加查询接口："
+   },
+   "runs": {
+    "0": "*0+3*0*1+x*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBYGpGBAce4jaaSUUGcp7JH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一处理的是我们主动定义的业务异常。请求参数校验异常、程序 Bug 等其他异常仍然由 FastAPI 自身处理，不要把所有异常都转换成业务错误。"
+   },
+   "runs": {
+    "0": "*0+8*0*1*2+9*0+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnDYw4Z2JP6LQvhAW7R89FOd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在 app.modules.chat_thread 包中新建 exceptions.py，定义会话不存在异常："
+   },
+   "runs": {
+    "0": "*0+2*0*1+n*0+6*0*1+d*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnh9C3UWcvVoWzfQe5yXy3bb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlUAEjEVWytB4kx5S9AuCRc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "注意：重命名必须做校验，如果会话不存在，或者会话属于其他用户，都统一返回会话不存在，避免泄露其他用户的会话信息。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntPuTh6ICyTSpN865nbOb2q": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理论上，我们要写两个方法："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnBCsF1zgfuLe70PL16lmbSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "message 表示错误提示"
+   },
+   "runs": {
+    "0": "*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnbgz76cYoJj3jvh0pQgDZXd": {
+   "type": "table_cell",
+   "children": [
+    "doxcniFfCfLqi3zjnpRwcurfLjh"
+   ]
+  },
+  "doxcnemizx9M6ERdihUbRskkPud": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "改造业务异常"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnibZOwQX79nsU2W1WtgsIJc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnt14scVT3QlI7GYphvF9Zvg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Service"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn3ydBurcuY6NOBLHx8lDn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，我们应该在FastAPI中做统一异常处理，并根据不同业务返回不同的状态码和错误消息。"
+   },
+   "runs": {
+    "0": "*0+10*0*1+3*0+1*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn6ave14lPjm8mvlNpjYNHrb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAhcmPpSLnmv7E9vGA3Tgrf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.service.py，补充导入并添加重命名业务："
+   },
+   "runs": {
+    "0": "*0+3*0*1+y*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUCdpwwUIWoqgebsGzGfA7g": {
+   "type": "table",
+   "columns_id": [
+    "colb1574bd3-a69e-4a35-8517-8339db807c0d",
+    "col1562d702-052f-4c4f-a917-d891c3673d20"
+   ],
+   "rows_id": [
+    "rowb0a717fe-d8e1-4b53-ae5a-7bf1fe7b9966",
+    "row7a344b2a-4a0c-4354-a188-5ccd87f6bfd2",
+    "row2243c263-8889-4ab4-a8a7-6e1a7afad4b2",
+    "row9d467fb2-666d-4fe0-9013-1bd2ea5beb5e",
+    "row8d300295-4090-4ac2-bb27-44db08ca9d29"
+   ],
+   "cell_set": {
+    "row9d467fb2-666d-4fe0-9013-1bd2ea5beb5ecolb1574bd3-a69e-4a35-8517-8339db807c0d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnQUKRvqaWFln2tmgp1UAsqf"
+    },
+    "rowb0a717fe-d8e1-4b53-ae5a-7bf1fe7b9966col1562d702-052f-4c4f-a917-d891c3673d20": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcna2JaAz3shLrugKerA7nq5f"
+    },
+    "row2243c263-8889-4ab4-a8a7-6e1a7afad4b2col1562d702-052f-4c4f-a917-d891c3673d20": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnzkqsIOYFKxZKS7MX5G55ce"
+    },
+    "row7a344b2a-4a0c-4354-a188-5ccd87f6bfd2col1562d702-052f-4c4f-a917-d891c3673d20": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnqshQjwKs1eVojkKnyOfRSf"
+    },
+    "row7a344b2a-4a0c-4354-a188-5ccd87f6bfd2colb1574bd3-a69e-4a35-8517-8339db807c0d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn5fR4kCSqwms9mpxlPjfsfd"
+    },
+    "row8d300295-4090-4ac2-bb27-44db08ca9d29col1562d702-052f-4c4f-a917-d891c3673d20": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnLPJLCy6Lxz02vS3keUOl7f"
+    },
+    "row9d467fb2-666d-4fe0-9013-1bd2ea5beb5ecol1562d702-052f-4c4f-a917-d891c3673d20": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnuZxiAOuefUauXTme7GvSTo"
+    },
+    "row2243c263-8889-4ab4-a8a7-6e1a7afad4b2colb1574bd3-a69e-4a35-8517-8339db807c0d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnuhj6FBdJRW0jG5w4IEP0nc"
+    },
+    "row8d300295-4090-4ac2-bb27-44db08ca9d29colb1574bd3-a69e-4a35-8517-8339db807c0d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsMEprSpy5fnCh8OXvXTnMs"
+    },
+    "rowb0a717fe-d8e1-4b53-ae5a-7bf1fe7b9966colb1574bd3-a69e-4a35-8517-8339db807c0d": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnkcGGn3zqb8T1WxC6AjAEof"
+    }
+   }
+  },
+  "doxcnYB7SPmtuiHKGpfT0Ef6ZQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYiUr2an41q4JbCinlGNjVf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from uuid import UUID\n\n@router.patch(\"/{thread_id}\", response_model=ChatThreadResponse)\nasync def rename(\n    thread_id: UUID,\n    request: ChatThreadCreate,\n    user_id: Annotated[int, Header(alias=\"x-user-id\")],\n    service: ChatThreadService = Depends(get_service),\n):\n    \"\"\"重命名会话\"\"\"\n\n    return await service.rename(thread_id, user_id, request.title)\n"
+   },
+   "runs": {
+    "0": "*0|9+7k*0+4*0*1+b*0|2+2*0*1+4*0|1+1r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlS0zKH1MMHhGhzHSsmN3Fb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyl8hEmweHqywZlxdIFeRje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzrT9vDipk6zj7B4dT5P5fh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBxXCj95NIhLi9JnkqW1wye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而且每新增一种异常，都要继续给main.py 添加新的异常处理函数。"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+d*0*1*3*2+7*0*1*2+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLuA2U1ENU3jlIwEDQric1d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Router"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnc4kGUOhUnEh7JoZfLedWmg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Router"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkoRO97zAtudOv1NPDm7occ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个根据user_id和id查询会话，用来验证会话是否属于当前用户"
+   },
+   "runs": {
+    "0": "*0+4*0*1+7*0+1*0*1+2*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnuLFoub0haBd0eFSsqvWuRe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.core.exceptions import ApplicationError\n\n\nclass ChatThreadNotFoundError(ApplicationError):\n    \"\"\"会话不存在或不属于当前用户\"\"\"\n\n    status_code = 400\n    code = \"CHAT_THREAD_NOT_FOUND\"\n    message = \"会话不存在或不属于当前用户\""
+   },
+   "runs": {
+    "0": "*0|3+1f*0+u*0*1+g*0|1+3*0+4*0*2+j*0|2+2*0*2+4*0|2+1h*0+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn0n7xjB2xvn4AgqbznzwNuc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnx46LSxolmKUR5jOCo6Sgif": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy import select\n\n\nasync def list_by_user(self, user_id: int) -> list[ChatThread]:\n    result = await self.session.scalars(\n        select(ChatThread)\n        .where(ChatThread.user_id == user_id)\n        .order_by(\n            ChatThread.updated_at.desc(),\n            ChatThread.created_at.desc(),\n        )\n    )\n    return list(result.all())"
+   },
+   "runs": {
+    "0": "*0|c+95*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn5IABL2i7iyVjld1NUimDhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当传入错误的user_id和thread_id时，请求得到500："
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+1*0*1+9*0+6*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXh2X2Z3O2R4ssNXKQMaWZe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnd7JQEroJCIaUBLqC0Va5Ne": {
+   "type": "table_cell",
+   "children": [
+    "doxcn4dhBVXoabPMHtzwPfNuvwb"
+   ]
+  },
+  "doxcnmKBB8TOWTOiIjhkK1BBo2c": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYbKDNvPnlokPXv9L5QhFgf"
+   ]
+  },
+  "doxcnx0X1M5oKJQNvuWPq8oohdc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnAKSWDupgvRKKYyjMttlvsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnTZJgpXyfMX6yIFAjd26jyd": {
+   "type": "image",
+   "align": "center",
+   "src": "2ad7f3e3d4d9be7a0038f648.webp",
+   "width": 1333,
+   "height": 1064,
+   "caption": {}
+  },
+  "doxcnbk4GlihTutiXMhefqeV0wh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.repository.py，导入 select，并在 ChatThreadRepository 中添加查询方法："
+   },
+   "runs": {
+    "0": "*0+3*0*1+11*0+4*0*1+6*0+4*0*1+k*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcneF6E6J9Kbq4vc4KzIgfEXN": {
+   "type": "table_cell",
+   "children": [
+    "doxcnldwEEsWAQ1OpgNK4UX5pbO"
+   ]
+  },
+  "doxcn2zb64C6goiYqcuKSpaNnQh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnibN2Ri4iq6T6f7YPErWyGc"
+   ]
+  },
+  "doxcnfZwLaOVpUn6bXAVgY9LuUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnibN2Ri4iq6T6f7YPErWyGc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求体"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGQevN83opl4j0SUbuE5jIc": {
+   "type": "table_cell",
+   "children": [
+    "doxcndVKaPC8SfgalsB0E2l4iAG"
+   ]
+  },
+  "doxcnLneM8vdS4zTmnLUKIRGIWg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "创建和查询接口路径相同，但请求方式不同，因此不会发生冲突。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnkWuJ89R5cminpQYEWG7eOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里提供默认值，具体业务异常会覆盖这些字段。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcn2kYJfh38Aptl59GlPp3m8e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "最后实现删除会话。删除操作同样只能作用于当前用户自己的会话，并且成功后不需要返回响应体。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnKVnZunJaZID3xTVpvMfE0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnPGO6UmrBKKM2xJX8HBbQhf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnk1qFwgmXZJbfJQkRT9arDf"
+   ]
+  },
+  "doxcngGQNFhziLjXRPIGbcGzuDb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "DELETE"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnmAyN31qrwmtcSqCcJIEIrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重命名接口在发现非法请求时会抛出异常，但这个异常没有被处理，所以返回了500，服务器内部错误。然而对于请求参数有误的场景，我们应该返回400状态码才对。"
+   },
+   "runs": {
+    "0": "*0+z*0*1+3*0+12"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnjJkXqskvU728agiXDKOVJb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn2LrMgAvNI0qyH4qOpvzn8f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnM7Qs6QrHFS9zQyXjWbqwuf"
+   ]
+  },
+  "doxcnGtupNHM77zOovgyxX5WU8b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcniVmM2cQPsZNo6Anf2KoGxb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在 app.core 包中新建 exceptions.py 文件："
+   },
+   "runs": {
+    "0": "*0+2*0*1+8*0+6*0*1+d*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7mYOOq99B7J66QZglfcdlf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.router.py，补充 Response 和 status 导入，然后添加删除接口："
+   },
+   "runs": {
+    "0": "*0+3*0*1+x*0+4*0*1+8*0+3*0*1+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLPJLCy6Lxz02vS3keUOl7f": {
+   "type": "table_cell",
+   "children": [
+    "doxcn90mOo7HhUat81hnxOFwzqd"
+   ]
+  },
+  "doxcnPIHuotqYiTiaDour6i8Hke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们修改app.main.py："
+   },
+   "runs": {
+    "0": "*0+4*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQDAjLlZpWh9kHNKzJc5nob": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "重启服务，再次测试，发现当传入了错误的user_id和thread_id时，会返回400状态码和错误信息："
+   },
+   "runs": {
+    "0": "*0+j*0*1+7*0+1*0*1+9*0+5*0*1+3*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYFvjZ97Gt8wA6yW6Rd1dWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcna2JaAz3shLrugKerA7nq5f": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAurbPAJdn656JP6oQx6t3e"
+   ]
+  },
+  "doxcney6AeHbaUnZJj4mxZxp5dg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求体"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnjSkwijtteUeZyXUHg1kYLf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "查询条件必须包含 user_id，不同用户只能看到自己的会话。结果按照更新时间和创建时间倒序排列，最近使用的会话排在最前面。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+7*0+1a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnBTIoQXiPxLLEefWEEoOxC": {
+   "type": "table_cell",
+   "children": [
+    "doxcnxwY888up51joGIHoyaY4kb"
+   ]
+  },
+  "doxcn6gEA8vrMla0lCOcoXXGiY1": {
+   "type": "callout",
+   "children": [
+    "doxcnjk3rQG57CFcsIfPFK0VOjh"
+   ],
+   "emoji_value": "1f534",
+   "align": "left"
+  },
+  "doxcnHPx2oUtaqDlh1t6p7wvwUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问http://127.0.0.1:8001/docs，找到自己写的重命名接口做测试："
+   },
+   "runs": {
+    "0": "*0+2*0*1+q*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnKgsYudNKdlsozBzLgeCvBb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.service.py，在 ChatThreadService 中添加："
+   },
+   "runs": {
+    "0": "*0+3*0*1+y*0+3*0*1+h*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnP1DuMtUz124uSl0iDfjW0e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "code 表示客户端识别的业务错误码"
+   },
+   "runs": {
+    "0": "*0*1+4*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnTqeKtt8pV9D0TcY7MbKs2d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "无"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnZ6CEyOlbbpZm6DoquupWqc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "find_owned() 同时使用 thread_id 和 user_id 查询。越权数据从查询阶段就不会返回，Service 也不需要先取出其他用户的数据再判断归属。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+6*0*1+9*0+3*0*1+7*0+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnsMEprSpy5fnCh8OXvXTnMs": {
+   "type": "table_cell",
+   "children": [
+    "doxcnyfz2k5Pol5URAv7N6cwZQf"
+   ]
+  },
+  "doxcnvBeZodvQVp05PofAtbHRKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5fR4kCSqwms9mpxlPjfsfd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnx0X1M5oKJQNvuWPq8oohdc"
+   ]
+  },
+  "doxcndUBA6lVkwCWq9sDwn2oZ7e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@router.get(\"\", response_model=list[ChatThreadResponse])\nasync def list_chat_threads(\n    user_id: Annotated[int, Header(alias=\"x-user-id\")],\n    service: ChatThreadService = Depends(get_service),\n):\n    \"\"\"查询当前用户的会话列表\"\"\"\n\n    return await service.list_by_user(user_id)"
+   },
+   "runs": {
+    "0": "*0|2+2e*0+d*0*1+15*0|5+2b*0+1a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnLHJYDlwMGY4U3TQozZxHgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnmvjwhfDByiYB3iPkds7X4e": {
+   "type": "table_cell",
+   "children": [
+    "doxcnGtupNHM77zOovgyxX5WU8b"
+   ]
+  },
+  "doxcnrIdHCY56TJ4m69pxKYA9sd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "接口设计"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcngDoYrqzRpWms1NOcMNu1Nc": {
+   "type": "table",
+   "columns_id": [
+    "colc1bdfedd-aa11-4651-a5f7-628fdcd66d81",
+    "cold265eedc-32e7-4e9a-84c1-44bb789d8769"
+   ],
+   "rows_id": [
+    "row5b750f5f-8096-403a-87e2-6a3173b4be97",
+    "row57db9166-d575-4f72-aeeb-10b18bbcc303",
+    "row41c9f3d3-1598-47e5-9a7e-73244bf17997",
+    "rowfcbd1143-85f6-4f33-882e-33c9c08de864",
+    "row67228e3f-eb24-48bb-bc0b-ee17b36c558a"
+   ],
+   "cell_set": {
+    "row41c9f3d3-1598-47e5-9a7e-73244bf17997colc1bdfedd-aa11-4651-a5f7-628fdcd66d81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn1kPMINrPzmBpxKMq7fAGre"
+    },
+    "row41c9f3d3-1598-47e5-9a7e-73244bf17997cold265eedc-32e7-4e9a-84c1-44bb789d8769": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnD6wQ1tynSIxw69sdFaB9qf"
+    },
+    "row57db9166-d575-4f72-aeeb-10b18bbcc303colc1bdfedd-aa11-4651-a5f7-628fdcd66d81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnPGO6UmrBKKM2xJX8HBbQhf"
+    },
+    "row67228e3f-eb24-48bb-bc0b-ee17b36c558acolc1bdfedd-aa11-4651-a5f7-628fdcd66d81": {
+     "merge_info": {
+      "col_span": 1,
+      "row_span": 1
+     },
+     "block_id": "doxcnd7JQEroJCIaUBLqC0Va5Ne"
+    },
+    "row67228e3f-eb24-48bb-bc0b-ee17b36c558acold265eedc-32e7-4e9a-84c1-44bb789d8769": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnGQevN83opl4j0SUbuE5jIc"
+    },
+    "rowfcbd1143-85f6-4f33-882e-33c9c08de864colc1bdfedd-aa11-4651-a5f7-628fdcd66d81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn2zb64C6goiYqcuKSpaNnQh"
+    },
+    "row57db9166-d575-4f72-aeeb-10b18bbcc303cold265eedc-32e7-4e9a-84c1-44bb789d8769": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcn5GY01Niwj6hqbW4fCkQByd"
+    },
+    "row5b750f5f-8096-403a-87e2-6a3173b4be97colc1bdfedd-aa11-4651-a5f7-628fdcd66d81": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnmKBB8TOWTOiIjhkK1BBo2c"
+    },
+    "row5b750f5f-8096-403a-87e2-6a3173b4be97cold265eedc-32e7-4e9a-84c1-44bb789d8769": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnIjaNHODovpIGM94NLNHFce"
+    },
+    "rowfcbd1143-85f6-4f33-882e-33c9c08de864cold265eedc-32e7-4e9a-84c1-44bb789d8769": {
+     "merge_info": {
+      "row_span": 1,
+      "col_span": 1
+     },
+     "block_id": "doxcnsBaRdpMEc6eEEUEsutaVmh"
+    }
+   }
+  },
+  "doxcnnMjscIxjjHx3Mu1dh2zcOb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "测试"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcn8GQHvnkci6owcGsbc4Ej8g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Service"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnL3KM87QfRnQDnDJN3Xnrhb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Repository"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnetmb3FEsroiPqe4TiQzYUh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "定义异常基类"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnnVdyuzbpcwCzmc3W0tCoSc": {
+   "type": "callout",
+   "children": [
+    "doxcnpo1KqGviPCbOuXaFvJwhpd",
+    "doxcnBYGpGBAce4jaaSUUGcp7JH"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "doxcnhSmzid2PbzR6o60q9FStu3": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from uuid import UUID\n\nfrom app.modules.chat_thread.exceptions import ChatThreadNotFoundError\n\nasync def rename(\n    self,\n    thread_id: UUID,\n    user_id: int,\n    title:str\n) -> ChatThread:\n    async with self.session.begin():\n        # 1.根据thread_id和user_id查询，判断是否匹配\n        thread = await self.repository.find_owned(thread_id, user_id)\n        if thread is None:\n            # 为None，说明不存在，或者不属于当前用户，抛出异常\n            # raise: 就是指扔出去一个异常，代码会立刻终止，结束运行，把异常扔给调用者\n            raise ChatThreadNotFoundError\n\n        # 2.查询后直接修改字段，触发数据库更新\n        thread.title = title\n\n        # 3.刷新数据，重新从数据库中查出最新值\n        await self.session.flush()\n        await self.session.refresh(thread)\n\n    return thread"
+   },
+   "runs": {
+    "0": "*0|b+6e*0+8*0*1+w*0|1+1*0*1+8*0|2+2h*0+c*0*1+s*0|1+1*0+c*0*1+15*0|1+1*0*1+c*0|2+v*0+8*0*1+l*0|1+1*0*1+8*0|2+m*0+8*0*1+l*0|1+1*0*1+8*0|3+1z*0+h"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnjk3rQG57CFcsIfPFK0VOjh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "注意：updated_at 由数据库在 UPDATE 时更新。异步事务中要先调用 flush() 执行 SQL，再调用 refresh(thread) 重新加载时间字段。否则 FastAPI 序列化响应时才读取过期属性，可能触发 MissingGreenlet。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1*0*2+a*0+s*0*2+7*0+c*0*2+f*0+14*0*2+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnrGF8YzFccKByCA8zAmT9AP": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@app.exception_handler(ApplicationError)\nasync def handle_application_error(\n    request: Request,\n    exc: ApplicationError, # 捕获到的异常（这里用自定义异常基类捕获，所有业务异常都会匹配到）\n) -> JSONResponse:\n    return JSONResponse(\n        status_code=exc.status_code, # 异常中自带status\n        content={\n            \"code\": exc.code,        # 异常中自带code\n            \"message\": exc.message,  # 异常中自带message\n        },\n    )"
+   },
+   "runs": {
+    "0": "*0|b+aq*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn5iMQWkiPoV9qp5D9Uu1dGh": {
+   "type": "image",
+   "align": "center",
+   "src": "3a36e916c6f8eb0ac60af79a.webp",
+   "width": 1719,
+   "height": 679,
+   "caption": {}
+  },
+  "doxcnTgPoj08WPaZKmq1EuIa0gA": {
+   "type": "callout",
+   "children": [
+    "doxcnlUAEjEVWytB4kx5S9AuCRc"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnepMEGv0niuAFATn3hgyq7c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "FastAPI 捕获到 ApplicationError 或它的任意子类后，都会进入这个处理器，再根据异常对象中的字段生成响应。以后新增业务异常时，不需要继续给 app.main.py 添加处理器。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+g*0+1h*0*1+b*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnosMgncRShIrjClAlpRpMkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnshbeIxNwkQnYupsP0dKiod": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "所有业务异常都需要状态码（status）、错误码（code）和提示信息（message），可以先抽取一个共同的异常基类。异常基类属于项目级能力，应该放在 app.core 包中。"
+   },
+   "runs": {
+    "0": "*0+25*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnKguO18frrCNrfhtnD3KbAg": {
+   "type": "table_cell",
+   "children": [
+    "doxcn0n7xjB2xvn4AgqbznzwNuc"
+   ]
+  },
+  "doxcnOHcHd55wL6eQ5JovLDqdve": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求头"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcniFfCfLqi3zjnpRwcurfLjh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "GET"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnoutFn0FdUcoWxDZKrRmuMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3eOLh9hD9aYIMkjmbxjAmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "丰富自定义异常，使异常信息中自带stauts、code、message信息"
+   },
+   "runs": {
+    "0": "*0+g*0*1+6*0+1*0*1+4*0+1*0*1+7*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHB8IlGTOSlhNugcwRhplYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn84P0mwGdJzw5C2hfq6dshh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from uuid import UUID\n\n\nasync def find_owned(\n    self,\n    thread_id: UUID,\n    user_id: int,\n) -> ChatThread | None:\n    return await self.session.scalar(\n        select(ChatThread).where(\n            ChatThread.id == thread_id,\n            ChatThread.user_id == user_id,\n        )\n    )"
+   },
+   "runs": {
+    "0": "*0|d+7w*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAxqg5UZWb5tEkGzuSf4wLr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5GY01Niwj6hqbW4fCkQByd": {
+   "type": "table_cell",
+   "children": [
+    "doxcnKjiXHYT3O1qzsRVsCbTvu0"
+   ]
+  },
+  "doxcn9NChZPufbr3OGDMxjdkrNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfEJt5hwBGoMW5tmdxWNNIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常只有名称信息，缺少状态码（status）、错误码（code）和提示信息（message）"
+   },
+   "runs": {
+    "0": "*0+b*0*1+b*0+1*0*1+9*0+1*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnq7q1VEZ59W87dsdq1UwQIe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMdybnJdV4k2psZn2M8YpVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnNJvpQaFNTSyKrc6w9Da5ef": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "无论异常来自哪个 Router，只要它继承自 ApplicationError，都会由同一个处理器转换成统一格式的 HTTP 响应。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+g*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnjJbgJwoH9TkGAaSGZZA2Oc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一异常处理，基于异常中自带的status、code、message返回结果"
+   },
+   "runs": {
+    "0": "*0+f*0*1+6*0+1*0*1+4*0+1*0*1+7*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnqshQjwKs1eVojkKnyOfRSf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnz8CcGVNlGXmh6ABlYlUx3c"
+   ]
+  },
+  "doxcnxqcjoMPSDkGjLwNCimSxFe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "当前只删除 chat_threads 表中的会话元数据。等后续接入 Agent 后，再补充删除 LangGraph Checkpointer 中对应运行状态的逻辑。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+c*0+1s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnz4yzcbBpSoihdIIDfsY7fb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.modules.chat_thread.exceptions import ChatThreadNotFoundError\nfrom fastapi.responses import JSONResponse\nfrom fastapi import  Request\n\n# 统一处理异常信息，发现是ChatThreadNotFoundError，返回对应的错误状态码和错误信息\n@app.exception_handler(ChatThreadNotFoundError)\ndef handle_exception(request: Request, exc: Exception):\n    logger.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(\n        status_code=400,\n        content={\n            \"code\": \"CHAT_THREAD_NOT_FOUND\", \n            \"message\": \"会话不存在或者不属于当前用户\"\n        }\n    )"
+   },
+   "runs": {
+    "0": "*0|4+40*0*1+1h*0|a+95*0+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWU0DilJpcW31GF4blPR5Ch": {
+   "type": "callout",
+   "children": [
+    "doxcnosMgncRShIrjClAlpRpMkh",
+    "doxcnnpEjEVQ8mJnqLKXDXPbjAC",
+    "doxcnP1DuMtUz124uSl0iDfjW0e",
+    "doxcnBCsF1zgfuLe70PL16lmbSb",
+    "doxcnkWuJ89R5cminpQYEWG7eOh"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "doxcnFB4YPvSxRxG5z1gdbPuUwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重命名会话的参数格式与创建会话一样，这里就共享同一个Schemas，不再重复创建。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnuhj6FBdJRW0jG5w4IEP0nc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnzzTrR5VdmuYBqtSPniySH0"
+   ]
+  },
+  "doxcn7mJesQa8MEqkR90R9ZmmGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsBaRdpMEc6eEEUEsutaVmh": {
+   "type": "table_cell",
+   "children": [
+    "doxcnYW8Yro1RclqhaPNykzuOhc"
+   ]
+  },
+  "doxcn4dhBVXoabPMHtzwPfNuvwb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应结果"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnUl9xqpoyRXTM1USLk0qHXg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Router"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnzzTrR5VdmuYBqtSPniySH0": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求头"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnJp9I8cYG43hlUbsMRAw7nd": {
+   "type": "table_cell",
+   "children": [
+    "doxcn1G9OSLgvIE1b3HxBccCRUf"
+   ]
+  },
+  "doxcnB5aMqgOLQUExFVbC2ilctf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常只表达了异常出现的原因，但状态码（status）、错误码（code）和提示信息（message）却无法表示。只能在通过捕获不同的异常类型来判断，返回不同异常对应的status、code、message。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+b*0+1*0*1+9*0+1*0*1+d*0+1h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcndVKaPC8SfgalsB0E2l4iAG": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "204 No Content"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnLbiz3wW2rkpwmqlXAzD7JX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重命名时必须对用户身份做验证，确保当前thread_id属于当前user，否则我们应该抛出异常。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+9*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnsJeL6nmQCka65V0m0FCZ6d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "当前查询没有额外业务规则，因此 Service 直接调用 Repository。保留这一层可以让 Router 不直接依赖数据访问代码。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "doxcntZ4x0dWxpAYAz1qMEo5gbl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxkEyM5pKKcoJggp1KJqMqc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "全局异常处理器"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn1G9OSLgvIE1b3HxBccCRUf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "x-user-id: 1"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2IeuWTNQJKU4etmDgacmSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn90mOo7HhUat81hnxOFwzqd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "重命名后的会话信息"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnD61F99a3tbXwaUbW74Icjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbxxJtkJbXg8trx5IDWBDne": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "doxcnlcNzd937eVlTWCUVbmaS0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "究其原因，是因为两点："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnKfLLo2QkRMVbhUuGYSn4te": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "看起来似乎没有问题了。但是大家思考下，随着业务增多，自定义异常也越来越多。需要在main.py中写的统一异常处理函数也越多："
+   },
+   "runs": {
+    "0": "*0+14*0*1+7*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnN80erysfzfT49p77Hdtw3d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Exceptions"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcntcKxS5000E15kuVuzx2LJb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from app.core.exceptions import ApplicationError\nfrom fastapi.responses import JSONResponse\nfrom fastapi import  Request"
+   },
+   "runs": {
+    "0": "*0|2+2k*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnCSZCgtStr3vndvztAyeYvh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.repository.py，导入 UUID，并在 Repository 中添加按归属查询的方法："
+   },
+   "runs": {
+    "0": "*0+3*0*1+11*0+4*0*1+4*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnge9cYxUr6SFTsa22wvmyWh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "class ChatThreadNotFoundError(Exception):\n    \"\"\"会话不存在或不属于当前用户\"\"\""
+   },
+   "runs": {
+    "0": "*0|1+16*0+4*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnA3bouceSmmkgYD1TGPSJh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常太多，且没有统一的父类"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnz8CcGVNlGXmh6ABlYlUx3c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads/{thread_id}"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnFZkH2BRHmoR4rMO5CIYzMe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "统一异常处理器就像一个横切在所有 Router 之外的“公共出口”：业务代码只负责抛出异常，FastAPI负责捕获异常，返回错误状态码和错误消息。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnGImEUdsmhN0OJMTcDMA8Ih": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "然后在创建 FastAPI 实例之后注册全局异常处理器："
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRLi2pkov8cY8mOjJwJet0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问页面http://localhost:5173/advisor，如果能看到会话列表，说明查询功能成功："
+   },
+   "runs": {
+    "0": "*0+4*0*1+t*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnkcGGn3zqb8T1WxC6AjAEof": {
+   "type": "table_cell",
+   "children": [
+    "doxcn6ave14lPjm8mvlNpjYNHrb"
+   ]
+  },
+  "doxcnFHa7fH7sMrPgCYIbWHtksf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnXh2X2Z3O2R4ssNXKQMaWZe"
+   ]
+  },
+  "doxcnwQa2kG1SXw3ic3YzgEtgoe": {
+   "type": "image",
+   "align": "center",
+   "src": "d6123b8af511194401e7d396.webp",
+   "width": 1820,
+   "height": 767,
+   "caption": {}
+  },
+  "doxcnCF0cV0UsCeIHtzMvAAUPTg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "因此，我们需要做两件事情："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnIjaNHODovpIGM94NLNHFce": {
+   "type": "table_cell",
+   "children": [
+    "doxcngGQNFhziLjXRPIGbcGzuDb"
+   ]
+  },
+  "doxcnLIiX6tkr89bipUBjjZTdCh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "x-user-id: 1"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1kPMINrPzmBpxKMq7fAGre": {
+   "type": "table_cell",
+   "children": [
+    "doxcnOHcHd55wL6eQ5JovLDqdve"
+   ]
+  },
+  "doxcnEGV6sHUz59oBxjwfaIKnFc": {
+   "type": "table_cell",
+   "children": [
+    "doxcnTqeKtt8pV9D0TcY7MbKs2d"
+   ]
+  },
+  "doxcnQLJHEkoG6IxgzsAC1xDQlL": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "目前异常结构："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnVDT6bzt5KTW6eVLxq3rbNb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "用户需要根据对话内容修改会话标题。重命名时不仅要找到会话，还必须确认会话属于当前用户。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnxwY888up51joGIHoyaY4kb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "当前用户的会话列表"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnz7kuqtSD12EQQSIk7zccsg": {
+   "type": "image",
+   "align": "center",
+   "src": "27f54318d5df9ca4ef0aa4fe.webp",
+   "width": 1142,
+   "height": 419,
+   "caption": {}
+  },
+  "doxcnZJPy2LtUBVfSLCJjmnFw5c": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "class ChatThreadNotFoundError(Exception):\n    \"\"\"会话不存在或不属于当前用户\"\"\""
+   },
+   "runs": {
+    "0": "*0|1+16*0+4*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlHI4rKaZF0HTaXgl24eF0f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "async def list_by_user(self, user_id: int) -> list[ChatThread]:\n    return await self.repository.list_by_user(user_id)"
+   },
+   "runs": {
+    "0": "*0|1+1s*0+1i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoF4ll9RtPeQKHyOC9bACwd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnX2IV7Q2J36YTEcHO3bJRte": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import Response, status\n\n\n@router.delete(\n    \"/{thread_id}\",\n    status_code=status.HTTP_204_NO_CONTENT,\n)\nasync def delete_chat_thread(\n    thread_id: UUID,\n    user_id: Annotated[int, Header(alias=\"x-user-id\")],\n    service: ChatThreadService = Depends(get_service),\n) -> Response:\n    \"\"\"删除指定会话\"\"\"\n\n    await service.delete(thread_id, user_id)\n    return Response(status_code=status.HTTP_204_NO_CONTENT)"
+   },
+   "runs": {
+    "0": "*0|9+4s*0+d*0*1+15*0|6+3r*0+1n"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAyCrBvBsj1odfABf7mw1Un": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "x-user-id: 1"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnGeIVph4CmJJJRiJOprYCsb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Schemas"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnPwT7H6Iw33v8AU2Gv6mLcg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改 app.modules.auth.exceptions.py，让两个注册异常继承 ApplicationError，并把原来写在 Router 中的响应信息移到异常类中："
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+4*0*1*3*2+7*0*1*2+1*0*1*4*2+4*0*1*2+e*0+b*0*2+g*0+s"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYUYLielbawc4ixEjyUsQib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyfz2k5Pol5URAv7N6cwZQf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应结果"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnz8SZ3pkUpMlPLJgrpFpRzb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Repository"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnKjiXHYT3O1qzsRVsCbTvu0": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "/api/v1/chat-threads/{thread_id}"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQnmwSkls6tGXQanfnGrx9c": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.service.py，在 ChatThreadService 中添加："
+   },
+   "runs": {
+    "0": "*0+3*0*1+y*0+3*0*1+h*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnfPmWYeuhu0h33QPp7BCDOg": {
+   "type": "image",
+   "align": "center",
+   "src": "3d1dfd29090dadc7e79799d0.webp",
+   "width": 1317,
+   "height": 280,
+   "caption": {}
+  },
+  "doxcnldwEEsWAQ1OpgNK4UX5pbO": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "响应结果"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnzkqsIOYFKxZKS7MX5G55ce": {
+   "type": "table_cell",
+   "children": [
+    "doxcnLIiX6tkr89bipUBjjZTdCh"
+   ]
+  },
+  "doxcnFkVsBOfa0Pdogb4ZZQwFpR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当传入正确的user_id、thread_id时，请求得到200："
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+1*0*1+9*0+6*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRw8YV278VtQQeQKp2KUZMh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "实现业务"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnTt3MOhxjl1I0CrrjGUozrG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnk1qFwgmXZJbfJQkRT9arDf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求路径"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnuZxiAOuefUauXTme7GvSTo": {
+   "type": "table_cell",
+   "children": [
+    "doxcnlowQnq6y4o2vaeWMWIkx9f"
+   ]
+  },
+  "doxcnnw6RknLce7aXgJGFCmlfUh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "async def delete(\n    self,\n    thread_id: UUID,\n    user_id: int,\n) -> None:\n    async with self.session.begin():\n        thread = await self.repository.find_owned(thread_id, user_id)\n        if thread is None:\n            raise ChatThreadNotFoundError\n\n        await self.repository.delete(thread)"
+   },
+   "runs": {
+    "0": "*0|a+73*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2Cv1akKkzmE7gGAlJiuyPg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Repository 只负责标记对象待删除，事务仍由 Service 管理。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnCSVKNX4OFg8nULerWRADkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFLcn6B1gBaZkDNfJ5RiJpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7tOfHBeU9eUefJEFJv6vFt": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Service"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnCq4QPkWHCQW5SXp2savB2d": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "统一异常处理"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnHqeEOCvWsdb2Yk6ULNvybf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "Repository"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnnk6cTL0L66eFLBSImGpX9g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "修改 app.main.py，导入异常基类和 JSONResponse："
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+9*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1YPW4GNLnZ7AlJLYVZwLje": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "删除前继续复用 find_owned()。会话不存在或者属于其他用户时，统一抛出 ChatThreadNotFoundError。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+c*0+l*0*1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnAurbPAJdn656JP6oQx6t3e": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "PATCH"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn0Agba9oaTXlJulQ0xL2BIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnYW8Yro1RclqhaPNykzuOhc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "无"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnzHl3OhPMDkP9XoPFCbG2Ic": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "现在，一个业务异常已经完整描述了“发生了什么错误”以及“应该返回什么响应”。Service 抛出异常的代码不需要修改。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcn1HK4VqZHWVDSEyn1KjJ6ld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1MfgJFr1Var7mzlquhiA4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个接口虽然没有请求参数，但隐含的参数依然是user_id，我们要根据user_id来查询不同用户的会话列表。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+7*0+6*0*1+7*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn4q7BGvUg5uE1GcycV8lw4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSx2IWpOKODYNQW60GqFvte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不过，由于SqlAlchemy的ORM功能，我们只需要提供一个查询功能，然后修改查询出的对象的title值，SqlAlchemy会自动将其更新到数据库。"
+   },
+   "runs": {
+    "0": "*0+1b*0*1+5*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnbvWyYTQvuq2uNfaCQ4kvEg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.repository.py，添加删除方法："
+   },
+   "runs": {
+    "0": "*0+3*0*1+11*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniBc6y6uBwtVRVFzCaySrse": {
+   "type": "image",
+   "align": "center",
+   "src": "6968946edc06bff47733ce84.webp",
+   "width": 2135,
+   "height": 890,
+   "caption": {}
+  },
+  "doxcnlowQnq6y4o2vaeWMWIkx9f": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "{\"title\": \"医疗险咨询\"}"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn3YTMp4Z4pHwTNViNSoQDzb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "第一次删除应返回 204 No Content。再次删除相同会话，应返回 CHAT_THREAD_NOT_FOUND。最后重新查询会话列表，确认该会话已经消失。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+e*0+e*0*1+l*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnD6wQ1tynSIxw69sdFaB9qf": {
+   "type": "table_cell",
+   "children": [
+    "doxcnAyCrBvBsj1odfABf7mw1Un"
+   ]
+  },
+  "doxcnlXv2YDljyv5n4ao7oj1WWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnCbZrguvG0KI3BZY6TGASkd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "全局异常处理器"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnaJsggF1hGIWi0JYISFPc4g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个根据id修改title的功能，用来重命名会话"
+   },
+   "runs": {
+    "0": "*0+4*0*1+2*0+2*0*1+5*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnM2E3yF6eMmpPyI5dcFVnoh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "打开 app.modules.chat_thread.router.py，导入 UUID ，然后添加接口："
+   },
+   "runs": {
+    "0": "*0+3*0*1+x*0+4*0*1+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,2799 @@
+{
+ "page": "NFQfdtTrSoffhhxOs7NcUhyunkd",
+ "blocks": {
+  "doxcnljNN3MxrwNTGuBWPqeTsUe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqggRejd4r6cOcRfgX2gVeh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档的说明，我们可以看到，最终登录完成后，要给前端响应的数据结构如下："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnt8rsYJamLCU5RTLc5eTYkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-management模块中编写测试类，将官方提供的入门程序复制过来，然后把里面的参数值改造成我们自己的即可。代码如下："
+   },
+   "runs": {
+    "0": "*0+1*0*1+d*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnwGKhvVMjjHgX7yNLyNNpy8": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三部分：Signature(签名），防止Token被篡改、确保安全性。将header、payload，并加入指定秘钥，通过指定签名算法计算而来"
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcn5zD7HpKXq1ppJgVj2jKVdg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.util;\n\nimport com.aliyun.oss.OSS;\nimport com.aliyun.oss.OSSClientBuilder;\nimport com.aliyun.oss.model.ObjectMetadata;\nimport org.springframework.stereotype.Component;\n\nimport java.io.InputStream;\nimport java.text.SimpleDateFormat;\nimport java.util.Date;\n\n@Component\npublic class OssTemplate {\n    private static final String ENDPOINT = \"https://oss-cn-beijing.aliyuncs.com\";\n    private static final String BUCKET_NAME = \"heima-qk\";\n    private static final String ACCESS_KEY_ID = \"************************\";\n    private static final String Access_KEY_SECRET = \"******************************\";\n\n    //文件上传\n    public String upload(String fileName, InputStream inputStream) {\n        //创建客户端\n        OSS ossClient = new OSSClientBuilder().build(ENDPOINT, ACCESS_KEY_ID, Access_KEY_SECRET);\n\n        //设置文件最终的路径和名称\n        String objectName = \"images/\" + new SimpleDateFormat(\"yyyy/MM/dd\").format(new Date())\n                + \"/\" + System.currentTimeMillis() + fileName.substring(fileName.lastIndexOf(\".\"));\n\n        //meta设置请求头,解决访问图片地址直接下载\n        ObjectMetadata meta = new ObjectMetadata();\n        meta.setContentType(getContentType(fileName.substring(fileName.lastIndexOf(\".\"))));\n\n        //上传\n        ossClient.putObject(BUCKET_NAME, objectName, inputStream, meta);\n\n        //关闭客户端\n        ossClient.shutdown();\n\n        return \"https://\" + BUCKET_NAME + \".\" + ENDPOINT + \"/\" + objectName;\n    }\n\n    //文件后缀处理\n    private String getContentType(String FilenameExtension) {\n        if (FilenameExtension.equalsIgnoreCase(\".bmp\")) {\n            return \"image/bmp\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".gif\")) {\n            return \"image/gif\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".jpeg\") ||\n                FilenameExtension.equalsIgnoreCase(\".jpg\") ||\n                FilenameExtension.equalsIgnoreCase(\".png\")) {\n            return \"image/jpg\";\n        }\n        return \"image/jpg\";\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|d+8p*0+w*0*1+9*0|1+15*0+w*0*1+c*0|1+e*0+w*0*1+e*0|1+u*0+w*0*1+i*0|2+11*0+4*0*1+6*0|1+1*0*1+4*0|1+1t*0+8*0*1+7*0|1+1*0*1+8*0+19*0*1+8*0+2*0*1+d*0+2*0*1+h*0|2+4*0+8*0*1+e*0|1+1*0*1+8*0|1+2e*0+v*0*1+h*0|2+1h*0+8*0*1+o*0|1+1*0*1+8*0|3+3t*0+8*0*1+4*0|1+1*0*1+8*0+k*0*1+b*0|2+z*0+8*0*1+7*0|1+1*0*1+8*0|2+n*0+s*0*1+c*0+8*0*1+9*0|3+r*0+4*0*1+8*0|1+1*0*1+4*0|e+ed*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnL4yn9iDEw6zGFrqktYuj5c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）UserMapper"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcng0JmwRDJTfBTbPZXFsK8te": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在刚才我们制作的OssTemplate的工具类中，我们直接将 endpoint、bucketName参数直接在java文件中写死了。如下所示"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcniRfe5PGNmc7FzvkFaUscth": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够理解拦截器的作用并且掌握拦截器定义的步骤,完成登录验证"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnpJbAy1CkxggvnCFV3zegiT": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 提取工具类"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnsmpUZ73kPc7rzG6pMCcovn": {
+   "type": "image",
+   "align": "left",
+   "src": "d150965ed92fa2eab9aa9fc3.webp",
+   "width": 1028,
+   "height": 249,
+   "caption": {}
+  },
+  "doxcnttPbo7XFLxATC4NwRWjbif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JWT全称JSON Web Token，本质上是一个用于身份识别的字符串，由三个部分组成："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcn92Lf4qmCBtVQF2M9tfQjZg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "开通对象存储服务，完成充值   "
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnO8y9w2h9SznqMTBgvaZBYc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.itheima.util.JwtUtil;\nimport io.jsonwebtoken.Claims;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport java.util.HashMap;\nimport java.util.Map;\n\n@SpringBootTest\npublic class JwtUtilTest {\n\n    //生成令牌\n    @Test\n    public void testGenerateToken() {\n        Map<String, Object> claims = new HashMap<>();\n        claims.put(\"id\", 1);\n        claims.put(\"username\", \"itheima\");\n        String token = JwtUtil.generateToken(claims);\n        System.out.println(token);//eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJpdGhlaW1hIn0.nmPWS8Tr7NM3HhfZCKPZEdpWXjB2HaQQec9qZi00zf0\n    }\n\n    //校验令牌\n    @Test\n    public void testValidateToken() {\n        String token = \"eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJpdGhlaW1hIn0.nmPWS8Tr7NM3HhfZCKPZEdpWXjB2HaQQec9qZi00zf0\";\n        Claims claims = JwtUtil.parseToken(token);\n        System.out.println(claims);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0+p*0*1|2+2*0+w*0*1|1+1*0+u*0*1|1+1*0+y*0*1|1+1*0+1o*0*1|2+2*0+p*0*1|1+1*0+l*0*1|2+2*0+f*0*1|1+1*0+q*0*1|2+2*0+a*0*1|1+1*0+9*0*1|1+1*0+11*0*1|1+1*0+1h*0*1|1+1*0+s*0*1|1+1*0+16*0*1|1+1*0+1h*0*1|1+1*0+3w*0*1|1+1*0+5*0*1|2+2*0+a*0*1|1+1*0+9*0*1|1+1*0+11*0*1|1+1*0+3m*0*1|1+1*0+1e*0*1|1+1*0+z*0*1|1+1*0+5*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVZ37IUfD5jduiiEsK4ZGZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在登录界面中，我们可以输入用户的用户名以及密码，然后点击 \"登录\" 按钮就要请求服务器，服务端判断用户输入的用户名或者密码是否正确"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcn2BeYRo39UPIQSw5vhUeOJf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户点击头像上传图片到我们的程序，我们需要再Controller的方法中接收一个MultipartFile类型的对象（这是SpringBoot提供的专门接收文件的对象）"
+   },
+   "runs": {
+    "0": "*0+14*0*1+d*0+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMaqyL7BLeJEqcHzqnycjQY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以无论用户是否登录，都可以访问系统，那么接下来我们就来完成登录判断的操作，也就是访问校验，思路如下："
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnGvyjwdCz0VjSECPgOtUABg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）通过下面地址进入创建Bucket的页面https://oss.console.aliyun.com/bucket"
+   },
+   "runs": {
+    "0": "*0+l*0*1+11"
+   },
+   "styles": {}
+  },
+  "doxcnYifY1uVjN7xI1WNdZYBYdb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）配置拦截器"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnnxygNIVfLCoDkDi4TGb8tg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "官网地址：https://www.aliyun.com/product/oss"
+   },
+   "runs": {
+    "0": "*0+5*0*1+y"
+   },
+   "styles": {}
+  },
+  "doxcn48IUtEa5bf03AvfZF5uLxc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新建一个LoginController，具体代码如下："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn4bCZt2pQqFMmoKTDtWTrLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于这类的管理系统，都会要求输入合法的用户名和密码进行登录，只有用户名密码正确，才可以访问这个系统。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcnBblQMt1S2jVDgo5DtQtgVc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "本地服务器：直接将上传的文件存储到本地的服务器硬盘上（优点：开发方便，成本低；缺点：扩容困难）"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnOdj7pJHjV9XEuQGwuwqtRF": {
+   "type": "text",
+   "children": [
+    "doxcnlAHqNkJhoNZ43mHujPeHFe"
+   ],
+   "align": "",
+   "text": {
+    "0": "3）创建完毕之后，进入Bucket，将访问权限修改为公共读"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnS2eSgZfh21w484cvlRR6xf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这些个功能模块完成之后，大家可以思考一下，轻客管家项目是一个后台管理系统，是给企业内部的人员使用的，外部人员是不能访问这个系统。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnivIdxZKXlDAifE0jlAwckf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启服务，打开浏览器完成前后端联调操作：利用开发者工具，抓取一下网络请求"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnmB2mVpVlHmebPMkINxigLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "文件上传是指将本地图片、视频、音频等文件上传到服务器，供其他用户浏览或下载的过程，文件上传后存储位置一般有三种："
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnsBm8uU4xrRjrdMGutKLnqb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户登录成功后，需要由后端生成一个token颁发给前端浏览器"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "NFQfdtTrSoffhhxOs7NcUhyunkd": {
+   "type": "page",
+   "children": [
+    "doxcnu8pbWitoZQ6Pc2Qoksqt2g",
+    "doxcnjJqYCMzibf8Vnh10asQUCq",
+    "doxcnqnV72CFU9NyzYMV4XEIpec",
+    "doxcn87AIqinD3Jxai4pQQ6aVRc",
+    "doxcnIlkOIOxL4PinWQLlWGuHX1",
+    "doxcn6LAi6hcd5y7GoSaWUSt7lh",
+    "doxcnIKUFFQANwLG8jgPTncLy8c",
+    "doxcniRfe5PGNmc7FzvkFaUscth",
+    "doxcnVHvNrhFtbPoHrKiUTAijMb",
+    "doxcnwTNynrZN3RkcwoQtBqBubc",
+    "doxcnBA1wlktb4ndP2IzaZfjt4f",
+    "doxcnmB2mVpVlHmebPMkINxigLf",
+    "doxcnBblQMt1S2jVDgo5DtQtgVc",
+    "doxcnCu0I8f5O5sRWSpxMN3C1df",
+    "doxcnJRUs41fq2ieH7eE92IeSLf",
+    "doxcnJMg4GofEyewzwq0JvZpRod",
+    "doxcnBfI9ZiSfZaj3QfmayTVfJd",
+    "doxcnUiXHG51ov876sT8loTjaQh",
+    "doxcnnxygNIVfLCoDkDi4TGb8tg",
+    "doxcntgCU7Ke1mJEjZGTnyaBvth",
+    "doxcnsWgSRyZwK4F6l7nIiJiP7b",
+    "doxcnq5z4U5fRGx3ZoxJx0GBvXe",
+    "doxcnBDdrIL1KABbBwxwnbR7ild",
+    "doxcn92Lf4qmCBtVQF2M9tfQjZg",
+    "doxcn7sSlYGNPyjmqeuClDIRCSg",
+    "doxcnGvyjwdCz0VjSECPgOtUABg",
+    "doxcnJum3YJYRhdxzwIsVNuFqKd",
+    "doxcnOdj7pJHjV9XEuQGwuwqtRF",
+    "doxcnkr6GLjiPZpTV1FZs6hPpWb",
+    "doxcnoWPqZW7NR39Cerdm1i6Bpe",
+    "doxcnzcZa8HwtWdboj4aQknxzAb",
+    "doxcnhgp0fErdEbDsXhKmkSCtug",
+    "doxcnQayj24v1Kd5558VjZ8vu7g",
+    "doxcnN2d1BqTVdcZ2TekX8ejCrh",
+    "doxcnRBlPZWOWuQQDXGvSsPymfW",
+    "doxcnt8rsYJamLCU5RTLc5eTYkh",
+    "doxcnoSG6osHN5JKdyWJye5f2se",
+    "doxcnU8XQHkgWv9NoBJpChUofWd",
+    "doxcnuQCEgPdZhpAXluNoXvK3xe",
+    "doxcnpJbAy1CkxggvnCFV3zegiT",
+    "doxcn6A2svfro0mBj7hc4t8rjin",
+    "doxcn6wUSbAP9rq2E3gwyFxxfAf",
+    "doxcn5zD7HpKXq1ppJgVj2jKVdg",
+    "doxcnaBHSTPOdnXD2qbJLmOh6Sb",
+    "doxcn5kK9r4LQKMuNZt1WzDSnjc",
+    "doxcn8dVP35pVLdj3kru2Qs93cS",
+    "doxcnJ0mz9m8Sq4LYC2ZLZeF2Pf",
+    "doxcnMLpORYiXNDm4K8KrC68t2b",
+    "doxcn2BeYRo39UPIQSw5vhUeOJf",
+    "doxcn5RviFI4GOlyknYKl9sETSg",
+    "doxcnvRTC3Fshy2TPzWu5CpBLJX",
+    "doxcnW5WDm0WaTdtDpqiQS8b5Vf",
+    "doxcnkNkEqOpZd1OHgqkX3aGWNd",
+    "doxcnHpo0SXglJJo2Znw0aZ4ZVc",
+    "doxcnfalgl92Im73c7ISG0Nt5Ge",
+    "doxcnUDMIzhZNT7IQa1e8dl9Dih",
+    "doxcnJ8Txhq02WTlHfD3Z21XOHg",
+    "doxcnJv3Vy0ZjidyaQGbjyBLVEc",
+    "doxcnjw5SOrsvU2xxenxYnuqNte",
+    "doxcnnhxS4lECdCXXtQnfeT6nwe",
+    "doxcnhbJd0tNewNKYArOcX5URGc",
+    "doxcnFWGvuLTdpMSa2POtMgKvg0",
+    "doxcnQGmRHOeeKiaeEZ3Ds5wmCe",
+    "doxcng0JmwRDJTfBTbPZXFsK8te",
+    "doxcnK7DtckpTpIlfkOpC8M3tKe",
+    "doxcnynh7TafzuGJfBcd4r1rkYe",
+    "doxcnln9myIwPJg3sc1AEAjlC6f",
+    "doxcnxBwGe2T5DfWvepClT8VPbe",
+    "doxcnwtnL2lxCkYS2B2S4sU4Mvd",
+    "doxcnsQyR4DOiUIhC1532GtwjNh",
+    "doxcnC13WS9JZDJHAk4wCBRGwxf",
+    "doxcn52vfguy3tz5uTa8UsqzHKc",
+    "doxcniPHgrvLnnS0VIcVqpcACEf",
+    "doxcnY7OCu6IYoAHCTtcwOrZcNh",
+    "doxcnqabgpzVHS9EgVDk8LcaA5b",
+    "doxcncw57PC4ANmmBohSWagiNBd",
+    "doxcnrXlntn08SQX1DXxM2edymf",
+    "doxcnUDIVa6Y6npgxhcOt7TwX1f",
+    "doxcn2PADiQzjKeehUVL2I5x4Sg",
+    "doxcnY5yrOypFT0CURDVvCc6Krv",
+    "doxcny3dU5K2fNiCWYoKbhSFcdt",
+    "doxcnNLAk0sTgZC1NiMQ2cyNzXC",
+    "doxcnS2eSgZfh21w484cvlRR6xf",
+    "doxcnBfmHSMh7A6B2V6hHqaJ8Gh",
+    "doxcn4bCZt2pQqFMmoKTDtWTrLh",
+    "doxcnGXGnz1XRZmYySAXZTv8Lzh",
+    "doxcnVZ37IUfD5jduiiEsK4ZGZg",
+    "doxcnPLOFeNa0Xd1YpVWNz7ioyh",
+    "doxcnkkGwBi7gfw4KBOpEC3H9dg",
+    "doxcnld2fSFp3TAZSeAmJQapKyf",
+    "doxcnqggRejd4r6cOcRfgX2gVeh",
+    "doxcnksrpdLhu9xVxUajrj4z6We",
+    "doxcnX5GOzFGNfJdMpfQfRacrbc",
+    "doxcnuC1TOm2sydUb3Zl89jFECh",
+    "doxcn9l3tYXdutHZ12nJrZ0xKug",
+    "doxcnlfVAhklyKsGUCh8YfggEOb",
+    "doxcnh7SindgyKgRR4guEI7qIrd",
+    "doxcn1AqTJ779X3pF8GIEanJIec",
+    "doxcnvlaZ37P1UuvpVpJzQyf27Z",
+    "doxcn48IUtEa5bf03AvfZF5uLxc",
+    "doxcnlSViDknlqsyHp7K46CJNLc",
+    "doxcnljNN3MxrwNTGuBWPqeTsUe",
+    "doxcnmBkS3v9tqiYJBoCNKOEHxb",
+    "doxcnJFmTxq89OemfySlFZER0Gc",
+    "doxcnlNvqAsC77BcHnWWdgn2aJb",
+    "doxcnKd8o8YaQcULAmAjQFcUrce",
+    "doxcnL4yn9iDEw6zGFrqktYuj5c",
+    "doxcn0Xdo7V6L6K1IPV1xgGSEVh",
+    "doxcnl2fD8jARDLy6ZxAOj8uPFb",
+    "doxcnKolDQGyKwC2TmKVUJob4jf",
+    "doxcnvrt9Blotx5tqJYJfDX7DUe",
+    "doxcn2zYwg6N1iXxtCERlTWvmMd",
+    "doxcnCxuFHj61n3T9YbsDVHjZ5b",
+    "doxcnobTkECHCBmRhrfBC3IWCub",
+    "doxcnMaqyL7BLeJEqcHzqnycjQY",
+    "doxcnsBm8uU4xrRjrdMGutKLnqb",
+    "doxcnmEA50eI3XfGHlfXFFuTOzh",
+    "doxcnCy9gkMnXI7RqVfcSP0qoQh",
+    "doxcnoYFgUBLFNnfxs8DrFQSamh",
+    "doxcn7hrI9s5Oz4NZnIZb2YhPwf",
+    "doxcnsmpUZ73kPc7rzG6pMCcovn",
+    "doxcnkkFOWWbh9YOeVT2WGUg26f",
+    "doxcnnKsAmzk4Xeoja0d6Bo40Vd",
+    "doxcncqJJAIi5CGehvU6RS4zO1e",
+    "doxcnk1pRtebpznDbjY2Orhqthf",
+    "doxcn08nBeuNW87OD0lc6CQWsXf",
+    "doxcnttPbo7XFLxATC4NwRWjbif",
+    "doxcned68wzxwq4mmLSFtdBftJh",
+    "doxcnyMzvxMjKyBWAIJ6awvaIBg",
+    "doxcnwGKhvVMjjHgX7yNLyNNpy8",
+    "doxcnfErpWRdfBRgo1HVSZn6JlH",
+    "doxcnNuXsEER11AmEN49bOsELZc",
+    "doxcnu7e5ima7Wr1Sl1AHIVMyVe",
+    "doxcnIbfsta55R9pyngnRUeNM07",
+    "doxcn39tpgdoEteidA88QThz0bb",
+    "doxcnDw6VWOgJ5x3hy3PFULvCQf",
+    "doxcn9ufUBqtI8prRQlZhcrIcgh",
+    "doxcnVgE3YHyBfRjRPsivfRSz2b",
+    "doxcnO8y9w2h9SznqMTBgvaZBYc",
+    "doxcnU8aedj6bRKx35AlOQUNqIe",
+    "doxcnSZS7vZWSsLb3BlcnFboOPf",
+    "doxcnd7MSsEzX8rhgsTT1jYHM6c",
+    "doxcnivIdxZKXlDAifE0jlAwckf",
+    "doxcni2jxJLLgdhyw6qxxWZgx6f",
+    "doxcnH4Xg50RqteujsfIeEvFLPb",
+    "doxcnpYOVNXWt7Nxv2h5RTipzwe",
+    "doxcna5FGPm3et6ktrM9Fz2lOMb",
+    "doxcnHL5pxOQW8B0PXCC9knghde",
+    "doxcnUYrirIlcu25BXACoAb58mh",
+    "doxcnEdrOcV5hWEbb04ltwSNyLd",
+    "doxcnVcadM9ZzinOOQ5JZv30eah",
+    "doxcnk1CvDr2xD6Lj91JTzjjqfg",
+    "doxcnQqNi6yVrQZWypobyBAaNkf",
+    "doxcn3dysjUspywUXnv851TdrQh",
+    "doxcnRmae496Xlumjb07E89b3Xc",
+    "doxcnQlYb3U2AHnifMovoIxgL5c",
+    "doxcnwPcxIo6JAeLbSXarpE15bb",
+    "doxcnX5o3PBWeYxpwohc5NbNiIh",
+    "doxcnlNGdl8aCjzeVDM4l6Sn0ry",
+    "doxcnU5MhTZc920LRJ3Y4Vw82gb",
+    "doxcnSFgG8wxxvrh5D5xnFlnwGb",
+    "doxcnMcKaC2WzRULQOrkZeoPVIb",
+    "doxcnL9hlR0CzanGuqX21YlWdT0",
+    "doxcnW3FDHpH4fs2EzCJEFTQHfc",
+    "doxcnR2dFCVQXTGU8hB1kcPahug",
+    "doxcn2Vyotrq3RgPJTIcdr52GCb",
+    "doxcnu4YQTH72ExwOQE5cQi6Dxg",
+    "doxcn16KVG6opoTCelaJSdwdSkg",
+    "doxcnt36yHAUcComb6P1Mlhq0zH",
+    "doxcnpVAFU9kQcHySP90oncXRSg",
+    "doxcnFMx3CpYB6LIhBKYXb5cBJd",
+    "doxcnqPiwcyBN37MYVmKPMQding",
+    "doxcny7NIaDcjh3TaE95puFDc3g",
+    "doxcngVI3dhFA3qaJCkjzEeAeje",
+    "doxcnKrmohOkVo3W5byr9vN5KX8",
+    "doxcneqRX8NKivvPL60zVowDZkh",
+    "doxcnYifY1uVjN7xI1WNdZYBYdb",
+    "doxcnOrreSq1ieHDWgUW27bsRdF",
+    "doxcn0yMB3AA7HAf2IknDDlS6ph",
+    "doxcnat4k09jsMdFk8tyXqjy51c",
+    "doxcnEXQkkw3MjpUr1FC0MPfJeh",
+    "doxcn46PJnOpWbNfaEcS0j0Nm6T"
+   ],
+   "align": "",
+   "text": {
+    "0": "第11章-轻客管家-文件上传，登录校验"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcn5kK9r4LQKMuNZt1WzDSnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-management中添加如下测试类"
+   },
+   "runs": {
+    "0": "*0+1*0*1+d*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJFmTxq89OemfySlFZER0Gc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 登录\n *\n * @param username 账号\n * @param password 密码\n * @return 登录结果\n */\nLoginResultVo login(String username, String password);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+5*0*1|1+1*0+2*0*1|1+1*0+l*0*1|1+1*0+l*0*1|1+1*0+f*0*1|1+1*0+3*0*1|1+1*0+1i"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmBkS3v9tqiYJBoCNKOEHxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在UserService接口中，增加login方法："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnq5z4U5fRGx3ZoxJx0GBvXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阿里云OSS的使用步骤大致如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnKolDQGyKwC2TmKVUJob4jf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 访问校验"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnMcKaC2WzRULQOrkZeoPVIb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.interceptor;\n\nimport jakarta.servlet.http.HttpServletRequest;\nimport jakarta.servlet.http.HttpServletResponse;\nimport org.springframework.stereotype.Component;\nimport org.springframework.web.servlet.HandlerInterceptor;\nimport org.springframework.web.servlet.ModelAndView;\n\n//自定义拦截器\n@Component\npublic class LoginInterceptor implements HandlerInterceptor {\n    \n    //目标资源方法执行前执行。 返回true：放行    返回false：不放行\n    @Override\n    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {\n        System.out.println(\"preHandle .... \");\n        return true; //true表示放行\n    }\n\n    //目标资源方法执行后执行\n    @Override\n    public void postHandle(HttpServletRequest request, HttpServletResponse response, Object handler, ModelAndView modelAndView) throws Exception {\n        System.out.println(\"postHandle ... \");\n    }\n\n    //视图渲染完毕后执行，最后执行\n    @Override\n    public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {\n        System.out.println(\"afterCompletion .... \");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+85*0*1+8*0|4+27*0+4*0*1+13*0|1+1*0*1+4*0|2+3o*0+f*0*1+3*0|1+t*0+l*0*1+a*0|1+1*0*1+4*0|2+3*0+4*0*1+d*0|1+1*0*1+4*0|2+4d*0+f*0*1+3*0|3+10*0+4*0*1+g*0|1+1*0*1+4*0|2+45*0+f*0*1+3*0|2+15*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnX5o3PBWeYxpwohc5NbNiIh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "定义拦截器"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcniPHgrvLnnS0VIcVqpcACEf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）在工具类注入配置类对象，然后使用配置对象的值"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqnV72CFU9NyzYMV4XEIpec": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够通过阿里OSS云存储管理上传的文件"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnu7e5ima7Wr1Sl1AHIVMyVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们就来学习基于Java代码如何生成和校验JWT令牌"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnBDdrIL1KABbBwxwnbR7ild": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "注册阿里云，完成实名认证"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnNLAk0sTgZC1NiMQ2cyNzXC": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "资源管理：包括 课程管理、活动管理"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnaBHSTPOdnXD2qbJLmOh6Sb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）编写测试程序"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnmEA50eI3XfGHlfXFFuTOzh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "浏览器将token保存下来，后面每次访问后端服务器的时候，都需要通过请求头携带着token"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnvRTC3Fshy2TPzWu5CpBLJX": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "将上传后的文件访问地址返回给前端"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnvlaZ37P1UuvpVpJzQyf27Z": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）LoginController"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnGXGnz1XRZmYySAXZTv8Lzh": {
+   "type": "image",
+   "align": "left",
+   "src": "9d3b5ed74c332de2e060395a.webp",
+   "width": 2557,
+   "height": 1395,
+   "caption": {}
+  },
+  "doxcnY7OCu6IYoAHCTtcwOrZcNh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.util;\n\nimport com.aliyun.oss.OSS;\nimport com.aliyun.oss.OSSClientBuilder;\nimport com.aliyun.oss.model.ObjectMetadata;\nimport com.itheima.properties.OssProperties;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.stereotype.Component;\n\nimport java.io.InputStream;\nimport java.text.SimpleDateFormat;\nimport java.util.Date;\n\n@Component\npublic class OssTemplate {\n//    private static final String ENDPOINT = \"oss-cn-beijing.aliyuncs.com\";\n//    private static final String BUCKET_NAME = \"heima-qk\";\n//    private static final String ACCESS_KEY_ID = \"************************\";\n//    private static final String Access_KEY_SECRET = \"******************************\";\n\n    @Autowired\n    private OssProperties ossProperties;\n\n    //文件上传\n    public String upload(String fileName, InputStream inputStream) {\n        //创建客户端\n        OSS ossClient = new OSSClientBuilder().build(ossProperties.getEndpoint(), ossProperties.getAccessKeyId(), ossProperties.getAccessKeySecret());\n\n        //设置文件最终的路径和名称\n        String objectName = \"images/\" + new SimpleDateFormat(\"yyyy/MM/dd\").format(new Date())\n                + \"/\" + System.currentTimeMillis() + fileName.substring(fileName.lastIndexOf(\".\"));\n\n        //meta设置请求头,解决访问图片地址直接下载\n        ObjectMetadata meta = new ObjectMetadata();\n        meta.setContentType(getContentType(fileName.substring(fileName.lastIndexOf(\".\"))));\n\n        //上传\n        ossClient.putObject(ossProperties.getBucketName(), objectName, inputStream, meta);\n\n        //关闭客户端\n        ossClient.shutdown();\n\n        return \"https://\" + ossProperties.getBucketName() + \".\" + ossProperties.getEndpoint() + \"/\" + objectName;\n    }\n\n    //文件后缀处理\n    private String getContentType(String FilenameExtension) {\n        if (FilenameExtension.equalsIgnoreCase(\".bmp\")) {\n            return \"image/bmp\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".gif\")) {\n            return \"image/gif\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".jpeg\") ||\n                FilenameExtension.equalsIgnoreCase(\".jpg\") ||\n                FilenameExtension.equalsIgnoreCase(\".png\")) {\n            return \"image/jpg\";\n        }\n        return \"image/jpg\";\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|f+bp*0*1*2+23*0|1+1*0*1*2+1n*0|1+1*0*1*2+25*0|1+1*0*1*2+2f*0|2+2*0*1*2+4*0*2+a*0|1+1*0*2+14*0|2+2*0+4*0*1+6*0|1+1*0*1+4*0|1+1t*0+8*0*1+7*0|1+1*0*1+8*0+19*0*2+2n*0|2+4*0+8*0*1+e*0|1+1*0*1+8*0|1+2e*0+v*0*1+h*0|2+1h*0+8*0*1+o*0|1+1*0*1+8*0|3+3t*0+8*0*1+4*0|1+1*0*1+8*0+k*0*2+t*0|2+z*0+8*0*1+7*0|1+1*0*1+8*0|2+n*0+s*0*2+1u*0|3+r*0+4*0*1+8*0|1+1*0*1+4*0|e+ed*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlNGdl8aCjzeVDM4l6Sn0ry": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "注册配置拦截器"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnk1CvDr2xD6Lj91JTzjjqfg": {
+   "type": "image",
+   "align": "center",
+   "src": "853ecf4ceb27d7fedaa9285a.webp",
+   "width": 1316,
+   "height": 399,
+   "caption": {}
+  },
+  "doxcnwPcxIo6JAeLbSXarpE15bb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面我们通过快速入门程序，来学习下拦截器的基本使用。拦截器的使用分为两步："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcn6LAi6hcd5y7GoSaWUSt7lh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "独立完成登录接口"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnC13WS9JZDJHAk4wCBRGwxf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.properties;\n\nimport lombok.Data;\nimport org.springframework.boot.context.properties.ConfigurationProperties;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\n@ConfigurationProperties(\"qk.oss\") //读取yaml中的配置\n@Data\npublic class OssProperties {\n    private String endpoint;\n    private String bucketName;\n    private String accessKeyId;\n    private String accessKeySecret;\n}"
+   },
+   "runs": {
+    "0": "*0|7+5q*0+z*0*1+c*0|7+4k*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnN2d1BqTVdcZ2TekX8ejCrh": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<dependency>\n    <groupId>com.aliyun.oss</groupId>\n    <artifactId>aliyun-sdk-oss</artifactId>\n    <version>3.18.4</version>\n</dependency>\n<dependency>\n    <groupId>javax.xml.bind</groupId>\n    <artifactId>jaxb-api</artifactId>\n    <version>2.3.1</version>\n</dependency>\n<dependency>\n    <groupId>javax.activation</groupId>\n    <artifactId>activation</artifactId>\n    <version>1.1.1</version>\n</dependency>\n<!-- no more than 2.3.3-->\n<dependency>\n    <groupId>org.glassfish.jaxb</groupId>\n    <artifactId>jaxb-runtime</artifactId>\n    <version>2.3.3</version>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0|k+fk*0+d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnY5yrOypFT0CURDVvCc6Krv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到目前为止，我们已经完成了轻客管家项目中的两大功能模块，分别是："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnlfVAhklyKsGUCh8YfggEOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口文档，我们可以看到，登录时，不仅要查询用户的基本信息，还要查询用户的角色信息，所以这里会涉及到多表查询，我们先准备一下对应的SQL语句："
+   },
+   "runs": {
+    "0": "*0+20"
+   },
+   "styles": {}
+  },
+  "doxcn2PADiQzjKeehUVL2I5x4Sg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQGmRHOeeKiaeEZ3Ds5wmCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "员工管理的新增功能我们已开发完成，但在我们所开发的程序中还一些小问题，下面我们就来分析一下当前案例中存在的问题以及如何优化解决。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "doxcnVHvNrhFtbPoHrKiUTAijMb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 文件上传"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnQqNi6yVrQZWypobyBAaNkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在拦截器当中，我们通常也是做一些通用性的操作，比如：我们可以通过拦截器来拦截前端发起的请求，将登录校验的逻辑全部编写在拦截器当中。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnUDIVa6Y6npgxhcOt7TwX1f": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 用户登录"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcned68wzxwq4mmLSFtdBftJh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一部分：Header(头）， 记录令牌类型、签名算法等。 例如：{\"alg\":\"HS256\",\"type\":\"JWT\"}"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnk1pRtebpznDbjY2Orhqthf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " JWT令牌"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnwtnL2lxCkYS2B2S4sU4Mvd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）使用Java类读取配置信息"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcn9ufUBqtI8prRQlZhcrIcgh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）在qk-common模块下的com.itheima.test包下创建如下测试类："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+4*0*1+g*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnCu0I8f5O5sRWSpxMN3C1df": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "分布式文件系统：将上传的文件存储到类似于Minio、FastDFS之类的本地搭建的分布式文件系统上（优点：扩容方便；缺点：开发负责，需要自行维护）"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcnPLOFeNa0Xd1YpVWNz7ioyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果正确，则返回成功结果，前端跳转至系统首页面"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn0Xdo7V6L6K1IPV1xgGSEVh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据用户名查询用户信息\n *\n * @param username 用户名\n * @return 用户信息\n */\n@Select(\"SELECT u.*, r.label as role_label FROM user u LEFT JOIN role r ON u.role_id = r.id WHERE u.username = #{username}\")\nLoginResultVo selectByUserName(String username);"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+e*0*1|1+1*0+2*0*1|1+1*0+m*0*1|1+1*0+f*0*1|1+1*0+3*0*1|1+1*0+3g*0*1|1+1*0+1c"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUDMIzhZNT7IQa1e8dl9Dih": {
+   "type": "bullet",
+   "children": [
+    "doxcnGAYuHOIAWhL9rDQIOpPxub"
+   ],
+   "align": "left",
+   "text": {
+    "0": "请求参数：multipart/form-data"
+   },
+   "runs": {
+    "0": "*0+4*0*1+1*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnt36yHAUcComb6P1Mlhq0zH": {
+   "type": "image",
+   "align": "center",
+   "src": "7eeb78c39f2bb0cc9290c623.png",
+   "width": 2444,
+   "height": 666,
+   "caption": {}
+  },
+  "doxcnKrmohOkVo3W5byr9vN5KX8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们需要在preHandle中完成用户登录校验的功能，具体实现如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+9*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnld2fSFp3TAZSeAmJQapKyf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnsWgSRyZwK4F6l7nIiJiP7b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 准备工作"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcny3dU5K2fNiCWYoKbhSFcdt": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "系统管理：包括 部门管理、角色管理、用户管理"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "doxcnzcZa8HwtWdboj4aQknxzAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是官方文档：https://help.aliyun.com/document_detail/84781.html"
+   },
+   "runs": {
+    "0": "*0+7*0*1+1e"
+   },
+   "styles": {}
+  },
+  "doxcn0yMB3AA7HAf2IknDDlS6ph": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.config;\n\nimport com.itheima.interceptor.LoginInterceptor;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.context.annotation.Configuration;\nimport org.springframework.web.servlet.config.annotation.InterceptorRegistry;\nimport org.springframework.web.servlet.config.annotation.WebMvcConfigurer;\n\n@Configuration\npublic class WebConfig implements WebMvcConfigurer {\n\n    //自定义的拦截器对象\n    @Autowired\n    private LoginInterceptor loginInterceptor;\n\n    @Override\n    public void addInterceptors(InterceptorRegistry registry) {\n        registry\n                .addInterceptor(loginInterceptor)//添加自定义拦截器对象\n                .addPathPatterns(\"/**\")//设置拦截器拦截的请求路径（ /** 表示拦截所有请求）\n                .excludePathPatterns(\"/login\");//设置不拦截的请求路径\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+bt*0+4*0*1+b*0|1+1*0*1+4*0|6+4a*0+1d*0*1+c*0|1+1*0*1+g*0+n*0*1+t*0|1+1*0*1+g*0*2+v*0*1*2+c*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJRUs41fq2ieH7eE92IeSLf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "第三方云存储：将上传的文件存储到类似于阿里云之类的云存储上（优点：开发简单，无需自己维护；缺点：付费）"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnJv3Vy0ZjidyaQGbjyBLVEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 qk-management 模块中添加UploadController接收参数，调用工具类，完成文件上传"
+   },
+   "runs": {
+    "0": "*0+2*0*1+d*0+6*0*1+g*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnW3FDHpH4fs2EzCJEFTQHfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个配置类 WebConfig， 实现 WebMvcConfigurer 接口，并重写 addInterceptors 方法"
+   },
+   "runs": {
+    "0": "*0+8*0*1*2+9*0+5*0*1*2+g*0*2+1*0+7*0*1*2+f*0*2+1*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnqPiwcyBN37MYVmKPMQding": {
+   "type": "image",
+   "align": "left",
+   "src": "59572447e617099070a4dab2.webp",
+   "width": 1979,
+   "height": 1406,
+   "caption": {}
+  },
+  "doxcny7NIaDcjh3TaE95puFDc3g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 令牌校验拦截器"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnL9hlR0CzanGuqX21YlWdT0": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）注册配置拦截器"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnVgE3YHyBfRjRPsivfRSz2b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.util;\n\nimport io.jsonwebtoken.Claims;\nimport io.jsonwebtoken.Jwts;\nimport io.jsonwebtoken.SignatureAlgorithm;\n\nimport java.util.Date;\nimport java.util.Map;\n\npublic class JwtUtil {\n\n    // 秘钥\n    private static final String SECRET_KEY = \"cWluZ2tl\";\n    // 令牌有效期（12小时）\n    private static final long EXPIRATION_TIME = 12 * 60 * 60 * 1000;\n\n    /**\n     * 生成JWT令牌\n     *\n     * @param claims 自定义声明信息\n     * @return 生成的JWT令牌\n     */\n    public static String generateToken(Map<String, Object> claims) {\n        return Jwts.builder()\n                .setClaims(claims)\n                .signWith(SignatureAlgorithm.HS256, SECRET_KEY.getBytes())\n                .setExpiration(new Date(System.currentTimeMillis() + EXPIRATION_TIME))\n                .compact();\n    }\n\n    /**\n     * 解析JWT令牌\n     *\n     * @param token JWT令牌\n     * @return 解析后的Claims对象\n     */\n    public static Claims parseToken(String token) {\n        return Jwts.parser()\n                .setSigningKey(SECRET_KEY.getBytes())\n                .parseClaimsJws(token)\n                .getBody();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+5l*0+4*0*1+5*0|1+1*0*1+4*0+s*0*1+b*0|1+e*0+4*0*1+e*0|1+1*0*1+4*0+q*0*1+g*0|2+o*0+4*0*1+3*0|1+1*0*1+e*0|1+1*0*1+6*0|1+1*0*1+s*0|1+1*0*1+n*0|1+1*0*1+7*0|1+1*0*1+4*0|1+1t*0+k*0*1+7*0|2+12*0+19*0*1+5*0+2*0*1+l*0|1+2*0+1b*0*1+h*0+5*0*1+f*0|4+12*0+4*0*1+3*0|1+1*0*1+e*0|1+1*0*1+6*0|1+1*0*1+p*0|1+1*0*1+r*0|1+1*0*1+7*0|1+1*0*1+4*0|1+1c*0+k*0*1+6*0|1+3*0+v*0*1+l*0|4+23*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnd7MSsEzX8rhgsTT1jYHM6c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic LoginResultVo login(String username, String password) {\n    // 查询用户信息\n    LoginResultVo vo = userMapper.selectByUserName(username);\n    if (ObjectUtil.isEmpty(vo)\n            || !StrUtil.equals(vo.getPassword(), DigestUtil.md5Hex(vo.getUsername() + \"123\"))) {\n        throw new BusinessException(\"用户名或密码错误\");\n    }\n\n    // 校验用户状态\n    if (vo.getStatus() == 0) {\n        throw new BusinessException(\"用户被冻结\");\n    }\n\n    //生成token\n    Map<String, Object> claims = new HashMap<>();\n    claims.put(\"id\", vo.getId());\n    claims.put(\"username\", vo.getUsername());\n    String token = JwtUtil.generateToken(claims);\n\n    // 构造登录结果\n    vo.setToken(token);\n    vo.setPassword(null);// 不返回密码\n    return vo;\n}"
+   },
+   "runs": {
+    "0": "*0|2+21*0+4*0*1+9*0|1+1*0*1+4*0|1+1m*0+j*0*1+7*0|1+5*0+o*0*1+6*0+u*0*1+6*0|4+2f*0+4*0*1+9*0|1+1*0*1+4*0|4+28*0*2+4*0*1*2+9*0|1+1*0*1*2+4*0*2+19*0|1+1*0*2+x*0|1+1*0*2+19*0|1+1*0*2+r*0*1*2+d*0*2+9*0|2+2*0*2+4*0*1*2+9*0|1+1*0*1*2+4*0*2+j*0|1+1*0+p*0*1+8*0|1+1*0*1+4*0|1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnkkGwBi7gfw4KBOpEC3H9dg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能开发"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnu4YQTH72ExwOQE5cQi6Dxg": {
+   "type": "image",
+   "align": "left",
+   "src": "25a9a867311865384fe18d4d.webp",
+   "width": 1985,
+   "height": 1413,
+   "caption": {}
+  },
+  "doxcn3dysjUspywUXnv851TdrQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在校验的过程当中，如发现用户登录了(携带JWT令牌且是合法令牌)，就可以直接放行"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcn8dVP35pVLdj3kru2Qs93cS": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.util;\n\nimport com.aliyun.oss.OSS;\nimport com.aliyun.oss.OSSClientBuilder;\nimport com.aliyun.oss.model.ObjectMetadata;\nimport org.springframework.stereotype.Component;\n\nimport java.io.InputStream;\nimport java.text.SimpleDateFormat;\nimport java.util.Date;\n\n@Component\npublic class OssTemplate {\n    private static final String ENDPOINT = \"oss-cn-beijing.aliyuncs.com\";\n    private static final String BUCKET_NAME = \"heima-qk\";\n    private static final String ACCESS_KEY_ID = \"************************\";\n    private static final String Access_KEY_SECRET = \"******************************\";\n\n    //文件上传\n    public String upload(String fileName, InputStream inputStream) {\n        //创建客户端\n        OSS ossClient = new OSSClientBuilder().build(ENDPOINT, ACCESS_KEY_ID, Access_KEY_SECRET);\n\n        //设置文件最终的路径和名称\n        String objectName = \"images/\" + new SimpleDateFormat(\"yyyy/MM/dd\").format(new Date())\n                + \"/\" + System.currentTimeMillis() + fileName.substring(fileName.lastIndexOf(\".\"));\n\n        //meta设置请求头,解决访问图片地址直接下载\n        ObjectMetadata meta = new ObjectMetadata();\n        meta.setContentType(getContentType(fileName.substring(fileName.lastIndexOf(\".\"))));\n\n        //上传\n        ossClient.putObject(BUCKET_NAME, objectName, inputStream, meta);\n\n        //关闭客户端\n        ossClient.shutdown();\n\n        return \"https://\" + BUCKET_NAME + \".\" + ENDPOINT + \"/\" + objectName;\n    }\n\n    //文件后缀处理\n    private String getContentType(String FilenameExtension) {\n        if (FilenameExtension.equalsIgnoreCase(\".bmp\")) {\n            return \"image/bmp\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".gif\")) {\n            return \"image/gif\";\n        }\n        if (FilenameExtension.equalsIgnoreCase(\".jpeg\") ||\n                FilenameExtension.equalsIgnoreCase(\".jpg\") ||\n                FilenameExtension.equalsIgnoreCase(\".png\")) {\n            return \"image/jpg\";\n        }\n        return \"image/jpg\";\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|d+8p*0+w*0*1+9*0|1+x*0+w*0*1+c*0|1+e*0+w*0*1+e*0|1+u*0+w*0*1+i*0|2+11*0+4*0*1+6*0|1+1*0*1+4*0|1+1t*0+8*0*1+7*0|1+1*0*1+8*0+19*0*1+8*0+2*0*1+d*0+2*0*1+h*0|2+4*0+8*0*1+e*0|1+1*0*1+8*0|1+2e*0+v*0*1+h*0|2+1h*0+8*0*1+o*0|1+1*0*1+8*0|3+3t*0+8*0*1+4*0|1+1*0*1+8*0+k*0*1+b*0|2+z*0+8*0*1+7*0|1+1*0*1+8*0|2+n*0+s*0*1+c*0+8*0*1+9*0|3+r*0+4*0*1+8*0|1+1*0*1+4*0|e+ed*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJMg4GofEyewzwq0JvZpRod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "综合目前企业中最流行的选择，我们本次采用第三种方案，也就是将头像图片存储到阿里云服务器上"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnIKUFFQANwLG8jgPTncLy8c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解令牌的组成部分和完成令牌的创建和解析"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnU8XQHkgWv9NoBJpChUofWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运行以上程序后，会把本地的文件上传到阿里云OSS服务器上"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcncw57PC4ANmmBohSWagiNBd": {
+   "type": "image",
+   "align": "center",
+   "src": "6578f654871d97f356b35682.webp",
+   "width": 2554,
+   "height": 1390,
+   "caption": {}
+  },
+  "doxcnjw5SOrsvU2xxenxYnuqNte": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.common.Result;\nimport com.itheima.util.OssTemplate;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RestController;\nimport org.springframework.web.multipart.MultipartFile;\n\nimport java.io.IOException;\n\n@Slf4j\n@RestController\npublic class UploadController {\n\n    @Autowired\n    private OssTemplate ossTemplate;\n\n    /**\n     * 文件上传\n     *\n     * @param image 上传的图片\n     * @return 文件上传的url\n     * @throws Exception\n     */\n    @PostMapping(\"/upload\")\n    public Result upload(MultipartFile image) throws IOException {\n        log.info(\"文件上传开始：{}\", image.getOriginalFilename());\n        String url = ossTemplate.upload(image.getOriginalFilename(), image.getInputStream());\n        log.info(\"文件上传完成：{}\", url);\n        return Result.success(url);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|j+ef*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+p*0|1+1*0*1+n*0|1+1*0*1+o*0|1+1*0*1+7*0|1+1*0*1+4*0|2+2j*0+8*0*1+3*0|2+3z*0+8*0*1+3*0|1+p*0+m*0*1+7*0|2+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlSViDknlqsyHp7K46CJNLc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.controller;\n\nimport com.itheima.common.Result;\nimport com.itheima.entity.User;\nimport com.itheima.service.UserService;\nimport com.itheima.vo.LoginResultVo;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestBody;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\npublic class LoginController {\n\n    @Autowired\n    private UserService userService;\n\n    /**\n     * 用户登录\n     *\n     * @param user 账号和密码\n     * @return 登录结果\n     */\n    @PostMapping(\"/login\")\n    public Result login(@RequestBody User user) {\n        log.info(\"用户登录请求: {}\", user);\n        LoginResultVo loginResult = userService.login(user.getUsername(), user.getPassword());\n        return Result.success(loginResult);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|j+fp*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+6*0|1+1*0*1+o*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|2+21*0+8*0*1+3*0|2+3e*0+m*0*1+7*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnB7q2B6tYy4tR9xkRnH7Nxb": {
+   "type": "sheet",
+   "sheet": "U3VKsp76zhmbmLtVODvcmADtnXd_Cp16OO"
+  },
+  "doxcnCxuFHj61n3T9YbsDVHjZ5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是当我们在浏览器中新的页面上输入地址：http://localhost:90，发现没有登录仍然可以进入到后端管理系统页面"
+   },
+   "runs": {
+    "0": "*0+k*0*1*2+j*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEXQkkw3MjpUr1FC0MPfJeh": {
+   "type": "sheet",
+   "sheet": "U3VKsp76zhmbmLtVODvcmADtnXd_yakF2v"
+  },
+  "doxcnrXlntn08SQX1DXxM2edymf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那到此呢，关于用户管理中新增用户的功能，我们就全部搞定了。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnuQCEgPdZhpAXluNoXvK3xe": {
+   "type": "image",
+   "align": "left",
+   "src": "893c1d0767c635a22f022dac.webp",
+   "width": 1296,
+   "height": 501,
+   "caption": {}
+  },
+  "doxcnobTkECHCBmRhrfBC3IWCub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实原因很简单，就是因为我们访问开发完的接口之前，在服务器端并没有做任何的用户登录判断"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "doxcnqabgpzVHS9EgVDk8LcaA5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码优化完毕之后，我们可以看到，文件上传的功能依然正常运行。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnUYrirIlcu25BXACoAb58mh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 拦截器"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnX5GOzFGNfJdMpfQfRacrbc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应的数据中，包含 id、username、name、image、roleLabel、token 这6个属性。为了方便数据的封装管理，这里呢，我们可以定义一个实体类来封装这些信息。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+12*0+16"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkNkEqOpZd1OHgqkX3aGWNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们参照接口文档来开发文件上传功能："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnksrpdLhu9xVxUajrj4z6We": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"id\": 2,\n        \"username\": \"zhangwuji\",\n        \"name\": \"张无忌\",\n        \"image\": \"https://java-ai.oss-cn-beijing.aliyuncs.com/2.png\",\n        \"roleLabel\": \"user_normal\",\n        \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJ6aGFuZ3d1amkiLCJuYW1lIjoi5byg5peg5b-MIiwiZXhwIjoxNzQ3MzQwNDY1fQ.BVzOz0f7HUzQ-GjO_gZCyfjPQL4vcwJbSgUvZJrWPYo\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+bh*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcntgCU7Ke1mJEjZGTnyaBvth": {
+   "type": "image",
+   "align": "left",
+   "src": "9c6849d87e81fae656af24df.webp",
+   "width": 1193,
+   "height": 483,
+   "caption": {}
+  },
+  "doxcnynh7TafzuGJfBcd4r1rkYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果后续项目要部署到测试环境、生产环境，我们需要来修改这两个参数，是非常不便于维护和管理的。这就需要我们把这些配置信息提取到配置文件中，操作如下："
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcn2Vyotrq3RgPJTIcdr52GCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重新启动SpringBoot服务，打开Apifox测试："
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcn7sSlYGNPyjmqeuClDIRCSg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "创建Bucket，设置访问权限   "
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnJ0mz9m8Sq4LYC2ZLZeF2Pf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 项目集成"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnh7SindgyKgRR4guEI7qIrd": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select u.*, r.label as role_label from user u left join role r on u.role_id = r.id where u.username = 'jinyong';"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlAHqNkJhoNZ43mHujPeHFe": {
+   "type": "image",
+   "align": "left",
+   "src": "a131a3635a7b5169ee7f2dd6.webp",
+   "width": 2108,
+   "height": 623,
+   "caption": {}
+  },
+  "doxcn6A2svfro0mBj7hc4t8rjin": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）抽取类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn7hrI9s5Oz4NZnIZb2YhPwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果校验不通过，要阻止请求继续访问后续功能，并返回401的状态码"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnIbfsta55R9pyngnRUeNM07": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）在qk-common模块的pom.xml引入JWT的依赖"
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+3*0*1+7*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcni2jxJLLgdhyw6qxxWZgx6f": {
+   "type": "image",
+   "align": "left",
+   "src": "a2630387e0d5b3d2a07f88c6.webp",
+   "width": 2500,
+   "height": 1437,
+   "caption": {}
+  },
+  "doxcnu8pbWitoZQ6Pc2Qoksqt2g": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn16KVG6opoTCelaJSdwdSkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到控制台输出的日志："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn39tpgdoEteidA88QThz0bb": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!-- JWT依赖-->\n<dependency>\n    <groupId>io.jsonwebtoken</groupId>\n    <artifactId>jjwt</artifactId>\n    <version>0.9.1</version>\n</dependency>"
+   },
+   "runs": {
+    "0": "*0*1+d*0|5+38*0+d"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUiXHG51ov876sT8loTjaQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阿里云对象存储OSS，是一款海量、安全、低成本、高可靠的云存储服务。使用它，就可以通过网络随时存储和调用包括文本、图片、音频和视频等在内的各种文件"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "doxcngVI3dhFA3qaJCkjzEeAeje": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）编写校验逻辑"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnnhxS4lECdCXXtQnfeT6nwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来就可以进行前后端联调了。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcn1AqTJ779X3pF8GIEanJIec": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnBfI9ZiSfZaj3QfmayTVfJd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 阿里云OSS"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnOrreSq1ieHDWgUW27bsRdF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：像/login路径是不需要进行拦截的，所以需要在配置类中直接放行"
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnfalgl92Im73c7ISG0Nt5Ge": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/upload"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnBfmHSMh7A6B2V6hHqaJ8Gh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而目前这个系统，谁都可以直接访问，并操作其中的数据，这是非常不安全的。"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnCy9gkMnXI7RqVfcSP0qoQh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "后端服务要拦截住每个请求，从请求头中取出token进行校验"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnU8aedj6bRKx35AlOQUNqIe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 登录时下发令牌"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnvrt9Blotx5tqJYJfDX7DUe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 校验思路"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnyMzvxMjKyBWAIJ6awvaIBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二部分：Payload(有效载荷），携带一些自定义信息、默认信息等。 例如：{\"id\":\"1\",\"username\":\"Tom\"}"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnFMx3CpYB6LIhBKYXb5cBJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用Apifox，再次点击send发送请求后，没有响应数据，说明请求被拦截了没有放行"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnRmae496Xlumjb07E89b3Xc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果校验时发现并没有登录或是非法令牌，就可以直接给前端响应未登录的错误信息"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcna5FGPm3et6ktrM9Fz2lOMb": {
+   "type": "image",
+   "align": "left",
+   "src": "edd3522b775d363151728620.webp",
+   "width": 2490,
+   "height": 1433,
+   "caption": {}
+  },
+  "doxcnQayj24v1Kd5558VjZ8vu7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-common模块中的pom.xml文件中添加如下依赖"
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+4*0*1+7*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVcadM9ZzinOOQ5JZv30eah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拦截器是SpringBoot提供的用来动态拦截请求的方式，它会在指定方法调用前后，根据业务需要执行预先设定的代码"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "doxcnat4k09jsMdFk8tyXqjy51c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在拦截器中除了可以设置/**拦截所有资源外，还有一些常见拦截路径设置："
+   },
+   "runs": {
+    "0": "*0+b*0*1+3*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhbJd0tNewNKYArOcX5URGc": {
+   "type": "image",
+   "align": "center",
+   "src": "a5099830159447aeeccdc36a.webp",
+   "width": 2545,
+   "height": 1393,
+   "caption": {}
+  },
+  "doxcnkkFOWWbh9YOeVT2WGUg26f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上述思路中，后端服务器涉及到两步操作："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn87AIqinD3Jxai4pQQ6aVRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握抽取工具类的步骤"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnDY3vOYtKsEUUwu4lp8ZqBh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": \"https://web-framework.oss-cn-hangzhou.aliyuncs.com/2022-09-02-00-27-0400.jpg\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+3m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHpo0SXglJJo2Znw0aZ4ZVc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnkr6GLjiPZpTV1FZs6hPpWb": {
+   "type": "ordered",
+   "children": [
+    "doxcnUpy48fuqMGR4dThl6ag5Ah"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "设置AccessKey"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnhgp0fErdEbDsXhKmkSCtug": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）引入依赖"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnjJqYCMzibf8Vnh10asQUCq": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成前端文件的上传"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnwTNynrZN3RkcwoQtBqBubc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 介绍"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn46PJnOpWbNfaEcS0j0Nm6T": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn52vfguy3tz5uTa8UsqzHKc": {
+   "type": "image",
+   "align": "center",
+   "src": "ae85828c495ba3e587e8216e.png",
+   "width": 1753,
+   "height": 645,
+   "caption": {}
+  },
+  "doxcnRBlPZWOWuQQDXGvSsPymfW": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）编写测试程序"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnMLpORYiXNDm4K8KrC68t2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们把阿里云oss集成到当前的项目中，主要流程如下："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnnKsAmzk4Xeoja0d6Bo40Vd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在登录成功之时，要生成令牌token（这需要用到生成Token的工具类）"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcn5RviFI4GOlyknYKl9sETSg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在方法中调用上一章节完成的工具类方法实现文件上传功能"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnHL5pxOQW8B0PXCC9knghde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJ8Txhq02WTlHfD3Z21XOHg": {
+   "type": "bullet",
+   "children": [
+    "doxcnB7q2B6tYy4tR9xkRnH7Nxb",
+    "doxcnDY3vOYtKsEUUwu4lp8ZqBh"
+   ],
+   "align": "left",
+   "text": {
+    "0": "响应数据 application/json"
+   },
+   "runs": {
+    "0": "*0*1+5*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoWPqZW7NR39Cerdm1i6Bpe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 入门程序"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnoYFgUBLFNnfxs8DrFQSamh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果校验通过，说明用户是合法的，放行请求，让其直接访问编写好的功能即可"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnGAYuHOIAWhL9rDQIOpPxub": {
+   "type": "sheet",
+   "sheet": "U3VKsp76zhmbmLtVODvcmADtnXd_Yw0pkj"
+  },
+  "doxcnH4Xg50RqteujsfIeEvFLPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录请求完成后，可以看到JWT令牌已经响应给了前端，此时前端就会将JWT令牌存储在浏览器本地的localstorage中了"
+   },
+   "runs": {
+    "0": "*0+1b*0*1+c*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnW5WDm0WaTdtDpqiQS8b5Vf": {
+   "type": "image",
+   "align": "center",
+   "src": "c4f9ee3d68edda9923cbef32.webp",
+   "width": 1562,
+   "height": 428,
+   "caption": {}
+  },
+  "doxcnl2fD8jARDLy6ZxAOj8uPFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "或者使用xml方式也行,学员自行选择"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnxBwGe2T5DfWvepClT8VPbe": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "#阿里云OSS配置      \nqk:\n  oss:\n    endpoint: oss-cn-beijing.aliyuncs.com\n    bucketName: heima-qk\n    accessKeyId: ************************\n    accessKeySecret: ******************************"
+   },
+   "runs": {
+    "0": "*0*1+f*0|6+3d*0+1f"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnBA1wlktb4ndP2IzaZfjt4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在我们完成的新增用户功能中，还存在一个问题：没有头像（图片缺失），这就需要我们通过文件上传技术来解决"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+v*0*2+4*0+5"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnQlYb3U2AHnifMovoIxgL5c": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 拦截器的使用"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcneqRX8NKivvPL60zVowDZkh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.interceptor;\n\nimport com.itheima.util.JwtUtil;\nimport jakarta.servlet.http.HttpServletRequest;\nimport jakarta.servlet.http.HttpServletResponse;\nimport lombok.extern.slf4j.Slf4j;\nimport org.apache.http.HttpStatus;\nimport org.springframework.stereotype.Component;\nimport org.springframework.util.StringUtils;\nimport org.springframework.web.servlet.HandlerInterceptor;\nimport org.springframework.web.servlet.ModelAndView;\n\n//自定义拦截器\n@Component\n@Slf4j\npublic class LoginInterceptor implements HandlerInterceptor {\n\n    //目标资源方法执行前执行。 返回true：放行    返回false：不放行\n    @Override\n    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {\n       \n        //1. 获取请求头中的令牌（token）。\n        String jwt = request.getHeader(\"token\");\n\n        //2. 判断令牌是否存在，如果不存在，返回错误结果（未登录）。\n        if (!StringUtils.hasLength(jwt)) { //jwt为空\n            log.info(\"获取到jwt令牌为空, 返回错误结果\");\n            response.setStatus(HttpStatus.SC_UNAUTHORIZED);\n            return false;\n        }\n\n        //3. 解析token，如果解析失败，返回错误结果（未登录）。\n        try {\n            JwtUtil.parseToken(jwt);\n        } catch (Exception e) {\n            e.printStackTrace();\n            log.info(\"解析令牌失败, 返回错误结果\");\n            response.setStatus(HttpStatus.SC_UNAUTHORIZED);\n            return false;\n        }\n\n        //6. 放行。\n        log.info(\"令牌合法, 放行\");\n        return true;\n    }\n\n    //目标资源方法执行后执行\n    @Override\n    public void postHandle(HttpServletRequest request, HttpServletResponse response, Object handler, ModelAndView modelAndView) throws Exception {\n        System.out.println(\"postHandle ... \");\n    }\n\n    //视图渲染完毕后执行，最后执行\n    @Override\n    public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {\n        System.out.println(\"afterCompletion .... \");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|c+c8*0*1+8*0|5+2a*0+4*0*1+13*0|1+1*0*1+4*0|3+3w*0+8*0*1+m*0|1+1*0*1+8*0|2+16*0+8*0*1+w*0|1+1*0*1+8*0+h*0*1+9*0+9*0*1+7*0|1+1*0*1+f*0|1+t*0+16*0*1+f*0|4+14*0+8*0*1+w*0|1+1*0*1+8*0|1+6*0+k*0*1+a*0|3+20*0+c*0*1+3*0|1+p*0+16*0*1+f*0|4+14*0+8*0*1+8*0|1+1*0*1+b*0|4+1b*0+4*0*1+d*0|1+1*0*1+4*0|2+4d*0+f*0*1+3*0|3+10*0+4*0*1+g*0|1+1*0*1+4*0|2+45*0+f*0*1+3*0|2+15*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnln9myIwPJg3sc1AEAjlC6f": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）提取配置到application.yaml"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn6wUSbAP9rq2E3gwyFxxfAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-common模块中创建com.itheima.util包，然后创建OssTemplate 类（修改测试程序，封装成工具类如下）"
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+5*0*1+g*0+6*0*1+b*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnIlkOIOxL4PinWQLlWGuHX1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握将工具类硬编码抽取到配置文件中, 同时可以通过spring注入配置文件的数据"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnSZS7vZWSsLb3BlcnFboOPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完善 UserServiceImpl中的 login 方法逻辑，当登录成功时生成JWT令牌并返回"
+   },
+   "runs": {
+    "0": "*0+3*0*1*2+f*0+3*0*1*2+5*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnKd8o8YaQcULAmAjQFcUrce": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic LoginResultVo login(String username, String password) {\n    // 查询用户信息\n    LoginResultVo vo = userMapper.selectByUserName(username);\n    if (ObjectUtil.isEmpty(vo)\n            || !StrUtil.equals(vo.getPassword(), new MD5().digestHex(vo.getUsername() + \"123\"))) {\n        throw new RuntimeException(\"用户不存在或密码错误\");\n    }\n\n    // 校验用户状态\n    if (vo.getStatus() == 0) {\n        throw new RuntimeException(\"用户被冻结\");\n    }\n\n    // 构造登录结果\n    vo.setToken(\"\"); // 暂时不考虑 token，先返回空字符串\n    vo.setPassword(null);// 不返回密码\n    return vo;\n}"
+   },
+   "runs": {
+    "0": "*0|2+21*0+4*0*1+9*0|1+1*0*1+4*0|1+1m*0+j*0*1+7*0|1+5*0+o*0*1+6*0|4+3i*0+4*0*1+9*0|1+1*0*1+4*0|4+27*0+4*0*1+9*0|1+1*0*1+4*0+h*0*1+m*0|1+1*0*1+4*0+l*0*1+8*0|1+1*0*1+4*0|1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSFgG8wxxvrh5D5xnFlnwGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义一个LoginInterceptor类，实现 HandlerInterceptor 接口，并重写其所有方法"
+   },
+   "runs": {
+    "0": "*0+4*0*1+g*0+5*0*1+i*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnU5MhTZc920LRJ3Y4Vw82gb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）自定义拦截器"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcncqJJAIi5CGehvU6RS4zO1e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "每一次请求当中，要接收令牌并对令牌进行校验（这里要用到SpringBoot的拦截器）"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnlNvqAsC77BcHnWWdgn2aJb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）UserServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn08nBeuNW87OD0lc6CQWsXf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 介绍"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnDw6VWOgJ5x3hy3PFULvCQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）在qk-common模块下的com.itheima.util包下创建如下工具类："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+4*0*1+g*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEdrOcV5hWEbb04ltwSNyLd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 什么是拦截器"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnoSG6osHN5JKdyWJye5f2se": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.aliyun.oss.OSS;\nimport com.aliyun.oss.OSSClientBuilder;\nimport org.junit.jupiter.api.Test;\n\nimport java.io.FileInputStream;\nimport java.io.FileNotFoundException;\nimport java.io.InputStream;\n\npublic class OssTest {\n\n    @Test\n    public void testUpload() throws FileNotFoundException {\n        // 区域\n        String endpoint = \"http://oss-cn-beijing.aliyuncs.com\";\n\n        // 密钥对\n        String accessKeyId = \"************************\";\n        String accessKeySecret = \"******************************\";\n\n        OSS ossClient = new OSSClientBuilder().build(endpoint, accessKeyId, accessKeySecret);\n\n        // 上传文件\n        InputStream inputStream = new FileInputStream(\"D:\\\\upload\\\\other\\\\1.jpg\");\n\n        //参数1: 桶名字  参数2: 图片上传后名字   参数3: 图片流\n        ossClient.putObject(\"heima-qk\", \"haha.jpg\", inputStream);\n\n        // 关闭OSSClient\n        ossClient.shutdown();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|e+8z*0+8*0*1+5*0|1+1*0*1+8*0|2+1l*0+8*0*1+2*0*1*2+4*0|1+1*0*1+8*0|5+5w*0+8*0*1+7*0|1+1*0*1+8*0|2+24*0+8*0*1+2*0*1*2+x*0|1+1*0*1+8*0|2+1n*0+8*0*1+e*0|1+1*0*1+8*0|2+s*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsQyR4DOiUIhC1532GtwjNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在qk-common模块中添加下面类，用于读取yaml中的配置信息，并且将配置类的对象放入IOC容器"
+   },
+   "runs": {
+    "0": "*0+1*0*1+9*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnK7DtckpTpIlfkOpC8M3tKe": {
+   "type": "image",
+   "align": "center",
+   "src": "cc3a544b4f652385996483bc.png",
+   "width": 1414,
+   "height": 455,
+   "caption": {}
+  },
+  "doxcnR2dFCVQXTGU8hB1kcPahug": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.config;\n\nimport com.itheima.interceptor.LoginInterceptor;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.context.annotation.Configuration;\nimport org.springframework.web.servlet.config.annotation.InterceptorRegistry;\nimport org.springframework.web.servlet.config.annotation.WebMvcConfigurer;\n\n@Configuration\npublic class WebConfig implements WebMvcConfigurer {\n\n    //自定义的拦截器对象\n    @Autowired\n    private LoginInterceptor loginInterceptor;\n\n    @Override\n    public void addInterceptors(InterceptorRegistry registry) {\n        registry\n                .addInterceptor(loginInterceptor)//添加自定义拦截器对象\n                .addPathPatterns(\"/**\");//设置拦截器拦截的请求路径（ /** 表示拦截所有请求）\n                \n    }\n}"
+   },
+   "runs": {
+    "0": "*0|b+bt*0+4*0*1+b*0|1+1*0*1+4*0|6+4a*0+1d*0*1+c*0|1+1*0*1+g*0+o*0*1+t*0|2+i*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnfErpWRdfBRgo1HVSZn6JlH": {
+   "type": "image",
+   "align": "center",
+   "src": "972526f0a7f32e94832d610a.webp",
+   "width": 1583,
+   "height": 133,
+   "caption": {}
+  },
+  "doxcnpVAFU9kQcHySP90oncXRSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来我们再来做一个测试：将拦截器中返回值改为false"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnuC1TOm2sydUb3Zl89jFECh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成实体类，存放在 qk-entity 模块的 com.itheima.vo 包中，具体的结构如下："
+   },
+   "runs": {
+    "0": "*0+a*0*1+9*0+5*0*1+e*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2zYwg6N1iXxtCERlTWvmMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们已经完成了基础登录功能的开发与测试，在我们登录成功后就可以进入到后台管理系统中进行数据的操作"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcn9l3tYXdutHZ12nJrZ0xKug": {
+   "type": "code",
+   "children": [],
+   "language": "C++",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.vo;\n\nimport lombok.Data;\n\n/**\n * 登录结果实体类\n * 用于封装登录后返回给前端的结果\n */\n@Data\npublic class LoginResultVo {\n    /**\n     * 用户ID\n     */\n    private Integer id;\n\n    /**\n     * 用户名\n     */\n    private String username;\n\n    /**\n     * 姓名\n     */\n    private String name;\n\n    /**\n     * 头像URL\n     */\n    private String image;\n\n    /**\n     * 角色标签\n     */\n    private String roleLabel;\n\n    /**\n     * 访问令牌\n     */\n    private String token;\n\n    /**\n     * 密码\n     */\n    private String password;\n\n    /**\n     * 状态\n     */\n    private Integer status;\n}"
+   },
+   "runs": {
+    "0": "*0|4+1a*0*1+3*0|1+1*0*1+a*0|1+1*0*1+i*0|1+1*0*1+3*0|3+10*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+l*0+4*0*1+3*0|1+1*0*1+a*0|1+1*0*1+7*0|1+1*0*1+4*0|2+q*0+4*0*1+3*0|1+1*0*1+9*0|1+1*0*1+7*0|1+1*0*1+4*0|2+m*0+4*0*1+3*0|1+1*0*1+c*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+r*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+9*0|1+1*0*1+7*0|1+1*0*1+4*0|2+q*0+4*0*1+3*0|1+1*0*1+9*0|1+1*0*1+7*0|1+1*0*1+4*0|1+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFWGvuLTdpMSa2POtMgKvg0": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能优化"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnpYOVNXWt7Nxv2h5RTipzwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在发起一个查询用户数据的请求，此时我们可以看到在请求头中包含一个token(JWT令牌)，后续的每一次请求当中，都会将这个令牌携带到服务端"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "doxcnJum3YJYRhdxzwIsVNuFqKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）创建时只需要填写Bucket的名字，其它选择默认即可"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnNuXsEER11AmEN49bOsELZc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 实现"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnUpy48fuqMGR4dThl6ag5Ah": {
+   "type": "image",
+   "align": "left",
+   "src": "9260540fb0744ed629bcc68e.webp",
+   "width": 2375,
+   "height": 925,
+   "caption": {}
+  }
+ }
+}

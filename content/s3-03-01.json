@@ -1,0 +1,412 @@
+{
+ "page": "BRxPdVKaGofWJkxJm6VcVX8wnUg",
+ "blocks": {
+  "doxcnHN55V2VpPCW6YrHuc9zLXc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnu16qakzWzIydJqprmwtqGd": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "# 启动Docker\nsystemctl start docker\n\n# 停止Docker\nsystemctl stop docker\n\n# 重启\nsystemctl restart docker\n\n# 设置开机自启\nsystemctl enable docker\n\n# 执行docker ps命令，如果不报错，说明安装启动成功\ndocker ps"
+   },
+   "runs": {
+    "0": "*0|d+4l*0+9"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzTLX1QjOV23D9y8ZVLxkmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "镜像地址可能会变更，如果失效可以百度找最新的docker镜像。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnWpy6KsBHxeR5dG0flrGOrd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "启动和校验"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn1UUloZyMRvafRxcgik7Urd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先如果系统中已经存在旧的Docker，则先卸载："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn4t7GNCxhCc0pC7chUlAmMe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置镜像步骤如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnP4c6I6P7MtnxmnhtHrr0Jf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "更新yum，建立缓存"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnSHMRaXIr56hSIAR19zpuZd": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "sudo yum-config-manager --add-repo https://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo\n\nsudo sed -i 's+download.docker.com+mirrors.aliyun.com/docker-ce+' /etc/yum.repos.d/docker-ce.repo"
+   },
+   "runs": {
+    "0": "*0|2+2t*0+2p"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngjVC0NlkzHfkxQRij4eKEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnuP0nVL2R8s5uvXqNZ2h48g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnP8JO2GUxwnlnfCVWETWFUh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "配置镜像加速"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn23xhpRHKyvtiVl2JM7V8i7": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安装成功后，执行命令，配置Docker的yum源（已更新为阿里云源）："
+   },
+   "runs": {
+    "0": "*0+p*0*1+8*0+2"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn9KdUrkYZMgqP4C3OGxzExg": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "sudo yum install -y yum-utils device-mapper-persistent-data lvm2"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDXb0CIaWntIS79UDvUPLmc": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "yum install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin"
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngzqm1QqA4y10l0i8xQTbjK": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "yum remove docker \\\n    docker-client \\\n    docker-client-latest \\\n    docker-common \\\n    docker-latest \\\n    docker-latest-logrotate \\\n    docker-logrotate \\\n    docker-engine \\\n    docker-selinux "
+   },
+   "runs": {
+    "0": "*0|8+50*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpYgJsyay6QppF6f6D7RtLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BRxPdVKaGofWJkxJm6VcVX8wnUg": {
+   "type": "page",
+   "children": [
+    "doxcnzjiOdYwr5t2Li8zEmSDHbg",
+    "doxcn1UUloZyMRvafRxcgik7Urd",
+    "doxcngzqm1QqA4y10l0i8xQTbjK",
+    "doxcnJa7oHHVZKfNdpJSHyoTuxb",
+    "doxcnvoxiIf2DO211cffoqs5kxd",
+    "doxcnKQwNuchYGHu6Z8N75aLApb",
+    "doxcn9KdUrkYZMgqP4C3OGxzExg",
+    "doxcn23xhpRHKyvtiVl2JM7V8i7",
+    "doxcnSHMRaXIr56hSIAR19zpuZd",
+    "doxcnP4c6I6P7MtnxmnhtHrr0Jf",
+    "doxcnuk5om9zdb0aUQi6Bmh4Oyb",
+    "doxcnHN55V2VpPCW6YrHuc9zLXc",
+    "doxcnBPOXx6XbcaSXFLgAmPQg8c",
+    "doxcnoMToC39YO52S2arDVSDj2e",
+    "doxcnDXb0CIaWntIS79UDvUPLmc",
+    "doxcnpYgJsyay6QppF6f6D7RtLe",
+    "doxcnWpy6KsBHxeR5dG0flrGOrd",
+    "doxcnu16qakzWzIydJqprmwtqGd",
+    "doxcnuP0nVL2R8s5uvXqNZ2h48g",
+    "doxcnP8JO2GUxwnlnfCVWETWFUh",
+    "doxcnzTLX1QjOV23D9y8ZVLxkmh",
+    "doxcn4t7GNCxhCc0pC7chUlAmMe",
+    "doxcnljBCO3g0OcEzin9E98Otne",
+    "doxcn0ktweLUIRiJyisBvqzI0qf",
+    "doxcn4B16MpdtpopMu6WdEUPuhc",
+    "doxcnJh1tZ1GZYLnS4nS0a4h9Lc",
+    "doxcngjVC0NlkzHfkxQRij4eKEf"
+   ],
+   "align": "",
+   "text": {
+    "0": "预习任务-安装Docker"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnBPOXx6XbcaSXFLgAmPQg8c": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "安装Docker"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnJh1tZ1GZYLnS4nS0a4h9Lc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnKQwNuchYGHu6Z8N75aLApb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先要安装一个yum工具"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnuk5om9zdb0aUQi6Bmh4Oyb": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "sudo yum makecache fast"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvoxiIf2DO211cffoqs5kxd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "配置Docker的yum库"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnljBCO3g0OcEzin9E98Otne": {
+   "type": "code",
+   "children": [],
+   "language": "Bash",
+   "align": "",
+   "text": {
+    "0": "# 创建目录\nrm -f /etc/docker/daemon.json\n\n# 复制内容\ntee /etc/docker/daemon.json <<-'EOF'\n{\n    \"registry-mirrors\": [\n        \"http://hub-mirror.c.163.com\",\n        \"https://mirrors.tuna.tsinghua.edu.cn\",\n        \"http://mirrors.sohu.com\",\n        \"https://ustc-edu-cn.mirror.aliyuncs.com\",\n        \"https://ccr.ccs.tencentyun.com\",\n        \"https://docker.m.daocloud.io\",\n        \"https://docker.awsl9527.cn\"\n    ]\n}\nEOF\n\n# 重新加载配置\nsystemctl daemon-reload\n\n# 重启Docker\nsystemctl restart docker"
+   },
+   "runs": {
+    "0": "*0|m+cs*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoMToC39YO52S2arDVSDj2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后，执行命令，安装Docker"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnzjiOdYwr5t2Li8zEmSDHbg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "卸载旧版"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn0ktweLUIRiJyisBvqzI0qf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn4B16MpdtpopMu6WdEUPuhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnJa7oHHVZKfNdpJSHyoTuxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  }
+ }
+}

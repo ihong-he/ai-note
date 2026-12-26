@@ -1,0 +1,8926 @@
+{
+ "page": "YviIdNbwcoDRDxxDSPqcGoxUnrc",
+ "blocks": {
+  "HjBodzF6Ao7P4uxkbeLcGF8SnBg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 风控评估：先调用 AIGCFeign.assessLoginRisk() 做智能风控判断，传入账号、登录 IP、设备信息，AI 返回是否需要验证码"
+   },
+   "runs": {
+    "0": "*0*1+7*0+5*0*2+r*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IEe5dGt5go4vdExbrLxcfJBrnMJ": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "异步记录登录日志：auth-service 使用 @Async 在独立线程池中异步保存登录记录（成功/失败原因）到 cc_login_record 表"
+   },
+   "runs": {
+    "0": "*0*1+8*0+h*0*2+6*0+r*0*2+f*0+2"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IzrCdzyHuoeEdVx1QFZc6xN6nfc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么用双 Token："
+   },
+   "runs": {
+    "0": "*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RLPzdt5FgoIiBNxhDX2c986rnJX": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "管理端登录时：AuthServiceImpl.login() 中先调用 aigcFeign.assessLoginRisk()"
+   },
+   "runs": {
+    "0": "*0+7*0*1+n*0+6*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UPPGdcZelokKgdxX9yfcLymInnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每次刷新成功后，会更新 refreshIP、refreshDeviceInfo、refreshCount++、lastRefreshTime，为下次评估提供数据。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+9*0+1*0*1+h*0+1*0*1+e*0+1*0*1+f*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wfv5dtAYSobfEaxc7sAcfS7QnHG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运费计算公式：采用物流行业经典的 \"首重 + 续重\" 模型："
+   },
+   "runs": {
+    "0": "*0*1+6*0+b*0*1+9*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E3aDdV67LoEeOPx5XmCc2bO8nNb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：说说统一网关中是如何进行认证与鉴权工作的？在网关中如何自定义过滤器？"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "GtnGdQUW8owMtUxMLY6csuhwnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样设计的好处是：新增终端只需要实现一个 AuthFilter 策略类 + 配置一条路由规则，核心过滤逻辑完全复用。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+11*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K4OkdgJ92orKkHx6x1tcJW1nnrc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：LLM 中使用的 Tool 是如何和业务系统对接的？有没有做什么优化？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Lj6rdq01xof7EbxlZLycSvIunch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "refreshIP / refreshDeviceInfo / refreshCount / lastRefreshTime —— 刷新相关记录"
+   },
+   "runs": {
+    "0": "*0*1+9*0+3*0*1+h*0+3*0*1+c*0+3*0*1+f*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M3cRdc7bjo31C6x2eZscBbb6nbe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "统一用户管理：管理所有员工账号、角色分配、组织架构"
+   },
+   "runs": {
+    "0": "*0*1+6*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Wk2ZdZpAUoqlo6xwS0EcDvOinBd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "评估维度包括 IP 变化、设备变化、刷新频率等"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "GIhtds58Yom03axPJZicnz3hnmf": {
+   "type": "divider"
+  },
+  "GkgvdobaRoAFbAx0tKtcU1Ojnzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "经济区定义（枚举 EconomicRegionEnum）："
+   },
+   "runs": {
+    "0": "*0*1+5*0+4*0*2+i*0+2"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WH93dxYs7o5mR8xY8iaciLMsnJc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高风险：要求前端展示验证码，后端从 Redis 校验验证码（key 为 CAPTCHA_{uuid}，有效期 1 分钟，一次性使用）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+x*0*2+e*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZODtdueoJoY8tUxT5M9cmDsundg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "管理端/快递员端/司机端：通过权限管家 SDK 的 TokenCheckService.parserToken() 解析 JWT"
+   },
+   "runs": {
+    "0": "*0+q*0*1+v*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EiQTdlZlsoUCesxSmwBct57znfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是的，项目中使用了 Claude Code（IDEA 插件）和 OpenCode（服务端部署 + Web 端）作为 AI 辅助开发工具。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+b*0+b*0*1+8*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GWycd4MTkoZETRx2QANcOspcnqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对接方式："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LzpUdzQOLoiBXXxavgUcV7y4nlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口分析与代码生成：给 AI 描述接口需求，让它生成 Controller/Service 代码骨架"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "QeNed92JQoqygmxxdn8cCrtOnBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优化措施："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Sq4XdTYzBoWhChxv2kicgRJ5njb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可扩展：新增终端或业务线时，直接接入权限管家即可，不需要重新开发认证模块"
+   },
+   "runs": {
+    "0": "*0*1+3*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FGfcdVCrXoLR6Cx6PjscsgRdnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双 Token 机制（项目中已采用）："
+   },
+   "runs": {
+    "0": "*0*1+a*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FyaOdY7z0omde8xccW2cADM5nZH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运费模板是运费计算的核心配置，定义了不同运输场景下的首重价格、续重价格和轻抛系数。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SSQfdgVuDoZUqyxcKJLciSHrnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 JWT + RSA 非对称签名（RS256 算法）。通过 JwtUtils.createToken() 生成，payload 中只包含 userId 一个字段。私钥签名、公钥验签，密钥通过 Nacos 配置管理。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+f*0+e*0*2+m*0+h*0*2+6*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GsaFdz7qZoOw2cxIjBDci8kLnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键代码结构："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LUkWdX19HoFzRHx6kUGctZ6fnZg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM 负责理解意图：解析用户自然语言输入（如\"从北京到上海，5kg，运费多少？\"），提取出寄件地、收件地、重量等结构化参数"
+   },
+   "runs": {
+    "0": "*0*1+a*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KcTidvBKto8fYPxzpcEcGlJrnVg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "延迟高：LLM 推理通常需要 1-3 秒，而 BERT 推理只需几十毫秒。物流场景下用户下单频繁，每次都调 LLM 会严重影响体验"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OvtedoaD6obGY5xa9zCc7eC5nVc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "京津冀（BTH）：北京、天津、河北"
+   },
+   "runs": {
+    "0": "*0*1+3*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PbwLdZKI9oSL4XxXEmZcVeoRnPh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样每个 Refresh Token 只能用一次，即使被截获也无法重复使用"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "U8qod15MXoODSnxOyxscQXU5nWh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码解读：用 AI 快速理解陌生模块的代码逻辑"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "UyCSdQw9vom8JRxItsAcWJWhnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安全集中：Token 签发、校验、续期策略集中在一个地方，便于统一升级安全策略"
+   },
+   "runs": {
+    "0": "*0*1+4*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KKbfdCzZholX3vxBY7rcrHlZnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Token 生成方式："
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KMXxdpJgno8Jkdx3W0RcNe86nie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "模板唯一性约束："
+   },
+   "runs": {
+    "0": "*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PuKTdUv6QoNFMixmt1tc6LmTnqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "取 实际重量 和 体积折算重量 中的较大值，即 max(actualWeight, volumeWeight)。这是物流行业标准做法——重货按实际重量计费，轻泡货按体积折算计费。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+4*0+3*0*1+6*0+9*0*2+v*0+y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QXLMdli9ToZdfNxepoLcqV8ynFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "计费重量的取整规则（分段处理）："
+   },
+   "runs": {
+    "0": "*0*1+9*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HiDedODFAo8XC0x9ZJbcRNGqnzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务注册/配置中心：Nacos"
+   },
+   "runs": {
+    "0": "*0+b*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MOKLd0MfRoTyUBxYgc9cA1AGnAb": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_bWN1td"
+  },
+  "QIBGdOojnorUMLxkINBcCSiwn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 运费计算通过以下调用链实现："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "RJKqdfcMFo4ID8xTxMbc4DfCntf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与传统路径的对比："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RMLNdC2nTomvIxxBTPIchl7Gn5g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "提取 Token：从请求头中获取 Token（管理端/快递员端/司机端用 Authorization，客户端用 access_token）"
+   },
+   "runs": {
+    "0": "*0*1+8*0+t*0*2+d*0+6*0*2+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XKgCdA4rtoCmvCxGqoacczQpnWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果可解释：AI 返回结果中包含 info 字段，给出人类可读的计算过程说明"
+   },
+   "runs": {
+    "0": "*0*1+5*0+c*0*2+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Dp1Id4javoenv7xDJ1vcPiVynB9": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "用户输入：\"从北京到上海，5kg，运费多少？\"\n    │\n    ▼\n① 客户端发送请求\n   POST /customer/carriage/compute?question=从北京到上海，5kg，运费多少？\n    │\n    ▼\n② web-customer 转发给 AIGC 服务\n   AIGCFeign.computeCarriage(\"从北京到上海，5kg，运费多少？\")\n    │\n    ▼\n③ AIGC 服务构造 Agent 请求\n   ChatRequestDTO { question, agentId=1003, sessionId, userToken }\n   调用 AgentServerClient.chat() → AI Agent 平台\n    │\n    ▼\n④ AI Agent 平台处理\n   a. LLM 解析自然语言 → 提取参数：寄件地=北京，收件地=上海，重量=5kg\n   b. LLM 决定调用运费计算 Tool\n   c. Tool 回调业务系统 POST /carriages/compute，传入结构化 WaybillDTO\n    │\n    ▼\n⑤ 运费微服务精确计算（传统路径）\n   a. 模板匹配：北京→上海 → 跨省（templateType=4）\n   b. 计费重量：max(实际重量5kg, 体积重量) → 取整 → 5kg\n   c. 运费 = 首重 + (5-1) × 续重单价\n   d. 返回 CarriageDTO\n    │\n    ▼\n⑥ AI Agent 平台组织回复\n   LLM 将计算结果组织为自然语言，包含费用明细和计算过程\n    │\n    ▼\n⑦ 返回给客户端\n   ComputeCarriageResponse {\n     expense: 运费金额,\n     computeWeight: 计费重量,\n     firstWeight: 首重价格,\n     continuousWeight: 续重单价,\n     lightThrowingCoefficient: 轻抛系数,\n     info: \"从北京到上海，计费重量5kg，首重12元，续重3元/kg，运费共计24元\"\n   }"
+   },
+   "runs": {
+    "0": "*0|15+qh*0+4"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FkmfdHNNfo7e0Vx7Alectukin9x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么不用纯 LLM："
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ywb6ds6hSo5igTxqgCncg0Ubnhg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：你们是如何在 Java 后端中集成 AI 风控的？Feign 降级是怎么做的？"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "RsPwdJHIno9utLx7qjXcHL82nMg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Tool 回调业务系统的运费计算 API（POST /carriages/compute）"
+   },
+   "runs": {
+    "0": "*0+l*0*1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LsWWdttvRoM8mgxFHRjcGPKhnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限管家是一个独立的统一认证授权服务（基于 itcast-auth-spring-boot-starter SDK 接入），负责管理整个系统的用户、角色、组织、菜单、权限。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+6*0*1+8*0+4*0*2+v*0+i*0*1+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DHjvdpIHuosHUWxtUXYcO6qpn6d": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_SR1QXP"
+  },
+  "It14dNYbRoBr63xLYGbcU5Q7nah": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 生成代码有幻觉：比如编造不存在的 API。解决：对 AI 生成的代码必须 review 和调试，不能盲目信任，发现错误后及时纠正并迭代。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+e*0*1+2*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Uaf4dnTUjoThd0xCpGIcvnGJnBd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "川渝（SC）：四川、重庆"
+   },
+   "runs": {
+    "0": "*0*1+2*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BBrDdMxVxoUqBZxG8Hsc3Qvfncc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机端（Driver）：运输任务执行"
+   },
+   "runs": {
+    "0": "*0*1+3*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MSnfdAXxRolBPPx2M0ycWIASnjd": {
+   "type": "divider"
+  },
+  "Oz1Ud9q0Foeamox7POScMDYLnVg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "AuthController (web-manager)\n  → AuthServiceImpl.login()\n      → AIGCFeign.assessLoginRisk()    // AI 风控\n      → Redis 验证码校验（条件）\n      → AuthFeign.login()              // Feign → auth-service\n          → authTemplate.opsForLogin().token()  // 权限管家\n          → loginRecordService.saveLoginRecord() // 异步日志\n      → 返回 LoginDTO"
+   },
+   "runs": {
+    "0": "*0|7+8h*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U3Y1duWCSoyPynx1j5nc8doGnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "业务联动："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BlkMdZls5oUvdDxIZF9cNC2Rnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据表：cc_carriage，核心字段包括 template_type（模板类型）、transport_type（运输类型：普快/特快）、associated_city（关联区域编码）、first_weight、continuous_weight、light_throwing_coefficient。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+b*0+8*0*2+d*0+7*0*2+e*0+d*0*2+f*0+9*0*2+c*0+1*0*2+h*0+1*0*2+q*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HAimdJ9KjoYur2x4HaYczuV9nxb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "不稳定：LLM 输出格式不可控，可能返回非预期结果；BERT 输出固定的 20 分类概率分布，结果确定"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MPard2BtEoeJnkxjotrcOY3JnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目按终端划分为四个子系统："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Vbs3diFhfoBqpVxkTzPcCXoBnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对接过，客户端（用户端）就是微信小程序。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Y5xBdIiwroaDBgxZsGTcJ6VJnZf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "返回结果：返回 openid、accessToken、refreshToken、绑定状态"
+   },
+   "runs": {
+    "0": "*0*1+4*0+4*0*2+6*0+1*0*2+b*0+1*0*2+c*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CHGhd6eQvouDY9xG1gBccHptnOe": {
+   "type": "divider"
+  },
+  "Y5Lyd5C2ToxLA0xLmzzcjxVrnGc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "体积重量 = 体积 / 轻抛系数"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TY7VdxGHAo0BwFxDWR9cScB4n2x": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\"LLM + Tool\"方案的优势："
+   },
+   "runs": {
+    "0": "*0*1+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BCV0dVaxtoiAH1x9vYdc7R29nRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中通过 AuthTemplate（SDK 提供的客户端）调用权限管家 API，并通过 AuthTemplateThreadLocal 在请求链路中传递，下游服务可以直接获取当前用户信息和权限数据。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+c*0+r*0*1+n*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KWCDd6NXGob2bPxSR6wcnIgqn3c": {
+   "type": "divider"
+  },
+  "VsJKdIqZgo3qSlxIcQOcpndnnJc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "管理端（Manager）：后台管理，包括机构管理、线路管理、运费配置、排班等"
+   },
+   "runs": {
+    "0": "*0*1+3*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CkRndj6Q9ospQDxL1WdcvsVqn2c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 处理大部分请求（约 80%+），成本低、速度快"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "SDKidInYqotSxVx8u9jcm2DJnVg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "统一权限控制：管理菜单权限和操作权限"
+   },
+   "runs": {
+    "0": "*0*1+6*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RLWUdeMZ8ou8XKxteBzc2bA7nYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "匹配流程：在 CarriageServiceImpl.findCarriage() 中实现，按同城 → 省内 → 经济区 → 跨省顺序依次判断，命中即返回。匹配过程中通过 AreaFeign 调用基础服务获取城市→省份的映射关系。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3*0*2+y*0+19*0*2+9*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RNs5dTKUPo3wvExM5Jtc0fNznFh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "低风险：正常刷新，签发新 Token 对"
+   },
+   "runs": {
+    "0": "*0*1+3*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RaksdvbOHoucepxnQHAchv0jnXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "体积和重量取哪个为准："
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XVXbdL2tCoY5DPxrr8ucGgOanIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简单说就是：让 LLM 做它擅长的事（理解自然语言），让代码做它擅长的事（精确计算）。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+10*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DtjQdo2Rvo7z5hxvBIwcNd70nsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "传入参数：账号（account）、用户类型（userType）、登录 IP（loginIp）、设备信息（deviceInfo）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GAeddWqpIoO1Jhx80O6c4ZUmnhf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/customer/** → 使用 CustomerToken 过滤器 → 转发到 chain-cloud-ms-web-customer"
+   },
+   "runs": {
+    "0": "*0*1+c*0+6*0*1+d*0+b*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WBwTdCuePor6zHxacqEcOSfhnLf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "统一登录认证：各终端（管理端/快递员端/司机端）都通过权限管家完成登录，获取 Token"
+   },
+   "runs": {
+    "0": "*0*1+6*0+12"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RtvtdS9iaolxv4xMuLlcZGlRnHd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：在刷新 Token 时，你们是如何判断是否存在风险的？具体有哪些维度？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "YPu4d1GwVonQR8xIloxchiyTnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用场景："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C1RZd0c9Lo6JgAx24Y7cM2ewnGe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备维度：是否为新设备、设备指纹是否异常"
+   },
+   "runs": {
+    "0": "*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N6uJdog7ToRgPOxxwNQcua8UnBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录时，在调用认证服务之前，先通过 AIGCFeign.assessLoginRisk() 调用 chain-cloud-ms-aigc-service 进行 AI 风控评估。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+r*0+4*0*1+r*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EzeDdjdseobjk1xdnBxc1MJon6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "风险等级处理："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S50fdM5GGoH3pDx9d5Qc9EhCnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "直接用 LLM 计算的问题："
+   },
+   "runs": {
+    "0": "*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AsLSd5a67o2sIgx8EDoc0ZsQnUc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap04"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "E7JRdmdg3o60SIxHRgMcfshKnld": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 风控是辅助决策，不是必须环节，降级后业务仍可正常运行"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NaeJdP9AKofcIwxi28PcdW7Bnxh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "体验：用户不需要频繁重新登录，Refresh Token 有效期长，静默续期"
+   },
+   "runs": {
+    "0": "*0*1+2*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RHAzdGRYuom8RYxXEQXcjYjWnRg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首重（firstWeight）：第 1 公斤的固定价格"
+   },
+   "runs": {
+    "0": "*0*1+2*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KArmdKnE9oxUzVxqKu5chvCTn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 是监督学习，训练数据只有 1148 条，覆盖面有限。遇到训练数据中没见过的表达方式（如隐晦的违禁品名称），BERT 置信度会很低，这时需要 LLM 的强语义理解能力来兜底。"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "NNQ3dQaekoyfvkxeRkfcMzuWnbb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Session 管理：调用时传入 sessionId 和 userToken，支持多轮对话上下文"
+   },
+   "runs": {
+    "0": "*0*1+a*0+7*0*2+9*0+3*0*2+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B3UAdeydHo4L8nxvAtwcpyWAnEf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用户注册/查找：用 openid 通过 MemberFeign.detailByOpenId() 查询用户是否存在（Feign 调用 chain-cloud-ms-user-service）。不存在则自动注册，创建 MemberDTO 并保存"
+   },
+   "runs": {
+    "0": "*0*1+7*0+3*0*2+6*0+4*0*2+s*0+j*0*2+r*0+e*0*2+9*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SFJid0iY4oKLDfxjVMKcJ8mUn4b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Feign 调用认证服务：通过 AuthFeign.login() 调用 chain-cloud-ms-auth-service，auth-service 内部通过 authTemplate.opsForLogin().token() 调用权限管家完成真正的账号密码校验"
+   },
+   "runs": {
+    "0": "*0*1+c*0+4*0*2+h*0+4*0*2+r*0+j*0*2+y*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UBfPdpVWrojbCfxxtDScuncynNd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：AI 算运费的大致流程是什么样的？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "UNSNdKPXpowRKKxii9xcwagzno0": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：你们为什么选择用\"LLM + Tool\"的方案来实现 AI 算运费？直接用 LLM 计算不行吗？"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "MuxZdu9vLoR4DnxW11lcFoARn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与管理端登录的区别：客户端不走权限管家 SDK，Token 是项目自己签发的 JWT；管理端/快递员端/司机端走权限管家认证。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RzTJdMYJvo6LiLxzVlacZJFUnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中对 refresh_token 做了 三层安全保护："
+   },
+   "runs": {
+    "0": "*0+m*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KzSldoAzsodTx7xBvQBcG63mn2g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：聊聊你们项目中的权限管家，它有什么用？为什么要这么做？"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "N5HBd4zuVoysbBxMnZoc1a6enQe": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_lGq3ji"
+  },
+  "PhoLd4u4yoIaxRxhhl9c27pinbg": {
+   "type": "divider"
+  },
+  "SerOdpyrAoFsaHxhrTDceZzqnOc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解耦：认证授权是通用能力，独立后各业务服务不用重复实现"
+   },
+   "runs": {
+    "0": "*0*1+2*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UmUVd4v5OouvP9xj5AgcgTNFnLb": {
+   "type": "ordered",
+   "children": [
+    "ZhSIdYSQQoTbLbx0pmncaXSzn3g",
+    "I6Hadz5GNoILLXxe3F8cmNyhnBf",
+    "NATJdwBeCoLj24xrKEzcai1qnMd"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "角色鉴权："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Up7Ld1ZoPojI5XxUhSmc9kodnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调用时机："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GgcjdZGFoo8Lhxxugt3cNxvUnEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务间调用：OpenFeign"
+   },
+   "runs": {
+    "0": "*0+6*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K5bJd3xnXoUNrlxlwTTcufcjnq3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样做到了无感风控——正常用户无感知，异常用户才需要额外验证，兼顾安全性和用户体验。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VUHZdl0ZyoicWgxWWE6cXgTZnMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端（Customer）：微信小程序，用户下单、查件"
+   },
+   "runs": {
+    "0": "*0*1+3*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Xw7FdB5GdoR81WxgtWNc74W9ndh": {
+   "type": "divider"
+  },
+  "YxUcdFoaYoynfCxc3FYcAwmNn4e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据准确：Tool 直接查询数据库中的运费模板，保证使用最新配置"
+   },
+   "runs": {
+    "0": "*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ARxmdasuxo5h04xhhaCccknJnB3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 服务（AIGC Service）内部集成了风控模型，会综合分析以下维度："
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "AjfTdDeZWo4Suxxbrwyc9rGDnOc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Tool 复用已有接口：AI 调用的 Tool 就是运费微服务已有的 compute 接口，不需要额外开发一套计算逻辑"
+   },
+   "runs": {
+    "0": "*0*1+b*0+o*0*2+7*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KyCadRw6boYI8JxX6Okci3iUnGc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：详细聊聊你们的运费模板是做什么的？有哪些运费模板类型？分别适用于什么场景？"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "NATJdwBeCoLj24xrKEzcai1qnMd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端：无需角色检查，直接放行"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "P9jYdyB0Foak7kxqSnRc6eqtnhf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "历史维度：与用户历史登录信息对比（Redis 中存储的登录 IP、设备信息等）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CqOsdYdQ5oISQCxGWGIcCfq6nOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "遇到的问题及解决："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EM6GdeIYMouRRJxlTWGcLNimnZc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "刷新频率：通过 Redis 中记录的 refreshCount（刷新次数）和 lastRefreshTime（上次刷新时间），判断刷新频率是否异常"
+   },
+   "runs": {
+    "0": "*0*1+4*0+f*0*2+c*0+8*0*2+f*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NQ9edwUJMo58Mfx61EMcTWHBnab": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "高风险：直接抛出异常 CCWebException(\"此次刷新token操作处于高风险等级，请重新登录\")，强制用户重新走登录流程"
+   },
+   "runs": {
+    "0": "*0*1+3*0+8*0*2+16*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "X0TNdaVewopUfgxoeXocJCL3nJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路由配置（bootstrap.yml）："
+   },
+   "runs": {
+    "0": "*0*1+4*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XD2XdiBlwojecQxZ0YpcQMWBnBd": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_oIwV8D"
+  },
+  "IhOudzC9JofqsFxSsThcahSDntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整体流程："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NL8ld27mfoYhkhx9xJicT3VEnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么不能只用 BERT："
+   },
+   "runs": {
+    "0": "*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OYmod8QstowsTxxdgWFcMixmnth": {
+   "type": "divider"
+  },
+  "YviIdNbwcoDRDxxDSPqcGoxUnrc": {
+   "type": "page",
+   "children": [
+    "TMW5dahcHouQm0xQFaWcOQ5tnTg",
+    "AylMd38hZo77w4xGeDyc1PwynSe",
+    "Qd5sdsVChoJxGPxlnoQcpQxTnac",
+    "MPard2BtEoeJnkxjotrcOY3JnTb",
+    "VsJKdIqZgo3qSlxIcQOcpndnnJc",
+    "CBshd2GiioobZuxjqvTcGfz6nKs",
+    "BBrDdMxVxoUqBZxG8Hsc3Qvfncc",
+    "VUHZdl0ZyoicWgxWWE6cXgTZnMf",
+    "OvAwdzNRFoJgXsxTAVoc70iZnZr",
+    "HiDedODFAo8XC0x9ZJbcRNGqnzg",
+    "GgcjdZGFoo8Lhxxugt3cNxvUnEe",
+    "AwVWdA4nhoy0pBxOcrqcypehnNe",
+    "NmwLdY4g4oVCM6xdQUAcUnc0nuc",
+    "YguPdOqXzouZVmxGWt8cPmUYnqd",
+    "ZV8JdpMy4obUmlxGKegcmYPdnhc",
+    "MklHde0W1oKOYhxd8NJcPAVZnJb",
+    "PhoLd4u4yoIaxRxhhl9c27pinbg",
+    "Vq4Hdq0m7otXthxDwwBc0b90npZ",
+    "EiQTdlZlsoUCesxSmwBct57znfb",
+    "YPu4d1GwVonQR8xIloxchiyTnYf",
+    "LzpUdzQOLoiBXXxavgUcV7y4nlb",
+    "U8qod15MXoODSnxOyxscQXU5nWh",
+    "VOTKdZ1pFoSpzQxaTUOcE20kngb",
+    "CqOsdYdQ5oISQCxGWGIcCfq6nOg",
+    "NIjjd2eUXoYqdaxnCI9cUxoKnQb",
+    "It14dNYbRoBr63xLYGbcU5Q7nah",
+    "KhjqdmmANow43fxTf59cHGVPn2c",
+    "CQaIdwwsxo5TS1xgwZNcE0mJnVe",
+    "LIegdbxBYogjWWx73oec9LIbnxb",
+    "KzSldoAzsodTx7xBvQBcG63mn2g",
+    "LsWWdttvRoM8mgxFHRjcGPKhnBe",
+    "Eo3fdHbGEopjnTxJMCUcVBeanEd",
+    "WBwTdCuePor6zHxacqEcOSfhnLf",
+    "M3cRdc7bjo31C6x2eZscBbb6nbe",
+    "SDKidInYqotSxVx8u9jcm2DJnVg",
+    "XNvMdpZOtoPx1Kx54qMcGIX7nkh",
+    "Lx44d95PIoGkfKxwOuRcgcidn8e",
+    "SerOdpyrAoFsaHxhrTDceZzqnOc",
+    "GyDtdTaeEoWxd8xW3R9cwF47n4b",
+    "Sq4XdTYzBoWhChxv2kicgRJ5njb",
+    "UyCSdQw9vom8JRxItsAcWJWhnoe",
+    "BCV0dVaxtoiAH1x9vYdc7R29nRd",
+    "GIhtds58Yom03axPJZicnz3hnmf",
+    "S7vSd6KiWozuiXxy3tScSpW6n9g",
+    "WfAfdsbSsoUPBxxAW9tcfGywnCx",
+    "OVULdDTqloSs3YxanqWcSRrsn5d",
+    "ZFC6do4PqoMgxzxo2XFcwYqLn4b",
+    "HjBodzF6Ao7P4uxkbeLcGF8SnBg",
+    "RLFUdrzb7oMfhXxV8JScUeIXnGg",
+    "SFJid0iY4oKLDfxjVMKcJ8mUn4b",
+    "IEe5dGt5go4vdExbrLxcfJBrnMJ",
+    "RvBZdsc8MovPt4xLHT7cT3cen2b",
+    "GsaFdz7qZoOw2cxIjBDci8kLnzb",
+    "Oz1Ud9q0Foeamox7POScMDYLnVg",
+    "PZFKds2ryoQvebxVFpDc8NaUn4f",
+    "E3aDdV67LoEeOPx5XmCc2bO8nNb",
+    "IWCldgHnsoSbt1xfhl7c2OYJnmf",
+    "LSxpd7taTo3EVjxF9qpcaLVBnhE",
+    "U1xfdnaQ2omSMMx4JmlcFaODnph",
+    "RMLNdC2nTomvIxxBTPIchl7Gn5g",
+    "L6SkdU5vPoheuBxu5xCcUwR5nqf",
+    "UmUVd4v5OouvP9xj5AgcgTNFnLb",
+    "PMvFdZxXnoZgRbx4PG3c3bI1n1e",
+    "GYoedgcjBomQdsxwdfIcHvwBnXe",
+    "CkuVdgasqoaMilx2zlXc1vQon8v",
+    "X0TNdaVewopUfgxoeXocJCL3nJe",
+    "DMo7dVNtWoohbyxUCDUcErTGnqu",
+    "W3yBdDqJfosOQNxpoBXc6fF4nhg",
+    "EOvXdz4JFoJ5AWxBKt4cpl7hnnh",
+    "GAeddWqpIoO1Jhx80O6c4ZUmnhf",
+    "GtnGdQUW8owMtUxMLY6csuhwnFd",
+    "Xw7FdB5GdoR81WxgtWNc74W9ndh",
+    "Ieegd151so7dlAxBwr7cD6CPnie",
+    "NiBvdohqco9Yp2xw3wRcgWLWn5f",
+    "Vbs3diFhfoBqpVxkTzPcCXoBnTb",
+    "JoLtdiA7sowWT6xF0FgcivUBnqX",
+    "H5Y9dgqaPoLBEzxwDjfcN55dnpc",
+    "TVI5dE9X6ooCdsxGTrEccjrunUc",
+    "B3UAdeydHo4L8nxvAtwcpyWAnEf",
+    "P3G0d5S6jo9H6OxPdGSc4TxunPb",
+    "D5fzd98trokpVWxoAy7c4LOEns6",
+    "IOCbdjMLyoLN3rxT6U4cVqPHneh",
+    "Y5xBdIiwroaDBgxZsGTcJ6VJnZf",
+    "MuxZdu9vLoR4DnxW11lcFoARn6d",
+    "RdnnddrfdoLOgXxGziocuq6yndc",
+    "PLQMdNEhrojDlhxrafBcubplnEc",
+    "KKbfdCzZholX3vxBY7rcrHlZnXe",
+    "SSQfdgVuDoZUqyxcKJLciSHrnCb",
+    "FGfcdVCrXoLR6Cx6PjscsgRdnkg",
+    "MOKLd0MfRoTyUBxYgc9cA1AGnAb",
+    "IzrCdzyHuoeEdVx1QFZc6xN6nfc",
+    "MBiPdvbLToNLrZxjD5Qc88hlncT",
+    "NaeJdP9AKofcIwxi28PcdW7Bnxh",
+    "HqpwdR4jEoT755xMR7gckUmxnAh",
+    "BOCsdmbrGoSO2kxYOXNck6j5n6K",
+    "XBt9dDRy0oWmEdxA152cxGjqn5b",
+    "RzTJdMYJvo6LiLxzVlacZJFUnmg",
+    "KyytdOAg4oNrLVxxzCwcAZWfnVc",
+    "KN5ddi6PxovxFRxGZljcCrQxnLg",
+    "X8qpd2sN4od6UQxdLJ9c8ZVQnmn",
+    "GkUTdExmjovjvGxWc8acZSQTn3q",
+    "PbwLdZKI9oSL4XxXEmZcVeoRnPh",
+    "CebAdftLMoIWaoxLdNtcB35Tn6e",
+    "YL92dceAQo6kkexSROichDbEnye",
+    "Vu3ndqXk7oGtQ1xFTlfcnOrnnQg",
+    "Xhu3dsI8ioSDBDxyfKUc0cLGnse",
+    "WS7FdQZgMoebeAx4gLVcCgqQnGd",
+    "Wk2ZdZpAUoqlo6xwS0EcDvOinBd",
+    "BQYUdU67koLFZ4xGAcwcF4ZwnJd",
+    "IqnSd45P4oVF0TxCR7kcQL9AnRe",
+    "Qj3qdtDyEoFUFzx6vPCc79qOn7e",
+    "N6uJdog7ToRgPOxxwNQcua8UnBh",
+    "DtjQdo2Rvo7z5hxvBIwcNd70nsg",
+    "PMZQdtiZmom6Ayx50YAcpNznnad",
+    "ARxmdasuxo5h04xhhaCccknJnB3",
+    "T6BPd3uAyo1tn4xOtUycR0Iunuf",
+    "C1RZd0c9Lo6JgAx24Y7cM2ewnGe",
+    "Uh4udbtCeowBzWxYDN8cjv2unbe",
+    "P9jYdyB0Foak7kxqSnRc6eqtnhf",
+    "OUk8dpknzoXFaMxEl16cfS0qn9d",
+    "U3Y1duWCSoyPynx1j5nc8doGnGf",
+    "UBqHddI8zowhtLxexLTc2lEBnfc",
+    "WH93dxYs7o5mR8xY8iaciLMsnJc",
+    "K5bJd3xnXoUNrlxlwTTcufcjnq3",
+    "BsaTdo3BooZGGyx4eDHcRyJdnBk",
+    "RtvtdS9iaolxv4xMuLlcZGlRnHd",
+    "KRjAdsh7CoRnxUxdTYScOPwPnmd",
+    "QIzwdqBMmoTU8DxtNv3cHY0xnQg",
+    "S23Hd5dl5ozWQ7xQye5cb4ctnHe",
+    "HulydXljzos76ixb04PcAgJVnOe",
+    "EM6GdeIYMouRRJxlTWGcLNimnZc",
+    "RIMRdSsCJoVCnJxLEUYcG7sQnEg",
+    "AOJgdZujBooDdsxLE0NcLsrNnzg",
+    "RR5ddeKiqotLY6xuhbucA6zcngf",
+    "Lj6rdq01xof7EbxlZLycSvIunch",
+    "EzeDdjdseobjk1xdnBxc1MJon6b",
+    "RNs5dTKUPo3wvExM5Jtc0fNznFh",
+    "NQ9edwUJMo58Mfx61EMcTWHBnab",
+    "UPPGdcZelokKgdxX9yfcLymInnc",
+    "KWCDd6NXGob2bPxSR6wcnIgqn3c",
+    "Ywb6ds6hSo5igTxqgCncg0Ubnhg",
+    "Z3Andh1cboTfNuxGQzCcZJMznGe",
+    "SWNsd7xRpoLElUxt2mscDn83nhJ",
+    "C4uGdgJHCoZLvsxDA1tcb1gkn6f",
+    "Up7Ld1ZoPojI5XxUhSmc9kodnGf",
+    "RLPzdt5FgoIiBNxhDX2c986rnJX",
+    "L8QSd5xLiol3a0xi6N1cNSSSnEe",
+    "OJTgd96NGoYdELx6nPLcmSTjnjY",
+    "GIT9dN4beotXtgxZ5xmcqdUWnri",
+    "QHFfd3j5foBENkx9mnmcpHj3n3e",
+    "E7JRdmdg3o60SIxHRgMcfshKnld",
+    "N8ucdiIIZowZb9xpVg7cqUDInte",
+    "A90vdHnuxowz2ExqGf0cuEvYnGh",
+    "OYmod8QstowsTxxdgWFcMixmnth",
+    "K4zwdRdzOobDxFxjsI4cMC35nDP",
+    "VBZrd41Ruo6IZpxb32hcy9JsnXf",
+    "Wfv5dtAYSobfEaxc7sAcfS7QnHG",
+    "IYJOd5m6BoE70hx0Ktsc9HJrnVe",
+    "RHAzdGRYuom8RYxXEQXcjYjWnRg",
+    "IoQydeA9Bo9g7axqLJWcP04hnac",
+    "McytduGbrooSLPxNQeKciO9nntf",
+    "RaksdvbOHoucepxnQHAchv0jnXb",
+    "PuKTdUv6QoNFMixmt1tc6LmTnqe",
+    "KhEAduNePo0Z9LxsIgrclSZPntg",
+    "Y5Lyd5C2ToxLA0xLmzzcjxVrnGc",
+    "JhIYd2wuMox3dGxJE84cpMrrnhf",
+    "ObTVdyAJro8JeCxIZjUcebXanea",
+    "JseVdLVyQoUJc6xero8cdOXNnr8",
+    "QXLMdli9ToZdfNxepoLcqV8ynFe",
+    "N5HBd4zuVoysbBxMnZoc1a6enQe",
+    "CHGhd6eQvouDY9xG1gBccHptnOe",
+    "KyCadRw6boYI8JxX6Okci3iUnGc",
+    "FyaOdY7z0omde8xccW2cADM5nZH",
+    "BlkMdZls5oUvdDxIZF9cNC2Rnjc",
+    "XHYpdvxG8oTaydxCazYc1YRfndh",
+    "XD2XdiBlwojecQxZ0YpcQMWBnBd",
+    "GkgvdobaRoAFbAx0tKtcU1Ojnzd",
+    "OvtedoaD6obGY5xa9zCc7eC5nVc",
+    "ZkTddGCGao3Sr7xcqh8cNwPFnOg",
+    "Uaf4dnTUjoThd0xCpGIcvnGJnBd",
+    "DNHtdhHfboPR4XxzGdScKY2Inzh",
+    "KMXxdpJgno8Jkdx3W0RcNe86nie",
+    "RwL7dB1K1ob64kx9tWcceS6Pnvj",
+    "EEKFdD7ZkocSMvxEaGmc6FAxnEc",
+    "RLWUdeMZ8ou8XKxteBzc2bA7nYc",
+    "UjajdBtv3ot7JBx1fRdcBwKBnPb",
+    "UNSNdKPXpowRKKxii9xcwagzno0",
+    "S50fdM5GGoH3pDx9d5Qc9EhCnLh",
+    "OxbIdNBIGoWSC9x0cYkchaTunqA",
+    "SxnLdb496o8IE3x9U4bcyYIZn9f",
+    "LwD9dGWjdoKpg8xgKLqcmU1dnde",
+    "QKSvdoWISodp6KxE3d0cBkKMnme",
+    "TY7VdxGHAo0BwFxDWR9cScB4n2x",
+    "LUkWdX19HoFzRHx6kUGctZ6fnZg",
+    "QO7LdkXT8oQSOfxSR6WcRnk7nEk",
+    "YxUcdFoaYoynfCxc3FYcAwmNn4e",
+    "XKgCdA4rtoCmvCxGqoacczQpnWe",
+    "XVXbdL2tCoY5DPxrr8ucGgOanIb",
+    "ZNCxdUm9poAE9qxxID3cWELKnfd",
+    "K4OkdgJ92orKkHx6x1tcJW1nnrc",
+    "GWycd4MTkoZETRx2QANcOspcnqd",
+    "QIBGdOojnorUMLxkINBcCSiwn3g",
+    "JNCfd2yfHoJXszx9sBbcPDopnKb",
+    "JD2hd4bZuoQ2ajxvyVJcrjHon2f",
+    "T31gdWf0MocmKSxZIMHcnsKYnZc",
+    "TYMadVXCcoPj34xELA0cngG4nQf",
+    "RsPwdJHIno9utLx7qjXcHL82nMg",
+    "NarWdhUJooDnJ7xrdHVceC8NnBb",
+    "QeNed92JQoqygmxxdn8cCrtOnBd",
+    "ZXxgd8tb0oTjEoxVznZcRn5ynpf",
+    "AjfTdDeZWo4Suxxbrwyc9rGDnOc",
+    "NNQ3dQaekoyfvkxeRkfcMzuWnbb",
+    "S98RdrRGxoIo22xgCz4cRNKpnhw",
+    "CCKCdRsjyoT8fZxiJZEcM90Fnh7",
+    "UBfPdpVWrojbCfxxtDScuncynNd",
+    "IhOudzC9JofqsFxSsThcahSDntd",
+    "Dp1Id4javoenv7xDJ1vcPiVynB9",
+    "RJKqdfcMFo4ID8xTxMbc4DfCntf",
+    "DHjvdpIHuosHUWxtUXYcO6qpn6d",
+    "AlZHdfbOGo1KDGxLESZcQuO4nNd",
+    "MSnfdAXxRolBPPx2M0ycWIASnjd",
+    "AsLSd5a67o2sIgx8EDoc0ZsQnUc",
+    "PWnWdFAH9ogIsixhV1acszVNnDf",
+    "WXKkdBTSZomtDsx3Z7BcB1BtnGc",
+    "GyGQdrVeooutmUxJHBmc523Xntg",
+    "FkmfdHNNfo7e0Vx7Alectukin9x",
+    "KcTidvBKto8fYPxzpcEcGlJrnVg",
+    "PYLrdShRPoVuedxCYd0cDbslnNf",
+    "HAimdJ9KjoYur2x4HaYczuV9nxb",
+    "NL8ld27mfoYhkhx9xJicT3VEnnc",
+    "KArmdKnE9oxUzVxqKu5chvCTn1b",
+    "Xz2ydbzOToyXMjxZXiWcJ7AcnvH",
+    "CkRndj6Q9ospQDxL1WdcvsVqn2c",
+    "Pg2pdMCUooWNTYxssQWcxTeAnOg",
+    "S7QWd6Lv0oBWyuxVRJAcehOHnqd",
+    "Si4jdrGCQocv5pxJBpGchhTOn9e",
+    "VjV5d6SeForGEfxXNpLcIG80nxf",
+    "BJ2Wdx1aYoQGddxqwR0cjEHqnne",
+    "MtcndTiWSocWtixPCQUcGUojnVg",
+    "MOavdMF0goLKxOxJTsvcDpVIn9e",
+    "U1WMddHW7on8fnxue1Uc5XYhneh",
+    "M69wdCFsfogewTxdcVpcZQpYnzh",
+    "VeF0diDtloYWHbx9aaXc5XhTnTe",
+    "RCUYd9bs9oZbVQxpzfQcv2rJned",
+    "SpoUdn8HfoAuHRx9qj3cwDO7nHb",
+    "FTWmdXffRo0aCFxzIcAcunzhnSh",
+    "XMT5dh2y5ojC5nxvGfVcuhOAnpe",
+    "AfeadOwkToFwH2xvULKcoyeQn2d",
+    "VobjdcXmcoexEfx1iTfcH3dRnfF",
+    "Bmvsd6AMeo6qD9xOsCVc0AfYnCb",
+    "UwAudQPS4oK5Qnx7P9FcoLGgnep",
+    "IzepdaCXboTY2DxpQfncZPI9nkh",
+    "UvKBda24CoJ5IFxB0Ufc6e6yn7C",
+    "SeW0dVHQyo06krxiam0cb2pTnhf",
+    "FW4edJ6nbooIzexmCgNcmdN2nLb",
+    "RHzJdOmMdoz6NkxaWUBch62Cntg",
+    "SRLydIjZmoSppXx3lOxcib2zncb",
+    "RFuqdhqWGoWtdpx7qiJcJwc7nCf",
+    "X0Z4dtvYtovARpxRqEucQRfhnVc",
+    "GGCbd6Re8oEVkKx6bkec4QSUnwf",
+    "O6sude645oVKRfxtIcuc8GcAned",
+    "I13GdIeDJoBETXxhYIQchErgnXg",
+    "Cfjkd4QvioFSM6xgMlmcF5bbnZe",
+    "OpsSdMtjqofkwTxokMocd2o1nac",
+    "XX0NdQ3Mrom6mNxRmnicTgnvnne",
+    "KqsHdVYyXoptx2xz7mqcdxHJntK",
+    "GQZrdkD8joloj4xNBEEcB7OJnif",
+    "W58GdxOCZoidWWxVVE3ct8YcnDc",
+    "YbNZdDamnobqKUxnW93c4wWqnvO",
+    "Zq1SddOAzob8bvx8qAhcdbrKnod",
+    "MzPvdyLbNoWMOBx6DDecHBu1npg",
+    "RdIIdM0eLosAOQxHxXqcoyIMnUc",
+    "X8NXdZfJTo9JccxYo6FceJ0znWb",
+    "SzLHdwZLHoFRmYxmnYXcR7UenZd",
+    "E8U6ddjGso3kXIxnIsPciSjSn8w",
+    "SX4ddP8QnoZivZxyERPc2NqRnGb",
+    "THGKdmyBcoDA1TxDYbucLK9en5j",
+    "XZ6Qddu8do0tp2xKQXHcyL16n7b",
+    "YwYfdpMlDoNJnox830GczpMpnCb",
+    "HpESdgmmLo4Pzrxw4UicyPi7n7g",
+    "ROhgdKvSdowMNcx0hQIc6KHfnEd",
+    "SlhEdyyxRoZ0FRx2IpjcFDmwnZd",
+    "RnRKd76ido20ffxenfWcDe1AnAh",
+    "AXtHdqHwKovU8Jx9vQ8chW2GnJh",
+    "R5X2dpmoKocyZkxks9rcrhIDnQc",
+    "V3A3d9UkAobZYhxwCVKcJhLWnLe",
+    "RQufdw66ao4NEQxMqAXchJMun7g",
+    "ESQUdre8boRFOFxt1ewcPHRGnBe",
+    "DelxdNF1fogRxrxBDLdcwJJ9nPh",
+    "LbycdTPiEoezHxx1V5QcSp1Gn9e",
+    "TuXJdafv6o8zEMxwyF8cHyVEnYd",
+    "KXjKdvybFo8cDaxVdz8cAuQXnpe",
+    "B5j8d8h7loCW6cxP9XZcHcJHng9",
+    "HUhGdBvN5obbu5xIZXfcK76Infb",
+    "DjvjdoEeKonQ3MxT7JDcHaYOnxd",
+    "RBiGdQMNOoxZ1YxFJeFcA4m9nwc",
+    "QMPqdY56VoAkpTxfHRuc69CSnHd",
+    "G3X3d5Z42ouX9Sx0PSXcsWLpnZO",
+    "V4M9d8NvKoiAVjx4KWGct5ABngb",
+    "CzF7dh8I7oBwhgxbSU7cOfEHnbh",
+    "DoQtd6GxfoRw8nxXvkqcreTonyT",
+    "XAODdYwP6oVXBvxefeNcpCFdnbb",
+    "MVS7diOKjoDDlexI7cBctWnHnrf",
+    "LMRXdIXPWoRnIpx9o7LclkVNnAf",
+    "TI2idPMoior0Hmxi22gc0uX0nGg",
+    "NF10dQJsFo5sSMxI2vycApPtnah",
+    "Of8XdBnOhoVIVFxK3bocqjbPnH4",
+    "VZBMd1NvPo2XLVxQozpc07w2nng",
+    "Bk1Kd1z12oMRAjxWiCNckd7In6f",
+    "WESXdmce7oN9G0xgfhFcNQFhnPh",
+    "N5v6dEK41oPuqExJF3KcGnqXnYg",
+    "Ox87dtSXioZSOoxWYHlch8Oxnhe",
+    "FBeqdj847omdbZx7gwTcx71Nnjd",
+    "JUyodSm2YoVjyqx54ATcCzymnTf",
+    "UqUBdVvoXoTQhuxoY3XceF4YnHb",
+    "IWR0dKK2ioM9UpxnGbuctLM2nRb",
+    "ORXedWJ1lo4acPxvPYycgypJnUh",
+    "PSlZdKDQFoLlR8x2EefcBNTcnMb",
+    "WUJadCppHo2UdXx5iVJc1tUknEd",
+    "KZGUdxepBowVI3xH4trcfJoRnGd",
+    "ZFtSdVXWZoh6NhxUtbScsEmcnCh",
+    "BlZOdB2WroFLCfxl1HKcH805n3d",
+    "SC5CdDO49okfTfxkocccsocznah",
+    "EELWdTdx3oyzenxy5zjcjy1LnUf",
+    "BJO4dZub8oIgEgxg5FWcsxr7nBb",
+    "YyeTdm9RCo74VRxWMJ3cZaXVnjP",
+    "XWJndKQSHouOtyxGcu9cqZOYnlg",
+    "HLnXdoPKbo9KLgxgiiuc3Nkjnae",
+    "RcT0dS57Coq1iNxdbj6cxfq2nEe",
+    "Hd2ldPX19o6V4Jxya2LcOcwhnQe",
+    "U59OdRBJXohrlcxBeRbcSpKwnTb",
+    "DUqgd9KNDoQVRWxKW4mcmvMwnFf",
+    "NWEkd4Io9oChM5xxT8EcZSVbnRf",
+    "ZzTvdwFF3o1Z8nxGgomciW6On9d",
+    "S0kMdKJgxo5PeCxcvs5c4EJnnBc",
+    "WUdwd8dCNoKWykxKzIpcsC4ZnUT",
+    "OnGndjLfTo5ZgZxEdjscb0F5nAe",
+    "GuOGdjVGGoMuZsxmB0LcGqP0nhc",
+    "WcykdOS2TobYKNxQfGpcgTvLn0d",
+    "NO3idEsZmodEoux6tU5cDTdxnnd",
+    "QPmddZn0AoOcyBxzGkFcORQcnUg",
+    "BPnIdfebson3nKx9FJmcZ0gcnyc",
+    "Q1cOdV3FBooTP0xHWETcnqhynBc",
+    "V3ijdBCfSo7oJCxjSbIcLgEZnE5",
+    "AYpHdsgjgopzmDxgJwJcncu1nqe",
+    "J5vgdcpgfosTtsxwH2RcAwWcnkc",
+    "NNLxdtRdVoWqSnxAzPocM1AJnKh",
+    "KtFJdAXuZoOyuQxHeycccTzJnSe",
+    "UjOydZBZSoelYgxaTWDcZgyUnBe",
+    "GHZjdaEFDo6kBxxhBGEcWDrfnec",
+    "RdradS2Yuorn31xUoYEcvLngnQg",
+    "DgSkdbeiOohS39x0IWjcOLlMnYe",
+    "XZCtdAzDbocGhBx3aozcwoKWnjb",
+    "PxUodALdtoMasnxzjPCcVKTFnVc",
+    "YS32dGlY5om8w8xiDdqc9f4VnPB",
+    "FQu3dtLTpo0W02xq0mWcasTKnQd",
+    "M3iQdjT2NoLWlLxBnoQcUkz8nZb",
+    "DOugd9QNCo8zI2xM5y1cb1BknUc",
+    "DTcldSPpto3Pl6xWP2vcDOA3nMo",
+    "G8IIdpmmkouhN1xbnMycJSuanjf",
+    "VGHrdCT8bot4QFxI01IcNjvRnhe",
+    "BWk1dKdE6owj5Sx3mwZcwCw9nqc",
+    "GbE7dezNjoRoYAxUl2Ccnek7n2g",
+    "UMwCdpR0zos2BYxNgKncQLVRnTZ",
+    "Hh3NdNLJVoX0iPxMe5acZ4IEnUh",
+    "NCJpdwmtLo0aCZxTVOEc1Jjfn1b",
+    "ASaVdibRSoTjRcxOpvgcDee6njg",
+    "C5jAdvmG8oMEWqxVeUicuEPonLd",
+    "QLARdGRvQou8ykx0L5bcBCe5nDb",
+    "ThPrdSgR4oEyeWx38qwchxpinMf",
+    "IGnAd8YYPoHPtLxdDnHcud8Sn5g",
+    "SShedcs9OoljPixOoQccVrWanef",
+    "DVvZdLwN4oewkcxGNCDcfp6fnpd",
+    "ETrsd4hcso9OQtxyoMgcsFrgnRd",
+    "OiE4dezBqolcvoxGIUsccGDHnvh",
+    "XzpAdhZv8opS5qxVYYLcuodjnrc",
+    "NjffdOiHqoZsjFxtQ3qcMseVnud",
+    "Fu4Md2eqYohgwtxCXFqcfD67nod",
+    "T2lvdUth4oP8CwxtkvKcOsv4n5e",
+    "QdHDdayp2oT9mDxFn3TcMptDnvD",
+    "Uqhzdk87NoT5RPxp1MLcc1tXnnf",
+    "ERfwdKc1eoCiD7xx54Hc0WBanQn",
+    "C4REdumrpo4D4QxKF4FcMjFsn6Y",
+    "GZ1odzzsjouTUkxzDs0cjFYrnXd",
+    "T5O0dtlLmom4aUx4hGucRUNfn8b",
+    "IaRhd39jWok4G1xrGTScB8WGnwd",
+    "M312duuJaoO2Sxx2IilcEZE3nNf",
+    "DtxodzxieokgZ6xgOn7ce1Whneg",
+    "J3OSdvEXZoeTw5xTLYlcm7Q6nbh",
+    "S9EddoxAOoK327xQROPcTav3nMe",
+    "VKCKdb9jJorrkfxfZ14cjS8mnWf",
+    "JgdbdnPTNoxg5VxJxdMcewYnnFh",
+    "N70PdvDIlo3Ya7xjjQ8cAvddn2c",
+    "UMHHdLsqfo76YmxFWr0cQHDpn7s",
+    "UX6idCUc8osN2AxbtDvcTbe0n8g",
+    "Wuredvge1ow78UxcLt2cAnBvnsc",
+    "JDawdR8ero9bBjx55ijc6lw0nfg",
+    "PPWldI4bhoSx0jxNmHIckzSan6g",
+    "TE6tdjXFtouefCxTVYGcX1iWnqe",
+    "NktLdufHZocpZSx95j2cUrpnndd",
+    "ZQPRdublGoK9ULxOPoxcf5ZMnKd",
+    "NBDmd0sb3ovROVxf95ec9uHlnye",
+    "JjKGdMFqGo5DLTx6dGKcBeCMnTf",
+    "LS4Ida4kMoJZO1xtAOecCrFbnvh",
+    "DfTNdkAleonCYZxTYehc195tn8c",
+    "FGhFdFsCRoVDMexqVaRckPLKnGc",
+    "EkqFdE3FyoknRsxkbhIcN6J9nVh",
+    "SK32d5pWhoy0AmxA6UAcfPUFnsd",
+    "SWzSddcK3oOn0Zxxjevc1G5fnjh",
+    "E5y5dfpgioQMVrxqI1McmorAn0f",
+    "RjJCdLqTwoqJm2xO7HFc9flYn7g",
+    "KdIud1D6moPsJax5Vn2czNVLnJe",
+    "Ie31deQkzoSVSsxOy0HceYxAnFd",
+    "IotmdMHbVoV81bxAGWvc04C6nh2",
+    "JhhXdlGzKofZSFxELimcQpMynTd",
+    "VZnfdkFTTotl9dxbc9sczmZxnMb",
+    "N1zcddYf9opMWuxV5HGc17XYned",
+    "SOxHdusrDoy5egxqEb4cfQednaf",
+    "UZUDdv7JpoDtvVxqpcrc09tUngc",
+    "D6cadccY8omHXLxUkbicpQHlnMd",
+    "OwnCdg61RoLMSgxI0XtcHmqxnJf",
+    "NCF7dtDCTodaF5xF5VoccyzInWh",
+    "L1P4dIQWZoRmaIxoRwXc2NtHn8f",
+    "GSn2dtC2xohDQ2x7y8ycxntsnof",
+    "Rf1jdHRThoSkd5xTawscCzJqnFh",
+    "FSfBdktyHoQJBxxh84AcRgATnec",
+    "Mzomd5rWtock7jxKoarcvwNHnn3",
+    "HUe4dY3QOorCnYxovseczmI5nQh",
+    "PCyLdrDQxolgrZxMTEqcwHfpnWh",
+    "XjkUduV8lovvUjxNcOVcYEqZnvh",
+    "TmC1da38AoazEpxAactcgcvJnue",
+    "SLlQdo498olglUx9oZCc8OZlnqb",
+    "WlTVd85lAo2bLUx84LTciyuRnpN",
+    "DHP8dBK2PoaZhcxsDY3cAcAMnCd",
+    "XsTydbzY6onJhvxNByPcVCcxnGd",
+    "CQxpdbm8uoJAHKxTn5UcQTFsnWf",
+    "IGLVdoNiUoKLeux0dp5cetVsngc",
+    "NuL6dUJBDomGHRxjouDcZ9k4nAd",
+    "JUnSduxjVoJ2asxUqavcUaY7nqh",
+    "T2IEdoETkopY0ux1adkcTJcZn0b",
+    "IH65dn6j5oxRDixUb72cn5nancf",
+    "HlfidJPv5okU2yxlqUic2tMjnCg",
+    "OgmwdYZOmoHNXvx5sM5clAKxneg",
+    "FIKjd8MNHoTHetxr6mcc6kbJn26",
+    "Otq4dep9boFu7ExSgeDcwIBqnFh",
+    "Tng4d1OgTonGhOx5TqNcDQMxnfc",
+    "TL2MdtM37oM4MzxH0z8cRbbknDj",
+    "JPy7dw1YeoIUSixZVq3cwMCInUf",
+    "ASm4dVWsjoVZZRxFBAoc04G2nNg",
+    "KewNdBPD8oEv26xlHJ2cBoiLnud",
+    "IXQvdLTLjo1z43xpRHYctyIonLW",
+    "IOt5dTp4JonoHGxPAiwc9lIrnWb",
+    "CNB1dQsYHo7ZlIxTiF8cED2Knih",
+    "Lg5YduqSgoAihlx7NgjcwOr9n8s",
+    "HYl4dLo27oibhqxTlMAcveWEnCh",
+    "OFSSdgexiodspqxGF3EcvTgInSc",
+    "S8o0dlPS5ooSJRxlRXvclWbbnOc",
+    "PC3LdnJwWowBcrxRBl5ctWCPnUg",
+    "SMJNdQ6bio7MdSxkt8JcsGPBnGz",
+    "MmjSdN4RfoovsLx2aOMcAKeAnSb",
+    "OLjQdt7xNo8ED6xJhYzcmoV9nUb",
+    "LJmZdVmPgoMBhlxaPpLcpTEdn2g",
+    "U9mGd2tWEo8cBZxI3TqceF0enO2",
+    "TeLqd1B0qo0gzwxtzrKcQKBLnqg",
+    "P3N7dbIoSoTS5mxZOKDcgGFWnBb",
+    "YyVSdwGdGomaFsxXKyJc7xien5f",
+    "SALgddtgeoJuo9xwEwdchmHZnKh",
+    "F41VdwKY4oaKCLxEoGCcnyHSntb",
+    "L5oJdDdYSo7GYvx71JNcvXIKnwg",
+    "MBdbd5J7VoCsG9xIZfccQQHKnFc",
+    "No5nddVIhougCrxkoErc1fYhnGe",
+    "WaXvd7uAPoDCbAxIIMzcMRppntd",
+    "L7ejdcggwoW8NgxVj5zcFhI7nDx",
+    "JyrbdjyEEo3gi9xgEzzcDx7qn7f",
+    "DCAbdCijioX7VGxXlZPcTJ6bn1g",
+    "C7EedkqcXoDZ5Yx6so0cFFNcnYb",
+    "Z8DLdiipAodurIxRsRjcYuvxnmd",
+    "XYnudeGQ9oQTBaxwHtvcvLuxnwf",
+    "IS5ZdhJaCoMcHIxIKofc0t5Wnpf",
+    "NUPWdXdHGofc8ExJoDhcuqgTnnl",
+    "CkP2dTg95oFxV0xb5QNc7n8wnBf",
+    "AFYIdzDGQoHle5xpRdbc8PLhnOS",
+    "QTVCducP8o8XtUxApkWc5cRxnRg",
+    "NvGxd7Cc3oJgUZxU8ircdvaCnHd",
+    "Bq4edVY6so58Gxxt1CjcJAoOn6b",
+    "Fe36dXRL5o1tCfxpCevcusMsnNb",
+    "UedQd2bLpo4HStxO2SAcTyN0nne",
+    "CcgGdWevJoqtKTxESRccEk7rn4S",
+    "B89td8zicoYrl4xDw4PcygR2nIe",
+    "HUUjdfkEXoP7IPx23xdcO9DFnKc",
+    "ZhJkddnZlo1bO6xMKGOcIwYZnEd",
+    "ArJAdvLdYoYi7exvMAdcIg7Xn09",
+    "VfcMdPco9o6JZcxjpZSc48XznZd",
+    "DzNzdL43No0cIXxG2iwckP40nvb",
+    "OxkidDQclov7OrxEXiKcwqQBnZd",
+    "DKEIdQTZDoVHHYxKNLAcGJCWnBI",
+    "LjNNdBF4koG8GPxn43vcy47VnWf",
+    "MdArdDSo1ocwlAx4x9Rc2DzRnag",
+    "FMvIdqn0qoPszwxY04wcvD00nmd",
+    "BLS5dMgG1oXkgdxgG4zcZhNunRd",
+    "GSHLd5svIoZxzFxvAwDcWTNXnRc",
+    "FeZhdAMcIo7hyAxl6idcYcKEnmc",
+    "WSIxdleEloNXFkxowiYcwxj5nWb",
+    "VMa0dCoa3ofRkhxoKwncOiE4n2f",
+    "UPRUdiWX7olwuYxLxascKlioncc",
+    "ZjPqdG9teo13HaxZ4uac7KCDneX",
+    "SfQ3dx2pWoWQjRxSvb1casSOnub",
+    "XhKSdIsnporP3vxSINlc2jbEnyd",
+    "UYzxdUnK9oTKh7xy3qQcsiwunFd",
+    "WXIjdgT2soiYAixV2QVc74AxnEe",
+    "MMIydCYoSoT3q5xrXx5cJnHYnsg",
+    "XSIBdJpm0okxRcxgV4Hc3U83nDb",
+    "UNyfdBdmsou88DxGGK3czf1hn0c",
+    "TFV9dqZjIo19idxSmvHcyjDjnnr",
+    "RpIddytw2oBThDxkeUPcBOBonFc",
+    "EeNTd1EoboBucGxcRUqcltSNnOf",
+    "S39td4m9ColKf1xrKrUcxxGrnge",
+    "MtLFdv9zno28qgx8AD2ciXQcnrc",
+    "Zw9PdtgM7oLVpwxidBOcwDRwnxc",
+    "IiDMdgzbFo14KrxeEjMccRSYn3d",
+    "M5ufd9quiowILcxWusMcZT9ZnPH",
+    "Jybyd56MBoS4AWx8rqqcW7IInHT",
+    "GyD2dyMMWovYlTxvdhCc4AzjnFh",
+    "SDDWdvyLpo0SR2xC8WLc3YHonAg",
+    "AtHYdMEQkoh1hrxEh71c3JlenSx",
+    "OtmAdJCJ3oEWTYxa4oTcwCMKnXe",
+    "P5PqdvaWpoSICQxoxyocSbBBnBc",
+    "N7FHdCk3HoTfs9xiqZGcCSWinxJ",
+    "WWEwdRmCKoFxI7xT1Dhcta5TnKd",
+    "Yty3dnoi9onHscxy9L5cd9J4nhg",
+    "DhUVd4kiooqRbvxWHtpceNg0nze",
+    "E8e1d4eyUo1IgnxbvzRcv7qWnsd",
+    "ZKvAdFZrtowIEVx9NMjcAExTnNd",
+    "Rr2sdSMiAo7uVxxMxgxcxaDOnbf",
+    "AKBcdEoiSoRqwvxJ0RMcIMWwn5f",
+    "ZYbVdSIImoRslPxDrWtcLLvJnHb",
+    "OdcWdjENaoJl9QxxyaicKSlVnah",
+    "Vdsfdrhnfos9RMxnCaTchtknnBh",
+    "MMubdqK6OoMxfAxjFLQc3RKNnHd",
+    "KYLddwQhyoUSr2xptfFcAc4MnWh",
+    "BoucdIHevo8n3uxE3VTcFrC0nKf",
+    "MHg0d0fcOoF5yxxBAKUcevZEnoc",
+    "USWTd13TQoDR7GxQm7oc4bYJnGK",
+    "BJvKdUL8xoB52LxTAx2cVH2knL8",
+    "Ebs7deSfYoKGS3xofFpcFmEOnUh",
+    "GYYYdNN3komR7vxxO6scyqXRnze",
+    "Q6zTd7c8VoGGEaxgwDWcETKSnUc",
+    "TXg8dzmO5oYRNvxoPqecevEQnEc",
+    "LqvFde67EoHVirxAaV1ckmu5nud",
+    "T2AddUJVPoaevPxKBV6czJZ6nce",
+    "H9zddt7ALolK39x2vtjcLaBxn1g",
+    "VerDdyausoSG67xWlNhchafbnzc",
+    "WvdZdR84To1VUXxnQyicrSDwnFg",
+    "VxRrdPTYOoTCJbx2hsscAtjanjf",
+    "CmAsdGBvCohgpdx1UCocub1znzf",
+    "KQNbdZxMPoidFOxLoPTc2npGnkG",
+    "NelwdIkqOoL4PNxoujscZETinBB",
+    "ZUkodRrTboMwPDx3qdpceQDQnEh",
+    "JnZRddbl0osaV6xInEFcku2rnex",
+    "I4sedGNkyovLaFxRmhpco2Manae",
+    "EgA9dS7e8ok8uqxToxlcxIKtnSc",
+    "HMGodfuWhoRnKTxe4TAcinP5njc",
+    "TkOAdisK7oL73hxKngbcxaxFnEd",
+    "ExhUdnXgvoCxbtxCyLacn199nwb",
+    "OvuodeCgDotXoOxKxUucT3Whnkg",
+    "Xfr2dSqyfoIlhoxvJpocnIhCnkf",
+    "H1SIdWdeGoed2px2zhicwabZnhg",
+    "HQvJdVNZ2obRluxXfnIcbV29nfe",
+    "Ic9zdfvhMo1095x0d1lcwFGvnQh",
+    "Of7BdtFT3okpPVxCjUTcVky7nEg",
+    "XfHdd5mVboDuGVxvhiact6JGnUc",
+    "C86AdJ0whoLxg0xPZOycPpVMnNb",
+    "GEfTdAYdtoptFDxb1rNcqqRNnHh",
+    "Bj2FdzlSFoVnk5xYWQEcz8nTnNf",
+    "M0n1dfCDPoXUovxahbnc3rd7n0g",
+    "JSejd3JYmo7OPkxhrMNcCTmJn5g",
+    "TMaBdzGfmo2KTRx97dTcpskwn7b",
+    "XzthdU04Go9mX7xIhUVc4AACnIb",
+    "Ko5idOuBSo30zuxibjlcuI39n8c",
+    "D1cqdJOLZoTcz9xSJVnc27tLnGb",
+    "MBBidZI3VocXoYxnVqrcqgfknFJ",
+    "QmGRdwdaBok4wFxf2DQcxUten9d",
+    "PPhfdkBrRo5uL4xo0A9c4UqSnQg",
+    "Pj0jd9REvoOJ1dxoKnVcJkhAn9d",
+    "S3iVdxVrTo2bzXxeunEcfT1InXg",
+    "XK5idlknTojhY7x2vqwcMIUanIf",
+    "VDX9dTWLmoKQjQxwwtbcl3nonWh",
+    "ZiHKdGEPRo6GkYxP1uGclqqhnBq",
+    "Z6czdktcQo0sB1xNtW4cDae5nId",
+    "RrHWdgPyuog0GYxfpGtcqPDened"
+   ],
+   "align": "",
+   "text": {
+    "0": "面试连环问参考答案"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KRjAdsh7CoRnxUxdTYScOPwPnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新 Token 时通过 checkRefreshTokenRisk() 方法实现三级风险评估："
+   },
+   "runs": {
+    "0": "*0+d*0*1+n*0+5*0*2+6*0+1"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ObTVdyAJro8JeCxIZjUcebXanea": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "轻抛系数（lightThrowingCoefficient）："
+   },
+   "runs": {
+    "0": "*0*1+4*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z3Andh1cboTfNuxGQzCcZJMznGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成方式："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "A90vdHnuxowz2ExqGf0cuEvYnGh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样保证了系统的可用性，即使 AI 模块出问题，核心登录流程不受影响"
+   },
+   "runs": {
+    "0": "*0+8*0*1+3*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IYJOd5m6BoE70hx0Ktsc9HJrnVe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "运费 = 首重价格 + (计费重量 - 1) × 续重单价"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vq4Hdq0m7otXthxDwwBc0b90npZ": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：项目开发过程中采用 AI VibeCoding 的方式吗？使用了什么工具？遇到了什么问题？怎么解决的？"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "Xhu3dsI8ioSDBDxyfKUc0cLGnse": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 风控评估："
+   },
+   "runs": {
+    "0": "*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CCKCdRsjyoT8fZxiJZEcM90Fnh7": {
+   "type": "divider"
+  },
+  "KyytdOAg4oNrLVxxzCwcAZWfnVc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "一次性使用（核心机制）："
+   },
+   "runs": {
+    "0": "*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PMZQdtiZmom6Ayx50YAcpNznnad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 的角色："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TMW5dahcHouQm0xQFaWcOQ5tnTg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap01"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "GYoedgcjBomQdsxwdfIcHvwBnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义过滤器的实现方式："
+   },
+   "runs": {
+    "0": "*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LIegdbxBYogjWWx73oec9LIbnxb": {
+   "type": "divider"
+  },
+  "K4zwdRdzOobDxFxjsI4cMC35nDP": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap03"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "LSxpd7taTo3EVjxF9qpcaLVBnhE": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关基于 Spring Cloud Gateway 实现，采用策略模式为不同终端配置不同的认证策略："
+   },
+   "runs": {
+    "0": "*0+5*0*1+k*0+6*0*1+4*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BOCsdmbrGoSO2kxYOXNck6j5n6K": {
+   "type": "divider"
+  },
+  "CBshd2GiioobZuxjqvTcGfz6nKs": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员端（Courier）：取件任务、派件任务处理"
+   },
+   "runs": {
+    "0": "*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CQaIdwwsxo5TS1xgwZNcE0mJnVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：AI 是效率工具，不是替代品，关键在于会提问、会纠偏、会迭代。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L8QSd5xLiol3a0xi6N1cNSSSnEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端刷新 Token 时：TokenServiceImpl.refreshToken() 中调用 aigcFeign.assessRefreshTokenRisk()"
+   },
+   "runs": {
+    "0": "*0+e*0*1+v*0+5*0*1+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Lx44d95PIoGkfKxwOuRcgcidn8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么要独立出来（中台化）："
+   },
+   "runs": {
+    "0": "*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RvBZdsc8MovPt4xLHT7cT3cen2b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "返回 Token：最终将 LoginDTO（包含 Token 信息）返回给前端"
+   },
+   "runs": {
+    "0": "*0*1+8*0+5*0*2+8*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RwL7dB1K1ob64kx9tWcceS6Pnvj": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类型 1/2/4（非经济区）：每种类型只能有一条模板"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "ZkTddGCGao3Sr7xcqh8cNwPFnOg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "江浙沪（JZS）：江苏、浙江、上海"
+   },
+   "runs": {
+    "0": "*0*1+3*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I6Hadz5GNoILLXxe3F8cmNyhnBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "快递员端/司机端：判断用户是否拥有对应角色"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Ieegd151so7dlAxBwr7cD6CPnie": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap02"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "WS7FdQZgMoebeAx4gLVcCgqQnGd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新 Token 时还会经过 AI 风控判断（三级风险评估），高风险直接拒绝刷新并要求重新登录"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "IqnSd45P4oVF0TxCR7kcQL9AnRe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：项目中的登录风控是怎么实现的？AI 在其中扮演什么角色？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "McytduGbrooSLPxNQeKciO9nntf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果保留 1 位小数"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AOJgdZujBooDdsxLE0NcLsrNnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有对比数据来自 Redis 中存储的 LoginInfo 对象（key 为 CC_CUSTOMER_LOGIN_INFO_{userId}），包含："
+   },
+   "runs": {
+    "0": "*0+k*0*1+9*0+a*0*1+v*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IoQydeA9Bo9g7axqLJWcP04hnac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "续重（continuousWeight）：每增加 1 公斤的单价"
+   },
+   "runs": {
+    "0": "*0*1+2*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QO7LdkXT8oQSOfxSR6WcRnk7nEk": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Tool 负责精确计算：LLM 通过调用 Tool（即运费计算 API）获取精确结果，Tool 内部走的是确定性的 Java 计算逻辑"
+   },
+   "runs": {
+    "0": "*0*1+b*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EEKFdD7ZkocSMvxEaGmc6FAxnEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类型 3（经济区）：可以有多条，但关联城市不能重叠"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "GIT9dN4beotXtgxZ5xmcqdUWnri": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 服务属于增强能力，不是核心链路，所以做了降级处理。当 AIGC 服务不可用时（超时、宕机等），通过 Feign 的 fallback 机制返回默认低风险结果，即 needCaptcha = false，确保不影响正常业务流程。"
+   },
+   "runs": {
+    "0": "*0+1p*0*1+8*0+5*0*2+5*0+5*0*1+j*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T31gdWf0MocmKSxZIMHcnsKYnZc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "接收用户问题"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "VOTKdZ1pFoSpzQxaTUOcE20kngb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码优化：让 AI 重构冗余代码、补充异常处理"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "JoLtdiA7sowWT6xF0FgcivUBnqX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成流程："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KhEAduNePo0Z9LxsIgrclSZPntg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "体积折算重量的计算："
+   },
+   "runs": {
+    "0": "*0*1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WXKkdBTSZomtDsx3Z7BcB1BtnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两级架构设计："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OxbIdNBIGoWSC9x0cYkchaTunqA": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "计算不准确：LLM 本质是语言模型，不擅长精确数值计算，容易出现\"幻觉\"，比如算错首重续重费用"
+   },
+   "runs": {
+    "0": "*0*1+5*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Vu3ndqXk7oGtQ1xFTlfcnOrnnQg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "校验过期时间，过期则拒绝"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "AlZHdfbOGo1KDGxLESZcQuO4nNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两条路径最终都走运费微服务的 compute 接口，保证计算结果一致。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+7*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XHYpdvxG8oTaydxCazYc1YRfndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "四种模板类型及匹配优先级（级联匹配，从高到低）："
+   },
+   "runs": {
+    "0": "*0*1+c*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QHFfd3j5foBENkx9mnmcpHj3n3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计思路："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S98RdrRGxoIo22xgCz4cRNKpnhw": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "结构化返回：Agent 返回 ComputeCarriageResponse，包含 expense（费用）、computeWeight（计费重量）、firstWeight（首重）、continuousWeight（续重）、lightThrowingCoefficient（轻抛系数）和 info（计算说明），既有结构化数据又有自然语言解释"
+   },
+   "runs": {
+    "0": "*0*1+5*0+a*0*2+n*0+4*0*2+7*0+5*0*2+d*0+7*0*2+b*0+5*0*2+g*0+5*0*2+o*0+8*0*2+4*0+m"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UjajdBtv3ot7JBx1fRdcBwKBnPb": {
+   "type": "divider"
+  },
+  "HqpwdR4jEoT755xMR7gckUmxnAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可控性：Refresh Token 存在 Redis 中，服务端可以主动使其失效（比如检测到风险时删除），实现强制下线"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JD2hd4bZuoQ2ajxvyVJcrjHon2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 AI Agent 平台中注册了一个运费计算 Agent（agentId = 1003），该 Agent 配置了运费计算相关的 Tool。Agent 平台负责："
+   },
+   "runs": {
+    "0": "*0+j*0*1+a*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Uh4udbtCeowBzWxYDN8cjv2unbe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "行为维度：登录频率是否异常、短时间内多次失败等"
+   },
+   "runs": {
+    "0": "*0*1+4*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YL92dceAQo6kkexSROichDbEnye": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 RSA 非对称加密，私钥签名、公钥验签，防篡改"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "RR5ddeKiqotLY6xuhbucA6zcngf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP / loginDeviceInfo / loginTime —— 登录时的信息"
+   },
+   "runs": {
+    "0": "*0*1+7*0+3*0*1+f*0+3*0*1+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IWCldgHnsoSbt1xfhl7c2OYJnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "认证鉴权流程："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PYLrdShRPoVuedxCYd0cDbslnNf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "成本高：LLM 按 token 计费，每次调用都有成本；BERT 是本地模型，推理几乎零成本"
+   },
+   "runs": {
+    "0": "*0*1+3*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CUuLdldxZosZUCx0sSkcgvm8nBf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "客户端：用项目自己的 JwtUtils 解析（客户端是微信小程序登录，Token 是自签发的）"
+   },
+   "runs": {
+    "0": "*0+b*0*1+8*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W3yBdDqJfosOQNxpoBXc6fF4nhg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courier/** → 使用 CourierToken 过滤器 → 转发到 chain-cloud-ms-web-courier"
+   },
+   "runs": {
+    "0": "*0*1+b*0+6*0*1+c*0+b*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZhSIdYSQQoTbLbx0pmncaXSzn3g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "管理端：查询用户角色列表，判断是否包含管理端角色（角色 ID 集合取交集）"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Eo3fdHbGEopjnTxJMCUcVBeanEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它的作用："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L6SkdU5vPoheuBxu5xCcUwR5nqf": {
+   "type": "ordered",
+   "children": [
+    "ZODtdueoJoY8tUxT5M9cmDsundg",
+    "CUuLdldxZosZUCx0sSkcgvm8nBf"
+   ],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Token 校验（认证）："
+   },
+   "runs": {
+    "0": "*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VBZrd41Ruo6IZpxb32hcy9JsnXf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你们的运费是怎么计算的？体积和重量怎么计算，到底以哪个为准？轻抛系数是什么？"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "MklHde0W1oKOYhxd8NJcPAVZnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目亮点是将 AI 与物流业务深度融合，不是单纯的 CRUD，而是引入了智能风控、智能调度、机器学习预测等能力。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+c*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QKSvdoWISodp6KxE3d0cBkKMnme": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "不可控：每次计算结果可能不一致，无法保证业务一致性"
+   },
+   "runs": {
+    "0": "*0*1+3*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JhIYd2wuMox3dGxJE84cpMrrnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中体积取 max(直接传入的体积, 长 × 宽 × 高)，以厘米³为单位。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+n*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RLFUdrzb7oMfhXxV8JScUeIXnGg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "验证码校验（条件触发）：如果风控判定需要验证码，则从 Redis 中取出验证码（key 为 CAPTCHA_ + uuid，有效期 1 分钟）进行比对，验证码一次性使用后立即删除"
+   },
+   "runs": {
+    "0": "*0*1+5*0+15*0*2+8*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S23Hd5dl5ozWQ7xQye5cb4ctnHe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "IP 变化：对比当前请求 IP 与登录时记录的 loginIP，以及上次刷新的 refreshIP，判断是否为异地操作"
+   },
+   "runs": {
+    "0": "*0*1+5*0+j*0*2+7*0+9*0*2+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xz2ydbzOToyXMjxZXiWcJ7AcnvH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "性价比评估："
+   },
+   "runs": {
+    "0": "*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AylMd38hZo77w4xGeDyc1PwynSe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：简单介绍下你做的物流项目。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "BQYUdU67koLFZ4xGAcwcF4ZwnJd": {
+   "type": "divider"
+  },
+  "TVI5dE9X6ooCdsxGTrEccjrunUc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "后端用 code 换取 openid：调用微信接口 https://api.weixin.qq.com/sns/jscode2session，传入 appid、secret、js_code、grant_type=authorization_code，返回 openid 和 unionid"
+   },
+   "runs": {
+    "0": "*0*1+i*0+8*0*2+18*0+4*0*2+5*0+1*0*2+6*0+1*0*2+7*0+1*0*2+t*0+4*0*2+6*0+3*0*2+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZXxgd8tb0oTjEoxVznZcRn5ynpf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Agent 独立部署：AI Agent 服务（chain-cloud-agent-server）与业务微服务分离，通过 Feign 调用，互不影响"
+   },
+   "runs": {
+    "0": "*0*1+a*0+d*0*2+o*0+q"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NIjjd2eUXoYqdaxnCI9cUxoKnQb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "AI 缺少项目上下文：生成的代码不符合项目规范（比如用了项目里没有的库）。解决：手动补充上下文，把项目的 pom 依赖、现有代码风格、包结构等信息喂给 AI。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+r*0*1+2*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NmwLdY4g4oVCM6xdQUAcUnc0nuc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消息队列：RabbitMQ"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MBiPdvbLToNLrZxjD5Qc88hlncT": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安全性：Access Token 短有效期，即使泄露影响窗口也很小"
+   },
+   "runs": {
+    "0": "*0*1+3*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QIzwdqBMmoTU8DxtNv3cHY0xnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "评估维度："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S7vSd6KiWozuiXxy3tScSpW6n9g": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：你负责了哪个端的登录业务的开发？具体聊聊是怎么做的。"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "ZFC6do4PqoMgxzxo2XFcwYqLn4b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "前端发起请求：POST /manager/login，携带账号、密码，经过网关路由到 chain-cloud-ms-web-manager 服务"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1*0*2+j*0+h*0*2+q*0+3"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DNHtdhHfboPR4XxzGdScKY2Inzh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "黑吉辽（HJL）：黑龙江、吉林、辽宁"
+   },
+   "runs": {
+    "0": "*0*1+3*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GyGQdrVeooutmUxJHBmc523Xntg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "用户输入物品名称\n    │\n    ▼\n第一级：BERT 分类（Python 服务）\n    ├─ 置信度 ≥ 0.9 → 直接返回结果（快速、低成本）\n    └─ 置信度 < 0.9 → 进入第二级\n                        │\n                        ▼\n              第二级：LLM 兜底分类（Agent Server）\n                        │\n                        ▼\n                  返回分类结果"
+   },
+   "runs": {
+    "0": "*0|b+6w*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "P3G0d5S6jo9H6OxPdGSc4TxunPb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "获取手机号：先调用微信接口获取 access_token（https://api.weixin.qq.com/cgi-bin/token），再调用 https://api.weixin.qq.com/wxa/business/getuserphonenumber 传入 phoneCode 获取手机号。如果手机号有变更则更新用户信息"
+   },
+   "runs": {
+    "0": "*0*1+5*0+b*0*2+c*0+1*0*2+13*0+6*0*2+1l*0+4*0*2+9*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SWNsd7xRpoLElUxt2mscDn83nhJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过 OpenFeign 调用 chain-cloud-ms-aigc-service（AI 服务），Feign 接口定义在 chain-cloud-ms-api 模块中："
+   },
+   "runs": {
+    "0": "*0+3*0*1+9*0+4*0*2+r*0+k*0*2+i*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LwD9dGWjdoKpg8xgKLqcmU1dnde": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "无法查询地理信息：LLM 不知道系统中城市 ID 与省份的对应关系，无法判断是同城、省内还是跨省"
+   },
+   "runs": {
+    "0": "*0*1+8*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "N8ucdiIIZowZb9xpVg7cqUDInte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "降级策略是\"放行\"而非\"拦截\"，避免 AI 服务故障导致所有用户无法登录"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "T6BPd3uAyo1tn4xOtUycR0Iunuf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP 维度：是否为异地登录、是否为高风险 IP 段"
+   },
+   "runs": {
+    "0": "*0*1+5*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U1xfdnaQ2omSMMx4JmlcFaODnph": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "请求进入网关 → 先检查是否在白名单（noAuthPaths），如 /manager/login、/captcha 等，白名单路径直接放行"
+   },
+   "runs": {
+    "0": "*0*1+6*0+d*0*2+b*0+4*0*2+e*0+1*0*2+8*0+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZV8JdpMy4obUmlxGKegcmYPdnhc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 能力：集成大模型做智能风控、物品检测、调度优化、XGBoost 延误预测等"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "C4uGdgJHCoZLvsxDA1tcb1gkn6f": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@FeignClient(name = \"chain-cloud-ms-aigc\", contextId = \"AIGC\", path = \"/aigc\")\npublic interface AIGCFeign {\n    @PostMapping(\"/risk/login\")\n    RiskLoginResponse assessLoginRisk(@RequestParam(\"account\") String account,\n                                      @RequestParam(\"userType\") Integer userType,\n                                      @RequestParam(\"loginIp\") String loginIp,\n                                      @RequestParam(\"deviceInfo\") String deviceInfo);\n\n    @PostMapping(\"/risk/refreshToken\")\n    RiskRefreshTokenResponse assessRefreshTokenRisk(@RequestBody String body);\n}"
+   },
+   "runs": {
+    "0": "*0|a+g9*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OvAwdzNRFoJgXsxTAVoc70iZnZr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "技术栈方面："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JseVdLVyQoUJc6xero8cdOXNnr8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "也叫\"抛比\"或\"体积系数\"，是将体积转换为等效重量的除数。不同运输方式系数不同，系数越大，体积折算重量越小，对客户越有利。比如系数为 6000 时，1 立方米（1,000,000 cm³）的体积重量 ≈ 166.7 kg。"
+   },
+   "runs": {
+    "0": "*0+33"
+   },
+   "styles": {}
+  },
+  "TYMadVXCcoPj34xELA0cngG4nQf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "LLM 解析意图，决定调用哪个 Tool"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "D5fzd98trokpVWxoAy7c4LOEns6": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "签发双 Token：生成 accessToken 和 refreshToken，payload 中只包含 userId，使用 RSA（RS256）非对称加密签名"
+   },
+   "runs": {
+    "0": "*0*1+9*0+4*0*2+b*0+3*0*2+c*0+e*0*2+6*0+4*0*1+f*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PLQMdNEhrojDlhxrafBcubplnEc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：用户登录成功后的 token 是怎么生成的？有效期是多久？有考虑过双 token 模式吗？谈谈你的想法。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "CkuVdgasqoaMilx2zlXc1vQon8v": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "// 1. 定义策略接口\npublic interface AuthFilter {\n    AuthUserInfoDTO check(String token);                    // 认证\n    Boolean auth(String token, AuthUserInfoDTO info, String path); // 鉴权\n    default String tokenHeaderName() { return \"Authorization\"; }\n}\n\n// 2. 实现具体策略（以管理端为例）\npublic class ManagerTokenGatewayFilterFactory implements AuthFilter {\n    public AuthUserInfoDTO check(String token) {\n        return tokenCheckService.parserToken(token);  // SDK 解析 JWT\n    }\n    public Boolean auth(String token, AuthUserInfoDTO info, String path) {\n        AuthTemplate authTemplate = AuthTemplateFactory.get(token);\n        List<Long> roleIds = authTemplate.opsForRole().findRoleByUserId(info.getUserId()).getData();\n        return CollUtil.isNotEmpty(CollUtil.intersection(roleIds, managerRoleIds));\n    }\n}\n\n// 3. 通用过滤器（模板方法，所有终端复用）\npublic class TokenGatewayFilter implements GlobalFilter {\n    public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {\n        // 白名单检查 → 提取 Token → authFilter.check() → authFilter.auth() → 传递 userInfo → chain.filter()\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|o+tv*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PWnWdFAH9ogIsixhV1acszVNnDf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你们为什么不用纯 LLM 做物品分类，而是搞了一套 BERT + LLM 两级架构？怎么评估这个方案的性价比的？"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "KhjqdmmANow43fxTf59cHGVPn2c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "复杂业务一次生成不好：涉及多表关联、多服务调用的场景，AI 容易遗漏。解决：拆分成小步骤，逐步让 AI 实现，每步验证后再继续。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+p*0*1+2*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NarWdhUJooDnJ7xrdHVceC8NnBb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "拿到精确计算结果后，由 LLM 组织自然语言回复"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OJTgd96NGoYdELx6nPLcmSTjnjY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Feign 降级："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qj3qdtDyEoFUFzx6vPCc79qOn7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现方式："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WfAfdsbSsoUPBxxAW9tcfGywnCx": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我负责了管理端的登录业务开发。（司机端/快递员端逻辑类似，参考管理端独立完成）"
+   },
+   "runs": {
+    "0": "*0+4*0*1+3*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X8qpd2sN4od6UQxdLJ9c8ZVQnmn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每次刷新时，先检查 Redis 中该 key 是否存在，不存在则拒绝（说明已使用或过期）"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "GkUTdExmjovjvGxWc8acZSQTn3q": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新成功后，立即删除旧 key，再签发新的 Token 对"
+   },
+   "runs": {
+    "0": "*0+6*0*1+9*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HulydXljzos76ixb04PcAgJVnOe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "设备变化：对比当前设备信息与登录时的 loginDeviceInfo、上次刷新的 refreshDeviceInfo，判断是否更换了设备"
+   },
+   "runs": {
+    "0": "*0*1+4*0+f*0*2+f*0+7*0*2+h*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZNCxdUm9poAE9qxxID3cWELKnfd": {
+   "type": "divider"
+  },
+  "NiBvdohqco9Yp2xw3wRcgWLWn5f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：有对接过微信小程序登录吗？说说集成的流程？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "SxnLdb496o8IE3x9U4bcyYIZn9f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "数据不实时：LLM 不知道当前系统中最新的运费模板配置（首重价格、续重价格、轻抛系数等），这些是运营人员随时可能调整的"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BsaTdo3BooZGGyx4eDHcRyJdnBk": {
+   "type": "divider"
+  },
+  "EOvXdz4JFoJ5AWxBKt4cpl7hnnh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/driver/** → 使用 DriverToken 过滤器 → 转发到 chain-cloud-ms-web-driver"
+   },
+   "runs": {
+    "0": "*0*1+a*0+6*0*1+b*0+b*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YguPdOqXzouZVmxGWt8cPmUYnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库：MySQL + MongoDB + Neo4j + Redis"
+   },
+   "runs": {
+    "0": "*0+4*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qd5sdsVChoJxGPxlnoQcpQxTnac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智链云途是一个基于 Spring Cloud Alibaba 微服务架构的智慧物流项目，完整覆盖物流核心业务流程：客户下单 → 快递员取件 → 运输转运 → 派件 → 签收。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+k*0+r*0*1+t*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XBt9dDRy0oWmEdxA152cxGjqn5b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：refresh_token 是怎么保证安全的？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "DMo7dVNtWoohbyxUCDUcErTGnqu": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/manager/** → 使用 ManagerToken 过滤器 → 转发到 chain-cloud-ms-web-manager"
+   },
+   "runs": {
+    "0": "*0*1+b*0+6*0*1+c*0+b*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JNCfd2yfHoJXszx9sBbcPDopnKb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "客户端 → web-customer (CarriageController)\n       → AIGCFeign.computeCarriage(question)\n         → aigc-service (ComputeCarriageServiceImpl)\n           → AgentServerClient.chat(ChatRequestDTO)\n             → chain-cloud-agent-server（外部 AI Agent 平台）"
+   },
+   "runs": {
+    "0": "*0|4+5a*0+1j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OUk8dpknzoXFaMxEl16cfS0qn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 返回结果：RiskLoginResponse，包含 needCaptcha 字段，表示是否需要验证码"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1*0*2+h*0+4*0*2+b*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OVULdDTqloSs3YxanqWcSRrsn5d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录流程："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PMvFdZxXnoZgRbx4PG3c3bI1n1e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "传递用户信息：将解析出的 userInfo 和 token 放入请求头，传递给下游微服务"
+   },
+   "runs": {
+    "0": "*0*1+6*0+7*0*2+8*0+3*0*2+5*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RdnnddrfdoLOgXxGziocuq6yndc": {
+   "type": "divider"
+  },
+  "AwVWdA4nhoy0pBxOcrqcypehnNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关：Spring Cloud Gateway"
+   },
+   "runs": {
+    "0": "*0+3*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CebAdftLMoIWaoxLdNtcB35Tn6e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "JWT 签名校验："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UBqHddI8zowhtLxexLTc2lEBnfc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "低风险：直接放行，无需验证码"
+   },
+   "runs": {
+    "0": "*0*1+3*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GyDtdTaeEoWxd8xW3R9cwF47n4b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一管控：所有终端共用一套用户体系和权限模型，避免数据不一致"
+   },
+   "runs": {
+    "0": "*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H5Y9dgqaPoLBEzxwDjfcN55dnpc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "前端调用 wx.login() 获取临时登录凭证 code，同时通过微信手机号快速验证组件获取 phoneCode"
+   },
+   "runs": {
+    "0": "*0*1+5*0*2+a*0+a*0*2+4*0+j*0*2+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IOCbdjMLyoLN3rxT6U4cVqPHneh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "记录登录信息：将 IP、设备信息、时间戳等写入 Redis（key 为 CC_CUSTOMER_LOGIN_INFO_{userId}，TTL 365 天），用于后续风控判断"
+   },
+   "runs": {
+    "0": "*0*1+6*0+u*0*2+v*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RIMRdSsCJoVCnJxLEUYcG7sQnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据来源："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XNvMdpZOtoPx1Kx54qMcGIX7nkh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "数据同步：通过 RabbitMQ 消息通知，当用户/组织变更时，自动同步到各业务微服务（如运输服务同步机构数据，基础服务同步员工排班数据）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KN5ddi6PxovxFRxGZljcCrQxnLg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Refresh Token 签发时，将其 MD5 值作为 key 存入 Redis（key 为 CC_CUSTOMER_REFRESH_TOKEN_{md5(token)}），TTL 与 Token 有效期一致"
+   },
+   "runs": {
+    "0": "*0+l*0*1+5*0+m*0*2+12*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PZFKds2ryoQvebxVFpDc8NaUn4f": {
+   "type": "divider"
+  },
+  "KewNdBPD8oEv26xlHJ2cBoiLnud": {
+   "type": "divider"
+  },
+  "LJmZdVmPgoMBhlxaPpLcpTEdn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心（dispatch-service）负责用户下单后自动分配快递员并生成取派件任务。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g*0+8*0*2+7*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ROhgdKvSdowMNcx0hQIc6KHfnEd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：聊聊你们的短信微服务设计——多通道切换和负载均衡是怎么实现的？如果某个通道挂了，系统怎么保证短信不丢？"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "VjV5d6SeForGEfxXNpLcIG80nxf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：为什么文本分类选择了 BERT 而不是 XGBoost？能不能举一个 BERT 能区分但 XGBoost 很难区分的实际例子？"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "Bmvsd6AMeo6qD9xOsCVc0AfYnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阈值设太低（如 0.7）的影响："
+   },
+   "runs": {
+    "0": "*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IGLVdoNiUoKLeux0dp5cetVsngc": {
+   "type": "divider"
+  },
+  "IaRhd39jWok4G1xrGTScB8WGnwd": {
+   "type": "divider"
+  },
+  "TE6tdjXFtouefCxTVYGcX1iWnqe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：路线成本是如何计算的？为什么选择了 AI 输出成本因子的方案，而不是让 AI 直接计算最终成本？"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "S8o0dlPS5ooSJRxlRXvclWbbnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "智能体现：多维度评估（地理、负载、服务质量）、自然语言理解模糊地址、候选排序、风险提示。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KtFJdAXuZoOyuQxHeycccTzJnSe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你们项目的 MQ 的可靠性如何保障？分别说说发送和消费的可靠性保障。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "TmC1da38AoazEpxAactcgcvJnue": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q8：如果 AI Agent 服务不可用，你们的成本计算如何兜底？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "U1WMddHW7on8fnxue1Uc5XYhneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：物流物品名称短小、口语化、同义词多，需要深层语义理解。BERT 的注意力机制能捕捉上下文关系，而 XGBoost 靠词袋模型很难处理这类场景。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+20"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UjOydZBZSoelYgxaTWDcZgyUnBe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送端可靠性保障："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DfTNdkAleonCYZxTYehc195tn8c": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "基础成本 + 修正因子，业务可解释"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "F41VdwKY4oaKCLxEoGCcnyHSntb": {
+   "type": "divider"
+  },
+  "VeF0diDtloYWHbx9aaXc5XhTnTe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：你说的置信度阈值 0.9 是怎么定出来的？如果设得太高或太低会有什么影响？线上会动态调整吗？"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "GuOGdjVGGoMuZsxmB0LcGqP0nhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中路线查询使用 [*..10]，最大深度 10 层。实际物流路线中，从一个网点到另一个网点最多经过 5-6 个中转节点，10 层足够覆盖所有合理路线，同时避免深度过大导致查询爆炸。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+7*0+23"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SRLydIjZmoSppXx3lOxcib2zncb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：你们的 Python AI 服务和 Java 业务服务是怎么通信的？整个过程从用户下单到违禁品拦截，完整链路是怎样的？"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "U59OdRBJXohrlcxBeRbcSpKwnTb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同构节点、不同标签：三种机构属性相同但角色不同，通过标签区分"
+   },
+   "runs": {
+    "0": "*0*1+9*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HUhGdBvN5obbu5xIZXfcK76Infb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增通道只需新增一个 Handler 类 + 注解，符合开闭原则"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "BWk1dKdE6owj5Sx3mwZcwCw9nqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "营业部/网点（AGENCY）：末端网点"
+   },
+   "runs": {
+    "0": "*0*1+6*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GHZjdaEFDo6kBxxhBGEcWDrfnec": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "消息持久化：消息发送到 RabbitMQ 后持久化到磁盘，即使 MQ 重启也不丢失"
+   },
+   "runs": {
+    "0": "*0*1+5*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L5oJdDdYSo7GYvx71JNcvXIKnwg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：你们物流项目核心的业务逻辑你了解吗？能画一下吗？"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "V3ijdBCfSo7oJCxjSbIcLgEZnE5": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_VDz7Er"
+  },
+  "FIKjd8MNHoTHetxr6mcc6kbJn26": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么用 MongoDB：作业范围的核心需求是地理空间查询（Point-in-Polygon、Nearby search），MySQL 不擅长。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+1o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MzPvdyLbNoWMOBx6DDecHBu1npg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 层面："
+   },
+   "runs": {
+    "0": "*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O6sude645oVKRfxtIcuc8GcAned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整链路（用户下单 → 违禁品拦截）："
+   },
+   "runs": {
+    "0": "*0*1+i*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SOxHdusrDoy5egxqEb4cfQednaf": {
+   "type": "divider"
+  },
+  "No5nddVIhougCrxkoErc1fYhnGe": {
+   "type": "divider"
+  },
+  "QdHDdayp2oT9mDxFn3TcMptDnvD": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "置信度阈值 0.8：低于阈值不信任"
+   },
+   "runs": {
+    "0": "*0*1+9*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SK32d5pWhoy0AmxA6UAcfPUFnsd": {
+   "type": "divider"
+  },
+  "XMT5dh2y5ojC5nxvGfVcuhOAnpe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 很少被信任，大量请求打到 LLM"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "GbE7dezNjoRoYAxUl2Ccnek7n2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么需要同步：机构数据在权限管家中统一管理，但运输服务（Neo4j 路线）和基础服务（排班）也需要机构数据。通过 MQ 异步同步，各服务维护自己的副本。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1y"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LbycdTPiEoezHxx1V5QcSp1Gn9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "策略模式实现："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Lg5YduqSgoAihlx7NgjcwOr9n8s": {
+   "type": "divider"
+  },
+  "ORXedWJ1lo4acPxvPYycgypJnUh": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_dUNLp7"
+  },
+  "Otq4dep9boFu7ExSgeDcwIBqnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "空间查询实现："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TI2idPMoior0Hmxi22gc0uX0nGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线计算方式："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ThPrdSgR4oEyeWx38qwchxpinMf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "执行 Neo4j 节点增删改"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "EELWdTdx3oyzenxy5zjcjy1LnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关系设计："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JhhXdlGzKofZSFxELimcQpMynTd": {
+   "type": "divider"
+  },
+  "OnGndjLfTo5ZgZxEdjscb0F5nAe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "MATCH (n:OLT {name:\"北京市转运中心\"}) -[*..10]-> (m) RETURN *"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PPWldI4bhoSx0jxNmHIckzSan6g": {
+   "type": "divider"
+  },
+  "NO3idEsZmodEoux6tU5cDTdxnnd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：在 SDN 中如何自定义 Cypher 查询？可以直接定义 JPA 方法，为什么还要自定义查询？"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "YyeTdm9RCo74VRxWMJ3cZaXVnjP": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IN_LINE：表示\"通往\"方向（A → B）"
+   },
+   "runs": {
+    "0": "*0*1+7*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ASm4dVWsjoVZZRxFBAoc04G2nNg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "用户地址 → 地理编码 → 经纬度\n    → ServiceScopeFeign.queryListByLocation(1, lng, lat)  // type=1 机构\n    → 找到包含该坐标的多边形 → 返回机构 ID\n\n寄件坐标 → ServiceScopeFeign.queryListByLocation(2, lng, lat)  // type=2 快递员\n    → 找到覆盖坐标的快递员 → 按机构+排班过滤\n    → 找不到 → 降级为同机构任意在岗快递员\n    → 多个候选人 → AI 选择"
+   },
+   "runs": {
+    "0": "*0|7+6t*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I13GdIeDJoBETXxhYIQchErgnXg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "① 用户在客户端下单，填写物品名称（如\"打火机\"）\n   POST /customer/order\n    │\n    ▼\n② OMS 服务收到订单，调用物品检测接口\n   AIGCFeign.checkParcelItem(\"打火机\")\n    │\n    ▼\n③ AIGC 服务转发给 Agent Server\n   AgentServerClient.chat({ question: \"打火机\", agentId: 1004 })\n    │\n    ▼\n④ Agent Server 内部处理\n   a. 先调用 BERT 分类 → predict(\"打火机\")\n      → categoryId=1020, confidence=0.96\n   b. 置信度 0.96 ≥ 0.9，信任 BERT 结果\n   c. 判断 categoryId=1020 → 禁寄物品\n    │\n    ▼\n⑤ 返回 ParcelItemCheckResponse\n   { itemName: \"打火机\", categoryId: 1020,\n     categoryName: \"禁寄物品\", isProhibited: true,\n     reason: \"打火机属于易燃物品，禁止寄递\" }\n    │\n    ▼\n⑥ OMS 服务判断 isProhibited=true → 拦截订单，提示用户该物品不可寄递"
+   },
+   "runs": {
+    "0": "*0|p+fo*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SMJNdQ6bio7MdSxkt8JcsGPBnGz": {
+   "type": "divider"
+  },
+  "XAODdYwP6oVXBvxefeNcpCFdnbb": {
+   "type": "divider"
+  },
+  "SShedcs9OoljPixOoQccVrWanef": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "过滤 type == \"USER\" 的员工变更消息"
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FBeqdj847omdbZx7gwTcx71Nnjd": {
+   "type": "divider"
+  },
+  "GZ1odzzsjouTUkxzDs0cjFYrnXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "采用经典的邻接表方式：id、parent_id（顶级为 0）、name、path、sort、type（目录/菜单/按钮）。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3*0+3*0*2+2*0+1*0*2+9*0+8*0*2+4*0+1*0*2+4*0+1*0*2+4*0+1*0*2+4*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XZ6Qddu8do0tp2xKQXHcyL16n7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "即使用户用更隐晦的说法（如\"迷你生火工具\"），LLM 也能通过上下文语义推断出真实意图"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "ZFtSdVXWZoh6NhxUtbScsEmcnCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "节点设计（三种标签，同构不同标签）："
+   },
+   "runs": {
+    "0": "*0*1+h*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZQPRdublGoK9ULxOPoxcf5ZMnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "安全保护：AI 置信度 < 0.60 → 不用因子；因子乘积不在 [0.85, 1.25] → 不用因子。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C4REdumrpo4D4QxKF4FcMjFsn6Y": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：有设计过树形结构菜单的表结构吗？怎么设计的？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "J5vgdcpgfosTtsxwH2RcAwWcnkc": {
+   "type": "divider"
+  },
+  "V4M9d8NvKoiAVjx4KWGct5ABngb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送失败后记录失败状态"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XZCtdAzDbocGhBx3aozcwoKWnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "消费端可靠性保障："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YS32dGlY5om8w8xiDdqc9f4VnPB": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "幂等性设计：消费逻辑根据消息中的业务 ID 和操作类型（ADD/UPDATE/DEL）做幂等处理"
+   },
+   "runs": {
+    "0": "*0*1+5*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M3iQdjT2NoLWlLxBnoQcUkz8nZb": {
+   "type": "divider"
+  },
+  "RnRKd76ido20ffxenfWcDe1AnAh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "SmsController → SmsServiceImpl → RouteService（通道选择） → HandlerFactory（策略工厂） → 具体通道Handler"
+   },
+   "runs": {
+    "0": "*0+2g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AXtHdqHwKovU8Jx9vQ8chW2GnJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多通道切换："
+   },
+   "runs": {
+    "0": "*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MVS7diOKjoDDlexI7cBctWnHnrf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap05"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "WUdwd8dCNoKWykxKzIpcsC4ZnUT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过 Cypher 的可变长度关系语法设置：-[:TYPE*minHops..maxHops]->"
+   },
+   "runs": {
+    "0": "*0+b*0*1+6*0+5*0*2+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Zq1SddOAzob8bvx8qAhcdbrKnod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这正是我们采用 BERT + LLM 两级架构的重要原因之一。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "B5j8d8h7loCW6cxP9XZcHcJHng9": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "HandlerFactory 根据通道类型找到对应的 Handler 执行发送"
+   },
+   "runs": {
+    "0": "*0*1+e*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IGnAd8YYPoHPtLxdDnHcud8Sn5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基础服务（AuthUserMQListener）："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*2+i*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NNLxdtRdVoWqSnxAzPocM1AJnKh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap06"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "RdIIdM0eLosAOQxHxXqcoyIMnUc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "训练数据中包含了各种口语化、隐晦的表达方式（如\"可以寄吗\"、\"帮我寄\"等）"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "T2lvdUth4oP8CwxtkvKcOsv4n5e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "分层策略：先规则匹配（快、免费），再 AI 兜底（慢、有成本）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "X8NXdZfJTo9JccxYo6FceJ0znWb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 通过注意力机制学习语义，不是简单的关键词匹配"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "V3A3d9UkAobZYhxwCVKcJhLWnLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RouteServiceImpl 的通道选择逻辑："
+   },
+   "runs": {
+    "0": "*0*1+g*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CNB1dQsYHo7ZlIxTiF8cED2Knih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选 MongoDB：原生 2dsphere、Spring Data 集成简单、数据量不大够用。"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "DVvZdLwN4oewkcxGNCDcfp6fnpd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "同步到排班表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "DjvjdoEeKonQ3MxT7JDcHaYOnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送记录："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "E5y5dfpgioQMVrxqI1McmorAn0f": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_LP1U3W"
+  },
+  "JUnSduxjVoJ2asxUqavcUaY7nqh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：MongoDB 存储的数据结构与 MySQL 存储的数据结构有什么区别？"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "KXjKdvybFo8cDaxVdz8cAuQXnpe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个通道处理器（如 AliYunSmsSendHandler）标注 @SendChannel(type = \"ALI_YUN\")"
+   },
+   "runs": {
+    "0": "*0+a*0*1+k*0+4*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pg2pdMCUooWNTYxssQWcxTeAnOg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM 只处理少量 BERT 不确定的请求，控制总成本"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "ERfwdKc1eoCiD7xx54Hc0WBanQn": {
+   "type": "divider"
+  },
+  "HLnXdoPKbo9KLgxgiiuc3Nkjnae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关系上的属性 cost：运输成本"
+   },
+   "runs": {
+    "0": "*0+7*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M69wdCFsfogewTxdcVpcZQpYnzh": {
+   "type": "divider"
+  },
+  "NF10dQJsFo5sSMxI2vycApPtnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中运输路线本质是一个图结构：网点（AGENCY）、二级转运中心（TLT）、一级转运中心（OLT）是节点，运输线路是带权重的有向关系（IN_LINE/OUT_LINE），关系上的属性 cost 表示运输成本。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+3*0+1h*0*2+7*0+1*0*2+8*0+9*0*2+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RjJCdLqTwoqJm2xO7HFc9flYn7g": {
+   "type": "divider"
+  },
+  "E8U6ddjGso3kXIxnIsPciSjSn8w": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM 兜底层面（核心防线）："
+   },
+   "runs": {
+    "0": "*0*1+8*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IWR0dKK2ioM9UpxnGbuctLM2nRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "与关系型数据库对比："
+   },
+   "runs": {
+    "0": "*0*1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JUyodSm2YoVjyqx54ATcCzymnTf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：为什么选择使用 Neo4j 图数据库存储路线？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "KqsHdVYyXoptx2xz7mqcdxHJntK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM 基于语义理解给出分类结果"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "M312duuJaoO2Sxx2IilcEZE3nNf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：项目中有使用过三方地图服务吗？你们是怎么用的？"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "OpsSdMtjqofkwTxokMocd2o1nac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 预测置信度 < 0.9"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SlhEdyyxRoZ0FRx2IpjcFDmwnZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整体架构："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DUqgd9KNDoQVRWxKW4mcmvMwnFf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关系带权重：cost 存在关系上而不是节点上，因为成本是\"线路\"的属性"
+   },
+   "runs": {
+    "0": "*0*1+5*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ESQUdre8boRFOFxt1ewcPHRGnBe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "按优先级排序，取 Top 5 高优先级通道"
+   },
+   "runs": {
+    "0": "*0+9*0*1+5*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HYl4dLo27oibhqxTlMAcveWEnCh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：你简历中写的智能推荐网点是什么意思？怎么实现的？\"智能\"体现在哪里？"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "S7QWd6Lv0oBWyuxVRJAcehOHnqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "整体效果：平均延迟低 + 分类准确率高 + 成本可控"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "UZUDdv7JpoDtvVxqpcrc09tUngc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：AI 成本因子 Agent 中，你是如何设计提示词的？如何保证 LLM 输出格式的稳定性？"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "WlTVd85lAo2bLUx84LTciyuRnpN": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "AI 置信度 < 0.60 → 用基础成本"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "BlZOdB2WroFLCfxl1HKcH805n3d": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_l4TmxL"
+  },
+  "IotmdMHbVoV81bxAGWvc04C6nh2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因：路径查找需要双向遍历。如果只有单向，反向路径找不到。物流路线本身就是双向的。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MmjSdN4RfoovsLx2aOMcAKeAnSb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap09"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "NktLdufHZocpZSx95j2cUrpnndd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "① 地图 API 获取驾驶距离\n② Redis 获取每公里单价（干线 0.6 / 支线 1.0 / 接驳 1.5 元/km）\n③ 基础成本 = 距离 × 单价\n④ AI 输出 9 大修正因子\n⑤ 最终成本 = 基础成本 × 因子乘积"
+   },
+   "runs": {
+    "0": "*0|4+2o*0+k"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UX6idCUc8osN2AxbtDvcTbe0n8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线规划基于 Neo4j 图数据库，节点为机构，关系为运输线路（带 cost/distance/time 属性）。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+a*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "L1P4dIQWZoRmaIxoRwXc2NtHn8f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Agent 平台配置结构化输出"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "OFSSdgexiodspqxGF3EcvTgInSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "输入地址 → AI Agent（1007）综合分析 → 返回推荐网点 + 候选列表 + 置信度 + 原因。"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "RQufdw66ao4NEQxMqAXchJMun7g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "根据短信类型（smsType）和短信编码（smsCode）查询匹配的通道列表"
+   },
+   "runs": {
+    "0": "*0+7*0*1+7*0+7*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q1cOdV3FBooTP0xHWETcnqhynBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么还需要自定义查询："
+   },
+   "runs": {
+    "0": "*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TuXJdafv6o8zEMxwyF8cHyVEnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过 HandlerFactory + @SendChannel 注解实现策略工厂："
+   },
+   "runs": {
+    "0": "*0+3*0*1+e*0+3*0*1+c*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UvKBda24CoJ5IFxB0Ufc6e6yn7C": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户体验下降（物品分类错误导致运费计算错误）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "GSn2dtC2xohDQ2x7y8ycxntsnof": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Java 端 JSONUtil.toBean() 解析校验"
+   },
+   "runs": {
+    "0": "*0+7*0*1+h*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IH65dn6j5oxRDixUb72cn5nancf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心区别：MongoDB 的 GeoJsonPolygon + @GeoSpatialIndexed(type = GEO_2DSPHERE) 使\"点是否在多边形内\"查询高效。"
+   },
+   "runs": {
+    "0": "*0+f*0*1+e*0+3*0*1+13*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RFuqdhqWGoWtdpx7qiJcJwc7nCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通信方式："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WUJadCppHo2UdXx5iVJc1tUknEd": {
+   "type": "divider"
+  },
+  "DTcldSPpto3Pl6xWP2vcDOA3nMo": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构体系：三级结构"
+   },
+   "runs": {
+    "0": "*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Rf1jdHRThoSkd5xTawscCzJqnFh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "置信度 + 因子范围双重兜底"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "RcT0dS57Coq1iNxdbj6cxfq2nEe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "双向关系成对创建，cost 相同"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XsTydbzY6onJhvxNByPcVCcxnGd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Feign 异常 → catch 捕获，用基础成本"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "DHP8dBK2PoaZhcxsDY3cAcAMnCd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "因子乘积超出 [0.85, 1.25] → 用基础成本"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "DelxdNF1fogRxrxBDLdcwJJ9nPh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在这 5 个通道中随机选择一个（轻量级负载均衡）"
+   },
+   "runs": {
+    "0": "*0+9*0*1+4*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DgSkdbeiOohS39x0IWjcOLlMnYe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "项目中通过 MQFeign 统一发送：支持实时消息和延迟消息"
+   },
+   "runs": {
+    "0": "*0*1+6*0*2+7*0*1+5*0+c"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Of8XdBnOhoVIVFxK3bocqjbPnH4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线规划使用 Neo4j 的图算法，支持两种策略："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CzF7dh8I7oBwhgxbSU7cOfEHnbh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可通过定时任务扫描失败记录，重新选择其他通道重试"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "HUe4dY3QOorCnYxovseczmI5nQh": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_6Yj967"
+  },
+  "JgdbdnPTNoxg5VxJxdMcewYnnFh": {
+   "type": "divider"
+  },
+  "SALgddtgeoJuo9xwEwdchmHZnKh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "可扩展：调度策略独立升级"
+   },
+   "runs": {
+    "0": "*0*1+3*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SLlQdo498olglUx9oZCc8OZlnqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三层降级："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UMwCdpR0zos2BYxNgKncQLVRnTZ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同步方式："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "G3X3d5Z42ouX9Sx0PSXcsWLpnZO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前实现中，如果选中的通道发送失败，由于发送记录已持久化，可以通过以下方式保证不丢："
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "LMRXdIXPWoRnIpx9o7LclkVNnAf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你所做的物流项目中，运输路线错综复杂，你们如何进行计算路线的？是距离优先还是成本优先？"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "WcykdOS2TobYKNxQfGpcgTvLn0d": {
+   "type": "divider"
+  },
+  "MBdbd5J7VoCsG9xIZfccQQHKnFc": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "客户下单 → OMS 创建订单 → 调度中心分配快递员 → 快递员取件\n→ 生成运单 → 运单按转运节点合并 → 调度中心分配车辆\n→ 运输任务 → 司机运输 → 司机入库 → 运单流转\n→ 到达终点 → 派件 → 签收"
+   },
+   "runs": {
+    "0": "*0|3+2m*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RCUYd9bs9oZbVQxpzfQcv2rJned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阈值确定方式："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CQxpdbm8uoJAHKxTn5UcQTFsnWf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所有降级路径都指向基础成本（距离 × 单价）。AI 是锦上添花，不是必须。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+d*0+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HpESdgmmLo4Pzrxw4UicyPi7n7g": {
+   "type": "divider"
+  },
+  "DtxodzxieokgZ6xgOn7ce1Whneg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成了高德地图（EagleMap 封装），主要用途："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "J3OSdvEXZoeTw5xTLYlcm7Q6nbh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "地理编码：地址 → 经纬度（下单时确定坐标）"
+   },
+   "runs": {
+    "0": "*0*1+4*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PxUodALdtoMasnxzjPCcVKTFnVc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "手动 ACK：消费者处理完消息后手动确认，处理失败不确认，消息会重新投递"
+   },
+   "runs": {
+    "0": "*0*1+6*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SeW0dVHQyo06krxiam0cb2pTnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线上是否动态调整："
+   },
+   "runs": {
+    "0": "*0*1+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IzepdaCXboTY2DxpQfncZPI9nkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可能出现违禁品漏检（安全风险）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Mzomd5rWtock7jxKoarcvwNHnn3": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q7：你们的调度策略有哪些模式？在实际物流业务中如何选择合适的策略？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "N5v6dEK41oPuqExJF3KcGnqXnYg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "MATCH path = (start:AGENCY) -[*..10]-> (end:AGENCY)\nWHERE start.bid = $startId AND end.bid = $endId\nUNWIND relationships(path) AS r\nWITH sum(r.cost) AS totalCost, path\nRETURN path, totalCost\nORDER BY totalCost ASC, LENGTH(path) ASC\nLIMIT 1"
+   },
+   "runs": {
+    "0": "*0|6+6g*0+7"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PC3LdnJwWowBcrxRBl5ctWCPnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优化：简单查询走 MongoDB 空间查询，复杂场景才走 AI；置信度低时触发人工复核。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UqUBdVvoXoTQhuxoY3XceF4YnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心原因：运输路线天然是图结构，路线规划本质是路径查找问题。"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KZGUdxepBowVI3xH4trcfJoRnGd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：路线运输模型在 Neo4j 中是如何设计的？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "OwnCdg61RoLMSgxI0XtcHmqxnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "保证格式稳定："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FGhFdFsCRoVDMexqVaRckPLKnGc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 不可用时直接用基础成本，降级简单"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "FTWmdXffRo0aCFxzIcAcunzhnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阈值设太高（如 0.98）的影响："
+   },
+   "runs": {
+    "0": "*0*1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NWEkd4Io9oChM5xxT8EcZSVbnRf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不用 @Relationship 注解：路径查询需要 shortestPath() 等图算法，用 Neo4jClient 直接执行 Cypher 更灵活"
+   },
+   "runs": {
+    "0": "*0*1+3*0*2+d*0*1+3*0+8*0*2+e*0+8*0*2+b*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NjffdOiHqoZsjFxtQ3qcMseVnud": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "private OrganTypeEnum resolveOrganType(String name) {\n    if (name.endsWith(\"转运中心\")) return OrganTypeEnum.OLT;\n    if (name.endsWith(\"分拣中心\")) return OrganTypeEnum.TLT;\n    if (name.endsWith(\"营业部\"))   return OrganTypeEnum.AGENCY;\n    return resolveOrganTypeByAI(name);  // AI 兜底\n}"
+   },
+   "runs": {
+    "0": "*0|5+7q*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZzTvdwFF3o1Z8nxGgomciW6On9d": {
+   "type": "divider"
+  },
+  "FSfBdktyHoQJBxxh84AcRgATnec": {
+   "type": "divider"
+  },
+  "OiE4dezBqolcvoxGIUsccGDHnvh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：简历中你写的 AI 识别机构是什么意思？怎么做到的？有没有做什么优化？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "QMPqdY56VoAkpTxfHRuc69CSnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通道故障处理："
+   },
+   "runs": {
+    "0": "*0*1+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SC5CdDO49okfTfxkocccsocznah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三者属性结构完全相同（继承 BaseEntity）：id、bid（业务 ID）、name、address、phone、location（地理坐标 Point 类型）。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+a*0+2*0*1+2*0+1*0*1+3*0+8*0*1+4*0+1*0*1+7*0+1*0*1+5*0+1*0*1+8*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UMHHdLsqfo76YmxFWr0cQHDpn7s": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你们物流项目中的路线规划是怎么做的？用到了哪些技术？"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "THGKdmyBcoDA1TxDYbucLK9en5j": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM 具备强大的语义推理能力，能理解\"电子点烟器\"本质上就是点火装置，与打火机同类"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "FW4edJ6nbooIzexmCgNcmdN2nLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前阈值通过配置文件管理（agent.parcel.confidenceThreshold），可以在 Nacos 中修改后热生效，不需要重启服务。但不会做自动动态调整，需要人工根据线上监控数据（BERT 命中率、LLM 调用量、分类错误反馈）来评估是否需要调整。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+w*0+2e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RdradS2Yuorn31xUoYEcvLngnQg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Confirm 确认机制：生产者发送消息后，RabbitMQ 会返回确认（ack），如果未收到确认则重发"
+   },
+   "runs": {
+    "0": "*0*1+c*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S0kMdKJgxo5PeCxcvs5c4EJnnBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：在 Neo4j 中如何设置关系的查询深度？"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "VGHrdCT8bot4QFxI01IcNjvRnhe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "二级转运中心（TLT）：区级"
+   },
+   "runs": {
+    "0": "*0*1+6*0+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PCyLdrDQxolgrZxMTEqcwHfpnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置存 Redis，管理端可实时修改。大多数场景选最低成本，双 11 可临时切最短路径。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "BJ2Wdx1aYoQGddxqwR0cjEHqnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "核心区别：XGBoost 依赖人工特征工程（词频、TF-IDF 等），BERT 能自动学习上下文语义。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+b*0*1+6*0+o*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HlfidJPv5okU2yxlqUic2tMjnCg": {
+   "type": "divider"
+  },
+  "TL2MdtM37oM4MzxH0z8cRbbknDj": {
+   "type": "divider"
+  },
+  "XWJndKQSHouOtyxGcu9cqZOYnlg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "OUT_LINE：表示\"来自\"方向（A ← B）"
+   },
+   "runs": {
+    "0": "*0*1+8*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BPnIdfebson3nKx9FJmcZ0gcnyc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "return this.neo4jClient.query(cypher)\n        .bind(startId).to(\"startId\")\n        .bind(endId).to(\"endId\")\n        .fetchAs(TransportLineNodeDTO.class)\n        .mappedBy((typeSystem, record) -> {\n            PathValue path = record.get(0).asPath();\n            // 解析路径节点 → OrganDTO 列表\n            // 解析关系 cost → 求和得到总成本\n            return new TransportLineNodeDTO(nodeList, totalCost);\n        })\n        .one().orElse(null);"
+   },
+   "runs": {
+    "0": "*0|a+b2*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Cfjkd4QvioFSM6xgMlmcF5bbnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果 BERT 置信度低的情况（如用户输入\"帮我寄个奇怪的东西\"）："
+   },
+   "runs": {
+    "0": "*0*1+f*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JPy7dw1YeoIUSixZVq3cwMCInUf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：用户下单后如何确定为其服务的快递员？如何确定起点、终点的机构？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "KdIud1D6moPsJax5Vn2czNVLnJe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：路线为什么需要成对创建（IN_LINE / OUT_LINE）？如果只创建单方向会有什么问题？"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "T5O0dtlLmom4aUx4hGucRUNfn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 Hutool 的 TreeUtil.build() 在内存中构建树：一次性查出所有菜单，按 parentId 组装，避免递归查库。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+g*0+l*0*1+8*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YyVSdwGdGomaFsxXKyJc7xien5f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "灵活：支持延时调度、定时批量调度"
+   },
+   "runs": {
+    "0": "*0*1+2*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C5jAdvmG8oMEWqxVeUicuEPonLd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "识别机构类型：先按名称后缀匹配（\"转运中心\"→OLT，\"分拣中心\"→TLT，\"营业部\"→AGENCY）"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "EkqFdE3FyoknRsxkbhIcN6J9nVh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "设计思想：\"LLM 是辅助者而非决策者\""
+   },
+   "runs": {
+    "0": "*0+5*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Uqhzdk87NoT5RPxp1MLcc1tXnnf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 只处理少量 case：大部分机构名称规范"
+   },
+   "runs": {
+    "0": "*0*1+d*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DOugd9QNCo8zI2xM5y1cb1BknUc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：你们项目中的机构是如何管理的？为什么需要做数据同步？是怎么做同步的？"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "PSlZdKDQFoLlR8x2EefcBNTcnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：Neo4j 在路径查找、关系遍历场景下有天然优势，是物流路线规划的最佳技术选型。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "R5X2dpmoKocyZkxks9rcrhIDnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "短信通道配置存储在 cc_sms_third_channel 表中，每个通道有 smsType（短信类型）、priority（优先级）、status（状态）等字段。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+k*0+a*0*1+7*0+7*0*1+8*0+6*0*1+6*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XzpAdhZv8opS5qxVYYLcuodjnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当机构名称不规范（不以后缀结尾）时，通过 AI 智能识别机构类型。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "P3N7dbIoSoTS5mxZOKDcgGFWnBb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "异步：MQ 异步调度，下单接口不等待"
+   },
+   "runs": {
+    "0": "*0*1+2*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T2IEdoETkopY0ux1adkcTJcZn0b": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_P2XXWk"
+  },
+  "FQu3dtLTpo0W02xq0mWcasTKnQd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "持久化队列：队列设置为持久化，MQ 重启后队列和消息不丢失"
+   },
+   "runs": {
+    "0": "*0*1+5*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MtcndTiWSocWtixPCQUcGUojnVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实际例子："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S9EddoxAOoK327xQROPcTav3nMe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "逆地理编码：经纬度 → 地址"
+   },
+   "runs": {
+    "0": "*0*1+5*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Si4jdrGCQocv5pxJBpGchhTOn9e": {
+   "type": "divider"
+  },
+  "TeLqd1B0qo0gzwxtzrKcQKBLnqg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "解耦：下单和调度是独立阶段"
+   },
+   "runs": {
+    "0": "*0*1+2*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AfeadOwkToFwH2xvULKcoyeQn2d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成本上升、延迟增加"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Hh3NdNLJVoX0iPxMe5acZ4IEnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限管家变更 → MQ 消息 → 各服务监听："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "N1zcddYf9opMWuxV5HGc17XYned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "不支持。更新时忽略 type、startOrganId、endOrganId 等字段。起终点决定了路线的本质，修改等于新建。正确做法是删除旧路线 + 创建新路线。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+7*0*2+4*0+1*0*2+c*0+1*0*2+a*0+17"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NBDmd0sb3ovROVxf95ec9uHlnye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么不让 AI 直接算："
+   },
+   "runs": {
+    "0": "*0*1+c*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RBiGdQMNOoxZ1YxFJeFcA4m9nwc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每次发送结果都会持久化到 cc_sms_record 表，记录短信内容、接收人、发送状态、使用的通道等信息。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+d*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W58GdxOCZoidWWxVVE3ct8YcnDc": {
+   "type": "divider"
+  },
+  "WaXvd7uAPoDCbAxIIMzcMRppntd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：用户下单后，是如何确认上门取件的快递员的？如果有多个快递员怎么处理？"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "U9mGd2tWEo8cBZxI3TqceF0enO2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么独立设计："
+   },
+   "runs": {
+    "0": "*0*1+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AYpHdsgjgopzmDxgJwJcncu1nqe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：JPA 方法命名适合简单 CRUD，路线规划涉及图算法、路径遍历、聚合计算等复杂查询，必须用 Neo4jClient 自定义 Cypher。两者互补。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+24"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BJO4dZub8oIgEgxg5FWcsxr7nBb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "(网点)-[:IN_LINE {cost: 189.7}]->(转运中心)\n(网点)<-[:OUT_LINE {cost: 189.7}]-(转运中心)"
+   },
+   "runs": {
+    "0": "*0|1+12*0+12"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IOt5dTp4JonoHGxPAiwc9lIrnWb": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_s4K59v"
+  },
+  "NuL6dUJBDomGHRxjouDcZ9k4nAd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap08"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Ox87dtSXioZSOoxWYHlch8Oxnhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "先展开路径上所有关系，求 cost 总和，按总成本升序排序，成本相同时取转运节点更少的路径。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+t"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SWzSddcK3oOn0Zxxjevc1G5fnjh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：你们设计了哪些成本因子？分别解决了什么问题？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "SX4ddP8QnoZivZxyERPc2NqRnGb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当 BERT 置信度低于 0.9 时，自动交给 LLM 处理"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Wuredvge1ow78UxcLt2cAnBvnsc": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_nhJt1z"
+  },
+  "YwYfdpMlDoNJnox830GczpMpnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结：隐晦表述通常会导致 BERT 置信度下降，从而触发 LLM 兜底。LLM 的语义理解能力是应对这类规避行为的最后防线。两层配合，既保证了常规场景的效率，又确保了特殊场景的准确性。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+2i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "D6cadccY8omHXLxUkbicpQHlnMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示词：结构化分区（路线信息、成本信息、上下文），明确约束因子范围，信息不足时保守输出。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JjKGdMFqGo5DLTx6dGKcBeCMnTf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "LLM 不擅长精确数值计算"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XX0NdQ3Mrom6mNxRmnicTgnvnne": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent Server 自动切换到 LLM 兜底"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ASaVdibRSoTjRcxOpvgcDee6njg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "过滤 type == \"ORG\" 的机构变更消息"
+   },
+   "runs": {
+    "0": "*0+3*0*1+d*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OLjQdt7xNo8ED6xJhYzcmoV9nUb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你简历中写的调度中心是什么意思？它有什么用？为什么要设计调度中心？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "WESXdmce7oN9G0xgfhFcNQFhnPh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "shortestPath() 只考虑跳数最少，不考虑每条线路的成本差异。而实际业务中更关心运输成本，所以项目中使用的是成本最低路径查询："
+   },
+   "runs": {
+    "0": "*0*1+e*0+19*0*2+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IXQvdLTLjo1z43xpRHYctyIonLW": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：作业范围如果不使用 MongoDB，还可以使用其他技术实现吗？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "N70PdvDIlo3Ya7xjjQ8cAvddn2c": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap07"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "OgmwdYZOmoHNXvx5sM5clAKxneg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：为什么会使用到 MongoDB？MongoDB 中如何存储坐标位置数据？如何实现附近的人查询？"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "QPmddZn0AoOcyBxzGkFcORQcnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过 Neo4jClient 直接执行 Cypher 语句："
+   },
+   "runs": {
+    "0": "*0+3*0*1+b*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VKCKdb9jJorrkfxfZ14cjS8mnWf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "驾车路线规划：获取实际驾驶距离和时间（用于线路成本计算）"
+   },
+   "runs": {
+    "0": "*0*1+6*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YbNZdDamnobqKUxnW93c4wWqnvO": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：针对用户用隐晦表述（比如把\"打火机\"说成\"电子点烟器\"）来规避违禁品检测的情况，你们怎么处理的？"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "GGCbd6Re8oEVkKx6bkec4QSUnwf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "Java 微服务 → (Feign/HTTP) → Agent Server → (内部调用) → Python BERT 服务\n                                                    → (或) → LLM 兜底"
+   },
+   "runs": {
+    "0": "*0|1+1t*0+1u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ie31deQkzoSVSsxOy0HceYxAnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每条线路创建两条方向相反的关系（IN_LINE A→B，OUT_LINE B→A），startOrganId/endOrganId 互换。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+7*0+5*0*1+8*0+6*0*1+c*0+1*0*1+a*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QLARdGRvQou8ykx0L5bcBCe5nDb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "匹配失败 → AI 识别（AIGCFeign.identifyOrganType()，置信度阈值 0.8）"
+   },
+   "runs": {
+    "0": "*0+d*0*1+t*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SzLHdwZLHoFRmYxmnYXcR7UenZd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于\"电子点烟器\"这类有一定语义关联的表达，BERT 可能仍能识别（因为\"点烟\"与火相关）"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "VZnfdkFTTotl9dxbc9sczmZxnMb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：路线支持修改起点或终点机构吗？请说明理由。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "X0Z4dtvYtovARpxRqEucQRfhnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Python AI 服务（BERT 模型）被封装为 AI Agent 平台（chain-cloud-agent-server）的一个 Tool。Java 业务服务通过 OpenFeign 调用 Agent Server 的 HTTP 接口（POST /chat），Agent Server 内部调度 Python 脚本执行 BERT 推理。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+b*0+1*0*2+o*0+m*0*1+9*0+r*0*2+a*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Hd2ldPX19o6V4Jxya2LcOcwhnQe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设计思想："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NCJpdwmtLo0aCZxTVOEc1Jjfn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运输服务（AuthMQListener）："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*2+e*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VobjdcXmcoexEfx1iTfcH3dRnfF": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "相当于浪费了这个 BERT 模型"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SpoUdn8HfoAuHRx9qj3cwDO7nHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过验证集实验确定。在 20% 的验证数据上测试不同阈值（0.7、0.8、0.85、0.9、0.95）下的准确率和 LLM 调用比例，选择准确率和成本之间的平衡点。0.9 意味着 BERT 对预测结果有 90% 以上的把握时才信任它。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+5*0+32"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Bk1Kd1z12oMRAjxWiCNckd7In6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实际业务中是成本优先："
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GQZrdkD8joloj4xNBEEcB7OJnif": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结果格式与 BERT 一致，对下游透明"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Fu4Md2eqYohgwtxCXFqcfD67nod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优化："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LS4Ida4kMoJZO1xtAOecCrFbnvh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "AI 只输出修正因子，影响范围可控"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "MOavdMF0goLKxOxJTsvcDpVIn9e": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_SFDFET"
+  },
+  "DoQtd6GxfoRw8nxXvkqcreTonyT": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通道优先级机制本身也提供了降级能力——高优先级通道挂了，下次路由时会选到其他可用通道"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "ETrsd4hcso9OQtxyoMgcsFrgnRd": {
+   "type": "divider"
+  },
+  "NCF7dtDCTodaF5xF5VoccyzInWh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "提示词要求 JSON 输出"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UwAudQPS4oK5Qnx7P9FcoLGgnep": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "BERT 不确定的结果也被信任，错误分类增多"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "XjkUduV8lovvUjxNcOVcYEqZnvh": {
+   "type": "divider"
+  },
+  "G8IIdpmmkouhN1xbnMycJSuanjf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一级转运中心（OLT）：城市级"
+   },
+   "runs": {
+    "0": "*0*1+6*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JDawdR8ero9bBjx55ijc6lw0nfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程：创建线路 → 地图 API 获取距离 → 基础成本 = 距离 × 单价 → AI 修正因子 → 最终成本存入 Neo4j。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RHzJdOmMdoz6NkxaWUBch62Cntg": {
+   "type": "divider"
+  },
+  "Tng4d1OgTonGhOx5TqNcDQMxnfc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "// 点是否在多边形内\nQuery.query(Criteria.where(\"polygon\").intersects(point).and(\"type\").is(type));\n\n// 附近查询\nNearQuery.near(point).maxDistance(new Distance(20, Metrics.KILOMETERS));\nmongoTemplate.geoNear(nearQuery, ServiceScopeEntity.class);"
+   },
+   "runs": {
+    "0": "*0|5+4t*0+1n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VZBMd1NvPo2XLVxQozpc07w2nng": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_gL1weJ"
+  },
+  "M0n1dfCDPoXUovxahbnc3rd7n0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CREATE：MongoDB 对 dispatchDecisionId 唯一索引，重复插入触发 DuplicateKeyError"
+   },
+   "runs": {
+    "0": "*0+h*0*1+i*0+d*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MBBidZI3VocXoYxnVqrcqgfknFJ": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "写入性能好"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "XK5idlknTojhY7x2vqwcMIUanIf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q7：你们的 Agent 预测出高风险延误后，Java 侧做了什么处理？如果 Agent 服务挂了怎么办？"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "E8e1d4eyUo1IgnxbvzRcv7qWnsd": {
+   "type": "divider"
+  },
+  "FeZhdAMcIo7hyAxl6idcYcKEnmc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：物流项目中你参与了核心的功能开发吗？能说一下核心的业务逻辑吗？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "GSHLd5svIoZxzFxvAwDcWTNXnRc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap10"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "GYYYdNN3komR7vxxO6scyqXRnze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "约束：车辆需行驶证、司机需驾驶证且有排班、计划状态为\"未调度\"。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "IiDMdgzbFo14KrxeEjMccRSYn3d": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "最终得分 = AI 得分 × 0.8 + 等待得分 × 0.2"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NvGxd7Cc3oJgUZxU8ircdvaCnHd": {
+   "type": "divider"
+  },
+  "Pj0jd9REvoOJ1dxoKnVcJkhAn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "切换方式：双集合（mock/real）+ ModelManager 运行时热切换，不需重启。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QmGRdwdaBok4wFxf2DQcxUten9d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Python pymongo 生态契合"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "VerDdyausoSG67xWlNhchafbnzc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "调度是确定性决策（运力计算、分布式锁），ML 不适合"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Z8DLdiipAodurIxRsRjcYuvxnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多个候选人 → 1 个直接选中；多个 → AI Agent（1008）选择（考虑任务量、距离、效率）。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "BLS5dMgG1oXkgdxgG4zcZhNunRd": {
+   "type": "divider"
+  },
+  "D1cqdJOLZoTcz9xSJVnc27tLnGb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "Schema 灵活（嵌套对象）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "JSejd3JYmo7OPkxhrMNcCTmJn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "COMPLETE：updateOne 天然幂等"
+   },
+   "runs": {
+    "0": "*0+9*0*1+9*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WXIjdgT2soiYAixV2QVc74AxnEe": {
+   "type": "divider"
+  },
+  "VMa0dCoa3ofRkhxoKwncOiE4n2f": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "用户下单 → OMS → 调度中心 → 快递员取件 → 生成运单\n→ 运单按节点合并到 Redis ZSet → xxl-job 调度分配车辆\n→ 运输任务 → 司机入库 → 运单流转 → 派件 → 签收"
+   },
+   "runs": {
+    "0": "*0|2+20*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "N7FHdCk3HoTfs9xiqZGcCSWinxJ": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "var shardIndex = XxlJobHelper.getShardIndex();\nvar shardTotal = XxlJobHelper.getShardTotal();\nvar truckPlanList = truckPlanFeign.pullUnassignedPlan(shardTotal, shardIndex);"
+   },
+   "runs": {
+    "0": "*0|2+2m*0+26"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UYzxdUnK9oTKh7xy3qQcsiwunFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "性能保证：本地内存生成（微秒级）、机器 ID 区分实例、趋势递增（索引友好）、无锁设计。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OdcWdjENaoJl9QxxyaicKSlVnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选 Seata 因为对一致性要求高，且无侵入（加注解即可）。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "ZiHKdGEPRo6GkYxP1uGclqqhnBq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "降级："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fe36dXRL5o1tCfxpCevcusMsnNb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "OMS → (MQ) → 调度中心 → (MQ) → Work"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NelwdIkqOoL4PNxoujscZETinBB": {
+   "type": "divider"
+  },
+  "Ko5idOuBSo30zuxibjlcuI39n8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选 MongoDB："
+   },
+   "runs": {
+    "0": "*0*1+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S39td4m9ColKf1xrKrUcxxGrnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "幂等性：Redis Set + SADD 原子操作。返回 1 → 新运单；返回 0 → 重复丢弃。补偿：ZSet 写入失败则从 Set 移除，MQ 重投。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+22"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TFV9dqZjIo19idxSmvHcyjDjnnr": {
+   "type": "divider"
+  },
+  "ZjPqdG9teo13HaxZ4uac7KCDneX": {
+   "type": "divider"
+  },
+  "CkP2dTg95oFxV0xb5QNc7n8wnBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户预约 14:00 取件，提前 2 小时调度 → 12:00 才发消息。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Jybyd56MBoS4AWx8rqqcW7IInHT": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_zozmUZ"
+  },
+  "GEfTdAYdtoptFDxb1rNcqqRNnHh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "COMPLETE：司机入库后发送，含 isDelayed 标注"
+   },
+   "runs": {
+    "0": "*0*1+8*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GyD2dyMMWovYlTxvdhCc4AzjnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "降级：AI 不可用时只用等待得分。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "SDDWdvyLpo0SR2xC8WLc3YHonAg": {
+   "type": "divider"
+  },
+  "UPRUdiWX7olwuYxLxascKlioncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与模块：运单管理、运单调度（ZSet + AI 优先级）、运输任务调度（xxl-job + bin-packing）、运单流转。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "UedQd2bLpo4HStxO2SAcTyN0nne": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "职责分离：OMS 管订单、调度中心管分配、Work 管任务"
+   },
+   "runs": {
+    "0": "*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BoucdIHevo8n3uxE3VTcFrC0nKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Redis 高可用：生产环境用 Sentinel 或 Cluster；项目中 ZSet 丢失后运单 schedulingStatus 仍为 TO_BE_SCHEDULED，可补偿重入。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+15*0*2+g*0+4*0*2+f*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CmAsdGBvCohgpdx1UCocub1znzf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "职责清晰：代码做\"怎么做\"，AI 做\"会怎样\""
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "KYLddwQhyoUSr2xptfFcAc4MnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运单创建时通过 Neo4j 确定完整转运路线。按 (currentAgencyId, nextAgencyId) 合并到对应 ZSet 队列。到达下一节点后更新 current/next，重新进入新队列 → 逐段合并、逐段调度。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+v*0+1c*0*2+9*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZUkodRrTboMwPDx3qdpceQDQnEh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：能说一下 XGBoost 在这类延误预测场景下相比深度学习的优势吗？你们是怎么做特征工程的？"
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Vdsfdrhnfos9RMxnCaTchtknnBh": {
+   "type": "divider"
+  },
+  "XYnudeGQ9oQTBaxwHtvcvLuxnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "均衡分配：优先分配给任务少的快递员。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EgA9dS7e8ok8uqxToxlcxIKtnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "覆盖装载效率、运单分布、队列压力、调度复杂度四个维度。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "ZhJkddnZlo1bO6xMKGOcIwYZnEd": {
+   "type": "divider"
+  },
+  "AtHYdMEQkoh1hrxEh71c3JlenSx": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap11"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "CcgGdWevJoqtKTxESRccEk7rn4S": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调度逻辑复杂：查作业范围、排班、AI 选择、延时计算"
+   },
+   "runs": {
+    "0": "*0*1+6*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DKEIdQTZDoVHHYxKNLAcGJCWnBI": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q7：为什么现在 LLM + XGBoost？而不是纯 LLM 或 XGBoost？"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "Rr2sdSMiAo7uVxxMxgxcxaDOnbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "司机入库（intoStorage()）使用 Seata @GlobalTransactional。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+4*0*2+6*0*1+k*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SfQ3dx2pWoWQjRxSvb1casSOnub": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：你们的运单号是怎么生成的？如何确保性能？"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "MHg0d0fcOoF5yxxBAKUcevZEnoc": {
+   "type": "divider"
+  },
+  "RpIddytw2oBThDxkeUPcBOBonFc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：合并运单为什么使用 Redis 的 ZSet 作为队列？如何确保消息的幂等性的？"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "ArJAdvLdYoYi7exvMAdcIg7Xn09": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：为什么选择 XGBoost 而不是深度学习模型？"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Bq4edVY6so58Gxxt1CjcJAoOn6b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：生成取派件任务为什么不在 work 中直接生成，而是发消息到调度中心，再发消息到 work 中？"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "XzthdU04Go9mX7xIhUVc4AACnIb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q6：为什么选择 MongoDB 存储调度决策记录而不是 MySQL？数据是如何从模拟数据切换到真实数据的？"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "TMaBdzGfmo2KTRx97dTcpskwn7b": {
+   "type": "divider"
+  },
+  "VxRrdPTYOoTCJbx2hsscAtjanjf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调度是核心链路，不能因 AI 波动中断"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "OvuodeCgDotXoOxKxUucT3Whnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "选择原因：可获取、业务相关、无冗余、可解释。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Q6zTd7c8VoGGEaxgwDWcETKSnUc": {
+   "type": "divider"
+  },
+  "Xfr2dSqyfoIlhoxvJpocnIhCnkf": {
+   "type": "divider"
+  },
+  "AKBcdEoiSoRqwvxJ0RMcIMWwn5f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "涉及跨服务操作：driver-service（更新作业单）+ work-service（更新运单节点 + 完成运输任务）。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "HUUjdfkEXoP7IPx23xdcO9DFnKc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "容错：调度失败不影响订单，Work 只接收已分配的消息"
+   },
+   "runs": {
+    "0": "*0*1+2*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S3iVdxVrTo2bzXxeunEcfT1InXg": {
+   "type": "divider"
+  },
+  "XSIBdJpm0okxRcxgV4Hc3U83nDb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "快递员取件 → MQ(PICKUP) → Work 服务\n    → 幂等检查 → 查订单详情 → Neo4j 规划路线\n    → 创建运单（currentAgencyId=寄件网点, nextAgencyId=第一个中转站）\n    → MQ(JOIN_DISPATCH) → 调度中心"
+   },
+   "runs": {
+    "0": "*0|3+37*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Zw9PdtgM7oLVpwxidBOcwDRwnxc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：ZSet 队列中是如何实现对运单的优先级处理的？得分的计算规则是什么样的？"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "DhUVd4kiooqRbvxWHtpceNg0nze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同一条线路的并发安全仍需 Redisson 分布式锁。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MdArdDSo1ocwlAx4x9Rc2DzRnag": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XGBoost：精确数值预测，但不能处理非结构化输入"
+   },
+   "runs": {
+    "0": "*0*1+7*0+j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Bj2FdzlSFoVnk5xYWQEcz8nTnNf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "幂等性："
+   },
+   "runs": {
+    "0": "*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "I4sedGNkyovLaFxRmhpco2Manae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "10 个特征：usedWeightRatio、usedVolumeRatio、orderCount、avgWeight、stdWeight、maxOrderWeightRatio、skippedOrderCount、remainingOrderCount、remainingHighPriorityRatio、rounds。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1*0*2+f*0+1*0*2+f*0+1*0*2+a*0+1*0*2+9*0+1*0*2+9*0+1*0*2+j*0+1*0*2+h*0+1*0*2+j*0+1*0*2+q*0+1*0*2+6*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yty3dnoi9onHscxy9L5cd9J4nhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好处：并行处理、避免重复（分片取模）、水平扩展、容错（自动转移分片）。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JnZRddbl0osaV6xInEFcku2rnex": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_nuRCrj"
+  },
+  "LjNNdBF4koG8GPxn43vcy47VnWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "LLM：理解自然语言、解释结果，但不擅长数值预测"
+   },
+   "runs": {
+    "0": "*0*1+3*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HMGodfuWhoRnKTxe4TAcinP5njc": {
+   "type": "divider"
+  },
+  "Ic9zdfvhMo1095x0d1lcwFGvnQh": {
+   "type": "divider"
+  },
+  "TkOAdisK7oL73hxKngbcxaxFnEd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：你们选了 10 个特征来训练延误预测模型，这 10 个特征分别代表了什么业务含义？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "VDX9dTWLmoKQjQxwwtbcl3nonWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前只记录日志，不干预调度。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "FMvIdqn0qoPszwxY04wcvD00nmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "组合：LLM 做意图理解和结果解释，XGBoost 做精确预测。1+1>2。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "H9zddt7ALolK39x2vtjcLaBxn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MMubdqK6OoMxfAxjFLQc3RKNnHd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：不同的运单流转节点是不一样的，你们如何将运单合并？如何确保 Redis 的高可用？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "B89td8zicoYrl4xDw4PcygR2nIe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "解耦灵活：调度策略独立升级，不影响 Work"
+   },
+   "runs": {
+    "0": "*0*1+4*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IS5ZdhJaCoMcHIxIKofc0t5Wnpf": {
+   "type": "divider"
+  },
+  "OtmAdJCJ3oEWTYxa4oTcwCMKnXe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：能说一下 xxl-job 的分片式调度是在什么场景下使用的吗？这样做的好处是什么？"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "T2AddUJVPoaevPxKBV6czJZ6nce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI（Agent 1010）只预测延误风险，不参与调度决策。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "C86AdJ0whoLxg0xPZOycPpVMnNb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "CREATE：调度完成后发送，含特征快照，status=PENDING"
+   },
+   "runs": {
+    "0": "*0*1+6*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NUPWdXdHGofc8ExJoDhcuqgTnnl": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：生成取件任务，为什么会用到延时队列？"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "JyrbdjyEEo3gi9xgEzzcDx7qn7f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "作业范围匹配（多边形包含寄件坐标）"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "KQNbdZxMPoidFOxLoPTc2npGnkG": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前预测结果只记录日志，不干预调度。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Z6czdktcQo0sB1xNtW4cDae5nId": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "try {\n    var response = aigcFeign.transportTaskDispatch(JSONUtil.toJsonStr(features));\n} catch (Exception e) {\n    log.error(\"AI 延误预测服务不可用\", e);\n    // 跳过预测，不影响调度\n}"
+   },
+   "runs": {
+    "0": "*0|5+4k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DzNzdL43No0cIXxG2iwckP40nvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "物流场景：数据量有限、特征结构化、需要可解释性、无 GPU → XGBoost 最优。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "ExhUdnXgvoCxbtxCyLacn199nwb": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_7b8Iuj"
+  },
+  "OxkidDQclov7OrxEXiKcwqQBnZd": {
+   "type": "divider"
+  },
+  "WSIxdleEloNXFkxowiYcwxj5nWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参与了。核心链路："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZYbVdSIImoRslPxDrWtcLLvJnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Seata AT 模式：一阶段正常提交 + 记录 undo log；二阶段成功清 undo log，失败反向补偿。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+1a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EeNTd1EoboBucGxcRUqcltSNnOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ZSet 优势：score 天然支持优先级排序、高效批量操作、回退不丢优先级。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MMIydCYoSoT3q5xrXx5cJnHYnsg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q3：能说一下订单转运单的业务逻辑吗？生成运单后如何与调度中心整合在一起的？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "MtLFdv9zno28qgx8AD2ciXQcnrc": {
+   "type": "divider"
+  },
+  "QTVCducP8o8XtUxApkWc5cRxnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用 RabbitMQ delayed message exchange（x-delayed-type 插件）。"
+   },
+   "runs": {
+    "0": "*0+11*0*1+e*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "L7ejdcggwoW8NgxVj5zcFhI7nDx": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三级筛选："
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C7EedkqcXoDZ5Yx6so0cFFNcnYb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "降级：同机构所有在岗快递员"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "HQvJdVNZ2obRluxXfnIcbV29nfe": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "① 调度完成 → 构建 DispatchDecisionRecord（含特征快照）\n   → 发 CREATE 消息到 MQ\n        ↓\n② Python Consumer → 存入 MongoDB（PENDING）\n        ↓\n③ 司机入库 → 判断延误（now > planArrivalTime）\n   → 发 COMPLETE 消息到 MQ\n        ↓\n④ Python Consumer → 更新 MongoDB（COMPLETED, isDelayed）\n        ↓\n⑤ XGBoostTrainer 从 MongoDB 读取 → 训练 → 保存 pickle\n        ↓\n⑥ ModelManager 加载新模型 → Agent 1010 提供预测\n        ↓\n⑦ 下次调度 → 调用预测 → 记录日志 → 回到 ①"
+   },
+   "runs": {
+    "0": "*0|e+a2*0+r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BJvKdUL8xoB52LxTAx2cVH2knL8": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "路线 → 车次（多个）→ 车辆计划 → 车辆 + 司机（至少 2 个）"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LqvFde67EoHVirxAaV1ckmu5nud": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q1：你们系统中为什么不让 AI 直接调度，而是只做延误预测？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "PPhfdkBrRo5uL4xo0A9c4UqSnQg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "训练数据读取方便"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "RrHWdgPyuog0GYxfpGtcqPDened": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 预测是\"锦上添花\"，核心调度不依赖 AI，保证高可用。"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "UNyfdBdmsou88DxGGK3czf1hn0c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "调度中心：幂等去重（Redis Set SADD）→ AI 算优先级 → 写入 ZSet（DISPATCH_ZSET_{start}_{end}）。"
+   },
+   "runs": {
+    "0": "*0+19*0*1+r*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XfHdd5mVboDuGVxvhiact6JGnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "RabbitMQ 是数据管道，解耦\"调度执行\"和\"数据采集\"。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ebs7deSfYoKGS3xofFpcFmEOnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每辆车至少 2 个司机（长途轮换，符合法规）。生成运输任务后为每个司机创建作业单。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "H1SIdWdeGoed2px2zhicwabZnhg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：能完整描述一下你们\"模型训练闭环\"的链路吗？"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "M5ufd9quiowILcxWusMcZT9ZnPH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "等待得分：waitScore = 1 - e^(-waitTime / 3600000)（指数增长，防饥饿）"
+   },
+   "runs": {
+    "0": "*0+5*0*1+13*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P5PqdvaWpoSICQxoxyocSbBBnBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "运输任务调度使用 xxl-job 分片广播模式。每 5 分钟触发，多个执行器并行处理不同车辆。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+6*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TXg8dzmO5oYRNvxoPqecevEQnEc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chap12"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AFYIdzDGQoHle5xpRdbc8PLhnOS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "原因：避免过早调度（排班未定）、提高准确性（临近时间状态更准）、减少资源浪费。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DCAbdCijioX7VGxXlZPcTJ6bn1g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "排班过滤（当天有班）"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "ZKvAdFZrtowIEVx9NMjcAExTnNd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q2：有用过分布式事务吗？你们是怎么用的？用在什么场景？"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "WvdZdR84To1VUXxnQyicrSDwnFg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "调度结果需可审计，AI 决策难追溯"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "XhKSdIsnporP3vxSINlc2jbEnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分布式 ID 生成（类雪花算法）：\"CC\" 前缀 + Long 类型全局唯一递增 ID。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "VfcMdPco9o6JZcxjpZSc48XznZd": {
+   "type": "sheet",
+   "sheet": "AxqGswod7hRvnytTmwfcsrd8nFg_rUbbTz"
+  },
+  "WWEwdRmCKoFxI7xT1Dhcta5TnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库用 id % shardTotal = shardIndex 过滤。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+s*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Of7BdtFT3okpPVxCjUTcVky7nEg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q5：RabbitMQ 在这个闭环中起到什么作用？CREATE 和 COMPLETE 消息分别是什么意思？如何处理消息的幂等性？"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "USWTd13TQoDR7GxQm7oc4bYJnGK": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Q4：你们系统中，车辆、车次和路线之间是什么关系？车辆有司机数量限制吗？"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  }
+ }
+}

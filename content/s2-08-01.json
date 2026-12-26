@@ -1,0 +1,1417 @@
+{
+ "page": "XhzZdGbv4okbWhxUpDZckZzMnWh",
+ "blocks": {
+  "JMQidzhNModqgXxA38FcS8zxnFb": {
+   "type": "image",
+   "align": "center",
+   "src": "75fcf7fed62b173b585bd592.png",
+   "width": 1224,
+   "height": 503,
+   "caption": {}
+  },
+  "Mes9daDhBoNzedxzMvQcOVJbntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PmkIdEPqKoVQmFxqj3tcWnWDnQb": {
+   "type": "image",
+   "align": "left",
+   "src": "fdb2cdd217b263bd4b251782.png",
+   "width": 366,
+   "height": 192,
+   "caption": {}
+  },
+  "Usr3diWadoBweWxW0jacL3GTnjf": {
+   "type": "image",
+   "align": "left",
+   "src": "b0d990aa0f22d825f01a8091.png",
+   "width": 336,
+   "height": 99,
+   "caption": {}
+  },
+  "VC1BdlzCboSU9wxTpoCchwHqn3e": {
+   "type": "image",
+   "align": "center",
+   "src": "8f30b5011970126e9fa2d3a8.webp",
+   "width": 1162,
+   "height": 1090,
+   "caption": {}
+  },
+  "WNUSdDgzdoSLCOxvtbUcxPX5nuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "E10QdJj3Zop42RxUOGbcE9OAnmg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "mysql -u用户名 -p密码 -h要连接的mysql服务器的ip地址(默认127.0.0.1) -P端口号(默认3306)"
+   },
+   "runs": {
+    "0": "*0*1+1r"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L30td5VLKo2c6GxfxmPcsNzonze": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "L6iMdIL0nofdGYxmXklcjcLRnUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "登录参数："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "MTy8dYEyfoxV0OxCsIQcyKQjnpd": {
+   "type": "image",
+   "align": "center",
+   "src": "8353bdeea7cfec8531d43188.webp",
+   "width": 1714,
+   "height": 869,
+   "caption": {}
+  },
+  "MjmEdqQflo24zWx2OwTceoHWnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在刚才的命令行中，输入如下的指令： "
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "T7PgdNvNdo80mmxSVAXcJ2I0nZX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在黑框(即CMD)中输入一个可执行程序的名字，Windows会先在环境变量中的Path所指的路径中寻找一遍，如果找到了就直接执行，没找到就在当前工作目录找，如果还没找到，就报错。我们添加环境变量的目的就是能够在任意一个黑框直接调用MySQL中的相关程序而不用总是修改工作目录，大大简化了操作。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+4*0+2v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UwAydTqWuo1fmExwUd5cZ4ymnck": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最后点击确定 。"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "VJ46dcUJCo0gs0xys2Icwbdmnkf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "初始化"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "ENn0dBOebo7wMMxN6GFcEktynIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击开始菜单，输入CMD，打开命令行，打开黑框。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "Hgu6dzYjUomEkDxnEMfczwx2ngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Il4Vdy2syox8tMxgs0PcvJ6hnJd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "注册MySQL服务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "P9h8dpBGuo1xV7xvExtc9UtQngs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PoBqdF1uooiluBxjyO2c6M7Mnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VYp3dSsXfoWA2cx7eylcGewDnld": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "敲入net stop mysql，回车。"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+e*0+4"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BKqEdWPGjoQtXoxsTMfcJ30anJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "tips：如果出现如下错误"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "RfKMdqGOVoabjmxDFRScyohAnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以管理员身份，运行命令行窗口："
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "SZlGd1XNooybE6xKqAZcsIj9nAF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "右键此电脑→属性，点击高级系统设置"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+3*0+1*0*1*2+2*0+3*0*1*2+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UFM6d2EeloUxN1xStQ7cQOQcnrd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "配置"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "USSkdmPS5od8YYxFloQcVr5Jnrg": {
+   "type": "callout",
+   "children": [
+    "MHTydt2jIoxVqZxQJ75cbg9Dnqg",
+    "Mes9daDhBoNzedxzMvQcOVJbntd",
+    "T7PgdNvNdo80mmxSVAXcJ2I0nZX"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "CGtQd0R6VoFkOUxhhVrc3VYgnZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Es76dcHw3otRF6xymMecnVGwnwh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F84BdEoeZosUA9xCMbKcX8bunZt": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "修改默认账户密码"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "FFyKd0gEgo1fmYxXDGkcus8QnMc": {
+   "type": "image",
+   "align": "center",
+   "src": "10fbda994d4480c87ec26e05.png",
+   "width": 1468,
+   "height": 769,
+   "caption": {}
+  },
+  "J5OCd0fj4oNwdmxHtRlcEh4Inue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击新建"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KXU3dd2jJovjcixaUtxcToJinBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Kf81dej9AojB8GxRDlwcBPi7njh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PZKOd069JoqYkNxrsDaczK86nvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "右键开始菜单(就是屏幕左下角)，选择命令提示符(管理员)，打开黑框，敲入mysql，回车。"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2*3+a*0+8*0*1*2+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "IJX5dvEcBodos5xkeHScZ5F4n5K": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TwgEdfm31oRlRixd4Omc1aJpnyk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U2w9dAfQaoe8hnx1CLvc5iPSnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到这里你就可以开始你的MySQL之旅了！"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CBTedPQpcooXlqx8jevc6uOrntb": {
+   "type": "image",
+   "align": "left",
+   "src": "45e3b77cce16b980d4d254db.png",
+   "width": 959,
+   "height": 95,
+   "caption": {}
+  },
+  "G38gdomnNoGfDkx4bJbcR0zknWb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OF1PdOsXMoFddHx1AXRcJL1vnbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SOs1dxM1vo6ekkxwS2xce5LRnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如何验证是否添加成功？"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XEf7dtAzRouF49xblHzcWT8lnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "至此，MySQL卸载完成！"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZQVKdRjkcoYH9QxUAbpcqUfXnOe": {
+   "type": "image",
+   "align": "left",
+   "src": "41fb254c793f022b4b7434f9.png",
+   "width": 335,
+   "height": 67,
+   "caption": {}
+  },
+  "ZW0cdD6zUoF5bNxqIhjcilI2nif": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "登录"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "Bu1UduxgAoyML7xa5txcZEABn0d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "再敲入mysqld -remove mysql，回车。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+k*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LSCPdBbdcoVc1lxYmoCcaILUngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在黑框里敲入net start mysql，回车。"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+f*0+4"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "N0CgdYPdQogxOZxlzbacHH7YnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "是由于权限不足导致的，以 管理员方式运行 cmd"
+   },
+   "runs": {
+    "0": "*0+d*0*1*2+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "SE1LdYmgMoHzq6x8ZXrc5PyanRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击开始菜单，输入cmd，选择 \"命令提示符\"，选择右侧的 \"以管理员身份运行\"。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "TrpCdjib8oCk9mx2klVcdgWFnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UZvZdnEABoV2RPxu2FecGBNcnxf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "exit"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UyUkdmsf6oq0evxTBHgcdh8snCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CF9JdKqKyo5mJ9xqBRici285nAu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JBEpdyB3zoVNn1xlSwVc36Wgnvh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JVGtdNxssokx0ExBJp4c3VKHnSe": {
+   "type": "image",
+   "align": "center",
+   "src": "75fcf7fed62b173b585bd592.png",
+   "width": 1224,
+   "height": 503,
+   "caption": {}
+  },
+  "LPHydMS49oaSyTxCp81ciESQndh": {
+   "type": "image",
+   "align": "center",
+   "src": "5bea959a537be88c867f2957.webp",
+   "width": 1471,
+   "height": 766,
+   "caption": {}
+  },
+  "N6NcdzmTZo1xM1xBxdgc9k9hnPb": {
+   "type": "image",
+   "align": "center",
+   "src": "a0ae5c222186de6f93dcdfff.webp",
+   "width": 1713,
+   "height": 868,
+   "caption": {}
+  },
+  "XkiQdOp9fofoh0xFARrcTFEnnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在你的计算机上已经安装好了MySQL服务了。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "AXg2dxQ8HoSANOxd4rXcuzQ9nYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在黑框里敲入mysqladmin -u root password 1234，这里的1234就是指默认管理员(即root账户)的密码，可以自行修改成你喜欢的。"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2+w*0+4*0*1+4*0+x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "BmaCdOTzEoJcN9xJC24cGIa9nhO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击环境变量"
+   },
+   "runs": {
+    "0": "*0+2*0*1*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "C2Nzd5gSpoCVyAxbODdcmmRTnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GGrcdD8AOoFTalx0O0KculdOn7d": {
+   "type": "image",
+   "align": "left",
+   "src": "e58132ab0585e21b42a6d807.png",
+   "width": 829,
+   "height": 796,
+   "caption": {}
+  },
+  "LWBhdEDQpo2sr5xIXjEc5GSMnMc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "卸载"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "XhzZdGbv4okbWhxUpDZckZzMnWh": {
+   "type": "page",
+   "children": [
+    "CGtQd0R6VoFkOUxhhVrc3VYgnZf",
+    "MAIjd2Imyofu70xtETIctWyinoc",
+    "ZQVKdRjkcoYH9QxUAbpcqUfXnOe",
+    "Ewf8dzsmIoj3gLxGI1ocLq7lndb",
+    "MTy8dYEyfoxV0OxCsIQcyKQjnpd",
+    "JhZ1daS8tonuEqxBWYnc5UNInYg",
+    "UFM6d2EeloUxN1xStQ7cQOQcnrd",
+    "DQQNdO1nCopQbPxPHgdcYTixnth",
+    "USSkdmPS5od8YYxFloQcVr5Jnrg",
+    "OF1PdOsXMoFddHx1AXRcJL1vnbe",
+    "SZlGd1XNooybE6xKqAZcsIj9nAF",
+    "B76GdFnBPozMAKx4SqWcVnnHnmB",
+    "EhGjdZwdfoYGWVxBiuEc9A03noh",
+    "BmaCdOTzEoJcN9xJC24cGIa9nhO",
+    "QIQAdh8Z9oYmHJxKNPMc0MFHnID",
+    "L30td5VLKo2c6GxfxmPcsNzonze",
+    "MMtHdmhnQoRQBrxPDxHclJd0nAe",
+    "FUdgd6WcpoY4mIx8hEacz0u1n2b",
+    "G38gdomnNoGfDkx4bJbcR0zknWb",
+    "J5OCd0fj4oNwdmxHtRlcEh4Inue",
+    "GGrcdD8AOoFTalx0O0KculdOn7d",
+    "UwAydTqWuo1fmExwUd5cZ4ymnck",
+    "EhXMduwnmoioI6xtmIYctMVinzb",
+    "SOs1dxM1vo6ekkxwS2xce5LRnnf",
+    "PZKOd069JoqYkNxrsDaczK86nvh",
+    "ZJ4NdpASloqJuOxdWD1c2HHrnGg",
+    "GXSMdwisOoyEhfxlTZBcsMLenBg",
+    "R2oadJ050on56Rxcbicc7o5dnLg",
+    "TwgEdfm31oRlRixd4Omc1aJpnyk",
+    "CsJudZU1uouNvBxVovJckKC3nWh",
+    "JBEpdyB3zoVNn1xlSwVc36Wgnvh",
+    "VJ46dcUJCo0gs0xys2Icwbdmnkf",
+    "RfKMdqGOVoabjmxDFRScyohAnDf",
+    "JMQidzhNModqgXxA38FcS8zxnFb",
+    "Hgu6dzYjUomEkDxnEMfczwx2ngf",
+    "MjmEdqQflo24zWx2OwTceoHWnge",
+    "GDpFdgSPHoUBscxvChAcTUuKnAe",
+    "LPHydMS49oaSyTxCp81ciESQndh",
+    "P0TddkkeBoZjpkxSgLFcx4uDnYg",
+    "N6NcdzmTZo1xM1xBxdgc9k9hnPb",
+    "KXU3dd2jJovjcixaUtxcToJinBf",
+    "BKqEdWPGjoQtXoxsTMfcJ30anJb",
+    "CBTedPQpcooXlqx8jevc6uOrntb",
+    "N0CgdYPdQogxOZxlzbacHH7YnLf",
+    "JVGtdNxssokx0ExBJp4c3VKHnSe",
+    "CF9JdKqKyo5mJ9xqBRici285nAu",
+    "C2Nzd5gSpoCVyAxbODdcmmRTnTg",
+    "Il4Vdy2syox8tMxgs0PcvJ6hnJd",
+    "TOM7dLMQ3oe9RuxBHpPc59mbned",
+    "Gwv9dFiHFom6eSx4DFuck51bnMg",
+    "NJXIdO6ksoirepxmdcCcGmt7ncd",
+    "XkiQdOp9fofoh0xFARrcTFEnnsf",
+    "TrpCdjib8oCk9mx2klVcdgWFnic",
+    "PoBqdF1uooiluBxjyO2c6M7Mnyd",
+    "YjHld4wxhoqxkHxVGZqc7BUynQc",
+    "LSCPdBbdcoVc1lxYmoCcaILUngf",
+    "MIqgdTtGCoZddDxKRqVcs7mynGh",
+    "UGrGdJaxqo0i0axhtqtcl55Rnsf",
+    "Kf81dej9AojB8GxRDlwcBPi7njh",
+    "F84BdEoeZosUA9xCMbKcX8bunZt",
+    "AXg2dxQ8HoSANOxd4rXcuzQ9nYg",
+    "BT0ld7rWFo7TqlxzIEkc6UxonkE",
+    "EA47ds4Xfoh3htxkQjZcdUTcntd",
+    "WNUSdDgzdoSLCOxvtbUcxPX5nuc",
+    "LKqxd5HmUo7mbXxEldcc0TS6nmd",
+    "ZW0cdD6zUoF5bNxqIhjcilI2nif",
+    "ENn0dBOebo7wMMxN6GFcEktynIe",
+    "Dd1rdVym6oB9a3xwYoYcco8dnuh",
+    "I5msd7kP6oK13PxZM2JcZlsVnNf",
+    "FFyKd0gEgo1fmYxXDGkcus8QnMc",
+    "XeK7dayuUoUBJGxJpYqctrNcnQf",
+    "U2w9dAfQaoe8hnx1CLvc5iPSnCf",
+    "NPubdBkszoD14RxP7LpcABXJnPe",
+    "UZvZdnEABoV2RPxu2FecGBNcnxf",
+    "Es76dcHw3otRF6xymMecnVGwnwh",
+    "L6iMdIL0nofdGYxmXklcjcLRnUd",
+    "E10QdJj3Zop42RxUOGbcE9OAnmg",
+    "P9h8dpBGuo1xV7xvExtc9UtQngs",
+    "SEeddce3joJVVXxS6M1cAyv0nKI",
+    "LWBhdEDQpo2sr5xIXjEc5GSMnMc",
+    "YNv4dmFEGoKV6YxOHqjcNQYon7g",
+    "UyUkdmsf6oq0evxTBHgcdh8snCd",
+    "SE1LdYmgMoHzq6x8ZXrc5PyanRf",
+    "VC1BdlzCboSU9wxTpoCchwHqn3e",
+    "VYp3dSsXfoWA2cx7eylcGewDnld",
+    "PmkIdEPqKoVQmFxqj3tcWnWDnQb",
+    "IJX5dvEcBodos5xkeHScZ5F4n5K",
+    "Bu1UduxgAoyML7xa5txcZEABn0d",
+    "Usr3diWadoBweWxW0jacL3GTnjf",
+    "MiGydL7RjoNjsGxfz80cutpqnPd",
+    "Tr7hdhzYiokUn1x2K8QcdTHDnVy",
+    "XEf7dtAzRouF49xblHzcWT8lnve",
+    "IZ7PdgzJrondzqx9QQWc6nW2nme"
+   ],
+   "align": "",
+   "text": {
+    "0": "MySQL安装文档"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BT0ld7rWFo7TqlxzIEkc6UxonkE": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "mysqladmin -u root password 1234"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Dd1rdVym6oB9a3xwYoYcco8dnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在黑框中输入，mysql -uroot -p1234，回车，出现下图且左下角为mysql>，则登录成功。"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2+j*0+d*0*1*2+6*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "EhXMduwnmoioI6xtmIYctMVinzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I5msd7kP6oK13PxZM2JcZlsVnNf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "mysql -uroot -p1234"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QIQAdh8Z9oYmHJxKNPMc0MFHnID": {
+   "type": "image",
+   "align": "left",
+   "src": "175ce31a8e32cf8b1930a81b.png",
+   "width": 749,
+   "height": 839,
+   "caption": {}
+  },
+  "SEeddce3joJVVXxS6M1cAyv0nKI": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UGrGdJaxqo0i0axhtqtcl55Rnsf": {
+   "type": "image",
+   "align": "center",
+   "src": "65609d38949a91f4a8dd41e8.webp",
+   "width": 1472,
+   "height": 768,
+   "caption": {}
+  },
+  "XeK7dayuUoUBJGxJpYqctrNcnQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YNv4dmFEGoKV6YxOHqjcNQYon7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果你想卸载MySQL，也很简单。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "FUdgd6WcpoY4mIx8hEacz0u1n2b": {
+   "type": "image",
+   "align": "left",
+   "src": "16da75671a0b0314d48275b0.png",
+   "width": 607,
+   "height": 646,
+   "caption": {}
+  },
+  "GXSMdwisOoyEhfxlTZBcsMLenBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果提示Can't connect to MySQL server on 'localhost'则证明添加成功；"
+   },
+   "runs": {
+    "0": "*0+4*0*1+y*0*1*2+9*0*1+1*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LKqxd5HmUo7mbXxEldcc0TS6nmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MiGydL7RjoNjsGxfz80cutpqnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "P0TddkkeBoZjpkxSgLFcx4uDnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "稍微等待一会，如果出现没有出现报错信息，则证明data目录初始化没有问题，此时再查看MySQL目录下已经有data目录生成。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "CsJudZU1uouNvBxVovJckKC3nWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果提示mysql不是内部或外部命令，也不是可运行的程序或批处理文件则表示添加添加失败，请重新检查步骤并重试。"
+   },
+   "runs": {
+    "0": "*0+4*0*1*2+u*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "EA47ds4Xfoh3htxkQjZcdUTcntd": {
+   "type": "image",
+   "align": "center",
+   "src": "463074af343d5306ab8f6ecb.png",
+   "width": 1472,
+   "height": 767,
+   "caption": {}
+  },
+  "JhZ1daS8tonuEqxBWYnc5UNInYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MAIjd2Imyofu70xtETIctWyinoc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "解压"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "MHTydt2jIoxVqZxQJ75cbg9Dnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "环境变量里面有很多选项，这里我们只用到Path这个参数。为什么在初始化的开始要添加环境变量呢？"
+   },
+   "runs": {
+    "0": "*0+j*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NPubdBkszoD14RxP7LpcABXJnPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "退出mysql："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "B76GdFnBPozMAKx4SqWcVnnHnmB": {
+   "type": "image",
+   "align": "center",
+   "src": "ecf32a62aa6fa5ea1071fd02.webp",
+   "width": 1850,
+   "height": 1204,
+   "caption": {}
+  },
+  "GDpFdgSPHoUBscxvChAcTUuKnAe": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "mysqld --initialize-insecure"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IZ7PdgzJrondzqx9QQWc6nW2nme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YjHld4wxhoqxkHxVGZqc7BUynQc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "启动MySQL服务"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Ewf8dzsmIoj3gLxGI1ocLq7lndb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下载完成后我们得到的是一个压缩包，将其解压到一个没有中文的目录下，我们就可以得到 MySQL 8.4.9 的软件本体了(就是一个文件夹)，我们可以把它放在你想安装的位置 。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "Gwv9dFiHFom6eSx4DFuck51bnMg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "mysqld -install"
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MIqgdTtGCoZddDxKRqVcs7mynGh": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "net start mysql  // 启动mysql服务\n    \nnet stop mysql  // 停止mysql服务"
+   },
+   "runs": {
+    "0": "*0*1+f*0+2*0*2+c*0|2+6*0*1+e*0+2*0*2+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MMtHdmhnQoRQBrxPDxHclJd0nAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在系统变量中找到并双击Path"
+   },
+   "runs": {
+    "0": "*0+1*0*1*2+4*0+4*0*1+2*0*1*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Tr7hdhzYiokUn1x2K8QcdTHDnVy": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "最后删除MySQL目录及相关的环境变量。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "DQQNdO1nCopQbPxPHgdcYTixnth": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "添加环境变量"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "EhGjdZwdfoYGWVxBiuEc9A03noh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NJXIdO6ksoirepxmdcCcGmt7ncd": {
+   "type": "image",
+   "align": "center",
+   "src": "48dc8133850235845b81b9a0.webp",
+   "width": 1471,
+   "height": 767,
+   "caption": {}
+  },
+  "R2oadJ050on56Rxcbicc7o5dnLg": {
+   "type": "image",
+   "align": "center",
+   "src": "7b13e3f72b0dcf9b50313901.webp",
+   "width": 1470,
+   "height": 766,
+   "caption": {}
+  },
+  "TOM7dLMQ3oe9RuxBHpPc59mbned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命令行（注意必须以管理员身份启动）中，输入如下的指令，回车执行： "
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "ZJ4NdpASloqJuOxdWD1c2HHrnGg": {
+   "type": "image",
+   "align": "center",
+   "src": "8f30b5011970126e9fa2d3a8.webp",
+   "width": 1162,
+   "height": 1090,
+   "caption": {}
+  }
+ }
+}

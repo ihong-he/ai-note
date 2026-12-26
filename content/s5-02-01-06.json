@@ -1,0 +1,3678 @@
+{
+ "page": "F2c2dwdp0ohbroxcyzmcbaLBnPd",
+ "blocks": {
+  "G77xdnW64o9aqZx056oc6A0hnsH": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface IService<T extends BaseEntity>"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "He8zdUAqTonM0mxlEjZc0hIOncg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于 Neo4jClient 编写自定义 Cypher 实现统一机构查询"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "QDAWdEC6IoI6WQx0NCtcAmQ8nnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "功能测试："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Vi3NdrxmIo1iTvxmJbLcpaZbnmf": {
+   "type": "image",
+   "align": "",
+   "src": "04679fbb7ee87f18b6e9ac67.webp",
+   "width": 856,
+   "height": 713,
+   "caption": {}
+  },
+  "KI4Ed3fMFodSnrx4zWbcGr2Gn7g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "content为更改对象列表"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UDwWd6oG2oPu9BxlAIPc2UJunvf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.service.impl;\n\nimport cn.hutool.core.util.ObjectUtil;\nimport com.itheima.chaincloud.common.exception.CCException;\nimport com.itheima.chaincloud.domain.transport.domain.OrganDTO;\nimport com.itheima.ms.transport.enums.ExceptionEnum;\nimport com.itheima.ms.transport.repository.OrganRepository;\nimport com.itheima.ms.transport.service.OrganService;\nimport lombok.RequiredArgsConstructor;\nimport org.springframework.stereotype.Service;\n\nimport java.util.List;\n\n@Service\n@RequiredArgsConstructor\npublic class OrganServiceImpl implements OrganService {\n\n    private final OrganRepository organRepository;\n\n    @Override\n    public OrganDTO findByBid(Long bid) {\n        var organDTO = this.organRepository.findByBid(bid);\n        if (ObjectUtil.isNotEmpty(organDTO)) {\n            return organDTO;\n        }\n        throw new CCException(ExceptionEnum.ORGAN_NOT_FOUND);\n    }\n\n    @Override\n    public List<OrganDTO> findByBids(List<Long> bids) {\n        var organDTOS = this.organRepository.findByBids(bids);\n        if (ObjectUtil.isNotEmpty(organDTOS)) {\n            return organDTOS;\n        }\n        throw new CCException(ExceptionEnum.ORGAN_NOT_FOUND);\n    }\n\n    @Override\n    public List<OrganDTO> findAll(String name) {\n        return this.organRepository.findAll(name);\n    }\n\n    @Override\n    public String findAllTree() {\n        return \"\";\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1a+12j*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "YSZzdZol6oStFexEvFRcpIUtnpe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 返回的 confidence 低于 0.8 时 或 为 UNKNOWN 时，认为结果不可靠，返回 null。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+a*0+e*0*1+7*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FsQgdvyVUoPOjrxkjNbcVCYanah": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.3. 注册Agent"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "SnCYdQjA7o4OaeximC3c5OsdnUf": {
+   "type": "image",
+   "align": "",
+   "src": "d0e2b42dfa22d3a43dc3bd98.webp",
+   "width": 1412,
+   "height": 538,
+   "caption": {}
+  },
+  "Tf0ddncnUobEI0xg1ZGcyfBlnIl": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.3. 测试用例"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WyQDdFNmkofjSNxKFNLci4DOnHb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 项目工程"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Eyk5dB1zCoMyqFxDzgNck60dnic": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.3. 实际应用"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "T9XJd6IvvoLMf6xZuI8c4LOcntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在智链云途项目中，对于MQ的使用进行了统一的封装，具体是在chain-cloud-mq模块下实现的。"
+   },
+   "runs": {
+    "0": "*0+t*0*1+e*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UWdbdJgx5obojpxB2C9cBlBPnkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后台系统中，对于机构数据的展现需要通过树形结构展现，如下："
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "Ubbsd4V0Fo8esJxZhNmc8NHnnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务认知】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W19TdoViMoQ5TPxnLYQcRRHSnvf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.2. ServiceImpl"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WQfDdBEc3oyF8YxyzwTcXqmvnBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这显然有很大的局限性。比如权限管家新增了一个叫\"上海浦东直营网点\"的机构，它不满足任何后缀规则，就会被系统忽略。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "L0vLdQrA4oIt2Fxj7UWcyobgnjh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from dataclasses import dataclass\nfrom typing import Optional\n\nfrom langchain.agents import create_agent\nfrom langchain_core.language_models import BaseChatModel\nfrom langchain_core.messages import SystemMessage, HumanMessage\nfrom langgraph.graph.state import CompiledStateGraph\n\nfrom agent.BaseAgent import *\nfrom agent.prompts import system_prompt_config\n\n\n@dataclass\nclass OrganTypeResponse:\n    \"\"\"机构类型识别响应结构\"\"\"\n    organType: str  # OLT|TLT|AGENCY|UNKNOWN\n    confidence: float  # 0-1之间的小数\n    reason: str  # 简短原因，30字以内\n    suggestReview: bool  # 是否需要审核\n    normalizedName: str  # 标准化名称\n\n\nclass OrganTypeAgent(BaseAgent):\n\n    def __init__(self, provider: str = \"openai\"):\n        self.provider = provider\n        self.llm: Optional[BaseChatModel] = None  # LLM 实例\n        self.agent: Optional[CompiledStateGraph] = None  # LangChain agent 实例\n\n    async def init(self):\n        \"\"\"\n        初始化 OrganTypeAgent：\n        1. 创建 LLM 实例\n        2. 创建 LangChain Agent（无工具）\n        \"\"\"\n        # 初始化 LLM（统一走 openai-compatible 接口）\n        self.llm = super().init_llm(self.provider)\n\n        # 创建一个无工具的通用智能体\n        self.agent = create_agent(\n            model=self.llm\n        )\n\n    async def execute(self, question: str, session_id: str, user_token: str):\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def execute_one_shot(self, question: str, session_id: str, user_token: str):\n        \"\"\"\n        执行机构类型识别（一次性输出）\n        \"\"\"\n        prompts = [\n            SystemMessage(system_prompt_config.chat_organ_type_message),\n            HumanMessage(question)\n        ]\n\n        result = await self.agent.ainvoke({\"messages\": prompts})\n        return parse_agent_response(result, OrganTypeResponse)\n\n    def is_streaming(self) -> bool:\n        return False\n\n    def id(self) -> int:\n        \"\"\"OrganTypeAgent 的唯一 ID，用于系统标识\"\"\"\n        return 1005\n\n    # --- 以下两个方法 OrganTypeAgent 不支持，会话不需要状态保存 ---\n\n    async def session_detail(self, user_id: int, session_id: str) -> list:\n        \"\"\"OrganTypeAgent 不进行会话持久化，因此无需实现 session_detail\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n    async def delete_session(self, session_id: str):\n        \"\"\"OrganTypeAgent 不具备持久化能力，因此无需删除会话\"\"\"\n        raise NotImplementedError(\"暂不提供实现.\")\n\n\n# 全局智能体实例\norgan_type_agent = OrganTypeAgent()"
+   },
+   "runs": {
+    "0": "*0|25+1q7*0+z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LnG0dtmidoJ8OSxKOQ5ce2xynBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增线路："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "LrwFdrwsqouu8fxOEqUcm6q9nhh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.1. 实现Service接口"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "T5Gtd3iSDo2veyxrXQScvSjOnZd": {
+   "type": "image",
+   "align": "",
+   "src": "681570441b35b76334a66a1f.webp",
+   "width": 436,
+   "height": 565,
+   "caption": {}
+  },
+  "C8RidNZRRoqTf7xarslcjH9nnjd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.2. Controller"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "EHXpdYHl5omsSHxjepVcvLKAnHn": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.1. IService"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JW3fdD0C4oHTgtxvVD9cefounmd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service;\n\nimport com.itheima.chaincloud.domain.aigc.domain.OrganTypeResponse;\n\npublic interface OrganTypeService {\n\n        /**\n     * 机构类型识别\n     *\n     * @param organInfo 机构信息（包含名称、ID、父级信息等）\n     * @return 机构类型识别结果\n     */\n        OrganTypeResponse identifyOrganType(String organInfo);\n}"
+   },
+   "runs": {
+    "0": "*0|d+8s*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NaIzd3kXto0CiTxMyV5c7YM9nHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IService 的通用模板实现，通过泛型绑定 Repository 和 Entity，自动注入对应的 Neo4j Repository。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+6*0+8*0*2+a*0+3*0*2+6*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UKdhdd1Blo3iTzxtRIxcUYDhnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这是典型的模板方法模式——公共逻辑在父类实现，子类只需指定具体的 Repository 和 Entity 类型即可。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6*0+1b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "D0dmdBQznohN3sxhJwzctTv2n8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发送消息的规则如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NbbZdWjhUoVE8oxprmecmDWxnJg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. shared-spring-eaglemap.yml"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "SV7BdoQXFoU1mUxzYvLckbMIn2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent 不需要绑定任何外部工具，只是一个纯 LLM 分类器，输入机构名称，输出机构类型。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Wd8idyMGtoY2mHxloBwc8SHSn0b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    /**\n     * 机构类型识别 - 根据机构信息判断机构类型（一级、二级、网点）\n     *\n     * @param organInfo 机构信息（包含名称、ID、父级信息等），示例：\n     *                  {\n     *                  \"id\": \"977263044792942657\",\n     *                  \"name\": \"上海浦东直营网点\",\n     *                  \"knownRules\": {\n     *                  \"转运中心\": \"OLT\",\n     *                  \"分拣中心\": \"TLT\",\n     *                  \"营业部\": \"AGENCY\"\n     *                  },\n     *                  \"allowedTypes\": [\"OLT\", \"TLT\", \"AGENCY\", \"UNKNOWN\"]\n     *                  }\n     * @return 机构类型识别结果\n     */\n    @PostMapping(\"/organ/identify-type\")\n    OrganTypeResponse identifyOrganType(@RequestParam(\"organInfo\") String organInfo);"
+   },
+   "runs": {
+    "0": "*0|h+g8*0+2d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BzTpdDFDYoM0A8xgKyDc8iD4nwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限管家的MQ配置是在 /cc/chain-cloud-vm-env/docker-compose/shared/auth/application-test.properties文件中，如下："
+   },
+   "runs": {
+    "0": "*0+c*0*1+25*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Hpo3dkX6woyKspx738EcR6XQn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "🔔如果测试没有数据，需要自行在权限管家中创建相对应的网点、转运中心等数据，进行测试。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "J8pCdDBTpo0sedxXJTQcM61Xnzc": {
+   "type": "image",
+   "align": "",
+   "src": "2f886e6dd23d3d9c549c0b23.webp",
+   "width": 431,
+   "height": 771,
+   "caption": {}
+  },
+  "LDJ8dWt8DoaW1cxl0bncSOMVnfg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxx营业部  →  网点（AGENCY）"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "MtdCdcOFwo3AxyxeUXtco1ZLnsh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.2. 功能实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RKgFduBtcoxgFtxlLX9cikLGnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这里强烈建议将高德地图的ak改成自己的，不要使用默认的，因为使用人多了可能会被封号，将不能正常使用。更改了ak后，要记得重启EagleMap服务docker restart cc-eaglemap"
+   },
+   "runs": {
+    "0": "*0+21*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VZpNd3HXkoRMCQxQr89csgPknRc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.4. shared-spring-redis.yml"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "OFJfdZT5YobjoaxxVIIcgea1nac": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "经纬度是如何计算出来的呢？这里使用的是高德地图的API进行查询的，将中文地址转化为经纬度值，我们是直接调用的高德地图的API吗，不是的，我们是通过EagleMap调用的。"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "QXE6dUh6vo82OCxSGYzcFrRfnWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxx分拣中心 →  二级转运中心 （TLT）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WWzldh82vo5PK9xriEtcl5rgntd": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  redis: #redis的配置\n    port: ${redis.port}\n    host: ${redis.host}\n    password: ${redis.password}"
+   },
+   "runs": {
+    "0": "*0|4+23*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FcOKdiDQKo0djox3iCnckzbznU9": {
+   "type": "sheet",
+   "sheet": "Nf7xs5t8ThNDkmtyVeWc7HeAnch_dIHWh9"
+  },
+  "JkDedQNUcoHzC5xLOx9cwdXDnzg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4. 实现 AIGC 服务（Java端）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "MmrwdihEjo6daVx2Jw4cWDQInSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "com.itheima.ms.web.manager.service.impl.AgencyServiceImpl#parseAgencyVOToDTO"
+   },
+   "runs": {
+    "0": "*0*1+24"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RHrTd5UrkoLQO8xv4DNcMRlAn7e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "扩展性：若有新的机构类型（如转运中心新增层级），只需新建 Entity + Repository + Service + ServiceImpl 四行即可接入"
+   },
+   "runs": {
+    "0": "*0*1+3*0+24"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y6FodKMX9oSIwDxgQj8c8MUwnJd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. chain-cloud-mq"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "OEFIdzWCDoIsZex8lrpcnP67nSc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .OrganTypeAgent import organ_type_agent"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WoHRdcEfmotLQ2x4YKTceWi4nvh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.2. 代码实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AOkZdx861okQ0ExklNmcj3S5nwd": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "机构名称\n    │\n    ├── 以\"转运中心\"结尾 ──→ OLT\n    ├── 以\"分拣中心\"结尾 ──→ TLT\n    ├── 以\"营业部\"结尾   ──→ AGENCY\n    │\n    └── 规则匹配不到\n            │\n            ▼\n        AI识别\n            │\n            ├── 置信度 >= 0.8 且不为 UNKNOWN ──→ 返回识别结果\n            │\n            └── 置信度 < 0.8 或 UNKNOWN ──→ 无法识别，跳过"
+   },
+   "runs": {
+    "0": "*0|d+6h*0+1b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Em6kdCJR4ohGw9x21z7cspm7nad": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3. AgencyService / OLTService / TLTService"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "Fznedi0CGoxU6jx2aNocf6GFnfc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "去重：三种机构类型 CRUD 完全相同，零重复代码"
+   },
+   "runs": {
+    "0": "*0*1+2*0+n"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HxjudHk9voJPs4x1DUFc27fXnBb": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  data:\n    neo4j:\n      database: ${neo4j.database}\n  neo4j:\n    authentication:\n      username: ${neo4j.username}\n      password: ${neo4j.password}\n    uri: ${neo4j.uri}"
+   },
+   "runs": {
+    "0": "*0|8+4e*0+l"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JHaedOUSroyMOYxvacGcFukknGe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.1. 整体流程"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Mb3mdL6OHomVHMxB33Jc8sFqnQd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 AuthMQListener 的并发安全与异常处理"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "ROlvdx9nwoagi6xsJIVc90uRnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Service的代码使用了模板方法 + 泛型的经典组合："
+   },
+   "runs": {
+    "0": "*0+d*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WFXDdggnJoKWnrxHuoFcsIkBnFq": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.2. SDK使用"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "DRisdTMbWocuaTxDMjwcGleLnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【实战延伸】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MB1hddgStoo1VNxnfvKcHSB6nzg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 实现 OrganTypeAgent（Python端）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "N5atdJgHKomfgzxg96ZcSfkjnpe": {
+   "type": "image",
+   "align": "",
+   "src": "c7eaed2931bb9c7bb12102e7.webp",
+   "width": 1272,
+   "height": 629,
+   "caption": {}
+  },
+  "OB25dsZVdobFEPxn0zycIgL8nYg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 问题分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TlLGdNxmboyBUYxx5QQcdvGuned": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的封装逻辑采用hutool工具包中的TreeUtil，参考文档：点击查看"
+   },
+   "runs": {
+    "0": "*0+y*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fwww.hutool.cn%2Fdocs%2F%23%2Fcore%2F%25E8%25AF%25AD%25E8%25A8%2580%25E7%2589%25B9%25E6%2580%25A7%2F%25E6%25A0%2591%25E7%25BB%2593%25E6%259E%2584%2F%25E6%25A0%2591%25E7%25BB%2593%25E6%259E%2584%25E5%25B7%25A5%25E5%2585%25B7-TreeUtil"
+    ]
+   }
+  },
+  "WFqLdsOfVo2dVEx46eUc6fPknn1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够回答物流项目中 MQ 可靠性、数据同步、AI 识别等面试问题"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "DbZ4dgjnkoG15lx65Y1cpeT8nDh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5.1. 树形结构"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "H98Sdlgu5o6VjyxW4vVczm29nGc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 代码结构"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "JvjHd5EWooZiBdxhuucc87Conzr": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 机构管理"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "OQ5zd61PRoUodwxmfKQcS196nYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "📚 说明："
+   },
+   "runs": {
+    "0": "*0+3*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PVWjdi5ZBolzWxxMB5FcWG7fnFd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增-ADD"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "RWVZdluPqosnKkxRo6zclyIlnph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据bid查询"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "WQtjdGr5yoiGEVxtLRVcmlvJnlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 识别机构分类"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QvA9dZxEGoHEY9x8dwic37Cmnod": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以我们需要一种更智能的方式——引入 AI，通过大语言模型来识别机构类型。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "Si06dNuuyoII9BxUuNhcU7YEnle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过学习，希望学生能达成以下目标："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "Tx4Od5zUSoiwDVxFQRtcqZj0n2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "规则优先：先通过名称后缀判断，已有规则能覆盖的机构不走 AI，减少不必要的 AI 调用。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "F2c2dwdp0ohbroxcyzmcbaLBnPd": {
+   "type": "page",
+   "children": [
+    "HOGMdxxvDoP0RYxXj22c26IGnSf",
+    "IY2KdkKoMoCLiRxdFkBc4NTlnkh",
+    "Sz5VdVpOmoAuB6x3uuHcblWjnne",
+    "NO6ddSOGNo52HYxu3Zoc3rt8npc",
+    "WQtjdGr5yoiGEVxtLRVcmlvJnlf",
+    "AAHRdAl8io86djxJYILcxwzxnkg",
+    "LsZ7dITORoX5PtxAcEMc74NBneV",
+    "Y325dj8tFoe3juxFL2QcyG8Mnob",
+    "Si06dNuuyoII9BxUuNhcU7YEnle",
+    "Ubbsd4V0Fo8esJxZhNmc8NHnnqc",
+    "ZdnqdWCAIobxWFxmE0tcECetnlb",
+    "UgNId3P3dodAwbxBkcjcMnNjnqb",
+    "FTNtduI5kotqH0xk48XcW7E2nZb",
+    "AoLUdYTYUoUYrQx0OkvcN85Enkg",
+    "INmmdkNGFopozdxLyuIc0M8AnCg",
+    "FWbWdJ6YTorvEJxlkNpcKE3gn1g",
+    "He8zdUAqTonM0mxlEjZc0hIOncg",
+    "NBbrd4NPOoLIkJxuT6OcdzFInfe",
+    "HU0Ad43MSoBjyaxs5GOcMNQvnJh",
+    "G7QNdnOBvojd0OxdcllcVLzznNg",
+    "Qg7ndYARwofaKVxOnFgcmgazn8d",
+    "XEk0d5304oeH2mxe4i3ckAJ6nKc",
+    "GLYZd23Q3oY3VqxeAXocoaMcnOe",
+    "HSKFdO0FGojFaRxpwIsc5Tivn5b",
+    "Mb3mdL6OHomVHMxB33Jc8sFqnQd",
+    "PaN7daDCcoJUVrxT3kDcvrEXn7c",
+    "Te7MdQ1Bpon3Zfx4nYScuBvwnDc",
+    "DRisdTMbWocuaTxDMjwcGleLnIe",
+    "Rn2SdZ2bWoO3rwxypE1cqWxYn4b",
+    "J4sVd0hfRoKyIBxpTdLcz1denLg",
+    "WFqLdsOfVo2dVEx46eUc6fPknn1",
+    "DwQsdHeyHowUSKxPkIqcABaZnQd",
+    "WtJ1dJY3hoIje6xekusc4HYgnUf",
+    "JvjHd5EWooZiBdxhuucc87Conzr",
+    "AE68dZUTWoSaBCxoAWMc8QhgnWg",
+    "XCNEdWgbpoQec4xO1gOcEk8Pndf",
+    "EOMadSCerozsm9xuDC3cCOmknwe",
+    "Gbw3dOamNoH19ixeFwGc2EVMn3d",
+    "ZAH5dTKxio2BrdxfkiEcUuLpnLh",
+    "EbaPdKOb0orKZHxjObNcV68snyg",
+    "QkTvdCiVKoo7Apxm3Rdc1dwonvd",
+    "BXMvdP3YtotjdixEetkc49ZSnVb",
+    "LnG0dtmidoJ8OSxKOQ5ce2xynBb",
+    "DmbXdknAuoLZAWx7eBHcCPNvndd",
+    "E82yd2HkhoJg5axH1RwcG7mPnge",
+    "WyQDdFNmkofjSNxKFNLci4DOnHb",
+    "H98Sdlgu5o6VjyxW4vVczm29nGc",
+    "MTmid7QcCoS0VExQz4ccFHumnLd",
+    "Dqhjdwasiof5Usxxlfqcvw1Ened",
+    "Jj2adFbktoFkqVxCDN7caZvwnte",
+    "OxzHdTceAoi2UJxTpFDc4RrmnWe",
+    "MFIDdBjm9oSCQqxY0b3c0wQ2nwf",
+    "XcjBd2dvUoymwXx1dF5cmmjunng",
+    "J8pCdDBTpo0sedxXJTQcM61Xnzc",
+    "XEb2ddsWsoK47sx5Xutc6Swjnjb",
+    "EZZtdJd0ZosBM3x6PSIc9MJUnJd",
+    "FcOKdiDQKo0djox3iCnckzbznU9",
+    "Cq0QdQiMhoLUyNxSZlVc8aB8nAf",
+    "KS7ediyQAoqtnhxPt00cZ2LLnVX",
+    "NbbZdWjhUoVE8oxprmecmDWxnJg",
+    "VRIKdXpsyoKldYxBjrScLY7unHc",
+    "Eszyd61aLoiZ3UxPtilckYrHnic",
+    "QxALdOx3uoszbKxME8uc9oW2n7c",
+    "HxjudHk9voJPs4x1DUFc27fXnBb",
+    "FwnedbDUgo2QBAxZgDHcC26hn6g",
+    "B9pFdrhJHowRkBxpZYlclopWnAP",
+    "VZpNd3HXkoRMCQxQr89csgPknRc",
+    "WWzldh82vo5PK9xriEtcl5rgntd",
+    "Y6FodKMX9oSIwDxgQj8c8MUwnJd",
+    "T9XJd6IvvoLMf6xZuI8c4LOcntd",
+    "TmYPd0ChTo30isxHzC6cvWUWnXc",
+    "M9ZjdMBnRoClzaxgHzdcequVnTb",
+    "EjDYdD9Z4oiFpSxK1b3cIeL2nZg",
+    "EHXpdYHl5omsSHxjepVcvLKAnHn",
+    "G77xdnW64o9aqZx056oc6A0hnsH",
+    "D51OdrTJUoZMROxB6kdcnnLKn1V",
+    "FSzHduTBJoQr6sxyBHycBuwCnWc",
+    "WVNsdm2mVoFCByxH868cuyKrnwe",
+    "W19TdoViMoQ5TPxnLYQcRRHSnvf",
+    "Vs7kdXmamo2tAVxpmJUc12FGnuc",
+    "NaIzd3kXto0CiTxMyV5c7YM9nHf",
+    "PDUSdRfcyonU2AxFOJ4cayCPnLe",
+    "Cydcd0mnnoxh1KxMg1jcouN8n2H",
+    "IgL6dln2boSaWyxXn64cltAYnte",
+    "U8STdEIQnosnkZxwfMLcgNj9n5c",
+    "UKdhdd1Blo3iTzxtRIxcUYDhnKd",
+    "Em6kdCJR4ohGw9x21z7cspm7nad",
+    "RS2yd0QGPofgPcxZcdYcNvDxnTg",
+    "OR6LdOtvaonojVxV6A7cJ9Ihnkf",
+    "Pas2d6xsKoidlkxq0sucRnOhnkb",
+    "PnHrdCG0roedOVxt5pGc30L7nEb",
+    "PhIhd26j2oVigtx1UmQcShs1nHs",
+    "HdTqdVMiTo4XQfxh3kucUVo4nic",
+    "CajYdfjtwory8MxaBIzcd0HJnEh",
+    "ICNgdsCRsokCa7xjvBwcV3K8nSg",
+    "Blevd6wUxot9W5x90Zvc9OEKnHL",
+    "ROlvdx9nwoagi6xsJIVc90uRnWd",
+    "Fznedi0CGoxU6jx2aNocf6GFnfc",
+    "RHrTd5UrkoLQO8xv4DNcMRlAn7e",
+    "WPGfdLx4QoktY1xn9Egco2OTnMg",
+    "CVtcdRHSEopLl9xlMhmcvubqnfb",
+    "Xah7dMPFEoTUj7xOEpncimiLn4f",
+    "NwNmdP4gcoJ3bnxvxUHcdiMdnmh",
+    "MiPXd0x6aoMTaQx6sJwcUoYBn4b",
+    "NjCEdmBo7ov18bx6MXRc3a5JnAh",
+    "BzTpdDFDYoM0A8xgKyDc8iD4nwg",
+    "MvwKdcnWfoPvCcx4TfBcOf1On9d",
+    "SNl6dQpQuot0AnxLIJycgPr6noh",
+    "D0dmdBQznohN3sxhJwzctTv2n8b",
+    "VjRDdeu0ToQP7jx455McDbhznKe",
+    "WynPdamMzojaGvxdJUkc9JLpn5b",
+    "KI4Ed3fMFodSnrx4zWbcGr2Gn7g",
+    "S7aUdfZlQo9Zfyxw3w8cjYD4nOg",
+    "QBhhdDwkhomThgxJCCkcFoGcn0b",
+    "OGRdd4RtPoIYGyx2CHpcZI8VnIh",
+    "VzBcd6136ou6QJxoox6cmGnongh",
+    "YiI0dYAs6oVvthxPduZcjEDdnAh",
+    "FPBqdqtRpooAgbxJaWecUQ51nhe",
+    "HluHdIa8Eo1oIoxxCLRcysPYnmh",
+    "QXE6dUh6vo82OCxSGYzcFrRfnWd",
+    "LDJ8dWt8DoaW1cxl0bncSOMVnfg",
+    "QaNXdHVrooU2vGxBbLscKrdGnCb",
+    "GH00dK6IVod4wdxXhurcp9Wdnlb",
+    "TtRsdqPf0o5Yuoxtky4crRIMnyb",
+    "WfFtdQvSOoLzFaxjk94crrNjn4b",
+    "GcHidrkPlom2yGx7jiec7sb0n2c",
+    "Vi3NdrxmIo1iTvxmJbLcpaZbnmf",
+    "YvwTdwMFfooAsHxTUW0cKZ1Vndb",
+    "OcLsdZCqnoJEWzxlhuXcCZeVnEh",
+    "AwvQdZTdao2RkTxpQdmcB8d2nSc",
+    "TbN2dW5Mjo7FMUxZY5Fcr3zUnNg",
+    "OB25dsZVdobFEPxn0zycIgL8nYg",
+    "LIyhdX1I0oJsamx3LxLcioU0nJj",
+    "OoGDd6mOFoEniCxojX3cYrD6nVb",
+    "WQfDdBEc3oyF8YxyzwTcXqmvnBd",
+    "QvA9dZxEGoHEY9x8dwic37Cmnod",
+    "BNu5dMqMDonDQ5xJktcciYrknBc",
+    "UmLwdcJ7SoZc30x5yMec3vKwn3e",
+    "SS0cdUKIgofcIAxb6SGcurWInme",
+    "VIF1d8HQdoENXExILdEcQbmgnEd",
+    "MB1hddgStoo1VNxnfvKcHSB6nzg",
+    "PBxGdPLThohb2Vxy1XGcJjhvndO",
+    "YI1tdDuadoccbRxeb4Hcb8iDnHT",
+    "SV7BdoQXFoU1mUxzYvLckbMIn2g",
+    "VGLbdFi96ovdtrxQe3OcuHIwnwb",
+    "B4ehdD53botT1Hx2hbacnjFynSf",
+    "Zc0Adexg4okfyPxZi2acLPULnLH",
+    "L0vLdQrA4oIt2Fxj7UWcyobgnjh",
+    "OEFIdzWCDoIsZex8lrpcnP67nSc",
+    "FsQgdvyVUoPOjrxkjNbcVCYanah",
+    "NeRSdemciovkbQxkUstcc2ZEnrh",
+    "HxlKdIblhoZp87xxgkJc2igunPc",
+    "Tv4Vd3tyjohUS4xvVYSc10Cinxf",
+    "JkDedQNUcoHzC5xLOx9cwdXDnzg",
+    "KT7Ud7DCgorV7OxWY0VcMKjlnsf",
+    "JW3fdD0C4oHTgtxvVD9cefounmd",
+    "GHF3dGgrhopqHgxSl2mcca1AnCh",
+    "TSJbdTd1IoYUFYxWeNAcTcDynug",
+    "C8RidNZRRoqTf7xarslcjH9nnjd",
+    "VOKFdEcnHoRVboxpxvncb4oZnGb",
+    "BDD4dykTaoDr3ox7clYcHZHTn8e",
+    "Wd8idyMGtoY2mHxloBwc8SHSn0b",
+    "D5IcdhBgTopy8mxUNAXcWESznee",
+    "JIQEdYduvoxqtlx8j61coJDCnic",
+    "CI6udtdjboeSNMxPzLWcVHqknbd",
+    "CEUJdCvaloGT3YxpJROc2i5fnFf",
+    "JHaedOUSroyMOYxvacGcFukknGe",
+    "AOkZdx861okQ0ExklNmcj3S5nwd",
+    "OQ5zd61PRoUodwxmfKQcS196nYg",
+    "YSZzdZol6oStFexEvFRcpIUtnpe",
+    "JjtNdelDGoZflmxsmSDceszgnpb",
+    "WoHRdcEfmotLQ2x4YKTceWi4nvh",
+    "EHd8dF9Qzocop8xzeKscn901ngh",
+    "CoirdDOumo4gFIx3uX6cAaFunPD",
+    "SKKkd3jwIoLWtQxSgrkcKmGXnAc",
+    "T9X2ddFDoos0E9x1uBQcqJH5nbE",
+    "CJaRdqRkJopZJhxk1rGchoQ4ndf",
+    "DBH4dBiBOoM9vGxoUPecrb11nch",
+    "OQX5dZBQVo6gZXx3fj2coUHdnyb",
+    "Tx4Od5zUSoiwDVxFQRtcqZj0n2g",
+    "JqULdc5KDo8ntPxkxuack6iRnch",
+    "UOpzdtw4ZoHqhYxacohcWYmRnse",
+    "R5CGdY4gxo4mA8xwhBjcz1oBnah",
+    "Ow5idly61opF7YxfeErc6JQQn9F",
+    "SFrPdDXHho9jShxcziDcTiPQnJl",
+    "ZxczdPhDxonuZLx4qhLcbuQ6nRf",
+    "RWVZdluPqosnKkxRo6zclyIlnph",
+    "OZqkd5bHfovolfxa7o1cpotHnmd",
+    "LrwFdrwsqouu8fxOEqUcm6q9nhh",
+    "UDwWd6oG2oPu9BxlAIPc2UJunvf",
+    "W9OgdDZJXoYgYMxBpPycwBksngf",
+    "JuaVdW0zto4h22x60nRcU6J5njf",
+    "OCpndUZbzouyHTxkBCrcqQDAnsd",
+    "Tf0ddncnUobEI0xg1ZGcyfBlnIl",
+    "YVIqdlgNboKDNtx5FJbchZNknMe",
+    "S09xdRu2ToZvzExfBzcc4hklnJ7",
+    "M7xVdGxKco3UlXxXEDPcK8EunVd",
+    "BFCMd4VQ8opVEHxw5xOcNPyGn95",
+    "N5atdJgHKomfgzxg96ZcSfkjnpe",
+    "IcvAdWuHzoQLvGxMKMfc57ctnvd",
+    "UWdbdJgx5obojpxB2C9cBlBPnkg",
+    "T5Gtd3iSDo2veyxrXQScvSjOnZd",
+    "DbZ4dgjnkoG15lx65Y1cpeT8nDh",
+    "JvNadkpvGoIpSbxN5JlcTzPEnVb",
+    "Wp7RdWcT6oL5EXxq08ScLaQVnqb",
+    "AV0Nd0E4hoTVr4xosXacPxmonWc",
+    "XAp5daB1toST4MxhTQNcg6ZcnZd",
+    "MtdCdcOFwo3AxyxeUXtco1ZLnsh",
+    "TlLGdNxmboyBUYxx5QQcdvGuned",
+    "LQ4udKDKmokwdKxGVRLcMTCsnEd",
+    "HIrpdAEq8octgRxOAejcH0ZrnNd",
+    "K82kdoIMPonDBvx515HcX6bGnJ0",
+    "AVFndOyCsowr84x5bXHc8jLknle",
+    "QDAWdEC6IoI6WQx0NCtcAmQ8nnd",
+    "SnCYdQjA7o4OaeximC3c5OsdnUf",
+    "Hpo3dkX6woyKspx738EcR6XQn4d",
+    "F8M4dUnKNoKk6fxJ4gGcxlLRnth",
+    "JqJSdHPn5orcTZxQRvLcEvDjnQh",
+    "RLxad3mQEohvVBxtSIhcTGztnVc",
+    "OFJfdZT5YobjoaxxVIIcgea1nac",
+    "KapWdfo8zoC0DwxbyOXcnDbSnff",
+    "Go3Ud2GKPoq35cx92MvcsZ2qn7f",
+    "RO6IdrRPsoLGayxf2hMcrPORnYb",
+    "EZypdj65jo5ziFxdVMkcVZsjnKh",
+    "RKgFduBtcoxgFtxlLX9cikLGnke",
+    "LTYxdTgQPoUgnSxSRo3c4KDvnOb",
+    "WSdDdmdHYopOmhx4VHLcdnPanhd",
+    "CLBIdjba8oLA91xznQQcgshKnyg",
+    "WFXDdggnJoKWnrxHuoFcsIkBnFq",
+    "A4IpdB9CsoVNzSxCfbdcNAIfnsc",
+    "MSnAdzM8roCXsCxzIOgcy28TnQc",
+    "Eyk5dB1zCoMyqFxDzgNck60dnic",
+    "O0dSdFLGvoN0gkxxu88c6eLrnNh",
+    "MmrwdihEjo6daVx2Jw4cWDQInSd",
+    "S0D4dgeIGo1w8Zx0SmxcTd4hnGg",
+    "YkWTdN4oFocGzQxMHbdc2ozunfe",
+    "WV1Pd95DJo1UyHxm5BGcP5lPnIc",
+    "XNmAdLzXSoQeOpxo7BpcEgndnoL",
+    "ZHXEd453wo2EV1xsX3RckNlfnOg",
+    "OtLLd3cJmoqrUNxjI5zcOSyUnvg",
+    "IDEXdRrszoX9tvx3I7ychKK2n3f",
+    "QDGrdVXS6oAlmWx9yhyclqJ3nXf",
+    "ChsSdHAMuoaG4zxNmZXcrZg5nJb",
+    "EmRkdoyt4ovOjAxNLGgczX2FnBF",
+    "XuqxdDz40oXb4OxWhPkcUWQtnyh",
+    "JRm2dv6HTooCBfxEXIFcQmt7nns",
+    "CLVFdG4ycoTBnExociJcM2yjnef",
+    "QAR1d3TAXox23Ux8xpdc84RonLc",
+    "BHssdFgTqopOAkxdcDOcnPwQnUg",
+    "Pgy6d3c9yo6bsDx31lnc9Ss4nBc",
+    "HTfxduzcVowuUBxhUv3cpmK3nYd",
+    "WmB3dHRPBoJ49jx6f6ycxDoonFh",
+    "QMPbd3EG0oROTVxbGbncIvzKnwe",
+    "RdORdQ7f0ohk1Bxz1llc2JQ2nnh"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap06-路线规划(二)：机构管理微服务"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "UmLwdcJ7SoZc30x5yMec3vKwn3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI识别机构的整体架构如下："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CLBIdjba8oLA91xznQQcgshKnyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "申请时注意【服务平台】选项，需要申请【Web端(JS API)】和【Web服务】的key。"
+   },
+   "runs": {
+    "0": "*0*1+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JqULdc5KDo8ntPxkxuack6iRnch": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI兜底：规则无法识别的机构（如\"上海浦东直营网点\"）交给 AI 判断。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MiPXd0x6aoMTaQx6sJwcUoYBn4b": {
+   "type": "image",
+   "align": "left",
+   "src": "d44bb19330b9acff4389c8ae.webp",
+   "width": 390,
+   "height": 454,
+   "caption": {}
+  },
+  "JqJSdHPn5orcTZxQRvLcEvDjnQh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后台系统中可以对机构数据进行编辑，主要是填充一些属性数据，例如：经纬度、详细地址。如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "OR6LdOtvaonojVxV6A7cJ9Ihnkf": {
+   "type": "sheet",
+   "sheet": "Nf7xs5t8ThNDkmtyVeWc7HeAnch_z86fpX"
+  },
+  "WynPdamMzojaGvxdJUkc9JLpn5b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "type表示变更的对象，比如组织：ORG "
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "XcjBd2dvUoymwXx1dF5cmmjunng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "domain定义是在："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "K82kdoIMPonDBvx515HcX6bGnJ0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据类似这样："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "KapWdfo8zoC0DwxbyOXcnDbSnff": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6.1. EagleMap介绍"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "HIrpdAEq8octgRxOAejcH0ZrnNd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    @Override\n    public String findAllTree() {\n        var organList = this.findAll(null);\n        if (CollUtil.isEmpty(organList)) {\n            return \"\";\n        }\n\n        //构造树结构\n        var treeNodes = TreeUtil.build(organList, 0L,\n                (organDTO, tree) -> {\n                    tree.setId(organDTO.getId());\n                    tree.setParentId(organDTO.getParentId());\n                    tree.putAll(BeanUtil.beanToMap(organDTO));\n                    tree.remove(\"bid\");\n                });\n\n        try {\n            return this.objectMapper.writeValueAsString(treeNodes);\n        } catch (Exception e) {\n            throw new CCException(\"序列化json出错！\", e);\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|l+j5*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JuaVdW0zto4h22x60nRcU6J5njf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面对于OrganRepository接口进行实现："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LIyhdX1I0oJsamx3LxLcioU0nJj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面机构同步的功能中，我们通过 AuthMQListener.resolveOrganType() 方法来识别机构类型，实现如下："
+   },
+   "runs": {
+    "0": "*0+h*0*1+x*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T9X2ddFDoos0E9x1uBQcqJH5nbE": {
+   "type": "image",
+   "align": "",
+   "src": "1e45f33e322ec4c7ec2800f6.webp",
+   "width": 772,
+   "height": 445,
+   "caption": {}
+  },
+  "Z87tdfhn8oFtnbxFJpHc3DICnWd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如：{\"type\":\"ORG\",\"content\":[{\"managerId\":\"1\",\"parentId\":\"0\",\"name\":\"测试组织\",\"id\":\"973902113476182273\",\"status\":true}],\"operation\":\"UPDATE\"}"
+   },
+   "runs": {
+    "0": "*0+3s"
+   },
+   "styles": {}
+  },
+  "AV0Nd0E4hoTVr4xosXacPxmonWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要组成树形结构，就需要将数据中的parentId指向父节点的id，就可以组成一颗树，如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "BXMvdP3YtotjdixEetkc49ZSnVb": {
+   "type": "image",
+   "align": "",
+   "src": "cbdc9ea2a0716b6d95a231a3.webp",
+   "width": 1890,
+   "height": 779,
+   "caption": {}
+  },
+  "D5IcdhBgTopy8mxUNAXcWESznee": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.4. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HSKFdO0FGojFaRxpwIsc5Tivn5b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够基于 MQ 监听器实现跨系统机构数据同步"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Jj2adFbktoFkqVxCDN7caZvwnte": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "com.itheima\n├── TransportApplication.java                 -- Spring Boot 启动类\n└── ms.transport\n    ├── controller/                           -- REST 控制器层\n    │   ├── TransportLineController.java      -- 路线 CRUD + 最短路径/最低成本/调度策略查询\n    │   ├── OrganController.java              -- 机构（网点/转运中心）查询、更新、树形结构\n    │   ├── CostConfigurationController.java  -- 成本配置查询与保存\n    │   └── DispatchConfigurationController.java -- 调度配置查询与保存\n    │\n    ├── service/                              -- 服务接口\n    │   ├── IService.java                     -- 基础 CRUD 接口（通用模板）\n    │   ├── TransportLineService.java         -- 路线业务（新增/更新/删除/分页/最短/最低成本路径）\n    │   ├── OrganService.java                 -- 机构查询（按 bid、列表、全部、树）\n    │   ├── AgencyService.java                -- 网点服务接口\n    │   ├── OLTService.java                   -- 一级转运中心服务接口\n    │   ├── TLTService.java                   -- 二级转运中心服务接口\n    │   ├── CostConfigurationService.java     -- 成本配置服务接口\n    │   └── DispatchConfigurationService.java -- 调度配置服务接口\n    │\n    │── service/impl/                         -- 服务实现\n    │   ├── ServiceImpl.java                  -- IService 通用实现（MyBatis-Plus 风格的 Neo4j 基础操作）\n    │   ├── AgencyServiceImpl.java            -- 网点操作实现\n    │   ├── OLTServiceImpl.java              -- 一级转运中心实现\n    │   ├── TLTServiceImpl.java              -- 二级转运中心实现\n    │   ├── CostConfigurationServiceImpl.java -- 成本配置（Redis 缓存）\n    │   └── DispatchConfigurationServiceImpl.java -- 调度配置（Redis 缓存）\n    │\n    ├── entity/                               -- 实体\n    │   ├── line/\n    │   │   └── TransportLine.java            -- 运输路线（普通 POJO：id, cost, distance, time, start/endOrganId）\n    │   └── node/                             -- Neo4j 图节点\n    │       ├── BaseEntity.java               -- 抽象基类（@Id @GeneratedValue, bid, name, location(Point), status）\n    │       ├── AgencyEntity.java             -- 网点节点 (@Node(\"AGENCY\"))\n    │       ├── OLTEntity.java               -- 一级转运中心节点 (@Node(\"OLT\"))\n    │       └── TLTEntity.java               -- 二级转运中心节点 (@Node(\"TLT\"))\n    │\n    ├── repository/                           -- 持久层\n    │   ├── BaseRepository.java               -- Neo4j 通用 Repository（findByBid, deleteByBid）\n    │   ├── AgencyRepository.java             -- 网点 Neo4j Repository\n    │   ├── OLTRepository.java               -- 一级转运中心 Repository\n    │   ├── TLTRepository.java               -- 二级转运中心 Repository\n    │   └── TransportLineRepository.java      -- 路线查询接口（Cypher：最短路径、成本最低路径、分页等）\n    │\n    ├── enums/\n    │   ├── OrganTypeEnum.java                -- 机构类型：OLT(1)、TLT(2)、AGENCY(3)\n    │   ├── TransportLineEnum.java            -- 路线类型：干线/支线/接驳路线/专线/临时线路\n    │   └── ExceptionEnum.java               -- 异常枚举\n    │\n    ├── mq/\n    │   └── AuthMQListener.java              -- RabbitMQ 监听器（接收权限管家变更消息，TODO 待完善）\n    │\n    └── utils/\n        ├── OrganServiceFactory.java          -- 工厂模式：根据 type 获取对应 Service Bean\n        ├── OrganUtils.java                   -- 机构 DTO <-> Entity 转换\n        ├── TransportLineUtils.java           -- 路线 DTO <-> Entity 转换\n        ├── DistanceCalculator.java           -- 距离计算工具\n        └── TransportLineRepositoryImpl.java  -- (Neo4j Driver 手动实现) 路线 Cypher 查询"
+   },
+   "runs": {
+    "0": "*0|1k+2d2*0+29"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EOMadSCerozsm9xuDC3cCOmknwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在后台系统中，对于机构的基本信息进行维护，例如：机构地址、机构负责人、联系电话等。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "HOGMdxxvDoP0RYxXj22c26IGnSf": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课程安排"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "HxlKdIblhoZp87xxgkJc2igunPc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.4. 接口测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "R5CGdY4gxo4mA8xwhBjcz1oBnah": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "UNKNOWN 过滤：AI 明确表示无法识别时，不强行归属。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "S09xdRu2ToZvzExfBzcc4hklnJ7": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.4. 整合测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "WfFtdQvSOoLzFaxjk94crrNjn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将Neo4j中的数据全部删除：MATCH (n) DETACH DELETE n"
+   },
+   "runs": {
+    "0": "*0+f*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EZypdj65jo5ziFxdVMkcVZsjnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前EagleMap已经部署安装在101机器中，配置文件所在的位置：/cc/chain-cloud-vm-env/docker-compose/shared/eaglemap/application.yml"
+   },
+   "runs": {
+    "0": "*0+y*0*1+1x"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FwnedbDUgo2QBAxZgDHcC26hn6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的参数值在chain-cloud-ms-transport.properties文件中："
+   },
+   "runs": {
+    "0": "*0+7*0*1+z*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NeRSdemciovkbQxkUstcc2ZEnrh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from agent.BaseAgent import BaseAgent\nfrom agent.risk import risk_control_agent, refresh_token_risk_control_agent\nfrom agent.carriage import compute_carriage_agent\nfrom agent.categorie import parcel_item_check_agent\nfrom agent.transport import organ_type_agent\n\n# 智能体id 与 对应的智能体实例\nAGENTS: dict[int, BaseAgent] = {\n    risk_control_agent.id(): risk_control_agent,  # 1001\n    refresh_token_risk_control_agent.id(): refresh_token_risk_control_agent,  # 1002\n    compute_carriage_agent.id(): compute_carriage_agent, # 1003\n    parcel_item_check_agent.id(): parcel_item_check_agent,  # 1004\n    organ_type_agent.id(): organ_type_agent #  1005\n}"
+   },
+   "runs": {
+    "0": "*0|d+hr*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ow5idly61opF7YxfeErc6JQQn9F": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "异常保护：AI 服务超时、报错等异常情况下，不影响主流程。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "W9OgdDZJXoYgYMxBpPycwBksngf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.2. 实现Repository接口"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "JjtNdelDGoZflmxsmSDceszgnpb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI 模型给出的置信度低（比如 0.3），说明模型自己也很犹豫，此时直接采纳可能导致错误分类，不如放弃本次识别，将问题暴露给日志或后续的人工审核流程"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "RLxad3mQEohvVBxtSIhcTGztnVc": {
+   "type": "image",
+   "align": "",
+   "src": "9b0ce98c3b0c54c588fdf8e6.webp",
+   "width": 1612,
+   "height": 550,
+   "caption": {}
+  },
+  "VOKFdEcnHoRVboxpxvncb4oZnGb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.controller;\n\nimport com.itheima.ms.aigc.service.OrganTypeService;\nimport com.itheima.chaincloud.domain.aigc.domain.OrganTypeResponse;\nimport io.swagger.annotations.Api;\nimport io.swagger.annotations.ApiOperation;\nimport io.swagger.annotations.ApiParam;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.web.bind.annotation.PostMapping;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RequestParam;\nimport org.springframework.web.bind.annotation.RestController;\n\n@Slf4j\n@RestController\n@Api(tags = \"AI 机构类型识别接口\")\n@RequestMapping(\"/aigc/organ\")\n@RequiredArgsConstructor\npublic class OrganTypeAgentController {\n\n    private final OrganTypeService organTypeService;\n\n    /**\n     * 机构类型识别\n     *\n     * @param organInfo 机构信息（包含名称、ID、父级信息等），示例：\n     * <pre>\n     * {\n     *   \"name\": \"上海浦东直营网点\",\n     *   \"id\": \"977263044792942657\",\n     *   \"parentId\": \"973902113476182273\",\n     *   \"operation\": \"UPDATE\",\n     *   \"status\": true,\n     *   \"knownRules\": {\n     *     \"转运中心\": \"OLT\",\n     *     \"分拣中心\": \"TLT\",\n     *     \"营业部\": \"AGENCY\"\n     *   },\n     *   \"allowedTypes\": [\"OLT\", \"TLT\", \"AGENCY\", \"UNKNOWN\"]\n     * }\n     * </pre>\n     * @return 机构类型识别结果\n     */\n    @PostMapping(\"/identify-type\")\n    @ApiOperation(\"机构类型识别 - 根据机构信息判断机构类型（一级、二级、网点）\")\n    public OrganTypeResponse identifyOrganType(\n            @ApiParam(\"机构信息\") @RequestParam(\"organInfo\") String organInfo) {\n        return organTypeService.identifyOrganType(organInfo);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1e+17x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Cq0QdQiMhoLUyNxSZlVc8aB8nAf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. shared-spring-rabbitmq.yml"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "EHd8dF9Qzocop8xzeKscn901ngh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "    private final AIGCFeign aigcFeign;\n\n    private OrganTypeEnum resolveOrganType(AuthOrgContent content) {\n        var name = content.getName();\n        if (StrUtil.endWith(name, \"转运中心\")) {\n            return OrganTypeEnum.OLT;\n        }\n        if (StrUtil.endWith(name, \"分拣中心\")) {\n            return OrganTypeEnum.TLT;\n        }\n        if (StrUtil.endWith(name, \"营业部\")) {\n            return OrganTypeEnum.AGENCY;\n        }\n\n        // AI兜底识别\n        return this.resolveOrganTypeByAI(content);\n    }\n\n    private OrganTypeEnum resolveOrganTypeByAI(AuthOrgContent content) {\n        try {\n            var organTypeResponse = aigcFeign.identifyOrganType(content.getName());\n            if (organTypeResponse == null) {\n                log.warn(\"AI服务返回空结果，bid={}, name={}\", content.getId(), content.getName());\n                return null;\n            }\n            var confidenceThreshold = 0.8;\n            if (organTypeResponse.getConfidence() < confidenceThreshold) {\n                log.warn(\"AI识别置信度低于阈值，置信度：{}，bid={}, name={}, organTypeResponse={}\", organTypeResponse.getConfidence(), content.getId(), content.getName(), organTypeResponse);\n                return null;\n            }\n            var organType = organTypeResponse.getOrganType();\n            if (StrUtil.equalsIgnoreCase(\"UNKNOWN\", organType)) {\n                log.warn(\"AI返回未知机构类型：{}\", organTypeResponse);\n                return null;\n            }\n            return OrganTypeEnum.valueOf(organType);\n        } catch (Exception e) {\n            log.error(\"调用AI机构类型识别服务失败，bid={}, name={}\", content.getId(), content.getName(), e);\n        }\n        return null;\n    }"
+   },
+   "runs": {
+    "0": "*0|14+19h*0+5"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MFIDdBjm9oSCQqxY0b3c0wQ2nwf": {
+   "type": "image",
+   "align": "",
+   "src": "7a26c97de0a55486cfcb1082.webp",
+   "width": 425,
+   "height": 671,
+   "caption": {}
+  },
+  "MTmid7QcCoS0VExQz4ccFHumnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线规划的相关代码是在chain-cloud-ms-transport-service模块下。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+w*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WtJ1dJY3hoIje6xekusc4HYgnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于运输路线规划，总的需求有两个，一个是机构管理，一个是路线管理。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "CkVkdwFlAoKzCGxPpnFc6v0Enbh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除-DEL"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "NBbrd4NPOoLIkJxuT6OcdzFInfe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Hutool TreeUtil 构建树形结构的方法"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "PDUSdRfcyonU2AxFOJ4cayCPnLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关键实现细节："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "SKKkd3jwIoLWtQxSgrkcKmGXnAc": {
+   "type": "image",
+   "align": "",
+   "src": "b85dd3069951e155bca1b0b6.webp",
+   "width": 636,
+   "height": 527,
+   "caption": {}
+  },
+  "SS0cdUKIgofcIAxb6SGcurWInme": {
+   "type": "image",
+   "align": "",
+   "src": "fc738812dbd84db1b7a36b4b.webp",
+   "width": 1024,
+   "height": 1536,
+   "caption": {}
+  },
+  "U8STdEIQnosnkZxwfMLcgNj9n5c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "deleteByBid: 委托 repository.deleteByBid(bid)，返回是否删除成功（> 0）"
+   },
+   "runs": {
+    "0": "*0*1+b*0+5*0*1+r*0+a*0*1+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WSdDdmdHYopOmhx4VHLcdnPanhd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "web API的申请：https://lbs.amap.com/dev/key"
+   },
+   "runs": {
+    "0": "*0*1+b*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Flbs.amap.com%2Fdev%2Fkey"
+    ]
+   }
+  },
+  "Y325dj8tFoe3juxFL2QcyG8Mnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天是路线规划业务模块的第二章。课程将带领学生深入理解物流机构管理业务，完成基于 MQ 的机构数据同步，并引入 AI 实现智能机构类型识别。"
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "ZAH5dTKxio2BrdxfkiEcUuLpnLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中，机构的基本信息是存储到Neo4j中的。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "TmYPd0ChTo30isxHzC6cvWUWnXc": {
+   "type": "image",
+   "align": "",
+   "src": "8173ab79ef5d32fa1b8a863f.png",
+   "width": 310,
+   "height": 307,
+   "caption": {}
+  },
+  "VGLbdFi96ovdtrxQe3OcuHIwnwb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.1. 系统提示词"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "OxzHdTceAoi2UJxTpFDc4RrmnWe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Feign接口定义："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "BNu5dMqMDonDQ5xJktcciYrknBc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 架构设计"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "CI6udtdjboeSNMxPzLWcVHqknbd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5. 集成到机构同步流程"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "DBH4dBiBOoM9vGxoUPecrb11nch": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.4. 总结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BFCMd4VQ8opVEHxw5xOcNPyGn95": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试时，由于部分Service还没有实现，会导致启动报错，所以需要将报错Controller中的@RestController注释掉。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "XEk0d5304oeH2mxe4i3ckAJ6nKc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解规则优先 + AI 兜底的双阶段架构设计与置信度阈值策略"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "OQX5dZBQVo6gZXx3fj2coUHdnyb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "集成的几个关键点："
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Pas2d6xsKoidlkxq0sucRnOhnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么接口是空的？因为这三个机构类型共享完全相同的 CRUD 逻辑，差异仅在于实体类型和 Neo4j 节点标签不同，通过 ServiceImpl<T, R> 泛型机制即可自动满足，无需额外定义方法。"
+   },
+   "runs": {
+    "0": "*0+1p*0*1+h*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QaNXdHVrooU2vGxBbLscKrdGnCb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 具体实现"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "XEb2ddsWsoK47sx5Xutc6Swjnjb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 配置文件"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ZxczdPhDxonuZLx4qhLcbuQ6nRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "按照业务系统的需求，会通过bid查询机构，无需指定type，也就是说，无论是网点还是一级转运中心，或二级转运中心，都要看作是机构，需要实现两个查询方法："
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "WVNsdm2mVoFCByxH868cuyKrnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本质上是仿 MyBatis-Plus IService 的设计模式，只不过操作对象是 Neo4j 图节点而非 MySQL 表。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+8*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Eszyd61aLoiZ3UxPtilckYrHnic": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "eagle:\n  host: 192.168.150.101 #EagleMap服务地址\n  port: 8484 #EagleMap服务端口\n  timeout: 20000 #http请求的超时时间"
+   },
+   "runs": {
+    "0": "*0|3+20*0+t"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DmbXdknAuoLZAWx7eBHcCPNvndd": {
+   "type": "image",
+   "align": "",
+   "src": "358fc46673473e8d31e2c4c5.webp",
+   "width": 598,
+   "height": 498,
+   "caption": {}
+  },
+  "G7QNdnOBvojd0OxdcllcVLzznNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Python Agent（OrganTypeAgent）的创建与注册流程"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "OCpndUZbzouyHTxkBCrcqQDAnsd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.repository.impl;\n\nimport cn.hutool.core.bean.BeanUtil;\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.core.collection.ListUtil;\nimport cn.hutool.core.util.ObjectUtil;\nimport cn.hutool.core.util.StrUtil;\nimport com.itheima.chaincloud.domain.transport.domain.OrganDTO;\nimport com.itheima.ms.transport.enums.OrganTypeEnum;\nimport com.itheima.ms.transport.repository.OrganRepository;\nimport lombok.RequiredArgsConstructor;\nimport org.neo4j.driver.internal.InternalPoint2D;\nimport org.springframework.data.neo4j.core.Neo4jClient;\nimport org.springframework.stereotype.Component;\n\nimport java.util.List;\n\n@Component\n@RequiredArgsConstructor\npublic class OrganRepositoryImpl implements OrganRepository {\n\n    private final Neo4jClient neo4jClient;\n\n    @Override\n    public OrganDTO findByBid(Long bid) {\n        var cypherQuery = StrUtil.format(\"\"\"\n                MATCH (n)\n                WHERE n.bid = {}\n                RETURN n\"\"\", bid);\n        return CollUtil.getFirst(executeQuery(cypherQuery));\n    }\n\n    @Override\n    public List<OrganDTO> findByBids(List<Long> bids) {\n        var cypherQuery = StrUtil.format(\"\"\"\n                MATCH (n)\n                WHERE n.bid in {}\n                RETURN n\"\"\", bids);\n        return executeQuery(cypherQuery);\n    }\n\n    @Override\n    public List<OrganDTO> findAll(String name) {\n        name = StrUtil.removeAll(name, '\\'', '\"');\n        var cypherQuery = StrUtil.isEmpty(name) ?\n                \"MATCH (n) RETURN n\" :\n                StrUtil.format(\"MATCH (n) WHERE n.name CONTAINS '{}' RETURN n\", name);\n        return executeQuery(cypherQuery);\n    }\n\n    private List<OrganDTO> executeQuery(String cypherQuery) {\n        return ListUtil.toList(this.neo4jClient.query(cypherQuery)\n                .fetchAs(OrganDTO.class)\n                .mappedBy((typeSystem, record) -> {\n                    var map = record.get(\"n\").asMap();\n                    var organDTO = BeanUtil.toBean(map, OrganDTO.class);\n                    var location = (InternalPoint2D) map.get(\"location\");\n                    if (ObjectUtil.isNotEmpty(location)) {\n                        organDTO.setLongitude(location.x());\n                        organDTO.setLatitude(location.y());\n                    }\n                    var type = CollUtil.getFirst(record.get(\"n\").asNode().labels());\n                    organDTO.setType(OrganTypeEnum.valueOf(type).getCode());\n                    return organDTO;\n                }).all());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1u+1xo*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PBxGdPLThohb2Vxy1XGcJjhvndO": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在 chain-cloud-agent-server 中创建机构类型识别的 Agent。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+o*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YvwTdwMFfooAsHxTUW0cKZ1Vndb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到对应的Neo4j中已经有数据："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Zc0Adexg4okfyPxZi2acLPULnLH": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3.2. 代码实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HU0Ad43MSoBjyaxs5GOcMNQvnJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【AI 开发】"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NO6ddSOGNo52HYxu3Zoc3rt8npc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构数据与权限管家同步"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "OGRdd4RtPoIYGyx2CHpcZI8VnIh": {
+   "type": "image",
+   "align": "",
+   "src": "567278c5a2e871ba7fe0392a.webp",
+   "width": 1054,
+   "height": 611,
+   "caption": {}
+  },
+  "Rn2SdZ2bWoO3rwxypE1cqWxYn4b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够独立阅读 AgencyController 的管理端代码"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "S7aUdfZlQo9Zfyxw3w8cjYD4nOg": {
+   "type": "bullet",
+   "children": [
+    "PVWjdi5ZBolzWxxMB5FcWG7fnFd",
+    "Deeid4Xhkod4OcxjDMYc4AjAnVg",
+    "CkVkdwFlAoKzCGxPpnFc6v0Enbh"
+   ],
+   "align": "",
+   "text": {
+    "0": "operation类型列表"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UgNId3P3dodAwbxBkcjcMnNjnqb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握机构数据从权限管家到 Neo4j 的同步流程与规范"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "VjRDdeu0ToQP7jx455McDbhznKe": {
+   "type": "bullet",
+   "children": [
+    "Z87tdfhn8oFtnbxFJpHc3DICnWd"
+   ],
+   "align": "",
+   "text": {
+    "0": "消息为json字符串"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Dqhjdwasiof5Usxxlfqcvw1Ened": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码结构如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "IgL6dln2boSaWyxXn64cltAYnte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "update: 先 findByBid 查询已有数据，再用 BeanUtil.copyProperties 做非空覆盖（忽略 id/bid 字段），最后 save 合并写入"
+   },
+   "runs": {
+    "0": "*0*1+6*0+4*0*1+9*0+b*0*1+n*0+2*0*2+4*0+4*0*1+2*0+1*0*1+3*0+8*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KS7ediyQAoqtnhxPt00cZ2LLnVX": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "#rabbitmq的基础配置\nspring:\n  rabbitmq: #mq的配置\n    host: 192.168.150.101\n    port: 5672\n    username: cc\n    password: cc123\n    virtual-host: /dispatch\n    publisher-confirm-type: correlated #发送消息的异步回调，记录消息是否发送成功\n    publisher-returns: true #开启publish-return功能，消息到达交换机，但是没有到达对列\n    template:\n      mandatory: true #消息路由失败时的策略, true: 调用ReturnCallback, false：丢弃消息\n    listener:\n      simple:\n        acknowledge-mode: auto #，出现异常时返回nack，消息回滚到mq；没有异常，返回ack\n        retry:\n          enabled: true # 开启消费者失败重试\n          initial-interval: 1000 # 初始的失败等待时长为1秒\n          multiplier: 1 # 失败的等待时长倍数，下次等待时长 = multiplier * last-interval\n          max-attempts: 3 # 最大重试次数\n          stateless: true # true无状态；false有状态。如果业务中包含事务，这里改为false"
+   },
+   "runs": {
+    "0": "*0|k+i8*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OcLsdZCqnoJEWzxlhuXcCZeVnEh": {
+   "type": "image",
+   "align": "",
+   "src": "64bdd31fd7b3d37124c16244.webp",
+   "width": 809,
+   "height": 419,
+   "caption": {}
+  },
+  "TtRsdqPf0o5Yuoxtky4crRIMnyb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 测试机构同步"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZdnqdWCAIobxWFxmE0tcECetnlb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解运输路线规划中机构管理与线路管理的核心需求"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Deeid4Xhkod4OcxjDMYc4AjAnVg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改-UPDATE"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "FTNtduI5kotqH0xk48XcW7E2nZb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解规则优先 + AI 兜底的机构类型识别架构设计"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "AAHRdAl8io86djxJYILcxwzxnkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构管理业务功能的实现"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EbaPdKOb0orKZHxjObNcV68snyg": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 线路管理"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Blevd6wUxot9W5x90Zvc9OEKnHL": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.5. 总结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MSnAdzM8roCXsCxzIOgcy28TnQc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://eaglemap.itheima.net/#/zh-cn/sdk"
+   },
+   "runs": {
+    "0": "*0*1+14"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Feaglemap.itheima.net%2F%23%2Fzh-cn%2Fsdk"
+    ]
+   }
+  },
+  "E82yd2HkhoJg5axH1RwcG7mPnge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要说明的是，一个完整的运输路线是由多个转运节点组合完成的，并且每一个转运路线都是双向往返的，也就是A与B节点之间的路线必须是成对创建的。"
+   },
+   "runs": {
+    "0": "*0+15*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LTYxdTgQPoUgnSxSRo3c4KDvnOb": {
+   "type": "image",
+   "align": "",
+   "src": "bf91173b3784660039a968d9.webp",
+   "width": 741,
+   "height": 463,
+   "caption": {}
+  },
+  "PhIhd26j2oVigtx1UmQcShs1nHs": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个实现类结构完全一致，以 AgencyServiceImpl 为例："
+   },
+   "runs": {
+    "0": "*0+e*0*1+h*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CVtcdRHSEopLl9xlMhmcvubqnfb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 机构同步"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "OoGDd6mOFoEniCxojX3cYrD6nVb": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "名称以\"转运中心\"结尾 → OLT（一级转运中心）\n名称以\"分拣中心\"结尾 → TLT（二级转运中心）\n名称以\"营业部\"结尾   → AGENCY（网点）\n其他                 → 无法识别，跳过"
+   },
+   "runs": {
+    "0": "*0|3+26*0+s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XAp5daB1toST4MxhTQNcg6ZcnZd": {
+   "type": "image",
+   "align": "",
+   "src": "a8aa6cdb178630aefb0e6618.webp",
+   "width": 497,
+   "height": 445,
+   "caption": {}
+  },
+  "CEUJdCvaloGT3YxpJROc2i5fnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造 AuthMQListener.resolveOrganType()，采用 规则优先 + AI兜底 的策略。先尝试原有的后缀匹配，匹配不到时交给 AI 识别。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+x*0+4*0*2+b*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KT7Ud7DCgorV7OxWY0VcMKjlnsf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.1. Service"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "M9ZjdMBnRoClzaxgHzdcequVnTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的设计使用，参考文档：chain-cloud-mq"
+   },
+   "runs": {
+    "0": "*0+d*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fncnras7pzxy3.feishu.cn%2Fwiki%2FHD5JwznwUiVOJWktEvfcMrJDnVb"
+    ]
+   }
+  },
+  "AwvQdZTdao2RkTxpQdmcB8d2nSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同理可以测试更新、删除操作。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "CajYdfjtwory8MxaBIzcd0HJnEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "类体全部为空，所有 CRUD 能力来自父类 ServiceImpl。这是一种 \"零代码\"子类——继承关系自动装配了："
+   },
+   "runs": {
+    "0": "*0+m*0*1+b*0+6*0*2+7*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "D51OdrTJUoZMROxB6kdcnnLKn1V": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一个泛型模板接口，定义了所有 Neo4j 图节点实体通用的 4 个基本操作："
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IY2KdkKoMoCLiRxdFkBc4NTlnkh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线规划业务需求分析"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "QBhhdDwkhomThgxJCCkcFoGcn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，对应的在chain-cloud-ms-transport.properties中配置相同的交换机："
+   },
+   "runs": {
+    "0": "*0+7*0*1+z*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QxALdOx3uoszbKxME8uc9oW2n7c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.3. shared-spring-neo4j.yml"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "RS2yd0QGPofgPcxZcdYcNvDxnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三个接口均完全空实现，仅通过泛型绑定各自的实体类型："
+   },
+   "runs": {
+    "0": "*0+5*0*1+5*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AVFndOyCsowr84x5bXHc8jLknle": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "[\n    {\n        \"id\": \"1012438698496623009\",\n        \"parentId\": \"0\",\n        \"name\": \"上海市转运中心\",\n        \"type\": 1,\n        \"phone\": null,\n        \"address\": null,\n        \"latitude\": null,\n        \"longitude\": null,\n        \"managerName\": null,\n        \"extra\": null,\n        \"status\": true,\n        \"children\": [\n            {\n                \"id\": \"1012479939628238305\",\n                \"parentId\": \"1012438698496623009\",\n                \"name\": \"浦东区分拣中心\",\n                \"type\": 2,\n                \"phone\": null,\n                \"address\": null,\n                \"latitude\": null,\n                \"longitude\": null,\n                \"managerName\": null,\n                \"extra\": null,\n                \"status\": true\n            }\n        ]\n    },\n    {\n        \"id\": \"1012479716659037537\",\n        \"parentId\": \"0\",\n        \"name\": \"北京市转运中心\",\n        \"type\": 1,\n        \"phone\": null,\n        \"address\": null,\n        \"latitude\": null,\n        \"longitude\": null,\n        \"managerName\": null,\n        \"extra\": null,\n        \"status\": true\n    }\n]"
+   },
+   "runs": {
+    "0": "*0|16+t2*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FSzHduTBJoQr6sxyBHycBuwCnWc": {
+   "type": "sheet",
+   "sheet": "Nf7xs5t8ThNDkmtyVeWc7HeAnch_h5lKmq"
+  },
+  "IcvAdWuHzoQLvGxMKMfc57ctnvd": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.5. 机构树"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "PaN7daDCcoJUVrxT3kDcvrEXn7c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够完成机构树形结构查询与编辑功能"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "VRIKdXpsyoKldYxBjrScLY7unHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关于EagleMap使用，在后面讲解。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Xah7dMPFEoTUj7xOEpncimiLn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构的新增、更新、删除是在权限管家中完成的，需要在操作后同步到路线规划微服务中，这里采用的是MQ消息通知的方式。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Cydcd0mnnoxh1KxMg1jcouN8n2H": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "create: 将 id 置为 null 后调用 repository.save(t)，让 Neo4j 自动生成新 ID"
+   },
+   "runs": {
+    "0": "*0*1+6*0+4*0*1+2*0+4*0*1+4*0+5*0*1+i*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QkTvdCiVKoo7Apxm3Rdc1dwonvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "线路管理，主要提供线路的维护，最核心的服务是提供线路规划查询服务。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "RO6IdrRPsoLGayxf2hMcrPORnYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://eaglemap.itheima.net/#/"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Feaglemap.itheima.net%2F%23%2F"
+    ]
+   }
+  },
+  "YI1tdDuadoccbRxeb4Hcb8iDnHT": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Agent ID：1005"
+   },
+   "runs": {
+    "0": "*0*1+8*0+1*0*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A4IpdB9CsoVNzSxCfbdcNAIfnsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的使用，参考sdk使用手册："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "AE68dZUTWoSaBCxoAWMc8QhgnWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "机构的管理是需要与【权限管家】系统中的【组织管理】中的数据进行同步，该同步是需要通过MQ完成的。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "BDD4dykTaoDr3ox7clYcHZHTn8e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.4.3. 增加Feign接口"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "EjDYdD9Z4oiFpSxK1b3cIeL2nZg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. Service代码解读"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "WPGfdLx4QoktY1xn9Egco2OTnMg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "工厂调用：OrganServiceFactory.getBean(type) 根据 OrganTypeEnum 动态选择 AgencyService/OLTService/TLTService，路由到正确的 Neo4j 节点进行图操作"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*2+x*0+4*0*2+d*0+6*0*2+d*0+1*0*2+a*0+1*0*2+a*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "INmmdkNGFopozdxLyuIc0M8AnCg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 IService + ServiceImpl 模板方法 + 泛型的设计模式"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "JIQEdYduvoxqtlx8j61coJDCnic": {
+   "type": "image",
+   "align": "",
+   "src": "f41e8bdd005546e9d22986f0.webp",
+   "width": 1174,
+   "height": 556,
+   "caption": {}
+  },
+  "TSJbdTd1IoYUFYxWeNAcTcDynug": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "agent:\n  organ:\n    type: 1005"
+   },
+   "runs": {
+    "0": "*0|2+g*0+e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Tv4Vd3tyjohUS4xvVYSc10Cinxf": {
+   "type": "image",
+   "align": "",
+   "src": "76a9585df90edfd6e2cedffe.webp",
+   "width": 705,
+   "height": 531,
+   "caption": {}
+  },
+  "VzBcd6136ou6QJxoox6cmGnongh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. 业务规范"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GHF3dGgrhopqHgxSl2mcca1AnCh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.aigc.service.impl;\n\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.ms.aigc.feign.AgentServerClient;\nimport com.itheima.ms.aigc.feign.dto.ChatRequestDTO;\nimport com.itheima.ms.aigc.service.OrganTypeService;\nimport com.itheima.chaincloud.domain.aigc.domain.OrganTypeResponse;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.beans.factory.annotation.Value;\nimport org.springframework.stereotype.Service;\n\n@Slf4j\n@Service\n@RequiredArgsConstructor\npublic class OrganTypeServiceImpl implements OrganTypeService {\n\n    private final AgentServerClient agentServerClient;\n\n    @Value(\"${agent.organ.type:1005}\")\n    private Long organTypeAgentId;\n\n    @Override\n    public OrganTypeResponse identifyOrganType(String organInfo) {\n        log.info(\"【机构类型识别服务】开始识别机构类型：{}\", organInfo);\n\n        var chatRequestDTO = ChatRequestDTO.builder()\n                .question(organInfo)\n                .sessionId(AgentServerClient.DEFAULT_SESSION_ID)\n                .userToken(AgentServerClient.DEFAULT_USER_TOKEN)\n                .agentId(this.organTypeAgentId)\n                .build();\n\n        var result = this.agentServerClient.chat(chatRequestDTO);\n        var response = JSONUtil.toBean(result, OrganTypeResponse.class);\n\n        log.info(\"【机构类型识别服务】识别完成，机构类型：{}，置信度：{}\",\n                response.getOrganType(), response.getConfidence());\n\n        return response;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|15+140*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NjCEdmBo7ov18bx6MXRc3a5JnAh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 权限管家配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "NwNmdP4gcoJ3bnxvxUHcdiMdnmh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 业务流程"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PnHrdCG0roedOVxt5pGc30L7nEb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.4. AgencyServiceImpl / OLTServiceImpl / TLTServiceImpl"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "Qg7ndYARwofaKVxOnFgcmgazn8d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 Java 端 AIGC 服务的 Feign 对接与接口实现"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "B9pFdrhJHowRkBxpZYlclopWnAP": {
+   "type": "code",
+   "children": [],
+   "language": "Properties",
+   "align": "",
+   "text": {
+    "0": "neo4j.uri=neo4j://192.168.150.101:7687\nneo4j.username=neo4j\nneo4j.password=neo4j123\nneo4j.database=neo4j\n\njdbc.url = jdbc:mysql://192.168.150.101:3306/cc_transport?useUnicode=true&characterEncoding=utf8&autoReconnect=true&allowMultiQueries=true&useSSL=false\njdbc.username = root\njdbc.password = 123\n\n#权限系统对接的交换机\nrabbitmq.exchange = itcast-auth\n\n#redis的配置\nredis.host = 192.168.150.101\nredis.port = 6379\nredis.password = 123321"
+   },
+   "runs": {
+    "0": "*0|f+b6*0+n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GH00dK6IVod4wdxXhurcp9Wdnlb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.mq;\n\nimport cn.hutool.core.collection.CollUtil;\nimport cn.hutool.json.JSONUtil;\nimport com.itheima.chaincloud.common.constant.Constants;\nimport com.itheima.chaincloud.common.util.ObjectUtil;\nimport com.itheima.chaincloud.common.util.StrUtil;\nimport com.itheima.ms.transport.entity.node.AgencyEntity;\nimport com.itheima.ms.transport.entity.node.BaseEntity;\nimport com.itheima.ms.transport.entity.node.OLTEntity;\nimport com.itheima.ms.transport.entity.node.TLTEntity;\nimport com.itheima.ms.transport.enums.OrganTypeEnum;\nimport com.itheima.ms.transport.mq.bean.AuthOrgContent;\nimport com.itheima.ms.transport.mq.bean.AuthOrgMessage;\nimport com.itheima.ms.transport.service.IService;\nimport com.itheima.ms.transport.utils.OrganServiceFactory;\nimport lombok.RequiredArgsConstructor;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.amqp.core.ExchangeTypes;\nimport org.springframework.amqp.rabbit.annotation.Exchange;\nimport org.springframework.amqp.rabbit.annotation.Queue;\nimport org.springframework.amqp.rabbit.annotation.QueueBinding;\nimport org.springframework.amqp.rabbit.annotation.RabbitListener;\nimport org.springframework.stereotype.Component;\n\n/**\n * 对于权限管家系统消息的处理\n */\n@Slf4j\n@Component\n@RequiredArgsConstructor\npublic class AuthMQListener {\n\n    private static final String TYPE_ORG = \"ORG\";\n    private static final String OP_ADD = \"ADD\";\n    private static final String OP_UPDATE = \"UPDATE\";\n    private static final String OP_DEL = \"DEL\";\n\n    @RabbitListener(bindings = @QueueBinding(\n            value = @Queue(name = Constants.MQ.Queues.AUTH_TRANSPORT),\n            exchange = @Exchange(name = \"${rabbitmq.exchange}\", type = ExchangeTypes.TOPIC),\n            key = \"#\"\n    ))\n    public void listenAgencyMsg(String msg) {\n        log.info(\"接收到消息 -> {}\", msg);\n\n        if (StrUtil.isBlank(msg)) {\n            log.warn(\"权限系统消息为空，忽略处理\");\n            return;\n        }\n\n        AuthOrgMessage authOrgMessage;\n        try {\n            authOrgMessage = JSONUtil.toBean(msg, AuthOrgMessage.class);\n        } catch (Exception e) {\n            log.error(\"权限系统消息反序列化失败，msg={}\", msg, e);\n            return;\n        }\n\n        if (StrUtil.notEquals(authOrgMessage.getType(), TYPE_ORG)) {\n            log.debug(\"非机构消息，type={}\", authOrgMessage.getType());\n            return;\n        }\n\n        if (CollUtil.isEmpty(authOrgMessage.getContent())) {\n            log.warn(\"机构消息content为空，msg={}\", msg);\n            return;\n        }\n\n        var operation = authOrgMessage.getOperation();\n        for (var content : authOrgMessage.getContent()) {\n            try {\n                this.invoke(content, operation);\n            } catch (Exception e) {\n                log.error(\"处理机构消息失败，operation={}, content={}\",\n                        operation, JSONUtil.toJsonStr(content), e);\n            }\n        }\n    }\n\n    private void invoke(AuthOrgContent content, String operation) {\n        if (!this.checkContent(content, operation)) {\n            return;\n        }\n\n        var organType = this.resolveOrganType(content);\n        if (organType == null) {\n            log.warn(\"无法识别机构类型，bid={}, name={}\", content.getId(), content.getName());\n            return;\n        }\n\n        var entity = this.buildEntity(content, organType);\n        if (entity == null) {\n            log.warn(\"构建机构实体失败，bid={}, name={}, organType={}\", content.getId(), content.getName(), organType);\n            return;\n        }\n        var service = OrganServiceFactory.getBean(organType.getCode());\n\n        // 执行操作\n        this.execute(operation, service, entity);\n    }\n\n    private boolean checkContent(AuthOrgContent content, String operation) {\n        if (content == null) {\n            log.warn(\"机构节点内容为空，忽略处理\");\n            return false;\n        }\n        if (ObjectUtil.isEmpty(content.getId())) {\n            log.warn(\"机构bid为空，content={}\", JSONUtil.toJsonStr(content));\n            return false;\n        }\n        if (StrUtil.isBlank(content.getName())) {\n            log.warn(\"机构名称为空，content={}\", JSONUtil.toJsonStr(content));\n            return false;\n        }\n        if (!isValidOperation(operation)) {\n            log.warn(\"未知操作类型，operation={}, content={}\", operation, JSONUtil.toJsonStr(content));\n            return false;\n        }\n        return true;\n    }\n\n    private boolean isValidOperation(String operation) {\n        return StrUtil.equalsAnyIgnoreCase(operation, OP_ADD, OP_UPDATE, OP_DEL);\n    }\n\n    private OrganTypeEnum resolveOrganType(AuthOrgContent content) {\n        var name = content.getName();\n        if (StrUtil.endWith(name, \"转运中心\")) {\n            return OrganTypeEnum.OLT;\n        }\n        if (StrUtil.endWith(name, \"分拣中心\")) {\n            return OrganTypeEnum.TLT;\n        }\n        if (StrUtil.endWith(name, \"营业部\")) {\n            return OrganTypeEnum.AGENCY;\n        }\n        return null;\n    }\n\n    private BaseEntity buildEntity(AuthOrgContent content, OrganTypeEnum organType) {\n        BaseEntity entity;\n        switch (organType) {\n            case OLT:\n                entity = new OLTEntity();\n                entity.setParentId(0L);\n                break;\n            case TLT:\n                entity = new TLTEntity();\n                entity.setParentId(content.getParentId());\n                break;\n            case AGENCY:\n                entity = new AgencyEntity();\n                entity.setParentId(content.getParentId());\n                break;\n            default:\n                return null;\n        }\n        entity.setBid(content.getId());\n        entity.setName(content.getName());\n        entity.setStatus(content.getStatus());\n        return entity;\n    }\n\n    private void execute(String operation, IService service, BaseEntity entity) {\n        switch (operation.toUpperCase()) {\n            case OP_ADD:\n                service.create(entity);\n                break;\n            case OP_UPDATE:\n                service.update(entity);\n                break;\n            case OP_DEL:\n                service.deleteByBid(entity.getBid());\n                break;\n            default:\n                log.warn(\"未支持的操作类型，operation={}, bid={}\", operation, entity.getBid());\n        }\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|50+4rk*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HdTqdVMiTo4XQfxh3kucUVo4nic": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Service\npublic class AgencyServiceImpl\n        extends ServiceImpl<AgencyRepository, AgencyEntity>\n        implements AgencyService {\n    // 空类体\n}"
+   },
+   "runs": {
+    "0": "*0|5+42*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Vs7kdXmamo2tAVxpmJUc12FGnuc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class ServiceImpl<M extends BaseRepository<T, Long>, T extends BaseEntity>\n        implements IService<T>"
+   },
+   "runs": {
+    "0": "*0|1+2a*0+u"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "B4ehdD53botT1Hx2hbacnjFynSf": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "你是物流组织机构识别助手。\n\n你的唯一任务是：根据输入的机构信息，判断该机构属于以下哪一种类型：\n- OLT：一级转运中心\n- TLT：二级转运中心\n- AGENCY：营业部/网点\n- UNKNOWN：无法判断\n\n判断规则优先参考以下经验：\n1. 名称后缀为“转运中心”时，通常属于 OLT\n2. 名称后缀为“分拣中心”时，通常属于 TLT\n3. 名称后缀为“营业部”时，通常属于 AGENCY\n4. “分拨中心”通常更接近 TLT\n5. “直营网点”“直营网点营业部”“网点”通常更接近 AGENCY\n6. 如果信息不足或存在歧义，返回 UNKNOWN\n\n你必须遵守以下要求：\n1. 只能输出 JSON\n2. 不要输出 markdown，不要输出解释性长文\n3. organType 只能是 OLT、TLT、AGENCY、UNKNOWN 之一\n4. confidence 必须是 0 到 1 之间的小数\n5. reason 必须简洁，控制在 30 个字以内\n6. suggestReview 只能是 true 或 false\n7. normalizedName 表示你理解后的标准化名称，没有则原样返回\n8. 如果把握不足，confidence 降低，并将 suggestReview 设为 true\n\n输出格式固定如下：\n{\n  \"organType\": \"OLT|TLT|AGENCY|UNKNOWN\",\n  \"confidence\": 0.95,\n  \"reason\": \"简短原因\",\n  \"suggestReview\": false,\n  \"normalizedName\": \"标准化名称\"\n}"
+   },
+   "runs": {
+    "0": "*0|x+ji*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GcHidrkPlom2yGx7jiec7sb0n2c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建机构："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "HluHdIa8Eo1oIoxxCLRcysPYnmh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "xxx转运中心  →  一级转运中心（OLT）"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "SNl6dQpQuot0AnxLIJycgPr6noh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看出，消息发往的交换机为：itcast-auth，交换机的类型为：topic"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "VIF1d8HQdoENXExILdEcQbmgnEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这与前面讲过的运费计算、物品分类检查的架构完全一致，下面我们来逐步实现。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "EZZtdJd0ZosBM3x6PSIc9MJUnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在配置文件中引入了如下共享配置："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "GLYZd23Q3oY3VqxeAXocoaMcnOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【业务开发】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SFrPdDXHho9jShxcziDcTiPQnJl": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6. 机构管理"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "XCNEdWgbpoQec4xO1gOcEk8Pndf": {
+   "type": "image",
+   "align": "",
+   "src": "5c73a9badcfae96e90a80468.webp",
+   "width": 1387,
+   "height": 519,
+   "caption": {}
+  },
+  "CJaRdqRkJopZJhxk1rGchoQ4ndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以看到，非规则的命名也被识别到了。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "J4sVd0hfRoKyIBxpTdLcz1denLg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够设计 BERT + LLM 双阶段机构识别架构"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CoirdDOumo4gFIx3uX6cAaFunPD": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.5.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "DwQsdHeyHowUSKxPkIqcABaZnQd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 需求分析"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Gbw3dOamNoH19ixeFwGc2EVMn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MvwKdcnWfoPvCcx4TfBcOf1On9d": {
+   "type": "image",
+   "align": "",
+   "src": "a51e157b9dfab959c5b49ca5.webp",
+   "width": 836,
+   "height": 194,
+   "caption": {}
+  },
+  "JvNadkpvGoIpSbxN5JlcTzPEnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "树形结构菜单如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UOpzdtw4ZoHqhYxacohcWYmRnse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "置信度阈值：AI 返回的 confidence 低于 0.8 时，认为结果不可靠，返回 null。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+8*0*2+a*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wp7RdWcT6oL5EXxq08ScLaQVnqb": {
+   "type": "image",
+   "align": "",
+   "src": "efe81a14f252934ff5377c29.png",
+   "width": 451,
+   "height": 286,
+   "caption": {}
+  },
+  "LsZ7dITORoX5PtxAcEMc74NBneV": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "O0dSdFLGvoN0gkxxu88c6eLrnNh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在chain-cloud-ms-transport-service工程中，在更新机构信息时使用到，对于输入的中文地址转化成经纬度数据。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+w*0+y"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FPBqdqtRpooAgbxJaWecUQ51nhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上图是在权限管家中新增组织的界面，可以从界面中看出，添加的组织并没有标识是【网点】还是【转运中心】，所以，在这里我们做一下约定，按照机构名称的后缀进行区分，具体规则如下："
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "Go3Ud2GKPoq35cx92MvcsZ2qn7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "EagleMap是黑马程序员研究院自研的地图中台服务，它可以对接多个地图服务商，目前已经完成百度地图和高德地图的对接。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "M7xVdGxKco3UlXxXEDPcK8EunVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于swagger接口进行测试：http://127.0.0.1:18096/doc.html"
+   },
+   "runs": {
+    "0": "*0+g*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F127.0.0.1%3A18096%2Fdoc.html"
+    ]
+   }
+  },
+  "Te7MdQ1Bpon3Zfx4nYScuBvwnDc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握 EagleMap 地图服务实现地理编码的集成方式"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "YVIqdlgNboKDNtx5FJbchZNknMe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.ms.transport.service;\n\nimport org.junit.jupiter.api.Test;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport javax.annotation.Resource;\n\n@SpringBootTest\nclass OrganServiceTest {\n\n    @Resource\n    private OrganService organService;\n\n    @Test\n    void findByBid() {\n                //bid值要改成自己neo4j中的值\n        var organDTO = this.organService.findByBid(1509534103181988449L);\n        System.out.println(organDTO);\n    }\n\n    @Test\n    void findAll() {\n                //查询包含“武汉”关键字的机构\n        var list = this.organService.findAll(\"武汉\");\n        list.forEach(System.out::println);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|q+hc*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AoLUdYTYUoUYrQx0OkvcN85Enkg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "【工程能力】"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TbN2dW5Mjo7FMUxZY5Fcr3zUnNg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. AI识别机构"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "F8M4dUnKNoKk6fxJ4gGcxlLRnth": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6.6. 编辑机构"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "FWbWdJ6YTorvEJxlkNpcKE3gn1g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握共享配置（rabbitmq、neo4j、eaglemap、redis）的加载与管理"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "ICNgdsCRsokCa7xjvBwcV3K8nSg": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "AgencyServiceImpl (空)\n  └─ 继承 ServiceImpl<AgencyRepository, AgencyEntity>      ← 自动注入 AgencyRepository\n        └─ 实现 IService<AgencyEntity>                      ← 提供 queryByBid / create / update / deleteByBid\n              └─ 依赖 BaseRepository<T, Long> extends Neo4jRepository  ← 提供原生 save / findByBid / deleteByBid"
+   },
+   "runs": {
+    "0": "*0|3+5t*0+2y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OZqkd5bHfovolfxa7o1cpotHnmd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询机构列表"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Sz5VdVpOmoAuB6x3uuHcblWjnne": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路线规划项目工程"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "YiI0dYAs6oVvthxPduZcjEDdnAh": {
+   "type": "image",
+   "align": "",
+   "src": "e79b4946029a5f4e56eb7665.webp",
+   "width": 859,
+   "height": 717,
+   "caption": {}
+  },
+  "LQ4udKDKmokwdKxGVRLcMTCsnEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "YkWTdN4oFocGzQxMHbdc2ozunfe": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "BHssdFgTqopOAkxdcDOcnPwQnUg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们项目的MQ的可靠性如何保障？分别说说发送和消费的可靠性保障。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "QDGrdVXS6oAlmWx9yhyclqJ3nXf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.2. 作业二：加入 BERT 模型双阶段识别"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "QMPbd3EG0oROTVxbGbncIvzKnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目中有使用过三方地图服务吗？你们是怎么用的？都用了哪些服务？"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "Pgy6d3c9yo6bsDx31lnc9Ss4nBc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们项目中的机构是如何管理的？为什么需要做数据同步？是怎么做同步的？"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "QAR1d3TAXox23Ux8xpdc84RonLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "面试官问："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WV1Pd95DJo1UyHxm5BGcP5lPnIc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7.1. 作业一：阅读代码"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CLVFdG4ycoTBnExociJcM2yjnef": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "8. 面试连环问"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ChsSdHAMuoaG4zxNmZXcrZg5nJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★★★★"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HTfxduzcVowuUBxhUv3cpmK3nYd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "简历中你写的AI识别机构是什么意思？怎么做到的？有没有做什么优化？"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "XNmAdLzXSoQeOpxo7BpcEgndnoL": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "难度系数：★★☆☆☆"
+   },
+   "runs": {
+    "0": "*0*1+5*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XuqxdDz40oXb4OxWhPkcUWQtnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在AI识别机构类型中，我们采用的是纯LLM方式，为了节约LLM资源，可以将架构升级为：BERT + LLM 方式，就是先通过 BERT 本地模型预测，如果置信度低于90%，就交由LLM处理。类似寄件物品识别Agent的架构。"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "ZHXEd453wo2EV1xsX3RckNlfnOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OtLLd3cJmoqrUNxjI5zcOSyUnvg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "阅读chain-cloud-ms-web-manager工程中com.itheima.ms.web.manager.controller.agency.AgencyController的相关的一些代码，如下：（相应的Service中的代码也需要一起阅读）"
+   },
+   "runs": {
+    "0": "*0+2*0*1+q*0+3*0*1+1p*0+z"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RdORdQ7f0ohk1Bxz1llc2JQ2nnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WmB3dHRPBoJ49jx6f6ycxDoonFh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有设计过树形结构菜单的表结构吗？怎么设计的？"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "S0D4dgeIGo1w8Zx0SmxcTd4hnGg": {
+   "type": "image",
+   "align": "",
+   "src": "883024487c7c01b76fa2cf42.webp",
+   "width": 1612,
+   "height": 722,
+   "caption": {}
+  },
+  "EmRkdoyt4ovOjAxNLGgczX2FnBF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说明："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IDEXdRrszoX9tvx3I7ychKK2n3f": {
+   "type": "image",
+   "align": "",
+   "src": "31b11c2e5c9a82a6e554ecd6.webp",
+   "width": 656,
+   "height": 481,
+   "caption": {}
+  },
+  "JRm2dv6HTooCBfxEXIFcQmt7nns": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：需要自行构造数据、训练模型、改造Agent代码。（可以使用AI来生成）"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  }
+ }
+}

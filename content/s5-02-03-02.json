@@ -1,0 +1,1043 @@
+{
+ "page": "RhxDdwU16owduTx7t8dc9MNMnhb",
+ "blocks": {
+  "SExJd5ndMoRgGnxVMnvcAAnPnFf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-002\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 114.114.114.114\\nloginDeviceInfo: Samsung-S24/Android15/DeviceID-DDEEFF\\nloginTime: 2026-05-22 09:00:00\\nlastRefreshTime: \\nrefreshCount: 0\\nrefreshIP: 114.114.114.114\\nrefreshDeviceInfo: Samsung-S24/Android15/DeviceID-DDEEFF\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9k*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VFmkdBcNvoiVKGxoK86cmjxAnIf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新次数5，≤200 → +0"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "G7ppdxkaAoiTLcxkOjWcUo28nIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 1.0，HIGH"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ksiodxn2ToDLsqxzxf8cNkacnPd": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-010\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 61.129.42.100\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 10:00:00\\nrefreshCount: 200\\nrefreshIP: 12.34.56.78\\nrefreshDeviceInfo: Samsung-S24/Android15/DeviceID-ZZYYXX\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9w*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JrtBdopELo6xPFxiDidcT9IQnge": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景5：跨省+略频繁"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NqXJdPL1EomctAxwZdOcPXQan27": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景10：截断验证"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PNN5dhowIoB4XvxPjlBc3cI3n5b": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "三、HIGH 风险场景"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Tl0OdHzdWotF2xx0USwcXM73nFc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景2：首次刷新"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "XINUdPWgZotgZcxGKbbcKHNMnOh": {
+   "type": "divider"
+  },
+  "FhU9dO7nqod3EQxfD1vcT4MWn8f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景9：等级临界点 — 0.4 边界（MEDIUM下限）"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "IQLCdYVkeo7BIaxpd2vcpsxRn7d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "IP相同 → +0"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "F84tdeEYZoHKLrxIAWsc12urnof": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "速查表"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "KDMRdzLv5opyoJxdzPzcORp7nph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "跨国>2000km → +0.6"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "Yz8ydlFIFoXq20xFQtuceheqnld": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔121min，>15m → +0"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "BlBMd0GcIom47CxzVMRciVhhnHf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备变化 → +0.5"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Cy2pd0XecoYFscxWGlGc2UROngh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-007\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 222.66.88.100\\nloginDeviceInfo: MacBookPro-M4/macOS15/DeviceID-COMP01\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 10:01:00\\nrefreshCount: 350\\nrefreshIP: 103.235.46.100\\nrefreshDeviceInfo: MacBookPro-M4/macOS15/DeviceID-COMP01\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+a2*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Ro1EdkLMIoyg1sxizrGcqvZEnWb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "二、MEDIUM 风险场景"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Z4KBdmzjZoIs1LxTnrFc88tmnEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "距离>500km + 设备变化 → +0.2"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Bd57dP2Dtoby7cxe1M4czE3Jncd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备变化 → +0.5"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IgR6dv0nMo4CyqxPcmuc8Oe5nXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔119.5min，>15m → +0"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "D0wydT3UdoDv16xWLVjc9h2HnIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = min(1.9, 1.0) = 1.0，HIGH"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EH5qdpmQJobyMmxsXhCcGXZDnzf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新次数 350（289-350） → +0.3"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "AvK0dGBzIo2JmJx5T8KcVTBonOh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一、LOW 风险场景"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Bu4BdYfPioNbbNxMpSDc2gpGnNf": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-009\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 61.129.42.100\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 10:00:00\\nrefreshCount: 200\\nrefreshIP: 60.205.98.200\\nrefreshDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9v*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EyPhdN5iBooNAjx4Bx2cgeVxnBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备一致 → +0"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "G6gFdSb5Gof9Qax8LFQc2ANpn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备一致 → +0"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "J3ZddtiEMorhEkxbXeTcoeELn6e": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景7：VPN切换攻击"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EE2TdpvSpoiQPMx3RLgczNNUn3g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore ≈ 0.5，MEDIUM"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EpyFd6BJCowfypx1zzccywapnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 0.4，MEDIUM"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NdUEdSBezoQK74x38aPcII4pntb": {
+   "type": "divider"
+  },
+  "ZzjadIx9LoPJuCxEFgAcj23pnsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新次数 380（>350） → +0.6"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "RSpVdyS7Go0RdXxj6LqcsfZanQh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-008\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 114.114.114.114\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 12:00:00\\nrefreshCount: 380\\nrefreshIP: 8.8.8.8\\nrefreshDeviceInfo: OnePlus-13/Android15/DeviceID-OP12345\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9u*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SDufda3c3onxsWxdXvYcmQ9knfb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈国内, refreshIP≈美国，>2000km → +0.6"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "ZvW8dzlogoiRKZxx2VocKNbqn3b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备一致 → +0，组合不触发"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "LVF3dFKTpot9FWxmRShcH1KZnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 0.0，LOW"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Mu8LdLJhroAKV8xcchEcluk5nOb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈上海, refreshIP≈北京，约1068km → +0.4"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "UKEndL8wdoiZkTxq0GucyEc0nvc": {
+   "type": "divider"
+  },
+  "WEKwdPc7koKzNCxxG3yct0Jkn0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新次数 200，≤200 → +0"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Dx3LdtTBfoTEu1x9HJmctw8gnwH": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-003\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 221.219.150.100\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 12:00:00\\nrefreshCount: 18\\nrefreshIP: 221.219.155.200\\nrefreshDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "G0QkdfFkGobl5ixzgvycgzRbnMb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔120min，>15m → +0"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Tpn7dJzbrooubmxMMGgcEyGunRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔120min，>15m → +0"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Vagudlmo0ovw4axWRVacSV4hnje": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景8：设备盗用"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ZTHcd5wj0oHCK0xLPczcShsynsc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈上海, refreshIP≈宁波，约156km → +0.2"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "Gn4wdXKZxovT9RxwvABc0j3ynkh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-001\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 221.219.150.100\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 10:00:00\\nrefreshCount: 5\\nrefreshIP: 221.219.150.100\\nrefreshDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9x*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HcV0dvM7loZCCrx9MUWcB5IvnQg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "刷新次数 289（289-350） → +0.3"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "GJVZdqR8CoyMoIxFpcrcu0sYnhh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "距离>500km + 设备变化 → +0.2"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "RHhld913HoNtPixLXORcZEoJnnf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔 < 15分钟（12:01→12:05约4分钟）→ +0.3"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "RhxDdwU16owduTx7t8dc9MNMnhb": {
+   "type": "page",
+   "children": [
+    "ATKAdl025oajHyxJh8kcXmNjnXc",
+    "UKEndL8wdoiZkTxq0GucyEc0nvc",
+    "AvK0dGBzIo2JmJx5T8KcVTBonOh",
+    "NbxgdW6rooK3NjxNa6fcECfnnmd",
+    "Gn4wdXKZxovT9RxwvABc0j3ynkh",
+    "IQLCdYVkeo7BIaxpd2vcpsxRn7d",
+    "ZYqDdWZuJoF1XTxSZBlcPJE8nfd",
+    "G0QkdfFkGobl5ixzgvycgzRbnMb",
+    "VFmkdBcNvoiVKGxoK86cmjxAnIf",
+    "LVF3dFKTpot9FWxmRShcH1KZnTc",
+    "Tl0OdHzdWotF2xx0USwcXM73nFc",
+    "SExJd5ndMoRgGnxVMnvcAAnPnFf",
+    "QCI1dE2nloo6m5x7WN3cSV5Unpg",
+    "YyAYd8hPdo16wEx42OCc6ccNn9c",
+    "Dx3LdtTBfoTEu1x9HJmctw8gnwH",
+    "War9dC1VFoAnq4x6ALrclisYnlf",
+    "NdUEdSBezoQK74x38aPcII4pntb",
+    "Ro1EdkLMIoyg1sxizrGcqvZEnWb",
+    "L51LdBIFaoNs3gxjBDZcOOgLnUb",
+    "MC3xdh41donOkhxlQz1cje4EnBc",
+    "ELhVdlUtSolximxPRJIczYFdnxd",
+    "ZvW8dzlogoiRKZxx2VocKNbqn3b",
+    "RQh7dVvNqoGxL0x0GFZc3zoonAd",
+    "EpyFd6BJCowfypx1zzccywapnzg",
+    "JrtBdopELo6xPFxiDidcT9IQnge",
+    "Gn72dPPhfobXUnxiZoAc16vYnJc",
+    "ZTHcd5wj0oHCK0xLPczcShsynsc",
+    "G6gFdSb5Gof9Qax8LFQc2ANpn7f",
+    "RHhld913HoNtPixLXORcZEoJnnf",
+    "EE2TdpvSpoiQPMx3RLgczNNUn3g",
+    "U4cEdugY8oL1euxh9ORcRLU3nlb",
+    "PNN5dhowIoB4XvxPjlBc3cI3n5b",
+    "GQ8od22BPoY7KvxfyBCctt9wn5f",
+    "BqSRd0lAaojb0fxTTrUcr74anee",
+    "OrWPdhMO8o0dR3xWHbucoNxUnIc",
+    "BlBMd0GcIom47CxzVMRciVhhnHf",
+    "SXbFd5ZZuoSBeCx7e4Jc43xLnoe",
+    "IgR6dv0nMo4CyqxPcmuc8Oe5nXe",
+    "HcV0dvM7loZCCrx9MUWcB5IvnQg",
+    "GkGVdTYQQoF2TixlZbZccjW9njc",
+    "J3ZddtiEMorhEkxbXeTcoeELn6e",
+    "Cy2pd0XecoYFscxWGlGc2UROngh",
+    "Gzc4dt7eWo9sosxqc7YcKsrJn9e",
+    "EyPhdN5iBooNAjx4Bx2cgeVxnBe",
+    "Yz8ydlFIFoXq20xFQtuceheqnld",
+    "EH5qdpmQJobyMmxsXhCcGXZDnzf",
+    "Dz5GdzQ8HoDXoaxBkDXcwMCTnGc",
+    "Vagudlmo0ovw4axWRVacSV4hnje",
+    "RSpVdyS7Go0RdXxj6LqcsfZanQh",
+    "SDufda3c3onxsWxdXvYcmQ9knfb",
+    "ENd7dTvcCoBfh2xj6Ajc0XVYn9d",
+    "Z4KBdmzjZoIs1LxTnrFc88tmnEh",
+    "OSccd2ZDOoCXe1xWY3GceG60nab",
+    "ZzjadIx9LoPJuCxEFgAcj23pnsg",
+    "D0wydT3UdoDv16xWLVjc9h2HnIe",
+    "XINUdPWgZotgZcxGKbbcKHNMnOh",
+    "SVfKdRgT7ojFOtxDxTrcje1HnXb",
+    "FhU9dO7nqod3EQxfD1vcT4MWn8f",
+    "Bu4BdYfPioNbbNxMpSDc2gpGnNf",
+    "Mu8LdLJhroAKV8xcchEcluk5nOb",
+    "GwYxd1eQooCY9cxXevrcFuMsnUe",
+    "Tpn7dJzbrooubmxMMGgcEyGunRe",
+    "WEKwdPc7koKzNCxxG3yct0Jkn0b",
+    "K8yndUYzgoUZ5ux19qcc2hw2nXl",
+    "NqXJdPL1EomctAxwZdOcPXQan27",
+    "Ksiodxn2ToDLsqxzxf8cNkacnPd",
+    "KDMRdzLv5opyoJxdzPzcORp7nph",
+    "Bd57dP2Dtoby7cxe1M4czE3Jncd",
+    "GJVZdqR8CoyMoIxFpcrcu0sYnhh",
+    "ATPBdStyOoxq3lx2rtocStzsnmg",
+    "G7ppdxkaAoiTLcxkOjWcUo28nIf",
+    "XRQtd20RXoEDrHx7x9yc9FdQnhh",
+    "F84tdeEYZoHKLrxIAWsc12urnof",
+    "LeZHdQKsOogMJpxFm42criFHnnb",
+    "RATwdF6AooZgSHxxthUcVONnnwb"
+   ],
+   "align": "",
+   "text": {
+    "0": "刷新token风控测试数据"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "War9dC1VFoAnq4x6ALrclisYnlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore ≈ 0（同城<10km + 同设备 + 间隔>15m），LOW"
+   },
+   "runs": {
+    "0": "*0*1+2*0+14*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ATKAdl025oajHyxJh8kcXmNjnXc": {
+   "type": "callout",
+   "children": [
+    "Qo1SdLEbZoNtCZxMXkScIh8jnsf"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "ATPBdStyOoxq3lx2rtocStzsnmg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "合计 = 1.3 → 验证截断为 1.0"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "MC3xdh41donOkhxlQz1cje4EnBc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-004\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 61.129.42.100\\nloginDeviceInfo: Huawei-P70/HarmonyOS5/DeviceID-GGHHII\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 14:30:00\\nrefreshCount: 12\\nrefreshIP: 14.17.30.50\\nrefreshDeviceInfo: Huawei-P70/HarmonyOS5/DeviceID-GGHHII\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9y*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OrWPdhMO8o0dR3xWHbucoNxUnIc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈上海, refreshIP≈美国洛杉矶，约10000km → +0.6"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Qo1SdLEbZoNtCZxMXkScIh8jnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口：POST /chat（非流式）\nagentId: 1002\n所有IP仅供参考，实际距离由高德MCP API实时计算"
+   },
+   "runs": {
+    "0": "*0+8*0*1+5*0|2+k*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RATwdF6AooZgSHxxthUcVONnnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "U4cEdugY8oL1euxh9ORcRLU3nlb": {
+   "type": "divider"
+  },
+  "ZYqDdWZuJoF1XTxSZBlcPJE8nfd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备相同 → +0"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BqSRd0lAaojb0fxTTrUcr74anee": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-006\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 61.129.42.100\\nloginDeviceInfo: iPhone15-Pro/iOS18/DeviceID-AABBCC\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 09:59:30\\nrefreshCount: 289\\nrefreshIP: 12.34.56.78\\nrefreshDeviceInfo: Samsung-S24/Android15/DeviceID-ZZYYXX\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9w*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K8yndUYzgoUZ5ux19qcc2hw2nXl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 0.4，MEDIUM（验证0.3-0.7区间下限附近）"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+6*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gzc4dt7eWo9sosxqc7YcKsrJn9e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈上海, refreshIP≈香港，约1222km → +0.4"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "OSccd2ZDOoCXe1xWY3GceG60nab": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔>15m → +0"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XRQtd20RXoEDrHx7x9yc9FdQnhh": {
+   "type": "divider"
+  },
+  "YyAYd8hPdo16wEx42OCc6ccNn9c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景3：同城不同IP（小距离）"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "GQ8od22BPoY7KvxfyBCctt9wn5f": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景6：综合攻击 — 跨国+不同设备+高频"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "GwYxd1eQooCY9cxXevrcFuMsnUe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备一致 → +0"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LeZHdQKsOogMJpxFm42criFHnnb": {
+   "type": "sheet",
+   "sheet": "XzNPszwARhHUHBtYYeAcdJHFnXb_BgVkSy"
+  },
+  "NbxgdW6rooK3NjxNa6fcECfnnmd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景1：完全正常 — 同IP同设备，长时间间隔"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "SVfKdRgT7ojFOtxDxTrcje1HnXb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "四、边界场景"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "SXbFd5ZZuoSBeCx7e4Jc43xLnoe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "距离>500km + 设备变化 → +0.2"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Dz5GdzQ8HoDXoaxBkDXcwMCTnGc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 0.7，HIGH"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ELhVdlUtSolximxPRJIczYFdnxd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "loginIP≈上海, refreshIP≈深圳，距离约1215km → +0.4"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "QCI1dE2nloo6m5x7WN3cSV5Unpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = 0（同IP+同设备+首次刷新），LOW"
+   },
+   "runs": {
+    "0": "*0*1+2*0+u*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ENd7dTvcCoBfh2xj6Ajc0XVYn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "设备变化 → +0.5"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "GkGVdTYQQoF2TixlZbZccjW9njc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预期: riskScore = min(1.6, 1.0) = 1.0，HIGH"
+   },
+   "runs": {
+    "0": "*0*1+2*0+y*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RQh7dVvNqoGxL0x0GFZc3zoonAd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "间隔390min，>15m → +0"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "Gn72dPPhfobXUnxiZoAc16vYnJc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"agentId\": 1002,\n    \"sessionId\": \"test-session-005\",\n    \"userToken\": \"test-token\",\n    \"question\": \"loginIP: 61.129.42.100\\nloginDeviceInfo: Xiaomi-15/Android15/DeviceID-JJKKLL\\nloginTime: 2026-05-22 08:00:00\\nlastRefreshTime: 2026-05-22 12:01:00\\nrefreshCount: 55\\nrefreshIP: 218.75.80.30\\nrefreshDeviceInfo: Xiaomi-15/Android15/DeviceID-JJKKLL\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+9v*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "L51LdBIFaoNs3gxjBDZcOOgLnUb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "场景4：跨省出差（同设备）"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  }
+ }
+}

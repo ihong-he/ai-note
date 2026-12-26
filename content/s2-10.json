@@ -1,0 +1,3831 @@
+{
+ "page": "TF3Udp4AFoTDK6xDDBqcOKbunOd",
+ "blocks": {
+  "M1N5daMxUoMDwRxrHtIcu7u0nqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RuSWdmVzloIAHBxDP1kcjPvjnid": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom sqlalchemy import select\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.db import get_session, AiPreset\nfrom app.schemas import ApiResponse\n\n\n#3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0|9+6g*0*1+1k*0|1+1*0+1*0*2*3+3*0|3+3g*0+4*0*1+17*0|1+1*0*1+4*0|3+40*0+23"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "U51Sd0XnYoUPHcx13FwcAoNInCc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chat.py"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EvprdEZQtoAn9XxTdTccIfxrnig": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "KLujdrknuociL4xXfKUc81iSnTh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UogZdOxvTo5W0txVbXCckyzrn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这部分的代码改造完毕后，可以将服务启动起来，做一个功能测试，如果所有的功能依然正常运行，那就说明我们的代码重构的没有问题，然后再继续下一步的操作。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "Vn6BdlJaNoiPDpxHAFic25PQnng": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "工具函数抽取重构"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "BN2Md99Giohi88xuTF3cGFUrnjc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "@asynccontextmanager\nasync def start_and_stop(app: FastAPI):\n    print(\"项目启动 ~ , 准备环境, 加载资源 ~\")\n    yield\n    print(\"项目结束 ~ , 清理环境, 释放资源 ~\")\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\", description=\"AI智能伴侣演示的案例\", version=\"V1.0\", lifespan=start_and_stop)\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")"
+   },
+   "runs": {
+    "0": "*0*1+k*0|1+1*0*1+13*0|1+1*0*1+y*0|1+1*0*1+9*0|1+1*0*1+y*0|2+2*0*2+e*0|1+1*0+1x*0*1+p*0|1+2*0*2+p*0|1+1*0+1s"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ],
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MrN7dT5oAoHPkTxUFyVcsiZFnfg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "案例优化"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "PJo7dNYohoMoyZx3fKqcXbN2nof": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "入门程序"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WKpZdWRp7ox1XhxvKwjc6EXcnZh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CAbKdbg2OoCqnVxOdWRcTz0AnAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K81VdvrbOo7ldDx98kjcGLJRn8f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义对外暴露的功能\nfrom .utils import generate_session_name\n\n# 控制 import * 的导入行为\n__all__ = [\"generate_session_name\"]"
+   },
+   "runs": {
+    "0": "*0*1|4+22*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KmPPdB7qVof3FUxwHq1c8ltKnQf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "import导入时，创建连接池的时机太早，项目并未启动，就创建，可能存在资源的浪费。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "JgJcdRZyKoNQy7xakN1cuuGrnEc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "tags：标签，标记这个接口的标签，便于在接口文档中进行分组。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LaMUdLcpMoax7PxKsAgc7b5fnee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TKXkdZKkGo3xlpx66MHcubO2nsc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终 mian.py 文件中的代码如下："
+   },
+   "runs": {
+    "0": "*0+3*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YdB7derjXoSVOjxU2EgcMAE6nSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JL3sdgMnWoEGzixLouDccOV2nGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里的 .database，表示是从当前目录下的database.py模块中导入，. 表示的是当前目录。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "RuW9ds5Kgo95FpxU4Hsc4py3nVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VAL7dmFu1oJ7Zwx1u5ncwxxNnCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关于APIRouter的用法，分为两步："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "Vw9QdqJN1ovgCJx1UjYcfnT0nKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在FastAPI中，生命周期（Lifespan）指的是应用程序从启动到关闭的整个过程。在这个过程中，我们可以在两个关键时机执行自定义的代码："
+   },
+   "runs": {
+    "0": "*0+a*0*1+e*0+3*0*1+f*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZFYod4TFhoFxeAxpjSncdIponeg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom openai import OpenAI\nfrom pydantic import BaseModel\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\n# from db import session_factory, AiSession, AiPreset, AiMessage, get_session\nfrom app.db import get_session, AiPreset, AiSession, AiMessage\n\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,     # 日志级别 记录的是当前级别及以上级别的日志\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"   # 日志输出的格式\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")"
+   },
+   "runs": {
+    "0": "*0|b+bc*0+g*0*1+6*0|2+2*0*1*2+25*0|1+1*0*3+1q*0|3+3*0*1+1b*0|2+m*0+s*0*1+n*0|1+1*0*1+4*0+2e*0*1+9*0|2+3*0*1+h*0|4+1m*0*1+e*0|2+1y*0*1+p*0|1+1*0+1s"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UejHdXk26oyoWaxO29zcYz64nCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就来优化《AI智能伴侣》这个案例中数据库连接池的创建、销毁时机的控制。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "VIJFdTeW0o2a72xBDaBcq6nun1f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这个问题，在实际企业开发中，怎么解决呢？ 答案：在项目设计阶段，将项目拆分为多个模块，每一个模块都有自己的职责和作用。"
+   },
+   "runs": {
+    "0": "*0+l*0*1*2+13"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "DqnfdFrZyogzLRxxGNEcLjolnih": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EsQMdWLDBobynbxXk3ac7vJBnch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 app/db 包下的 __init__.py 文件中，增加 init_db，close_db 函数的导入"
+   },
+   "runs": {
+    "0": "*0*1+6*0*1*2+6*0*1+5*0*1*2+b*0*1+8*0*1*2+7*0*1+1*0*1*2+8*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Gqu1dulIZoCeZuxzNcZcywjensc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义对外暴露的功能\nfrom .database import Base, get_session\nfrom .models import AiPreset, AiSession, AiMessage\n\n# 控制 import * 的导入行为\n__all__ = [\"Base\", \"get_session\", \"AiPreset\", \"AiSession\", \"AiMessage\"]"
+   },
+   "runs": {
+    "0": "*0|5+3g*0+1z"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JL2BdyJ3UokubGxiDrHcSilinCd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "prefix：前缀，可以把当前模块中的所有路由函数对应的请求路径的相同前缀，可以提取出来，统一声明，比如 /api。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+1b*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RoT9dITfmo8Rczx2SUucm7NtnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在每个包中，都有一个文件 __init__.py，这个文件是用来标记这个包目录，并来描述包的信息的（在该文件中，我们可以定义对外暴露的功能，从而可以在将来使用的时候简化导入； 也可以控制在外部进行 import * 的行为）。"
+   },
+   "runs": {
+    "0": "*0+e*0*1*2+b*0+23*0*1*2+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "SPLUdrQQ6oeUYbxvkzKcUIzsn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那上述的两种拆分方式，在企业开发中都有用的，两者也并不是互斥的，不同的方式适用于不同的应用场景。 简单说：平铺模块适合\"一次性脚本\"，包结构适合\"持续演进的项目\"。（实际项目中往往先按方式一拆，发现还不够用，再升级到方式二）"
+   },
+   "runs": {
+    "0": "*0*1+1h*0*1*2+s*0*1+1*0*1*2+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "BWoGd9g7DoDwv5xFnXycXxsTnp9": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在主应用中包含 APIRouter 路由。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "ClOgdtxyzoUsuJxRphlcBsbqnyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EcsIdm1MwopGyVx5VT8cW3Dqn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "它拥有与主 FastAPI 实例几乎完全相同的功能（如支持路径操作、依赖注入、响应模型、标签等），但它是为了组织和管理路由而设计的，而不是为了启动服务器。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+1s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GlehdIYQHoZomrxHV9ycUW2InBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "让我们来看一个实际的场景："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "NdFedicPWoFaEZxnh8pcbHGXneg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "每个请求的响应时间会非常长（因为要等待模型加载）"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "OqMfdoAlboR6BXx1TmNcHL5fnAh": {
+   "type": "image",
+   "align": "left",
+   "src": "43a27b1762b3faadaa282670.webp",
+   "width": 1194,
+   "height": 544,
+   "caption": {}
+  },
+  "DMuodcHOzoh3ZTxDjIhcHio2nnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拆分模块 指的就是将一个大的py文件，按照其功能职责拆分为若干个py文件，每一个py文件都有自己的职责和作用，类似于下面这样。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "LPqmd8SrJo8vxKxeMUqc38Bgngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4).  模块改造完毕后，记得需要调整原来的 main.py 中 import导入的代码，调整为 从 app.schemas 包中导入对应的类。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+7*0+l*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VEVGdUkbXospTxxp85LcoLcUnoe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WvGEddFJloD3JHxKDiDcg8W0n4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZEjWdl1pAoqgJxxkW8uc9Xl8nqb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Cm9XdeLl2oNUnpxRMs7cDRREnbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，我们在启动项目时，就可以看到，数据库连接池是我们在启动项目时，完成创建的，而不是在导入模块时。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "DmGDdDRl5o9bnzxomhccxJpQnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GnD9dohjhoP3UFxXzIjcHaVbnZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这种拆分方式，看似简单，但是存在问题：模块膨胀，难以维护的问题 。以 models.py 为例，目前只有3个模型还好，但将来可能扩展为几十个模型，一旦模型超过5-6个，单个文件就会变得难以维护。 "
+   },
+   "runs": {
+    "0": "*0+j*0*1*2+e*0+1t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "SffidaZWooSzzsxBONdcxcahnNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TZqUdsh7zoaZe2xE01ScVHyOnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 routers 包下，创建三个python模块分别命名为 presets.py、sessions.py、chat.py，该模块仅存放路由操作函数（将之前在main.py中定义的路由操作函数分别抽取到这三个模块中）。"
+   },
+   "runs": {
+    "0": "*0+z*0*1+a*0+1*0*1+b*0+1*0*1+7*0+i*0*1+7*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WHoydJ2b2oqXCFxrjZEcD7wqnUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在该模块中，需要用到该包下的database模块中的Base类，就需要将其导入进来。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "GNpcdEHVwosR6hxoSN0cyv1Fnzd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "优化思路"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "VMfjdM5VkoBjvfx1ipJcpb7zndf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Zj6FdRNx7otlouxq0SKcaDg5nJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 在 main.py 文件，在 start_and_stop 这个函数中，调用 init_db, close_db 函数"
+   },
+   "runs": {
+    "0": "*0*1+6*0*1*2+7*0*1+6*0*1*2+e*0*1+a*0*1*2+7*0*1+2*0*1*2+8*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FYvYdgxFIo6Yyixel6bcamEknGf": {
+   "type": "image",
+   "align": "left",
+   "src": "442fc8030b1d277714894040.webp",
+   "width": 1300,
+   "height": 513,
+   "caption": {}
+  },
+  "HQzgdb1NeoXv6ZxHCyYcUyM7nCc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "关闭时（Shutdown）：在应用程序停止接收请求之后执行"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "LrRydBNleosBZXxJuWbcNGN1ndP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SMuIdboMaojVDyxNobvcgOz7n5f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在当前这个模块被import的时候，就会创建引擎、创建数据库连接池 ，而模块的导入顺序，也会影响到创建引擎、创建连接池的时机。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+6*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CVQVduJDFo6ZjwxpuhEcCUpMn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I1I9dyus6oK7vDxCjGdcPmd6nHe": {
+   "type": "callout",
+   "children": [
+    "RoT9dITfmo8Rczx2SUucm7NtnKb"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "Pz6udojftor0dbx7cSLchj1Bnoh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "chat.py"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VvxrdVccFornPaxEEp6cNK2onWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目初期，所有路由都写在 main.py 里确实很方便。但随着项目变大（比如有用户模块、日志模块、权限模块），main.py 会迅速膨胀、难以维护、难以管理。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+7*0+z*0*1+7*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CAF6dWHWlobvfzx7ENHcYMCFnfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "另外一个 main.py 里面存放的是FastAPI开发的核心业务功能，包括：FastAPI实例创建、日志配置、Pydantic模型、与AI大模型交互的系统提示词、客户端、工具函数、API接口、启动项目的代码等。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+7*0+2m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J2eCdIIGooQEKexAJj5cAsZ1nEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 在db包下，创建一个python模块命名为 database.py ，该模块仅存放SQLALchemy的基本配置。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+b*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "USZsdXvauoZsO6xcmjZc7aQhnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果后续还有其他的业务功能，可能还会再增加很多的路径操作函数到 main.py 文件中，那此时把所有的路径操作函数都定义在 main.py 中就不合适了，不利于代码的管理和维护。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+7*0+n*0*1+7*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UzJedlAmloV3LQx2gEHc717kn1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NxIHdsIIWoABB6xlKJzcBraOnH2": {
+   "type": "image",
+   "align": "center",
+   "src": "b94fa9daa83bbdcfe27ff6ea.webp",
+   "width": 1292,
+   "height": 502,
+   "caption": {}
+  },
+  "WcwQdhhX7o7yEFx8beJcW6YEnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路由（Route）本质上就是一个映射关系，它将客户端发来的HTTP请求（url+方式），映射到后端对应的处理函数上。 而目前在 main.py文件中的路由函数包括：加载伴侣预设信息、与AI交互、会话管理等这三大块路由函数。"
+   },
+   "runs": {
+    "0": "*0+1s*0*1+7*0+14"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JjCRdfa90odvyzxssY6cIFyGn9t": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这部分的代码改造完毕后，可以将服务启动起来，做一个功能测试，如果所有的功能依然正常运行，那就说明我们的代码重构的没有问题，然后再继续下一步的操作。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "KoGRdhb9Lo5fhFx6irfcz2bynwc": {
+   "type": "image",
+   "align": "center",
+   "src": "cb57263b90c215baaedcefe5.webp",
+   "width": 2447,
+   "height": 679,
+   "caption": {}
+  },
+  "LDj3d2spDoTReCxNZDac88yPnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 app 目录下再创建一个包 routers（包下需要新建 __init__.py 文件哦），该目录用于存放一些各个模块的路由函数 。"
+   },
+   "runs": {
+    "0": "*0+z*0*1+b*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HiAcdBD9MoCAPcxUhIscDUC9nCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IGwOd7ZfGoB4M8xkx7vcFRYTnob": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "R1I0d9cGIo4OtWxRQYMc3Cl9n2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前我们在 presets.py ，sessions.py，chat.py 文件中定义的路由函数运行都会报错，因为找不到app这个FastAPI实例 。要解决这个问题，就可以通过FastAPI中提供的 APIRouter 来解决。"
+   },
+   "runs": {
+    "0": "*0+6*0*1+a*0+2*0*1+b*0+1*0*1+7*0+26"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RFGGd7A9sotzTSxLMDDc2iBfnSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那现在大家会看到，在 main.py 文件中，还有大量的与访问路径绑定的路径操作函数，也称之为路由函数 。 目前 main.py 代码如下："
+   },
+   "runs": {
+    "0": "*0+b*0*1+7*0+t*0*2+5*0+5*0*1+7*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UvNIdQyIRo6M8WxtyWRctCK6nqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Gb6WdQyikowe4ZxpMt5cYq9TnpX": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 创建一个目录 app，该目录用于存放项目中的 包 以及 python模块。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "Hn44dMw4Focr9UxOPZ7cU1AFngh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义对外暴露的功能\nfrom .presets import router as presets_router      # 由于几个子模块中的APIRouter对象都叫 router, 为便于区分, 这里起个别名\nfrom .chat import router as chat_router            # 由于几个子模块中的APIRouter对象都叫 router, 为便于区分, 这里起个别名\nfrom .sessions import router as sessions_router    # 由于几个子模块中的APIRouter对象都叫 router, 为便于区分, 这里起个别名\n\n# 控制 import * 的导入行为\n__all__ = [\"presets_router\", \"chat_router\", \"sessions_router\"]"
+   },
+   "runs": {
+    "0": "*0*1+b*0|5+88*0*1+j*0|1+1*0+1q"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TYrUd5iKHoqV7XxyEb2cgkaCnIg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WOm2d0uTJoZHv4xCeTscaE66nmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 app 目录下再创建一个包 utils（包下需要新建 __init__.py 文件哦），该目录用于存放一些工具函数 。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+b*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "E3NKd8w4xogc91xTXiPcquyAn6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 最后，需要在该包的描述文件 __init__.py中，定义该包对外暴露的功能（以简化外部导入），以及控制 import * 的导入行为"
+   },
+   "runs": {
+    "0": "*0+i*0*1+b*0+s*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NJEhdR6c5omWJfxwC45cjE1nneh": {
+   "type": "image",
+   "align": "center",
+   "src": "e622069bf223d38a79f019d4.webp",
+   "width": 1823,
+   "height": 1106,
+   "caption": {}
+  },
+  "O7oDdtNAZowfMwxz7JdcyMzSnUM": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "可插拔：这些路由模块最终可以像“插件”一样轻松挂载回主应用，实现“低耦合，高内聚”。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "TF3Udp4AFoTDK6xDDBqcOKbunOd": {
+   "type": "page",
+   "children": [
+    "NC5Dd4Y25ohWVxxkVLycSYb4nqg",
+    "EhoxdEyXkoTDTuxeP9OcIxyVn9c",
+    "QH8edRA5HoWxTpxZBdxcI6AYnTg",
+    "WDCCdcptyont0wxynDscqcmZnfd",
+    "M1N5daMxUoMDwRxrHtIcu7u0nqd",
+    "Ojd9dRAoqoeTJhxAkDTch0QCn4e",
+    "Psy7d4WHdoJdcWxFr3lcnxQ5nee",
+    "XtVgdDWxkol7OjxFCgCcVDggntg",
+    "OLezdWcmRoSwh0xqVs2cRV8pnTf",
+    "WOqSd9tDNoF00YxnHv9cq8gjn4b",
+    "BbaMdhRfbooIlLxjdEfczTLynmf",
+    "CAF6dWHWlobvfzx7ENHcYMCFnfb",
+    "Z20ndrY3zobwDQxXriccB0ewnMd",
+    "OLbsdNSwyo0tldxHrxOcpn5qnMh",
+    "BHaEdhmQFoB7hjxvxxUceB8Ynve",
+    "VIJFdTeW0o2a72xBDaBcq6nun1f",
+    "Mmkqd4rbKoGiLkxWaXmcjVwlnib",
+    "GNpcdEHVwosR6hxoSN0cyv1Fnzd",
+    "TbkUdfH36o2BRbxFS5fcZR0anHe",
+    "KLujdrknuociL4xXfKUc81iSnTh",
+    "SzkcdPDByowJukxFodQcl5Penue",
+    "EUmCd94FuoNK8JxE6SucjAwVnpg",
+    "DMuodcHOzoh3ZTxDjIhcHio2nnb",
+    "GxjqdshfbolLcvxkYLsc5Cginpf",
+    "GnD9dohjhoP3UFxXzIjcHaVbnZd",
+    "SFMkdFri6oTrGLxMFbBcxvnrnAf",
+    "YD6FdOcRuoostLxSsMyclvN8nJe",
+    "VO45dYnHBoily6xgMIlclJ8bnqP",
+    "I8DUdq05roOZNixfbAgc8CXanch",
+    "P84rdJnSpoljavxDwUfc63JxnLb",
+    "KJVzd3KXfocRVAxRynmcPDmKnxh",
+    "I1I9dyus6oK7vDxCjGdcPmd6nHe",
+    "ZEVYdHXMXoxx36xN65FckqjOnQb",
+    "SPLUdrQQ6oeUYbxvkzKcUIzsn1b",
+    "Ui3pdlYTGoYL32xI2docFyL6nVg",
+    "Txz1dwtp7oRnnrxBAnicFwp3nVh",
+    "BLdod495codPMwxZtgec5ZIqnoc",
+    "V2badgZiHoAU3NxWoHhcVg0onmh",
+    "S8mBdXa5MorFkExcT1XcjVAtnkn",
+    "Gb6WdQyikowe4ZxpMt5cYq9TnpX",
+    "ClOgdtxyzoUsuJxRphlcBsbqnyg",
+    "PMh4dXyhdojNh4xT4N5cExdRnkh",
+    "Uq4Cd1DNYomHA1xBZs5cTLlAnRb",
+    "CAbKdbg2OoCqnVxOdWRcTz0AnAb",
+    "J2eCdIIGooQEKexAJj5cAsZ1nEg",
+    "BNUFdlxjPosbySxhtuWc8oClnzc",
+    "HiAcdBD9MoCAPcxUhIscDUC9nCb",
+    "QysgdwTZdo99zvxNVkIcwoB8nzd",
+    "GfzLdFPmOoZTbaxzhzpcBbYxnVb",
+    "WHoydJ2b2oqXCFxrjZEcD7wqnUg",
+    "Xsj4dF7SUonVYjxomwTc7JnInIb",
+    "KGGzdqT0ToKGa1xRN7ucIxDenFc",
+    "Gqu1dulIZoCeZuxzNcZcywjensc",
+    "OJYkdoDkjocGTHx2tVjcb6pvnNZ",
+    "LaMUdLcpMoax7PxKsAgc7b5fnee",
+    "UskfdelRMoDkuGxanTTc8Y3xnee",
+    "ZFYod4TFhoFxeAxpjSncdIponeg",
+    "UvNIdQyIRo6M8WxtyWRctCK6nqg",
+    "UogZdOxvTo5W0txVbXCckyzrn4b",
+    "IGwOd7ZfGoB4M8xkx7vcFRYTnob",
+    "DcQ2d3bMxoB99KxE6Z3cVp2Gnmf",
+    "QWsxdTdaYo9WENxbDr8chlYznCW",
+    "ZYFod4MJNoU6plxIHkacWZzdnnc",
+    "JBTWd68wmofXL7xhK13c5n34nRb",
+    "CVQVduJDFo6ZjwxpuhEcCUpMn1g",
+    "Oal2dY0lSoWCXkxzJ6ac8egUntd",
+    "YFCAdIr2ooHVl4x1gX8cQeGlnHc",
+    "XC4MdysEfoYYeMxkoT6chWgCnmd",
+    "GPLEdbJIDoG3cNxyoRBcR6eenAB",
+    "HbpNdRFQzov6rVxvkdPc5Ng9n2f",
+    "RuW9ds5Kgo95FpxU4Hsc4py3nVh",
+    "XskMdhZjpoE9EExxZEMc6mP3nAg",
+    "XeXZdtvUbobJp8xwaXJcPLsEn5f",
+    "TattdFyhJohv6Ix5bTYcLxFmnVc",
+    "YQkDdePVhogd7XxjW3ecxfOvnzc",
+    "PBQRdiClRo7n26xmmqgcs50JnLg",
+    "WKpZdWRp7ox1XhxvKwjc6EXcnZh",
+    "Vn6BdlJaNoiPDpxHAFic25PQnng",
+    "WOm2d0uTJoZHv4xCeTscaE66nmg",
+    "FYvYdgxFIo6Yyixel6bcamEknGf",
+    "NGJHd5L2ZoSbdbxd6jqcZfptnOb",
+    "X43cdeTv2oAysDx955AcnT8xndc",
+    "UIFLdW9SwoMO3GxOE9vcoWQUnSc",
+    "CWJCdPwzLoxBHTx46wkcnSXxnjb",
+    "E3NKd8w4xogc91xTXiPcquyAn6f",
+    "K81VdvrbOo7ldDx98kjcGLJRn8f",
+    "TYrUd5iKHoqV7XxyEb2cgkaCnIg",
+    "Hvu9dUwdro4BCXxjzg3cpfITnYd",
+    "GOnCdpBVfogKGFxeq8qciCGwngG",
+    "Z3L1dSecRoLxW1xILazcErw2nXb",
+    "A9oNd1EziomjJzxIXNpcvcXNnKe",
+    "VnlAdH8HIoIDNmxvMvYc1CGqnxe",
+    "Q6QoddyG3o9yUgxZmIIc9OkRn4e",
+    "XoJtdVccUoQWZmxeMVNcTOtGnqc",
+    "OqMfdoAlboR6BXx1TmNcHL5fnAh",
+    "WvGEddFJloD3JHxKDiDcg8W0n4e",
+    "LOEvdPcIEogDrNxLhZQcOHZxnAb",
+    "EXbadKtXKojbdKxNLRkceUzfn6c",
+    "TCQLdH8WVozGHWxH5lKc312qnkb",
+    "CjnId3a2roBPwMxcYhWc90z4n4c",
+    "MVgad4RjQo81ZnxUHDMcUmUinzd",
+    "HrtKdf9yeoSZB2xFyD5cVwY0njb",
+    "LPqmd8SrJo8vxKxeMUqc38Bgngf",
+    "B7btdE5aFoesg9x7gdUc8jMcnWc",
+    "JjCRdfa90odvyzxssY6cIFyGn9t",
+    "MGjnddVLno5hTQxxn7wctvSpnfh",
+    "WGjGddkVWoizOdxV9n0cmYuJnKc",
+    "NJEhdR6c5omWJfxwC45cjE1nneh",
+    "WQmEdz4Ipo6sOrxWAWYcTq2hnyh",
+    "VMfjdM5VkoBjvfx1ipJcpb7zndf",
+    "NlN3d64lSoUPiSxBDXgciuTsnrh",
+    "QoPmdUBROofunuxgtEjc2aLgnSg",
+    "RFGGd7A9sotzTSxLMDDc2iBfnSe",
+    "O9dbdXahFoVPAmxHHbpcwwf9nZe",
+    "MXM3dHb2OoeA9MxrgyfcGAJMndD",
+    "UzJedlAmloV3LQx2gEHc717kn1b",
+    "Pc5VdZ6GboW0RHxSeUFc7Eh4nJV",
+    "WcwQdhhX7o7yEFx8beJcW6YEnIh",
+    "USZsdXvauoZsO6xcmjZc7aQhnIb",
+    "Xe79dLDVtoaonSxXd84c4CHenqh",
+    "PwDFdVtG1o2sY8xiKw8cIajUnmg",
+    "LDj3d2spDoTReCxNZDac88yPnmf",
+    "Xhi9dql9Xo29s5xuLUTcUFhMnUg",
+    "Mx5IdZGfEopUv8xAR9xcMaUVnjb",
+    "TZqUdsh7zoaZe2xE01ScVHyOnJb",
+    "K2SFdF7G7obW5dxK5dHcZRvpnug",
+    "RuSWdmVzloIAHBxDP1kcjPvjnid",
+    "Pg77ddAgBoNkMmxemtPc6x7AnEd",
+    "MOO6dGLgsoY8TKxP5AdcwmqsnFw",
+    "LxEEdsftHoTyoaxDYrRchyQcnr9",
+    "QWXRdiCueoXsHTxvkencPg1AnIh",
+    "Pz6udojftor0dbx7cSLchj1Bnoh",
+    "Prdhdsva9o1k2OxA6EJcj7URn5b",
+    "WyYqdungQob94Wx2Cohcwv9RnRb",
+    "R1I0d9cGIo4OtWxRQYMc3Cl9n2e",
+    "J1QxdyyCGoJOeVxG1zIcCdiWnVc",
+    "ACI1dEFO6oGqaNx6FlRcCT8Ynvh",
+    "W5o7dGgYyolFyzx8t6Hcg8bYnEc",
+    "OxezdzWvWoPrfOxowizcCMhtnJe",
+    "EcsIdm1MwopGyVx5VT8cW3Dqn0e",
+    "FAtidLHgKoOJ7nxvgLZcnrQgnqg",
+    "T2Wvdw3jhofOWuxvFQTcAwHontc",
+    "FTYCdiCsko6VJoxyZZlcW3JQnpd",
+    "VAL7dmFu1oJ7Zwx1u5ncwxxNnCc",
+    "K88HdPqUUoDO7Qx7WyCcsclPnJx",
+    "BWoGd9g7DoDwv5xFnXycXxsTnp9",
+    "Aa9cd9Z1WohamOxTKw8cEXQonDh",
+    "O6p1dnja9oZAYAxAwAlcCuaJnEc",
+    "XmNTdrlhboVK6lxlGwpc9jBmnSh",
+    "XdvydkIAto5j9uxleogch8J2nmd",
+    "GBSnd4jvBoepeJx0HYUcj4USnNg",
+    "DqnfdFrZyogzLRxxGNEcLjolnih",
+    "SxN7duC5UoLeslxLX0ccnfIPnKb",
+    "CdeodaAmMoMPbkxcgq0csiALnyE",
+    "DO6Ddd4VSoKiIgx6myrc4C25nDc",
+    "U51Sd0XnYoUPHcx13FwcAoNInCc",
+    "ZBkudHxwroUvZ5xDlFOcwj60ndb",
+    "QKmZdKiq5ojpm5xVYXZcXzc0nyg",
+    "K57bdxf1Goa80LxplYaciUHknyc",
+    "JL2BdyJ3UokubGxiDrHcSilinCd",
+    "JgJcdRZyKoNQy7xakN1cuuGrnEc",
+    "DmGDdDRl5o9bnzxomhccxJpQnYd",
+    "MFQndtm2HoNFVIxQF7jcXNgUnm0",
+    "Hn44dMw4Focr9UxOPZ7cU1AFngh",
+    "N0nqdEV2so4TNsx6x6DcrnNJnCb",
+    "APRRd6g4ioHqsHxqHwHcqKiansg",
+    "I8HNdIBaZoHBtDxlbcncxQM1nHh",
+    "Y5F0dMFqJotqjoxTWOkcAQqsnGg",
+    "TKXkdZKkGo3xlpx66MHcubO2nsc",
+    "G4efdLtEQo0azdxPmihchYalnOc",
+    "NNGHdPj6YoLTyexB1jlcegT5nDg",
+    "XMNmdRPz6oyvWdxjTRMcNtPGnmf",
+    "Ip92dQPDxofKOYx12CWc2Zsanyg",
+    "YIdtdwhy9oRyNIxiGkycFPZbnEe",
+    "GqDfdljwPoT2xDxLCEicwMQanOd",
+    "SZz5d5rnAoSPrPx3VU4cak9Bn4q",
+    "SVbodUa28oEJAlxSaSKcIoe8nme",
+    "NxIHdsIIWoABB6xlKJzcBraOnH2",
+    "DLfMd09nwoATOOxm3JZcIjAlnSd",
+    "ZEjWdl1pAoqgJxxkW8uc9Xl8nqb",
+    "SffidaZWooSzzsxBONdcxcahnNc",
+    "PPMFdFPWXoi8k3x6lJDcKkfln2v",
+    "ONyEdL6LioEiEyxp06PcFUIMncg",
+    "ZLlUdMhAdo1hcBxw7yWc37Jfnnh",
+    "WNv3dy3tFoRHMFxshqxcHcyFnHb",
+    "SMuIdboMaojVDyxNobvcgOz7n5f",
+    "KmPPdB7qVof3FUxwHq1c8ltKnQf",
+    "WTNyd751voJADYxhrSpcoiz0nJg",
+    "YzR0dR7zUoeQFHxGa9xcPCa2nAh",
+    "VYsAdHvEboTfjlxHKS0cOXbTnSc",
+    "UvzHdjQHUoTislxpu5mcXkAOnYe",
+    "CJ8Adu75noSCjnxCH0ic2IdknQg",
+    "Fd5BdDs6eoBImRxmsnWcmIOenhc",
+    "Vw9QdqJN1ovgCJx1UjYcfnT0nKb",
+    "Ab8HdReMOoRsGixsT6FcSJ65nih",
+    "HQzgdb1NeoXv6ZxHCyYcUyM7nCc",
+    "VEVGdUkbXospTxxp85LcoLcUnoe",
+    "XptxdsLnxoLknfxxiI5cO4ZUn2d",
+    "LrRydBNleosBZXxJuWbcNGN1ndP",
+    "PJo7dNYohoMoyZx3fKqcXbN2nof",
+    "Tapedz525oHTdxx9LIKcki3xneb",
+    "O5Uhdltoeo9zNvxbJkGcQpo6noz",
+    "T9vrdKFTho9FX2xMHxqcldyLnSd",
+    "BN2Md99Giohi88xuTF3cGFUrnjc",
+    "F1ofdha1goOxzyxteJCcjtHmnQf",
+    "AgIsd4jaLoqqTSxGtKncmyLxnHg",
+    "LxTSdCeAzomfOIxYmY0cB8fJnWh",
+    "EvprdEZQtoAn9XxTdTccIfxrnig",
+    "Iu3udWnNRopn1mx8rRCcHqVcnid",
+    "YdB7derjXoSVOjxU2EgcMAE6nSe",
+    "MrN7dT5oAoHPkTxUFyVcsiZFnfg",
+    "QSHgdBxHPoqPkWxtVJccwzZin4b",
+    "UejHdXk26oyoWaxO29zcYz64nCf",
+    "AMnbdroTVoAZWpxHLXzcYh5DnWc",
+    "M4NUdu1SKoV5YexGQGUc6yIznAg",
+    "YLbNd4D0Ho9q4fxt9IJcipmfnRd",
+    "PE6xdNnojotcqfxFS5AcNUoknBc",
+    "EsQMdWLDBobynbxXk3ac7vJBnch",
+    "P72lds39zo6Oz2xjRmAc94avnCg",
+    "PCRZdXiX9opndUxD39ucl3Zjnwf",
+    "Zj6FdRNx7otlouxq0SKcaDg5nJb",
+    "KQrEdQuacodx2Ixls6fcqon4noe",
+    "QwLjd0NYNoOTPOxsamhcuSwBnjh",
+    "Cm9XdeLl2oNUnpxRMs7cDRREnbh",
+    "KoGRdhb9Lo5fhFx6irfcz2bynwc",
+    "XFkndvr6Vo3nm9xyAyQcBg1Mnhf",
+    "APstdKKvgoGEwrxI3zWc4Mlqnkg",
+    "BUlydX6jIo4ifJxNCqWctgIenQr"
+   ],
+   "align": "",
+   "text": {
+    "0": "第十章-Python-AI应用实战(重构优化)"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "XskMdhZjpoE9EExxZEMc6mP3nAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4).  模块改造完毕后，记得需要调整原来的 main.py 中 import导入的代码，调整为 从 app.schemas 包中导入对应的类。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+7*0+l*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MXM3dHb2OoeA9MxrgyfcGAJMndD": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "针对于这个案例来说，其实还好，里面的API接口没几个。 但是此时大家想，如果我们开发的是一个大型的项目，涉及到的API接口可能几十、甚至于几百个，如果这几百个API接口对应的路径操作函数全部都定义在 main.py 文件中，此时我们的代码就会非常的难以维护和管理。所以接下来呢，我们就需要来优化这一块的代码。而要来优化这一块的代码，就需要学习一下FastAPI中的路由。"
+   },
+   "runs": {
+    "0": "*0+2s*0*1+7*0+26"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SVbodUa28oEJAlxSaSKcIoe8nme": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前，这个案例的代码结构如下："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NlN3d64lSoUPiSxBDXgciuTsnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YD6FdOcRuoostLxSsMyclvN8nJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么对于这种可能会随着项目业务的扩展，而持续增长的代码结构，可以使用包，来对多个模块进行归类管理和维护。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "N0nqdEV2so4TNsx6x6DcrnNJnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Pc5VdZ6GboW0RHxSeUFc7Eh4nJV": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "FastAPI路由"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "UIFLdW9SwoMO3GxOE9vcoWQUnSc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\n\n#生成会话名称\ndef generate_session_name():\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")"
+   },
+   "runs": {
+    "0": "*0|2+v*0*1+7*0|2+u*0+1j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OLezdWcmRoSwh0xqVs2cRV8pnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如像下面这样子，定义了两个Python文件，一个是 db.py 存放SQLALchemy数据库操作的基础信息、与数据库表映射的模型信息，代码如下："
+   },
+   "runs": {
+    "0": "*0+r*0*1*2+5*0+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ui3pdlYTGoYL32xI2docFyL6nVg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XC4MdysEfoYYeMxkoT6chWgCnmd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XmNTdrlhboVK6lxlGwpc9jBmnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就先在 presets.py、sessions.py、chat.py 这三个子模块中，在定义路由函数之前，先创建APIRouter路由对象。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+a*0+1*0*1+b*0+1*0*1+7*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Z20ndrY3zobwDQxXriccB0ewnMd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom openai import OpenAI\nfrom pydantic import BaseModel\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\nfrom db import session_factory, AiSession, AiPreset, AiMessage, get_session\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,     # 日志级别 记录的是当前级别及以上级别的日志\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"   # 日志输出的格式\n)\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n\n# ------------------------Pydantic模型定义---------------------------------\n# 统一响应的结果-封装\nclass ApiResponse(BaseModel):\n    code:int =200  #状态码\n    message:str =\"操作成功\"   #提示信息\n    data:Any =None  #返回数据\n#封装创建对话的数据信息\nclass CreateSessionModel(BaseModel):\n    nick_name:str\n    nature: str\n#会话响应信息\nclass ChatRequestModel(BaseModel):\n    session_name:str #会话名称\n    message:str      #用户信息\n    nick_name:str   #昵称\n    nature:str    #性格\n\n\n\n#------------------------------------------------------------------------\n#声明会话名称\ndef generate_session_name():\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\n#-------------------------------------------------------------------------\n# 创建OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'), base_url=\"https://api.deepseek.com\")\n# 系统提示词\nSYSTEM_PROMPT = \"\"\"\n    你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n\"\"\"\n\n\n\n#3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets()->ApiResponse:\n    logging.info(\"获取伴侣预设信息列表\")\n    # 获取session\n    session = session_factory()\n\n    # 执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    # 释放资源\n    await session.close()\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)\n\n\n\n@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)\n\n\n#4.创建会话>会话名称------>将该会话的数据信息，保存到文件中；\n@app.post(\"/api/sessions\",summary=\"创建会话\")\nasync def create_session(request: CreateSessionModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"创建会话,{request.nick_name}:{request.nature}\")\n\n    # 1.生成会话名称--->2026-06-23_14-50-09\n    session_name=generate_session_name()\n    ai_session = AiSession(session_name=session_name,nick_name=request.nick_name,nature=request.nature,create_time=datetime.now(),update_time=datetime.now())\n    session.add(ai_session)\n    await session.commit()  # 提交数据\n\n    #3.返回\n    return ApiResponse(code=200,message=\"创建会话成功\",data=session_name)\n\n\n#5.与AI大模型交互\n@app.post(\"/api/chat\",summary=\"与AI大模型交互\",response_model=ApiResponse)\nasync def chat(request:ChatRequestModel,session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"与AI大模型交互,{request.session_name}-{request.message}-{request.nick_name}-{request.nature}\")\n\n    # 1. 加载会话数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == request.session_name))\n    ai_session = session_result.scalars().one()\n\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    session_data=[{\"role\":i.role,\"content\":i.content}for i in ai_messages]\n\n    #组装系统提示词\n    system_prompt=SYSTEM_PROMPT % (request.nick_name,request.nature)\n\n    #构建与AI交互的消息列表\n    messages=[ {\"role\":\"system\",\"content\":system_prompt}]    ##系统提示词\n    for msg in session_data: #历史会话信息\n        messages.append(msg)\n    messages.append({\"role\":\"user\",\"content\":request.message}) #用户最新消息\n\n    logging.info(f\"------------->请求的会话信息:{messages}\")\n    #调用deekseek\n    response=client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages = messages,\n        stream = False,\n        reasoning_effort = \"high\",\n        extra_body = {\"thinking\": {\"type\": \"disabled\"}}\n    )\n   #获取响应数据\n    ai_response_data=response.choices[0].message.content  #ai的回复\n\n    #插入两条信息 user和assistant\n    session.add(AiMessage(session_id=ai_session.id,role=\"user\",content=request.message, create_time=datetime.now()))        # type:ignore\n    session.add(AiMessage(session_id=ai_session.id,role=\"assistant\",content=ai_response_data, create_time=datetime.now()))  # type:ignore\n\n    # 更新性格,昵称\n    ai_session.nature = request.nature\n    ai_session.nick_name = request.nick_name\n\n    # 提交数据\n    await session.commit()\n\n    #响应数据到前端\n    return ApiResponse(code=200,message=\"操作成功\",data=ai_response_data)\n\n\n\n\n#6.加载历史会话列表\n@app.get(\"/api/sessions\",summary=\"加载历史会话列表\")\nasync def load_sessions(session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(\"加载历史会话列表\")\n\n    session_result = await session.execute(select(AiSession.session_name).order_by(AiSession.session_name.desc()))\n    session_list = session_result.scalars().all()   # scalars 获取的就是第一列的数据\n\n    return ApiResponse(code=200,message=\"加载历史会话列表成功\",data=session_list)\n\n\n\n#7.加载指定会话数据  --->/api/sessions/2026-06-24_08-52-27，/api/sessions/2026-06-24_08-56-09--->路径参数\n@app.get(\"/api/sessions/{session_name}\")\nasync def load_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"加载指定会话数据:{session_name}\")\n    #获取会话基本数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #获取会话信息\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    #3.组装数据\n    session_data={\n        \"nick_name\":ai_session.nick_name,\n        \"nature\":ai_session.nature,\n        \"session_name\":ai_session.session_name,\n        \"messages\":[{\"role\":i.role,\"content\":i.content} for i in ai_messages]\n    }\n    return ApiResponse(code=200,message=\"加载指定会话数据成功\",data=session_data)\n\n\n\n#8.删除指定会话数据\n@app.delete(\"/api/sessions/{session_name}\")\nasync def delete_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"删除指定会话数据:{session_name}\")\n    #查询基本信息 拿到id\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #删除该条对应的会话信息\n    await session.execute(delete(AiMessage).where(AiMessage.session_id == ai_session.id))\n\n    #删除基本信息\n    await session.execute(delete(AiSession).where(AiSession.id == ai_session.id))\n\n    # 提交事务\n    await session.commit()\n\n    return ApiResponse(code=200,message=\"删除指定会话数据成功\",data=None)\n\n# 统一处理异常信息\n@app.exception_handler(Exception)\ndef handle_exception(request: Request, exc: Exception):\n    logging.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(content={\"code\": 500, \"message\": \"服务器内部错误\"})\n\n\n\n# 启动服务\nif __name__ =='__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8000) #access_log=False 禁用日志\n\n"
+   },
+   "runs": {
+    "0": "*0|6h+62r"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "I8DUdq05roOZNixfbAgc8CXanch": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方式二：拆分包"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "K2SFdF7G7obW5dxK5dHcZRvpnug": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "presets.py"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Wghvdxzvmo6VTPxtyjTcbYOTnpg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "正确的做法是：在应用启动时加载一次模型，然后在所有请求之间共享这个模型，当应用关闭时再释放这个模型占用的资源。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "YRdYdqliAoyT8gxJOZbcjgsvnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "假设你的AI应用需要加载一个大型的机器学习模型（比如DeepSeek模型），这个模型文件可能有好几个GB大小。如果每次处理请求时都加载一次模型，那么："
+   },
+   "runs": {
+    "0": "*0+23"
+   },
+   "styles": {}
+  },
+  "MGjnddVLno5hTQxxn7wctvSpnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "T9vrdKFTho9FX2xMHxqcldyLnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示代码："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WOqSd9tDNoF00YxnHv9cq8gjn4b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom sqlalchemy import Integer, String, DateTime\nfrom sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker\nfrom sqlalchemy.orm import Mapped, mapped_column, DeclarativeBase\n\n# 1. 创建引擎(支持异步操作)\nengine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db?charset=utf8mb4\", echo=True)\n\n# 2. 声明模型类\nclass Base(DeclarativeBase):\n    pass\n\nclass AiPreset(Base):\n    \"\"\"伴侣预设表\"\"\"\n    __tablename__ = \"ai_preset\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"预设名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"伴侣性格描述\")\n    sort_order: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"排序顺序\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiPreset(id={self.id}, name={self.name}, nick_name={self.nick_name}, nature={self.nature}, sort_order={self.sort_order}, create_time={self.create_time})\"\n\n\nclass AiSession(Base):\n    \"\"\"会话表\"\"\"\n    __tablename__ = \"ai_session\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_name: Mapped[str]= mapped_column(String(50), unique=True, nullable=False, comment=\"会话名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, default=\"小甜甜\", comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, default=\"活泼开朗的东北姑娘\", comment=\"伴侣性格\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n    update_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"更新时间\")\n\n    def __repr__(self):\n        return f\"AiSession(id={self.id}, session_id={self.session_name}, nick_name={self.nick_name}, nature={self.nature}, create_time={self.create_time}, update_time={self.update_time})\"\n\n\nclass AiMessage(Base):\n    \"\"\"消息表\"\"\"\n    __tablename__ = \"ai_message\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_id: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"会话ID\")\n    role: Mapped[str] = mapped_column(String(20), nullable=False, comment=\"消息角色：user-用户，assistant-AI\")\n    content: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"消息内容\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiMessage(id={self.id}, session_id={self.session_id}, role={self.role}, content={self.content}, create_time={self.create_time})\"\n\n# 3. 会话工厂(支持异步操作)\nsession_factory = async_sessionmaker(engine)\n\n# 4. 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        await session.close()\n"
+   },
+   "runs": {
+    "0": "*0|1w+2dw"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BLdod495codPMwxZtgec5ZIqnoc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优化的思路我们清楚之后，那接下来，我们基于前面的 《AI智能伴侣》案例，来讲解一下项目模块化的重构、优化方案。 我们先来优化SQLALchemy操作数据库的配置信息。"
+   },
+   "runs": {
+    "0": "*0+2b"
+   },
+   "styles": {}
+  },
+  "J1QxdyyCGoJOeVxG1zIcCdiWnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Oal2dY0lSoWCXkxzJ6ac8egUntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 schemas 包下，创建一个python模块命名为 schemas.py ，该模块仅存放FastAPI中定义的Pydantic模型（将之前在main.py中定义的FastAPI的Pydantic模型提取到该模块中）。"
+   },
+   "runs": {
+    "0": "*0+x*0*1+a*0+20"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QSHgdBxHPoqPkWxtVJccwzZin4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们已经知道了如何通过FastAPI提供的lifespan参数和异步上下文管理器来实现生命周期管理，并掌握了如何在项目启动时执行一些环境准备的工作，以及在项目停止时，执行一些环境的清理工作。 "
+   },
+   "runs": {
+    "0": "*0+l*0*1*2+8*0+1v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "QWXRdiCueoXsHTxvkencPg1AnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "F1ofdha1goOxzyxteJCcjtHmnQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PCRZdXiX9opndUxD39ucl3Zjnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Txz1dwtp7oRnnrxBAnicFwp3nVh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WyYqdungQob94Wx2Cohcwv9RnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CYbVdwJNaoIZxqxvlmec94lmnQb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "模块化：将不同业务的路由拆分到不同的文件中（例如 routers/users.py、routers/perms.py），让代码结构一目了然。"
+   },
+   "runs": {
+    "0": "*0+p*0*1+g*0+1*0*1+g*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GfzLdFPmOoZTbaxzhzpcBbYxnVb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom sqlalchemy import Integer, String, DateTime\nfrom sqlalchemy.orm import Mapped, mapped_column\n\nfrom app.db.database import Base\n\n\nclass AiPreset(Base):\n    \"\"\"伴侣预设表\"\"\"\n    __tablename__ = \"ai_preset\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"预设名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"伴侣性格描述\")\n    sort_order: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"排序顺序\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiPreset(id={self.id}, name={self.name}, nick_name={self.nick_name}, nature={self.nature}, sort_order={self.sort_order}, create_time={self.create_time})\"\n\n\nclass AiSession(Base):\n    \"\"\"会话表\"\"\"\n    __tablename__ = \"ai_session\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_name: Mapped[str] = mapped_column(String(50), unique=True, nullable=False, comment=\"会话名称\")\n    nick_name: Mapped[str] = mapped_column(String(50), nullable=False, default=\"小甜甜\", comment=\"伴侣昵称\")\n    nature: Mapped[str] = mapped_column(String(500), nullable=False, default=\"活泼开朗的东北姑娘\", comment=\"伴侣性格\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n    update_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"更新时间\")\n\n    def __repr__(self):\n        return f\"AiSession(id={self.id}, session_id={self.session_name}, nick_name={self.nick_name}, nature={self.nature}, create_time={self.create_time}, update_time={self.update_time})\"\n\n\nclass AiMessage(Base):\n    \"\"\"消息表\"\"\"\n    __tablename__ = \"ai_message\"\n\n    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True, comment=\"主键\")\n    session_id: Mapped[int] = mapped_column(Integer, nullable=False, comment=\"会话ID\")\n    role: Mapped[str] = mapped_column(String(20), nullable=False, comment=\"消息角色：user-用户，assistant-AI\")\n    content: Mapped[str] = mapped_column(String(500), nullable=False, comment=\"消息内容\")\n    create_time: Mapped[datetime] = mapped_column(DateTime, nullable=False, comment=\"创建时间\")\n\n    def __repr__(self):\n        return f\"AiMessage(id={self.id}, session_id={self.session_id}, role={self.role}, content={self.content}, create_time={self.create_time})\""
+   },
+   "runs": {
+    "0": "*0|4+3l*0*1+w*0|4+p*0+4*0*2+b*0|1+1*0*2+4*0|e+lo*0+4*0*2+9*0|1+1*0*2+4*0|e+nw*0+4*0*2+9*0|1+1*0*2+4*0|9+ee*0+41"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GxjqdshfbolLcvxkYLsc5Cginpf": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "ai_partner/\n  ├── config.py          # 与AI交互配置信息   \n  ├── database.py        # SQLALchemy链接数据库信息\n  ├── models.py          # 多个ORM模型挤在一起\n  ├── schemas.py         # 多个Pydantic模型挤在一起\n  ├── presets_route.py   # 伴侣预设信息处理的API接口\n  ├── sessions_route.py  # 会话管理的API接口\n  ├── chat_route.py      # 与AI交互的API接口\n  └── main.py            # 程序运行的入口"
+   },
+   "runs": {
+    "0": "*0|8+8b*0+y"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "P72lds39zo6Oz2xjRmAc94avnCg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from .database import Base, get_session, init_db, close_db\nfrom .models import AiPreset, AiSession, AiMessage\n\n__all__ = [\"Base\", \"get_session\", \"AiPreset\", \"AiSession\", \"AiMessage\", \"init_db\", \"close_db\"]"
+   },
+   "runs": {
+    "0": "*0+13*0*1+j*0|3+1h*0+1y*0*1+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AgIsd4jaLoqqTSxGtKncmyLxnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@asynccontextmanager装饰器将普通函数转换为异步上下文管理器，yield之前的代码在项目启动时执行，yield之后的代码在项目停止（退出）时执行 。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+k*0*1+5*0+e*0*1+5*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CjnId3a2roBPwMxcYhWc90z4n4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 最后，需要在该包的描述文件 __init__.py中，定义该包对外暴露的功能（以简化外部导入），以及控制 import * 的导入行为"
+   },
+   "runs": {
+    "0": "*0+i*0*1+b*0+s*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PwDFdVtG1o2sY8xiKw8cIajUnmg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基础代码拆分"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "YFCAdIr2ooHVl4x1gX8cQeGlnHc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from typing import Any\nfrom pydantic import BaseModel\n\n# ------------------------Pydantic模型定义---------------------------------\n# 统一响应的结果-封装\nclass ApiResponse(BaseModel):\n    code:int =200           # 状态码\n    message:str =\"操作成功\"   # 提示信息\n    data:Any =None          # 返回数据\n\n#封装创建对话的数据信息\nclass CreateSessionModel(BaseModel):\n    nick_name:str\n    nature: str\n\n#会话响应信息\nclass ChatRequestModel(BaseModel):\n    session_name:str    # 会话名称\n    message:str         # 用户信息\n    nick_name:str       # 昵称\n    nature:str          # 性格"
+   },
+   "runs": {
+    "0": "*0|3+1j*0*1+1z*0|1+1*0*1+c*0|2+v*0+s*0*1+5*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+o*0*1+6*0|2+2*0*1+c*0|5+21*0*1+7*0|2+10*0+o*0*1+6*0|1+1*0*1+4*0+k*0*1+6*0|1+1*0*1+4*0+k*0*1+4*0|1+1*0*1+4*0+k*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZBkudHxwroUvZ5xDlFOcwj60ndb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import logging\nfrom datetime import datetime\nfrom fastapi import Depends, APIRouter\nfrom sqlalchemy import select\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.ai import SYSTEM_PROMPT, client\nfrom app.db import get_session, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel\n\nrouter = APIRouter(prefix=\"/api\", tags=[\"AI交互信息\"])\n\n#5.与AI大模型交互\n@router.post(\"/chat\",summary=\"与AI大模型交互\",response_model=ApiResponse)\nasync def chat(request:ChatRequestModel,session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"与AI大模型交互,{request.session_name}-{request.message}-{request.nick_name}-{request.nature}\")\n\n    # 1. 加载会话数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == request.session_name))\n    ai_session = session_result.scalars().one()\n\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    session_data=[{\"role\":i.role,\"content\":i.content}for i in ai_messages]\n\n    #组装系统提示词\n    system_prompt=SYSTEM_PROMPT % (request.nick_name,request.nature)\n\n    #构建与AI交互的消息列表\n    messages=[ {\"role\":\"system\",\"content\":system_prompt}]    ##系统提示词\n    for msg in session_data: #历史会话信息\n        messages.append(msg)\n    messages.append({\"role\":\"user\",\"content\":request.message}) #用户最新消息\n\n    logging.info(f\"------------->请求的会话信息:{messages}\")\n    #调用deekseek\n    response=client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages = messages,\n        stream = False,\n        reasoning_effort = \"high\",\n        extra_body = {\"thinking\": {\"type\": \"disabled\"}}\n    )\n   #获取响应数据\n    ai_response_data=response.choices[0].message.content  #ai的回复\n\n    #插入两条信息 user和assistant\n    session.add(AiMessage(session_id=ai_session.id,role=\"user\",content=request.message, create_time=datetime.now()))        # type:ignore\n    session.add(AiMessage(session_id=ai_session.id,role=\"assistant\",content=ai_response_data, create_time=datetime.now()))  # type:ignore\n\n    # 更新性格,昵称\n    ai_session.nature = request.nature\n    ai_session.nick_name = request.nick_name\n\n    # 提交数据\n    await session.commit()\n\n    #响应数据到前端\n    return ApiResponse(code=200,message=\"操作成功\",data=ai_response_data)"
+   },
+   "runs": {
+    "0": "*0|2+19*0+r*0*1+b*0|8+6d*0*1+1e*0|2+2*0*2+b*0|1+1*0+1*0*1+6*0|4+7i*0+4*0*2+b*0|1+1*0*2+4*0|8+aq*0+4*0*2+8*0|1+1*0*2+4*0|2+1u*0+4*0*2+d*0|1+1*0*2+4*0+1l*0*2+7*0|1+1*0*2+4*0+p*0*2+7*0|1+1*0*2+8*0|1+l*0+1r*0*2+7*0|2+2*0*2+4*0|1+1e*0+4*0*2+b*0|1+1*0*2+4*0|7+68*0+3*0*2+7*0|1+1*0*2+4*0+1i*0*2+6*0|2+2*0*2+q*0|1+1*0*2+4*0+3c*0*2+d*0|1+1*0*2+4*0+3c*0*2+d*0|2+2*0*2+d*0|1+1*0*2+4*0|3+29*0+4*0*2+6*0|1+1*0*2+4*0|2+o*0+4*0*2+8*0|1+1*0*2+4*0+1t"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ],
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DcQ2d3bMxoB99KxE6Z3cVp2Gnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Fd5BdDs6eoBImRxmsnWcmIOenhc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "Uq4Cd1DNYomHA1xBZs5cTLlAnRb": {
+   "type": "image",
+   "align": "left",
+   "src": "6fa20bd9f1d68aba02c612ba.png",
+   "width": 1120,
+   "height": 398,
+   "caption": {}
+  },
+  "XdvydkIAto5j9uxleogch8J2nmd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "presets.py"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "S8mBdXa5MorFkExcT1XcjVAtnkn": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "SQLALchemy配置代码重构"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EUmCd94FuoNK8JxE6SucjAwVnpg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "方式一：拆分模块"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "K88HdPqUUoDO7Qx7WyCcsclPnJx": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建 APIRouter 路由对象 （路由对象的用法，与FastAPI基本都是一样的）。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "LOEvdPcIEogDrNxLhZQcOHZxnAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 ai 包下，创建一个python模块命名为 config.py ，该模块仅存放一些与AI大模型交互的基础信息（将之前在main.py中定义的与AI大模型交互的基础代码抽取到该模块中）。"
+   },
+   "runs": {
+    "0": "*0+s*0*1+9*0+1p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZYFod4MJNoU6plxIHkacWZzdnnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 app 目录下再创建一个包 schemas（包下需要新建 __init__.py 文件哦），该目录用于存放 FastAPI中定义的Pydantic模型。"
+   },
+   "runs": {
+    "0": "*0+z*0*1+b*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Mx5IdZGfEopUv8xAR9xcMaUVnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OLbsdNSwyo0tldxHrxOcpn5qnMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OxezdzWvWoPrfOxowizcCMhtnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "APIRouter 是 FastAPI 官方推荐的“路由组织器”，用于将不同模块的接口拆分到独立文件中，最后像拼图一样整合到主应用，既保持了代码整洁，又保留了 FastAPI 的全部强大功能。"
+   },
+   "runs": {
+    "0": "*0*1*2+9*0*1+2f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VnlAdH8HIoIDNmxvMvYc1CGqnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YQkDdePVhogd7XxjW3ecxfOvnzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这部分的代码改造完毕后，可以将服务启动起来，做一个功能测试，如果所有的功能依然正常运行，那就说明我们的代码重构的没有问题，然后再继续下一步的操作。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "Aa9cd9Z1WohamOxTKw8cEXQonDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GPLEdbJIDoG3cNxyoRBcR6eenAB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 最后，需要在该包的描述文件 __init__.py中，定义该包对外暴露的功能（以简化外部导入），以及控制 import * 的导入行为"
+   },
+   "runs": {
+    "0": "*0+i*0*1+b*0+s*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O5Uhdltoeo9zNvxbJkGcQpo6noz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "O6p1dnja9oZAYAxAwAlcCuaJnEc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "创建APIRouter路由"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "GOnCdpBVfogKGFxeq8qciCGwngG": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os.path\nfrom datetime import datetime\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom openai import OpenAI\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\n# from app.db.database import session_factory, AiSession, AiPreset, AiMessage, get_session\nfrom app.db import get_session, AiPreset, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel, CreateSessionModel\nfrom app.utils import generate_session_name\n\n# 常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,     # 日志级别 记录的是当前级别及以上级别的日志\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"   # 日志输出的格式\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n\n# 1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n# 挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")"
+   },
+   "runs": {
+    "0": "*0|9+9u*0+g*0*1+6*0|2+2*0*1+2i*0|3+3u*0*2+17*0|2+2*0*1+1c*0|2+m*0+s*0*1+n*0|1+1*0*1+4*0+2e*0*1+9*0|2+3*0*1+h*0|4+1m*0*1+f*0|2+1y*0*1+q*0|1+1*0+1s"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "BbaMdhRfbooIlLxjdEfczTLynmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EhoxdEyXkoTDTuxeP9OcIxyVn9c": {
+   "type": "image",
+   "align": "center",
+   "src": "04efa2e066334ae9fd975ad3.webp",
+   "width": 2559,
+   "height": 1368,
+   "caption": {}
+  },
+  "BNUFdlxjPosbySxhtuWc8oClnzc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker\nfrom sqlalchemy.orm import DeclarativeBase\n\n# 1. 创建引擎(支持异步操作)\nengine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db?charset=utf8mb4\", echo=True)\n\n# 2. 声明模型类(父类)\nclass Base(DeclarativeBase):\n    pass\n\n# 3. 会话工厂(支持异步操作)\nsession_factory = async_sessionmaker(engine)\n\n# 4. 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        await session.close()"
+   },
+   "runs": {
+    "0": "*0|3+3b*0*1+h*0|3+39*0*1+e*0|4+14*0*1+h*0|3+1b*0*1+i*0|4+1v*0+n*0*1+f*0|1+1*0*1+4*0|4+2b*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Hvu9dUwdro4BCXxjzg3cpfITnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4).  模块改造完毕后，记得需要调整原来的 main.py 中 import导入的代码，调整为 从 app.schemas 包中导入对应的类。"
+   },
+   "runs": {
+    "0": "*0+n*0*1+7*0+l*0*1+b*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I8URdioWDo5QbqxUUSrcrsmKnKf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "可复用：你可以给一组路由统一添加前缀（prefix）、标签（tags）或依赖项（dependencies），无需在每个路由装饰器上重复声明。"
+   },
+   "runs": {
+    "0": "*0+j*0*1+6*0+5*0*1+4*0+6*0*1+c*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Prdhdsva9o1k2OxA6EJcj7URn5b": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import logging\nfrom datetime import datetime\nfrom fastapi import Depends\nfrom sqlalchemy import select\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.ai import SYSTEM_PROMPT, client\nfrom app.db import get_session, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel\n\n\n#5.与AI大模型交互\n@app.post(\"/api/chat\",summary=\"与AI大模型交互\",response_model=ApiResponse)\nasync def chat(request:ChatRequestModel,session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"与AI大模型交互,{request.session_name}-{request.message}-{request.nick_name}-{request.nature}\")\n\n    # 1. 加载会话数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == request.session_name))\n    ai_session = session_result.scalars().one()\n\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    session_data=[{\"role\":i.role,\"content\":i.content}for i in ai_messages]\n\n    #组装系统提示词\n    system_prompt=SYSTEM_PROMPT % (request.nick_name,request.nature)\n\n    #构建与AI交互的消息列表\n    messages=[ {\"role\":\"system\",\"content\":system_prompt}]    ##系统提示词\n    for msg in session_data: #历史会话信息\n        messages.append(msg)\n    messages.append({\"role\":\"user\",\"content\":request.message}) #用户最新消息\n\n    logging.info(f\"------------->请求的会话信息:{messages}\")\n    #调用deekseek\n    response=client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages = messages,\n        stream = False,\n        reasoning_effort = \"high\",\n        extra_body = {\"thinking\": {\"type\": \"disabled\"}}\n    )\n   #获取响应数据\n    ai_response_data=response.choices[0].message.content  #ai的回复\n\n    #插入两条信息 user和assistant\n    session.add(AiMessage(session_id=ai_session.id,role=\"user\",content=request.message, create_time=datetime.now()))        # type:ignore\n    session.add(AiMessage(session_id=ai_session.id,role=\"assistant\",content=ai_response_data, create_time=datetime.now()))  # type:ignore\n\n    # 更新性格,昵称\n    ai_session.nature = request.nature\n    ai_session.nick_name = request.nick_name\n\n    # 提交数据\n    await session.commit()\n\n    #响应数据到前端\n    return ApiResponse(code=200,message=\"操作成功\",data=ai_response_data)"
+   },
+   "runs": {
+    "0": "*0|b+8e*0*1+b*0|1+1*0+1*0*2*3+3*0|4+7m*0+4*0*1+b*0|1+1*0*1+4*0|8+aq*0+4*0*1+8*0|1+1*0*1+4*0|2+1u*0+4*0*1+d*0|1+1*0*1+4*0+1l*0*1+7*0|1+1*0*1+4*0+p*0*1+7*0|1+1*0*1+8*0|1+l*0+1r*0*1+7*0|2+2*0*1+4*0|1+1e*0+4*0*1+b*0|1+1*0*1+4*0|7+68*0+3*0*1+7*0|1+1*0*1+4*0+1i*0*1+6*0|2+2*0*1+q*0|1+1*0*1+4*0+3c*0*1+d*0|1+1*0*1+4*0+3c*0*1+d*0|2+2*0*1+d*0|1+1*0*1+4*0|3+29*0+4*0*1+6*0|1+1*0*1+4*0|2+o*0+4*0*1+8*0|1+1*0*1+4*0+1t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QWsxdTdaYo9WENxbDr8chlYznCW": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "FastAPI中Pydantic模型抽取重构"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "WTNyd751voJADYxhrSpcoiz0nJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库连接池中的连接什么时候释放呢？ 目前释放的时机就是项目结束时，进程退出，强制释放，退出时机太晚了。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "FAtidLHgKoOJ7nxvgLZcnrQgnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "P84rdJnSpoljavxDwUfc63JxnLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "包，其实本质就是一个文件夹，通过这个文件夹来对多个python模块进行归类管理，从而使代码的可维护性更强。 如果我们想增加程序的扩展性及可维护性，那么之前的案例，可以可以将其拆分为多个包。示意如下："
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "OJYkdoDkjocGTHx2tVjcb6pvnNZ": {
+   "type": "callout",
+   "children": [
+    "K9XsdopUwo777xxtBABcgDPGnYb",
+    "JL3sdgMnWoEGzixLouDccOV2nGd"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "QoPmdUBROofunuxgtEjc2aLgnSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QwLjd0NYNoOTPOxsamhcuSwBnjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Xhi9dql9Xo29s5xuLUTcUFhMnUg": {
+   "type": "image",
+   "align": "left",
+   "src": "3661556ea0697cde312a638f.webp",
+   "width": 1215,
+   "height": 544,
+   "caption": {}
+  },
+  "GqDfdljwPoT2xDxLCEicwMQanOd": {
+   "type": "image",
+   "align": "center",
+   "src": "250dd1c0c92ed3e8c1dc36f2.webp",
+   "width": 2555,
+   "height": 1365,
+   "caption": {}
+  },
+  "Ojd9dRAoqoeTJhxAkDTch0QCn4e": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "项目重构优化"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "ZEVYdHXMXoxx36xN65FckqjOnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XMNmdRPz6oyvWdxjTRMcNtPGnmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终，我们看到，在 main.py 文件中的代码，仅仅是创建FastAPI实例、FastAPI基础配置，以及启动FastAPI服务的代码。所有也业务逻辑相关的代码、操作数据库的代码，都放在了不同的包，不同的模块中，每个模块的职责都很单一（单一职责原则），这样我们后续在进行功能开发时，要增加功能、修改代码就可以快速定位，快速操作了，管理起来也比较方便，也便于项目的后期维护。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+7*0+4q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XoJtdVccUoQWZmxeMVNcTOtGnqc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 在 app 目录下再创建一个包 ai（包下需要新建 __init__.py 文件哦），该目录用于存放一些与AI大模型交互的基础信息 。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+b*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FTYCdiCsko6VJoxyZZlcW3JQnpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HbpNdRFQzov6rVxvkdPc5Ng9n2f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义对外暴露的功能\nfrom .schemas import ApiResponse, ChatRequestModel, CreateSessionModel\n\n# 控制 import * 的导入行为\n__all__ = [\"ApiResponse\", \"ChatRequestModel\", \"CreateSessionModel\"]"
+   },
+   "runs": {
+    "0": "*0*1+b*0|3+21*0*1+j*0|1+1*0+1v"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NNGHdPj6YoLTyexB1jlcegT5nDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PPMFdFPWXoi8k3x6lJDcKkfln2v": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "FastAPI生命周期"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "RKwJdYkvHo9Ho4xW8MHcIRQUnFd": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "服务器的内存和CPU资源会被严重浪费"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "TCQLdH8WVozGHWxH5lKc312qnkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HrtKdf9yeoSZB2xFyD5cVwY0njb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JBTWd68wmofXL7xhK13c5n34nRb": {
+   "type": "image",
+   "align": "left",
+   "src": "64268e580f84f8ef95d39da7.png",
+   "width": 1167,
+   "height": 481,
+   "caption": {}
+  },
+  "Mmkqd4rbKoGiLkxWaXmcjVwlnib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TattdFyhJohv6Ix5bTYcLxFmnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VYsAdHvEboTfjlxHKS0cOXbTnSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在项目开发中，对于数据库连接池的创建、销毁，应该是在项目 \"真正启动\" 和 \"真正关闭\" 的时候进行创建和销毁的。所以，我们现在就需要一种机制，在项目 \"真正启动\" 和 \"真正关闭\" 的这两个明确的时间点执行初始化与清理的逻辑。 "
+   },
+   "runs": {
+    "0": "*0+t*0*1+6*0+3*0*1+6*0+w*0*1+6*0+3*0*1+6*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WGjGddkVWoizOdxV9n0cmYuJnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好的，那到此呢， 我们就已经将《AI智能伴侣》这个案例中的代码，按照及功能、职责进行了拆分，将基础代码分别存放在了4个包中，分别是：ai、db、schemas、utils，如下："
+   },
+   "runs": {
+    "0": "*0+1u*0*1+2*0+1*0*1+2*0+1*0*1+7*0+1*0*1+5*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B7btdE5aFoesg9x7gdUc8jMcnWc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\n# from app.db.database import session_factory, AiSession, AiPreset, AiMessage, get_session\nfrom app.db import get_session, AiPreset, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel, CreateSessionModel\nfrom app.utils import generate_session_name\nfrom app.ai import client, SYSTEM_PROMPT\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")"
+   },
+   "runs": {
+    "0": "*0|7+8p*0+g*0*1+6*0|2+2*0*1+2i*0|4+52*0*2+14*0|2+2*0*1+1b*0|5+3s*0*1+h*0|3+1l*0*1+e*0|2+1y*0*1+p*0|1+1*0+1s"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NC5Dd4Y25ohWVxxkVLycSYb4nqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面阶段的案例中，我们开发了 《AI智能伴侣》这样一个小的AI应用，并且实现了案例中的核心功能，包括：加载伴侣预设信息、创建会话、与AI交互、加载会话列表、加载指定会话、删除会话等功能。"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "XtVgdDWxkol7OjxFCgCcVDggntg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前我们在进行案例开发时，因为案例比较小，功能比较少，因此并未考虑整体结构的设计与案例代码的可维护性，是将所有的代码，写在了一个或两个python文件中的。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "APRRd6g4ioHqsHxqHwHcqKiansg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "主应用包含路由"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LxTSdCeAzomfOIxYmY0cB8fJnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的执行流程如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "MFQndtm2HoNFVIxQF7jcXNgUnm0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终，需要在该包（routers）的描述文件 __init__.py中，定义该包对外暴露的功能（以简化外部导入），以及控制 import * 的导入行为"
+   },
+   "runs": {
+    "0": "*0+n*0*1+b*0+s*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SZz5d5rnAoSPrPx3VU4cak9Bn4q": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "X43cdeTv2oAysDx955AcnT8xndc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 utils包下，创建一个python模块命名为 utils.py ，该模块仅存放一些工具函数（将之前在main.py中定义的工具函数提取到该模块中）。"
+   },
+   "runs": {
+    "0": "*0+u*0*1+8*0+17"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xe79dLDVtoaonSxXd84c4CHenqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就来优化、重构这部分代码。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "I8HNdIBaZoHBtDxlbcncxQM1nHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在各个子模块中定义好了路由函数之后，最终我们启动服务，启动的是 main.py 中的FastAPI服务，因此还需要在主应用，也就是 main.py 中，将其包含进来，这里需要调用FastAPI对象中的 include_router 方法。"
+   },
+   "runs": {
+    "0": "*0+1v*0*1+7*0+s*0*1+e*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Iu3udWnNRopn1mx8rRCcHqVcnid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Pg77ddAgBoNkMmxemtPc6x7AnEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UskfdelRMoDkuGxanTTc8Y3xnee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6). 模块改造完毕后，记得需要调整原来的 main.py 中 import导入的代码，调整为 从 app.db 包中导入对应的函数以及类。"
+   },
+   "runs": {
+    "0": "*0+m*0*1+7*0+l*0*1+6*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YIdtdwhy9oRyNIxiGkycFPZbnEe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造完毕后，我们需要再次运行 main.py ，看看服务是否可以正常运行，如果可以正常运行，就说明，我们的代码重构是没有问题的。"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "Ip92dQPDxofKOYx12CWc2Zsanyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SxN7duC5UoLeslxLX0ccnfIPnKb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sessions.py"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SzkcdPDByowJukxFodQcl5Penue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而进行拆分，也有两种方式，一种是拆分模块（平铺多个模块），另一种是拆分包（对多个模块归类）。接下来，我们就一起来看看这两种拆分方式的区别。"
+   },
+   "runs": {
+    "0": "*0+1x"
+   },
+   "styles": {}
+  },
+  "BHaEdhmQFoB7hjxvxxUceB8Ynve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果代码这么写，功能是可以实现的，在开发一些小的案例时，也没有问题。 但如果是在真实的企业项目开发中，项目比较大，涉及到很多的功能模块，那么团队协作开发时，如果都来操作这一个文件，代码最终将变得混乱不堪，将难以维护和管理。"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "K57bdxf1Goa80LxplYaciUHknyc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "APIRouter的用法与FastAPI的用法基本一致，因此我们可以把 APIRouter 可以看做成一个 \"迷你版的 FastAPI 类\"。而在创建 APIRouter 实例的时候，指定了两个属性："
+   },
+   "runs": {
+    "0": "*0+2s"
+   },
+   "styles": {}
+  },
+  "ACI1dEFO6oGqaNx6FlRcCT8Ynvh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "APIRouter"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Psy7d4WHdoJdcWxFr3lcnxQ5nee": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码现状"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Q6QoddyG3o9yUgxZmIIc9OkRn4e": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "AI交互基础信息抽取重构"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "WNv3dy3tFoRHMFxshqxcHcyFnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过目前的代码我们可以看到，我们在创建引擎，以及创建会话工厂的时候，是直接在 python 代码中定义的，那也就就会存在如下问题："
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "QysgdwTZdo99zvxNVkIcwoB8nzd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4). 在db包下，再创建一个python模块命名为 models.py ，该模块仅存放与数据表映射的模型。"
+   },
+   "runs": {
+    "0": "*0+r*0*1+9*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y5F0dMFqJotqjoxTWOkcAQqsnGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ab8HdReMOoRsGixsT6FcSJ65nih": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "启动时（Startup）：在应用程序开始接收请求之前执行"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "DLfMd09nwoATOOxm3JZcIjAlnSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LxEEdsftHoTyoaxDYrRchyQcnr9": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import logging\nfrom datetime import datetime\nfrom fastapi import Depends\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.db import get_session, AiSession, AiMessage\nfrom app.schemas import ApiResponse, CreateSessionModel\nfrom app.utils import generate_session_name\n\n\n#4.创建会话>会话名称------>将该会话的数据信息，保存到文件中；\n@app.post(\"/api/sessions\",summary=\"创建会话\")\nasync def create_session(request: CreateSessionModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"创建会话,{request.nick_name}:{request.nature}\")\n\n    # 1.生成会话名称--->2026-06-23_14-50-09\n    session_name = generate_session_name()\n    ai_session = AiSession(session_name=session_name,nick_name=request.nick_name,nature=request.nature,create_time=datetime.now(),update_time=datetime.now())\n    session.add(ai_session)\n    await session.commit()  # 提交数据\n\n    #3.返回\n    return ApiResponse(code=200,message=\"创建会话成功\",data=session_name)\n\n\n#6.加载历史会话列表\n@app.get(\"/api/sessions\",summary=\"加载历史会话列表\")\nasync def load_sessions(session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(\"加载历史会话列表\")\n\n    session_result = await session.execute(select(AiSession.session_name).order_by(AiSession.session_name.desc()))\n    session_list = session_result.scalars().all()   # scalars 获取的就是第一列的数据\n\n    return ApiResponse(code=200,message=\"加载历史会话列表成功\",data=session_list)\n\n\n\n#7.加载指定会话数据  --->/api/sessions/2026-06-24_08-52-27，/api/sessions/2026-06-24_08-56-09--->路径参数\n@app.get(\"/api/sessions/{session_name}\")\nasync def load_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"加载指定会话数据:{session_name}\")\n    #获取会话基本数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #获取会话信息\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    #3.组装数据\n    session_data={\n        \"nick_name\":ai_session.nick_name,\n        \"nature\":ai_session.nature,\n        \"session_name\":ai_session.session_name,\n        \"messages\":[{\"role\":i.role,\"content\":i.content} for i in ai_messages]\n    }\n    return ApiResponse(code=200,message=\"加载指定会话数据成功\",data=session_data)\n\n\n\n#8.删除指定会话数据\n@app.delete(\"/api/sessions/{session_name}\")\nasync def delete_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"删除指定会话数据:{session_name}\")\n    #查询基本信息 拿到id\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #删除该条对应的会话信息\n    await session.execute(delete(AiMessage).where(AiMessage.session_id == ai_session.id))\n\n    #删除基本信息\n    await session.execute(delete(AiSession).where(AiSession.id == ai_session.id))\n\n    # 提交事务\n    await session.commit()\n\n    return ApiResponse(code=200,message=\"删除指定会话数据成功\",data=None)"
+   },
+   "runs": {
+    "0": "*0|b+8r*0*1+10*0|1+1*0+1*0*2*3+3*0|4+60*0+4*0*1+x*0|1+1*0*1+4*0|3+69*0+s*0*1+6*0|2+2*0*1+9*0|1+1*0*1+4*0|3+1u*0*1+b*0|1+1*0+1*0*2*3+3*0|5+7i*0+1g*0*1+l*0|2+2*0*1+4*0|4+1z*0*1+2k*0|1+1*0+1*0*2*3+3*0|3+54*0+4*0*1+9*0|1+1*0*1+4*0|3+49*0+4*0*1+7*0|1+1*0*1+4*0|3+41*0+4*0*1+7*0|1+1*0*1+4*0|a+8c*0*1+b*0|1+1*0+1*0*2*3+3*0|3+59*0+4*0*1+c*0|1+1*0*1+4*0|3+49*0+4*0*1+c*0|1+1*0*1+4*0|2+2f*0+4*0*1+7*0|1+1*0*1+4*0|2+27*0+4*0*1+6*0|1+1*0*1+4*0|2+o*0+1r"
+   },
+   "styles": {
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O9dbdXahFoVPAmxHHbpcwwf9nZe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from datetime import datetime\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\n# from app.db.database import session_factory, AiSession, AiPreset, AiMessage, get_session\nfrom app.db import get_session, AiPreset, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel, CreateSessionModel\nfrom app.utils import generate_session_name\nfrom app.ai import client, SYSTEM_PROMPT\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")\n\n\n#2.定义路径操作函数（路由函数）\n@app.get(\"/\")\nasync def root():\n    logging.info(\"访问项目首页\")\n    return FileResponse(\"static/index.html\")   ##响应的是一个文件\n\n\n#3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@app.get(\"/api/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)\n\n\n#4.创建会话>会话名称------>将该会话的数据信息，保存到文件中；\n@app.post(\"/api/sessions\",summary=\"创建会话\")\nasync def create_session(request: CreateSessionModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"创建会话,{request.nick_name}:{request.nature}\")\n\n    # 1.生成会话名称--->2026-06-23_14-50-09\n    session_name = generate_session_name()\n    ai_session = AiSession(session_name=session_name,nick_name=request.nick_name,nature=request.nature,create_time=datetime.now(),update_time=datetime.now())\n    session.add(ai_session)\n    await session.commit()  # 提交数据\n\n    #3.返回\n    return ApiResponse(code=200,message=\"创建会话成功\",data=session_name)\n\n\n#5.与AI大模型交互\n@app.post(\"/api/chat\",summary=\"与AI大模型交互\",response_model=ApiResponse)\nasync def chat(request:ChatRequestModel,session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"与AI大模型交互,{request.session_name}-{request.message}-{request.nick_name}-{request.nature}\")\n\n    # 1. 加载会话数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == request.session_name))\n    ai_session = session_result.scalars().one()\n\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    session_data=[{\"role\":i.role,\"content\":i.content}for i in ai_messages]\n\n    #组装系统提示词\n    system_prompt=SYSTEM_PROMPT % (request.nick_name,request.nature)\n\n    #构建与AI交互的消息列表\n    messages=[ {\"role\":\"system\",\"content\":system_prompt}]    ##系统提示词\n    for msg in session_data: #历史会话信息\n        messages.append(msg)\n    messages.append({\"role\":\"user\",\"content\":request.message}) #用户最新消息\n\n    logging.info(f\"------------->请求的会话信息:{messages}\")\n    #调用deekseek\n    response=client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages = messages,\n        stream = False,\n        reasoning_effort = \"high\",\n        extra_body = {\"thinking\": {\"type\": \"disabled\"}}\n    )\n   #获取响应数据\n    ai_response_data=response.choices[0].message.content  #ai的回复\n\n    #插入两条信息 user和assistant\n    session.add(AiMessage(session_id=ai_session.id,role=\"user\",content=request.message, create_time=datetime.now()))        # type:ignore\n    session.add(AiMessage(session_id=ai_session.id,role=\"assistant\",content=ai_response_data, create_time=datetime.now()))  # type:ignore\n\n    # 更新性格,昵称\n    ai_session.nature = request.nature\n    ai_session.nick_name = request.nick_name\n\n    # 提交数据\n    await session.commit()\n\n    #响应数据到前端\n    return ApiResponse(code=200,message=\"操作成功\",data=ai_response_data)\n\n\n\n\n#6.加载历史会话列表\n@app.get(\"/api/sessions\",summary=\"加载历史会话列表\")\nasync def load_sessions(session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(\"加载历史会话列表\")\n\n    session_result = await session.execute(select(AiSession.session_name).order_by(AiSession.session_name.desc()))\n    session_list = session_result.scalars().all()   # scalars 获取的就是第一列的数据\n\n    return ApiResponse(code=200,message=\"加载历史会话列表成功\",data=session_list)\n\n\n\n#7.加载指定会话数据  --->/api/sessions/2026-06-24_08-52-27，/api/sessions/2026-06-24_08-56-09--->路径参数\n@app.get(\"/api/sessions/{session_name}\")\nasync def load_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"加载指定会话数据:{session_name}\")\n    #获取会话基本数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #获取会话信息\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    #3.组装数据\n    session_data={\n        \"nick_name\":ai_session.nick_name,\n        \"nature\":ai_session.nature,\n        \"session_name\":ai_session.session_name,\n        \"messages\":[{\"role\":i.role,\"content\":i.content} for i in ai_messages]\n    }\n    return ApiResponse(code=200,message=\"加载指定会话数据成功\",data=session_data)\n\n\n\n#8.删除指定会话数据\n@app.delete(\"/api/sessions/{session_name}\")\nasync def delete_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"删除指定会话数据:{session_name}\")\n    #查询基本信息 拿到id\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #删除该条对应的会话信息\n    await session.execute(delete(AiMessage).where(AiMessage.session_id == ai_session.id))\n\n    #删除基本信息\n    await session.execute(delete(AiSession).where(AiSession.id == ai_session.id))\n\n    # 提交事务\n    await session.commit()\n\n    return ApiResponse(code=200,message=\"删除指定会话数据成功\",data=None)\n\n# 统一处理异常信息\n@app.exception_handler(Exception)\ndef handle_exception(request: Request, exc: Exception):\n    logging.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(content={\"code\": 500, \"message\": \"服务器内部错误\"})\n\n\n\n\n\nif __name__ =='__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8000) #access_log=False 禁用日志"
+   },
+   "runs": {
+    "0": "*0|7+8p*0+g*0*1+6*0|2+2*0*1+2i*0|6+68*0*1+1b*0|5+3s*0*1+h*0|3+1l*0*1+e*0|2+1y*0*1+p*0|4+1w*0*1*2+h*0|1+1*0*2+d*0|1+1*0*2+h*0|1+1*0*2+q*0|1+1*0*2+1b*0*1*2+a*0|3+3*0*1*2+1k*0|1+1*0*2+17*0|1+1*0*2+2a*0|2+2*0*2+4*0*1*2+17*0|1+1*0*1*2+4*0*2+2c*0|1+1*0*2+1l*0|2+2*0*2+23*0|3+3*0*1*2+10*0|1+1*0*2+15*0|1+1*0*2+35*0|1+1*0*2+1q*0|2+2*0*2+4*0*1*2+x*0|1+1*0*1*2+4*0*2+12*0|1+1*0*2+4d*0|1+1*0*2+r*0|1+1*0*2+s*0*1*2+6*0|2+2*0*1*2+9*0|1+1*0*1*2+4*0*2+1r*0|3+3*0*1*2+b*0|1+1*0*2+1w*0|1+1*0*2+2r*0|1+1*0*2+2z*0|2+2*0*2+4*0*1*2+b*0|1+1*0*1*2+4*0*2+33*0|1+1*0*2+1b*0|2+2*0*2+2u*0|1+1*0*2+18*0|2+2*0*2+22*0|2+2*0*2+4*0*1*2+8*0|1+1*0*1*2+4*0*2+1s*0|2+2*0*2+4*0*1*2+d*0|1+1*0*1*2+4*0*2+1l*0*1*2+7*0|1+1*0*1*2+4*0*2+p*0*1*2+7*0|1+1*0*1*2+8*0*2+k*0|1+1*0*2+1r*0*1*2+7*0|2+2*0*1*2+4*0*2+1d*0|1+1*0*2+4*0*1*2+b*0|1+1*0*1*2+4*0*2+14*0|1+1*0*2+w*0|1+1*0*2+s*0|1+1*0*2+n*0|1+1*0*2+y*0|1+1*0*2+1j*0|1+1*0*2+5*0|1+1*0*2+3*0*1*2+7*0|1+1*0*1*2+4*0*2+1i*0*1*2+6*0|2+2*0*1*2+q*0|1+1*0*1*2+4*0*2+3c*0*1*2+d*0|1+1*0*1*2+4*0*2+3c*0*1*2+d*0|2+2*0*1*2+d*0|1+1*0*1*2+4*0*2+y*0|1+1*0*2+18*0|2+2*0*2+4*0*1*2+6*0|1+1*0*1*2+4*0*2+m*0|2+2*0*2+4*0*1*2+8*0|1+1*0*1*2+4*0*2+1t*0|5+5*0*1*2+b*0|1+1*0*2+18*0|1+1*0*2+2b*0|1+1*0*2+s*0|2+2*0*2+36*0|1+1*0*2+1g*0*1*2+l*0|2+2*0*1*2+4*0*2+1v*0|4+4*0*1*2+2k*0|1+1*0*2+14*0|1+1*0*2+2t*0|1+1*0*2+18*0|1+1*0*2+4*0*1*2+9*0|1+1*0*1*2+4*0*2+2v*0|1+1*0*2+1b*0|2+2*0*2+4*0*1*2+7*0|1+1*0*1*2+4*0*2+2q*0|1+1*0*2+18*0|2+2*0*2+4*0*1*2+7*0|1+1*0*1*2+4*0*2+e*0|1+1*0*2+15*0|1+1*0*2+z*0|1+1*0*2+1b*0|1+1*0*2+25*0|1+1*0*2+5*0|1+1*0*2+1z*0|4+4*0*1*2+b*0|1+1*0*2+17*0|1+1*0*2+2v*0|1+1*0*2+18*0|1+1*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+2v*0|1+1*0*2+1b*0|2+2*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+2d*0|2+2*0*2+4*0*1*2+7*0|1+1*0*1*2+4*0*2+25*0|2+2*0*2+4*0*1*2+6*0|1+1*0*1*2+4*0*2+m*0|2+2*0*2+1r*0|2+2*0*1+a*0|c+7j*0+1e*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ONyEdL6LioEiEyxp06PcFUIMncg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面阶段的案例中，我们已经完成了《AI智能伴侣》项目的模块化重构，将代码按照功能职责拆分到了不同的包和模块中，但在当前的这个项目的开发中，还有一个问题。就是当前代码中，关于数据库连接池初始化时机的问题，我们一起来看一下当前的代码（app/db/database.py）："
+   },
+   "runs": {
+    "0": "*0+38*0*1+i*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PBQRdiClRo7n26xmmqgcs50JnLg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YzR0dR7zUoeQFHxGa9xcPCa2nAh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CWJCdPwzLoxBHTx46wkcnSXxnjb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MVgad4RjQo81ZnxUHDMcUmUinzd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 定义对外暴露的功能\nfrom .config import client, SYSTEM_PROMPT\n\n# 控制 import * 的导入行为\n__all__ = [\"client\", \"SYSTEM_PROMPT\"]"
+   },
+   "runs": {
+    "0": "*0*1|4+23*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PE6xdNnojotcqfxFS5AcNUoknBc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CJ8Adu75noSCjnxCH0ic2IdknQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K9XsdopUwo777xxtBABcgDPGnYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "from .database import Base, get_session\n"
+   },
+   "runs": {
+    "0": "*0*1+5*0*1*2+9*0*1+p*0|1+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KGGzdqT0ToKGa1xRN7ucIxDenFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5). 最后，需要在该包的描述文件 __init__.py中，定义该包对外暴露的功能（以简化外部导入），以及控制 import * 的导入行为"
+   },
+   "runs": {
+    "0": "*0+i*0*1+b*0+s*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SFMkdFri6oTrGLxMFbBcxvnrnAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WDCCdcptyont0wxynDscqcmZnfd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XeXZdtvUbobJp8xwaXJcPLsEn5f": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os.path\nfrom datetime import datetime\nfrom fastapi import FastAPI, Request, Depends\nfrom fastapi.encoders import jsonable_encoder\nfrom openai import OpenAI\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\n# from app.db.database import session_factory, AiSession, AiPreset, AiMessage, get_session\nfrom app.db import get_session, AiPreset, AiSession, AiMessage\nfrom app.schemas import ApiResponse, ChatRequestModel, CreateSessionModel\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO,     # 日志级别 记录的是当前级别及以上级别的日志\n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"   # 日志输出的格式\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")"
+   },
+   "runs": {
+    "0": "*0|9+9u*0+g*0*1+6*0|2+2*0*1+2i*0|2+1s*0*2+21*0|2+2*0*1+1b*0|2+m*0+s*0*1+n*0|1+1*0*1+4*0+2e*0*1+9*0|2+3*0*1+h*0|4+1m*0*1+e*0|2+1y*0*1+p*0|1+1*0+1s"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KQrEdQuacodx2Ixls6fcqon4noe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from contextlib import asynccontextmanager\nfrom fastapi import FastAPI, Request\nfrom fastapi.responses import JSONResponse\nimport logging  # 日志记录\nfrom app.routers import presets_router, chat_router, sessions_router\nfrom app.db import init_db, close_db\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(\n    level=logging.INFO, \n    format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\"\n)\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n@asynccontextmanager\nasync def start_and_stop(app: FastAPI):\n    try:\n        logging.info(\"初始化引擎、数据库连接池\")\n        await init_db()\n        yield\n    finally:\n        logging.info(\"关闭数据库连接池\")\n        await close_db()\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\", description=\"AI智能伴侣演示的案例\", version=\"V1.0\", lifespan=start_and_stop)\n\n# 包含路由\napp.include_router(presets_router)\napp.include_router(chat_router)\napp.include_router(sessions_router)\n\n# 统一处理异常信息\n@app.exception_handler(Exception)\ndef handle_exception(request: Request, exc: Exception):\n    logging.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(content={\"code\": 500, \"message\": \"服务器内部错误\"})\n\nif __name__ =='__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8000) #access_log=False 禁用日志"
+   },
+   "runs": {
+    "0": "*0|3+3f*0+g*0*1+6*0|2+1y*0*2+10*0|2+2*0*1+1b*0|5+3t*0*1+h*0|3+1l*0*2+k*0|1+1*0*2+13*0|1+1*0*2+8*0|1+1*0*2+10*0|1+1*0*2+n*0|1+1*0*2+d*0|1+1*0*2+c*0|1+1*0*2+w*0|1+1*0*2+o*0|2+2*0*1+e*0|1+1*0+1x*0*2+p*0|2+3*0*1+6*0|5+2x*0*1+a*0|8+7f*0+1e*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QKmZdKiq5ojpm5xVYXZcXzc0nyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "CdeodaAmMoMPbkxcgq0csiALnyE": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import logging\nfrom datetime import datetime\nfrom fastapi import Depends, APIRouter\nfrom sqlalchemy import select, delete\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.db import get_session, AiSession, AiMessage\nfrom app.schemas import ApiResponse, CreateSessionModel\nfrom app.utils import generate_session_name\n\nrouter = APIRouter(prefix=\"/api\", tags=[\"会话信息\"])\n\n#4.创建会话>会话名称------>将该会话的数据信息，保存到文件中；\n@router.post(\"/sessions\",summary=\"创建会话\")\nasync def create_session(request: CreateSessionModel, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"创建会话,{request.nick_name}:{request.nature}\")\n\n    # 1.生成会话名称--->2026-06-23_14-50-09\n    session_name = generate_session_name()\n    ai_session = AiSession(session_name=session_name,nick_name=request.nick_name,nature=request.nature,create_time=datetime.now(),update_time=datetime.now())\n    session.add(ai_session)\n    await session.commit()  # 提交数据\n\n    #3.返回\n    return ApiResponse(code=200,message=\"创建会话成功\",data=session_name)\n\n\n#6.加载历史会话列表\n@router.get(\"/sessions\",summary=\"加载历史会话列表\")\nasync def load_sessions(session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(\"加载历史会话列表\")\n\n    session_result = await session.execute(select(AiSession.session_name).order_by(AiSession.session_name.desc()))\n    session_list = session_result.scalars().all()   # scalars 获取的就是第一列的数据\n\n    return ApiResponse(code=200,message=\"加载历史会话列表成功\",data=session_list)\n\n\n\n#7.加载指定会话数据  --->/api/sessions/2026-06-24_08-52-27，/api/sessions/2026-06-24_08-56-09--->路径参数\n@router.get(\"/sessions/{session_name}\")\nasync def load_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"加载指定会话数据:{session_name}\")\n    #获取会话基本数据\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #获取会话信息\n    msg_result = await session.execute(select(AiMessage).where(AiMessage.session_id == ai_session.id))\n    ai_messages = msg_result.scalars().all()\n\n    #3.组装数据\n    session_data={\n        \"nick_name\":ai_session.nick_name,\n        \"nature\":ai_session.nature,\n        \"session_name\":ai_session.session_name,\n        \"messages\":[{\"role\":i.role,\"content\":i.content} for i in ai_messages]\n    }\n    return ApiResponse(code=200,message=\"加载指定会话数据成功\",data=session_data)\n\n\n\n#8.删除指定会话数据\n@router.delete(\"/sessions/{session_name}\")\nasync def delete_session(session_name: str, session: AsyncSession = Depends(get_session))->ApiResponse:\n    logging.info(f\"删除指定会话数据:{session_name}\")\n    #查询基本信息 拿到id\n    session_result = await session.execute(select(AiSession).where(AiSession.session_name == session_name))\n    ai_session = session_result.scalars().one()\n\n    #删除该条对应的会话信息\n    await session.execute(delete(AiMessage).where(AiMessage.session_id == ai_session.id))\n\n    #删除基本信息\n    await session.execute(delete(AiSession).where(AiSession.id == ai_session.id))\n\n    # 提交事务\n    await session.commit()\n\n    return ApiResponse(code=200,message=\"删除指定会话数据成功\",data=None)"
+   },
+   "runs": {
+    "0": "*0|2+19*0+r*0*1+b*0|8+6q*0*1+1c*0|2+2*0*2+10*0|1+1*0+1*0*1+6*0|4+5w*0+4*0*2+x*0|1+1*0*2+4*0|3+69*0+s*0*2+6*0|2+2*0*2+9*0|1+1*0*2+4*0|3+1u*0*2+b*0|1+1*0+1*0*1+6*0|5+7e*0+1g*0*2+l*0|2+2*0*2+4*0|4+1z*0*2+2k*0|1+1*0+1*0*1+6*0|3+50*0+4*0*2+9*0|1+1*0*2+4*0|3+49*0+4*0*2+7*0|1+1*0*2+4*0|3+41*0+4*0*2+7*0|1+1*0*2+4*0|a+8c*0*2+b*0|1+1*0+1*0*1+6*0|3+55*0+4*0*2+c*0|1+1*0*2+4*0|3+49*0+4*0*2+c*0|1+1*0*2+4*0|2+2f*0+4*0*2+7*0|1+1*0*2+4*0|2+27*0+4*0*2+6*0|1+1*0*2+4*0|2+o*0+1r"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VO45dYnHBoily6xgMIlclJ8bnqP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "AMnbdroTVoAZWpxHLXzcYh5DnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MOO6dGLgsoY8TKxP5AdcwmqsnFw": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "sessions.py"
+   },
+   "runs": {
+    "0": "*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WQmEdz4Ipo6sOrxWAWYcTq2hnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么在后续的开发中，如果我们需要在增加相关的一些工具函数，我们就可以直接找到utils包，在里面去扩充就可以了。 要想修改LLM的配置信息，也只需要找到ai包下的代码，去调整即可。 （而不用打开一个大的python文件，从头到尾去找代码具体在哪儿，然后再去修改）"
+   },
+   "runs": {
+    "0": "*0+3n"
+   },
+   "styles": {}
+  },
+  "ZLlUdMhAdo1hcBxw7yWc37Jfnnh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker, AsyncEngine\nfrom sqlalchemy.orm import DeclarativeBase\n\n# 1. 创建引擎(支持异步操作)\nengine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db?charset=utf8mb4\", echo=True)\n# 2. 会话工厂(支持异步操作)\nsession_factory = async_sessionmaker(engine)\n\n# 3. 声明模型类(父类)\nclass Base(DeclarativeBase):\n    pass\n\n# 4. 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        pass\n        await session.close()"
+   },
+   "runs": {
+    "0": "*0|3+3o*0*1*2+h*0|1+1*0*2+36*0|1+1*0*1*2+h*0|1+1*0*2+18*0|2+2*0*1+e*0|4+14*0*1+i*0|4+1v*0+n*0*1+f*0|1+1*0*1+4*0|5+2o*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NGJHd5L2ZoSbdbxd6jqcZfptnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "T2Wvdw3jhofOWuxvFQTcAwHontc": {
+   "type": "quote_container",
+   "children": [
+    "VvxrdVccFornPaxEEp6cNK2onWc",
+    "Hp8Idh0tUo23jLxWrvlc36SYnBh",
+    "CYbVdwJNaoIZxqxvlmec94lmnQb",
+    "I8URdioWDo5QbqxUUSrcrsmKnKf",
+    "O7oDdtNAZowfMwxz7JdcyMzSnUM"
+   ]
+  },
+  "Tapedz525oHTdxx9LIKcki3xneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FastAPI通过lifespan参数和异步上下文管理器来实现生命周期管理。lifespan参数接受一个异步上下文管理器，异步的上下文管理器可以通过@asynccontextmanager装饰器来创建。"
+   },
+   "runs": {
+    "0": "*0+9*0*1*2+8*0+l*0*1*2+8*0+s*0*1*2+k*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "GBSnd4jvBoepeJx0HYUcj4USnNg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import Depends, APIRouter\nfrom fastapi.encoders import jsonable_encoder\nfrom sqlalchemy import select\nfrom sqlalchemy.ext.asyncio import AsyncSession\n\nfrom app.db import get_session, AiPreset\nfrom app.schemas import ApiResponse\n\nrouter = APIRouter(prefix=\"/api\", tags=[\"伴侣预设信息\"])\n\n#3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@router.get(\"/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0+r*0*1+b*0|8+5o*0*1+1e*0|2+2*0*2+1k*0|1+1*0+1*0*1+6*0|3+3c*0+4*0*2+17*0|1+1*0*2+4*0|3+40*0+23"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Hp8Idh0tUo23jLxWrvlc36SYnBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\nAPIRouter 的核心价值在于："
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+9*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XptxdsLnxoLknfxxiI5cO4ZUn2d": {
+   "type": "quote_container",
+   "children": [
+    "GlehdIYQHoZomrxHV9ycUW2InBc",
+    "YRdYdqliAoyT8gxJOZbcjgsvnKd",
+    "NdFedicPWoFaEZxnh8pcbHGXneg",
+    "RKwJdYkvHo9Ho4xW8MHcIRQUnFd",
+    "Wghvdxzvmo6VTPxtyjTcbYOTnpg"
+   ]
+  },
+  "KJVzd3KXfocRVAxRynmcPDmKnxh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "ai_partner/\n  ├── app\n  |    ├── db                     # 该包存放数据库操作的代码\n  |        ├── __init__.py           \n  |        ├── database.py        # SQLALchemy链接数据库信息\n  |        └── models.py          # 定义ORM模型 (如果模型比较多, 就可以再次根据业务拆分为多个py文件)\n  |    ├── routers                # 该包存放各个业务模块的API接口(路由)\n  |        ├── __init__.py           \n  |        ├── presets.py         # SQLALchemy链接数据库信息\n  |        ├── sessions.py        # 多个ORM模型挤在一起\n  |        └── chat.py            # SQLALchemy链接数据库信息\n  |    ├── schemas                # 该包存放各个业务模型对应的Pydantic模型\n  |        ├── __init__.py        \n  |        └── schemas.py         # 定义Pydantic模型 (如果模型比较多, 就可以再次根据业务拆分为多个py文件)\n  |    ├── utils                  # 该包存放工具函数\n  |        ├── __init__.py        \n  |        └── commmon.py         # 通用的工具函数存放位置\n  ├── static\n  └── main.py                     # 程序运行的入口"
+   },
+   "runs": {
+    "0": "*0*1+b*0|1+1*0*1+9*0|1+1*0*1+y*0|1+f*0*1+f*0*1*2+b*0*1+8*0|1+4*0*1+y*0|1+k*0*1+x*0|1+15*0*1+y*0|1+n*0*1+f*0*1*2+b*0*1+8*0+2*0*1+1*0|1+1*0*1+x*0|1+l*0*1+y*0|1+e*0*1+y*0|1+k*0*1+y*0|1+q*0*1+f*0*1*2+b*0*1+8*0|1+1*0*1+y*0|1+19*0*1+y*0|1+b*0*1+f*0*1*2+b*0*1+8*0|1+1*0*1+x*0|1+f*0*1+c*0|1+1*0*1+y*0+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "PMh4dXyhdojNh4xT4N5cExdRnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 在 app 目录下再创建一个包 db（包下需要新建 __init__.py 文件哦），该目录用于存放SQLALchemy的配置信息（包括SQLALchemy的基本配置，与数据表映射的模型）。"
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "V2badgZiHoAU3NxWoHhcVg0onmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A9oNd1EziomjJzxIXNpcvcXNnKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TbkUdfH36o2BRbxFS5fcZR0anHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将案例中的代码，包含 SQLALchemy数据库操作的基础信息、与数据库表映射的模型、 FastAPI实例创建、日志配置、Pydantic模型、与AI大模型交互的系统提示词、客户端、工具函数、API接口、启动项目的代码等，按照其作用和职责，将其进行拆分。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+k*0+1*0*1+a*0+2*0*1+b*0+1*0*1+4*0+1*0*1+a*0+1*0*1+i*0+1*0*1+4*0+1*0*1+5*0+1*0*1+7*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UvzHdjQHUoTislxpu5mcXkAOnYe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么此时，我们就需要用到FastAPI中的生命周期（Lifespan）。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "W5o7dGgYyolFyzx8t6Hcg8bYnEc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "YLbNd4D0Ho9q4fxt9IJcipmfnRd": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker\nfrom sqlalchemy.orm import DeclarativeBase\n\n# 1. 创建引擎(支持异步操作)\n# print(\"创建引擎, 初始化数据库连接池 ...\")\n# engine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db?charset=utf8mb4\", echo=True)\n# # # 2. 会话工厂(支持异步操作)\n# session_factory = async_sessionmaker(engine)\n\n\nengine = None\nsession_factory = None\n\n# 初始化引擎, 数据库连接池\nasync def init_db():\n    global engine, session_factory\n    engine = create_async_engine(\"mysql+aiomysql://root:1234@localhost:3306/ai_partner_db\", echo=True)\n    session_factory = async_sessionmaker(engine)\n\n# 销毁数据库连接池\nasync def close_db():\n    global engine\n    if engine:\n        await engine.dispose()\n\n\n\n# 3. 声明模型类(父类)\nclass Base(DeclarativeBase):\n    pass\n\n# 4. 获取会话对象session\nasync def get_session():\n    session = session_factory()\n    try:\n        yield session  #暂停函数,返回session\n    except Exception as e:\n        await session.rollback()\n        raise\n    finally:\n        pass\n        await session.close()"
+   },
+   "runs": {
+    "0": "*0|3+3b*0*1+h*0|1+1*0*1+u*0|1+1*0*1+38*0|1+1*0*1+l*0|1+1*0*1+1a*0|3+3*0*2+d*0|1+1*0*2+m*0|3+i*0*2+k*0|1+1*0*2+y*0|1+1*0*2+2u*0|1+1*0*2+1c*0|3+d*0*2+l*0|1+1*0*2+h*0|1+1*0*2+e*0|1+1*0*2+u*0|4+4*0*1+e*0|4+14*0*1+i*0|4+1v*0+n*0*1+f*0|1+1*0*1+4*0|5+2o*0+t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DO6Ddd4VSoKiIgx6myrc4C25nDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EXbadKtXKojbdKxNLRkceUzfn6c": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import os\nfrom openai import OpenAI\n\n# 创建OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'), base_url=\"https://api.deepseek.com\")\n\n# 系统提示词\nSYSTEM_PROMPT = \"\"\"\n    你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n\"\"\""
+   },
+   "runs": {
+    "0": "*0|3+11*0*1+d*0|3+2r*0*1+7*0|f+8q*0+3"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Xsj4dF7SUonVYjxomwTc7JnInIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "G4efdLtEQo0azdxPmihchYalnOc": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI, Request\nfrom starlette.responses import FileResponse, JSONResponse\nfrom starlette.staticfiles import StaticFiles\nimport logging  # 日志记录\n\nfrom app.routers import presets_router, chat_router, sessions_router\n\n#常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）\nlogging.basicConfig(level=logging.INFO, format=\"%(asctime)s -  %(levelname)s - 【 %(filename)s : %(lineno)d 】 - %(message)s\")\n# 禁用sqlalchemy的日志\nlogging.getLogger(\"sqlalchemy.engine\").propagate=False\n\n#1．创建FastAPI实例\napp=FastAPI(title=\"AI智能伴侣\",description=\"AI智能伴侣演示的案例\",version=\"V1.0\")\n#挂载HTML、CSS、JS这些静态文件的存放目录\napp.mount(\"/static\",StaticFiles(directory=\"static\"),name=\"name\")\n\n\n# 包含路由\napp.include_router(presets_router)\napp.include_router(chat_router)\napp.include_router(sessions_router)\n\n\n#2.定义路径操作函数（路由函数）\n@app.get(\"/\")\nasync def root():\n    logging.info(\"访问项目首页\")\n    return FileResponse(\"static/index.html\")   ##响应的是一个文件\n\n# 统一处理异常信息\n@app.exception_handler(Exception)\ndef handle_exception(request: Request, exc: Exception):\n    logging.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(content={\"code\": 500, \"message\": \"服务器内部错误\"})\n\n\nif __name__ =='__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8000) #access_log=False 禁用日志"
+   },
+   "runs": {
+    "0": "*0|3+3y*0+g*0*1+6*0|2+2*0*2+1w*0|2+2*0*1+1b*0|2+3i*0*1+h*0|3+1l*0*1+e*0|2+1y*0*1+p*0|4+1w*0*1*2+6*0|1+1*0*2+y*0|1+1*0*2+v*0|1+1*0*2+z*0|3+3*0*1+h*0|4+1o*0+1b*0*1+a*0|2+2*0*1+a*0|9+7g*0+1e*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "M4NUdu1SKoV5YexGQGUc6yIznAg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 调整 app/db/database.py 文件，定义两个异步方法，一个执行初始化操作，一个执行销毁操作。 调整后的代码如下："
+   },
+   "runs": {
+    "0": "*0*1+7*0*1*2+i*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QH8edRA5HoWxTpxZBdxcI6AYnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Z3L1dSecRoLxW1xILazcErw2nXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这部分的代码改造完毕后，可以将服务启动起来，做一个功能测试，如果所有的功能依然正常运行，那就说明我们的代码重构的没有问题，然后再继续下一步的操作。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "APstdKKvgoGEwrxI3zWc4Mlqnkg": {
+   "type": "image",
+   "align": "center",
+   "src": "768369e62ca3947d78249fd0.webp",
+   "width": 2443,
+   "height": 680,
+   "caption": {}
+  },
+  "BUlydX6jIo4ifJxNCqWctgIenQr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XFkndvr6Vo3nm9xyAyQcBg1Mnhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在停止项目运行的时候，我们可以看到连接池关闭销毁了（连接池中的连接也就释放了）。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  }
+ }
+}

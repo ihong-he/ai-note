@@ -1,0 +1,1406 @@
+{
+ "page": "DEIWdRQDloFDEUx61qFcxfQ2nII",
+ "blocks": {
+  "R4zhdIjLYom5O8xGDNSc1jnLnTc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "启动项目成功："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "WUI6dafA4omVwnxpTh3cgqmlnjb": {
+   "type": "heading1",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2. Maven环境"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "C1UDdXL4BoRlYJx1XYIc1UFznec": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "建议设置虚拟机内存为8GB。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Kzvgd4kT9od0y9xWtVccevbVnkc": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4.2. OpenCode"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "IfaLdR4HIoFAufxZ7GEcX5KRnhc": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4.1. Claude Code"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "P5Qcd2Bbao2HBFxIwLHc8tU3nDc": {
+   "type": "heading1",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1. 导入虚拟机"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "T2sUdAEh0oDSmCxsR74cPvNrnrh": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3.4. 测试登录"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "VihVdUy9ZoyJLHx3qbwcMYumnCf": {
+   "type": "heading1",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3. 导入商城项目"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "B2txdKmwCoFHFFxlOKKcL2hnnPb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "# 启动opencode的服务端并且指定端口\nopencode serve --port 13811\n\n# 可选：更新\nopencode upgrade"
+   },
+   "runs": {
+    "0": "*0|4+1o*0+g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DXotd1kRfo5apXx9vYkcv8lrncb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "然后从该Git仓库克隆hmall到代码目录。"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "JC4idF123ojMTKxq2omc3KNXnme": {
+   "type": "image",
+   "align": "left",
+   "src": "44a07a2b722325c23cb9d304.png",
+   "width": 1920,
+   "height": 945,
+   "caption": {}
+  },
+  "JONhdwqwxoFOulxGl5WcoqaTn3b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "微服务课程中用到的一些服务端软件如：Nacos配置中心、Redis、RabbitMQ消息队列等通常会安装在企业局域网的服务器中，开发人员去远程连接它们。在教学中我们在自己的电脑上安装虚拟机，虚拟机代表了企业局域网中的服务器。"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "Bw1ldr2IjorMDRxJLnUcw7ATnwh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本课程提供的git地址为：https://gitee.com/itheima-micro-service/hmall.git"
+   },
+   "runs": {
+    "0": "*0+d*0*1+1d"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fhmall.git"
+    ]
+   }
+  },
+  "GATEdMd8Uo4MBYxwnRbc2bSSn6g": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "对于苹果mac电脑（M系列芯片）的同学，我们没有直接提供虚拟机，需要自行还原这个环境，步骤如下："
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "NYYrdJe2IoqRA9x9BFjc3HWRneh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1）设置网络"
+   },
+   "runs": {
+    "0": "*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Oj2Zds8QaoMSYUxjvOMcZyxanWh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "虚拟机网盘下载链接：https://pan.baidu.com/s/17uujkgmdKsMOQ03W0JX5dg?pwd=rf25"
+   },
+   "runs": {
+    "0": "*0+a*0*1+1k"
+   },
+   "styles": {}
+  },
+  "RAGldfL8Hoh3ygxq4YjchG8UnP0": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3.2. 创建数据库"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "H3WCdNAQ0o28QtxDwr2cGn84nMV": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "ip：192.168.150.88"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "GlthdtRQ8ovrHexyuVZcir4pnub": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "如果某些容器无法正常启动，说明使用的docker镜像不对，需要自行更换，修改itheima-micro-service-vm-env/docker-compose/arm64/docker-compose.yml对应的容器镜像"
+   },
+   "runs": {
+    "0": "*0+12*0*1+1w*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HwS2dPLF0olPX1xPW7AcofqJnSf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JmuYdpRJao36P6xyeZ4cexrYnOc": {
+   "type": "image",
+   "align": "left",
+   "src": "d616c5407208d141b2e65015.png",
+   "width": 476,
+   "height": 127,
+   "caption": {}
+  },
+  "MQnnd0reioO4HDxe2vLcomQ9nPg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EZOAdeMFuo4qLUxx2kmcewxCnse": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "注意：虚拟机的IP地址为192.168.150.88，不用修改IP地址。"
+   },
+   "runs": {
+    "0": "*0*1+c*0*2*1+e*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U0uYd4nuroGHS0xvYpPciTx9nig": {
+   "type": "callout",
+   "children": [
+    "HFwkdeqsxoLyAMxxcQeciFQ7nlg",
+    "MGKPdvWUEolm5exmvOJcUJ7TnOc",
+    "Ty1LdUYgToLtP3xgpEdcai78n6b",
+    "BloHdOPscosBAvxig96cavRhnBg",
+    "XB5cdv4mOov6qnxkSU8cELEqnHb"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "JPwodhMd2otcvBxikT7c0jsunOe": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3.3. 启动项目"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "QMVLdJhf4o8qBIxVlascs8vinu8": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "使用FinalShell等客户端软件，连接LLinux系统："
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M579dXAUvoHxMrxbTgscmPoonHg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "项目所需要的MySQL数据库已经在虚拟机中创建好了："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "PvvHd7h9doxULvxuSafcYmX4n0e": {
+   "type": "image",
+   "align": "left",
+   "src": "44dec735d68b78b7c783eb47.webp",
+   "width": 729,
+   "height": 796,
+   "caption": {}
+  },
+  "XQhydtr9ZofEVxxd2H8cUXSWnTf": {
+   "type": "image",
+   "align": "left",
+   "src": "c77508e8a2ae2885529c3d28.webp",
+   "width": 382,
+   "height": 383,
+   "caption": {}
+  },
+  "AQT7d5Z5noM0HSxncIlcuOvvntb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "输入远程仓库地址，并选择本地代码目录："
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ED6QdQkUZouiQ7xaF7ucI3Vrn7r": {
+   "type": "image",
+   "align": "left",
+   "src": "193828b100a6098dfd73b887.webp",
+   "width": 675,
+   "height": 595,
+   "caption": {}
+  },
+  "IE7Bd069poxbJ5xxVoIcNrA0nzg": {
+   "type": "image",
+   "align": "left",
+   "src": "f587f86112deba93a48b4b8c.webp",
+   "width": 675,
+   "height": 672,
+   "caption": {}
+  },
+  "VoiZd7R3NonK5BxJtMdcqKZrnVr": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本套课程中使用的AI工具，主要是 Claude Code 和 OpenCode, 没有安装的同学，需要先安装一下环境，这里建议使用 OpenCode，因为它有免费的大模型额度可以使用，基本够开发使用。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+b*0+3*0*1+8*0+r*0*1+8*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XB5cdv4mOov6qnxkSU8cELEqnHb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "密码：123"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "AOXgdvrxPoCj19xPP5kcELionYc": {
+   "type": "image",
+   "align": "left",
+   "src": "a964931678ef2dda3ef58947.webp",
+   "width": 709,
+   "height": 961,
+   "caption": {}
+  },
+  "KpRPdWTG0o22Y7xFd4LcAeESnAg": {
+   "type": "image",
+   "align": "left",
+   "src": "0fbcb0ecfad39a27b3c57cdf.webp",
+   "width": 602,
+   "height": 524,
+   "caption": {}
+  },
+  "O5tVdrEXIonkorxWKMJcwjAdnTb": {
+   "type": "image",
+   "align": "left",
+   "src": "40e2085269bd0a5147002cbe.webp",
+   "width": 595,
+   "height": 544,
+   "caption": {}
+  },
+  "XzAYdTziVoK539x6Jf1cTbzjnod": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2）导入虚拟机"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BYqvdFwItokZ6VxodM6cU6uonE0": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "3.1. 拉取项目"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "TBYEdTutfodTxYxZQ4TcxBNvnJf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "大家需要登录自己的gitee账号，Fork该仓库到自己的空间，Fork是将其它仓库的内容复制到自己仓库。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+d*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "FrJXdeKFToUrfzxmgcecHYd0n1d": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "账号：root"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "PHUWdOWZfoI4vMxof1TcrSDungd": {
+   "type": "image",
+   "align": "left",
+   "src": "e1b6cb0b9d91937c74b162ae.png",
+   "width": 641,
+   "height": 305,
+   "caption": {}
+  },
+  "RqXZdiP6ho0rtOx1e5JcSXlonFg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "首先，我们需要熟悉黑马商城项目的基本结构："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "Ty1LdUYgToLtP3xgpEdcai78n6b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "端口：3306"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "VI6GdTDaxolbkWxVKiLc8om1noh": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<settings\n        xmlns=\"http://maven.apache.org/SETTINGS/1.0.0\"\n        xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n        xsi:schemaLocation=\"http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd\">\n\n    <!-- 本地仓库  这里要改成你自己的本地仓库位置 -->\n    <localRepository>F:\\maven\\repository</localRepository>\n\n    <!-- 使用阿里云maven镜像 -->\n    <mirrors>\n        <mirror>\n            <id>mirror</id>\n            <mirrorOf>*</mirrorOf>\n            <name>mirror</name>\n            <url>https://maven.aliyun.com/repository/public</url>\n        </mirror>\n    </mirrors>\n\n</settings>"
+   },
+   "runs": {
+    "0": "*0|j+hi*0+b"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Zm7GdKmYso5pUpxQZXUczXZ6nHh": {
+   "type": "image",
+   "align": "left",
+   "src": "b603d37b27286daf4b560cdb.webp",
+   "width": 752,
+   "height": 471,
+   "caption": {}
+  },
+  "CWhtdmcRAo11gqxo5Ezc0yxrnIg": {
+   "type": "sheet",
+   "sheet": "MSSgsphlQhlTcAtuN1QcBv6MnAc_NjukoQ"
+  },
+  "FbySdTqZIod5YTx1kijc3kpjnpd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "点击 “编辑 → 虚拟网络编辑器”配置网络地址，地址须与下图一致。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "ImKKdEBhtoKkFCxmgHmc19SSnJb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "连接信息如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "C1d4dpCWsoz9wrxg1nDc6Bm1nec": {
+   "type": "image",
+   "align": "left",
+   "src": "bf952696105b7efa30229886.webp",
+   "width": 780,
+   "height": 148,
+   "caption": {}
+  },
+  "KcVHdzUDhoy7xExaGcLcgIZknGP": {
+   "type": "image",
+   "align": "left",
+   "src": "ea61a2f1444bc956ea5ede00.webp",
+   "width": 620,
+   "height": 222,
+   "caption": {}
+  },
+  "LS0Dd9azOoUDKtxN3zhcTz76ntw": {
+   "type": "image",
+   "align": "left",
+   "src": "97c9826aa5181550b7d6fffe.webp",
+   "width": 690,
+   "height": 524,
+   "caption": {}
+  },
+  "PHGpdlQtWou3CexsCPucE1MUnMb": {
+   "type": "image",
+   "align": "left",
+   "src": "4ba473db3af5f83dbbecf586.webp",
+   "width": 1233,
+   "height": 989,
+   "caption": {}
+  },
+  "QhVmdzwioolCokx311RcfPo4nIb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "left",
+   "text": {
+    "0": "自己安装centos7 linux 虚拟机，建议使用最小安装"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "IGOTdV7KooDF1BxkkTJcavYPnQe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "可以使用claude code按钮快速打开对话终端："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "INOEdnIznozFzqxpW6mc3vZhnsd": {
+   "type": "image",
+   "align": "left",
+   "src": "8fffbbcf72234531bd71f224.webp",
+   "width": 1327,
+   "height": 668,
+   "caption": {}
+  },
+  "Yx0vdQbvmowdbpxsVUEc2cNdnpe": {
+   "type": "image",
+   "align": "left",
+   "src": "09906f2926b5c7d455e6b89d.png",
+   "width": 607,
+   "height": 527,
+   "caption": {}
+  },
+  "SxHxdCmmnonUBpxz81NcJl2Inme": {
+   "type": "image",
+   "align": "left",
+   "src": "ba8133c7252681f382fab574.webp",
+   "width": 1768,
+   "height": 612,
+   "caption": {}
+  },
+  "XjZNd2Vx7oKsjaxaTvcc5mGRnIw": {
+   "type": "code",
+   "children": [],
+   "language": "Shell",
+   "align": "",
+   "text": {
+    "0": "# 进行配套环境目录\ncd /itheima/itheima-micro-service-vm-env/\n\n# 通过git更新环境文件，git仓库：https://gitee.com/itheima-micro-service/itheima-micro-service-vm-env.git\ngit pull\n\n# 进入容器编排目录，win同学进入amd64目录，mac电脑同学进入arm64目录\ncd docker-compose/amd64/\n\n# 创建并启动容器\ndocker compose up -d\n\n# 查看运行中的容器\n[root@itheima amd64]# docker ps\nCONTAINER ID   IMAGE                                                                          COMMAND                   CREATED         STATUS              PORTS                                                                                                                                                 NAMES\nc1175b40bade   registry.cn-hangzhou.aliyuncs.com/itheima/kibana:7.17.5                        \"/bin/tini -- /usr/l…\"   3 minutes ago   Up 3 minutes        0.0.0.0:5601->5601/tcp, :::5601->5601/tcp                                                                                                             hm-kibana\n0646f0123d03   registry.cn-hangzhou.aliyuncs.com/itheima/rabbitmq:3.9.17-management-delayed   \"sh -c 'chown -R rab…\"   3 minutes ago   Up 3 minutes        4369/tcp, 5671/tcp, 0.0.0.0:5672->5672/tcp, :::5672->5672/tcp, 15671/tcp, 15691-15692/tcp, 25672/tcp, 0.0.0.0:15672->15672/tcp, :::15672->15672/tcp   hm-rabbitmq\n3b49b0b56b36   registry.cn-hangzhou.aliyuncs.com/itheima/seata:1.5.2                          \"java -Djava.securit…\"   3 minutes ago   Up About a minute   0.0.0.0:7091->7091/tcp, :::7091->7091/tcp, 0.0.0.0:8091->8091/tcp, :::8091->8091/tcp                                                                  hm-seata\nc4fd876debea   registry.cn-hangzhou.aliyuncs.com/itheima/elasticsearch:7.17.5                 \"/bin/tini -- /usr/l…\"   3 minutes ago   Up 3 minutes        0.0.0.0:9200->9200/tcp, :::9200->9200/tcp, 0.0.0.0:9300->9300/tcp, :::9300->9300/tcp                                                                  hm-elasticsearch\ne6470eae2b83   registry.cn-hangzhou.aliyuncs.com/itheima/mysql:8.0.29                         \"docker-entrypoint.s…\"   3 minutes ago   Up 3 minutes        0.0.0.0:3306->3306/tcp, :::3306->3306/tcp, 33060/tcp                                                                                                  hm-mysql\n3cdad5b9eb0a   registry.cn-hangzhou.aliyuncs.com/itheima/redis:7.0.4                          \"docker-entrypoint.s…\"   3 minutes ago   Up 3 minutes        0.0.0.0:6379->6379/tcp, :::6379->6379/tcp                                                                                                             hm-redis\nf760ab22147d   registry.cn-hangzhou.aliyuncs.com/itheima/sentinel-dashboard:1.8.6             \"java -Djava.securit…\"   3 minutes ago   Up 3 minutes        8719/tcp, 0.0.0.0:8858->8858/tcp, :::8858->8858/tcp                                                                                                   hm-sentinel\n1146d6c947ec   registry.cn-hangzhou.aliyuncs.com/itheima/nginx:1.27-alpine                    \"/docker-entrypoint.…\"   3 minutes ago   Up 3 minutes        0.0.0.0:80->80/tcp, :::80->80/tcp, 0.0.0.0:18080-18082->18080-18082/tcp, :::18080-18082->18080-18082/tcp                                              hm-nginx\ndf8f52bc4566   registry.cn-hangzhou.aliyuncs.com/itheima/nacos-server:v2.1.0-slim             \"bin/docker-startup.…\"   3 minutes ago   Up 3 minutes        0.0.0.0:8848->8848/tcp, :::8848->8848/tcp, 0.0.0.0:9848->9848/tcp, :::9848->9848/tcp"
+   },
+   "runs": {
+    "0": "*0|3+1i*0+k*0*1+20*0|c+cz*0+f*0*2+1j*0|1+6t*0+f*0*3+24*0|1+6a*0+f*0*4+1h*0|1+6u*0+f*0*5+1q*0|1+6t*0+f*0*6+1i*0|1+6t*0+f*0*7+1h*0|1+6u*0+f*0*8+1u*0|1+6k*0+f*0*9+1n*0|1+6o*0+f*0*a+1u*0+4e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "ZoV1dCRuMoHBGOx7OVQcbw0Ynqb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "端口：22"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "Lsy3dhIERoQvK3xJJPicph4CnIB": {
+   "type": "image",
+   "align": "left",
+   "src": "ebef0754d80ced3aed71662b.png",
+   "width": 475,
+   "height": 465,
+   "caption": {}
+  },
+  "Ru32d1tKFooVcuxFcRGckpoSndg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "配置项目jdk的版本是17："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "UwcodJGivoOHLixy5CPcmszFnDD": {
+   "type": "image",
+   "align": "left",
+   "src": "26b6cfae8447e2abfb718962.webp",
+   "width": 339,
+   "height": 512,
+   "caption": {}
+  },
+  "Hlv9dm07LoR3YlxeBbbc89asnHh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "说明环境已经搭建好了。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "K4mkdwykJoXzd2xniqHcYwZlnsf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "https://opencode.ai/"
+   },
+   "runs": {
+    "0": "*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopencode.ai%2F"
+    ]
+   }
+  },
+  "OfMId0oRGorDrtxnHlScmVXHnJh": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1.3. 服务列表"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SsGbdc2axo2nhOxlr2RcETijnVg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "OpenCode的使用方式比较多，可以选择用桌面版，也可以是web版，这里我以web版为例进行使用，执行命令行来启动服务："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "ZFlRdrFSxoxNETxLdZpcKSxHnCd": {
+   "type": "heading1",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "4. AI VibeCoding"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "LBHMd4Ud5o7Kf5xaHxyclGjGnEh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "CC GUI是可视化插件，基于 claude code sdk 实现："
+   },
+   "runs": {
+    "0": "*0+g*0*1+f*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NvAIdMw29oofa5xL9DWcXxhdnLg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "本课程也是要基于AI VibeCoding的方式，对于AI工具的使用，我们不做强制要求，学生可根据自己的使用习惯来选择。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+d*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "REwnd8RaKoVgnsxicKYcKiRVnle": {
+   "type": "image",
+   "align": "left",
+   "src": "1e7b33ba57e0de768677a330.webp",
+   "width": 607,
+   "height": 960,
+   "caption": {}
+  },
+  "Zqjadl5E8oF0NRxMPx2cqiX7nAf": {
+   "type": "image",
+   "align": "left",
+   "src": "f6697174252ebe9a614da6a6.webp",
+   "width": 742,
+   "height": 389,
+   "caption": {}
+  },
+  "CTRPdDB86o0WcWxR0Stc31fEnwV": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "启动项目："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "ERvud6Kk0ouLJCxbHYlcCQmXnQh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "克隆项目到虚拟机中，地址：https://gitee.com/itheima-micro-service/itheima-micro-service-vm-env.git"
+   },
+   "runs": {
+    "0": "*0+d*0*2*1+20"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Fgitee.com%2Fitheima-micro-service%2Fitheima-micro-service-vm-env.git"
+    ]
+   }
+  },
+  "LgUfdTGojocp1UxnimCcduNHn6f": {
+   "type": "callout",
+   "children": [
+    "GlthdtRQ8ovrHexyuVZcir4pnub"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "NGJxdjHsgoYepixjPc3c1WEBnzd": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "设置子网IP：192.168.150.0，子网掩码：255.255.255.0。"
+   },
+   "runs": {
+    "0": "*0+7*0*1+d*0+6*0*1+d*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NeAMdDtHNorjB7xQeRDcROiin3g": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1.1. 导入虚拟机"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AQqvd8alXooN9AxHYJccXHB0nFh": {
+   "type": "image",
+   "align": "left",
+   "src": "5093213e227fbd105b0cf84e.webp",
+   "width": 1010,
+   "height": 569,
+   "caption": {}
+  },
+  "CCLQd0X89ol85JxCVNhcduEHn3b": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "解压老师提供的虚拟机文件，进入解压后的文件夹，双击\"CentOS 7 64 位.vmx\" 文件，选择复制虚拟机。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "D7zrd2xKMopg0kxMldDcBn9RnTd": {
+   "type": "image",
+   "align": "left",
+   "src": "04388aec1f5ddc7278f7d457.webp",
+   "width": 1253,
+   "height": 646,
+   "caption": {}
+  },
+  "IMmMd72j3oML6bx0UDxc1TiPnUh": {
+   "type": "image",
+   "align": "left",
+   "src": "c24e73fcfa0db8f765e60151.png",
+   "width": 608,
+   "height": 80,
+   "caption": {}
+  },
+  "JMRldF4FYo3VFyx8xtnctSZOnFe": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "对应Claude Code的使用，我们建议不仅使用 cli 客户端，还要在IDEA中安装2个插件："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+d*0*1+3*0+8*0*1+4*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BZhYdo5f8oQcpCx5vTscFD7Fnnh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "首先安装VMware-workstation 16.x 或 VMware-workstation 17.x 虚拟机软件（已安装vmware软件的同学不需要重新安装）。"
+   },
+   "runs": {
+    "0": "*0+1o*0*1+l*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "T3WqdtIruokCLWxgtH6cDjgBnNg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "密码: 123"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "LgYqdmlaJoIWiDxDlebcmwFenVc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "进入itheima-micro-service-vm-env/docker-compose/arm64目录"
+   },
+   "runs": {
+    "0": "*0+2*0*1+1d*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Jen7dsuMjoCRuNxRzfwcNfSansh": {
+   "type": "image",
+   "align": "left",
+   "src": "32dce041de2cdf7c14eea555.webp",
+   "width": 1330,
+   "height": 646,
+   "caption": {}
+  },
+  "Nu3QdYIS6ocifoxnrwhcqwRKnhf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "使用之前，需要先设置【授权】和【安装sdk】："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "DEIWdRQDloFDEUx61qFcxfQ2nII": {
+   "type": "page",
+   "children": [
+    "P5Qcd2Bbao2HBFxIwLHc8tU3nDc",
+    "JONhdwqwxoFOulxGl5WcoqaTn3b",
+    "WJDvdRObEo7ksIxvKcVcdirwnYg",
+    "Oj2Zds8QaoMSYUxjvOMcZyxanWh",
+    "NeAMdDtHNorjB7xQeRDcROiin3g",
+    "BZhYdo5f8oQcpCx5vTscFD7Fnnh",
+    "NYYrdJe2IoqRA9x9BFjc3HWRneh",
+    "FbySdTqZIod5YTx1kijc3kpjnpd",
+    "NGJxdjHsgoYepixjPc3c1WEBnzd",
+    "Yx0vdQbvmowdbpxsVUEc2cNdnpe",
+    "LS0Dd9azOoUDKtxN3zhcTz76ntw",
+    "KpRPdWTG0o22Y7xFd4LcAeESnAg",
+    "MQnnd0reioO4HDxe2vLcomQ9nPg",
+    "XzAYdTziVoK539x6Jf1cTbzjnod",
+    "CCLQd0X89ol85JxCVNhcduEHn3b",
+    "KcVHdzUDhoy7xExaGcLcgIZknGP",
+    "Zm7GdKmYso5pUpxQZXUczXZ6nHh",
+    "Lsy3dhIERoQvK3xJJPicph4CnIB",
+    "JmuYdpRJao36P6xyeZ4cexrYnOc",
+    "C1UDdXL4BoRlYJx1XYIc1UFznec",
+    "PvvHd7h9doxULvxuSafcYmX4n0e",
+    "VhHvdOarjoXmb1xk2aacXfyundb",
+    "XQhydtr9ZofEVxxd2H8cUXSWnTf",
+    "EZOAdeMFuo4qLUxx2kmcewxCnse",
+    "SoPKdFmExoyDm8xAFW0cCBm5nQZ",
+    "PHUWdOWZfoI4vMxof1TcrSDungd",
+    "QMVLdJhf4o8qBIxVlascs8vinu8",
+    "O5tVdrEXIonkorxWKMJcwjAdnTb",
+    "YXAydj1HpohVMZxyze3cHR97nrU",
+    "Jen7dsuMjoCRuNxRzfwcNfSansh",
+    "UtiwdhtkJo2wFvx3xS1cSJaYnKc",
+    "XjZNd2Vx7oKsjaxaTvcc5mGRnIw",
+    "X9AhdFX4FoE5bbxFPCscKhcDnMb",
+    "ZNWodOueOogBaTxOcUacjTHZnFc",
+    "Hlv9dm07LoR3YlxeBbbc89asnHh",
+    "OfMId0oRGorDrtxnHlScmVXHnJh",
+    "CWhtdmcRAo11gqxo5Ezc0yxrnIg",
+    "DVvVddsA8oNPjIxfmzYcYEOrnab",
+    "GATEdMd8Uo4MBYxwnRbc2bSSn6g",
+    "QhVmdzwioolCokx311RcfPo4nIb",
+    "IpcIdRyG4oq7MJxtj6wc9RSfnee",
+    "ERvud6Kk0ouLJCxbHYlcCQmXnQh",
+    "LgYqdmlaJoIWiDxDlebcmwFenVc",
+    "Sgdhdec1QoqA4HxhO3EcYBm6nZf",
+    "LgUfdTGojocp1UxnimCcduNHn6f",
+    "WUI6dafA4omVwnxpTh3cgqmlnjb",
+    "RQHLdeuMxoCBxTxjLuncDLklnff",
+    "VI6GdTDaxolbkWxVKiLc8om1noh",
+    "VihVdUy9ZoyJLHx3qbwcMYumnCf",
+    "BYqvdFwItokZ6VxodM6cU6uonE0",
+    "RqXZdiP6ho0rtOx1e5JcSXlonFg",
+    "Bw1ldr2IjorMDRxJLnUcw7ATnwh",
+    "TBYEdTutfodTxYxZQ4TcxBNvnJf",
+    "DXotd1kRfo5apXx9vYkcv8lrncb",
+    "C1d4dpCWsoz9wrxg1nDc6Bm1nec",
+    "AQT7d5Z5noM0HSxncIlcuOvvntb",
+    "PHGpdlQtWou3CexsCPucE1MUnMb",
+    "ZfZBdBAjQoyY26x6wZccro4Unfg",
+    "REwnd8RaKoVgnsxicKYcKiRVnle",
+    "Ru32d1tKFooVcuxFcRGckpoSndg",
+    "Zqjadl5E8oF0NRxMPx2cqiX7nAf",
+    "RAGldfL8Hoh3ygxq4YjchG8UnP0",
+    "M579dXAUvoHxMrxbTgscmPoonHg",
+    "UwcodJGivoOHLixy5CPcmszFnDD",
+    "U0uYd4nuroGHS0xvYpPciTx9nig",
+    "JPwodhMd2otcvBxikT7c0jsunOe",
+    "CTRPdDB86o0WcWxR0Stc31fEnwV",
+    "YNPMdLUfjogZwKxBwFrcoltPn6e",
+    "R4zhdIjLYom5O8xGDNSc1jnLnTc",
+    "SxHxdCmmnonUBpxz81NcJl2Inme",
+    "T2sUdAEh0oDSmCxsR74cPvNrnrh",
+    "INOEdnIznozFzqxpW6mc3vZhnsd",
+    "D7zrd2xKMopg0kxMldDcBn9RnTd",
+    "M17EddnPjokDHkx6dIDckmFMnpc",
+    "ZFlRdrFSxoxNETxLdZpcKSxHnCd",
+    "NvAIdMw29oofa5xL9DWcXxhdnLg",
+    "VoiZd7R3NonK5BxJtMdcqKZrnVr",
+    "QvgWdNkI1oMJ5JxZuAMcumPmnch",
+    "K4mkdwykJoXzd2xniqHcYwZlnsf",
+    "IfaLdR4HIoFAufxZ7GEcX5KRnhc",
+    "JMRldF4FYo3VFyx8xtnctSZOnFe",
+    "QlucdiCmwosA8GxJEevcSQFInDh",
+    "IGOTdV7KooDF1BxkkTJcavYPnQe",
+    "AQqvd8alXooN9AxHYJccXHB0nFh",
+    "HwS2dPLF0olPX1xPW7AcofqJnSf",
+    "LBHMd4Ud5o7Kf5xaHxyclGjGnEh",
+    "AOXgdvrxPoCj19xPP5kcELionYc",
+    "Nu3QdYIS6ocifoxnrwhcqwRKnhf",
+    "ED6QdQkUZouiQ7xaF7ucI3Vrn7r",
+    "IE7Bd069poxbJ5xxVoIcNrA0nzg",
+    "Kzvgd4kT9od0y9xWtVccevbVnkc",
+    "SsGbdc2axo2nhOxlr2RcETijnVg",
+    "B2txdKmwCoFHFFxlOKKcL2hnnPb",
+    "IMmMd72j3oML6bx0UDxc1TiPnUh",
+    "SLTodVGWLozxzdxhgoXcU9KXnvh",
+    "JC4idF123ojMTKxq2omc3KNXnme"
+   ],
+   "align": "",
+   "text": {
+    "0": "开发环境搭建"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "ZNWodOueOogBaTxOcUacjTHZnFc": {
+   "type": "image",
+   "align": "left",
+   "src": "ac4692b4c695f6871673d355.webp",
+   "width": 1442,
+   "height": 918,
+   "caption": {}
+  },
+  "QlucdiCmwosA8GxJEevcSQFInDh": {
+   "type": "image",
+   "align": "left",
+   "src": "8de323a081702fe232b57528.webp",
+   "width": 982,
+   "height": 733,
+   "caption": {}
+  },
+  "DVvVddsA8oNPjIxfmzYcYEOrnab": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1.4. 苹果电脑环境"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "QvgWdNkI1oMJ5JxZuAMcumPmnch": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "https://code.claude.com/docs/zh-CN/overview"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fcode.claude.com%2Fdocs%2Fzh-CN%2Foverview"
+    ]
+   }
+  },
+  "UtiwdhtkJo2wFvx3xS1cSJaYnKc": {
+   "type": "heading2",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "1.2. 运行docker容器"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "WJDvdRObEo7ksIxvKcVcdirwnYg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "服务器操作系统使用Centos7，导入下发的虚拟机文件，也可以自行安装Centos7虚拟机。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Sgdhdec1QoqA4HxhO3EcYBm6nZf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "启动容器：docker compose up -d"
+   },
+   "runs": {
+    "0": "*0+5*0*1+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VhHvdOarjoXmb1xk2aacXfyundb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "设置完成，启动虚拟机。"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "HFwkdeqsxoLyAMxxcQeciFQ7nlg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "数据库连接信息："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M17EddnPjokDHkx6dIDckmFMnpc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "如果能够登录成功，就说明虚拟机和本地服务可以交互了。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "SoPKdFmExoyDm8xAFW0cCBm5nQZ": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "虚拟机启动成功如下界面："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "YNPMdLUfjogZwKxBwFrcoltPn6e": {
+   "type": "image",
+   "align": "left",
+   "src": "cf3878be222b9922ff22da4e.webp",
+   "width": 876,
+   "height": 614,
+   "caption": {}
+  },
+  "RQHLdeuMxoCBxTxjLuncDLklnff": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "Maven私服统一使用阿里云私服即可。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "X9AhdFX4FoE5bbxFPCscKhcDnMb": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "通过浏览器访问：http://192.168.150.88:18080/"
+   },
+   "runs": {
+    "0": "*0+8*0*2*1+s"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "http%3A%2F%2F192.168.150.88%3A18080%2F"
+    ]
+   }
+  },
+  "YXAydj1HpohVMZxyze3cHR97nrU": {
+   "type": "callout",
+   "children": [
+    "ImKKdEBhtoKkFCxmgHmc19SSnJb",
+    "H3WCdNAQ0o28QtxDwr2cGn84nMV",
+    "ZoV1dCRuMoHBGOx7OVQcbw0Ynqb",
+    "FrJXdeKFToUrfzxmgcecHYd0n1d",
+    "T3WqdtIruokCLWxgtH6cDjgBnNg"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "ZfZBdBAjQoyY26x6wZccro4Unfg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在弹出窗口选择信任该项目，接下来打开克隆成功的工程如下图："
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "IpcIdRyG4oq7MJxtj6wc9RSfnee": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "left",
+   "text": {
+    "0": "在虚拟机中安装docker 和 docker compose 环境"
+   },
+   "runs": {
+    "0": "*0+7*0*1+6*0+3*0*1+e*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SLTodVGWLozxzdxhgoXcU9KXnvh": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "在浏览器中打开地址：http://127.0.0.1:13811/"
+   },
+   "runs": {
+    "0": "*0+a*0*1+n"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2F127.0.0.1%3A13811%2F"
+    ]
+   }
+  },
+  "BloHdOPscosBAvxig96cavRhnBg": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "用户名：root"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "MGKPdvWUEolm5exmvOJcUJ7TnOc": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "IP：192.168.150.88"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  }
+ }
+}

@@ -1,0 +1,2552 @@
+{
+ "page": "NHCidU3HYoaRGexk9s3c7zPHnRb",
+ "blocks": {
+  "doxcnpJDJC5e22a3ivhUDvvQGAr": {
+   "type": "image",
+   "align": "left",
+   "src": "0131229635b9172525aefa67.webp",
+   "width": 925,
+   "height": 265,
+   "caption": {}
+  },
+  "WquadD3FAoOa8Oxz6pDcKOEBnkh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多态的优势："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn31d0Nn4GEOzhsY9dMgpc6y": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Dog extends Animal implements Swim{\n\n    public Dog() {\n    }\n\n    public Dog(String breed, String color) {\n        super(breed, color);\n    }\n\n    //行为\n    @Override\n    public void eat() {\n        System.out.println(getBreed()+\"的\"+getColor()+\"的狗吃骨头\");\n    }\n    public void swim(){\n        System.out.println(getBreed()+\"的\"+getColor()+\"的狗在狗刨\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0+w*0*1+f*0|9+32*0+4*0*2+4*0|1+1*0*2+4*0|2+y*0+f*0*2+3*0|2+1f*0+4*0*1+j*0|1+1*0*1+f*0*2*1+3*0*1+18*0|1+1*0*1+5*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnU5YHvGhPQx0xdv3Vb0xNxh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "赋值要求：定义时必须直接赋值"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnZJ8XrSfgVvlLJySohrDipD": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "定义动物类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn5sMQeW9Go65L8KftMs8qFh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "创建一张银卡类：重写支付功能，按照原价的8.5折计算输出"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnCOuyjac3E5piB7Gydysapg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "抽象类可以有非抽象的方法, 而接口在jdk7以及之前只能定义抽象方法"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnPsbTU6pGLuCPyxKIljnmnH": {
+   "type": "callout",
+   "children": [
+    "doxcnzDm020qRbvWcpXeUUejZnq",
+    "doxcnhos7ClH9Y7N1DHEF1GrQhb",
+    "doxcn3XzoN7tfncDFMhrOiZjxRf",
+    "doxcnewI4saSryvbK59X0pP8New",
+    "doxcnuk6gIiwILVL04WahNpvdsg"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnXx39c5pnH3BhesZkqeMNTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "枚举类的特点："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcns2qHtxNjAreCAbrjiwBoMf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修饰方法：该方法被称为最终方法, 方法不能被重写"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "CFT1dIpjao49JMxffgdcMXuhnF4": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "多态"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "NfY0debtjoNrqExnUDTczK2Dngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多态的弊端：不能直接使用子类特有的功能"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NfZwdBtraoUOD8xBazGcRjTGnom": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "采用多态完成榨汁的功能如下:"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcn0fPfojZ2uJGLI4GB60Dbcd": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 常量"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn6DFcdzlKrfFx0B89iu0g3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqpaMHFjhm1lSUXtQ4OMbPf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "定义测试类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnhVyFu5jqjV6PnwnfhckO8e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "创建一张金卡类：重写支付功能，按照原价的8折计算输出"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcntUQtuJ4DcyWwdKDAxseDYd": {
+   "type": "callout",
+   "children": [
+    "doxcny3NJzi30WgGVwcpk0rDmsg",
+    "doxcnqE2e5jALYObvmosFScQ4Uc",
+    "doxcnh0xcPZcnYumeUkFmX9HF5i"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "V9VAd8x9joif7LxwTibcrNddnPf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn35qXdNVLNziwP01bb25LDf": {
+   "type": "callout",
+   "children": [
+    "doxcn7nXjiuBDgW5ygspDHs2s6d",
+    "doxcnmhhr3x225u8Vg29Na7MfAb",
+    "doxcnCOuyjac3E5piB7Gydysapg"
+   ],
+   "emoji_value": "1f3d6-fe0f",
+   "align": "left"
+  },
+  "doxcn7dTqIIWC6hqWwRj4lTkpsN": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnP0nGUAEioVSJzqVmOJFfAh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "定义游泳接口"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnR8HKvZN8GBY5rxFUYZIPhd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Cat extends Animal{\n\n    public Cat() {\n    }\n\n    public Cat(String breed, String color) {\n        super(breed, color);\n    }\n\n    // 行为\n    @Override\n    public void eat() {\n        System.out.println(getBreed()+\"的\"+getColor()+\"的猫在吃鱼~~~\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|9+3x*0+4*0*1+5*0|1+1*0*1+4*0|2+y*0+f*0*1+3*0|2+1i*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnI2QQz1AKseWtWhxppcrfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "枚举是一种特殊类，常用于简洁的标识一些固定的值，格式如下"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "AHqAdqJGlokXiBxcoIrcGx8vnKk": {
+   "type": "callout",
+   "children": [
+    "TMntd2xT9odTD5xS3rac6dtRnUf",
+    "DC9BdswgwoBkhaxFlkTcI4rKnCc",
+    "EgR7d39ctorRiDxSJOwc8jVdnOZ"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "doxcnPI9xqPhShvRWag23oowOnh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "这些名称，本质是常量，每个常量都会记住枚举类的一个对象"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnyaJsJmgETafIj9PqIosbhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "优点："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "M0rDd6vDjo165XxWpW6cvMonnoc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 多态优势"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcneT7NmFVKKqQTLp8TyVkukc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "抽象类的注意事项："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnkXEc0STH86SCYJX3WbpBYg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcntBAvPB0TiFXD7hBGw1Uktd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "abstract修饰类，这个类就是抽象类； 特点: 不能直接创建对象"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "HUQGdaUI7o4JrVx0rOecXKoUn5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解决方案：强制类型转换"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn0ihjDyFLxWw0vn4aZKqgvc": {
+   "type": "image",
+   "align": "center",
+   "src": "b7340b9fa39d562d7758fa2e.png",
+   "width": 587,
+   "height": 328,
+   "caption": {}
+  },
+  "doxcnwJjy9gWmf3Y0oGOfHFY40e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 认识抽象类"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "P9HvdhsyGoP4JJx475gc1H2SnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 请编写一个方法模拟榨汁机的榨汁功能, 完成不同水果榨汁的效果"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcn45322UxnyfKkw8uohXMcXc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一种是预存5000的银卡, 后续加油享受8.5折优惠"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnNkJftypdnBKuWGbdMt1Aed": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "某加油站推出了2种支付卡"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnW2UCO6iBBfHGbNLRUmcUKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "小结:"
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcntz0HzZdfFyHQ9v7uuOw0bb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.review.demo3;\n\nimport cn.itcast.review.demo2.A;\n\n/*\n    java中导包原则:\n    只有在java.lang以及本包下的使用的时候不需要强制导入, 否则必须先导入才能使用\n */\npublic class Test {\n\n    public static void main(String[] args) {\n        //不同包的无关类, 只能访问的public修饰的方法\n        A a = new A();\n        a.publicMethod();\n       // a.protectedMethod();\n       // a.defaultMethod();\n       // a.privateMethod();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+1v*0*1+2*0|1+1*0*1+e*0|1+1*0*1+1b*0|1+1*0*1+3*0|7+48*0+7*0*1+n*0|1+1*0*1+s*0|1+1*0*1+s*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoAl4PpcLTAwRcwA57zMwtg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握接口的使用场景"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "JQe6dWG0yoyCNwxNCWrcXClpn8f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子-->父 (小到大 自动转换): 也称为向上转型，父类引用指向子类对象 Person p = new Student();"
+   },
+   "runs": {
+    "0": "*0+11*0*1+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnFeWWeewrehT3JMUUi2u0ug": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "枚举类的构造器都是私有的(自己提供也只能是私有的)，因此枚举类对外不能创建对象"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnRSmh7YCwR3vVuDXf5ZyXae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Java中有一个关键字叫：abstract，它就是抽象的意思，可以用它修饰类、方法"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnUjec3mnAjJfpugfDRyUTec": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "命名规范：英文单词全部大写，多个单词用下划线_连接（如MAX_VALUE、PI）"
+   },
+   "runs": {
+    "0": "*0+m*0*1+1*0+4*0*1+9*0+1*0*1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnh0xcPZcnYumeUkFmX9HF5i": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "一个类可以实现多个接口，实现类实现多个接口，必须重写完全部接口的全部抽象方法，否则实现类需要定义成抽象类"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnmq1HusVCkfuMGxjCayjZ3c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Sheep extends Animal{\n\n    public Sheep() {\n    }\n\n    public Sheep(String breed, String color) {\n        super(breed, color);\n    }\n\n    //行为\n    @Override\n    public void eat() {\n        System.out.println(getBreed()+\"的\"+getColor()+\"的羊吃草\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|9+43*0+4*0*1+4*0|1+1*0*1+4*0|2+y*0+f*0*1+3*0|2+1e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMvqhNfoSeLJMQCm3xeNgZd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.e_接口_入门;\n\n/*\n接口\n    Java提供了一个关键字interface，用这个关键字我们可以定义出一个特殊的结构：接口\n\n定义格式\n    public interface 接口名 {\n        变量（接口中的成员变量都是常量, 默认是被public static final修饰的）\n        方法（接口中的成员方法都是抽象方法, 默认是被public abstract修饰的）\n        注意: 接口中不能有构造方法\n    }\n\n注意事项\n    1. 接口不能直接创建对象\n    2. 接口是用来被类实现（implements）的，实现接口的类称为实现类。\n    3. 一个类可以实现多个接口，实现类实现多个接口，必须重写完全部接口的全部抽象方法，否则实现类需要定义成抽象类。\n        修饰符 class 实现类 implements 接口1, 接口2, 接口3 , ... {}\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        // 1. 接口不能直接创建对象\n        //InterA interA = new InterA();\n\n        //2. 创建对象\n        ClassA classA = new ClassA();\n        InterA interA = new ClassA();//多态\n\n        //多态写法\n        //1) 父类 变量 = new 子类()\n        //2) 接口 变量 = new 实现类()\n    }\n}\n\n//声明接口(规范)\ninterface InterA {\n    //变量（接口中的成员变量都是常量, 默认是被public static final修饰的）\n    String a = \"接口\";\n\n    //方法（接口中的成员方法都是抽象方法, 默认是被public abstract修饰的）\n    void method1();\n}\n\ninterface InterB {\n    void method2();\n}\n\n//2. 接口是用来被类实现（implements）的，实现接口的类称为实现类\nclass ClassA implements InterA, InterB {\n    @Override\n    public void method1() {\n\n    }\n\n    @Override\n    public void method2() {\n\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+2*0|1+1*0*1+1d*0|2+2*0*1+4*0|1+1*0*1+q*0|1+1*0*1+1g*0|1+1*0*1+1e*0|1+1*0*1+m*0|1+1*0*1+5*0|2+2*0*1+4*0|1+1*0*1+h*0|1+1*0*1+16*0|1+1*0*1+1o*0|1+1*0*1+1j*0|1+1*0*1+2*0|3+1u*0+8*0*1+g*0|1+1*0*1+13*0|2+2*0*1+h*0|1+1*0*1+8*0|1+u*0+11*0*1+4*0|2+2*0*1+e*0|1+1*0*1+t*0|1+1*0*1+u*0|1+1*0*1+4*0|3+5*0*1+a*0|2+k*0+4*0*1+1a*0|1+1*0*1+4*0+7*0*1+2*0|2+9*0+4*0*1+18*0|1+1*0*1+4*0|7+1p*0*1+13*0|b+3x*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnTHs5G5hyHMaeep8054sFKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握接口的定义格式"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "I4SOdHOnno40YoxAvzCcXm1Onfb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Apple extends Fruit{\n    public void getJuice() {\n        System.out.println(\"获取苹果汁~~~\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+1r*0+f*0*1+3*0|2+s*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MWkRdn4MNocE8hxbyDWc6hXSnuc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "概念比较抽象, 我们来看下他的语法, 慢慢拆解:"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "QhsWdBeVboJylVxFaXDchYXpn7c": {
+   "type": "callout",
+   "children": [
+    "WWHcdXCBhon3sgx7tSGcM6HDnZd",
+    "VsfHdlCgZoaXKNxBRJecba2jnvb"
+   ],
+   "emoji_value": "1f3dd-fe0f",
+   "align": "left"
+  },
+  "doxcn3iDzoiDbHPSbTevbkodWwd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "抽象类不能创建对象，仅作为一种特殊的父类，让子类继承并实现"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcn8rCuh7NMKSza9L3lrr9W1T": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnFwsS3BwOCJ4VkLqDQ558Wg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "编译器为枚举类新增了几个方法，并且所有校举类都是java.lang.Enum的子类，所以可以使用父类的方法"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnwxkpxk8NT9U00Ck3avA0oh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a_抽象类;\n\n/*\n抽象类和抽象方法\n    在Java中有一个关键字叫：abstract，它就是抽象的意思，可以用它修饰类、方法\n        abstract修饰类，这个类就是抽象类\n        abstract修饰方法，这个方法就是抽象方法，抽象方法没有方法体\n\n抽象类的注意事项\n    1. 抽象类不能创建对象，仅作为一种特殊的父类，让子类继承并实现\n    2. 抽象类中不一定有抽象方法，有抽象方法的类一定是抽象类\n    3. 一个类继承抽象类，必须重写完抽象类的全部抽象方法，否则这个类也必须定义成抽象类\n\n抽象类的作用:\n    强行让子类重写某些方法, 以完善功能\n*/\npublic class Demo1 {\n    public static void main(String[] args) {\n        //1. 抽象类不能创建对象，仅作为一种特殊的父类，让子类继承并实现\n        //Animal a = new Animal(); //'Animal' is abstract; cannot be instantiated\n\n        //创建对象的时候, 只能创建子类的对象\n        Dog dog = new Dog();\n        dog.drink();\n        dog.eat();\n    }\n}\n\n//2. 抽象类中不一定有抽象方法，有抽象方法的类一定是抽象类\n//父类\nabstract class Animal {\n    //吃东西\n    //1. 当一个方法没有具体的实现时, 必须使用abstract关键字将这个方法声明为抽象方法\n    //2. 如果一个类中有至少一个抽象方法, 这个类也必须使用abstract关键字声明为抽象类\n    //3. 抽象方法的作用其实是作为一种规范存在,子类必须重写抽象方法\n    public abstract void eat();\n\n    //喝水\n    //非抽象方法的作用: 提取所有子类中的公共代码 提高复用性\n    public void drink() {\n        System.out.println(\"低头喝水\");\n    }\n}\n\n//3. 一个类继承抽象类，必须重写完抽象类的全部抽象方法，否则这个类也必须定义成抽象类\n//子类\nclass Dog extends Animal {\n    @Override\n    public void eat() {\n        System.out.println(\"狗喜欢吃骨头\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+s*0*1+2*0|1+1*0*1+8*0|1+1*0*1+1a*0|1+1*0*1+s*0|1+1*0*1+15*0|2+2*0*1+8*0|1+1*0*1+10*0|1+1*0*1+x*0|1+1*0*1+1a*0|2+2*0*1+7*0|1+1*0*1+m*0|1+1*0*1+2*0|3+1v*0+8*0*1+y*0|1+1*0*1+29*0|2+2*0*1+s*0|1+1*0*1+8*0|6+1y*0*1+v*0|1+1*0*1+4*0|2+p*0+4*0*1+5*0|1+1*0*1+1f*0|1+1*0*1+1f*0|1+1*0*1+12*0|1+1*0*1+4*0|2+t*0+4*0*1+4*0|1+1*0*1+y*0|1+1*0*1+4*0|1+m*0+f*0*1+3*0|4+r*0*1+18*0|1+1*0*1+4*0|4+1u*0+f*0*1+3*0|2+q*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DC9BdswgwoBkhaxFlkTcI4rKnCc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "必须有父类引用接受子类对象"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "LKaDdmP1MobpRexe2ZXcSMqJnkd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WWHcdXCBhon3sgx7tSGcM6HDnZd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在多态形式下，等号左右两边松耦合，更便于修改和维护"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnQyvil9kxbz8lqrwFJlWsXd": {
+   "type": "callout",
+   "children": [
+    "doxcn9t9xrSa385klD5r6n8znub"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "doxcnWmwmG1dONTNsIGv6RuGYVe": {
+   "type": "image",
+   "align": "left",
+   "src": "e8892e7763f6aaed4b2b230c.webp",
+   "width": 1028,
+   "height": 331,
+   "caption": {}
+  },
+  "doxcnhXXEwRuLvoLaZy2HP41rdc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XzoEdwEpdokjxix4t8hcyJr9nqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们通过案例先感受他的第2点好处,至于第1点好处随着课程开展再来感受"
+   },
+   "runs": {
+    "0": "*0+b*0*1+5*0+i"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "Z6GLdFIRmoOvG7x6Tclc7b0Sn0b": {
+   "type": "callout",
+   "children": [
+    "Y4skdOcO0oINW2x2H6vcr5Ovnpe"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnpWyfIfdAJQRtDXvV5hcdlh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "创建一张卡片父类：定义属性包括主人名称、余额、支付功能（具体实现交给子类）"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnrgtCf8CCMJyW122WBgjfGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn1fv08thS461q9cbbIDQnUh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解枚举作为选项的好处并且能够定义枚举类完成选项的描述"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnGRRGmU14h2FBP2PsBZXwhf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示本包中访问"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnSZ8fhQprvJX7KREGtsMFWg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java提供了一个关键字interface，用这个关键字我们可以定义出一个特殊的结构：接口"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnnp1YHL2PWNMKqnICOcnwwQ": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解final关键字的作用"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "NcsOdtR7boisprxfMlicqJm0nje": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n\n        zha(new Apple());\n        zha(new Orange());\n        zha(new Banana());\n        ...\n    }\n\n\n    public static void zha(Orange orange){\n        orange.getJuice();\n        System.out.println(\"加一些科技狠活~~~\");\n        System.out.println(\"放1克糖精\");\n        System.out.println(\"果葡糖浆\");\n        System.out.println(\"将其整合到杯中\");\n\n    }\n    public static void zha(Apple apple){\n        apple.getJuice();\n        System.out.println(\"加一些科技狠活~~~\");\n        System.out.println(\"放1克糖精\");\n        System.out.println(\"果葡糖浆\");\n        System.out.println(\"将其整合到杯中\");\n\n    }\n    ... 随着不同的水果, 方法根本写不完了,方法通用性太差了!!!!\n}"
+   },
+   "runs": {
+    "0": "*0|4+1v*0+8*0*1+3*0|1+f*0+8*0*1+3*0|1+g*0+8*0*1+3*0|2+s*0*1+4*0|3+4*0+4*0*1*2+12*0|1+1*0*1+q*0|1+1*0*1+15*0|1+1*0*1+10*0|1+1*0*1+z*0|1+1*0*1+12*0|2+2*0*1+5*0|1+1*0*1+4*0*1*2+10*0|1+1*0*1+p*0|1+1*0*1+15*0|1+1*0*1+10*0|1+1*0*1+z*0|1+1*0*1+12*0|2+2*0*1+5*0|1+1*0+4*0*3*4+y*0|1+1*0+1"
+   },
+   "styles": {
+    "4": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "3": [
+     "bold",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WLzSdmSO7oyXzKxZU45chovcnIf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Banana extends Fruit{\n\n    public void getJuice() {\n        System.out.println(\"获取香蕉汁~~~\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1t*0+f*0*1+3*0|2+s*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn922AcixAOIGs2xZO0SIYVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示不同包的无关类"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnZAYUz23i83PckTIpLoTqSc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请分别实现2种卡片进入收银系统后的逻辑，卡片需要包含主人名称，余额，支付功能"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnkkLRiGSODNrMqLOoxhQCob": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.review.demo2;\npublic class A {\n\n    public void method(){\n        //在本类中四种权限修饰的方法都可以访问\n        this.publicMethod();\n        this.protectedMethod();\n        this.defaultMethod();\n        this.privateMethod();\n    }\n\n\n    //定义四种权限修饰符的方法\n    public void publicMethod(){\n        System.out.println(\"我是public 修饰的方法\");\n    }\n    protected void protectedMethod(){\n        System.out.println(\"我是protected 修饰的方法\");\n    }\n    void defaultMethod(){\n        System.out.println(\"我是default 修饰的方法\");\n    }\n\n    private void privateMethod(){\n        System.out.println(\"我是private 修饰的方法\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|e+7x*0+f*0*1+3*0|3+20*0+f*0*1+3*0|3+1r*0+f*0*1+3*0|4+1y*0+f*0*1+3*0|2+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnshWUayxSR6c0mWhUY4o4qh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "演示不同包的子类:"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnhPH3cyA6XrvVmBQeXuC63c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义格式:"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnjETXeSxUJNulwytnEEBXfh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.review.demo3;\n\nimport cn.itcast.review.demo2.A;\n\npublic class B extends A {\n\n    //不同包子类的方法中只能访问到public和protected修饰的方法\n    public void method(){\n        super.publicMethod();\n        super.protectedMethod();\n        //super.defaultMethod();\n        //super.privateMethod();\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|a+6a*0+8*0*1+o*0|1+1*0*1+w*0|1+1*0*1+4*0|2+3*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "V6zXdOK9loGgIRxuIJmcbadNn6g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是多态是有前提的:"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcn80x2IWLog0dVely5PPUAMN": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "程序编译后，出现常量的地方全部会被替换成其记住的字面量，这样可以保证使用常量和直接用字面量的性能是一样的"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcn85liZhEJvoikd3ibal6gyf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "常量与枚举"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnIjwvV06D1q1l4uO8NdC4de": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface Swim {\n\n    public abstract void swim();\n}"
+   },
+   "runs": {
+    "0": "*0|3+1m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnemeA3QvJdzPXyhwAp2G7yc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "枚举类的第一行只能罗列一些名称，且默认都是常量，每个常量记住的就是枚举类的一个对象"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcngZIPEFMLsb7AN3ihkleNcg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "一个类继承抽象类，必须重写完抽象类的全部抽象方法，否则这个类也必须定义成抽象类"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcntbzXTfAYQsye6UUiZORcFc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Frog extends Animal implements Swim{\n\n    public Frog() {\n    }\n\n    public Frog(String breed, String color) {\n        super(breed, color);\n    }\n\n    @Override\n    public void eat() {\n        System.out.println(getBreed()+\"的\"+getColor()+\"的\"+\"青蛙正在吃虫子\");\n    }\n    public void swim(){\n        System.out.println(getBreed()+\"的\"+getColor()+\"的\"+\"青蛙正在蛙泳\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0+x*0*1+f*0|b+46*0+f*0*2+3*0|2+1l*0+3*0*1+k*0|1+1*0*1+f*0*2*1+3*0*1+1d*0|1+1*0*1+5*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn1JedRYCMnUh7VujFuyeeig": {
+   "type": "image",
+   "align": "left",
+   "src": "5d4dba8879de1003364f39b0.webp",
+   "width": 1121,
+   "height": 240,
+   "caption": {}
+  },
+  "doxcnZqjRA6KouG4XFpoEzG4Rre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思路分析："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnewI4saSryvbK59X0pP8New": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "public abstract 返回值类型 方法名(参数列表);"
+   },
+   "runs": {
+    "0": "*0*1+w"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnNnpxS0AS5gUP7MBlhtJ0JY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多学一招: 抽象类和接口的区别 ???"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnJvEpuNZTbalEiecRvdFrMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握java常见的权限修饰符public和private"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnWvc8jDaOTpWtT9xqfPsUEc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "枚举类中的第一行，只能写一些合法的标识符(名称)，多个名称用逗号隔开"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "N5ACdBsd1omcnwxKNZTc8YEDnlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解读: 我们可以理解将对象从子类形态转型成父类形态, 翻译成人话就是将子类看成父类去使用, 在直白一点, 多态可以使用父类类型的变量来存储所有的子类对象, 在白话一点, 在继承或者实现关系中, 我们称父类为大类型, 子类型称小类型, 多态告诉我们一个非常简单的道理, 就是我们可以采用大类型的容器存储小类型的对象"
+   },
+   "runs": {
+    "0": "*0*1+4*0+48"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TAxmdCYoNobczfxxQSfcqwinnac": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解多态的前提"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "TMntd2xT9odTD5xS3rac6dtRnUf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "必须有继承或者实现关系"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcn2xgqGRNLT3bbQXTQdzPMBe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一种是预存10000的金卡，后续加油享受8折优惠"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "doxcn3XzoN7tfncDFMhrOiZjxRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "//abstract修饰方法，这个方法就是抽象方法"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn9J5lh9maVB28eJjqvLwLKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java中的常量特指public static final修饰的成员变量，其值在程序运行过程中不可改变，可直接通过类名访问"
+   },
+   "runs": {
+    "0": "*0+a*0*1+j*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhos7ClH9Y7N1DHEF1GrQhb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "public abstract class 抽象类名{"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnaiEobSUJvT7fz0gpr1Zefg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "定义Dog,Cat,Frog,Sheep类"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "VsfHdlCgZoaXKNxBRJecba2jnvb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在多态下, 定义方法时, 可以使用父类类型作为形参, 那么该方法可以接收该父类下所有子类的对象"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "WWuZde3r7o3X08xKQtYcJucmnsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "父-->子 (大到小 强制转换): 也称为向下转型, 父类引用转为子类对象 Student s = (Student)p;"
+   },
+   "runs": {
+    "0": "*0+12*0*1+n"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnPgHf89CpmmdEKoDhCdZsBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java 中共有 4 种权限修饰符："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnWKkFWNmO7PAIjmS88TH8Ne": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package cn.itcast.review.demo2;\n\n/*\n\n    public interface A{\n        //成员变量 默认被public static final 修饰\n\n        // 成员方法: 默认被public abstract修饰\n    }\n    细节:\n        private 和abstract是冲突的\n        final 和abstract也冲突\n    权限修饰符:\n        作用: 限制我们资源的访问访问权限\n        public:      本类       本包     不同子类    不同包的无关类\n        protected:   本类       本包     不同子类\n        缺省:         本类       本包\n        private:      本类\n    常用: public 和private  两个最常用!!!!\n */\nimport cn.itcast.review.demo2.A;\npublic class Test {\n\n\n    public static void main(String[] args) {\n        A a = new A();\n        a.publicMethod();\n        a.protectedMethod();\n        a.defaultMethod();\n       // a.privateMethod(); // 本包的其他类, 只有私有的方法不能访问\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+x*0*1+2*0|2+2*0*1+n*0|1+1*0*1+14*0|2+2*0*1+11*0|1+1*0*1+5*0|1+1*0*1+7*0|1+1*0*1+t*0|1+1*0*1+q*0|1+1*0*1+a*0|1+1*0*1+p*0|1+1*0*1+1g*0|1+1*0*1+15*0|1+1*0*1+v*0|1+1*0*1+o*0|1+1*0*1+y*0|1+1*0*1+3*0|a+5q*0+7*0*1+18*0|1+1*0*1+4*0|1+2*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnWaOOuQukfRqatv4qIqkumc": {
+   "type": "callout",
+   "children": [
+    "doxcnWlRzhGHuMDwhdkfiNBTLFb"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "doxcnZVkIpT2E0469gaKsiPm2Hh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnUKIRiY3mE4tdFVNDM4yZic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcny3NJzi30WgGVwcpk0rDmsg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "接口不能直接创建对象"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "EgR7d39ctorRiDxSJOwc8jVdnOZ": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "必须有方法重写"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Lxc8d7ENsoLQDMxRjTXcSsI5nuh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n\n        zha(new Apple());\n        zha(new Orange());\n        zha(new Banana());\n        ...  \n\n    }\n    // 采用父类类型作为参数提高了方法的扩展性!!!!!\n    public static void zha(Fruit fruit) {\n        fruit.getJuice();\n        System.out.println(\"加一些科技狠活~~~\");\n        System.out.println(\"放1克糖精\");\n        System.out.println(\"果葡糖浆\");\n        System.out.println(\"将其整合到杯中\");\n    }\n   \n}"
+   },
+   "runs": {
+    "0": "*0|4+1v*0+8*0*1+3*0|1+f*0+8*0*1+3*0|1+g*0+8*0*1+3*0|3+v*0*1+4*0|2+y*0+r*0*2+b*0|2+u*0+f*0*1+3*0|1+o*0+f*0*1+3*0|1+j*0+f*0*1+3*0|1+i*0+f*0*1+3*0|3+v*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OOC2dB9HqoGEuhxK03EcfXoinB6": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.d_多态_弊端;\n\n/*\n多态的弊端：不能直接使用子类特有的功能\n\n解决方案：强制类型转换\n    子-->父 (小到大 自动转换): 也称为向上转型，父类引用指向子类对象 Person p = new Student();\n    父-->子 (大到小 强制转换): 也称为向下转型, 父类引用转为子类对象 Student s = (Student)p;\n\n强制类型转换的风险\n    1. 强转是存在风险的，如果转为父类引用记录的真实子类对象，那么不会报错（否则会报ClassCastException）\n    2. 如果想规避这个风险，可以在强转前使用instanceof关键字，判断变量对应的类型\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        //需求1: 调用start方法(), 传入一个Teacher的对象\n        start(new Teacher());\n        //需求4: 依旧调用start方法(), 此时传入一个Student的对象, 看看会发生什么?\n        start(new Student());\n    }\n\n    //需求2: 调用person的run()方法\n    //需求3: 调用person的teach()方法\n    public static void start(Person person) {\n        person.run();\n\n        //调用teach时发现,此时是无法调用的,因为在Person中并未声明此方法\n        //此时需要将Person强制转换回Teacher类型才可以\n        //但是如果此时方法接收的Person中保存的是一个Student对象, 就会报错:ClassCastException\n        //如果想规避这个风险，可以在强转前使用instanceof关键字，判断变量对应的类型\n        if (person instanceof Teacher) {\n            Teacher teacher = (Teacher) person;\n            teacher.teach();\n        }\n\n    }\n}\n\nclass Person {\n    public void run() {\n    }\n}\n\nclass Teacher extends Person {\n    @Override\n    public void run() {\n        System.out.println(\"老师跑的慢\");\n    }\n\n    public void teach() {\n        System.out.println(\"老师在上课~~~~\");\n    }\n}\n\nclass Student extends Person {\n    @Override\n    public void run() {\n        System.out.println(\"学生跑的快\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+j*0|2+2*0*1+b*0|1+1*0*1+1u*0|1+1*0*1+1t*0|2+2*0*1+9*0|1+1*0*1+1s*0|1+1*0*1+1c*0|1+1*0*1+2*0|3+1u*0+8*0*1+y*0|1+1*0*1+d*0|1+h*0+8*0*1+1c*0|1+1*0*1+d*0|3+o*0+4*0*1+n*0|1+1*0*1+t*0|1+1*0*1+4*0|3+1t*0+8*0*1+13*0|1+1*0*1+12*0|1+1*0*1+1w*0|1+1*0*1+1f*0|1+1*0*1+8*0|g+6v*0+f*0*1+3*0|4+1g*0+f*0*1+3*0|7+2t*0+f*0*1+3*0|2+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UhrTdP6uDoaclDxCp01ciXuinHf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public abstract class Fruit {\n\n   public void getJuice();\n}"
+   },
+   "runs": {
+    "0": "*0|3+1m*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn638iuaE3VaxTEnCHFvTPac": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "接口"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "doxcnRoiAZQPQsTAGDpSUMsXtpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "权限修饰符用来限制类中的成员（成员变量、成员方法、构造器）能够被访问的范围"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "LvUtdAsrGoMYDwx5U2IcvKtanSb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.b_多态_认识多态;\n\n/*\n什么是多态\n    面向对象编程允许一个父类变量指向它的任何一个子类对象，这个特性叫做多态\n    由于一个父类可以有多个不同的子类，父类变量可以有多种不同的形态，这是多态的字面理解\n\n多态语法：父类类型 变量名 = new 子类的对象\n    在继承关系下，创建一个子类对象，再把它赋值给它的父类类型的变量，这样就实现了多态\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        //数据类型 变量名 = new 类()\n        //可以使用父类的类型接收子类的对象\n        Animal animal = new Cat();\n        animal.eat();\n    }\n}\n\n//定义父类Animal\nabstract class Animal {\n    public abstract void eat();\n}\n\n//定义子类Dog\nclass Dog extends Animal {\n    @Override\n    public void eat() {\n        System.out.println(\"狗狗在吃骨头\");\n    }\n}\n\n//定义子类Cat\nclass Cat extends Animal {\n    @Override\n    public void eat() {\n        System.out.println(\"猫咪在吃鱼\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+w*0*1+2*0|1+1*0*1|5+3b*0*1+18*0|1+1*0*1+2*0|3+1u*0+8*0*1+k*0|1+1*0*1+q*0|1+1*0*1+8*0|2+1d*0*1+4*0|3+5*0*1+c*0|5+1o*0*1+9*0|4+1u*0+f*0*1+3*0|4+t*0*1+9*0|4+1u*0+f*0*1+3*0|2+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcngIYUSxXBT23IKVPU3k48le": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "final关键字是最终的意思，可以修饰（类、方法、变量）"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnmKDHfgC9I4RUVjgSAP5Dbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "抽象类的作用就是：强行让子类重写某些方法，以完善功能"
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnzDm020qRbvWcpXeUUejZnq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "// abstract修饰类，这个类就是抽象类"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Ker5dwxYIoZ1c6xSzlGc0aeEnfb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "多态弊端"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "Q2FZd0GSnomPysx2enLcExAOnJe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "榨汁机案例:"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "RO3ld0UAvo8qCQx7cICcbE0qn3G": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnXuOnZz1G1sT9DkM3wRJX2q": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "抽象类中不一定有抽象方法，有抽象方法的类一定是抽象类"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnnbqqoWoyl0lolbsiH6lfgd": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "权限修饰符"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "EdZRdHzAdoMzwvxkbMIchleYnXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "强制类型转换的风险"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "EyHldHY3ZoE90Oxi7zUcBND9nRf": {
+   "type": "callout",
+   "children": [
+    "P9HvdhsyGoP4JJx475gc1H2SnOc"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "HCk7d7TfeoAi51xaIWactUgJnpt": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "概念: 多态指的是对象拥有多种形态, 允许对象可以在多种形态中做转型, 比如父类形态和子类形态, 可以通过父类类型引用接受所有的子类对象, 实现行为多态的目的.  "
+   },
+   "runs": {
+    "0": "*0*1*2+2a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnETCpUX10VwngDpqfLrsTRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修饰类：该类被称为最终类, 类不能再被继承"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnF4K0bs6tZ1rDf0VbtoWgz4": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class Test {\n\n    public static void main(String[] args) {\n        //使用dog\n        Dog dog = new Dog();\n        dog.swim(); // 可以游泳\n        dog.eat();// 可以吃东西\n\n        //使用sheep\n        Sheep sheep = new Sheep();\n        sheep.eat();//只能吃东西\n\n    }\n    \n    // 可以根据接口身份筛选事物\n    public static void swiwm(Swim swim){\n        System.out.println(\"开始.....\")\n        swiw.swim();\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+1u*0+8*0*1+7*0|1+1*0*1+8*0|4+25*0+8*0*1+9*0|1+1*0*1+8*0|6+2f*0+t*0*2+9*0|2+15*0+8*0*2+c*0|2+7*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnXhbPNce3IG2sxsCg4tiYDx": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.i_常量;\n\n/*\nJava中的常量特指public static final修饰的成员变量，其值在程序运行过程中不可改变，可直接通过类名访问\n    1. 命名规范：英文单词全部大写，多个单词用下划线_连接（如MAX_VALUE、PI）\n    2. 赋值要求：定义时必须直接赋值\n优点：\n    1. 代码可读性更好，可维护性也更好\n    2. 程序编译后，出现常量的地方全部会被替换成其记住的字面量，这样可以保证使用常量和直接用字面量的性能是一样的\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        //需求2: 保存学生的性别, 为提高性能,经常使用0和1表示性别\n        //int gen = 1;\n        int gen = Constant.MAN;//1\n        System.out.println(gen);\n    }\n}\n\nclass Constant {\n    //需求1: 定义一个常量,记录学校的名称\n    public static final String SCHOOL_NAME = \"黑马程序员顺义校区\";\n\n    //提前定义两个常量\n    public static final int MAN = 1;\n    public static final int WOMEN = 0;\n}"
+   },
+   "runs": {
+    "0": "*0|2+r*0*1+2*0|1+1*0*1+1p*0|1+1*0*1+1b*0|1+1*0*1+l*0|1+1*0*1+3*0|1+1*0*1+m*0|1+1*0*1+1n*0|1+1*0*1+2*0|3+1u*0+8*0*1+x*0|1+1*0*1+m*0|1+1*0*1+8*0+j*0*1+3*0+1*0*1+3*0|1+1*0*1+8*0+7*0*1+3*0|5+15*0+4*0*1+l*0|1+1*0*1+4*0+r*0*1+c*0|2+g*0+4*0*1+a*0|1+1*0*1+4*0+o*0*1+4*0|1+5*0+s*0*1+6*0|1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JIO3dNLbSosDvDxnQLmcG7GXnRc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握Java多态的语法格式"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "YhEOdA3H1o1W9cxijCPcjAEenac": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果想规避这个风险，可以在强转前使用instanceof关键字，判断变量对应的类型"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnCod7dAxp0sUv9T8khGdLbe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.a_抽象类;\n\n/*\n某加油站推出了2种支付卡\n    一种是预存10000的金卡，后续加油享受8折优惠\n    一种是预存5000的银卡, 后续加油享受8.5折优惠\n请分别实现2种卡片进入收银系统后的逻辑，卡片需要包含主人名称，余额，支付功能\n\n思路分析：\n    1. 创建一张卡片父类：定义属性包括主人名称、余额、支付功能（具体实现交给子类）\n    2. 创建一张金卡类：重写支付功能，按照原价的8折计算输出\n    3. 创建一张银卡类：重写支付功能，按照原价的8.5折计算输出\n*/\npublic class Demo2 {\n    public static void main(String[] args) {\n        //创建金卡对象\n        GoldCard goldCard = new GoldCard(\"德华\",10000);\n        goldCard.pay(1000);\n\n        //创建银卡对象\n//        SilverCard silverCard = new SilverCard();\n//        silverCard.pay(1000);\n    }\n}\n\n//创建一张金卡类：重写支付功能，按照原价的8折计算输出\nclass GoldCard extends Card {\n    public GoldCard(String name, double balance) {\n        super(name, balance);\n    }\n\n    @Override\n    public void pay(double money) {\n        //消费: 修改余额\n        setBalance(getBalance() - money * 0.8);\n        System.out.println(\"卡主人:\" + getName() + \", 本次使用金卡消费\" + (money * 0.8) + \"元, 剩余余额\" + getBalance() + \"元\");\n    }\n}\n\n//创建一张银卡类：重写支付功能，按照原价的8.5折计算输出\n//class SilverCard extends Card {\n//    @Override\n//    public void pay(double money) {\n//        System.out.println(\"卡主人:李四, 本次使用银卡消费800元, 剩余余额1000元\");\n//    }\n//}\n\n//抽象父类(卡片)\nabstract class Card {\n    private String name;//主人名称\n    private double balance;//余额\n\n    //参数: 本次消费金额\n    public abstract void pay(double money);\n\n    //get set 有参 无参 toString\n    public Card(String name, double balance) {\n        this.name = name;\n        this.balance = balance;\n    }\n\n    public Card() {\n    }\n\n    public double getBalance() {\n        return balance;\n    }\n\n    public void setBalance(double balance) {\n        this.balance = balance;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    @Override\n    public String toString() {\n        return \"Card{\" +\n                \"name='\" + name + '\\'' +\n                \", balance=\" + balance +\n                '}';\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+s*0*1+2*0|1+1*0*1+c*0|1+1*0*1+s*0|1+1*0*1+u*0|1+1*0*1+12*0|2+2*0*1+5*0|1+1*0*1+18*0|1+1*0*1+x*0|1+1*0*1+z*0|1+1*0*1+2*0|3+1v*0+8*0*1+8*0|1+1*0*1+8*0|3+23*0+8*0*1+8*0|1+1*0*1+1f*0|1+1*0*1+v*0|1+1*0*1+4*0|3+5*0*1+s*0|8+4p*0+8*0*1+a*0|1+1*0*1+8*0|1+14*0+f*0*1+3*0|4+2v*0*1+u*0|1+1*0*1+x*0|1+1*0*1+f*0|1+1*0*1+11*0|1+1*0*1+1s*0|1+1*0*1+7*0|1+1*0*1+3*0|2+2*0*1+a*0|2+n*0+o*0*1+6*0|1+1*0*1+4*0+n*0*1+4*0|2+2*0*1+g*0|1+1*0*1+4*0|2+15*0+4*0*1+o*0|1+1*0*1+4*0|v+gg*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncl9AHQTD9OiMC637hhfZQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnpKfbC0O5dBhXOXKewlqjFb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握抽象类和抽象方法定义格式"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnqE5IfvHzfsrUCqhSl0Ezvf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " final"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnrgrY3dALGTRrefDhvMTgGh": {
+   "type": "image",
+   "align": "left",
+   "src": "7a601ceaf158af5ff4a60f10.png",
+   "width": 668,
+   "height": 139,
+   "caption": {}
+  },
+  "F095dvSeGo3x4FxcDpJcePUcnmb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 认识多态"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "NHCidU3HYoaRGexk9s3c7zPHnRb": {
+   "type": "page",
+   "children": [
+    "doxcn7dTqIIWC6hqWwRj4lTkpsN",
+    "doxcnpKfbC0O5dBhXOXKewlqjFb",
+    "doxcnfeRrqQeDKNjPH9dg5w4ZYd",
+    "doxcnTHs5G5hyHMaeep8054sFKg",
+    "doxcnoAl4PpcLTAwRcwA57zMwtg",
+    "JIO3dNLbSosDvDxnQLmcG7GXnRc",
+    "TAxmdCYoNobczfxxQSfcqwinnac",
+    "ZVXXdhJEgoE3ZoxsJd4c9ZFCnNg",
+    "doxcnnp1YHL2PWNMKqnICOcnwwQ",
+    "doxcn1fv08thS461q9cbbIDQnUh",
+    "doxcnJvEpuNZTbalEiecRvdFrMc",
+    "doxcnrgtCf8CCMJyW122WBgjfGd",
+    "doxcnu6MI03oS1bUm4P5rIjyxld",
+    "doxcnwJjy9gWmf3Y0oGOfHFY40e",
+    "doxcnRSmh7YCwR3vVuDXf5ZyXae",
+    "doxcntBAvPB0TiFXD7hBGw1Uktd",
+    "doxcnHy266vXQ1pdp8l9viy2e4c",
+    "doxcnhPH3cyA6XrvVmBQeXuC63c",
+    "doxcnPsbTU6pGLuCPyxKIljnmnH",
+    "doxcneT7NmFVKKqQTLp8TyVkukc",
+    "doxcn3iDzoiDbHPSbTevbkodWwd",
+    "doxcnXuOnZz1G1sT9DkM3wRJX2q",
+    "doxcngZIPEFMLsb7AN3ihkleNcg",
+    "doxcnmKDHfgC9I4RUVjgSAP5Dbh",
+    "doxcnwxkpxk8NT9U00Ck3avA0oh",
+    "doxcnUrC2cWYHaqUNVky6OaIUTe",
+    "doxcnNkJftypdnBKuWGbdMt1Aed",
+    "doxcn2xgqGRNLT3bbQXTQdzPMBe",
+    "doxcn45322UxnyfKkw8uohXMcXc",
+    "doxcnZAYUz23i83PckTIpLoTqSc",
+    "doxcnZqjRA6KouG4XFpoEzG4Rre",
+    "doxcnpWyfIfdAJQRtDXvV5hcdlh",
+    "doxcnhVyFu5jqjV6PnwnfhckO8e",
+    "doxcn5sMQeW9Go65L8KftMs8qFh",
+    "doxcnCod7dAxp0sUv9T8khGdLbe",
+    "doxcnkXEc0STH86SCYJX3WbpBYg",
+    "doxcn638iuaE3VaxTEnCHFvTPac",
+    "doxcnm7KgLQS0Zhk35dt1nKdCnc",
+    "doxcnSZ8fhQprvJX7KREGtsMFWg",
+    "doxcn1JedRYCMnUh7VujFuyeeig",
+    "doxcnUKIRiY3mE4tdFVNDM4yZic",
+    "doxcntUQtuJ4DcyWwdKDAxseDYd",
+    "doxcnrgrY3dALGTRrefDhvMTgGh",
+    "doxcnMvqhNfoSeLJMQCm3xeNgZd",
+    "doxcnhXXEwRuLvoLaZy2HP41rdc",
+    "doxcnTHnStXSErNqN4Izv8DHDcc",
+    "doxcnWaOOuQukfRqatv4qIqkumc",
+    "doxcnYeeFrTjfTqvwE6KKxNOm9d",
+    "doxcnsXUKgEmVhkPnuRdGwK0tEb",
+    "doxcnD8dgqAOgCzPcTINpGoJEUj",
+    "doxcnZJ8XrSfgVvlLJySohrDipD",
+    "doxcnJDLGdYRyK1DAQ0py4oZSob",
+    "doxcnP0nGUAEioVSJzqVmOJFfAh",
+    "doxcnIjwvV06D1q1l4uO8NdC4de",
+    "doxcnaiEobSUJvT7fz0gpr1Zefg",
+    "doxcnR8HKvZN8GBY5rxFUYZIPhd",
+    "doxcnmq1HusVCkfuMGxjCayjZ3c",
+    "doxcntbzXTfAYQsye6UUiZORcFc",
+    "doxcn31d0Nn4GEOzhsY9dMgpc6y",
+    "doxcnqpaMHFjhm1lSUXtQ4OMbPf",
+    "doxcnF4K0bs6tZ1rDf0VbtoWgz4",
+    "doxcnQcLtzBTjkNALV3WEg5yJrb",
+    "doxcnW2UCO6iBBfHGbNLRUmcUKg",
+    "doxcnQyvil9kxbz8lqrwFJlWsXd",
+    "doxcn6DFcdzlKrfFx0B89iu0g3b",
+    "doxcnNnpxS0AS5gUP7MBlhtJ0JY",
+    "doxcn35qXdNVLNziwP01bb25LDf",
+    "doxcnAH4fdHc17U8AirMNGwB5ue",
+    "LKaDdmP1MobpRexe2ZXcSMqJnkd",
+    "CFT1dIpjao49JMxffgdcMXuhnF4",
+    "F095dvSeGo3x4FxcDpJcePUcnmb",
+    "HCk7d7TfeoAi51xaIWactUgJnpt",
+    "MWkRdn4MNocE8hxbyDWc6hXSnuc",
+    "HJ6pdspcqoZZsnxbtBacg11Inlf",
+    "Pbu5dpzWKoPAYLx2z93cn9MwnXd",
+    "EJdzdzVCtoyAAcxgVfdc7RA8nrh",
+    "FfWrd3QYaoBC5ex0ZwGcVcyAnQc",
+    "V6zXdOK9loGgIRxuIJmcbadNn6g",
+    "AHqAdqJGlokXiBxcoIrcGx8vnKk",
+    "RO3ld0UAvo8qCQx7cICcbE0qn3G",
+    "V9VAd8x9joif7LxwTibcrNddnPf",
+    "LvUtdAsrGoMYDwx5U2IcvKtanSb",
+    "M0rDd6vDjo165XxWpW6cvMonnoc",
+    "WquadD3FAoOa8Oxz6pDcKOEBnkh",
+    "QhsWdBeVboJylVxFaXDchYXpn7c",
+    "XzoEdwEpdokjxix4t8hcyJr9nqd",
+    "Q2FZd0GSnomPysx2enLcExAOnJe",
+    "EyHldHY3ZoE90Oxi7zUcBND9nRf",
+    "UhrTdP6uDoaclDxCp01ciXuinHf",
+    "I4SOdHOnno40YoxAvzCcXm1Onfb",
+    "WLzSdmSO7oyXzKxZU45chovcnIf",
+    "DqJgd4qxiomiJbxix92ciOFWnCe",
+    "NcsOdtR7boisprxfMlicqJm0nje",
+    "NfZwdBtraoUOD8xBazGcRjTGnom",
+    "Lxc8d7ENsoLQDMxRjTXcSsI5nuh",
+    "X09hdDXnCoAAlKxFvO4cxWAGnCc",
+    "Z6GLdFIRmoOvG7x6Tclc7b0Sn0b",
+    "Ker5dwxYIoZ1c6xSzlGc0aeEnfb",
+    "NfY0debtjoNrqExnUDTczK2Dngf",
+    "HUQGdaUI7o4JrVx0rOecXKoUn5b",
+    "JQe6dWG0yoyCNwxNCWrcXClpn8f",
+    "WWuZde3r7o3X08xKQtYcJucmnsg",
+    "EdZRdHzAdoMzwvxkbMIchleYnXf",
+    "HHlJdfkiBoZBXpx7PzucGcN8ndc",
+    "YhEOdA3H1o1W9cxijCPcjAEenac",
+    "OOC2dB9HqoGEuhxK03EcfXoinB6",
+    "doxcncl9AHQTD9OiMC637hhfZQg",
+    "doxcn85liZhEJvoikd3ibal6gyf",
+    "doxcnqE5IfvHzfsrUCqhSl0Ezvf",
+    "doxcngIYUSxXBT23IKVPU3k48le",
+    "doxcnETCpUX10VwngDpqfLrsTRe",
+    "doxcns2qHtxNjAreCAbrjiwBoMf",
+    "doxcnBxcCPU8xDHWbcVJCa85llb",
+    "doxcnjtYdT6pq58q2pbrr5GEqZb",
+    "doxcn0fPfojZ2uJGLI4GB60Dbcd",
+    "doxcn9J5lh9maVB28eJjqvLwLKg",
+    "doxcnUjec3mnAjJfpugfDRyUTec",
+    "doxcnU5YHvGhPQx0xdv3Vb0xNxh",
+    "doxcnyaJsJmgETafIj9PqIosbhg",
+    "doxcnkkAZw5IyUveIxKqNxFJoSc",
+    "doxcn80x2IWLog0dVely5PPUAMN",
+    "doxcnXhbPNce3IG2sxsCg4tiYDx",
+    "doxcnublFHUg8gc54B6c7qAa7fe",
+    "doxcnnI2QQz1AKseWtWhxppcrfb",
+    "doxcnpJDJC5e22a3ivhUDvvQGAr",
+    "doxcnk9ErUrSjwBZCv5hC7tjMjc",
+    "doxcnWvc8jDaOTpWtT9xqfPsUEc",
+    "doxcnPI9xqPhShvRWag23oowOnh",
+    "doxcnXx39c5pnH3BhesZkqeMNTc",
+    "doxcnemeA3QvJdzPXyhwAp2G7yc",
+    "doxcnFeWWeewrehT3JMUUi2u0ug",
+    "doxcnFwsS3BwOCJ4VkLqDQ558Wg",
+    "doxcnWmwmG1dONTNsIGv6RuGYVe",
+    "doxcnbLzDnFsqLHSoAMh9OzriSh",
+    "doxcnnbqqoWoyl0lolbsiH6lfgd",
+    "doxcnRoiAZQPQsTAGDpSUMsXtpd",
+    "doxcnPgHf89CpmmdEKoDhCdZsBb",
+    "doxcn0ihjDyFLxWw0vn4aZKqgvc",
+    "doxcnZVkIpT2E0469gaKsiPm2Hh",
+    "doxcn8rCuh7NMKSza9L3lrr9W1T",
+    "doxcnkkLRiGSODNrMqLOoxhQCob",
+    "doxcnGRRGmU14h2FBP2PsBZXwhf",
+    "doxcnWKkFWNmO7PAIjmS88TH8Ne",
+    "doxcnshWUayxSR6c0mWhUY4o4qh",
+    "doxcnjETXeSxUJNulwytnEEBXfh",
+    "doxcn922AcixAOIGs2xZO0SIYVc",
+    "doxcntz0HzZdfFyHQ9v7uuOw0bb",
+    "doxcnyw5gfyNLldqgjWs6NCnlRd"
+   ],
+   "align": "",
+   "text": {
+    "0": "第3章-面向对象高级-抽象类、接口、多态、权限修饰符"
+   },
+   "runs": {
+    "0": "*0+8*1+2*0+8*1+3*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnBxcCPU8xDHWbcVJCa85llb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修饰变量：该变量只能被赋值一次, 赋值完毕之后不能再修改"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "doxcnD8dgqAOgCzPcTINpGoJEUj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnWlRzhGHuMDwhdkfiNBTLFb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在有猫, 狗, 羊, 青蛙 四种动物需要描述, 请结合面向对象的知识完成, 信息如下:\n    已知共性属性:  品种(breed), 颜色(color)\n    行为: 吃的功能\n    狗和青蛙: 游泳功能"
+   },
+   "runs": {
+    "0": "*0*1+18*0|1+1*0*1+x*0|1+1*0*1+c*0|1+1*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnbLzDnFsqLHSoAMh9OzriSh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.j_枚举;\n\nimport java.util.Arrays;\n\n/*\n枚举\n    Java提供的一种用于简洁表示一些固定值的类\n\n枚举类格式\n    修饰符 enum 校举类名{\n        校举顶1，校举项2..;\n        其他成员..\n    }\n\n枚举的特点\n    1、枚举类的第一行只能罗列一些名称，且默认都是常量，每个常量记住的就是枚举类的一个对象\n    2、枚举类的构造器都是私有的(自己提供也只能是私有的)，因此枚举类对外不能创建对象\n    3、编译器为枚举类新增了几个方法，并且所有校举类都是java.lang.Enum的子类，所以可以使用父类的方法\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        //1. 需求: 创建Student对象,使用set赋值为:张三,MAN\n        Student student = new Student();\n        student.setName(\"张三\");\n        student.setSex(Sex.MAN);\n        System.out.println(student);\n\n        //3、编译器为枚举类新增了几个方法，并且所有校举类都是java.lang.Enum的子类，所以可以使用父类的方法\n        System.out.println(Arrays.toString(Sex.values()));//[MAN, WOMEN]\n        System.out.println(Sex.valueOf(\"MAN\"));\n    }\n}\n\n\nclass Student {\n    private String name;\n    private Sex sex;\n\n    public void setSex(Sex sex) {\n        this.sex = sex;\n    }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n\n    @Override\n    public String toString() {\n        return \"Student{\" +\n                \"name='\" + name + '\\'' +\n                \", sex='\" + sex + '\\'' +\n                '}';\n    }\n}\n\n//定义枚举类\nenum Sex {\n    //1、枚举类的第一行只能罗列一些名称，且默认都是常量，每个常量记住的就是枚举类的一个对象\n    //public static final Sex MAN = new Sex();\n    MAN, WOMEN;\n\n    //2、枚举类的构造器都是私有的(自己提供也只能是私有的)，因此枚举类对外不能创建对象\n    private Sex(){}\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0*1+2*0|1+1*0*1+2*0|1+1*0*1+q*0|2+2*0*1+5*0|1+1*0*1+i*0|1+1*0*1+k*0|1+1*0*1+e*0|1+1*0*1+5*0|2+2*0*1+5*0|1+1*0*1+1b*0|1+1*0*1+19*0|1+1*0*1+1n*0|1+1*0*1+2*0|3+1u*0+8*0*1+10*0|1+1*0*1+8*0|2+1s*0+r*0*1+3*0|1+3*0+f*0*1+3*0|2+k*0+8*0*1+1l*0|1+1*0*1+8*0+7*0*1+3*0+g*0*1+8*0+5*0*1+6*0+5*0*1+e*0|1+1*0*1+8*0+7*0*1+3*0+d*0*1+7*0|q+b9*0*1+7*0|2+c*0+4*0*1+19*0|1+1*0*1+1a*0|1+1*0*1+7*0+2*0*1+5*0|2+3*0+4*0*1+17*0|1+1*0*1+4*0|1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DqJgd4qxiomiJbxix92ciOFWnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "没有采用多态完成榨汁的功能如下:"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "HHlJdfkiBoZBXpx7PzucGcN8ndc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "强转是存在风险的，如果转为父类引用记录的真实子类对象，那么不会报错（否则会报ClassCastException）"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnTHnStXSErNqN4Izv8DHDcc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 接口案例"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnublFHUg8gc54B6c7qAa7fe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 枚举"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "EJdzdzVCtoyAAcxgVfdc7RA8nrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ZVXXdhJEgoE3ZoxsJd4c9ZFCnNg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解多态的弊端以及解决方案"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnQcLtzBTjkNALV3WEg5yJrb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfeRrqQeDKNjPH9dg5w4ZYd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "理解抽象类的使用场景"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnu6MI03oS1bUm4P5rIjyxld": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "抽象类"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnuk6gIiwILVL04WahNpvdsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "}"
+   },
+   "runs": {
+    "0": "*0*1+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "HJ6pdspcqoZZsnxbtBacg11Inlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多态语法：父类类型 变量名 = new 子类的对象(); "
+   },
+   "runs": {
+    "0": "*0*1+4*0+1*0*2+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnYeeFrTjfTqvwE6KKxNOm9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析:\n    1.定义一个动物类 :\n        共同的属性: 品种(breed), 颜色(color)\n        共性的行为: (eat 抽象的)\n    2.分别定义子类 : Dog, Cat, Sheep, Frog\n        其中狗和青蛙定义游泳功能"
+   },
+   "runs": {
+    "0": "*0|5+3a*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnjtYdT6pq58q2pbrr5GEqZb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.h_final;\n\n/*\nfinal关键字是最终的意思，可以修饰（类、方法、变量）\n    修饰类：该类被称为最终类, 类不能再被继承\n    修饰方法：该方法被称为最终方法, 方法不能被重写\n    修饰变量：该变量只能被赋值一次, 赋值完毕之后不能再修改\n*/\npublic class Demo {\n    public static void main(String[] args) {\n        final int age = 10;\n        //修饰方法：该方法被称为最终方法, 方法不能被重写 Cannot assign a value to final variable 'age'\n        //age = 20;\n    }\n}\n\nfinal class Father {\n    public final void run() {\n        System.out.println(\"爸爸在跑\");\n    }\n}\n\n//修饰类：该类被称为最终类, 类不能再被继承   Cannot inherit from final 'com.itheima.m_final.Father'\nclass Son extends Father {\n\n    //修饰方法：该方法被称为最终方法, 方法不能被重写 overridden method is final\n    @Override\n    public void run() {\n        System.out.println(\"儿子在跑\");\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+u*0*1+2*0|1+1*0*1+s*0|1+1*0*1+p*0|1+1*0*1+s*0|1+1*0*1+w*0|1+1*0*1+2*0|4+2m*0+8*0*1+20*0|1+1*0*1+j*0|1+1*0*1+4*0|5+1k*0+f*0*1+3*0|4+r*0*1+28*0|3+t*0+4*0*1+1h*0|1+1*0*1+4*0|2+y*0+f*0*1+3*0|2+o*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmhhr3x225u8Vg29Na7MfAb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "抽象类有构造函数的, 有普通成员变量, 而接口没有构造函数, 只能定义静态常量"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnsXUKgEmVhkPnuRdGwK0tEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "\n思考: 如何将狗和青蛙归成会游泳的一类事物呢???\n    我们不能让狗和青蛙再次继承游泳类, 因为java只支持单继承, 我们可以将游泳定义成接口, 让狗和青蛙都实现这个接口, 给这两个类设置会游泳的身份"
+   },
+   "runs": {
+    "0": "*0|2+r*0+25"
+   },
+   "styles": {}
+  },
+  "doxcnk9ErUrSjwBZCv5hC7tjMjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnqE2e5jALYObvmosFScQ4Uc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "接口是用来被类实现（implements）的，实现接口的类称为实现类"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "FfWrd3QYaoBC5ex0ZwGcVcyAnQc": {
+   "type": "image",
+   "align": "left",
+   "src": "dcee20ad5e82d4d0dfaf52e0.png",
+   "width": 497,
+   "height": 203,
+   "caption": {}
+  },
+  "Pbu5dpzWKoPAYLx2z93cn9MwnXd": {
+   "type": "callout",
+   "children": [
+    "N5ACdBsd1omcnwxKNZTc8YEDnlf"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "Y4skdOcO0oINW2x2H6vcr5Ovnpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多态经常用于在定义方法的时候, 让父类类型作为参数, 可以实现行为多态, 从而接受所有该父类类型对应的子类对象提高方法的扩展性,通用性"
+   },
+   "runs": {
+    "0": "*0+h*0*1*2+8*0+z*0*1*2+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn7nXjiuBDgW5ygspDHs2s6d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在接口定义规则比较灵活, 可以让类选择性实现接口, 而在抽象类中定义规则, 是强制所有的子类都必须实现规则"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcn9t9xrSa385klD5r6n8znub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口可以弥补单继承的不足, 可以给类更多的身份, 可以结合接口多态完成对事物的筛选"
+   },
+   "runs": {
+    "0": "*0*1*2*3+15"
+   },
+   "styles": {
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   }
+  },
+  "doxcnAH4fdHc17U8AirMNGwB5ue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnyw5gfyNLldqgjWs6NCnlRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "X09hdDXnCoAAlKxFvO4cxWAGnCc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnHy266vXQ1pdp8l9viy2e4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "abstract修饰方法，这个方法就是抽象方法; 特点: 不能有方法体"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnJDLGdYRyK1DAQ0py4oZSob": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\npublic abstract class Animal {\n    //属性: 品种和颜色\n    private String breed;\n    private String color;\n\n    //行为: 吃\n    public abstract void eat();\n\n    public Animal() {\n    }\n\n    public Animal(String breed, String color) {\n        this.breed = breed;\n        this.color = color;\n    }\n\n    public String getBreed() {\n        return breed;\n    }\n\n    public void setBreed(String breed) {\n        this.breed = breed;\n    }\n\n    public String getColor() {\n        return color;\n    }\n\n    public void setColor(String color) {\n        this.color = color;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|2+w*0+4*0*1+b*0|1+1*0*1+4*0|3+1d*0+4*0*1+7*0|1+1*0*1+4*0|p+c8*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUrC2cWYHaqUNVky6OaIUTe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 抽象类案例"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnkkAZw5IyUveIxKqNxFJoSc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "代码可读性更好，可维护性也更好"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnm7KgLQS0Zhk35dt1nKdCnc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 接口概述"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  }
+ }
+}

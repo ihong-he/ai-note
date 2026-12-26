@@ -1,0 +1,6239 @@
+{
+ "page": "VJobdpi1RotgbGxXvK9cxt4wnmB",
+ "blocks": {
+  "MUU9dwQOjo1pJJxyoJqcCp41n9g": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "N2GZdhzRiow7K9xB0uVc0DKSn5e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"请求成功\",\n    \"data\": \"咋滴啦大兄弟？有啥不开心的跟姐说说，别憋着！🌸\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+29*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "O2ePdbb0io0mpjxY1vlclETLnoc": {
+   "type": "image",
+   "align": "center",
+   "src": "16159cb13015be97476afbfe.webp",
+   "width": 1549,
+   "height": 872,
+   "caption": {}
+  },
+  "ZDJsdzD2bobryVxBWeMcAIZqnOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前后端交互的流程如下所示："
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DMV2ddIaTol0H6xz4cjc8pfbnTc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 与AI伴侣进行对话，服务端会自动加载该会话的历史消息，并调用DeepSeek大模型生成回复。每次对话会自动保存到会话文件中。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JtwbdZNpjo3SUexXeFQcqzt5nxd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式二：（在任务管理器中找到对应的nginx进程，直接右键结束进程）"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "OW4JdQ8dbo15WexvKvmc3NA7nNc": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取预设列表成功\",\n    \"data\": ...\n}"
+   },
+   "runs": {
+    "0": "*0|4+1q*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "P1cBd3UiBoP11KxZh6Oc6KJHnef": {
+   "type": "callout",
+   "children": [
+    "Ga5gdonPmoTz9jxAxsZcDPnInmb",
+    "JDk6dRkHzoGJbYxviEpcGcFIn6d",
+    "UGkbdwUzkoacuzxzoCScwcAVndx"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "QZjxdPq7boXUcSx3y5hcX9r4nRe": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "交互流程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XCWEdePUUon5bnxPCamc3jF4nth": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "开发规范"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "DxL0deHDzo3iOCx63Adc3RH2n1d": {
+   "type": "image",
+   "align": "center",
+   "src": "6a688b08e4d1c289b1ab7af2.webp",
+   "width": 2557,
+   "height": 1344,
+   "caption": {}
+  },
+  "KdOrdZKKoor8Zsx7tyZc0E5Mnuc": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_QmS51u"
+  },
+  "V7Xxdfxk4oOxQqxQc07cs8kknkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而为了让大模型具备会话记忆的能力，我们每一次与AI大模型交互时，传递的消息是不是都需要包含之前交互的回话数据呀，也就是之前所说的会话消息要滚雪球。"
+   },
+   "runs": {
+    "0": "*0+21"
+   },
+   "styles": {}
+  },
+  "WjQGdsdHHo3R3FxgeHsc9RDcntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "M5EIdMcQgoDq0cx5ZFjcqhV1n9g": {
+   "type": "image",
+   "align": "center",
+   "src": "2cb9570a195988c74bffb5cf.webp",
+   "width": 1857,
+   "height": 806,
+   "caption": {}
+  },
+  "Re1ed4wGzoJZSixuZ4fcozzznDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一旦我们选择创建的是一个 FastAPI 项目，那么IDE会自动帮我们安装 fastapi、uvicorn 的依赖库，并且自动给我们创建好 FastAPI实例，准备好样例代码，如下："
+   },
+   "runs": {
+    "0": "*0+d*0*1+7*0+i*0*2*1*3+7*0*2*3+1*0*2*1*3+7*0+h*0*2*1*3+7*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "PabpdTBK6o05mBxWKs1cgPsWnNf": {
+   "type": "bullet",
+   "children": [
+    "SaTfdvhZBoZedOxtZYqcZrZmnmg"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RlhDd33UZooNAnxjWyycf8v6nQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进入项目之后，在左侧就要展示出会话历史列表，这里需要根据会话标识倒序排序展示在页面上 。"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "VXeXdVWXioaSDHxCQB6clZ6znBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终，我们可以看到进入项目后，自动帮我们创建了一个新的会话，并在页面中展示出了这个会话的名称 。 当然在服务端，我们也可以看到在项目的sessions目录下，多了一个json文件，这个json文件就是当前会话信息的存储文件。"
+   },
+   "runs": {
+    "0": "*0+34"
+   },
+   "styles": {}
+  },
+  "NNQrdGerio04VgxILBhcOHvNn5a": {
+   "type": "bullet",
+   "children": [
+    "KdOrdZKKoor8Zsx7tyZc0E5Mnuc"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OZ6mdLmCuoSqIOxcmpKcGNIGn3e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: POST"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RmEWddnhboZ0iUxXP98cUKsTnGe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\n\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")     # 创建FastAPI实例\n\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|2+t*0+e*0*1+1q*0+6*0*2+d*0|2+2*0*1+q*0|1+1*0*1+i*0|1+1*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XGqEdWXOroDmU0xjBtqcIdcqnlh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们看到如果是基于REST风格，定义URL，URL将会更加简洁、更加规范、更加优雅。"
+   },
+   "runs": {
+    "0": "*0+r*0*1*2+e*0*2+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "XtbIdV6isoYF38x0crxcdQvPnWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的接口信息如下："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EZ88dtmWzoYQhQxsoTGcylSOnGd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口测试，我们可以看到数据已经可以正常查询出来了，说明我们的接口开发的说没有问题的，接下来，我们再直接来打开前端页面进行联调测试。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "RjTkdkKyook9OIxaG9ocFMqXnbh": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_ATlkKD"
+  },
+  "AwqZdUfypovzQvxCjeqchAXznSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RAeNddhWdohifExAVAOcDtien2g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "解压到一个没有中文不带空格的目录下。"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+b*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "RplxdnKwJo8jiQxh3h3cOlXRnvh": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "功能开发（一）"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "TYVFd4qqUoLR96xnVw4cvtQPnDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TpIXdcw26otWuExhx7FcymLinhc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/chat"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UOfjdSEkJoj4kkx0krXcdaMinNd": {
+   "type": "bullet",
+   "children": [
+    "N2GZdhzRiow7K9xB0uVc0DKSn5e"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HHNxd8yM3obDs5xACkVcpRxjn0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务端 Python 程序，就需要接收请求，然后再进行处理，然后将处理完毕的结果响应给Nginx，Nginx再将响应的数据，响应给前端。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "LYGrd7n2ioAVijxKYgwcjhW6n8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问前端访问的路径为：http://localhost:88/，访问服务端的API接口，访问路径为：http://localhost:8000/。（访问完整的项目，要访问的是前端http://localhost:88/，再由前端访问服务器端 ）"
+   },
+   "runs": {
+    "0": "*0*1+b*0*1*2*3+k*0*1+j*0*1*2*4+m*0*1+h*0*1*2*5+k*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UMFsdThpFo2mWRxpSmNcIALGnNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "V1yKdZp0Roh7spx4KUicc6AQnkg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：进入项目之后，就需要请求服务端加载伴侣预设信息，然后展示在前端页面上。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JAmRdjELUovdEpxvu0pckrmPn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 调整FastAPI实例的描述信息，添加启动项目的代码。"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OkZid3OohoIKNmxpPincGz9BnRg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JDk6dRkHzoGJbYxviEpcGcFIn6d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "REST是风格，是约定方式，约定不是规定，可以打破"
+   },
+   "runs": {
+    "0": "*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "VEY9d4VENoYCNuxsLvecMiZbn9g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DvXmdyfKVoVMt8xEkNrcsmKinEh": {
+   "type": "image",
+   "align": "center",
+   "src": "924f4429e40d724ec91b2800.webp",
+   "width": 2093,
+   "height": 480,
+   "caption": {}
+  },
+  "XaQYd68jroM1kbx3F9ccSZ4Znhe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DYfQdjANZov39Kxd3RtcbOjLnQb": {
+   "type": "bullet",
+   "children": [
+    "PhFJd7LHCoWgYwxdoPscZuQwnAc"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NDL2dC8Cnofw47xFGzOc85tIn09": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "B1pDdpVk6o6GnyxbrH7c0LNqnKh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/user/updateUser           POST：修改用户"
+   },
+   "runs": {
+    "0": "*0*1*2+11*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DRvgdMbOnoGqbXx1mpYcZk4snDe": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "功能开发（二）"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "CqeDdeZLqoeffExXyZCctOjTnNc": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_S8NHlb"
+  },
+  "LGC5ddaNZo0WadxQlXEc1y3knbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Z0XpdFam8ort0rxFObIcGYVRnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "《AI智能伴侣》是一款基于人工智能的情感陪伴应用，通过AI大模型技术，为你打造专属的虚拟伴侣体验。你可以为AI伴侣设置昵称和性格，她/他会以对应的人设与你进行自然、温馨的对话，无论是分享日常、倾诉心事，还是闲聊打发时间，她/他都能给你温暖的回应。"
+   },
+   "runs": {
+    "0": "*0*1+8*0+37"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Ad4od4ECZokSHjx0pdoc75sTnwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以，为了便于复用和管理，我们直接定义一个统一响应的数据模型ApiResponse。如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "BjxfdpgjooyBwUxUGC0c4ekfnYP": {
+   "type": "image",
+   "align": "center",
+   "src": "38d1a44693b495110f106c56.webp",
+   "width": 2559,
+   "height": 1363,
+   "caption": {}
+  },
+  "PcbWd5BfQoSzkNxIv95cMX7snHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TiLrd5fHuonEZNxqdRLcNHEOn6d": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "前端环境准备"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "VjgodNaeaoM4s4xpdLrcTerinAg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: POST"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+4"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CJUjdPXwVoZAsQxOeG2cAS7jnre": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "CoESdwNZ2oC7ihxG5pKcXA9Znnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/presets"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "W8dPdE0cfol7KExMAszcGX17nVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "准备前端程序的运行环境，需要将资料中准备的前端程序的运行环境(nginx-ai-partner.zip)，解压到一个没有中文不带空格的目录下。"
+   },
+   "runs": {
+    "0": "*0+v*0*1+k*0+7*0*2*3+b*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "ZMEtdPDIkohD79xuUuFcLhAyngg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "新建会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "BHeOd2aA9oKoSqxXYwHcW6rynOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:88/api/presets 这个是前端页面加载完毕后，自动发起的请求，来获取伴侣的预设信息列表的。"
+   },
+   "runs": {
+    "0": "*0*1*2+v*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JENidhLu3ocooOxSixnc1xjangf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以直接打开浏览器，访问 AI智能伴侣 这个项目，然后与AI进行交互了。 "
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "UEIydoAfAozvLqxAmrvcxAlfn1e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "加载指定会话"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "ZfiHdYq0Rot5rqxrIDEcdeJLnvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们看到，原始的传统URL呢，定义比较复杂，而且将资源的访问行为对外暴露出来了。而且，对于开发人员来说，每一个开发人员都有自己的命名习惯，就拿根据id查询用户信息来说的，不同的开发人员定义的路径可能是这样的：getById，selectById，queryById，loadById... 。 每一个人都有自己的命名习惯，如果都按照各自的习惯来，一个项目组，几十号或上百号人，那最终开发出来的项目，将会变得难以维护，没有一个统一的标准。"
+   },
+   "runs": {
+    "0": "*0+2w*0*1*2+7*0+1*0*1*2+a*0+1*0*1*2+9*0+1*0*1*2+8*0+25"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "HUrGd3ISTofwhvxO4OEcfNAwnAc": {
+   "type": "callout",
+   "children": [
+    "SdETdb0Vqo7KUwxkhCrc7OlQnTc"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "J7dydTCjNojDHPxKXvpceaVAnhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口信息如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "J9WUdUyXToXstxxDhctcRKxunRh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数: 无"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ODyTdYc9OoMjW4xFgkgc9P4In3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就要一起来开发 《AI智能伴侣》 这个小项目，那这就是一个Web项目，我们在浏览器端输入访问地址之后，就可以访问到该项目了。 那我们可以在一起来回顾一下Web项目的组成部分和访问流程："
+   },
+   "runs": {
+    "0": "*0+2r"
+   },
+   "styles": {}
+  },
+  "VJobdpi1RotgbGxXvK9cxt4wnmB": {
+   "type": "page",
+   "children": [
+    "R95SdIkREoxBrkxhwOrcEaPGn2Q",
+    "ODyTdYc9OoMjW4xFgkgc9P4In3c",
+    "USdldUi4BoB7WcxiIVjcMt9cnzc",
+    "UjIFduanooN45rxNvUIcf34XnvL",
+    "LCsHdihsBo55bzxd8etcHEV9nCg",
+    "S9wwdvBUcox8wvx7wyLc2TmBnpd",
+    "ALfZdjUVgouJwTxwDekcS6fBnJd",
+    "IsXRd5FcLoZJw0xaDX0cymHan9g",
+    "KiEYdFOvMoYYMWxWrPFc0iXnnjg",
+    "Jw2LdTLZRoK7v6xzgRNcdOKgnhb",
+    "K3dBdFzjEoCJCux5MJBcMqe6nIc",
+    "Z0XpdFam8ort0rxFObIcGYVRnFc",
+    "Hm6DdMbETo0RhgxNPsocFFJxnmh",
+    "H0XbdRoSIoHV5exwVcjcRKLbn3d",
+    "R2aodHBtKotgAyxejGacZXhqnMf",
+    "I4vcdqvaToPDrWxButjc0AwynTb",
+    "LotxdK0TioRgw7x3VNTczHfqnOb",
+    "U67FdiRGkomSSnxQ2Bpcjb9fncf",
+    "TiLrd5fHuonEZNxqdRLcNHEOn6d",
+    "W8dPdE0cfol7KExMAszcGX17nVc",
+    "Bl0NdUv0aoiNj8xUq4KcCaTVnte",
+    "RAeNddhWdohifExAVAOcDtien2g",
+    "QsmsdsGsDowv8DxJJ4rc4JHSnSe",
+    "YMNLdioYzoz0BOxskoFcn4IAngO",
+    "MWapdFsweog2CAxTGCic07b6n2d",
+    "HUtydxUWCooVtTx9abxcrZ5GnkT",
+    "PJUNd0e4toD3tnxygbXcBqnrnyf",
+    "PToHdvTTdoGo4Ixlzj7cRu1hn1g",
+    "TSKqdgrFjoXSu3xJtBrczaBnnXc",
+    "H0YddjDu2oDn2jxINYKcxnTInc4",
+    "GcCPd1yYyorJ9oxwOyUctPlrnec",
+    "EjQwdxbkfo6hPKxCVInciHOyn0q",
+    "VJqRd04zso4Y3LxPAsucrd8Ingb",
+    "J0eOdIh8poTRjwx2JRTcoWX5nSg",
+    "EVnrddxwQovXg8xWAE4cMMUxnTe",
+    "LQxvdU9T3oAK54xR6Fdcygm9nAg",
+    "Re1ed4wGzoJZSixuZ4fcozzznDh",
+    "L83qd9vZBoF18oxfrM8cg1T6nOb",
+    "Suf5dLw5FokxtyxSCNTcavOAnmb",
+    "ZOgjdLiOloGqIHxeDjkcRp29nTc",
+    "TjRgdoVLhogQFix0W3LcLX7Yncc",
+    "KxaCd5dWloVighxuMqqcLBUFndg",
+    "PqAcdCBP6oixh0xwt5bcrjcpnde",
+    "JOgWdiQPHo3OnMx5S49cPFYpnjc",
+    "JAmRdjELUovdEpxvu0pckrmPn1d",
+    "RmEWddnhboZ0iUxXP98cUKsTnGe",
+    "I65edXa6VodyGkxmNOPciw8Nnec",
+    "QAnIdpCjdoxzXXx5SaWc0qBInNY",
+    "SeOJd4gheoC2F4xCCGNcHqddnpc",
+    "MfYsdSksEo5gu7xvIRWcdC8cnRb",
+    "RBCfd2iQZoG6qgxLSEgc6n2rnrh",
+    "B5S5dINVDord7RxbZKdcB5Bensd",
+    "QZjxdPq7boXUcSx3y5hcX9r4nRe",
+    "OofaddBD5oRNnvxnurucKg7Tn2f",
+    "DvXmdyfKVoVMt8xEkNrcsmKinEh",
+    "YNANdov3EooNkexbxCVcB3TAnnb",
+    "MUHMd2vLMo9so8xMVN1cck7LnDe",
+    "Hpt5dL8eioN1aLxClA9ckbNFn8d",
+    "MMfrdclnLoc9ljxsCNocIcM1nSd",
+    "HHNxd8yM3obDs5xACkVcpRxjn0g",
+    "PskrdWTvPoBnf1xZ15gccpYVnWe",
+    "G9EtdXh3EoocavxT5C7caSNDn1c",
+    "ZDJsdzD2bobryVxBWeMcAIZqnOd",
+    "WHQod2DGyoLfL5xPpR7cMfLdnRc",
+    "SQSSdjogPoEnkbxCmB1c1iT8nu1",
+    "B0Bpd2Z6noRs5FxMUZnc5N4PnIe",
+    "BHeOd2aA9oKoSqxXYwHcW6rynOe",
+    "AekKdXvZAoDV6kxZ3NScMPaonpb",
+    "TYf3dZepqou31ZxhCzMcZhYgnnd",
+    "LtO3dy9CAoMC0Px8zltcCZXRnUc",
+    "LGC5ddaNZo0WadxQlXEc1y3knbe",
+    "XCWEdePUUon5bnxPCamc3jF4nth",
+    "StWrdcDOUoiNuuxPZRhcuucLnMK",
+    "UN9Zda5omoCS4jxoxiocxyNbnne",
+    "WFl8dg3NboAVqZxM0ercOVjynSe",
+    "Y1ysdzQpqoV0FyxGTEkcU0MenDd",
+    "GVbJdUT57owy6rxub84cUN5TnMc",
+    "WQc6dqUzRoSxyixBtJ6cGmIunbe",
+    "B1pDdpVk6o6GnyxbrH7c0LNqnKh",
+    "BLJndDiaIoWOx5xjo5ZcdRmSnyh",
+    "ZfiHdYq0Rot5rqxrIDEcdeJLnvc",
+    "P5JldjRCboI8Vcx7UtxcsjN2nPd",
+    "PTI6dvopOoVdcjxzmHzcZk20nKb",
+    "DH5Cdb3cXoyKMlxlnZ0cm4dBnQb",
+    "OOyxdGp7QoWF8FxQ4yacY4ibn4c",
+    "JtYyd6e4poj9yCxq8dqc9sQVntf",
+    "XN7LdIIETohuW8x30agca03Xnee",
+    "Fmhud3ZRoocihUx0XYjcqZTWnOh",
+    "Lj3ZdEDfPovTvMxySDqc0RKznpd",
+    "CAmOd2JLbo6uEcxwBMLciOXmnWB",
+    "Z5IFdGkvFob4JJxsWXpcEb7NnbY",
+    "FoJbdeinNocXLbx549ActjTDn8P",
+    "Zpa2dP9p6oejtSxaMHHcsdF7n9d",
+    "VZL8dvbKeo2wuVxxwYrcathRnqc",
+    "XGqEdWXOroDmU0xjBtqcIdcqnlh",
+    "P1cBd3UiBoP11KxZh6Oc6KJHnef",
+    "U7TKdagbeobTgaxHil3cTnrTnHc",
+    "AwqZdUfypovzQvxCjeqchAXznSb",
+    "TOV3dXqsPoJtgYxVB1Jc6c5sn5P",
+    "RplxdnKwJo8jiQxh3h3cOlXRnvh",
+    "DMiSd1LFeoyeEIxqQVwccJTjn7e",
+    "ThlKdN7O0o2d3RxdGsdcJteInib",
+    "WJJ8dSFhKoFuW6x7zV4cL0eMndY",
+    "V1yKdZp0Roh7spx4KUicc6AQnkg",
+    "UjHwdmcOfotNyhxjKQpcVtjenzd",
+    "KYVHduYcEoqS1UxiySDc8qd9nsg",
+    "RiwzdVXPtoiQogxoHlXcLyzMnx6",
+    "JF94dLCy1osQRYx40bCcj9AGnEg",
+    "F7aqdw8NUoca6RxSOeQctpMTnUf",
+    "SUGydN3a0oRmAwxOh1DcoKI1nKg",
+    "OW4JdQ8dbo15WexvKvmc3NA7nNc",
+    "Ad4od4ECZokSHjx0pdoc75sTnwd",
+    "Uya6dFNzdoaz4VxrCYccjl8Wnwb",
+    "AdHidRXM9oDWCex3LY4c1bfMnIg",
+    "PNqcdKwXxokXSAxziZRcBfo5nCd",
+    "Srq7d486QoHQhExjfYZcwkOjnif",
+    "PimrdNKqGowZIZxeIZ4cwgbdnnb",
+    "XmgbdnXK4o1JQbxLlK5cvmbknZd",
+    "ECoLd1RuKoKkv6xVoBecd6hTnZe",
+    "FRxAd1BbNoDmUIxZY9Fcm0XUn1g",
+    "Q79TdUhuAoTI0wxR2e9cbXa0nRb",
+    "OkZid3OohoIKNmxpPincGz9BnRg",
+    "ZMEtdPDIkohD79xuUuFcLhAyngg",
+    "FmE4d8Mg3oBQbfxMexUcCIo1n99",
+    "O2ePdbb0io0mpjxY1vlclETLnoc",
+    "C8CpdXoEDoOV1RxLYPWcSUYpnVd",
+    "GpZedfLl5oLP5wxD1Olco0Z7nrd",
+    "J7dydTCjNojDHPxKXvpceaVAnhh",
+    "VoFddo7z3oZbywxPtEGcAlgHn6e",
+    "VjgodNaeaoM4s4xpdLrcTerinAg",
+    "C0fddpjYKorCMXxhGeIcQ0ecnPb",
+    "LSxjdbnVCoKSDBxcKZCc5O3AnAe",
+    "NNGvdPcPcosRxZxFOQfc9w00ndc",
+    "TCTUd6UAXocv7KxdzZfc5Ogynjb",
+    "Tkvkd8DLrozK9px3zs3cHHUtnng",
+    "TdFSdfnF5o8GTKxHvvWcpR1entN",
+    "TrptdzgYqoCwAZxKNSmcs11Qnzb",
+    "McB4dMm27o0Pu5xNnARcuJWUnsg",
+    "XaQYd68jroM1kbx3F9ccSZ4Znhe",
+    "MUU9dwQOjo1pJJxyoJqcCp41n9g",
+    "S3n7dHRF5o67eax1PUpc8xLSnGb",
+    "YReRdwtXLoNSpGxz15dcod9lnlh",
+    "HUrGd3ISTofwhvxO4OEcfNAwnAc",
+    "Im5qdMjePoB38axv0cacohSbnYd",
+    "Ent7dXDgvoFRR2xT6nPchSZTnsb",
+    "Tb1rd9sodoJBuixSftjcBqy0nEe",
+    "EZ88dtmWzoYQhQxsoTGcylSOnGd",
+    "Ij64doUGvozJ9oxFzJdc3PtZnph",
+    "VXeXdVWXioaSDHxCQB6clZ6znBd",
+    "DxL0deHDzo3iOCx63Adc3RH2n1d",
+    "WFAJdT58VoOeHOx0g2kc22MsnTc",
+    "ILHedqbIOocvOtxHx34cwYrjn6c",
+    "FmYOdvi53oXKxzxkZEUcvkpunid",
+    "OJn6dD3b8oyJZaxwIgvcAco1nUg",
+    "QT89dWScVoHYqsx4KmOcAfcBnrd",
+    "LRmLdqopSoMwdxxJZYXcFH2mnMh",
+    "AO4EdNfesoySMgx5O4VcfAO7nKh",
+    "QUjCdt2M5ogndDxAgXncGNuKnFd",
+    "KwhzdjXnkosnlwxlYOicKmzGnjl",
+    "V7Xxdfxk4oOxQqxQc07cs8kknkc",
+    "UMFsdThpFo2mWRxpSmNcIALGnNg",
+    "EWm3dUNESoqUvNxVaObcYhGlnPd",
+    "ML2mdDsJQo3snZx6LzUcxA42nbg",
+    "NDL2dC8Cnofw47xFGzOc85tIn09",
+    "LpCbdjcmLooeiHxpXAicOTvPnrh",
+    "TpIXdcw26otWuExhx7FcymLinhc",
+    "OZ6mdLmCuoSqIOxcmpKcGNIGn3e",
+    "DMV2ddIaTol0H6xz4cjc8pfbnTc",
+    "LDo2dl3wNoKuHtxnRO0cXBK7n6c",
+    "LShMdTzQro5fKvxXh10cTF21npb",
+    "DYfQdjANZov39Kxd3RtcbOjLnQb",
+    "UOfjdSEkJoj4kkx0krXcdaMinNd",
+    "WjQGdsdHHo3R3FxgeHsc9RDcntd",
+    "ZWVidCHB5oPdIzx0rrWc6m0InSb",
+    "Q5ovd2bZqoVlpPxnMxZcS29UnMb",
+    "VRPGdx7IboDGX4xaMSncbel8nvg",
+    "JENidhLu3ocooOxSixnc1xjangf",
+    "R7bkdc2fBoQYWaxuqMgcefEbnBh",
+    "OoSkdOdl3owZu9xESKBcNNYQndg",
+    "IU46dsfokoLEEyx8AlXcNapknGe",
+    "UlX4dydkZoIvCExmxwZcmJqbnfc",
+    "CJUjdPXwVoZAsQxOeG2cAS7jnre",
+    "RlhDd33UZooNAnxjWyycf8v6nQf",
+    "JUKAdpRato50mmxmiEXcsAqZnwY",
+    "UJdddSz8coRPJdxuWHMcGANAn7g",
+    "TYVFd4qqUoLR96xnVw4cvtQPnDh",
+    "XtbIdV6isoYF38x0crxcdQvPnWc",
+    "VEY9d4VENoYCNuxsLvecMiZbn9g",
+    "PcbWd5BfQoSzkNxIv95cMX7snHg",
+    "SZuDdb3PYoCW2vxR5zocuytgnvf",
+    "MtikdhYu2ob7cBxls5QcK9o1nAh",
+    "WnOddalDlo8ynsxfuiecXgIGnqc",
+    "NNQrdGerio04VgxILBhcOHvNn5a",
+    "D2b8d5NMSoyDoHxHLkCcqD5Tnnb",
+    "SlR6d4xLPoIkmfxouPbcYC7fnie",
+    "MV6idhphrozQTzxFocDc6rtEnEh",
+    "BBhDd6PdQoRvA0xpV9KcMRp2nOe",
+    "S4lddX0YmovGXxxh3Uoc2v7Yn57",
+    "A7L8dw45vo2nRXxlhrxcFZfvnfg",
+    "MCLfdGzWooyxwTxrFR4cymj4nlb",
+    "BjxfdpgjooyBwUxUGC0c4ekfnYP",
+    "OGRTdBeOjoA6tTxgyJ4cBVWDnFc",
+    "DRvgdMbOnoGqbXx1mpYcZk4snDe",
+    "UEIydoAfAozvLqxAmrvcxAlfn1e",
+    "RaM9dW4jToy9aWxuh07cfdUpnPh",
+    "KPdYd7sa4orVnLxb8tXcgmHnn3g",
+    "DzuOdyWsSoAwurx3tzzcjCdRnnf",
+    "Uo3wduTfEoMt0dxWNYWci9GFn1c",
+    "NTCgdmqfXoKx4FxGLkrcP4Z6nDh",
+    "TOvjdD2CRoCLNAxlL5bckXrDnfs",
+    "TBDadnOXzoKjv5xZDXicYmrUn2e",
+    "EvLQdq61iozZUYx88qLcMMIenVe",
+    "XGzwdRYcDoMfPxxmURucOAkqnoh",
+    "S4KydqRsSo6aLvxl6RMcuSXlnDe",
+    "AOBHdMXuLoEuEBxJLMUc6h7Cnsg",
+    "BkgCd1CyMoz9bMxIsbUcN8WCnSh",
+    "SQQIdNT8Lo9UbSxzq2dcn20enqg",
+    "X1badkhPMoVd5ExXWxdcXBDkn4g",
+    "SZnjdIjGOohkA2xHrWwcsCbDnSb",
+    "Lca9ddLjYoroonxF3nGcOaSAncd",
+    "JTCmdaqlnoE2IoxGu1QcyD0knIm",
+    "WmI4dqT5ioGYJOxFl5yc6QHhnxe",
+    "JOWzdvq6NoCDXCxwiKvcxR65nJh",
+    "BeznduozMozWUZxicIbcL2nIn4M",
+    "SJ3PdCyKnolhSlxcpURcOpK2ndi",
+    "NBZPdWmNyo8oOnxXK2GcepLRnoh",
+    "Esmsde53JoXA7DxrXYncQA8knxh",
+    "WLaPdlVRmoz8Bfx04grcWHAfnUb",
+    "CEFvdKiwHokcFwxgq69c5Wonnbg",
+    "TtXVdlLoVoC01rxq1Qhc5Pr5nds",
+    "Om90d8JsQosLjDxdtHmcEJMmnef",
+    "G85qdD5lZoaW0hxoaZVcqaUWnXe",
+    "EECydr9cLoM0QOx0kHhci7gyngb",
+    "EuJSdaQIAo9bQyxerfqcaCuln8b",
+    "X73mdZenqoLNPexJC7gcvYLKnvb",
+    "ST8JdNTmBoeY6nxJR5Oc6J1Rnhf",
+    "MSnjdoSoIoylexx6yEgcCGbrnMU",
+    "WCkrdAKw3oytmuxQif2cVXh6n7b",
+    "RXtbd0Aifo1J7MxtXDpcIiUbnyf",
+    "IYbldkIJvoTDBDxiRxDckHwwn0c",
+    "TMehdPvmPoBpK2xCw7DcYZRdnUd",
+    "NiOjdLQb1oket4x4JibcmNWen6m",
+    "QCKPdNhuhoc5lNxoz2ecnFfKnfb",
+    "W4thd0yICot8VRxmsIEcrVkcnAh",
+    "MwQMdMZpuoBRTkxpQPwcCFyCnzg",
+    "UlaMdNjdVoyRnZxvjSoc9IRsnmc",
+    "SBGAdQoskog6JOxxSLqc9XhPnsf",
+    "Odk3dlPcZoNO6BxFUpqcX1b3nTd",
+    "ZPA2dSdiioNMMaxP9yQcNUwBnzc",
+    "DdkEd92whoj8YPx7eIGcWQ1Fneb",
+    "W51odAy0Wolmhhxe4WLce6ognGc",
+    "CaccdVp9BoDWnexRET6csq07nTb",
+    "DW4hdDMRooQh5Ex3VyCcfK1qn4e",
+    "GYUCdcLiooeTY0xchQQcMeJTnOf",
+    "MU3MdTzmYovp8ox6oT7c1ODrnOc",
+    "XD3RdlIWeoyShXx1uhqcUIUCnTd",
+    "Z7GSdKMbZoadtDxDivgcHzVcnlf",
+    "HrFhdylLSoC3AgxBPPKcGQxynje",
+    "HLQedvz1Lo1NzMxPgnWcReb6nbe",
+    "WO6HdvgTMobSVvxUcPscGKX6nwf",
+    "GoE7dMaupoRmcbxy9ubcZkoHnUf",
+    "Aj4rdEr5ioEVXcxACEuc27IInpb",
+    "YhRKdTpkyoLjYkxOTJucSTK0nfu",
+    "Fj6vdEQ6No4JgUxwZYYc2bZpnxb",
+    "WCMfdqPQIo4CHvxjG8IcRH5onyg",
+    "UUnYdCUCUoMvqdxVI0mcc8VOn3c",
+    "DpyUdbivJoOmnZxcTp8cRhx6nwb",
+    "V6pEdOCbSohYcrxOQbwcjJUInyg",
+    "GAkmdmA8woSTMNxmfTvckDCcnqg",
+    "I4Wcd4IBMobumcxLSu0cbAWRnYf",
+    "FanldTX5LojuJlxCl3lcKhrSnXd",
+    "Kz4NdXiZ9o73lcxTsINcIbSJnhc",
+    "Myq3d9JOUokf2bx4bencc5LVnrf",
+    "R7nIdIkBfo6z0MxOtSLco0MLnme",
+    "U4LHd8x9XoXEvJx8srGczV3Inea",
+    "QYQBdoaqvoUC50xYTgkcd90DnOc",
+    "Bhnyd7dZBoC3RyxxulGcsQevncd",
+    "As4hdufdyoVn6DxN0KHcAXiMnZg",
+    "Lg3sdeqhPo1j0qx27Y5cH0Z8nSD",
+    "QIUld39yso1IBjx4MDzcr975npd",
+    "WWJDdwjm4oDQwDxy4yfcYGdun5g",
+    "J1gddvMsPoh6irx0VQTc96wpnmf",
+    "Oaf5dDdPvo2XTJx77qVcclJDnuc",
+    "B01Zdz3EPorBO0xVQkwcFTzpnFh",
+    "UgRJdJhJpoKgvMxTYkVcHbNuned",
+    "ECPbdM59yoaiBgxQarYc6C1CnGy",
+    "H8SXdOJ9soDChlxTo2Acr9jjn3d",
+    "PPn1dUjpaoq9zgxobBscACz3nhb",
+    "AX6Udo0MxoJfRRxP177cspf0nfe",
+    "SYEqdPgnwoLB28xOAbocR2jfnSe",
+    "RvirdGI1EoKujFxOJAncNrdpnP8",
+    "NRdJdIZKGo4O05xUATgchaiUncg",
+    "ULLOd2BpQoETbqxMUifc3Jtbn5g",
+    "JaLudhn4RoPFmlxCkTMcV5h4nld",
+    "Qmwydzo8yoR8KWxyoWacKzk3nJb",
+    "RcwWdjSY1oIDOmxQ09OcFovTnee",
+    "XSI4dk8cRoBA2fxaIj3cXOuknmg",
+    "VuP3dbwr7oHtg7xpeR6coQKYnEc",
+    "DVJtdcFxDojdCcxoUTtc8HQSnzb",
+    "KGdoddCp3olJ1Lx8OxNc3z7jngg",
+    "HTAKdx7Q4oa541xTI8pcRdaQnQb",
+    "WZxFdQwDQoUxbOxysSmcQWrRnlg",
+    "BJhHd6Blmo3QlMxzBe9cnty2nie",
+    "OKPfddS11oE9AsxDyUJcszEcnde",
+    "ALo8dkLUAopbb6x43nqcFRaBn5b",
+    "SeLXdYZb0o97AVxV3kLcqi2nnSh",
+    "SOr0dTwcAonwdfxV1aAcT99on1b",
+    "Rh8BdDvDcosd2QxHNTCczW2Qnkf",
+    "BzNJdB7iUoFdyExOgClc9qxvnDg",
+    "TQVUdp7jQoSDIqxk3RicpIH9nPe",
+    "F7Rddx761oSp79xrePVc5bOTnHb",
+    "A5CNdmr5aoRpJFxkTpGcxtMenlc",
+    "QXl4dqtuUowGJDxFVzectzRUnCd",
+    "ZCEVdFkpjolJIbx9QGrc3Qcqnoe",
+    "JRnZdiktSo1EfdxYa6ncRiuNnse",
+    "MuEIdUPlXoDeIsx5jMOcCpoknxe",
+    "JcuTd9UBuoEZ8Gx1TSWcWWA7nKf",
+    "YmHGdPu5Row46BxjNVlcGagjnvf",
+    "RSa9d5qe7ohfVVxFRl8cOEFWn1B",
+    "IAHsdKnxxoqBSkxF8tkcqSRYnQe",
+    "IrlWdy1uToyXu8xpCrociZIoncb",
+    "OKcKdC4ZdomvuQxnInpcdVNgnvc",
+    "ZZsodagaIoIEidxlIAEcKGVRnnc",
+    "QIdgdHhf2od9hCxiHETcwpMmnUd",
+    "Hj3udwgZho03OIxJ5lkcEbMLnxh",
+    "W9cFdkpMjo6FqQxve43cB3JbnYd",
+    "BBxJdJyjCo5xRjxWK0scD8L7nGe",
+    "IzkndsbiPopLApx8ksbcAYf4nxh",
+    "XV4rd54sPohamHxDjkbciGJLnbh",
+    "R2RVd8xq2oayNhxvGv6cMPSPnRc",
+    "Vn7XdrAAFoK9GbxThLucgvPjn5d",
+    "IL2EdVGJ5oH6ZKxFyF8cvOYgnmg",
+    "AbM0dKgK8opYNgxlFbccnyVDnsc",
+    "BRmzdcNgXoOFjoxEd7dcPHw0nkb",
+    "XMSzdHskooBshaxD811cFvVkn9d",
+    "Vnqfd429lom299xrdwncM8HgnUh",
+    "O2YHdamgjocP4SxJwp9c0rCMnVh",
+    "G4qmdbU1toayk1xa1EecadbYnpb",
+    "ZlKNddKhtoYFtVx2F1Xc1TD1neB",
+    "WgRYdEcGKoTKIzx601ccPAWFnZd",
+    "NiRld8ZJ2oEnsexKzROcpKUEn1c",
+    "KsR4dDlfdoPghSxGc4ccwdhQnLf",
+    "AaFddQSKYoxyfyxGVUec9mOpnRe",
+    "XHZkdOU2poR2oDxGEpecqs5tn3d",
+    "WyJjdq3ddoEhWVxMWKbcHdSNnnA",
+    "K0gqdCtsZoaMVbxlfWucMLc5nxg",
+    "AyrsdxLmmoec3SxzxgRcDhQ1nJe",
+    "YQARd574VoXQSpx4X1Yc85Zzn7Z",
+    "K3qEdJoKPoetijxQyt4cwVHrnIe",
+    "IlLBdDqvoo7VNoxorUkciif0nnc",
+    "HYhndjQeGoFJkzxwvzVcDkdDn5g",
+    "S93MdlQ6FoAQ7hxQW8DcBOa4nib",
+    "KHbDdrra8orIN4xdR3ecNeQknFg",
+    "AnI2dakqKoXlbExFt1dcdGmAnFf",
+    "TNCNdepRpoWnuOxinfBcwBBTnJP",
+    "CXR2dnj4So1XK2xR2y8cNkkrngy",
+    "I3LYdvVqao3ZQcxHDlwcnoPRngb",
+    "Irm5d184ioD3ifxMHl2cDDmBn8b",
+    "IR8adYaSiogaOnxmjFFc1Mx8nHu",
+    "Jxmddyg7voFDwdxODuOcHZXhnEf",
+    "SVKbdqsTtoYU8UxANrocPFLinGb",
+    "NQYOdGiHFo45wzx7YWWcRJmtnlc",
+    "K1FvdBPuDo1mbPxYn72c62aAnHf",
+    "M0c2dEoHZo9R2zxVFoDcXOhan07",
+    "QrvNdWvudobLz8xHku3ckzr4nFd",
+    "EjXVdrJeTozBc8xRP9ycJVzXnPd"
+   ],
+   "align": "",
+   "text": {
+    "0": "第七章-Python-AI应用实战(功能实现)"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "WLTqd2dCfoo2wbxLI6nch9UtnTe": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")\n\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n\n\n# 数据模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any = None\n\n\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0*1+b*0|1+1*0*1+e*0|1+1*0*1+m*0|2+t*0*1+u*0|3+1b*0*2+d*0|3+28*0*2*1+4*0|1+1*0*1+1d*0|3+3*0*2*1+6*0|1+1*0*1+t*0|1+1*0*1+j*0|1+1*0*1+p*0|1+1*0*1+k*0|4+4*0*1+22*0|1+1*0*1+z*0|1+1*0*1+j*0|1+1*0*1+19*0|1+1*0*1+1j*0|1+1*0*1+9*0|1+1*0*1+1t*0|1+1*0*1+13*0|1+1*0*1+8*0*2*1+4*0|1+1*0*2*1+8*0*1+1c*0|1+1*0*1+25*0|3+3*0*2+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FmYOdvi53oXKxzxkZEUcvkpunid": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "I65edXa6VodyGkxmNOPciw8Nnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RBCfd2iQZoG6qgxLSEgc6n2rnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Tkvkd8DLrozK9px3zs3cHHUtnng": {
+   "type": "bullet",
+   "children": [
+    "UcqGdYrMNocieRxjixAcyGiinvb"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UN9Zda5omoCS4jxoxiocxyNbnne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端在与服务端交互时，所有的接口都是遵循 Restful 接口开发规范的。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "AekKdXvZAoDV6kxZ3NScMPaonpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PNqcdKwXxokXSAxziZRcBfo5nCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Q79TdUhuAoTI0wxR2e9cbXa0nRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YNANdov3EooNkexbxCVcB3TAnnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先，浏览器发起请求（http://localhost:88）请求前端服务，如果在端口号后没有指定请求的资源，默认访问的就是 index.html，将index.html响应给浏览器。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+j*0+1q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FmE4d8Mg3oBQbfxMexUcCIo1n99": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "GpZedfLl5oLP5wxD1Olco0Z7nrd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ij64doUGvozJ9oxFzJdc3PtZnph": {
+   "type": "image",
+   "align": "center",
+   "src": "7bc3dd03ae5632a97eb4e4f1.webp",
+   "width": 2559,
+   "height": 1524,
+   "caption": {}
+  },
+  "WHQod2DGyoLfL5xPpR7cMfLdnRc": {
+   "type": "image",
+   "align": "left",
+   "src": "6e75d4c9957832133b24c7d2.webp",
+   "width": 1985,
+   "height": 836,
+   "caption": {}
+  },
+  "MpwDdnEZmoHSVWxFjQOc5QtpnLe": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取会话列表成功\",\n    \"data\": [\n        \"2026-05-25_10-47-15\",\n        \"2026-04-27_14-45-33\",\n        \"2026-04-27_14-22-06\"\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|8+4e*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TOV3dXqsPoJtgYxVB1Jc6c5sn5P": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OJn6dD3b8oyJZaxwIgvcAco1nUg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "与AI交互"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "PimrdNKqGowZIZxeIZ4cwgbdnnb": {
+   "type": "image",
+   "align": "center",
+   "src": "9e5f37e9dc705cf170381e7f.webp",
+   "width": 2556,
+   "height": 1526,
+   "caption": {}
+  },
+  "KxaCd5dWloVighxuMqqcLBUFndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "data 目录下存放的是基础数据。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LpCbdjcmLooeiHxpXAicOTvPnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口文档如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MCLfdGzWooyxwTxrFR4cymj4nlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以直接打开浏览器，访问 AI智能伴侣 这个项目，然后在左侧的侧边栏，就可以看到历史会话列表了 。 "
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "USdldUi4BoB7WcxiIVjcMt9cnzc": {
+   "type": "image",
+   "align": "center",
+   "src": "c667e6560c89cc24c456ac77.webp",
+   "width": 1563,
+   "height": 614,
+   "caption": {}
+  },
+  "QT89dWScVoHYqsx4KmOcAfcBnrd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "TrptdzgYqoCwAZxKNSmcs11Qnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ALfZdjUVgouJwTxwDekcS6fBnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LRmLdqopSoMwdxxJZYXcFH2mnMh": {
+   "type": "image",
+   "align": "center",
+   "src": "be14abb6403608b0a0a1c089.webp",
+   "width": 1630,
+   "height": 869,
+   "caption": {}
+  },
+  "Hm6DdMbETo0RhgxNPsocFFJxnmh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LCsHdihsBo55bzxd8etcHEV9nCg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "服务端程序：负责业务逻辑的处理，也称之为后端程序（基于Python的Web框架FastAPI开发）。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "LtO3dy9CAoMC0Px8zltcCZXRnUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NNGvdPcPcosRxZxFOQfc9w00ndc": {
+   "type": "bullet",
+   "children": [
+    "KdHcd001ZozQYwxwbercof8CntQ"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UjHwdmcOfotNyhxjKQpcVtjenzd": {
+   "type": "bullet",
+   "children": [
+    "CoESdwNZ2oC7ihxG5pKcXA9Znnb",
+    "PlGSd7H0OoKOz4xlMiDcSAmQnv1",
+    "H6rVdZAQyoOYcXx3MqaceJimnie",
+    "J9WUdUyXToXstxxDhctcRKxunRh",
+    "K30Vd0PcDodvDOxYG2ZcfVNEnec",
+    "PabpdTBK6o05mBxWKs1cgPsWnNf"
+   ],
+   "align": "",
+   "text": {
+    "0": "接口信息如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BLJndDiaIoWOx5xjo5ZcdRmSnyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/user/deleteUser?id=1  GET：删除id为1的用户"
+   },
+   "runs": {
+    "0": "*0*1*2+16*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "F7aqdw8NUoca6RxSOeQctpMTnUf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KiEYdFOvMoYYMWxWrPFc0iXnnjg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PTI6dvopOoVdcjxzmHzcZk20nKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "基于REST风格URL如下："
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SeOJd4gheoC2F4xCCGNcHqddnpc": {
+   "type": "image",
+   "align": "center",
+   "src": "9b9d99514ec637881f719986.webp",
+   "width": 2555,
+   "height": 1362,
+   "caption": {}
+  },
+  "UjIFduanooN45rxNvUIcf34XnvL": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端程序：负责将数据以好看的样式呈现出来，也称之为前端网页（HTML、CSS、JS）。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "Hm0OdvqJVoIQtLxi3pochPXAnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：这个案例的前端Nginx服务，并不会开机自动启动，因此需要每次电脑关机重新打开后，要启动这个Nginx。"
+   },
+   "runs": {
+    "0": "*0*1*2+1j"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "LDo2dl3wNoKuHtxnRO0cXBK7n6c": {
+   "type": "bullet",
+   "children": [
+    "CqeDdeZLqoeffExXyZCctOjTnNc"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PskrdWTvPoBnf1xZ15gccpYVnWe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端再将数据渲染展示在页面中。 "
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "AO4EdNfesoySMgx5O4VcfAO7nKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建完会话之后，我们就可以与AI大模型交互了，如果说默认选中的伴侣信息不能满足我们的需求，我们可以在伴侣信息栏去做调整即可，然后就可以在下方的输入框中输入要提问的问题。"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "H6rVdZAQyoOYcXx3MqaceJimnie": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取所有AI伴侣预设数据，前端用于渲染预设选择下拉框"
+   },
+   "runs": {
+    "0": "*0*1+4*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TCTUd6UAXocv7KxdzZfc5Ogynjb": {
+   "type": "bullet",
+   "children": [
+    "RjTkdkKyook9OIxaG9ocFMqXnbh"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PToHdvTTdoGo4Ixlzj7cRu1hn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端服务启动完毕后，我们就可以直接在浏览器地址栏来访问前端页面了。 直接访问：http://localhost:88"
+   },
+   "runs": {
+    "0": "*0+13*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R95SdIkREoxBrkxhwOrcEaPGn2Q": {
+   "type": "image",
+   "align": "center",
+   "src": "0ad1dfdb81c89f64bb9a7379.webp",
+   "width": 2000,
+   "height": 1125,
+   "caption": {}
+  },
+  "IU46dsfokoLEEyx8AlXcNapknGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KdHcd001ZozQYwxwbercof8CntQ": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"nick_name\": \"小甜甜\",\n    \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\"\n}"
+   },
+   "runs": {
+    "0": "*0|3+24*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SaTfdvhZBoZedOxtZYqcZrZmnmg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取预设列表成功\",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"东北甜妹\",\n            \"nick_name\": \"小甜甜\",\n            \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\",\n            \"sort_order\": 1\n        },\n        {\n            \"id\": 2,\n            \"name\": \"温柔御姐\",\n            \"nick_name\": \"诗涵\",\n            \"nature\": \"温柔体贴的南方姑娘，知性优雅，说话轻声细语，善解人意，很会照顾人\",\n            \"sort_order\": 2\n        }\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|j+c9*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "H0YddjDu2oDn2jxINYKcxnTInc4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是由于现在服务端的Python程序还没开发，因此，我们仅仅只能看到 《AI智能伴侣》 这个项目的页面，并未展示里面的数据。"
+   },
+   "runs": {
+    "0": "*0+1q"
+   },
+   "styles": {}
+  },
+  "JtYyd6e4poj9yCxq8dqc9sQVntf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/users          PUT：修改用户"
+   },
+   "runs": {
+    "0": "*0*1*2+r*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KwhzdjXnkosnlwxlYOicKmzGnjl": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为了能在后续的操作过程中，还能查看到历史的会话数据信息，我们就需要在每一次对话后，将会话信息保存在会话文件中 xxxx.json 中。"
+   },
+   "runs": {
+    "0": "*0+1j*0*1+9*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SZuDdb3PYoCW2vxR5zocuytgnvf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取所有会话列表，按时间降序排列 (最新的会话排在最前)"
+   },
+   "runs": {
+    "0": "*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "K30Vd0PcDodvDOxYG2ZcfVNEnec": {
+   "type": "bullet",
+   "children": [
+    "JhwEdiFgMoDZC2xAAhWctn70nxe"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数: "
+   },
+   "runs": {
+    "0": "*0*1+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KPdYd7sa4orVnLxb8tXcgmHnn3g": {
+   "type": "image",
+   "align": "center",
+   "src": "4b1d54a3c2abb785056630b8.webp",
+   "width": 1815,
+   "height": 1078,
+   "caption": {}
+  },
+  "P5JldjRCboI8Vcx7UtxcsjN2nPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Z5IFdGkvFob4JJxsWXpcEb7NnbY": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GET ：  查询"
+   },
+   "runs": {
+    "0": "*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ga5gdonPmoTz9jxAxsZcDPnInmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意事项："
+   },
+   "runs": {
+    "0": "*0*1*2+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "JOgWdiQPHo3OnMx5S49cPFYpnjc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "D2b8d5NMSoyDoHxHLkCcqD5Tnnb": {
+   "type": "bullet",
+   "children": [
+    "MpwDdnEZmoHSVWxFjQOc5QtpnLe"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TSKqdgrFjoXSu3xJtBrczaBnnXc": {
+   "type": "image",
+   "align": "center",
+   "src": "95991c24bb378f6bb2d76674.webp",
+   "width": 2556,
+   "height": 1365,
+   "caption": {}
+  },
+  "ZWVidCHB5oPdIzx0rrWc6m0InSb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "GcCPd1yYyorJ9oxwOyUctPlrnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MWapdFsweog2CAxTGCic07b6n2d": {
+   "type": "bullet",
+   "children": [
+    "LMWfdGeJ1o6xWXxsc9vcjW7hnFj",
+    "OaamdKTPVoHi6oxVEDhcgJ20nYg",
+    "JtwbdZNpjo3SUexXeFQcqzt5nxd",
+    "M5EIdMcQgoDq0cx5ZFjcqhV1n9g"
+   ],
+   "align": "",
+   "text": {
+    "0": "停止："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "UGkbdwUzkoacuzxzoCScwcAVndx": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述模块的功能通常使用复数，也就是加s的格式来描述，表示此类资源，而非单个资源。如：users、emps、books…"
+   },
+   "runs": {
+    "0": "*0*1+1n"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "WFAJdT58VoOeHOx0g2kc22MsnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GVbJdUT57owy6rxub84cUN5TnMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/user/getById?id=1       GET：查询id为1的用户"
+   },
+   "runs": {
+    "0": "*0*1*2+13*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LSxjdbnVCoKSDBxcKZCc5O3AnAe": {
+   "type": "bullet",
+   "children": [
+    "DTALd7z40ot4Klx5xu8ckwD4nSg"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TYf3dZepqou31ZxhCzMcZhYgnnd": {
+   "type": "callout",
+   "children": [
+    "LYGrd7n2ioAVijxKYgwcjhW6n8b"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "AdHidRXM9oDWCex3LY4c1bfMnIg": {
+   "type": "text",
+   "children": [
+    "WLTqd2dCfoo2wbxLI6nch9UtnTe"
+   ],
+   "align": "",
+   "text": {
+    "0": "然后，再来开发加载预设伴侣信息的接口，完整代码如下："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "Bl0NdUv0aoiNj8xUq4KcCaTVnte": {
+   "type": "image",
+   "align": "left",
+   "src": "c3d68fb5f846d6b3fd255b38.webp",
+   "width": 1591,
+   "height": 782,
+   "caption": {}
+  },
+  "LShMdTzQro5fKvxXh10cTF21npb": {
+   "type": "bullet",
+   "children": [
+    "ZGZedAnx2o3JdWxXwSScAdY6nfg"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Q5ovd2bZqoVlpPxnMxZcS29UnMb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析完毕后，我们再来完成与AI交互的代码实现，实现思路与上述分析的思路是一致的。 具体的代码如下："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "H0XbdRoSIoHV5exwVcjcRKLbn3d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "环境准备"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XmgbdnXK4o1JQbxLlK5cvmbknZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过接口测试，我们可以看到数据已经可以正常查询出来了，说明我们的接口开发的说没有问题的，接下来，我们再直接来打开前端页面进行联调测试。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "KYVHduYcEoqS1UxiySDc8qd9nsg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "预设伴侣信息的数据来源于文件 companion_presets.json"
+   },
+   "runs": {
+    "0": "*0+f*0*1+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Uya6dFNzdoaz4VxrCYccjl8Wnwb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 数据模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any = None"
+   },
+   "runs": {
+    "0": "*0*1+6*0|4+25*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EjQwdxbkfo6hPKxCVInciHOyn0q": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "服务端环境准备"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "QAnIdpCjdoxzXXx5SaWc0qBInNY": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动项目之后，直接打开浏览器访问 http://localhost:88 ，就可以访问到项目的页面了。"
+   },
+   "runs": {
+    "0": "*0+h*0*1+j*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LMWfdGeJ1o6xWXxsc9vcjW7hnFj": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "方式一：（在Nginx解压目录下，打开cmd，执行命令 nginx.exe -s stop）"
+   },
+   "runs": {
+    "0": "*0+s*0*1*2*3+h*0+1"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MfYsdSksEo5gu7xvIRWcdC8cnRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只不过，我们当前仅仅是访问到了项目的页面，项目中的具体的功能还并未开发。稍后呢，我们就要来开发项目中的核心功能。"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "R2aodHBtKotgAyxejGacZXhqnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们先来完成这个项目基础的环境搭建工作。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "U67FdiRGkomSSnxQ2Bpcjb9fncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ILHedqbIOocvOtxHx34cwYrjn6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J0eOdIh8poTRjwx2JRTcoWX5nSg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 创建一个新的项目，名字为 ai_partner"
+   },
+   "runs": {
+    "0": "*0*1+h*0*1*2+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SUGydN3a0oRmAwxOh1DcoKI1nKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于项目中所有的功能接口响应给前端的数据格式都是统一的格式，如下："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "VRPGdx7IboDGX4xaMSncbel8nvg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom openai import OpenAI\n\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n\n# 系统提示词模板\nSYSTEM_PROMPT_TEMPLATE = \"\"\"你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n    \"\"\"\n\n# 初始化OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'),base_url=\"https://api.deepseek.com\")\n\n\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return f\"{SESSIONS_DIR}/{session_name}.json\"\n\n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\nclass ChatRequest(BaseModel):\n    session_name: str     #  会话标识\n    message: str        #  用户消息\n    nick_name: str      #  伴侣昵称\n    nature: str         #  伴侣性格\n\n\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    print(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name)\n\n\n@app.post(\"/api/chat\", summary=\"与AI交互\", response_model=ApiResponse)\ndef chat(request: ChatRequest) -> ApiResponse:\n    \"\"\"与AI对话\"\"\"\n    print(f\"与AI交互: {request.session_name} : {request.message}\")\n\n    # 1. 加载json文件中的会话数据\n    session_path = get_session_path(request.session_name)\n    with open(session_path, \"r\", encoding=\"utf-8\") as f:\n        session_data = json.load(f)\n\n    # 2. 构建系统提示词\n    system_prompt = SYSTEM_PROMPT_TEMPLATE % (request.nick_name, request.nature)\n\n    # 3. 构建消息列表\n    messages = [{\"role\": \"system\", \"content\": system_prompt}]\n    for msg in session_data[\"messages\"]:\n        messages.append(msg)\n    messages.append({\"role\": \"user\", \"content\": request.message})\n\n    print(f\"----> 请求的会话信息: {messages}\")\n\n    # 4. 调用DeepSeek API\n    response = client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages=messages,\n        stream=False\n    )\n\n    # 5. 获取响应的数据\n    ai_response = response.choices[0].message.content\n    print(f\"<---- AI大模型响应的数据: {ai_response}\")\n\n    # 6. 更新消息列表中的消息\n    messages.pop(0)\n    messages.append({\"role\": \"assistant\", \"content\": ai_response})\n    session_data[\"messages\"] = messages\n\n    session_data[\"nature\"] = request.nature\n    session_data[\"nick_name\"] = request.nick_name\n\n    print(f\"更新后的会话信息: {session_data}\")\n\n    # 7. 保存会话信息到json文件中\n    with open(session_path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    # 8. 返回数据\n    return ApiResponse(code=200, message=\"请求成功\", data=ai_response)\n\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|7+54*0*1+p*0|3+3*0*2+d*0|2+27*0*2+8*0|2+r*0*2+4*0|3+1g*0*2*1+9*0|1+1*0*1+1j*0|1+1*0*1+7*0|1+1*0*1+j*0|1+1*0*1+p*0|1+1*0*1+i*0|1+1*0*1+n*0|1+1*0*1+v*0|1+1*0*1+n*0|1+1*0*1+u*0|1+1*0*1+v*0|1+1*0*1+9*0|1+1*0*1+c*0|1+1*0*1+l*0|1+1*0*1+7*0|2+2*0*2*1+e*0|1+1*0*1+2n*0|6+1w*0*2+1c*0|2+u*0+4*0*2+c*0|1+1*0*2+4*0|2+1h*0*1+1b*0|1+1*0*1+4*0*2*1+e*0|1+1*0*2*1+4*0*1+18*0|2+2*0*2+6*0|1+1*0*2+8*0|6+2y*0*2+a*0|5+24*0*1+t*0|1+1*0*1+q*0*2*1+7*0|1+1*0*2*1+4*0*1+k*0*2*1+7*0|1+1*0*2*1+4*0*1+k*0*2*1+7*0|1+1*0*2*1+4*0*1+k*0*2*1+7*0|c+9t*0+8*0*2+4*0|1+1*0*2+8*0|6+7f*0+4*0*2+b*0|1+1*0*2+4*0|e+cc*0*1+1v*0|1+1*0*1+1a*0|1+1*0*1+4*0*2*1+b*0|1+1*0*2*1+4*0*1+1n*0|2+2*0*1+4*0*2*1+j*0|1+1*0*2*1+4*0*1+1h*0|1+1*0*1+1k*0|1+1*0*1+z*0|2+2*0*1+4*0*2*1+c*0|1+1*0*2*1+4*0*1+24*0|2+2*0*1+4*0*2*1+b*0|1+1*0*2*1+4*0*1+1l*0|1+1*0*1+14*0|1+1*0*1+s*0|1+1*0*1+1t*0|2+2*0*1+13*0|2+2*0*1+4*0*2*1+j*0|1+1*0*2*1+4*0*1+16*0|1+1*0*1+w*0|1+1*0*1+q*0|1+1*0*1+k*0|1+1*0*1+5*0|2+2*0*1+4*0*2*1+c*0|1+1*0*2*1+4*0*1+1d*0|1+1*0*1+19*0|2+2*0*1+4*0*2*1+f*0|1+1*0*2*1+4*0*1+f*0|1+1*0*1+1u*0|1+1*0*1+13*0|2+2*0*1+17*0|1+1*0*1+1d*0|2+2*0*1+12*0|2+2*0*1+4*0*2*1+j*0|1+1*0*2*1+4*0*1+1g*0|1+1*0*1+1s*0|2+2*0*1+4*0*2*1+9*0|1+1*0*2*1+4*0*1+1q*0|4+4*0*2+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WnOddalDlo8ynsxfuiecXgIGnqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Y1ysdzQpqoV0FyxGTEkcU0MenDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "传统URL风格如下："
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "G9EtdXh3EoocavxT5C7caSNDn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RaM9dW4jToy9aWxuh07cfdUpnPh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "Suf5dLw5FokxtyxSCNTcavOAnmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EVnrddxwQovXg8xWAE4cMMUxnTe": {
+   "type": "image",
+   "align": "center",
+   "src": "f6bfa114c4a5e299d09c43ee.webp",
+   "width": 1505,
+   "height": 1084,
+   "caption": {}
+  },
+  "Hpt5dL8eioN1aLxClA9ckbNFn8d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而在前端程序中，在页面加载完毕后，又自动发起了请求，来获取伴侣预设信息，请求路径为：http://localhost:88/api/presets。"
+   },
+   "runs": {
+    "0": "*0+16*0*1+v*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U7TKdagbeobTgaxHil3cTnrTnHc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ECoLd1RuKoKkv6xVoBecd6hTnZe": {
+   "type": "image",
+   "align": "center",
+   "src": "ba5abdbede749581ef57a626.webp",
+   "width": 2555,
+   "height": 1360,
+   "caption": {}
+  },
+  "JF94dLCy1osQRYx40bCcj9AGnEg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OaamdKTPVoHi6oxVEDhcgJ20nYg": {
+   "type": "image",
+   "align": "center",
+   "src": "d5f6c784a4048ca5479fc91d.webp",
+   "width": 1733,
+   "height": 841,
+   "caption": {}
+  },
+  "VoFddo7z3oZbywxPtEGcAlgHn6e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "B5S5dINVDord7RxbZKdcB5Bensd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HqPrd8FsmoOn9mxPF3FciRcvn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Restful指的是遵循REST架构风格的API接口服务，而REST（REpresentational State Transfer），表述性状态转换，它是一种软件架构风格。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+s*0*1*2*3+2*0*2+f*0*1*2*3+1*0*2+5*0*1*2*3+1*0*2+7*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "PJUNd0e4toD3tnxygbXcBqnrnyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PhFJd7LHCoWgYwxdoPscZuQwnAc": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_yhyCa9"
+  },
+  "RiwzdVXPtoiQogxoHlXcLyzMnx6": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K3dBdFzjEoCJCux5MJBcMqe6nIc": {
+   "type": "image",
+   "align": "center",
+   "src": "9b9d99514ec637881f719986.webp",
+   "width": 2555,
+   "height": 1362,
+   "caption": {}
+  },
+  "ML2mdDsJQo3snZx6LzUcxA42nbg": {
+   "type": "whiteboard",
+   "caption": {}
+  },
+  "MtikdhYu2ob7cBxls5QcK9o1nAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数: 无"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "StWrdcDOUoiNuuxPZRhcuucLnMK": {
+   "type": "image",
+   "align": "left",
+   "src": "94151f9a0032b9049b02f5b4.webp",
+   "width": 1205,
+   "height": 427,
+   "caption": {}
+  },
+  "DTALd7z40ot4Klx5xu8ckwD4nSg": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_4uu2qC"
+  },
+  "Lj3ZdEDfPovTvMxySDqc0RKznpd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "PqAcdCBP6oixh0xwt5bcrjcpnde": {
+   "type": "image",
+   "align": "center",
+   "src": "3eabfcdace60be5a90e8aee5.webp",
+   "width": 1739,
+   "height": 860,
+   "caption": {}
+  },
+  "B0Bpd2Z6noRs5FxMUZnc5N4PnIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:88/ 这个就是访问项目的首页面，没有指定访问资源，默认访问的就是 index.html。"
+   },
+   "runs": {
+    "0": "*0*1+k*0+v*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DH5Cdb3cXoyKMlxlnZ0cm4dBnQb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/users/1       GET：查询id为1的用户"
+   },
+   "runs": {
+    "0": "*0*1*2+t*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SdETdb0Vqo7KUwxkhCrc7OlQnTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在新建会话时，前端传递给服务端的参数包含两项，分别为 nick_name 与 nature，并以json格式在请求体中传递到服务端。 服务器端，可以通过一个实体对象来接收，只需要保证 json 格式中的key与实体对象中的属性名一致即可。"
+   },
+   "runs": {
+    "0": "*0*1+r*0*1*2+9*0*1+3*0*1*2+6*0*1+22"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SlR6d4xLPoIkmfxouPbcYC7fnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UJdddSz8coRPJdxuWHMcGANAn7g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那其实，加载会话历史列表，就是将会话文件的文件名，读取出来，然后按照会话名称进行倒序排序是不是就可以了。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "UlX4dydkZoIvCExmxwZcmJqbnfc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "会话列表"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "VJqRd04zso4Y3LxPAsucrd8Ingb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "L83qd9vZBoF18oxfrM8cg1T6nOb": {
+   "type": "image",
+   "align": "center",
+   "src": "1f649f092dd20d85384ec670.webp",
+   "width": 2555,
+   "height": 1369,
+   "caption": {}
+  },
+  "PlGSd7H0OoKOz4xlMiDcSAmQnv1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BBhDd6PdQoRvA0xpV9KcMRp2nOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "该功能的具体代码实现如下："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "FoJbdeinNocXLbx549ActjTDn8P": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "POST ：新增"
+   },
+   "runs": {
+    "0": "*0*1+4*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Srq7d486QoHQhExjfYZcwkOjnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以先打开Swagger接口文档（http://localhost:8000/docs），进行测试。"
+   },
+   "runs": {
+    "0": "*0+19*0*1*2+q*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CAmOd2JLbo6uEcxwBMLciOXmnWB": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在REST风格的URL中，通过四种请求方式，来操作数据的增删改查。 "
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "OGRTdBeOjoA6tTxgyJ4cBVWDnFc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A7L8dw45vo2nRXxlhrxcFZfvnfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Zpa2dP9p6oejtSxaMHHcsdF7n9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "PUT ：  修改"
+   },
+   "runs": {
+    "0": "*0*1+3*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QUjCdt2M5ogndDxAgXncGNuKnFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "S3n7dHRF5o67eax1PUpc8xLSnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码实现如下："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "S4lddX0YmovGXxxh3Uoc2v7Yn57": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom starlette.staticfiles import StaticFiles\nfrom openai import OpenAI\n\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")\n\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n# 系统提示词模板\nSYSTEM_PROMPT_TEMPLATE = \"\"\"你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n    \"\"\"\n\n# 初始化OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'),base_url=\"https://api.deepseek.com\")\n\n\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return f\"{SESSIONS_DIR}/{session_name}.json\"\n\n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\nclass ChatRequest(BaseModel):\n    session_name: str     #  会话标识\n    message: str        #  用户消息\n    nick_name: str      #  伴侣昵称\n    nature: str         #  伴侣性格\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    print(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name)\n\n\n@app.post(\"/api/chat\", summary=\"与AI交互\", response_model=ApiResponse)\ndef chat(request: ChatRequest) -> ApiResponse:\n    \"\"\"与AI对话（非流式）\"\"\"\n    print(f\"与AI交互: {request.session_name} : {request.message}\")\n\n    # 1. 加载json文件中的会话数据\n    session_path = get_session_path(request.session_name)\n    with open(session_path, \"r\", encoding=\"utf-8\") as f:\n        session_data = json.load(f)\n\n    # 2. 构建系统提示词\n    system_prompt = SYSTEM_PROMPT_TEMPLATE % (request.nick_name, request.nature)\n\n    # 3. 构建消息列表\n    messages = [{\"role\": \"system\", \"content\": system_prompt}]\n    for msg in session_data[\"messages\"]:\n        messages.append(msg)\n    messages.append({\"role\": \"user\", \"content\": request.message})\n\n    print(f\"----> 请求的会话信息: {messages}\")\n\n    # 4. 调用DeepSeek API\n    response = client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages=messages,\n        stream=False\n    )\n\n    # 5. 获取响应的数据\n    ai_response = response.choices[0].message.content\n    print(f\"<---- AI大模型响应的数据: {ai_response}\")\n\n    # 6. 更新消息列表中的消息\n    messages.pop(0)\n    messages.append({\"role\": \"assistant\", \"content\": ai_response})\n    session_data[\"messages\"] = messages\n\n    session_data[\"nature\"] = request.nature\n    session_data[\"nick_name\"] = request.nick_name\n\n    print(f\"更新后的会话信息: {session_data}\")\n\n    # 7. 保存会话信息到json文件中\n    with open(session_path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    # 8. 返回数据\n    return ApiResponse(code=200, message=\"请求成功\", data=ai_response)\n\n\n@app.get(\"/api/sessions\", summary=\"获取会话列表\", response_model=ApiResponse)\ndef list_sessions() -> ApiResponse:\n    \"\"\"获取所有会话列表（按时间降序）\"\"\"\n    print(\"获取会话列表\")\n    session_list = []\n    if os.path.exists(SESSIONS_DIR):\n        for filename in os.listdir(SESSIONS_DIR):\n            if filename.endswith(\".json\"):\n                session_list.append(filename[:-5])\n    session_list.sort(reverse=True)\n    return ApiResponse(code=200, message=\"获取会话列表成功\", data=session_list)\n\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|b+76*0*1+d*0|3+28*0*1+8*0|2+r*0*1+4*0|2+1f*0*1+9*0|g+93*0*1+e*0|7+4k*0*1+1c*0|2+u*0+4*0*1+c*0|1+1*0*1+4*0|3+2t*0+4*0*1+e*0|1+1*0*1+4*0|2+1a*0*1+6*0|1+1*0*1+8*0|6+2y*0*1+a*0|6+2y*0+q*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|a+9r*0+8*0*1+4*0|1+1*0*1+8*0|6+7f*0+4*0*1+b*0|1+1*0*1+4*0|g+fj*0+4*0*1+g*0|1+1*0*1+4*0|2+1p*0+4*0*1+j*0|1+1*0*1+4*0|4+44*0+4*0*1+c*0|1+1*0*1+4*0|2+26*0+4*0*1+b*0|1+1*0*1+4*0|7+6k*0+4*0*1+j*0|1+1*0*1+4*0|6+3n*0+4*0*1+c*0|1+1*0*1+4*0|3+2p*0+4*0*1+f*0|1+1*0*1+4*0|9+77*0+4*0*1+j*0|1+1*0*1+4*0|3+3b*0+4*0*1+9*0|1+1*0*1+4*0|3+1t*0*2+1z*0|1+1*0*2+z*0|1+1*0*2+4*0*1*2+l*0|1+1*0*1*2+4*0*2+f*0|1+1*0*2+l*0|1+1*0*2+10*0|1+1*0*2+1d*0|1+1*0*2+16*0|1+1*0*2+1e*0|1+1*0*2+z*0|1+1*0*2+1z*0|4+4*0*1+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "LQxvdU9T3oAK54xR6Fdcygm9nAg": {
+   "type": "image",
+   "align": "center",
+   "src": "008f1154c5bee17cce1ffc56.webp",
+   "width": 2038,
+   "height": 1030,
+   "caption": {}
+  },
+  "MV6idhphrozQTzxFocDc6rtEnEh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "WQc6dqUzRoSxyixBtJ6cGmIunbe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/user/saveUser              POST：新增用户"
+   },
+   "runs": {
+    "0": "*0*1*2+z*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ent7dXDgvoFRR2xT6nPchSZTnsb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以先打开Swagger接口文档（http://localhost:8000/docs），进行测试。"
+   },
+   "runs": {
+    "0": "*0+19*0*1*2+q*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TdFSdfnF5o8GTKxHvvWcpR1entN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那为了在后续的访问中，我们能够看到之前与AI大模型交互的会话数据，我们这里可以将与AI大模型交互的这些会话的数据都保存起来，目前我们可以将其保存在文件中，一个会话对应一个文件（比如 2026-05-29_15-30-00.json），所有的会话都保存到一个 sessions 目录中。"
+   },
+   "runs": {
+    "0": "*0+2j*0*1+o*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R7bkdc2fBoQYWaxuqMgcefEbnBh": {
+   "type": "image",
+   "align": "center",
+   "src": "ffee84d53c6f364b3e279fc9.webp",
+   "width": 2551,
+   "height": 1358,
+   "caption": {}
+  },
+  "EWm3dUNESoqUvNxVaObcYhGlnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，在与AI大模型交互时，我们的思路如下："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Jw2LdTLZRoK7v6xzgRNcdOKgnhb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "准备工作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "ZOgjdLiOloGqIHxeDjkcRp29nTc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OofaddBD5oRNnvxnurucKg7Tn2f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那基本的准备工作完成之后，我们再一起来梳理一下，前端 与 服务端进行交互的流程。（首先明确，Web项目中的前端程序负责将数据以好看的样式呈现出来，服务端负责业务逻辑的处理）"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "ZGZedAnx2o3JdWxXwSScAdY6nfg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"session_name\": \"2026-05-25_10-47-15\",\n    \"message\": \"今天心情不太好\",\n    \"nick_name\": \"小甜甜\",\n    \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\"\n}"
+   },
+   "runs": {
+    "0": "*0|5+41*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FRxAd1BbNoDmUIxZY9Fcm0XUn1g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终，我们可以看到预设的模板全部可以正常加载并展示出来。"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "SQSSdjogPoEnkbxCmB1c1iT8nu1": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上述的示意图中，浏览器发起了两次请求："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "C8CpdXoEDoOV1RxLYPWcSUYpnVd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在我们访问这个项目之后，如果当前页面中没有会话，前端就会自动发起请求，来创建一个新的会话 。在创建会话时，前端就会将伴侣的基本信息（包括昵称、性格）传递给服务器端，服务器就需要将这个会话信息保存起来。 "
+   },
+   "runs": {
+    "0": "*0+2t"
+   },
+   "styles": {}
+  },
+  "I4vcdqvaToPDrWxButjc0AwynTb": {
+   "type": "image",
+   "align": "center",
+   "src": "5456bbbbcad9657aa3256e50.webp",
+   "width": 1648,
+   "height": 640,
+   "caption": {}
+  },
+  "LotxdK0TioRgw7x3VNTczHfqnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那由于这是一个Web项目，涉及到的前端程序，也涉及到服务端程序。因此在做准备工作的时候，我们需要完成两步操作："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "McB4dMm27o0Pu5xNnARcuJWUnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "OoSkdOdl3owZu9xESKBcNNYQndg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DMiSd1LFeoyeEIxqQVwccJTjn7e": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "left",
+   "text": {
+    "0": "预设伴侣信息加载"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "HUtydxUWCooVtTx9abxcrZ5GnkT": {
+   "type": "callout",
+   "children": [
+    "Hm0OdvqJVoIQtLxi3pochPXAnVb"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "ThlKdN7O0o2d3RxdGsdcJteInib": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "WJJ8dSFhKoFuW6x7zV4cL0eMndY": {
+   "type": "image",
+   "align": "center",
+   "src": "a43e789e673ba8a3fbae91b0.webp",
+   "width": 1483,
+   "height": 834,
+   "caption": {}
+  },
+  "QsmsdsGsDowv8DxJJ4rc4JHSnSe": {
+   "type": "image",
+   "align": "center",
+   "src": "0c51544592bd87c66ada359e.webp",
+   "width": 1772,
+   "height": 687,
+   "caption": {}
+  },
+  "S9wwdvBUcox8wvx7wyLc2TmBnpd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库：负责数据的存储和管理 （目前暂时将数据存储在文件中，操作文件中的数据）。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "OOyxdGp7QoWF8FxQ4yacY4ibn4c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/users          POST：新增用户"
+   },
+   "runs": {
+    "0": "*0*1*2+r*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TjRgdoVLhogQFix0W3LcLX7Yncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 将资料中准备的data目录拷贝到项目目录下。"
+   },
+   "runs": {
+    "0": "*0*1+b*0*1*2+4*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VZL8dvbKeo2wuVxxwYrcathRnqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DELETE ：删除"
+   },
+   "runs": {
+    "0": "*0*1+6*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DzuOdyWsSoAwurx3tzzcjCdRnnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "加载指定会话指的是点击左侧的会话名称之后，就要加载出会话的数据然后渲染展示在右侧的消息展示区域和伴侣信息展示区域。 其实这里，我们只需要根据会话的名称，找到对应的会话文件（.json文件），然后将会话文件中的数据读取出来，返回给前端即可。"
+   },
+   "runs": {
+    "0": "*0+3b"
+   },
+   "styles": {}
+  },
+  "Im5qdMjePoB38axv0cacohSbnYd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YMNLdioYzoz0BOxskoFcn4IAngO": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动：双击 nginx.exe 即可启动前端服务，启动后占用端口号为 88。 （端口号，是在 conf/nginx.conf 中配置的）"
+   },
+   "runs": {
+    "0": "*0+6*0*1*2*3+9*0+w*0*2*3+f*0+6"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "YReRdwtXLoNSpGxz15dcod9lnlh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom starlette.staticfiles import StaticFiles\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")\n\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return f\"{SESSIONS_DIR}/{session_name}.json\"\n\n\n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\n\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    print(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name )\n\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|9+6f*0*1+d*0|3+28*0*1*2+8*0|1+1*0*2+p*0|1+1*0*2+10*0|1+1*0*2+q*0|2+2*0*1+4*0|3+1g*0*1*2+1c*0|1+1*0*2+s*0|1+1*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+1f*0|2+2*0*2+1b*0|1+1*0*2+4*0*1*2+e*0|1+1*0*1*2+4*0*2+18*0|3+3*0*1+6*0|1+1*0*1+8*0|6+2y*0*1*3+a*0|1+1*0*3+12*0|1+1*0*3+i*0|1+1*0*3+f*0|c+9t*0+8*0*1+4*0|1+1*0*1+8*0|4+3l*0*2+1z*0|1+1*0*2+j*0*3+t*0*2+h*0|1+1*0*2+4*0*1*2+b*0|1+1*0*1*2+4*0*2+p*0|1+1*0*2+16*0|1+1*0*2+k*0|1+1*0*2+13*0|1+1*0*2+x*0|1+1*0*2+11*0|1+1*0*2+m*0|1+1*0*2+5*0|1+1*0*2+22*0|1+1*0*2+1s*0|2+2*0*2+1y*0|4+4*0*1+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "MMfrdclnLoc9ljxsCNocIcM1nSd": {
+   "type": "bullet",
+   "children": [
+    "WCZbdaILZo6opXxCd3RcOatKn2e"
+   ],
+   "align": "",
+   "text": {
+    "0": "而由于在 conf/nginx.conf 中配置了如下配置，如果发起的请求请求路径为 /api 开头，会自动的将请求转给 http://localhost:8000 的服务器来处理。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+f*0+n*0*1+4*0+e*0*1+l*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WCZbdaILZo6opXxCd3RcOatKn2e": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "server {\n        listen       88;\n        server_name  localhost;\n\n        location / {\n            root   html;\n            index  index.html;\n        }\n\n        location /api {\n            proxy_pass http://localhost:8000;\n        }\n    }"
+   },
+   "runs": {
+    "0": "*0|9+4b*0+8*0*1+f*0|1+1*0+8*0*1+11*0|1+1*0+8*0*1+1*0|1+1*0+5"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IsXRd5FcLoZJw0xaDX0cymHan9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于前端程序，我们直接基于VibeCoding就可以开发完毕了，我们核心要关注的就是服务端程序，我们怎么基于FastAPI来开发服务端接口，在服务端中如何与AI大模型交互。"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "JUKAdpRato50mmxmiEXcsAqZnwY": {
+   "type": "image",
+   "align": "center",
+   "src": "7fdf75099232fd95ee9a2311.webp",
+   "width": 1549,
+   "height": 872,
+   "caption": {}
+  },
+  "JhwEdiFgMoDZC2xAAhWctn70nxe": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_ZOoVQk"
+  },
+  "MUHMd2vLMo9so8xMVN1cck7LnDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "浏览器接收到响应的index.html页面后，对其进行解析、渲染，然后展示出项目的页面效果。"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "Tb1rd9sodoJBuixSftjcBqy0nEe": {
+   "type": "image",
+   "align": "center",
+   "src": "c950054c10f522d870ab95eb.webp",
+   "width": 2541,
+   "height": 1522,
+   "caption": {}
+  },
+  "UcqGdYrMNocieRxjixAcyGiinvb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"创建会话成功\",\n    \"data\": \"2026-05-29_15-30-00\"\n}"
+   },
+   "runs": {
+    "0": "*0|4+26*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "C0fddpjYKorCMXxhGeIcQ0ecnPb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 创建一个新的聊天会话，自动生成会话ID"
+   },
+   "runs": {
+    "0": "*0*1+4*0+l"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Fmhud3ZRoocihUx0XYjcqZTWnOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中总结起来，就一句话：通过URL定位要操作的资源，通过HTTP动词(请求方式)来描述具体的操作。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "WFl8dg3NboAVqZxM0ercOVjynSe": {
+   "type": "callout",
+   "children": [
+    "HqPrd8FsmoOn9mxPF3FciRcvn1e"
+   ],
+   "emoji_value": "1f340",
+   "align": "left"
+  },
+  "XN7LdIIETohuW8x30agca03Xnee": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:8080/users/1       DELETE：删除id为1的用户"
+   },
+   "runs": {
+    "0": "*0*1*2+t*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OKcKdC4ZdomvuQxnInpcdVNgnvc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "并发冲突：一个项目，是可能会多个人同时访问的，如果多个人同时操作同一份文件，就可能引发并发冲突问题。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "U4LHd8x9XoXEvJx8srGczV3Inea": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试，我们再看一下服务端控制台输出的日志， 就没有了，只留下服务器端默认开启的访问日志了。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "W4thd0yICot8VRxmsIEcrVkcnAh": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom starlette.staticfiles import StaticFiles\nfrom openai import OpenAI\n\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", version=\"1.0.0\")\n\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n# 系统提示词模板\nSYSTEM_PROMPT_TEMPLATE = \"\"\"你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n    \"\"\"\n\n# 初始化OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'),base_url=\"https://api.deepseek.com\")\n\n\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return f\"{SESSIONS_DIR}/{session_name}.json\"\n    \n    \n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\nclass ChatRequest(BaseModel):\n    session_name: str     #  会话标识\n    message: str        #  用户消息\n    nick_name: str      #  伴侣昵称\n    nature: str         #  伴侣性格\n\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    print(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name)\n\n\n@app.post(\"/api/chat\", summary=\"与AI交互\", response_model=ApiResponse)\ndef chat(request: ChatRequest) -> ApiResponse:\n    \"\"\"与AI对话（非流式）\"\"\"\n    print(f\"与AI交互: {request.session_name} : {request.message}\")\n\n    # 1. 加载json文件中的会话数据\n    session_path = get_session_path(request.session_name)\n    with open(session_path, \"r\", encoding=\"utf-8\") as f:\n        session_data = json.load(f)\n\n    # 2. 构建系统提示词\n    system_prompt = SYSTEM_PROMPT_TEMPLATE % (request.nick_name, request.nature)\n\n    # 3. 构建消息列表\n    messages = [{\"role\": \"system\", \"content\": system_prompt}]\n    for msg in session_data[\"messages\"]:\n        messages.append(msg)\n    messages.append({\"role\": \"user\", \"content\": request.message})\n\n    print(f\"----> 请求的会话信息: {messages}\")\n\n    # 4. 调用DeepSeek API\n    response = client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages=messages,\n        stream=False\n    )\n\n    # 5. 获取响应的数据\n    ai_response = response.choices[0].message.content\n    print(f\"<---- AI大模型响应的数据: {ai_response}\")\n\n    # 6. 更新消息列表中的消息\n    messages.pop(0)\n    messages.append({\"role\": \"assistant\", \"content\": ai_response})\n    session_data[\"messages\"] = messages\n\n    session_data[\"nature\"] = request.nature\n    session_data[\"nick_name\"] = request.nick_name\n\n    print(f\"更新后的会话信息: {session_data}\")\n\n    # 7. 保存会话信息到json文件中\n    with open(session_path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    # 8. 返回数据\n    return ApiResponse(code=200, message=\"请求成功\", data=ai_response)\n\n\n@app.get(\"/api/sessions\", summary=\"获取会话列表\", response_model=ApiResponse)\ndef list_sessions() -> ApiResponse:\n    \"\"\"获取所有会话列表（按时间降序）\"\"\"\n    print(\"获取会话列表\")\n    session_list = []\n    if os.path.exists(SESSIONS_DIR):\n        for filename in os.listdir(SESSIONS_DIR):\n            if filename.endswith(\".json\"):\n                session_list.append(filename[:-5])\n    session_list.sort(reverse=True)\n    return ApiResponse(code=200, message=\"获取会话列表成功\", data=session_list)\n\n@app.get(\"/api/sessions/{session_name}\", summary=\"获取指定会话信息\", response_model=ApiResponse)\ndef get_session_message(session_name: str) -> ApiResponse:\n    \"\"\"获取指定会话信息\"\"\"\n    print(f\"获取会话信息: {session_name}\")\n    session_path = get_session_path(session_name)\n    if not os.path.exists(session_path):\n        return ApiResponse(code=404, message=\"会话不存在\")\n    else:\n        with open(session_path, \"r\", encoding=\"utf-8\") as f:\n            session_data = json.load(f)\n        return ApiResponse(code=200, message=\"获取会话信息成功\", data=session_data)\n\n@app.delete(\"/api/sessions/{session_name}\", summary=\"删除指定会话\", response_model=ApiResponse)\ndef delete_session(session_name: str) -> ApiResponse:\n    \"\"\"删除指定会话\"\"\"\n    print(f\"删除会话: {session_name}\")\n    session_path = get_session_path(session_name)\n    if not os.path.exists(session_path):\n        return ApiResponse(code=404, message=\"会话不存在\")\n    else:\n        os.remove(session_path)\n        return ApiResponse(code=200, message=\"删除会话成功\")\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|b+76*0*1+d*0|3+1d*0*1+8*0|2+r*0*1+4*0|2+1f*0*1+9*0|g+93*0*1+e*0|7+4k*0*1|7+63*0*1+1c*0|3+b*0*1+6*0|1+1*0*1+8*0|6+2y*0*1+a*0|6+2y*0+q*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|b+9s*0+8*0*1+4*0|1+1*0*1+8*0|6+7f*0+4*0*1+b*0|1+1*0*1+4*0|g+fj*0+4*0*1+g*0|1+1*0*1+4*0|2+1p*0+4*0*1+j*0|1+1*0*1+4*0|4+44*0+4*0*1+c*0|1+1*0*1+4*0|2+26*0+4*0*1+b*0|1+1*0*1+4*0|7+6k*0+4*0*1+j*0|1+1*0*1+4*0|6+3n*0+4*0*1+c*0|1+1*0*1+4*0|3+2p*0+4*0*1+f*0|1+1*0*1+4*0|9+77*0+4*0*1+j*0|1+1*0*1+4*0|3+3b*0+4*0*1+9*0|1+1*0*1+4*0|5+4t*0+4*0*1+l*0|1+1*0*1+4*0|b+d8*0+4*0*1+e*0|1+1*0*1+4*0|9+a6*0*2+2h*0|1+1*0*2+1h*0|1+1*0*2+4*0*1*2+c*0|1+1*0*1*2+4*0*2+u*0|1+1*0*2+1d*0|1+1*0*2+14*0|1+1*0*2+1h*0|1+1*0*2+9*0|1+1*0*2+v*0|1+1*0*2+1i*0|3+3*0*1+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Z7GSdKMbZoadtDxDivgcHzVcnlf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志什么时间输出的，在什么那个文件的什么位置输出的呢？"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "A5CNdmr5aoRpJFxkTpGcxtMenlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "B01Zdz3EPorBO0xVQkwcFTzpnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 服务器端，就会报错"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "IAHsdKnxxoqBSkxF8tkcqSRYnQe": {
+   "type": "image",
+   "align": "center",
+   "src": "b17cf6f744111885d74c6415.webp",
+   "width": 1795,
+   "height": 1325,
+   "caption": {}
+  },
+  "TMehdPvmPoBpK2xCw7DcYZRdnUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Vn7XdrAAFoK9GbxThLucgvPjn5d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库：英文为 DataBase，简称DB，它是存储和管理数据的仓库。"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XGzwdRYcDoMfPxxmURucOAkqnoh": {
+   "type": "bullet",
+   "children": [
+    "YEGMdsrTmonOz2x8H27cIM6Dn6g"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数: "
+   },
+   "runs": {
+    "0": "*0*1+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "G85qdD5lZoaW0hxoaZVcqaUWnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Lg3sdeqhPo1j0qx27Y5cH0Z8nSD": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000, access_log= False) # access_log = False, 关闭访问日志"
+   },
+   "runs": {
+    "0": "*0*1+6*0|3+1b*0+1c*0*2+h*0+u"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "R2RVd8xq2oayNhxvGv6cMPSPnRc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先来了解一下什么是数据库。"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "AOBHdMXuLoEuEBxJLMUc6h7Cnsg": {
+   "type": "bullet",
+   "children": [
+    "YhCAd34tMoFdq7xsg3ict14An5c"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AX6Udo0MxoJfRRxP177cspf0nfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Jxmddyg7voFDwdxODuOcHZXhnEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZCEVdFkpjolJIbx9QGrc3Qcqnoe": {
+   "type": "divider"
+  },
+  "M0c2dEoHZo9R2zxVFoDcXOhan07": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "QXl4dqtuUowGJDxFVzectzRUnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XHZkdOU2poR2oDxGEpecqs5tn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们学习数据库开发，最为重要的就是学习SQL语句 。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LmANdyXQIoG5EoxVNwvcIJiKnPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "PostgreSQL：开源免费的中小型数据库（占用率持续升高，现在的很多大模型库中，都支持该数据库）"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "Myq3d9JOUokf2bx4bencc5LVnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果我们不想输出这些日志了，此时我们无需删除或注释代码，只需要在日志配置项中配置一下输出日志的级别即可。我们将输出的日志级别调整到最高，那么此时，这些常规的日志都不会再输出了。 "
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "NBZPdWmNyo8oOnxXK2GcepLRnoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Uo3wduTfEoMt0dxWNYWci9GFn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YEGMdsrTmonOz2x8H27cIM6Dn6g": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_7DWieI"
+  },
+  "Bhnyd7dZBoC3RyxxulGcsQevncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IlLBdDqvoo7VNoxorUkciif0nnc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JaLudhn4RoPFmlxCkTMcV5h4nld": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UUnYdCUCUoMvqdxVI0mcc8VOn3c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "VuP3dbwr7oHtg7xpeR6coQKYnEc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就一起来看看如何来定义FastAPI中的全局异常处理器。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "X73mdZenqoLNPexJC7gcvYLKnvb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: DELETE"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+6"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZlKNddKhtoYFtVx2F1Xc1TD1neB": {
+   "type": "image",
+   "align": "center",
+   "src": "36d02dbf22f991c0610d4deb.webp",
+   "width": 1289,
+   "height": 489,
+   "caption": {}
+  },
+  "Hj3udwgZho03OIxJ5lkcEbMLnxh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据不安全：基于文件存储数据，文件的读写权限控制是比较麻烦的。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JTCmdaqlnoE2IoxGu1QcyD0knIm": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom starlette.staticfiles import StaticFiles\nfrom openai import OpenAI\n\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", description=\"一款基于人工智能的情感陪伴应用\", version=\"1.0.0\")\n\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n# 系统提示词模板\nSYSTEM_PROMPT_TEMPLATE = \"\"\"你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n    \"\"\"\n\n# 初始化OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'),base_url=\"https://api.deepseek.com\")\n\n\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return f\"{SESSIONS_DIR}/{session_name}.json\"\n\n\n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\nclass ChatRequest(BaseModel):\n    session_name: str     #  会话名称\n    message: str        #  用户消息\n    nick_name: str      #  伴侣昵称\n    nature: str         #  伴侣性格\n\n\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    print(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    print(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name)\n\n\n@app.post(\"/api/chat\", summary=\"与AI交互\", response_model=ApiResponse)\ndef chat(request: ChatRequest) -> ApiResponse:\n    \"\"\"与AI对话（非流式）\"\"\"\n    print(f\"与AI交互: {request.session_name} : {request.message}\")\n\n    # 1. 加载json文件中的会话数据\n    session_path = get_session_path(request.session_name)\n    with open(session_path, \"r\", encoding=\"utf-8\") as f:\n        session_data = json.load(f)\n\n    # 2. 构建系统提示词\n    system_prompt = SYSTEM_PROMPT_TEMPLATE % (request.nick_name, request.nature)\n\n    # 3. 构建消息列表\n    messages = [{\"role\": \"system\", \"content\": system_prompt}]\n    for msg in session_data[\"messages\"]:\n        messages.append(msg)\n    messages.append({\"role\": \"user\", \"content\": request.message})\n\n    print(f\"----> 请求的会话信息: {messages}\")\n\n    # 4. 调用DeepSeek API\n    response = client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages=messages,\n        stream=False\n    )\n\n    # 5. 获取响应的数据\n    ai_response = response.choices[0].message.content\n    print(f\"<---- AI大模型响应的数据: {ai_response}\")\n\n    # 6. 更新消息列表中的消息\n    messages.pop(0)\n    messages.append({\"role\": \"assistant\", \"content\": ai_response})\n    session_data[\"messages\"] = messages\n\n    session_data[\"nature\"] = request.nature\n    session_data[\"nick_name\"] = request.nick_name\n\n    print(f\"更新后的会话信息: {session_data}\")\n\n    # 7. 保存会话信息到json文件中\n    with open(session_path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    # 8. 返回数据\n    return ApiResponse(code=200, message=\"请求成功\", data=ai_response)\n\n\n@app.get(\"/api/sessions\", summary=\"获取会话列表\", response_model=ApiResponse)\ndef list_sessions() -> ApiResponse:\n    \"\"\"获取所有会话列表（按时间降序）\"\"\"\n    print(\"获取会话列表\")\n    session_list = []\n    if os.path.exists(SESSIONS_DIR):\n        for filename in os.listdir(SESSIONS_DIR):\n            if filename.endswith(\".json\"):\n                session_list.append(filename[:-5])\n    session_list.sort(reverse=True)\n    return ApiResponse(code=200, message=\"获取会话列表成功\", data=session_list)\n\n@app.get(\"/api/sessions/{session_name}\", summary=\"获取指定会话信息\", response_model=ApiResponse)\ndef get_session_message(session_name: str) -> ApiResponse:\n    \"\"\"获取指定会话信息\"\"\"\n    print(f\"获取会话信息: {session_name}\")\n    session_path = get_session_path(session_name)\n    if not os.path.exists(session_path):\n        return ApiResponse(code=404, message=\"会话不存在\")\n    else:\n        with open(session_path, \"r\", encoding=\"utf-8\") as f:\n            session_data = json.load(f)\n        return ApiResponse(code=200, message=\"获取会话信息成功\", data=session_data)\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|b+76*0*1+d*0|3+28*0*1+8*0|2+r*0*1+4*0|2+1f*0*1+9*0|g+93*0*1+e*0|7+4k*0*1|7+63*0*1+1c*0|3+3*0*1+6*0|1+1*0*1+8*0|6+2y*0*1+a*0|6+2y*0+q*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|1+1*0*1+4*0+k*0*1+7*0|c+9t*0+8*0*1+4*0|1+1*0*1+8*0|6+7f*0+4*0*1+b*0|1+1*0*1+4*0|g+fj*0+4*0*1+g*0|1+1*0*1+4*0|2+1p*0+4*0*1+j*0|1+1*0*1+4*0|4+44*0+4*0*1+c*0|1+1*0*1+4*0|2+26*0+4*0*1+b*0|1+1*0*1+4*0|7+6k*0+4*0*1+j*0|1+1*0*1+4*0|6+3n*0+4*0*1+c*0|1+1*0*1+4*0|3+2p*0+4*0*1+f*0|1+1*0*1+4*0|9+77*0+4*0*1+j*0|1+1*0*1+4*0|3+3b*0+4*0*1+9*0|1+1*0*1+4*0|5+4t*0+4*0*1+l*0|1+1*0*1+4*0|9+94*0*2+a*0*3+s*0*2+1e*0|1+1*0*2+4*0+b*0*4+8*0*2+z*0|1+1*0*2+4*0*1*2+e*0|1+1*0*1*2+4*0*2+w*0|1+1*0*2+1d*0|1+1*0*2+14*0|1+1*0*2+1h*0|1+1*0*2+9*0|1+1*0*2+1o*0|1+1*0*2+13*0|1+1*0*2+23*0|2+2*0*1+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgb(251,191,188)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QrvNdWvudobLz8xHku3ckzr4nFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Lca9ddLjYoroonxF3nGcOaSAncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据接口文档，编写服务端接口。具体代码如下："
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "Om90d8JsQosLjDxdtHmcEJMmnef": {
+   "type": "image",
+   "align": "center",
+   "src": "5738f4e1b645e6fac11acc47.webp",
+   "width": 1616,
+   "height": 862,
+   "caption": {}
+  },
+  "P0tCdKvpuocg3gxGzqCc3bXFnwe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MariaDB：开源免费的中小型数据库。是MySQL数据库的另外一个分支、另外一个衍生产品，与MySQL数据库有很好的兼容性。"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "QCKPdNhuhoc5lNxoz2ecnFfKnfb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体代码实现如下:"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "W9cFdkpMjo6FqQxve43cB3JbnYd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "扩展受限：如果要存储大量的数据，一台服务器的存储容量是有限的，如果要扩容，直接基于文件存储这种方案是比较繁琐的。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CaccdVp9BoDWnexRET6csq07nTb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "介绍"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "GoE7dMaupoRmcbxy9ubcZkoHnUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 导入 logging 模块"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "IR8adYaSiogaOnxmjFFc1Mx8nHu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Oaf5dDdPvo2XTJx77qVcclJDnuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在这个项目中，我们开发了很多的功能，但是这些功能接口在开发的时候，我们并没有考虑异常的处理。那么此时，一旦程序运行出现异常，会发生什么现象呢？ 我们不妨可以来测试一下："
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {}
+  },
+  "TNCNdepRpoWnuOxinfBcwBBTnJP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论：只要我们学会了SQL语句，就可以通过SQL语句来操作Mysql，也可以通过SQL语句来操作Oracle或SQL Server"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ULLOd2BpQoETbqxMUifc3Jtbn5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二种：借助于FastAPI中的统一异常处理方案来处理异常。【推荐、一劳永逸】"
+   },
+   "runs": {
+    "0": "*0+u*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ]
+   }
+  },
+  "Vnqfd429lom299xrdwncM8HgnUh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "BeznduozMozWUZxicIbcL2nIn4M": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以直接打开浏览器，访问 AI智能伴侣 这个项目，然后在左侧的侧边栏，点击对应的会话名称,在右侧就可以看到对应的会话信息了 。 "
+   },
+   "runs": {
+    "0": "*0+2k"
+   },
+   "styles": {}
+  },
+  "Kz4NdXiZ9o73lcxTsINcIbSJnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MwQMdMZpuoBRTkxpQPwcCFyCnzg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "代码编写完毕后，我们就可以启动服务来做一个测试了。 我们可以直接打开浏览器，访问 AI智能伴侣 这个项目，然后在左侧的侧边栏，点击对应的会话名称后面的删除按钮，就可以删除指定会话数据了 。 "
+   },
+   "runs": {
+    "0": "*0+2n"
+   },
+   "styles": {}
+  },
+  "BBxJdJyjCo5xRjxWK0scD8L7nGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "K1FvdBPuDo1mbPxYn72c62aAnHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KHbDdrra8orIN4xdR3ecNeQknFg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RcwWdjSY1oIDOmxQ09OcFovTnee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "有了这个全局异常处理器之后，我们项目中所抛出来的异常，就会被对应的全局异常处理器捕获到，然后对这个异常进行处理之后，再给前端响应数据。"
+   },
+   "runs": {
+    "0": "*0+1v"
+   },
+   "styles": {}
+  },
+  "ST8JdNTmBoeY6nxJR5Oc6J1Rnhf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 删除指定的会话及其所有聊天记录"
+   },
+   "runs": {
+    "0": "*0*1+4*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UlaMdNjdVoyRnZxvjSoc9IRsnmc": {
+   "type": "image",
+   "align": "center",
+   "src": "c568816e5b2135de59dfb302.webp",
+   "width": 2557,
+   "height": 1359,
+   "caption": {}
+  },
+  "Uw7VdJkxGomLe3xVTK4cMMtWnKh": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_CKhAyV"
+  },
+  "AnI2dakqKoXlbExFt1dcdGmAnFf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时大家可能会有一个疑问，我们现在学习的是Mysql数据库，我们以后去公司做开发，如果用到的是Oracle数据库、SQL Server数据库、PostgreSQL数据库该怎么办？其实大家完全不用担心这个问题，因为这些数据库都是属于关系型数据库，要操作关系型数据库都是通过 SQL语句来实现的，而SQL语句又是操作关系型数据库的统一标准。"
+   },
+   "runs": {
+    "0": "*0+4o"
+   },
+   "styles": {}
+  },
+  "EjXVdrJeTozBc8xRP9ycJVzXnPd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JAq6dZg8goIfLhxLEdjcVNBlnzS": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "request.cookie：获取Cookie信息。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R7KUd4nVEoAXlwxf0Shcg8GanEf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志级别就是日志信息贴上的\"重要性标签\"，常见级别有：DEBUG、INFO、WARNING、ERROR、FATAL（日志级别依次升高）。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "TQVUdp7jQoSDIqxk3RicpIH9nPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DW4hdDMRooQh5Ex3VyCcfK1qn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那到此呢，关于 《AI智能伴侣》 这个项目的基本功能，我们已经实现了，而在实现这些基本功能的每一个接口的时候，为了便于接口的测试，追踪，我们在代码中记录了很多的日志。而这些日志，我们是直接基于 print() 语句输出的，记录的日志会直接输出到控制台中。"
+   },
+   "runs": {
+    "0": "*0+2p*0*1+7*0+n"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EvLQdq61iozZUYx88qLcMMIenVe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述: 获取指定会话的详细信息，包括聊天记录、伴侣设置等"
+   },
+   "runs": {
+    "0": "*0*1+4*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JcuTd9UBuoEZ8Gx1TSWcWWA7nKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那在前面的课程中，我们已经完成了 《AI智能伴侣》 这个项目中的核心功能的开发及优化，但是我们目前这个项目中的数据，是全部存储在文件中的，包括 伴侣性格的模板数据："
+   },
+   "runs": {
+    "0": "*0+2a"
+   },
+   "styles": {}
+  },
+  "SJ3PdCyKnolhSlxcpURcOpK2ndi": {
+   "type": "image",
+   "align": "center",
+   "src": "4a27ef20df51e335305d8b7f.webp",
+   "width": 2552,
+   "height": 1362,
+   "caption": {}
+  },
+  "YVZRdgWDqo6tmsxwCnlcRkQpnUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "request.url：获取完整的请求的url地址。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Esmsde53JoXA7DxrXYncQA8knxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "G4qmdbU1toayk1xa1EecadbYnpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将来我们只需要操作这个软件，就可以通过这个软件来操纵和管理数据库了。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "RvirdGI1EoKujFxOJAncNrdpnP8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就来考虑一下在项目中，异常的处理方式，其实常见的方案有两种。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "YhCAd34tMoFdq7xsg3ict14An5c": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_VxNURK"
+  },
+  "ZPA2dSdiioNMMaxP9yQcNUwBnzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZZsodagaIoIEidxlIAEcKGVRnnc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询统计性能低下：如果我们要对文件中的数据，进行统计、查询、分析，就需要读取所有的文件内容，然后逐步进行分析，这个效率是非常低的。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+1k"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "BRmzdcNgXoOFjoxEd7dcPHw0nkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据是存储在数据库中的，那我们要如何来操作数据库以及数据库中所存放的数据呢？"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "HLQedvz1Lo1NzMxPgnWcReb6nbe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XV4rd54sPohamHxDjkbciGJLnbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "NiRld8ZJ2oEnsexKzROcpKUEn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需要给DBMS软件发送一条指令，告诉这个软件我们要执行的是什么样的操作，要对哪个数据进行操作。而这个指令就是SQL语句。\n"
+   },
+   "runs": {
+    "0": "*0|1+1p"
+   },
+   "styles": {}
+  },
+  "PPn1dUjpaoq9zgxobBscACz3nhb": {
+   "type": "image",
+   "align": "center",
+   "src": "7f6fa4e5c57e64f762fc80f9.webp",
+   "width": 2558,
+   "height": 590,
+   "caption": {}
+  },
+  "S93MdlQ6FoAQ7hxQW8DcBOa4nib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这么多数据库，我们全部都需要学习吗，其实并不用，我们只需要学习其中的一个就可以了，我们此次课程中学习的数据库是现在互联网公司开发使用最为流行的MySQL数据库。"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "SVKbdqsTtoYU8UxANrocPFLinGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WCkrdAKw3oytmuxQif2cVXh6n7b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: DELETE /api/sessions/2026-05-25_10-47-15"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CEFvdKiwHokcFwxgq69c5Wonnbg": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0+2"
+   },
+   "styles": {}
+  },
+  "DVJtdcFxDojdCcxoUTtc8HQSnzb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 统一处理异常信息\n@app.exception_handler(Exception)\ndef handle_exception(request: Request, exc: Exception):\n    logging.error(f\"处理异常, 请求路径: {request.url}, 异常信息: {exc}\")\n    return JSONResponse(content={\"code\": 500, \"message\": \"服务器内部错误\"})"
+   },
+   "runs": {
+    "0": "*0*1+a*0|1+1*0*2+m*0+1*0*3+9*0|1+2*0*3+4*0*4+g*0+o*0*3+9*0|1+3*0+i*0*5+e*0*3+1*0+b*0*3+1*0*5+8*0*3+1*0+3*0*3+1*0*5+1*0|1+2*0+4*0*3+7*0+d*0*3+7*0+2*0*5+6*0+2*0*4+3*0+2*0*5+9*0+2*0*5+9*0+2"
+   },
+   "styles": {
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "F7Rddx761oSp79xrePVc5bOTnHb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WZxFdQwDQoUxbOxysSmcQWrRnlg": {
+   "type": "image",
+   "align": "center",
+   "src": "dc5f3057f4287a5c7f00f680.webp",
+   "width": 2555,
+   "height": 1360,
+   "caption": {}
+  },
+  "IL2EdVGJ5oH6ZKxFyF8cvOYgnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "像我们日常访问的电商网站京东，企业内部的管理系统OA、ERP、CRM这类的系统，以及大家每天都会刷的头条、抖音类的app，那这些大家所看到的数据，其实都是存储在数据库中的。最终这些数据，只是在浏览器或app中展示出来而已，最终数据的存储和管理都是数据库负责的。"
+   },
+   "runs": {
+    "0": "*0+3m"
+   },
+   "styles": {}
+  },
+  "KuaodT0kdo0IglxhdFfckwcVnwd": {
+   "type": "sheet",
+   "sheet": "Vdh2sZRQbhfoBHtY76Ectoc7nFe_nnMJLj"
+  },
+  "SeLXdYZb0o97AVxV3kLcqi2nnSh": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Request对象说明"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XMSzdHskooBshaxD811cFvVkn9d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里呢，会涉及到一个软件，那就是数据库管理系统。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "CXR2dnj4So1XK2xR2y8cNkkrngy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Fj6vdEQ6No4JgUxwZYYc2bZpnxb": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "from fastapi import FastAPI\nimport logging\n\nlogging.basicConfig(\n     level=logging.INFO,\n     format=\"%(asctime)s - %(levelname)s - [%(filename)s:%(lineno)d] - %(message)s\"\n)\n\n# 创建FastAPI实例\napp = FastAPI()\n\n# 定义路径操作函数\n@app.get(\"/\")\ndef root():\n    logging.info(\"访问首页~\")\n    return FileResponse(\"static/index.html\")"
+   },
+   "runs": {
+    "0": "*0*1+5*0+8*0*1+7*0|1+8*0*1*2+7*0*2+7*0|2+2*0*2+k*0|1+1*0*1*2+a*0*2+e*0|1+1*0*2+5*0*1*2+6*0*2+1*0*3*2+1z*0|1+1*0*2+1*0|2+2*0*4+d*0|3+i*0*4+a*0|1+1*0*5+8*0+1*0*3+3*0|1+2*0*1+4*0*6+4*0|1+4*0+4*0*2+d*0*3*2+7*0*2+1*0|1+1*0+4*0*1+7*0+d*0*3+j*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ],
+    "5": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ],
+    "6": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "GYUCdcLiooeTY0xchQQcMeJTnOf": {
+   "type": "image",
+   "align": "center",
+   "src": "1ee51b2e838dc5d9da862007.webp",
+   "width": 2554,
+   "height": 1525,
+   "caption": {}
+  },
+  "NTCgdmqfXoKx4FxGLkrcP4Z6nDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口文档如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RXtbd0Aifo1J7MxtXDpcIiUbnyf": {
+   "type": "bullet",
+   "children": [
+    "Uw7VdJkxGomLe3xVTK4cMMtWnKh"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WO6HdvgTMobSVvxUcPscGKX6nwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体的操作步骤分为如下三步："
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WyJjdq3ddoEhWVxMWKbcHdSNnnA": {
+   "type": "callout",
+   "children": [
+    "Pv4PdGJuDofmGtxA9iNc9lnCnvd"
+   ],
+   "emoji_value": "1f4cc",
+   "align": "left"
+  },
+  "ALo8dkLUAopbb6x43nqcFRaBn5b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KGdoddCp3olJ1Lx8OxNc3z7jngg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "MU3MdTzmYovp8ox6oT7c1ODrnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从功能层面，这么来实现也没什么问题，日志也输出了，也起到了追踪程序运行过程的效果。 但是接下来，大家可以思考两个问题："
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "QIdgdHhf2od9hCxiHETcwpMmnUd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据维护困难：如果我们要对数据进行增删改的操作，是比较繁琐的，数据难以维护。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qmwydzo8yoR8KWxyoWacKzk3nJb": {
+   "type": "image",
+   "align": "center",
+   "src": "de66c447028be15be0e4a697.webp",
+   "width": 1149,
+   "height": 340,
+   "caption": {}
+  },
+  "X1badkhPMoVd5ExXWxdcXBDkn4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DfTwd9wyHoTcQFxm6dFcJwHTnmf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SQL Server：Microsoft 公司推出的收费的中型数据库，C#、.net等语言常用。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "JYwRdLbFKof2qaxPh8VcpxgTnih": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"删除会话成功\",\n    \"data\": null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1p*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K0gqdCtsZoaMVbxlfWucMLc5nxg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "结论：程序员给数据库管理系统(DBMS)发送SQL语句，再由数据库管理系统操作数据库当中的数据。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+19"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SYEqdPgnwoLB28xOAbocR2jfnSe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "出现这个现象的原因呢，就是因为我们在项目中并未对异常进行处理，所以一旦程序运行出现异常，就会抛出来，并没有安装我们预期的方式处理。"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "TOvjdD2CRoCLNAxlL5bckXrDnfs": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions/{session_name}"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "WWJDdwjm4oDQwDxy4yfcYGdun5g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "异常处理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "As4hdufdyoVn6DxN0KHcAXiMnZg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果说，这些访问日志大家也不需要，也是可以关闭的，这就需要我们在启动 uvicorn 服务器的时候，将访问日志关闭掉。"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "MuEIdUPlXoDeIsx5jMOcCpoknxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "当前案例问题分析: "
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SOr0dTwcAonwdfxV1aAcT99on1b": {
+   "type": "callout",
+   "children": [
+    "BXJldGftGoVRFCxYsMBcpN3inSh",
+    "YVZRdgWDqo6tmsxwCnlcRkQpnUd",
+    "EzdOdmkgKo1XnSxjcitcGf3dn8g",
+    "McxSdkaDPoEMPHx0GXCcItLVn2g",
+    "CAMgdIduTopt6kx5PpVcsk48nDe",
+    "JAq6dZg8goIfLhxLEdjcVNBlnzS"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "HYhndjQeGoFJkzxwvzVcDkdDn5g": {
+   "type": "callout",
+   "children": [
+    "AkLgdP8kToS4kExzXZDcPNAFnTe",
+    "UCsadMikSo7ctMxfTb9csLqFnte",
+    "DfTwd9wyHoTcQFxm6dFcJwHTnmf",
+    "LmANdyXQIoG5EoxVNwvcIJiKnPf",
+    "YxA2d3Jeuor1UxxMcB9cpFs3nxe",
+    "DrfvdXsOHoN5jPxseVHcO3FTnhb",
+    "P0tCdKvpuocg3gxGzqCc3bXFnwe"
+   ],
+   "emoji_value": "1f3d5-fe0f",
+   "align": "left"
+  },
+  "IYbldkIJvoTDBDxiRxDckHwwn0c": {
+   "type": "bullet",
+   "children": [
+    "JYwRdLbFKof2qaxPh8VcpxgTnih"
+   ],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NRdJdIZKGo4O05xUATgchaiUncg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一种：在所有的功能接口中，增加 try... except ... 来捕获异常，对异常进行进一步的处理。【不推荐、繁琐】"
+   },
+   "runs": {
+    "0": "*0+h*0*1+h*0+j*0*2+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Odk3dlPcZoNO6BxFUpqcX1b3nTd": {
+   "type": "image",
+   "align": "center",
+   "src": "130bde79a4ded4745102c674.webp",
+   "width": 2548,
+   "height": 1356,
+   "caption": {}
+  },
+  "WgRYdEcGKoTKIzx601ccPAWFnZd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时又出现一个问题：DBMS这个软件怎么知道要操作的是哪个数据库、哪个数据呢？是对数据做修改还是查询呢？"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "AkLgdP8kToS4kExzXZDcPNAFnTe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Oracle：大型的收费数据库，Oracle公司产品，价格昂贵。（通常是不差钱的公司会选择使用这个数据库）"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "BzNJdB7iUoFdyExOgClc9qxvnDg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "#3.加载伴侣预设信息列表---------------------->FastAPI的依赖 注入Depends\n@router.get(\"/presets\",summary=\"伴侣预设信息预览\")\nasync def load_presets(request: Request, session: AsyncSession = Depends(get_session))->ApiResponse:\n\n    logging.info(f\"请求信息: {request.method}, 请求路径: {request.url}\")\n\n    #执行查询操作->查询ai_preset表中所有数据，根据sort_order排序升序\n    result = await session.execute(select(AiPreset).order_by(AiPreset.sort_order.asc()))\n    presets_list=jsonable_encoder(result.scalars().all())\n\n    return ApiResponse(code=200,message=\"伴侣预设模板文件加载成功~!\",data=presets_list)"
+   },
+   "runs": {
+    "0": "*0*1+1k*0|2+18*0+n*0*2+g*0|2+1r*0+4*0*2+1o*0|2+2*0+4*0*1+17*0|1+1*0*1+4*0|3+40*0+23"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "DQRDdD5NhoxvTYxjnq6cAeDsnGg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们就想记录一些常规日志，使用INFO级别即可；如果要记录错误或异常日志，使用ERROR即可。 "
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "YQARd574VoXQSpx4X1Yc85Zzn7Z": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解了数据库的一些简单概念之后，接下来我们再来介绍下目前主流的数据库，这里截取了排名前十的数据库："
+   },
+   "runs": {
+    "0": "*0+1d"
+   },
+   "styles": {}
+  },
+  "Rh8BdDvDcosd2QxHNTCczW2Qnkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而且，在我们定义的路径操作函数中，我们都可以加上该参数request，FastAPI在接受到请求后，会自动创建本次请求的request对象，并传入进来。从而我们就可以基于该对象来获取这次请求相关的数据信息了。比如："
+   },
+   "runs": {
+    "0": "*0+r*0*1+7*0+21"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SZnjdIjGOohkA2xHrWwcsCbDnSb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "EECydr9cLoM0QOx0kHhci7gyngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口信息如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HTAKdx7Q4oa541xTI8pcRdaQnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全局异常处理器声明好了之后，接下来呢，我们就可以启动项目，再来做一个测试了。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "JOWzdvq6NoCDXCxwiKvcxR65nJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "L7iudRJouokHIJx7EaMcoTUnnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "日志级别："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "O2YHdamgjocP4SxJwp9c0rCMnVh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库管理系统（DataBase Management System，简称DBMS），是操作和管理数据库的大型软件。"
+   },
+   "runs": {
+    "0": "*0*1+1m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OKPfddS11oE9AsxDyUJcszEcnde": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "UgRJdJhJpoKgvMxTYkVcHbNuned": {
+   "type": "image",
+   "align": "center",
+   "src": "cdf4e90eb29d9aa0668f9313.png",
+   "width": 2441,
+   "height": 1321,
+   "caption": {}
+  },
+  "WmI4dqT5ioGYJOxFl5yc6QHhnxe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，由于前后端交互时，会话名称参数，是通过路径传递过来的（也称为路径参数），前端请求时，请求的url路径可以是 /api/sessions/2026-06-05_12-02-06，也可以是 /api/sessions/2026-06-05_15-02-06 ，最后这个会话名称是不同的，请求路径也是不一样的，所以在服务端，我们在接收这类路径参数的时候，路径中要通过占位符来占位，来通配所有的数据，具体写法为：/api/sessions/{session_name}。 "
+   },
+   "runs": {
+    "0": "*0+1l*0*1+e*0*1*2+j*0+6*0*1+e*0*1*2+j*0+24*0*1+e*0*1*2+e*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "BXJldGftGoVRFCxYsMBcpN3inSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个 request 参数是 FastAPI 框架中 Request 类的实例对象，它代表了客户端发来的HTTP请求，所有的请求相关的信息，都可以从该对象中获取。 比如："
+   },
+   "runs": {
+    "0": "*0+3*0*1+7*0+h*0*1+7*0+1f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EuJSdaQIAo9bQyxerfqcaCuln8b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口地址: /api/sessions/{session_name}"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "K3qEdJoKPoetijxQyt4cwVHrnIe": {
+   "type": "image",
+   "align": "center",
+   "src": "9535a82126a3f2d539999965.webp",
+   "width": 1112,
+   "height": 487,
+   "caption": {}
+  },
+  "QIUld39yso1IBjx4MDzcr975npd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WCMfdqPQIo4CHvxjG8IcRH5onyg": {
+   "type": "callout",
+   "children": [
+    "L7iudRJouokHIJx7EaMcoTUnnqg",
+    "R7KUd4nVEoAXlwxf0Shcg8GanEf",
+    "DQRDdD5NhoxvTYxjnq6cAeDsnGg"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "EzdOdmkgKo1XnSxjcitcGf3dn8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "request.method：HTTP方法（如 GET、POST）。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+a*0*1+3*0+1*0*1+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "FanldTX5LojuJlxCl3lcKhrSnXd": {
+   "type": "image",
+   "align": "center",
+   "src": "5dacaa8d7eaa27281b85eb79.webp",
+   "width": 2549,
+   "height": 1524,
+   "caption": {}
+  },
+  "MSnjdoSoIoylexx6yEgcCGbrnMU": {
+   "type": "bullet",
+   "children": [
+    "KuaodT0kdo0IglxhdFfckwcVnwd"
+   ],
+   "align": "",
+   "text": {
+    "0": "请求参数:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "DdkEd92whoj8YPx7eIGcWQ1Fneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TBDadnOXzoKjv5xZDXicYmrUn2e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式: GET"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HrFhdylLSoC3AgxBPPKcGQxynje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么如果说，我们使用 print() 输出语句来记录，是做不到的，除非你将代码注释掉或删除掉。那要想解决这两个问题啊，我们就需要借助于专业的日志记录工具来记录日志，而在Python的标准库中就提供了日志记录模块 logging，我们就可以使用 logging 模块来记录日志。 "
+   },
+   "runs": {
+    "0": "*0+b*0*1+7*0+2g*0*1+7*0+9*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I4Wcd4IBMobumcxLSu0cbAWRnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启之后，我们就可以看到在控制台中输出的日志信息，是按照我们指定的格式输出的，既包括日志输出的时间，还包括日志的级别、日志的输出的文件、行号等信息。"
+   },
+   "runs": {
+    "0": "*0+22"
+   },
+   "styles": {}
+  },
+  "IrlWdy1uToyXu8xpCrociZIoncb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那如果说，我们在进行项目开发时，将这些数据都存储在文件中，其实并不建议，因为存在以下几个问题："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "UCsadMikSo7ctMxfTb9csLqFnte": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MySQL：开源免费的中小型数据库，后来Sun公司收购了MySQL，而Oracle又收购了Sun公司。目前Oracle推出两个版本的Mysql：社区版(开源免费)、商业版(收费)。"
+   },
+   "runs": {
+    "0": "*0+2i"
+   },
+   "styles": {}
+  },
+  "AaFddQSKYoxyfyxGVUec9mOpnRe": {
+   "type": "image",
+   "align": "center",
+   "src": "4e23fbaea2341d09a439d0b6.webp",
+   "width": 1597,
+   "height": 486,
+   "caption": {}
+  },
+  "BJhHd6Blmo3QlMxzBe9cnty2nie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时，我们可以看到，一旦服务端运行出错了，最终给前端响应的也是标准的统一响应结果。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "BkgCd1CyMoz9bMxIsbUcN8WCnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应示例:"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "KsR4dDlfdoPghSxGc4ccwdhQnLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SQL（Structured Query Language，简称SQL）：结构化查询语言，它是操作关系型数据库的编程语言，定义了一套操作关系型数据库的统一标准。"
+   },
+   "runs": {
+    "0": "*0*1+28"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Pv4PdGJuDofmGtxA9iNc9lnCnvd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "关系型数据库：我们后面会详细讲解，现在大家只需要知道我们学习的数据库属于关系型数据库即可。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "XSI4dk8cRoBA2fxaIj3cXOuknmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YxA2d3Jeuor1UxxMcB9cpFs3nxe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DB2：IBM公司的大型收费数据库产品。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "H8SXdOJ9soDChlxTo2Acr9jjn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 最终响应给前端的也不再是一个标准的统一响应结果了，就提示了一个错误信息  Internal Server Error"
+   },
+   "runs": {
+    "0": "*0+15*0*1*2+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "Irm5d184ioD3ifxMHl2cDDmBn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J1gddvMsPoh6irx0VQTc96wpnmf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义异常处理器"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "DpyUdbivJoOmnZxcTp8cRhx6nwb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "记录项目日志"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JRnZdiktSo1EfdxYa6ncRiuNnse": {
+   "type": "divider"
+  },
+  "McxSdkaDPoEMPHx0GXCcItLVn2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "request.headers：请求头信息（如 User-Agent、Authorization 令牌）。"
+   },
+   "runs": {
+    "0": "*0*1+f*0+9*0*1+a*0+1*0*1+d*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AbM0dKgK8opYNgxlFbccnyVDnsc": {
+   "type": "image",
+   "align": "center",
+   "src": "8e5e3c46f597041e9a1ffb19.webp",
+   "width": 1389,
+   "height": 715,
+   "caption": {}
+  },
+  "Aj4rdEr5ioEVXcxACEuc27IInpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 配置 logging 的基础配置 （日志级别、日志格式）"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "AyrsdxLmmoec3SxzxgRcDhQ1nJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WLaPdlVRmoz8Bfx04grcWHAfnUb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "删除会话"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "CAMgdIduTopt6kx5PpVcsk48nDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "request.client：客户端IP地址和端口（host 和 port）。"
+   },
+   "runs": {
+    "0": "*0*1+e*0+c*0*1+4*0+3*0*1+4*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I3LYdvVqao3ZQcxHDlwcnoPRngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么今天呢，我们先来学习MySQL数据库的基础部分，后面随着课程的深入，我们再来讲解后面的课程内容。"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "QYQBdoaqvoUC50xYTgkcd90DnOc": {
+   "type": "image",
+   "align": "center",
+   "src": "58f03e4f6f5bd6b3bef47134.webp",
+   "width": 2559,
+   "height": 1036,
+   "caption": {}
+  },
+  "YhRKdTpkyoLjYkxOTJucSTK0nfu": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3). 记录日志"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "RSa9d5qe7ohfVVxFRl8cOEFWn1B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还包括，与AI大模型交互的消息："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "S4KydqRsSo6aLvxl6RMcuSXlnDe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求示例: /api/sessions/2026-05-25_10-47-15"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2*0*2+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V6pEdOCbSohYcrxOQbwcjJUInyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就可以对我们之前记录日志的代码进行改造，改为基于 logging 模块来记录日志。改造后的代码为："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "SBGAdQoskog6JOxxSLqc9XhPnsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除之后，页面左侧的会话列表中，就没有这个会话数据了。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "GAkmdmA8woSTMNxmfTvckDCcnqg": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "import json\nimport os.path\nfrom datetime import datetime\nfrom typing import Any\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel\nfrom starlette.responses import FileResponse\nfrom starlette.staticfiles import StaticFiles\nfrom openai import OpenAI\nimport logging\n\n# 创建FastAPI实例\napp = FastAPI(title=\"AI智能伴侣\", version=\"1.0.0\")\n# 挂载静态文件\napp.mount(\"/static\", StaticFiles(directory=\"static\"), name=\"static\")\n# 会话数据目录\nSESSIONS_DIR = \"sessions\"\n# 常量\nPRESETS_FILE_PATH = \"data/companion_presets.json\"\n# 系统提示词模板\nSYSTEM_PROMPT_TEMPLATE = \"\"\"你叫 %s，现在是用户的真实伴侣，请完全代入伴侣角色。\n    规则：\n        1. 每次只回1条消息\n        2. 禁止任何场景或状态描述性文字\n        3. 匹配用户的语言\n        4. 回复简短，像微信聊天一样\n        5. 有需要的话可以用❤️🌸等emoji表情\n        6. 用符合伴侣性格的方式对话\n        7. 回复的内容, 要充分体现伴侣的性格特征\n        8. 不要太肉麻（比如想你之类的，就日常聊天）\n    伴侣性格：\n        - %s\n    你必须严格遵守上述规则来回复用户。\n    \"\"\"\n\n# 初始化OpenAI客户端\nclient = OpenAI(api_key=os.environ.get('DEEPSEEK_API_KEY'),base_url=\"https://api.deepseek.com\")\n# 配置日志\nlogging.basicConfig(\n    level=logging.INFO, # 只会输出当前日志级别及以上日志级别的日志\n    format=\"%(asctime)s - %(levelname)s - [%(filename)s : %(lineno)d] - %(message)s\"\n)\n\n\nif not os.path.exists(SESSIONS_DIR):\n    os.mkdir(SESSIONS_DIR)\n\n# ==================== 工具函数 ====================\ndef generate_session_name():\n    \"\"\"生成会话标识\"\"\"\n    return datetime.now().strftime(\"%Y-%m-%d_%H-%M-%S\")\n\ndef get_session_path(session_name: str) -> str:\n    \"\"\"获取会话文件路径\"\"\"\n    return os.path.join(SESSIONS_DIR, f\"{session_name}.json\")\n\n\n# 数据模型\n# 统一响应模型\nclass ApiResponse(BaseModel):\n    code: int = 200\n    message: str = \"操作成功\"\n    data: Any | None = None\n\n# 新建回话请求模型\nclass CreateSessionRequest(BaseModel):\n    nick_name: str\n    nature: str\n\nclass ChatRequest(BaseModel):\n    session_name: str     #  会话标识\n    message: str        #  用户消息\n    nick_name: str      #  伴侣昵称\n    nature: str         #  伴侣性格\n\n@app.get(\"/\")\nasync def root():\n    # print(\"访问项目首页\")\n    logging.info(\"访问项目首页\")\n    return FileResponse(\"static/index.html\")\n\n@app.get(\"/api/presets\", summary=\"获取预设伴侣信息列表\", response_model=ApiResponse)\nasync def presets() -> ApiResponse:\n    #print(\"获取预设列表\")\n    logging.info(\"获取预设列表\")\n    if not os.path.exists(PRESETS_FILE_PATH):\n        return ApiResponse(code=500, message=\"预设文件不存在\")\n    else:\n        with open(PRESETS_FILE_PATH, \"r\", encoding=\"utf-8\") as f:\n            presets_list = json.load(f)\n        # 排序\n        presets_list.sort(key=lambda x: x[\"sort_order\"])\n        return ApiResponse(code=200, message=\"获取预设伴侣信息成功\", data=presets_list)\n\n\n@app.post(\"/api/sessions\", summary=\"创建新会话\", response_model=ApiResponse)\ndef create_session(request: CreateSessionRequest) -> ApiResponse:\n    \"\"\"创建新会话\"\"\"\n    #print(f\"创建会话: {request}\")\n    logging.info(f\"创建会话: {request}\")\n    session_name = generate_session_name()\n    session_data = {\n        \"nick_name\": request.nick_name,\n        \"nature\": request.nature,\n        \"session_name\": session_name,\n        \"messages\": []\n    }\n    with open(get_session_path(session_name), \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    return ApiResponse(code=200, message=\"创建会话成功\", data=session_name)\n\n\n@app.post(\"/api/chat\", summary=\"与AI交互\", response_model=ApiResponse)\ndef chat(request: ChatRequest) -> ApiResponse:\n    \"\"\"与AI对话（非流式）\"\"\"\n    #print(f\"与AI交互: {request.session_name} : {request.message}\")\n    logging.info(f\"与AI交互: {request.session_name}:{request.message}\")\n\n    # 1. 加载json文件中的会话数据\n    session_path = get_session_path(request.session_name)\n    with open(session_path, \"r\", encoding=\"utf-8\") as f:\n        session_data = json.load(f)\n\n    # 2. 构建系统提示词\n    system_prompt = SYSTEM_PROMPT_TEMPLATE % (request.nick_name, request.nature)\n\n    # 3. 构建消息列表\n    messages = [{\"role\": \"system\", \"content\": system_prompt}]\n    for msg in session_data[\"messages\"]:\n        messages.append(msg)\n    messages.append({\"role\": \"user\", \"content\": request.message})\n\n    # print(f\"----> 请求的会话信息: {messages}\")\n    logging.info(f\"----> 请求的会话信息: {messages}\")\n\n    # 4. 调用DeepSeek API\n    response = client.chat.completions.create(\n        model=\"deepseek-v4-pro\",\n        messages=messages,\n        stream=False\n    )\n\n    # 5. 获取响应的数据\n    ai_response = response.choices[0].message.content\n    # print(f\"<---- AI大模型响应的数据: {ai_response}\")\n    logging.info(f\"<---- AI大模型响应的数据: {ai_response}\")\n\n    # 6. 更新消息列表中的消息\n    messages.pop(0)\n    messages.append({\"role\": \"assistant\", \"content\": ai_response})\n    session_data[\"messages\"] = messages\n\n    session_data[\"nature\"] = request.nature\n    session_data[\"nick_name\"] = request.nick_name\n\n    # print(f\"更新后的会话信息: {session_data}\")\n    logging.info(f\"更新后的会话信息: {session_data}\")\n\n    # 7. 保存会话信息到json文件中\n    with open(session_path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(session_data, f, ensure_ascii=False, indent=2)\n\n    # 8. 返回数据\n    return ApiResponse(code=200, message=\"请求成功\", data=ai_response)\n\n\n@app.get(\"/api/sessions\", summary=\"获取会话列表\", response_model=ApiResponse)\ndef list_sessions() -> ApiResponse:\n    \"\"\"获取所有会话列表（按时间降序）\"\"\"\n    # print(\"获取会话列表\")\n    logging.info(\"获取会话列表\")\n    session_list = []\n    if os.path.exists(SESSIONS_DIR):\n        for filename in os.listdir(SESSIONS_DIR):\n            if filename.endswith(\".json\"):\n                session_list.append(filename[:-5])\n    session_list.sort(reverse=True)\n    return ApiResponse(code=200, message=\"获取会话列表成功\", data=session_list)\n\n@app.get(\"/api/sessions/{session_name}\", summary=\"获取指定会话信息\", response_model=ApiResponse)\ndef get_session_message(session_name: str) -> ApiResponse:\n    \"\"\"获取指定会话信息\"\"\"\n    # print(f\"获取会话信息: {session_name}\")\n    logging.info(f\"获取会话信息: {session_name}\")\n    session_path = get_session_path(session_name)\n    if not os.path.exists(session_path):\n        return ApiResponse(code=404, message=\"会话不存在\")\n    else:\n        with open(session_path, \"r\", encoding=\"utf-8\") as f:\n            session_data = json.load(f)\n        return ApiResponse(code=200, message=\"获取会话信息成功\", data=session_data)\n\n@app.delete(\"/api/sessions/{session_name}\", summary=\"删除指定会话\", response_model=ApiResponse)\ndef delete_session(session_name: str) -> ApiResponse:\n    \"\"\"删除指定会话\"\"\"\n    #print(f\"删除会话: {session_name}\")\n    logging.info(f\"删除会话: {session_name}\")\n    session_path = get_session_path(session_name)\n    if not os.path.exists(session_path):\n        return ApiResponse(code=404, message=\"会话不存在\")\n    else:\n        os.remove(session_path)\n        return ApiResponse(code=200, message=\"删除会话成功\")\n\n\n# 启动服务\nif __name__ == '__main__':\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+   },
+   "runs": {
+    "0": "*0|9+74*0*1*2+e*0|2+2*0*3+d*0|2+1c*0*3+8*0|2+1y*0*3+8*0|2+r*0*3+4*0|2+1f*0*3+9*0|g+93*0*3+e*0|2+2p*0*3*1*2+6*0|1+1*0*1*2+k*0|1+1*0*1*2+1a*0|1+1*0*1*2+2c*0|1+1*0*1*2+1*0|6+1w*0*3+1c*0|2+u*0+4*0*3+c*0|1+1*0*3+4*0|3+2t*0+4*0*3+e*0|1+1*0*3+4*0|3+1o*0*3+6*0|1+1*0*3+8*0|6+2y*0*3+a*0|6+2y*0+q*0*3+7*0|1+1*0*3+4*0+k*0*3+7*0|1+1*0*3+4*0+k*0*3+7*0|1+1*0*3+4*0+k*0*3+7*0|4+y*0+4*0*3+h*0|1+1*0*3+4*0*1*2+m*0|5+4e*0+4*0*3+g*0|1+1*0*3+3*0*3*1*2+1*0*1*2+m*0|6+63*0+8*0*3+4*0|1+1*0*3+8*0|6+7f*0+4*0*3+b*0|1+1*0*3+u*0|1+1*0*3+4*0*1*2+w*0|g+eu*0+4*0*3+g*0|1+1*0*3+1s*0|1+1*0*3+4*0*1*2+1s*0|2+2*0+4*0*3+j*0|1+1*0*3+4*0|4+44*0+4*0*3+c*0|1+1*0*3+4*0|2+26*0+4*0*3+b*0|1+1*0*3+4*0|5+5f*0+4*0*3+11*0|1+1*0*3+4*0*1*2+16*0|2+2*0+4*0*3+j*0|1+1*0*3+4*0|6+3n*0+4*0*3+c*0|1+1*0*3+4*0|1+1e*0+4*0*3+17*0|1+1*0*3+4*0*1*2+1c*0|2+2*0+4*0*3+f*0|1+1*0*3+4*0|7+63*0+4*0*3+10*0|1+1*0*3+4*0*1*2+15*0|2+2*0+4*0*3+j*0|1+1*0*3+4*0|3+3b*0+4*0*3+9*0|1+1*0*3+4*0|5+4t*0+4*0*3+l*0|1+1*0*3+l*0|1+1*0*3+4*0*1*2+m*0|a+b6*0+f*0*4+8*0|1+10*0+4*0*3+e*0|1+1*0*3+12*0|1+1*0*3+4*0*1*2+13*0|b+da*0+4*0*3+c*0|1+1*0*3+z*0|1+1*0*3+4*0*1*2+11*0|9+6t*0*3+6*0|3+1b*0+1b"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(183,237,177,0.8)"
+    ],
+    "3": [
+     "italic",
+     "true"
+    ],
+    "4": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NiOjdLQb1oket4x4JibcmNWen6m": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "代码实现"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "R7nIdIkBfo6z0MxOtSLco0MLnme": {
+   "type": "code",
+   "children": [],
+   "language": "Python",
+   "align": "",
+   "text": {
+    "0": "# 配置日志\nlogging.basicConfig(\n    level=logging.FATAL,\n    format=\"%(asctime)s - %(levelname)s - [%(filename)s : %(lineno)d] - %(message)s\"\n)"
+   },
+   "runs": {
+    "0": "*0*1+6*0|2+m*0+4*0*2+k*0|2+2e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(254,212,164,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SQQIdNT8Lo9UbSxzq2dcn20enqg": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "left",
+   "text": {
+    "0": "{\n    \"code\": 200,\n    \"message\": \"获取会话信息成功\",\n    \"data\": {\n        \"nick_name\": \"小甜甜\",\n        \"nature\": \"活泼开朗的东北姑娘，说话直爽，爱唠嗑，带点大碴子味儿，特别热情暖心\",\n        \"session_name\": \"2026-05-25_10-47-15\",\n        \"messages\": [\n            {\n                \"role\": \"user\",\n                \"content\": \"你好呀\"\n            },\n            {\n                \"role\": \"assistant\",\n                \"content\": \"嗨~你来啦！今天想聊点啥呀？🌸\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|i+c1*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "NQYOdGiHFo45wzx7YWWcRJmtnlc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TtXVdlLoVoC01rxq1Qhc5Pr5nds": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在历史会话列表的右侧，每一个会话名称后面都有一个 x，点击之后，就可以删除当前的这个会话的历史数据了。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "W51odAy0Wolmhhxe4WLce6ognGc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "日志记录"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "XD3RdlIWeoyShXx1uhqcUIUCnTd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想关闭掉这些日志该怎么办呢？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "YmHGdPu5Row46BxjNVlcGagjnvf": {
+   "type": "image",
+   "align": "center",
+   "src": "9f0942ecb7e3b63b2080a487.webp",
+   "width": 1791,
+   "height": 1319,
+   "caption": {}
+  },
+  "DrfvdXsOHoN5jPxseVHcO3FTnhb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SQLLite：嵌入式的微型数据库。Android内置的数据库采用的就是该数据库。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "ECPbdM59yoaiBgxQarYc6C1CnGy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IzkndsbiPopLApx8ksbcAYf4nxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那要想解决这些问题，就需要用到专业的数据库来存储和管理数据，今天我们就要来学习数据库技术。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  }
+ }
+}

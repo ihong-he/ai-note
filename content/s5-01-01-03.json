@@ -1,0 +1,6991 @@
+{
+ "page": "XKAwdiFj1oyh4ux24eZcaLC5nlb",
+ "blocks": {
+  "CCTddCx5jo3H95xmbx8cNZR5nwI": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 处理请求并将其传递给下一个过滤器\n * @param exchange 当前请求的上下文，其中包含request、response等各种数据\n * @param chain 过滤器链，基于它向下传递请求\n * @return 根据返回值标记当前请求是否被完成或拦截，chain.filter(exchange)就放行了。\n */\nMono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain);"
+   },
+   "runs": {
+    "0": "*0|6+4s*0+20"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CpovdnIlDoasckxiNBFc2ajun8c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "说说Spring Cloud五大组件？"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "TwYNdQDkDogO4FxkBwFctQIVnsh": {
+   "type": "image",
+   "align": "left",
+   "src": "6201884dae849967ce2dc320.webp",
+   "width": 541,
+   "height": 507,
+   "caption": {}
+  },
+  "AaLvdnFVsodPGCxMZZ4cPDYzn5c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.1. 思路分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "Ip0tdvZN0o2V3fxOOpvcsN2snpu": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务返回结果后，再倒序执行Filter的post逻辑。"
+   },
+   "runs": {
+    "0": "*0+e*0*1+6*0+1*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SWHadXPEDoUdAexKDwfcqka8n1b": {
+   "type": "callout",
+   "children": [
+    "FQirdRdjOol8pxxuJlhcOH14nKd",
+    "JzQ8dBAvdoVtadx47KccSBpyn2g",
+    "SMesdT9FIoqSImxdFWUcycMqn1d"
+   ],
+   "emoji_value": "1f4ac",
+   "align": "left"
+  },
+  "ToTadvvWloo0KrxkxY0cHZmYnnf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "过滤器的名称规则：以GatewayFilterFactory作为后缀。"
+   },
+   "runs": {
+    "0": "*0+a*0*1+k*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Yk7IdMmXhooskyx1e33cPUTMnFc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2. 自定义GatewayFilter(自学)"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "DKkBdCITKoN1vUx8CZ9cVuXEnFd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "前端携带token访问网关"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "LXgXdRahSoydrUxYci5c2ATJnmh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出Nacos配置热更新方案"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "UucYdf3P8oytExx2StUcSjl4n2g": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "- id: product\n  uri: lb://item-service\n  predicates:\n    - Path=/product/**\n  filters:\n    - StripPrefix=1\n    - FirstFilter # 此处直接以自定义的GatewayFilterFactory类名称前缀类声明过滤器"
+   },
+   "runs": {
+    "0": "*0|6+2z*0+1o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VkzZdNc3yoh2V9xu0iPclgfsnLf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "继承AbstractGatewayFilterFactory，并在路由配置中指定过滤器。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+s*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YzwqdL973oQhRZx8xtwczjE4nJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这两个问题都指向同一个解决方案：需要一个统一入口，由它来做请求路由、负载均衡、身份鉴权这几件事，前端只需要面对这一个入口，不用关心后端有多少个服务、身份校验逻辑写在哪里。"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "NwoSd2IARoSGsJxujSIcoF1Wnzg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够创建网关工程实现路由功能"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "RL4Ydh9FSo85pAxtAcecNCzRnrh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够实现全局身份校验过滤器"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "V1M2dUZrCowlgjxFSNWcoUUdn3e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "实现GlobalFilter接口。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "BRFEdTjiwoa1xHxCe3Hcqndqn5d": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "@hmall-micro 在网关中，在用户请求中的token进行校验，获取到的用户id，需要向下游服务传递\n\n下游的微服务，需要编写 UserInfoInterceptor ，将接收到的 用户id 存储到 UserContext 中\n\n之前有硬编码用户id为1，需要修正过来"
+   },
+   "runs": {
+    "0": "*0|4+3a*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IdKAdeBt4oiI0Dx5bO4cANginoi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们将基于AI来生成网关服务，提示词如下："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "KA3GdFiZKoRsoRxD2awcU6ucnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考答案"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "BN9gdKCEioJqrvx1CAycMisPnhe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "每个微服务都独立部署，如果每个服务都自己写一套身份校验逻辑，代码重复、密钥分散，也很麻烦。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "D4vhdeyUIoCPGqxOmlEc4fFgnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动GatewayApplication，通过网关请求微服务， http://localhost:18088 是网关的根路径，根据网关路由的配置请求具体的URL。"
+   },
+   "runs": {
+    "0": "*0+w*0*1+m*0+r"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18088"
+    ]
+   }
+  },
+  "O8ORdqUjeolJDExhMpfcZGNLn5f": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够使用网关内置过滤器StripPrefix"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "VnaidyqZeoM2D5xiaEacoDyznoe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.hmall.gateway.filter;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.cloud.gateway.filter.GatewayFilter;\nimport org.springframework.cloud.gateway.filter.GatewayFilterChain;\nimport org.springframework.cloud.gateway.filter.OrderedGatewayFilter;\nimport org.springframework.cloud.gateway.filter.factory.AbstractGatewayFilterFactory;\nimport org.springframework.http.server.reactive.ServerHttpRequest;\nimport org.springframework.stereotype.Component;\nimport org.springframework.web.server.ServerWebExchange;\nimport reactor.core.publisher.Mono;\n\n/**\n * 第一个网关过滤器\n */\n@Component\n@Slf4j\npublic class FirstFilterGatewayFilterFactory extends AbstractGatewayFilterFactory<Object> {\n\n    @Override\n    public GatewayFilter apply(Object config) {\n        return (exchange, chain) -> {\n            ServerHttpRequest request = exchange.getRequest();\n\n            log.info(\"请求路径：{}\",request.getPath());\n            log.info(\"网关过滤器FirstFilterGatewayFilterFactory执行啦...\");\n            //放行\n            return chain.filter(exchange);\n            //拦截 返回401状态码\n            //exchange.getResponse().setStatusCode(HttpStatus.UNAUTHORIZED);\n            //return exchange.getResponse().setComplete();\n        };\n    }\n\n}"
+   },
+   "runs": {
+    "0": "*0|y+xw*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Yz1ndHipfogjyOxk8Gwc6blInJi": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "见下表："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "QPrgdUCKoohqWoxs8MacGyBfnKf": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "- id: product\n  uri: lb://item-service\n  predicates:\n    - Path=/product/**\n  filters:"
+   },
+   "runs": {
+    "0": "*0|4+24*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AXTEdWxGYoL2lAxhttUc2ZD4nYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关鉴权必须在请求转发到微服务之前做，否则就失去了意义。而网关的请求转发是Gateway内部代码实现的，要想在请求转发之前做身份校验，就必须了解Gateway内部工作的基本原理。"
+   },
+   "runs": {
+    "0": "*0+11*0*1+7*0+s*0*1+7*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "BbGTdW2nvochyaxM0OAcEEsYnAb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "McMydM4IcowlbZxhWwQcrHyDnUf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Netflix Zuul：早期实现，目前已经淘汰"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "TJlVdBcfioZnyPxQ8lpcYHXintg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义GlobalFilter简单很多，直接实现GlobalFilter接口，而且也无法设置动态参数："
+   },
+   "runs": {
+    "0": "*0+3*0*1+c*0+9*0*1+c*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TZD2dcSpFoaEAsxic5kcKj4Jnmc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.2. 认识网关"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "V1e3ds8M2oFXV5xGXrwcmui4nGg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边访问商品查询的接口地址："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LKE2dpOxio48klxyFf2c3rqDnyr": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.1. 基于AI生成过滤器"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "SFBTd6PjGoZM8fxGwCdc061Hn2d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "创建一个Spring Cloud Gateway服务，名为：hm-gateway，端口：18088\n\n路由规则：\n/items/**,/search/**  -> item-service\n/carts/**  -> cart-service\n/users/**,/addresses/**  -> user-service \n/orders/**  -> trade-service \n/pay-orders/**  -> pay-service "
+   },
+   "runs": {
+    "0": "*0|7+5e*0+v"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CJaoduScDomp5Uxc809ch1p4nsf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.1. AI生成代码"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Crq7dEJYEoO56ixFXyocj6UBn0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/5JOkoEDp"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F5JOkoEDp"
+    ]
+   }
+  },
+  "DOWJdAdTsoNCl0xqUJ0csViNnEe": {
+   "type": "callout",
+   "children": [
+    "NGe5dIAlpojeIvxuCRFcYEqMnrf",
+    "LzGGdsqlxojkA0xx7DqcvXyEn4g",
+    "DKkBdCITKoN1vUx8CZ9cVuXEnFd",
+    "RwXZdtt15oPbMtxYTbWcCb4anhe",
+    "DzHUd61t2oyW2mxzcrHcnlIenpc",
+    "ZaMYdF5lgo6uKaxInaycRnYYnBh"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "FgTWdqjaQoWvmhxMaDLchuWdngg": {
+   "type": "image",
+   "align": "left",
+   "src": "f071e8a6ddf76adee156955e.webp",
+   "width": 677,
+   "height": 457,
+   "caption": {}
+  },
+  "GuOqde3Iwo7SxaxJqymczuqBnqb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "学习目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "KcjBdNWvjoPYpExSdxocEKNHnFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就利用自定义GlobalFilter来完成身份校验。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+c*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YvFydeI9XobQmtx36Juce954n4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务拆分后带来两个问题："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "BARqd7bc3opQw8x6TBLc77aBnAb": {
+   "type": "image",
+   "align": "",
+   "src": "bf9c46fc28b6bc02eae3e121.webp",
+   "width": 1478,
+   "height": 910,
+   "caption": {}
+  },
+  "MZUqduFe2oBDmVxvRppcyyFpnwf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "取出http头中的token，然后校验token的合法性"
+   },
+   "runs": {
+    "0": "*0+s"
+   },
+   "styles": {}
+  },
+  "QjcSd0Ny9o2qvqxzH3McqhFjnTc": {
+   "type": "sheet",
+   "sheet": "FLUus1768h0SohtoOfnch0vLnHe_4Wu1PT"
+  },
+  "XsY7dRtjfocSowxfeThcob3On6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动网关服务、商品服务，访问此链接。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "DBTJdauBooqCGbxTpu3cGmainEb": {
+   "type": "bullet",
+   "children": [
+    "BvTgdKDBWoOCCAxqeGScWSTLn4n",
+    "VkzZdNc3yoh2V9xu0iPclgfsnLf",
+    "ToTadvvWloo0KrxkxY0cHZmYnnf"
+   ],
+   "align": "",
+   "text": {
+    "0": "GatewayFilter：路由过滤器"
+   },
+   "runs": {
+    "0": "*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LapLd3FuloZTtvxrOzTcFNHknDf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够在微服务实现用户身份拦截器"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "RnJadSAhSoZZxwx4wJ3cbPAZn3b": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.3. 面试题"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "AyoOdNvIDohRUPx9NlCc4Ib7nwd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1.1. 问题分析"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "F4NUdYAspoeFiVxjv0ocefAtnxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果配置StripPrefix=2，最终转发到商品服务的路径为/page?pageNo=1&pageSize=1（此路径在商品服务不存在）"
+   },
+   "runs": {
+    "0": "*0+4*0*1+d*0+e*0*1+p*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OZp6d9YdkocDF7xjfc8c4Ur4nfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Header中包括X-Request-Id才可正常访问，X-Request-Id 并不是HTTP标准的一部分，常用于标识一次请求的ID。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+3*0*1+c*0+7*0*1+c*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "QS6ddlZ06oKA10xENTvcdPvmn7e": {
+   "type": "image",
+   "align": "",
+   "src": "440838e7503eb5c39f849a54.webp",
+   "width": 1041,
+   "height": 553,
+   "caption": {}
+  },
+  "YeaXdwyRyoztDsxg4Rec0ZAInrR": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.hmall.gateway.filter;\n\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.cloud.gateway.filter.GatewayFilterChain;\nimport org.springframework.cloud.gateway.filter.GlobalFilter;\nimport org.springframework.core.Ordered;\nimport org.springframework.http.server.reactive.ServerHttpResponse;\nimport org.springframework.stereotype.Component;\nimport org.springframework.web.server.ServerWebExchange;\nimport reactor.core.publisher.Mono;\n\n@Component\n@Slf4j\npublic class PrintAnyGlobalFilter implements GlobalFilter, Ordered {\n    @Override\n    public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {\n        // 编写过滤器逻辑\n        log.info(\"打印全局过滤器\");\n        // 放行\n         return chain.filter(exchange);\n\n        // 拦截\n//        ServerHttpResponse response = exchange.getResponse();\n//        response.setRawStatusCode(401);\n//        return response.setComplete();\n    }\n\n    @Override\n    public int getOrder() {\n        // 过滤器执行顺序，值越小，优先级越高\n        return 0;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|w+rv*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AIGqdKNizoWGKLxoOzecgjfDnbh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端请求网关根据请求路径路由到微服务，网关从nacos获取微服务实例地址将请求转发到具体的微服务实例上。"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "CtAJdCapyouCnDx0iqTckmM3nUe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够定义全局过滤器并测试通过"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "G7pCdyAgZoYZ3dxDguGcHelxn0g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "最终把响应结果返回。"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NqsPdeSvxosYdJx9QQ6cL9j9nyg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程图如下："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "S6oMdQ7vZoCPEKxGQQXcHOIDn4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生成的代码如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "SMesdT9FIoqSImxdFWUcycMqn1d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "从nacos中取出服务实例进行负载均衡。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "HB5IdxbRLorLPBxxsfYc8fVFnQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启网关，访问 http://localhost:18088/items/page?pageNo=1&pageSize=1，不可以正常访问，因为没有添加X-Request-Id请求头。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+1h*0+f*0*2+c*0+4"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18088%2Fitems%2Fpage%3FpageNo%3D1%26pageSize%3D1"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Hf8UdlHfQooiMfxk7HfcgHyHnwq": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改网关的配置文件application.yml，如下："
+   },
+   "runs": {
+    "0": "*0+9*0*1+f*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R0gZddsdnoT4lZxInVlcUs97n4f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无论是GatewayFilter还是GlobalFilter都支持自定义，只不过编码方式、使用方式略有差别。"
+   },
+   "runs": {
+    "0": "*0+3*0*1+d*0+2*0*1+c*0+a*0*2+2*0+3*0*2+2*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "HdXJdor4joSHWjxYYvmcuLHonXe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4. 身份校验过滤器"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "OzA6dmKpmorEqhxS1eZcC8wnnIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们用idea的httpclient插件测试，使用该插件可以方便的添加http请求头信息。"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+1*0*1+a*0+h*0*1+4*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UFsNdCJ9XoiRIhxL3TncpC5Rnrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "可以使用StripPrefix过滤器实现，下边配置一个新的路由："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "Ugb8d5y09oQIbixUthacH7otnSh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "路径处理：使用内置过滤器如StripPrefix，对请求路径做前缀截断，方便统一路径规范。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+15"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ZBJqdfPiCor9Krx2qDvcVLqFnce": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "既然网关是所有微服务的入口，一切请求都需要先经过网关。我们完全可以把身份校验的工作放到网关去做，这样之前说的问题就解决了："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "AG1Fd22qNoKWCNxxLSAcC0flnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "两种自定义过滤器的方式："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Hjj7diEzToGdqqx2XbPcTc7snHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关的路由配置如下"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "BvTCdQeHKoCRIyxDiKkcVciUnZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于/items/** 在excludePaths中配置，所以访问/items开头的路径在未登录状态下不会被拦截："
+   },
+   "runs": {
+    "0": "*0+2*0*1+9*0+2*0*1+c*0+8*0*1+6*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VBzvdwjCIoPAqCxj911cMWZXnbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个请求："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Hwh6dbVFcoAVJvxfT6hcdt9Unqc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用户信息传递：网关校验通过后，将解析出的用户id放入请求头中，转发给下游微服务，微服务通过拦截器获取请求头中的用户信息并存入ThreadLocal，方便业务代码直接使用，不需要每个微服务重复写身份校验逻辑。"
+   },
+   "runs": {
+    "0": "*0*1+6*0+2p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "P3tudLRjdoXdgBx611UcM8TAnxc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.3. 小结"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "WDKUdp8bgoPsJBxC1Yscrt3Nnfc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2. 网关内置过滤器"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "XYdIddHSho1yumxj5A7caTZpnlh": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 网关鉴权"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "C86wdBWlZoNOMMxFreucVmpsn5f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5. 网关传递用户信息"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "IZl5d9Hw2ogKuQx5wFCcpcEBnmw": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "身份校验（网关鉴权）：通过自定义全局过滤器（GlobalFilter），在请求转发到微服务之前统一校验JWT token的合法性。如果请求路径属于白名单（比如登录、商品查询等不需要登录的接口），则直接放行；否则校验token，解析出用户信息。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+33"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "M6d1dh4beo4KPqxgOHQc3pdLnRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边的配置在所有路由中都有效：（和全局过滤器效果一样）"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Z64rdEjHHo4GQCxvWrKcOhFPnjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用Spring Cloud Gateway创建网关实现了路由、负载均衡的功能。"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "BcezdrEvsoGNQTx6jZicxLiBnCf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.3. 小结"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "G7UEdWWtUo3BNnx1zZsc32Fan2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于网关发送请求到微服务依然采用的是Http请求，因此我们可以将用户信息以请求头的方式传递到下游微服务。"
+   },
+   "runs": {
+    "0": "*0+i*0*1+4*0+u"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XMuCdJNYho7YK0xeg2ecrhsznOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参考答案"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "D7Eid1FHboOkDbxR3bUcIBNWnLc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "图中Filter被虚线分为左右两部分，是因为Filter内部的逻辑分为pre和post两部分，分别会在请求路由到微服务之前和之后被执行。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+6*0+e*0*1+6*0+7*0*1+3*0+1*0*1+4*0+g*0*2+2*0+1*0*2+2*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "H3NcdnosKoMepix1BXhcZ6yFnsd": {
+   "type": "image",
+   "align": "",
+   "src": "acc4aaf4894aa3c8e95e7275.webp",
+   "width": 1101,
+   "height": 543,
+   "caption": {}
+  },
+  "IlyjdSn47oeTO6xOZfPcs6EinLM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "重启网关进行测试。"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "FvoXdOltMot0KCxNIpac86MbnWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/B1WSvYjI"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FB1WSvYjI"
+    ]
+   }
+  },
+  "OQB4dFr8DoLV6Zx7SMlcvrKOnDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "https://spring.io/projects/spring-cloud-gateway#learn"
+   },
+   "runs": {
+    "0": "*1*2*0+1h"
+   },
+   "styles": {
+    "2": [
+     "link",
+     "https%3A%2F%2Fspring.io%2Fprojects%2Fspring-cloud-gateway%23learn"
+    ]
+   }
+  },
+  "TS49d1iRIo03a1xb7mwcVrdRnLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这里我们重点关注predicates，也就是路由断言。Spring Cloud Gateway中支持的断言类型有很多："
+   },
+   "runs": {
+    "0": "*0+8*0*1+a*0+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RErSd7uuzorgLCxAqwNcR2hNn9d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud Gateway：基于Spring的WebFlux技术，完全支持响应式编程，吞吐能力更强"
+   },
+   "runs": {
+    "0": "*0+1k"
+   },
+   "styles": {}
+  },
+  "WXuPdMB04oQEERxiHuqc08f2nse": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Path：符合请求路径执行此路由"
+   },
+   "runs": {
+    "0": "*0*1+5*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "GQbqdfUBhoXhzAxWByIc3lFmnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用StripPrefix=1后："
+   },
+   "runs": {
+    "0": "*0+2*0*1+d*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HakCde1fVodrs1xDk4wc5Juan7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JzQ8dBAvdoVtadx47KccSBpyn2g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "校验用户的token，取出token中的用户信息。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "MJbRdCJcPoV1sQx3RYxcuSlRnGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Spring Cloud是一套微服务治理的解决方案,提供了多个核心组件来解决微服务架构中的常见问题,常说的五大组件包括:"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "NGe5dIAlpojeIvxuCRFcYEqMnrf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "流程如下："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "PXQ4dV5tkoD4j0x8OJcclkBqnme": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  cloud:\n    gateway:\n      routes:\n        - id: item\n          uri: lb://item-service\n          predicates:\n            - Path=/items/**,/search/**"
+   },
+   "runs": {
+    "0": "*0|7+3a*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "IcnZdBnHyov5tTxnGHlc1tqCnte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "FilteringWebHandler在处理请求时，会将GlobalFilter装饰为GatewayFilter，然后放到过滤器链中，排序以后依次执行。"
+   },
+   "runs": {
+    "0": "*0*1+j*0+9*0*1+c*0+3*0*1+d*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SLOcdmBJ7oVAr3xKCYNcJFHInCg": {
+   "type": "image",
+   "align": "left",
+   "src": "3602d55bf05437bd2ab5b72f.webp",
+   "width": 641,
+   "height": 932,
+   "caption": {}
+  },
+  "DJYndxurCoetbFxEU7LcLy2OnOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "predicates:  路由断言，判断当前请求是否符合当前规则，符合则转发到目标服务"
+   },
+   "runs": {
+    "0": "*0*1+d*0+u"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "JKSldJZBXolWHaxx7uxcCGQ7nSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "http://localhost:18088/items/page?pageNo=1&pageSize=1"
+   },
+   "runs": {
+    "0": "*0*1+1h"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18088%2Fitems%2Fpage%3FpageNo%3D1%26pageSize%3D1"
+    ]
+   }
+  },
+  "KXl7df9nuo9k1Gx10I7c3DeUnHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "QROBd3c3voaI9lxQ4eccFA5Xn4d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击“运行”可以正常访问。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "QuIgdJImyoTmzZxMK25czdhCnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关身份校验过滤器怎么实现？"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "R1zbdsch8oVSZfxsQenccnM2nie": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出微服务配置文件的加载顺序"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "DSKkdeYYFoHFjVxBhtHcYinHnCh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "配置密钥、白名单 等相关信息。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "K04PdDA7IoDmjyx03cRcYm18nqg": {
+   "type": "image",
+   "align": "",
+   "src": "6cb88d3de370220bb0b4ec8a.webp",
+   "width": 1024,
+   "height": 671,
+   "caption": {}
+  },
+  "KoardfqbvoOlAbxPmkRcurLFndf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2.2. 配置过滤器"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "SWBwdqr4Joage3xE6TLcnYouneh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全局过滤器不需要在路由中配置，即可生效。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GxuJda4LfoFHyrxqbIncEkkJnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在下边的界面中输入请求url并设置X-Request-Id请求头"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "MZZqdzzlhozwECxGTM6caTLvnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，接下来我们要做的事情有："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "QJTnd8ecToXMLuxk5ydcag5inNg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "原来的黑马商城拆成了购物车服务、交易服务、支付服务等多个服务，前端面对多个分散的后端入口，开发和维护都不方便；"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "Ta5sd7GhNo1PJwxdiP7c57LPnhb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.1. 自定义GlobalFilter"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "ZHHrdjXTpoddm2xH5ObcDRJ7nVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如访问商品分页查询接口，访问网关的路径为/product/items/page， 实际的下游服务器地址是/items/page，如果使用上边的路由配置是无法实现的。"
+   },
+   "runs": {
+    "0": "*0+l*0*1+j*0+d*0*1+b*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Jwy1dyX6coe3oux1DtNcaTchnIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义GatewayFilter不是直接实现GatewayFilter，而是继承AbstractGatewayFilterFactory。最简单的方式是这样的："
+   },
+   "runs": {
+    "0": "*0+3*0*1+d*0+6*0*1+d*0+5*0*1+s*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P5XadxJ9BoeZ4Hx5q8McRhndn5e": {
+   "type": "image",
+   "align": "",
+   "src": "a18b9e37607bda4ae5edfe74.webp",
+   "width": 1747,
+   "height": 1550,
+   "caption": {}
+  },
+  "T4GadmoQBoWS6Lxg1IpcuxKPnsh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "只有所有Filter的pre逻辑都依次顺序执行通过后，请求才会被路由到微服务。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+6*0+1*0*1+3*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "U4X6d0L4Qo8153xZx94cHsMenyc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GatewayFilter：路由过滤器，作用范围比较灵活，可以是任意指定的路由Route. "
+   },
+   "runs": {
+    "0": "*0*1+d*0+q*0*1+5*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KPUvdoBssoSySLx7WSjchufjn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求首先到达网关，网关从nacos获取服务实例列表，通过Spring Cloud LoadBalancer负载均衡器选取一个服务实例，请求转发到该服务实例上。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+5*0+b*0*1+p*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RIXTdrXLBoLfy6xSQRFcR4NRnaf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务保护/熔断降级：用于应对服务雪崩问题，当某个服务出现故障或响应慢时，通过熔断、限流、降级等手段保护整个系统不被拖垮，常见实现有Sentinel（早期还有Hystrix）。"
+   },
+   "runs": {
+    "0": "*0*1+9*0+26"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "WysXdPFMjo4kthxQMuoc9qK6nve": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "将原单体项目 @hmall 中的token校验逻辑迁移到 @hmall-micro 中，使用 Gateway 实现，要求：\n\n1. 仅校验逻辑，不包含登录逻辑，原逻辑不变\n2. 在 Gateway 中，使用 全局过滤器实现\n3. 保留原白名单机制，采用antPathMatcher方式进行匹配\n\n先做计划，再实施"
+   },
+   "runs": {
+    "0": "*0|6+44*0+8"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XJDDdhZ3Fo5lKqxmoDKcNaOsnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图中所示，最终请求转发是有一个名为NettyRoutingFilter的过滤器来执行的，而且这个过滤器是整个过滤器链中顺序最靠后的一个。如果我们能够定义一个过滤器，在其中实现身份校验逻辑，并且将过滤器执行顺序定义到NettyRoutingFilter之前，这就符合我们的需求了！"
+   },
+   "runs": {
+    "0": "*0+i*0*1+i*0+x*0*2+13*0*1+i*0*2+2*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AA0FdX8qLoDJBuxVyh2cRHBFn9e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务网关：作为整个系统的统一入口，负责请求路由、负载均衡、身份鉴权等，常见实现有Spring Cloud Gateway（早期还有Zuul）。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EUtBdfn4ToySd4xg1vGcM6d6npc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果token不合法则拒绝访问。"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "H1R4dK7lKoc9cgx8JYRc8Iurndf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "负载均衡"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QBPndRRmYo4x2nx88oecvTNHn5c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "访问/carts路径在未登录状态下请求会被拦截，并且返回401状态码："
+   },
+   "runs": {
+    "0": "*0+s*0*1+3*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AZRgdOm49ofUGLxDdgCcfEdXnNg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "- id: product\n  uri: lb://item-service\n  predicates:\n    - Path=/product/**\n  filters:\n    - StripPrefix=1"
+   },
+   "runs": {
+    "0": "*0|5+2f*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "QkURdeoV3oXbN3xZjmPcfw20nlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示词："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SNbKd7aMQozpvKxAeWJcWm7Enbe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "能够说出用什么实现的网关以及实现了哪些功能"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "BvTgdKDBWoOCCAxqeGScWSTLn4n": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "作用范围比较灵活，可以是任意指定的路由Route. "
+   },
+   "runs": {
+    "0": "*0+j*0*1+5*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IqkvdRK1xoymGzxBz5ScFRwtn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：该类的名称一定要以GatewayFilterFactory为后缀！"
+   },
+   "runs": {
+    "0": "*0*1+2*0+a*0*2+k*0+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PcpXdnZN6ofWTpxDECPc02aJnEe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "SceOdhZ6ooiY8PxV4k5ck90Gn8c": {
+   "type": "image",
+   "align": "",
+   "src": "0cd71b6d997e0338d28fca1c.webp",
+   "width": 1484,
+   "height": 510,
+   "caption": {}
+  },
+  "UTuCdJnQfozK3hx6dOtcibaznog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体来说，网关要完成："
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ZaMYdF5lgo6uKaxInaycRnYYnBh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务之间远程调用使用内部接口（无状态接口）"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "FfLSdgH5zo3Vwvx5keJcrwM9nth": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "最终我们使用Spring Cloud Gateway实现网关，如下图："
+   },
+   "runs": {
+    "0": "*0+6*0*1+k*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JKSzdMhveon5P7x41m6cBvMOnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/pFtxZ3Jw"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FpFtxZ3Jw"
+    ]
+   }
+  },
+  "UAW4dsYadotQ27xZdcdc6aTvnVg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "id: 路由规则id，自定义，唯一"
+   },
+   "runs": {
+    "0": "*0*1+4*0+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UVf8dINfjo5DdSxaO4TcptLEnRb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "客户端请求进入网关后由HandlerMapping对请求做判断，找到与当前请求匹配的路由规则（Route），然后将请求交给WebHandler去处理。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+e*0+m*0*1+5*0+9*0*1+a*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ZI5LdpXSQoWcBZxBNdOcQGmonTb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "WebHandler则会加载当前路由下需要执行的过滤器链（Filter chain），然后按照顺序逐一执行过滤器（后面称为Filter）。"
+   },
+   "runs": {
+    "0": "*0*1+a*0+j*0*1+c*0+k*0*2*1+6*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XKAwdiFj1oyh4ux24eZcaLC5nlb": {
+   "type": "page",
+   "children": [
+    "GuOqde3Iwo7SxaxJqymczuqBnqb",
+    "SNbKd7aMQozpvKxAeWJcWm7Enbe",
+    "NwoSd2IARoSGsJxujSIcoF1Wnzg",
+    "O8ORdqUjeolJDExhMpfcZGNLn5f",
+    "CtAJdCapyouCnDx0iqTckmM3nUe",
+    "RL4Ydh9FSo85pAxtAcecNCzRnrh",
+    "LapLd3FuloZTtvxrOzTcFNHknDf",
+    "XXqdd8111obcN0xHXFTcmocqnVd",
+    "JJiKdQTrDo7q5dxUIkYcPNbGn3e",
+    "SQH4dL28CoxMYQxOXToc8orCneh",
+    "R1zbdsch8oVSZfxsQenccnM2nie",
+    "VSbSdJxNyof2mVxUrvscixbInhe",
+    "LXgXdRahSoydrUxYci5c2ATJnmh",
+    "HakCde1fVodrs1xDk4wc5Juan7b",
+    "KxhEd0acnoEjLgx6KTFco41cnze",
+    "BrnKdWtcSoOxCfxRhQjcDn4ynpW",
+    "AyoOdNvIDohRUPx9NlCc4Ib7nwd",
+    "D71tdjW17otasUxGcQdcCyBjnTd",
+    "YvFydeI9XobQmtx36Juce954n4e",
+    "QJTnd8ecToXMLuxk5ydcag5inNg",
+    "BN9gdKCEioJqrvx1CAycMisPnhe",
+    "P2FDdWwfWoXwz5xI63tcJmIjnNd",
+    "YzwqdL973oQhRZx8xtwczjE4nJf",
+    "TZD2dcSpFoaEAsxic5kcKj4Jnmc",
+    "RZQZdISBxoPEGIxk8h8cr0UXnGf",
+    "UTuCdJnQfozK3hx6dOtcibaznog",
+    "SWHadXPEDoUdAexKDwfcqka8n1b",
+    "NVRkdL6GroopUWx0E0jczrQ8nOe",
+    "M5rndEwcsoFDNdxp7mkcrJktnRe",
+    "McMydM4IcowlbZxhWwQcrHyDnUf",
+    "RErSd7uuzorgLCxAqwNcR2hNn9d",
+    "Gj8Mdzk2jo03KYxoAy1cNZi5nId",
+    "OQB4dFr8DoLV6Zx7SMlcvrKOnDh",
+    "FfLSdgH5zo3Vwvx5keJcrwM9nth",
+    "P5XadxJ9BoeZ4Hx5q8McRhndn5e",
+    "AIGqdKNizoWGKLxoOzecgjfDnbh",
+    "Xg78dGA8FonwUUxe8u8cx9V2nkb",
+    "YsxHd0bSpo0ZxVxyv4GcT8F9nHc",
+    "RnJadSAhSoZZxwx4wJ3cbPAZn3b",
+    "CpovdnIlDoasckxiNBFc2ajun8c",
+    "ATxddfurRozpPAxFoMVcw9hTnv2",
+    "Qj3vd9kruoV3wJxzxIycsGFJnog",
+    "RofIdfLtXo6nOnxI4PxceHDZnoc",
+    "Dt1edlHjwoOc6JxmzSHcCM69n7f",
+    "CJaoduScDomp5Uxc809ch1p4nsf",
+    "IdKAdeBt4oiI0Dx5bO4cANginoi",
+    "SFBTd6PjGoZM8fxGwCdc061Hn2d",
+    "FvoXdOltMot0KCxNIpac86MbnWd",
+    "S6oMdQ7vZoCPEKxGQQXcHOIDn4f",
+    "Lk5AdgI8zoeqGmxN6KKchdN9nlc",
+    "PcpXdnZN6ofWTpxDECPc02aJnEe",
+    "D4vhdeyUIoCPGqxOmlEc4fFgnVh",
+    "KXl7df9nuo9k1Gx10I7c3DeUnHg",
+    "KZc3dbVzDoNbgzxN0pecSpiWnst",
+    "V1e3ds8M2oFXV5xGXrwcmui4nGg",
+    "JKSldJZBXolWHaxx7uxcCGQ7nSh",
+    "XsY7dRtjfocSowxfeThcob3On6f",
+    "RIBudhyx4oKukCxxG5Wc6LTUnNf",
+    "DncMdum5qox7Qhx6sYNcw6EonUe",
+    "XD5ddJmwvoSaDKxYolnckreHnje",
+    "PXQ4dV5tkoD4j0x8OJcclkBqnme",
+    "TS49d1iRIo03a1xb7mwcVrdRnLf",
+    "QjcSd0Ny9o2qvqxzH3McqhFjnTc",
+    "NUFNdbVvWoaMS1xDWpYcNuAfnOJ",
+    "JFiVdsiVCo5X8NxhFxLcIK0EnoF",
+    "Ly7kdhp9AoVqD7x54J3c1r7gngh",
+    "Hf8UdlHfQooiMfxk7HfcgHyHnwq",
+    "OZp6d9YdkocDF7xjfc8c4Ur4nfe",
+    "H3NcdnosKoMepix1BXhcZ6yFnsd",
+    "HB5IdxbRLorLPBxxsfYc8fVFnQb",
+    "OzA6dmKpmorEqhxS1eZcC8wnnIf",
+    "VBzvdwjCIoPAqCxj911cMWZXnbd",
+    "FgTWdqjaQoWvmhxMaDLchuWdngg",
+    "GxuJda4LfoFHyrxqbIncEkkJnKg",
+    "GH4edQZOiopX9KxIjqUcZOthnAe",
+    "QROBd3c3voaI9lxQ4eccFA5Xn4d",
+    "XxD9dAZwvo8dO0xJZwNcZLpKn5d",
+    "LsMId2WdAoXbmZxufJtcx0e2noj",
+    "SceOdhZ6ooiY8PxV4k5ck90Gn8c",
+    "P3tudLRjdoXdgBx611UcM8TAnxc",
+    "Z64rdEjHHo4GQCxvWrKcOhFPnjd",
+    "GdXHdru84ouEFexh30ocbouln2d",
+    "MBe9d3e63oDUgMxOKPhcLf3xnmb",
+    "QPrgdUCKoohqWoxs8MacGyBfnKf",
+    "UAW4dsYadotQ27xZdcdc6aTvnVg",
+    "LfOadXI92o2F4Tx0TF6cEg6Rn2g",
+    "DJYndxurCoetbFxEU7LcLy2OnOe",
+    "WXuPdMB04oQEERxiHuqc08f2nse",
+    "IBWfd1FBJoqA7zx3BMFcPCW4njg",
+    "H1R4dK7lKoc9cgx8JYRc8Iurndf",
+    "KPUvdoBssoSySLx7WSjchufjn3d",
+    "XYdIddHSho1yumxj5A7caTZpnlh",
+    "HvISdkyHto2NpKxnrIbcgR7ZnGh",
+    "EKQyd5UNYo5gynxyqjBc5rVgnNe",
+    "Dirtdgp92oy61wxDChmcYxNTnlf",
+    "NgWDdvWLGoG8VPxFj2bcmx35n9z",
+    "HTPDdr6KYoA9hUxBvpbcVTjBn66",
+    "PrYedIwedoYpznxHqQqcwnChnqg",
+    "ZBJqdfPiCor9Krx2qDvcVLqFnce",
+    "ICLkdcD17ocEITxB0npciL4Pngh",
+    "F2VJd60FFoOtjBxU1v8cr2fvn6d",
+    "AdYkdj7ULoBC68x8yBycwsVynbd",
+    "Yipld21C8ojRpqxnk3ZcC2mSnGb",
+    "MyebdqpvvoLGHCxSXUXcYks8nGc",
+    "DOWJdAdTsoNCl0xqUJ0csViNnEe",
+    "WDKUdp8bgoPsJBxC1Yscrt3Nnfc",
+    "TBDbdDNzVoA9SZxgYmLcUTgSnnh",
+    "AXTEdWxGYoL2lAxhttUc2ZD4nYg",
+    "SLOcdmBJ7oVAr3xKCYNcJFHInCg",
+    "OS4FdJ64PoVIeCxM8SCcyqVgnmg",
+    "LtHVdZJLvoGef6xnz8xcHj0wnmc",
+    "U4X6d0L4Qo8153xZx94cHsMenyc",
+    "YMh4dEA8JoHIo6xPzvJcnCvenBg",
+    "YgQddMRZYoqwtIxOsVecPbIunug",
+    "CCTddCx5jo3H95xmbx8cNZR5nwI",
+    "IcnZdBnHyov5tTxnGHlc1tqCnte",
+    "BmwIdtTq9oiRvkxnFwscSx4Hnfe",
+    "J2SKdZfDGoWdLExiAJAco5UonKd",
+    "Yz1ndHipfogjyOxk8Gwc6blInJi",
+    "HCUbdbi2Uorb67xNrwHcYEQHn3c",
+    "P6ivd2evPoPektxkqwic7c8enke",
+    "AsiVdbMTkoO0unxQiRtc8m9EnZe",
+    "S1zVdvSnLo7KIMxNuyRcHEW1nDe",
+    "Hjj7diEzToGdqqx2XbPcTc7snHd",
+    "DRB7dySf3olxq0xOiMhcKsQsnbc",
+    "ZHHrdjXTpoddm2xH5ObcDRJ7nVe",
+    "UFsNdCJ9XoiRIhxL3TncpC5Rnrh",
+    "AZRgdOm49ofUGLxDdgCcfEdXnNg",
+    "VoRodJftOoSUZlxWUpdc2mWenV3",
+    "GQbqdfUBhoXhzAxWByIc3lFmnrc",
+    "GBuLdl6YxourAuxP2TkcoQh8n8f",
+    "F4NUdYAspoeFiVxjv0ocefAtnxb",
+    "K04PdDA7IoDmjyx03cRcYm18nqg",
+    "D2lhdc02eoQS6PxgFc5cE8wOneb",
+    "R0gZddsdnoT4lZxInVlcUs97n4f",
+    "Ta5sd7GhNo1PJwxdiP7c57LPnhb",
+    "TJlVdBcfioZnyPxQ8lpcYHXintg",
+    "YeaXdwyRyoztDsxg4Rec0ZAInrR",
+    "SWBwdqr4Joage3xE6TLcnYouneh",
+    "Yk7IdMmXhooskyx1e33cPUTMnFc",
+    "EywOdAtWsomo3mxLMVnc6CZjnxh",
+    "Jwy1dyX6coe3oux1DtNcaTchnIb",
+    "RheKdmTBvo17RZxgjB7cr2cDnPe",
+    "VnaidyqZeoM2D5xiaEacoDyznoe",
+    "KoardfqbvoOlAbxPmkRcurLFndf",
+    "UhOXd2GICo1fKgxlv7ZcXRTGntc",
+    "UucYdf3P8oytExx2StUcSjl4n2g",
+    "XjUDdPI84ocNx8xtryYcKcD0nTb",
+    "M6d1dh4beo4KPqxgOHQc3pdLnRd",
+    "RMwPdQOU0oxHT5x944rcLgPynKc",
+    "UvpOdiuBboKKVlx9qmtcyIkYnIc",
+    "BbGTdW2nvochyaxM0OAcEEsYnAb",
+    "AG1Fd22qNoKWCNxxLSAcC0flnAd",
+    "DBTJdauBooqCGbxTpu3cGmainEb",
+    "CRRCdnbZWoODafxoj0YcYP1qnKh",
+    "HdXJdor4joSHWjxYYvmcuLHonXe",
+    "KcjBdNWvjoPYpExSdxocEKNHnFh",
+    "LKE2dpOxio48klxyFf2c3rqDnyr",
+    "QkURdeoV3oXbN3xZjmPcfw20nlb",
+    "WysXdPFMjo4kthxQMuoc9qK6nve",
+    "JKSzdMhveon5P7x41m6cBvMOnKb",
+    "TwYNdQDkDogO4FxkBwFctQIVnsh",
+    "Obs4dZZN9o3ysPxWrTVcZaGinVc",
+    "IlyjdSn47oeTO6xOZfPcs6EinLM",
+    "BvTCdQeHKoCRIyxDiKkcVciUnZb",
+    "PPu0dZ0dNoGDPDxP7dice5wen1f",
+    "QBPndRRmYo4x2nx88oecvTNHn5c",
+    "QS6ddlZ06oKA10xENTvcdPvmn7e",
+    "FUJ8dLJrfo5MYFxTktcc7bGwnie",
+    "Z98HdHMgcoTcrBx4xnecKkncnYe",
+    "Wu20dFr9xokdZjxmKIIcWaVHnVe",
+    "BARqd7bc3opQw8x6TBLc77aBnAb",
+    "BcezdrEvsoGNQTx6jZicxLiBnCf",
+    "QuIgdJImyoTmzZxMK25czdhCnif",
+    "W2L5dCSfrofxNKxNFgsceYfAn7d",
+    "OfOEdysGVoRto5xuvj1cZ5Jonte",
+    "C86wdBWlZoNOMMxFreucVmpsn5f",
+    "AaLvdnFVsodPGCxMZZ4cPDYzn5c",
+    "UlnYds9o0oK8v5x4XcFcsWeenkN",
+    "G7UEdWWtUo3BNnx1zZsc32Fan2e",
+    "NbW3dWpZpoNXFex9HaUcvLdMn0g",
+    "NqsPdeSvxosYdJx9QQ6cL9j9nyg",
+    "IIHZdkKXgoSze9xk5W0cITevnXv",
+    "MZZqdzzlhozwECxGTM6caTLvnXe",
+    "VtZndoCmIoanSqx73EWcvGU2nDb",
+    "O9oTddqlao92nNx68vVcM2ttnPf",
+    "LgdKdOZuzoScH5xwhamcKeWCnFW",
+    "Q5MId7QkPofyI1xbX55cuBCFn0g",
+    "BRFEdTjiwoa1xHxCe3Hcqndqn5d",
+    "Crq7dEJYEoO56ixFXyocj6UBn0e",
+    "DeGbd65eeoKtNpxh4RacVoAKnWf",
+    "QHL8dXnsQogze9xcubmc017Injc",
+    "QIN4dEIUOoELeMxxAN7cbtJJn7c",
+    "Oz0Zd03N6ou8VjxfxvycdX82nQd",
+    "NE3CdAHtwoO6jsxCP5rcmqQ4nbc",
+    "K39YdrkEFomEJBxAKPscOE5Zn8G",
+    "NXg3d3ss7ov5p9xHJEucLNgpnLb",
+    "FVzPd9PQ7oi2Qvx9ZPoch3JVncd",
+    "YjhVdQ2E5o0X59x6hu3cpH9pnJf",
+    "E1gTdaLoHoONlcxza36cEv80nUd",
+    "KpX6dwLHloGsadxU1n1csAbqn9g",
+    "EhWWd3gsPorQpgx0XWccMxI5npb",
+    "HRendAew0opke9xiJQac6433nsf",
+    "O47FdJlr0oNU4wxSGd7ch653nVf",
+    "Is23d7bdxo6zv2xNLq0c3I5PnWd",
+    "NDv1dDxkfotyMWxETCkcC3M4nWg",
+    "RXzvd61YJoZ72OxJre5cwcgEnQd",
+    "EEc6dd9apobAy9xZDZjcE1SenVe",
+    "R6LYdYMuRo29iWxWRjqcQkdZnLR",
+    "IzlNdwSyAoD6j9xGjkdcHfqYnSd",
+    "HwQBd0Tmfojt1Sx91Dic6CXPn2d",
+    "UhlcdWAESoaYU8xAQdxc19yJnbe",
+    "IwO0dwilno24fNxqNrZcNz6pngd",
+    "QVx3ddKTzoW7xJxg6g0cuYmnnTg",
+    "KdB1dimFgoADGvxiUQkcwZswnhg",
+    "NzuUdNOJvocgb8x1hIec9JVxnYC",
+    "E8fPdjZEEoq676xynNscVHaznNc",
+    "WwQ8dDpgooP17Zxhr0Pc1kSUnwe",
+    "WCfpd5YFroBjudxz03EcOXEGnJc",
+    "LybAdwvUpoC3qexBAomcmJ9PnHh",
+    "MhyCd5tW4ozC9LxhgftcgCQOnyh",
+    "VH6UdeynPoA0Hhxnut9cSOmZnCe",
+    "SbNUdyghvoOtCExCbpfcSpC3nph",
+    "LO5ddcqxRov2YMxyQalcScktnng",
+    "XWO0dpPgHoW8Glx75ktcqVu5nph",
+    "P3htdcuYao7VrXx7GmnchXLonva",
+    "ELCAd2SkYoayfGxOBkqckIjXnkd",
+    "BBHZdhfVtoAADxx4KOXcT2zLnoh",
+    "MUnMdZafuoy96rxShsycL2WEn8g",
+    "WuySdg3jEofUWrxjIAacgHENnlc",
+    "HhSLdiFAaotd1Cx9pbrc5OtGnIh",
+    "Wbg0d1A1ooWmdxx2N7gcep5tnEh",
+    "Gj57d15LmoMyl5xQVoSc12EpnZg",
+    "NsMzd4yPDouDBWxUmB7cfWSHn7b",
+    "JWrOdzD78o7LtPxwowjc5AE4nKf",
+    "HK6bdS4tOo5RhNxPYS8cZjxXnVc",
+    "LrxudRgJZo0DSRxECfIcirK3nxh",
+    "CZafdQw3joO7IoxBK0ccuBEKnhc",
+    "MrgPdFYDUoCsEhxZn1YcERLJnrc",
+    "RAFBdUsKboNAhMxcITgcwAR6nmg",
+    "T83wdeTY4ofaLLxD2ATcO947nnf",
+    "UdNkdInBfodkOhx2d4DcyAi8nOh",
+    "Bkr0dWT2poIV8ex8b0scKSe6nPc",
+    "B0G5dDxtOoA4ikxluK1clDzinsf",
+    "WJkMdqiQXoOW6lxHyIqcnb5Gn1c",
+    "Pl2cd3lkmonm2MxxDu9cKefVnaf",
+    "ZFiddkydBoixL5x3WWTcpL3NnLd",
+    "JjfOddIVxoFfd2xYnOxcnzTfnwh",
+    "OivKd2dwVotfxYxP0XWc3pIwnbh",
+    "SrUQdwxDWoh1KLxLIOYcmBXVn7c",
+    "SBfsdKKsQouma1xTxJccqE1vnqh",
+    "Z88ndcQd0ow1SJx98GOcAhJynle",
+    "SRKZdbKxXoAmwJxm5awcMjQhnhg",
+    "HgeYdszoFoVfgoxBSKLcAl7MnKb",
+    "PAiAdXwieoAWD7x71OMcu7BBn1e",
+    "LckJdtwZfoikpdxDQ7VcRLTSn8e",
+    "U92idL7TLobf5gxg1GwcpfPPnMh",
+    "ITOAdp9O2oONGYx55uPc3LQQnCf",
+    "RTSxdb0oBolntIxj53bce304nUc",
+    "B8XxdZmhgovss5xMU2McfxUknvc",
+    "MJpXdVWIloLMYxx8h0AcAqWQn1d",
+    "RFUCdzk3Fop06Oxsfi4cXVixngh",
+    "GAITd37OBos9HIx4GNCcEkuMnKc",
+    "OIzBdQ71Soe0noxYQCwcTYvmnfe",
+    "VhT1dWZK8oYiUMx9y8mcKIPNnef",
+    "J2GGd3EchoSU4jxsdbRcwDwRnKb",
+    "D8LAdHUqJo9qmNx6kIOc6DfVnLd",
+    "ClI6dP04poeGO4xI3sGcaq9qn2d",
+    "UrQUdJM2BoG1LzxkTjucIv3HnLu",
+    "XeXadfFvUoLE7GxRJkjcSNlTnih",
+    "CU9Qdu0ELodcAOxmSYrckMvpnad",
+    "YpAhdkwE2oQcfMxARHvcjy8ynQc",
+    "AITJd3FyLoaoKHxQJQfcWV9bnwe",
+    "HQ1qdbA2BoJlf6xz9oScwMZBnue",
+    "RqTUdZGcRoRMU8xsCEhcN1rUn2b",
+    "FjAZdGotCoPmMzxzvRrcwgKbnl0",
+    "WLqwd9DsNoow5ZxyLFpcszNanRb",
+    "WpDydrkxto9t9txQ11TcTCpwn4c",
+    "ZcsrdKUyDomp2vxL1Fnc7BTwnKc",
+    "FzPjdy0QioiFlexHMMUcdE9rnEb",
+    "Wwa1d2ihKonPaexyyfzcug1Xnge",
+    "MM5Td4MNNoCJlWxtRnPcoaILnOc",
+    "CPa1dj0taoO9YLxJ0AJcJAgbnsh",
+    "CC6DdgRWioyt69x8tYscBl2ynLc",
+    "PyK0dp2w1oWZ43xe1OSc3hxmnab",
+    "HCtddpnXSoPHjrxnexUcZcicnuc",
+    "IUAVdK5QLoMiW2xQHhQccNkfnDf",
+    "Aqlhdam5doHM6oxvFONca7K4nCe",
+    "L2JzdR75QoWTZmx8O9LcFneqnJd",
+    "Qd4Mde2EyoGKt0xQ7QAcElwsnhc",
+    "G1STdIfElokrzExckBNc5pILnrd",
+    "WEoVd1E9WoANZAxfQgrcMoDSnRy",
+    "HLrbdNwHso4BsaxFdXCcW0Bhnwf",
+    "LOiddetpPoWFWLxoFDYcb7HRnif",
+    "LCAgd1sQsouG1VxRZOFcEmMinKc",
+    "En5ddqm7ooGuQcxvw4zcNwk6nse",
+    "An8PdPUQHouMGqx7Kdvcpf9en7c",
+    "AiLedGFdGo3cxSxfxezcKqCSnCg",
+    "DIpadSXNbonCRixiAhgcitHAnve",
+    "PsIhdAGcuowhhIxYh28cXxa2nng",
+    "UipldbUWroVzK7xbIMcc6iAJnjf",
+    "UMNSdNA2LoJVQsxkqN2c1xTYnIh",
+    "Fb9sdddmlo37rexdU82cGoRBnsg",
+    "FXWWdEzfroKf9XxALqjcRXMHnSf",
+    "XN07d5Q2NorTCOxf3EvcshkZnQg",
+    "VdcOdeLENoKIZZxF3bfciUU2nMd",
+    "WbOIduebfofFlmxrdgVcEIvBn7c",
+    "HwDnd9Svzo5Mg3xM6GKcKgEtn4b",
+    "IfTBdAVL7oOdW4xrMRYcxKfAnjh",
+    "OKJNd61BcorqK9xYcpVcQaYlnXe",
+    "LsbcdAOXaoIiYMxeU1RcnWrOneN",
+    "VIuTd4vPvo0W9wxeMVZcCPVKnie",
+    "BVjwdfUeUou0Aux5FAuc3nCvnDc",
+    "MzC9dYGJVoKcwqxkYQic8ge3nud",
+    "NB4ud9t14oJPRFxAYFqczTq9n6c",
+    "EUy6dinxioVJeuxbdL6c7SHnnpb",
+    "BXqWdaqaDo3MFWxdkVUcn7N3nWj",
+    "H5mbdPMtxoOJynxQDqXcfbfIncf",
+    "OwOMd3O21osgbKxXrQ0cfWTbnOb",
+    "EiGudMM5xoz0MSx1BSAcbLjLn3b",
+    "WIicdH3E0oUS7BxMoYOc2pV4nGw",
+    "OY42d4sA1oG1soxxLrKcSDfonzc",
+    "XwWbdaOEjozu6bxjmsrcB0qbnqg",
+    "FjzcdWNo0orjhMxeVvQc3y8Rnwf",
+    "VYiPdlvfmoJHl7xKNIBcaIHGnxd",
+    "O1nQdZQVtofdTrxq9WlcFFS6nJc",
+    "CLqDdUw2JoT002xQ5zJcudF3nsd",
+    "TbJ9dP5q1oSOlQxCMG1cxtbmn4c",
+    "P0R7dk6oPo2oZQxsW0McyKvcnpf",
+    "ByJddJjkvon20oxbKOBcVRAunSe",
+    "IB57dW5QWopClXxBSA1cGew8nDe",
+    "JOUzdcLiOoBhsXx29jLcvj9onff",
+    "WQmNd0T5nofnsJx4DKycb4bcnDc",
+    "FWhHdKXN5oxb3lxAD6scDM9anSc",
+    "BtpAdLnlyoO3CtxdhE6cRXyUnad",
+    "V5irdcKHnoO0gmxWB1McZusKnkC",
+    "JjT5dutmqoGiGpxb7Luc1Y5MnTd",
+    "Cf6zdx8XMo1hJGxTsutcsoM7nDg",
+    "GWh0dA0tzorXJ7xI8vfcxBAbnAf",
+    "NSSDdiUsCoiDyzxHoWdcdgM3nHb",
+    "NKijdzVKJorLTQx78plcArgenBg",
+    "JX48dYubFoDXX9xQ1ZUclk18nba",
+    "FHuNdJl7doZ21Mxiby7cx10DnHe",
+    "Zvundr9jloh0zSxPVRacNQQxnQd",
+    "TbPadwZCBoG61gxulgXcGjRIn5b",
+    "Eek8d6brQoD9zLxBqqocF3zKnKH",
+    "OFDkdVN10oLUVAxXMUJcLdPSn3d",
+    "Oxqtdt9nWoJLb2xgLJbcckGWnpb",
+    "A2n8dCR3MoP0d3x2BdZcxd9xn4e",
+    "PV00d1FelowVa5xHS5ocS5r2neb",
+    "O0Kbdcik6otkQRxmqY0cOxrUnXg",
+    "MyKfdUKqhoJ3kuxJJhfcpCl6nCb",
+    "AD3Oddus8ofq2gxwfFQcXZBYnif",
+    "QXnZdjhdWo7TSLxRdW5c9DXon3b",
+    "AnUHdurbyouzpTxRly3cjzZ3nNc",
+    "I1jqdWA5uoEgPMxENlFcjKDJnSh",
+    "XDZBdH7FooHtGyxRGGwcmwU6nYd",
+    "LgmMdSUHKoFQCfxgS7XcwY8gngf",
+    "KHFKd4LRUofhlDxXtAfcTJM0nWc",
+    "GTHidpSlboR8ZSxgpLOcA42vnke",
+    "NKeadzHaRo2Fq3xlf6JctYzjndh",
+    "KA4Kd4SxFoJFzhxjg0scGmD6nCl",
+    "CzxDd5iHooYeUixJEK4c3okjnLr",
+    "VxPEdpYigodJxLxUQEgc68pgnNJ",
+    "Y9TYd5A90o6jd3xHh4Gckh6bn9g",
+    "OI9KdDS1ZoDI8YxfYtocHMMdnCh",
+    "RrzcdUqijoXpfQxZhrHcDmJAnOc",
+    "E37HdzAbhoBSWaxvhCxc1uwtnLf",
+    "XtjRdcbuhoPNFyx5l91cpRBznDe",
+    "JzbudoMyfoxUEqxc0NMcSbdxnSh",
+    "KTzCdLo71oKwFTxCJDOcGBucnRe",
+    "PObNdhAPFoxDG1xoKSDcpLMunKc",
+    "NQYgdprosoOxhixPOH8c7CWmnqd",
+    "UwUnd0hGLozUnhxGRhucAmKDnLg",
+    "Uj3Idu87moBHbYxQEe9cA18Pn2b",
+    "XBnFdsZoVo7ZUBxpaKDcJSkxnsf",
+    "KUHndmkWMo4edNxwihGcZPKknOf",
+    "ItnqdiCEyoVr5pxKxkocAolfn4g",
+    "EAxTdIwiIoNuYJxItkTcikYpntf",
+    "SV1YdrEeuo8JQOx2BTdcx4Blngb",
+    "DYRldJ9mConsVJxBMacc5GbTnvg",
+    "W2DMde1g8o7raFxNdJJcCKrGnNc",
+    "HAzkd61ELozbWZxMUSsc8Hain6b",
+    "BRuxdc5XAon2CTxqjPLcob1sn9a",
+    "JN8Bd9fcPoVjDPxzBa6c2ULrnRc",
+    "Na8wdWgGdofctVxLrCsc4xeCnCd",
+    "EB4hd1wKLoTxk7x9hqXcM3a9nch",
+    "OAqxdQ63GoYlHzxTqqec90L7nZg",
+    "T46fdK8mfoGAclxHpD0cgobbnjh",
+    "I1ywd7xqqoamEwx5ryScI2WsnDd",
+    "TtYzd0qrpoGlvixlLticx9D4nMd",
+    "SkZndESDPoHewAxm7jfcDHr4nUc",
+    "MRbVdLO2moCIFUxuhhDc1Ynbngc",
+    "TOBhdto9goSRpFxhZHwcFVShnVb",
+    "RR90dkNasogreexiDaRcfpRdnJb",
+    "OdGadx5qFoUR89xhlLJcKvTYnlh",
+    "D0oYdzkprop7azxa31BczK1wn2d",
+    "DRY6dyVtyoLVUExXYplck1hSnnd",
+    "DU21dl8qKo3IUJxqfHbcQTV3nsf",
+    "LmRldVxQCoL1dtxaXlRcKl8SnYe",
+    "EHeAdKgtboYwTyx2NhxcDZVOnOc",
+    "XfQEdNG9hoeuEIxOVBLcBTRvntf",
+    "Uxr2deW6SoK4fwxU7GDcrkZZnKb",
+    "YKeNdz7eDoDFUvx95vAcGiyhnTe",
+    "CIRkdbxgwojeE7xuCSZcQb89nGc",
+    "WeKQd9hwFoFbPkxLnWdchRgGnWh",
+    "TfBYdB3TboUWn5xRyCucg8qEnNb",
+    "E8tSd1WmBoFfp5xhQSJcsBqnnKd"
+   ],
+   "align": "",
+   "text": {
+    "0": "chap03-微服务：网关与配置中心"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "EKQyd5UNYo5gynxyqjBc5rVgnNe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单体架构时我们只需要完成一次用户登录、身份校验，就可以在所有业务中获取到用户信息。而微服务拆分后，每个微服务都独立部署，不再共享数据。也就意味着每个微服务都需要做身份校验，这显然不可取。"
+   },
+   "runs": {
+    "0": "*0+2l"
+   },
+   "styles": {}
+  },
+  "Gj8Mdzk2jo03KYxoAy1cNZi5nId": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "课堂中我们以Spring Cloud Gateway为例来讲解，官方网站："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "NbW3dWpZpoNXFex9HaUcvLdMn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后微服务可以从请求头中获取登录用户信息。考虑到微服务内部可能很多地方都需要用到登录用户信息，因此我们可以利用SpringMVC的拦截器来实现登录用户信息获取，并存入ThreadLocal，方便后续使用。"
+   },
+   "runs": {
+    "0": "*0+2u"
+   },
+   "styles": {}
+  },
+  "Qj3vd9kruoV3wJxzxIycsGFJnog": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "你们项目网关用什么实现，实现了什么功能？"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "RZQZdISBxoPEGIxk8h8cr0UXnGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关就是网络的关口。数据在网络间传输，从一个网络传输到另一网络时，就需要经过网关来做数据的路由和转发，以及数据安全的校验。"
+   },
+   "runs": {
+    "0": "*0+4*0*1+1*0+2*0*1+1*0+11*0*1+f*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RofIdfLtXo6nOnxI4PxceHDZnoc": {
+   "type": "callout",
+   "children": [
+    "KA3GdFiZKoRsoRxD2awcU6ucnjd",
+    "SnaRdeo8PoTHqjxDJBocbBDAnbd",
+    "RJRpdA10woI1kzxVJLfcz7Cvnre",
+    "Rxggd3u4CoYxVBxWEKHcertGnNh",
+    "IZl5d9Hw2ogKuQx5wFCcpcEBnmw",
+    "Hwh6dbVFcoAVJvxfT6hcdt9Unqc",
+    "Ugb8d5y09oQIbixUthacH7otnSh"
+   ],
+   "emoji_value": "270d-fe0f",
+   "align": "left"
+  },
+  "D2lhdc02eoQS6PxgFc5cE8wOneb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3. 自定义过滤器"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "IBWfd1FBJoqA7zx3BMFcPCW4njg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "filters: 网关过滤器(稍后讲解)"
+   },
+   "runs": {
+    "0": "*0*1+9*0+b"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LsMId2WdAoXbmZxufJtcx0e2noj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果IDEA没有HTTP client插件请自行安装"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "YMh4dEA8JoHIo6xPzvJcnCvenBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "GlobalFilter：全局过滤器，作用范围是所有路由，不可配置。"
+   },
+   "runs": {
+    "0": "*0*1+c*0+m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Obs4dZZN9o3ysPxWrTVcZaGinVc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.4.2. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "YgQddMRZYoqwtIxOsVecPbIunug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其实GatewayFilter和GlobalFilter这两种过滤器的方法签名完全一致："
+   },
+   "runs": {
+    "0": "*0+2*0*1+d*0+1*0*1+c*0+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GROod849CoO5XVxdgLkcg0qBnEe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "作用范围是所有路由，不可配置。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Rsl9dLAoRoLs2WxYaeWcqWwOnUb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "实现Ordered 接口可以指定过滤器顺序，实现getOrder()方法，返回值越小优先级越好。"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "DeGbd65eeoKtNpxh4RacVoAKnWf": {
+   "type": "image",
+   "align": "left",
+   "src": "d82bdbaac69f6ba68b3f8316.webp",
+   "width": 1501,
+   "height": 482,
+   "caption": {}
+  },
+  "DzHUd61t2oyW2mxzcrHcnlIenpc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务从http头信息获取用户信息"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "RIBudhyx4oKukCxxG5Wc6LTUnNf": {
+   "type": "image",
+   "align": "",
+   "src": "e967c9499224489d581765f6.png",
+   "width": 1092,
+   "height": 460,
+   "caption": {}
+  },
+  "VW96dZiB5ohM3sxKbF5cnN9VnvK": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "首先判断请求地址是否是白名单地址，如果是则放行"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "HTPDdr6KYoA9hUxBvpbcVTjBn66": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个微服务重复编写身份校验代码、权限校验代码，代码重复不易维护。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "MBe9d3e63oDUgMxOKPhcLf3xnmb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在application.yaml中配置网关路由，格式如下："
+   },
+   "runs": {
+    "0": "*0+1*0*1+g*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RJRpdA10woI1kzxVJLfcz7Cvnre": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "路由转发：根据请求路径将请求路由到对应的微服务，比如 /items/** 路由到商品服务，/carts/** 路由到购物车服务。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+n*0*2+9*0+9*0*2+9*0+a"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "TBDbdDNzVoA9SZxgYmLcUTgSnnh": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.1. 认识网关过滤器"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "VSbSdJxNyof2mVxUrvscixbInhe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够将微服务配置文件抽取公共配置"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "XD5ddJmwvoSaDKxYolnckreHnje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "路由规则的定义语法如下："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "F2VJd60FFoOtjBxU1v8cr2fvn6d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只需要在网关开发身份校验功能"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "QHL8dXnsQogze9xcubmc017Injc": {
+   "type": "image",
+   "align": "left",
+   "src": "c5f348f16f2c59f7fb565ac8.webp",
+   "width": 1262,
+   "height": 641,
+   "caption": {}
+  },
+  "R7J5dsya6oS2W6xv3yfcbFOPnxc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "注册中心：负责服务的注册与发现，微服务启动后把自己的地址注册上去，其他服务通过注册中心查找并调用。常见实现有Eureka、Nacos。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "UhOXd2GICo1fKgxlv7ZcXRTGntc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边的配置仅在product路由中有效"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "ICLkdcD17ocEITxB0npciL4Pngh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "只需要在网关和用户服务保存秘钥"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "P6ivd2evPoPektxkqwic7c8enke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内置过滤器有很多，具体在工作中根据需求去使用即可。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "QIN4dEIUOoELeMxxAN7cbtJJn7c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.3. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "GdXHdru84ouEFexh30ocbouln2d": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "网关路由"
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Z98HdHMgcoTcrBx4xnecKkncnYe": {
+   "type": "image",
+   "align": "",
+   "src": "ca3104cb6e83367887271154.webp",
+   "width": 1890,
+   "height": 849,
+   "caption": {}
+  },
+  "D71tdjW17otasUxGcQdcCyBjnTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到目前为止我们已经将黑马商城单体项目重构为微服务架构，今天的目标是进行前后端联调。"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "EywOdAtWsomo3mxLMVnc6CZjnxh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.3.2.1. 定义GatewayFilter"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "QUNUdEUbjoSDoMxVqCvc638nnCg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "服务调用：微服务之间互相调用的组件，常用OpenFeign，它以声明式接口的方式发起HTTP调用，使用起来像调用本地方法一样简单。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1p"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "SnaRdeo8PoTHqjxDJBocbBDAnbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目网关使用 Spring Cloud Gateway 实现，主要完成了以下功能:"
+   },
+   "runs": {
+    "0": "*0+9*0*1+k*0+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VoRodJftOoSUZlxWUpdc2mWenV3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "StripPrefix=1表示去除一级路径前缀"
+   },
+   "runs": {
+    "0": "*0*1+d*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Xg78dGA8FonwUUxe8u8cx9V2nkb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "生产环境中网关也是集群部署，在网关前边通过nginx进行负载均衡，如下图："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "DRB7dySf3olxq0xOiMhcKsQsnbc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "- id: product\n  uri: lb://item-service\n  predicates:\n    - Path=/product/**"
+   },
+   "runs": {
+    "0": "*0|3+1h*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "RheKdmTBvo17RZxgjB7cr2cDnPe": {
+   "type": "callout",
+   "children": [
+    "IqkvdRK1xoymGzxBz5ScFRwtn6d"
+   ],
+   "emoji_value": "1f35e",
+   "align": "left"
+  },
+  "UlnYds9o0oK8v5x4XcFcsWeenkN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在，网关已经可以完成身份校验并获取登录用户身份信息。但是当网关将请求转发到微服务时，微服务又该如何获取用户身份呢？"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "CRRCdnbZWoODafxoj0YcYP1qnKh": {
+   "type": "bullet",
+   "children": [
+    "GROod849CoO5XVxdgLkcg0qBnEe",
+    "V1M2dUZrCowlgjxFSNWcoUUdn3e",
+    "Rsl9dLAoRoLs2WxYaeWcqWwOnUb"
+   ],
+   "align": "",
+   "text": {
+    "0": "GlobalFilter：全局过滤器"
+   },
+   "runs": {
+    "0": "*0*1+c*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "O9oTddqlao92nNx68vVcM2ttnPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "编写微服务拦截器，拦截请求获取用户信息，保存到ThreadLocal后放行"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "TWypdhhmqoOEkTxhx2hclDlCngd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果token合法则将token中的用户信息向下传给微服务"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "DncMdum5qox7Qhx6sYNcw6EonUe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2.3. 路由断言"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "LfOadXI92o2F4Tx0TF6cEg6Rn2g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "uri: 路由的目标服务，lb代表负载均衡，会从注册中心拉取服务列表"
+   },
+   "runs": {
+    "0": "*0*1+5*0+t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "NVRkdL6GroopUWx0E0jczrQ8nOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这些逻辑用Java编写最灵活，因此我们需要一个Java开发的网关。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "OKePdLnp1oAr6Xxgvflctj0tnXe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现过程如下："
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OfOEdysGVoRto5xuvj1cZ5Jonte": {
+   "type": "callout",
+   "children": [
+    "OKePdLnp1oAr6Xxgvflctj0tnXe",
+    "DSKkdeYYFoHFjVxBhtHcYinHnCh",
+    "VLkIdQToJocqItxof3AcW2QInie",
+    "VW96dZiB5ohM3sxKbF5cnN9VnvK",
+    "MZUqduFe2oBDmVxvRppcyyFpnwf",
+    "TWypdhhmqoOEkTxhx2hclDlCngd",
+    "EUtBdfn4ToySd4xg1vGcM6d6npc"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "BrnKdWtcSoOxCfxRhQjcDn4ynpW": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.1. 认识网关"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "LgdKdOZuzoScH5xwhamcKeWCnFW": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.5.2. AI生成代码"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "Ly7kdhp9AoVqD7x54J3c1r7gngh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "XxD9dAZwvo8dO0xJZwNcZLpKn5d": {
+   "type": "image",
+   "align": "",
+   "src": "dcca039d49fc183ac3e00de9.webp",
+   "width": 1085,
+   "height": 611,
+   "caption": {}
+  },
+  "ATxddfurRozpPAxFoMVcw9hTnv2": {
+   "type": "callout",
+   "children": [
+    "XMuCdJNYho7YK0xeg2ecrhsznOg",
+    "MJbRdCJcPoV1sQx3RYxcuSlRnGh",
+    "R7J5dsya6oS2W6xv3yfcbFOPnxc",
+    "ArG8dqIZOoKzj1xtAKqctpIqnyd",
+    "QUNUdEUbjoSDoMxVqCvc638nnCg",
+    "AA0FdX8qLoDJBuxVyh2cRHBFn9e",
+    "RIXTdrXLBoLfy6xSQRFcR4NRnaf"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "FQirdRdjOol8pxxuJlhcOH14nKd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "根据请求Url路由到具体的微服务"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "KZc3dbVzDoNbgzxN0pecSpiWnst": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要访问商品服务需要URL以/items开头，访问交易服务需要以/orders开头."
+   },
+   "runs": {
+    "0": "*0+d*0*1+6*0+c*0*1+7*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M5rndEwcsoFDNdxp7mkcrJktnRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Java微服务网关"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Q5MId7QkPofyI1xbX55cuBCFn0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示词："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "UvpOdiuBboKKVlx9qmtcyIkYnIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请自行测试。"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "ArG8dqIZOoKzj1xtAKqctpIqnyd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "负载均衡：当一个服务有多个实例时，按照一定策略将请求分发到不同实例上，避免单个实例压力过大。Spring Cloud LoadBalancer是目前主流实现（早期还有Ribbon）。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+2f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AsiVdbMTkoO0unxQiRtc8m9EnZe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边演示一个非常有用的过滤器  StripPrefix它的作用：移除路径前缀。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+b*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "P2FDdWwfWoXwz5xI63tcJmIjnNd": {
+   "type": "image",
+   "align": "",
+   "src": "397cae2199ee00269b7681b6.webp",
+   "width": 1345,
+   "height": 1024,
+   "caption": {}
+  },
+  "W2L5dCSfrofxNKxNFgsceYfAn7d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们项目中网关身份校验过滤器使用Spring Cloud Gateway的GlobalFilter实现，GlobalFilter是一种全局过滤器。"
+   },
+   "runs": {
+    "0": "*0+g*0*1+k*0+1*0*1+c*0+3*0*1+c*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XjUDdPI84ocNx8xtryYcKcD0nTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置完成重启网关，访问 http://localhost:18088/product/items/page?pageNo=1&pageSize=1  ，观察控制台打出“请求路径...”日志，说明过滤器成功执行。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+1p*0+w"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "http%3A%2F%2Flocalhost%3A18088%2Fproduct%2Fitems%2Fpage%3FpageNo%3D1%26pageSize%3D1"
+    ]
+   }
+  },
+  "HvISdkyHto2NpKxnrIbcgR7ZnGh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.1. 认识网关鉴权"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "KxhEd0acnoEjLgx6KTFco41cnze": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 网关路由"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RMwPdQOU0oxHT5x944rcLgPynKc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  cloud:\n    gateway:\n      default-filters:\n        - FirstFilter # 此处直接以自定义的GatewayFilterFactory类名称前缀来声明过滤器"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1s"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VLkIdQToJocqItxof3AcW2QInie": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "编写身份校验过滤器，实现GlobalFilter接口。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "Yipld21C8ojRpqxnk3ZcC2mSnGb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下图是网关鉴权的流程图："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "Dt1edlHjwoOc6JxmzSHcCM69n7f": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1.2. 实现网关路由"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PPu0dZ0dNoGDPDxP7dice5wen1f": {
+   "type": "image",
+   "align": "",
+   "src": "cf5f2b0935394f91a1886b94.png",
+   "width": 1034,
+   "height": 442,
+   "caption": {}
+  },
+  "Rxggd3u4CoYxVBxWEKHcertGnNh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "负载均衡：网关从Nacos注册中心获取目标服务的实例列表，通过Spring Cloud LoadBalancer选择一个实例进行请求转发。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "MyebdqpvvoLGHCxSXUXcYks8nGc": {
+   "type": "image",
+   "align": "",
+   "src": "614270b8c54c535308ee1687.webp",
+   "width": 1293,
+   "height": 586,
+   "caption": {}
+  },
+  "SQH4dL28CoxMYQxOXToc8orCneh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够将微服务配置文件在Nacos统一管理"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "GH4edQZOiopX9KxIjqUcZOthnAe": {
+   "type": "image",
+   "align": "",
+   "src": "9d3d6630435c91fb7034508a.webp",
+   "width": 854,
+   "height": 157,
+   "caption": {}
+  },
+  "JFiVdsiVCo5X8NxhFxLcIK0EnoF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Header需要两个参数header和regexp（正则表达式），也可以理解为Key和Value，匹配请求携带信息。"
+   },
+   "runs": {
+    "0": "*0+13*0*1+3*0+1*0*1+5*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NUFNdbVvWoaMS1xDWpYcNuAfnOJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "拿Header举例，Header是根据请求头的内容来控制网关访问的。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "PrYedIwedoYpznxHqQqcwnChnqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Wu20dFr9xokdZjxmKIIcWaVHnVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来使用httpclient插件进行测试，在请求头中添加token再测试，可以正常访问。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "OS4FdJ64PoVIeCxM8SCcyqVgnmg": {
+   "type": "callout",
+   "children": [
+    "FlthdKU1LocFXnx2DhecpzYMnJh",
+    "UVf8dINfjo5DdSxaO4TcptLEnRb",
+    "ZI5LdpXSQoWcBZxBNdOcQGmonTb",
+    "D7Eid1FHboOkDbxR3bUcIBNWnLc",
+    "T4GadmoQBoWS6Lxg1IpcuxKPnsh",
+    "Ip0tdvZN0o2V3fxOOpvcsN2snpu",
+    "G7pCdyAgZoYZ3dxDguGcHelxn0g",
+    "XJDDdhZ3Fo5lKqxmoDKcNaOsnqh"
+   ],
+   "emoji_value": "1f984",
+   "align": "left"
+  },
+  "BmwIdtTq9oiRvkxnFwscSx4Hnfe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.2.2. 内置过滤器"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "GBuLdl6YxourAuxP2TkcoQh8n8f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求：/product/items/page?pageNo=1&pageSize=1  路由到下游的路径是：/items/page?pageNo=1&pageSize=1"
+   },
+   "runs": {
+    "0": "*0+2*0*1+14*0+c*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HCUbdbi2Uorb67xNrwHcYEQHn3c": {
+   "type": "sheet",
+   "sheet": "FLUus1768h0SohtoOfnch0vLnHe_jthEu2"
+  },
+  "Lk5AdgI8zoeqGmxN6KKchdN9nlc": {
+   "type": "image",
+   "align": "left",
+   "src": "b0abfb6f47d5aa68d32997df.png",
+   "width": 363,
+   "height": 238,
+   "caption": {}
+  },
+  "XXqdd8111obcN0xHXFTcmocqnVd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够说出网关鉴权具体的实现步骤"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Dirtdgp92oy61wxDChmcYxNTnlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们的登录是基于JWT来实现的，校验JWT的算法复杂，而且需要用到密钥。如果每个微服务都去做身份校验，这就存在着两大问题："
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "FUJ8dLJrfo5MYFxTktcc7bGwnie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先通过user-service的swagger文档测试登录接口，拿到token，如下图："
+   },
+   "runs": {
+    "0": "*0+4*0*1+c*0+1*0*1+7*0+l"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YsxHd0bSpo0ZxVxyv4GcT8F9nHc": {
+   "type": "image",
+   "align": "",
+   "src": "915d56030639d08a566e1217.webp",
+   "width": 2094,
+   "height": 1550,
+   "caption": {}
+  },
+  "J2SKdZfDGoWdLExiAJAco5UonKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Gateway中内置了很多的GatewayFilter，详情可以参考官方文档：https://docs.spring.io/spring-cloud-gateway/docs/3.1.7/reference/html/#gatewayfilter-factories"
+   },
+   "runs": {
+    "0": "*0*1+7*0+7*0*1+d*0+c*0*2+2m"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "link",
+     "https%3A%2F%2Fdocs.spring.io%2Fspring-cloud-gateway%2Fdocs%2F3.1.7%2Freference%2Fhtml%2F%23gatewayfilter-factories"
+    ]
+   }
+  },
+  "LtHVdZJLvoGef6xnz8xcHj0wnmc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么，该如何实现一个网关过滤器呢？网关过滤器链中的过滤器有两种："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "RwXZdtt15oPbMtxYTbWcCb4anhe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "网关解析token中的用户信息，网关将请求转发到微服务，转发时携带用户信息"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "VtZndoCmIoanSqx73EWcvGU2nDb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "改造网关过滤器，在获取用户信息后保存到请求头，转发到下游微服务"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "AdYkdj7ULoBC68x8yBycwsVynbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关鉴权是指在网关对请求进行身份验证的过程。这个过程确保只有经过授权的用户或设备才能访问特定的服务或资源。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IIHZdkKXgoSze9xk5W0cITevnXv": {
+   "type": "image",
+   "align": "left",
+   "src": "70784f248ce24636e5a43250.webp",
+   "width": 2154,
+   "height": 895,
+   "caption": {}
+  },
+  "JJiKdQTrDo7q5dxUIkYcPNbGn3e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "能够实现商城项目前后端联调"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "FlthdKU1LocFXnx2DhecpzYMnJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如图所示："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LzGGdsqlxojkA0xx7DqcvXyEn4g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "用户登录成功生成token并存储在前端"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "NgWDdvWLGoG8VPxFj2bcmx35n9z": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每个微服务都需要知道JWT的密钥，不安全。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "S1zVdvSnLo7KIMxNuyRcHEW1nDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：为了路径的统一，我们规定所有请求以/product/开头的全部路由到商品服务，"
+   },
+   "runs": {
+    "0": "*0+k*0*1+9*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "A2n8dCR3MoP0d3x2BdZcxd9xn4e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置文件中的一些配置可以抽取出来作为共享配置文件。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "ItnqdiCEyoVr5pxKxkocAolfn4g": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "feign:\n  okhttp:\n    enabled: true # 开启OKHttp功能\n  sentinel:\n    enabled: true # 开启feign对sentinel的支持"
+   },
+   "runs": {
+    "0": "*0|4+1o*0+13"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Agb6dKRMToeKZMxcsU4cMVZ5nYf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "用户在配置中心更新配置信息。 "
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "QdTjdHuSPoq4lOxUepIcLrZwnGe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "cart-service-dev.yaml"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "U92idL7TLobf5gxg1GwcpfPPnMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命名空间的ID: 如果不填会自动生成，非常重要，需要在微服务端配置此命名空间ID。"
+   },
+   "runs": {
+    "0": "*0*1+7*0+c*0*2+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "Eek8d6brQoD9zLxBqqocF3zKnKH": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5. 共享配置"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Ffo8dfgRYoAERFxGYDOcaOZynnN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总的来说，配置中心就是一个统一管理各种应用配置的基础服务组件。"
+   },
+   "runs": {
+    "0": "*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "RqTUdZGcRoRMU8xsCEhcN1rUn2b": {
+   "type": "image",
+   "align": "left",
+   "src": "5f9d3c9941e603f32eeab3dc.webp",
+   "width": 475,
+   "height": 590,
+   "caption": {}
+  },
+  "VH6UdeynPoA0Hhxnut9cSOmZnCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查看nginx.conf中商城门户的虚拟目录配置："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "AnUHdurbyouzpTxRly3cjzZ3nNc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是swagger以及OpenFeign的配置："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "RAFBdUsKboNAhMxcITgcwAR6nmg": {
+   "type": "image",
+   "align": "",
+   "src": "9af78012497214069b468b19.webp",
+   "width": 828,
+   "height": 637,
+   "caption": {}
+  },
+  "V5irdcKHnoO0gmxWB1McZusKnkC": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "application.yaml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "B8XxdZmhgovss5xMU2McfxUknvc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "H5mbdPMtxoOJynxQDqXcfbfIncf": {
+   "type": "image",
+   "align": "left",
+   "src": "fd56465b6eab75dae16bbe70.webp",
+   "width": 756,
+   "height": 706,
+   "caption": {}
+  },
+  "Pl2cd3lkmonm2MxxDu9cKefVnaf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "WQmNd0T5nofnsJx4DKycb4bcnDc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "bootstrap.yaml"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "ZFiddkydBoixL5x3WWTcpL3NnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos 提供web管理控制台如下图，方便进行配置管理，还提供包括配置版本跟踪、金丝雀发布、一键回滚配置以及客户端配置更新状态跟踪在内的一系列开箱即用的配置管理特性，帮助您更安全地在生产环境中管理配置变更和降低配置变更带来的风险。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "NDv1dDxkfotyMWxETCkcC3M4nWg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.3. AI生成代码"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "XeXadfFvUoLE7GxRJkjcSNlTnih": {
+   "type": "callout",
+   "children": [
+    "I3WkdN1FtoH1Ezx3eZxcnyzFn6c",
+    "BLfNd5BdRoC3PmxLFe4cGSLPnJf",
+    "NjSydezFroHHJvxcIILcX4BrnJe",
+    "TXgRdOQJwokMqcxkLHwcWuQBncc"
+   ],
+   "emoji_value": "1f3bc",
+   "align": "left"
+  },
+  "C8ffdiQTYow0ELxQpQtcXHPEnbh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "修改微服务的配置，尽量使用共享配置来统一配置项"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Cf6zdx8XMo1hJGxTsutcsoM7nDg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos配置:"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Na8wdWgGdofctVxLrCsc4xeCnCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "既然已经将配置可以写到nacos中，并且也有了共享配置，那么就可以在所有的微服务中使用他们，并且改造优化之前的配置，下面我们将基于AI来完成。"
+   },
+   "runs": {
+    "0": "*0+1z"
+   },
+   "styles": {}
+  },
+  "RTSxdb0oBolntIxj53bce304nUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "描述：对此命名空间的简要说明。"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "YpAhdkwE2oQcfMxARHvcjy8ynQc": {
+   "type": "image",
+   "align": "",
+   "src": "6049d7aea0867ba320a16c3e.webp",
+   "width": 1767,
+   "height": 490,
+   "caption": {}
+  },
+  "EiGudMM5xoz0MSx1BSAcbLjLn3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Nacos中，命名空间用来进行租户级别的隔离，比如：商城项目和家政项目都可以用同一个nacos去管理配置文件，只要他们把各自的配置文件放在自己的命名空间就可以做到互不影响，通常将命名空间用于不同环境的配置的隔离，例如开发环境、测试环境、生产环境是不同的命名空间。"
+   },
+   "runs": {
+    "0": "*0+3o"
+   },
+   "styles": {}
+  },
+  "LybAdwvUpoC3qexBAomcmJ9PnHh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边我们可以进行前后端联调，前端请求网关，由网关将请求转发到微服务。"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "PAiAdXwieoAWD7x71OMcu7BBn1e": {
+   "type": "image",
+   "align": "",
+   "src": "e7a60b43358ca377b2880ec7.webp",
+   "width": 989,
+   "height": 545,
+   "caption": {}
+  },
+  "WpDydrkxto9t9txQ11TcTCpwn4c": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2.1. 引入依赖"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "KA4Kd4SxFoJFzhxjg0scGmD6nCl": {
+   "type": "image",
+   "align": "",
+   "src": "41349477a4fdcf5879c6a714.webp",
+   "width": 993,
+   "height": 728,
+   "caption": {}
+  },
+  "XWO0dpPgHoW8Glx75ktcqVu5nph": {
+   "type": "image",
+   "align": "",
+   "src": "6c82eb9a17a06db7648a9159.webp",
+   "width": 1483,
+   "height": 938,
+   "caption": {}
+  },
+  "D8LAdHUqJo9qmNx6kIOc6DfVnLd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "点击“创建配置”，填写dataId、group、配置文件等信息。"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "EEoudscLvo4wlCxpJSAcKcqmnNg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application-dev.yaml"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "HRendAew0opke9xiJQac6433nsf": {
+   "type": "image",
+   "align": "",
+   "src": "c1d39a7be966763e1e5886b3.webp",
+   "width": 1698,
+   "height": 715,
+   "caption": {}
+  },
+  "Oz0Zd03N6ou8VjxfxvycdX82nQd": {
+   "type": "image",
+   "align": "",
+   "src": "2854e6acd1d4eb16a728b839.webp",
+   "width": 1089,
+   "height": 519,
+   "caption": {}
+  },
+  "AiLedGFdGo3cxSxfxezcKqCSnCg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "{\n    \"timestamp\": \"2024-10-11T11:43:50.487+00:00\",\n    \"path\": \"/carts\",\n    \"status\": 503,\n    \"error\": \"Service Unavailable\",\n    \"requestId\": \"55b25217-4\"\n}"
+   },
+   "runs": {
+    "0": "*0|6+4f*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "E37HdzAbhoBSWaxvhCxc1uwtnLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库database：可以通过${hm.db.database}来设定，无默认值"
+   },
+   "runs": {
+    "0": "*0*1+b*0+5*0*1+h*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IzlNdwSyAoD6j9xGjkdcHfqYnSd": {
+   "type": "image",
+   "align": "",
+   "src": "5f2a40af83d2f79e1a5136c2.webp",
+   "width": 1998,
+   "height": 756,
+   "caption": {}
+  },
+  "NXg3d3ss7ov5p9xHJEucLNgpnLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端发起的请求都会经过网关再到微服务，由于我们之前编写的过滤器和拦截器功能，微服务可以轻松获取登录用户信息。"
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "PObNdhAPFoxDG1xoKSDcpLMunKc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.4. swagger配置"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "WJkMdqiQXoOW6lxHyIqcnb5Gn1c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关的路由配置因此同样可以基于这个功能实现动态路由功能，无需重启网关即可修改路由配置。"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "AcYsd29HMovXrdx6nP5cpYJsnph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "bootstrap.yaml"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "OZy2dG7mGo3WGPx1FOAciY9snwn": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "group: 配置分组"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "ELCAd2SkYoayfGxOBkqckIjXnkd": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 配置管理"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "MrgPdFYDUoCsEhxZn1YcERLJnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这些问题都可以通过配置中心解决，如下图："
+   },
+   "runs": {
+    "0": "*0+9*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OY42d4sA1oG1soxxLrKcSDfonzc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果在发布配置文件时没有指定命名空间默认使用的是 Nacos 上 自带的Public 这个namespace。"
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "UMNSdNA2LoJVQsxkqN2c1xTYnIh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们需要查看该命名空间是否有购物车服务。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "LVegdMeT6oi8UXxrJdDcgsntnCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述配置中NACOS_ADDR、NACOS_NAMESPACE、GROUP_NAME等参数可以通过启动springboot应用时指定-D进行传入，如果不指定则使用默认值。"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {}
+  },
+  "Wwa1d2ihKonPaexyyfzcug1Xnge": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "  <!--nacos配置管理，包括nacos-client等-->\n  <dependency>\n      <groupId>com.alibaba.cloud</groupId>\n      <artifactId>spring-cloud-starter-alibaba-nacos-config</artifactId>\n  </dependency>\n  <!--读取bootstrap文件-->\n  <dependency>\n      <groupId>org.springframework.cloud</groupId>\n      <artifactId>spring-cloud-starter-bootstrap</artifactId>\n  </dependency>"
+   },
+   "runs": {
+    "0": "*0|9+99*0+f"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HgeYdszoFoVfgoxBSKLcAl7MnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建命名空间：hmallv1.0，表示商城项目1.0环境，如下图："
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "VxPEdpYigodJxLxUQEgc68pgnNJ": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  datasource:\n    url: jdbc:mysql://${hm.db.host:192.168.150.88}:${hm.db.port:3306}/${hm.db.database}?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&serverTimezone=Asia/Shanghai\n    driver-class-name: com.mysql.cj.jdbc.Driver\n    username: ${hm.db.un:root}\n    password: ${hm.db.pw:123}\nmybatis-plus:\n  configuration:\n    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler\n  global-config:\n    db-config:\n      update-strategy: not_null\n      id-type: auto"
+   },
+   "runs": {
+    "0": "*0|c+dr*0+j"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "WuySdg3jEofUWrxjIAacgHENnlc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务远程调用"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "Fb9sdddmlo37rexdU82cGoRBnsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "进入服务列表，找到相应的命名空间，查询该命名空间下的服务，发现是有购物车服务的："
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "HLrbdNwHso4BsaxFdXCcW0Bhnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IUAVdK5QLoMiW2xQHhQccNkfnDf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在cart-service中的resources目录新建一个bootstrap.yaml文件："
+   },
+   "runs": {
+    "0": "*0+u*0*1+e*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LgmMdSUHKoFQCfxgS7XcwY8gngf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们在nacos控制台分别添加这些配置。"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "FWhHdKXN5oxb3lxAD6scDM9anSc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "bootstrap-{profile}.yaml(如果有)"
+   },
+   "runs": {
+    "0": "*0+b*0*1+8*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LCAgd1sQsouG1VxRZOFcEmMinKc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2.3. 测试"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "CPa1dj0taoO9YLxJ0AJcJAgbnsh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos客户端从nacos拉取配置信息需要在微服务提前配置nacos的地址。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "E1gTdaLoHoONlcxza36cEv80nUd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下单的过程中，需要调用商品服务扣减库存，调用购物车服务清理用户购物车。而清理购物车时必须知道当前登录的用户身份。但是，订单服务调用购物车时并没有传递用户信息，购物车服务无法知道当前用户是谁！"
+   },
+   "runs": {
+    "0": "*0+1n*0*1+j*0+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QduMd5TndoTbUyxsot6cXGkMnzd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "file-extension：配置文件扩展名"
+   },
+   "runs": {
+    "0": "*0+m"
+   },
+   "styles": {}
+  },
+  "DYRldJ9mConsVJxBMacc5GbTnvg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "seata:\n  registry: # TC服务注册中心的配置，微服务根据这些信息去注册中心获取tc服务地址\n    type: nacos # 注册中心类型 nacos\n    nacos:\n      server-addr: 192.168.150.88:8848 # nacos地址\n      username: nacos\n      password: nacos\n      namespace: \"\" # namespace，默认为空\n      group: SEATA_GROUP # 分组，默认是DEFAULT_GROUP\n      application: seata-server # seata服务名称\n  tx-service-group: hmall # 事务组名称\n  service:\n    vgroup-mapping: # 事务组与tc集群的映射关系\n      hmall: \"default\""
+   },
+   "runs": {
+    "0": "*0|d+b4*0+m"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "OwOMd3O21osgbKxXrQ0cfWTbnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Namespace：命名空间"
+   },
+   "runs": {
+    "0": "*0*1+e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Y9TYd5A90o6jd3xHh4Gckh6bn9g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意这里的jdbc的相关参数并没有写死，例如："
+   },
+   "runs": {
+    "0": "*0+5*0*1+4*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Qy46dWI5aozrpTxKxB5c6zAjn6f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "api-rule-resources：同时允许用户利用${hm.swagger.package}来覆盖。"
+   },
+   "runs": {
+    "0": "*0*1+i*0+9*0*1+l*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Zvundr9jloh0zSxPVRacNQQxnQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "本地配置和nacos配置是一起加载的，nacos的配置文件优先级更高，对于相同的配置项nacos中的配置会覆盖本地的配置。"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "BXqWdaqaDo3MFWxdkVUcn7N3nWj": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos通过namespace、group、dataid去定位一个配置文件，下图是nacos的数据模型："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "EhWWd3gsPorQpgx0XWccMxI5npb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务之间调用是基于OpenFeign来实现的，在进行OpenFeign调用时可以将用户信息放在http头中传递，如下图："
+   },
+   "runs": {
+    "0": "*0+a*0*1+9*0+8*0*1+9*0+c*0*1+4*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HK6bdS4tOo5RhNxPYS8cZjxXnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：购物车服务，在生产环境中部署了三个服务实例（每个实例是一个docker容器），如果要修改购物车服务的配置文件需要去三个实例上依次修改配置文件，非常麻烦。"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  },
+  "I3WkdN1FtoH1Ezx3eZxcnyzFn6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dataId：配置文件的id，每个配置文件的唯一标识。"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "O1nQdZQVtofdTrxq9WlcFFS6nJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Service: 表示服务，nacos既可以是配置中心也可以是服务注册中心，微服务上报服务地址到nacos服务注册中心，具体也是上报到nacos具体的命名空间下。"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "OFDkdVN10oLUVAxXMUJcLdPSn3d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以把微服务共享的配置抽取到Nacos中统一管理，这样就不需要每个微服务都重复配置了。"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "GWh0dA0tzorXJ7xI8vfcxBAbnAf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "5",
+   "align": "",
+   "text": {
+    "0": "扩展配置文件(如果有)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AITJd3FyLoaoKHxQJQfcWV9bnwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在resources下创建一个备份目录backup，将原来的配置文件复制到backup目录下进行备份。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "BRuxdc5XAon2CTxqjPLcob1sn9a": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  cloud:\n    sentinel:\n      transport:\n        dashboard: 192.168.150.88:8858\n        client-ip: 192.168.150.1\n      http-method-specify: true # 开启请求方式前缀可根据http请求方法区分簇点链路"
+   },
+   "runs": {
+    "0": "*0|6+3c*0+1n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "HhSLdiFAaotd1Cx9pbrc5OtGnIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务注册、发现"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "HwDnd9Svzo5Mg3xM6GKcKgEtn4b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/gGBte2ch"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FgGBte2ch"
+    ]
+   }
+  },
+  "KUHndmkWMo4edNxwihGcZPKknOf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是统一的feign配置，命名为shared-feign.yaml，配置内容如下："
+   },
+   "runs": {
+    "0": "*0+h*0*1+h*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CzxDd5iHooYeUixJEK4c3okjnLr": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其中详细的配置如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NKijdzVKJorLTQx78plcArgenBg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "{spring.application.name}.yaml "
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "QVx3ddKTzoW7xJxg6g0cuYmnnTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SkZndESDPoHewAxm7jfcDHr4nUc": {
+   "type": "callout",
+   "children": [
+    "Cq3Od9sU7oGfiFxYLxzcooiAnYc",
+    "C8ffdiQTYow0ELxQpQtcXHPEnbh",
+    "UlMKd1vy4oxtE3xadZCc62eYn3g",
+    "TE1bdp5xiopIQjxHQKCc0OVinrf",
+    "VdUZdiKAxoF7K3xWSwGcwjSnndb"
+   ],
+   "emoji_value": "1f381",
+   "align": "left"
+  },
+  "KHFKd4LRUofhlDxXtAfcTJM0nWc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先是jdbc相关配置，在配置管理->配置列表中先切换到具体的命名空间，点击创建配置。"
+   },
+   "runs": {
+    "0": "*0+d*0*1+4*0+2*0*1+4*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LrxudRgJZo0DSRxECfIcirK3nxh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "微服务的配置文件中有大量重复的配置，维护成本高。"
+   },
+   "runs": {
+    "0": "*0+o"
+   },
+   "styles": {}
+  },
+  "NnWAdEZq6olKVtxtxoycSPWbnHd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果购物车服务设置spring.profile.active=dev则会加载下边的配置文件："
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "QtWedqHk3ovgQBxp23ZcJFJWnqh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "nacos客户端拉取配置，会拉取以下名称的配置文件："
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "LO5ddcqxRov2YMxyQalcScktnng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "前端请求 /api/items/1 → nginx 重写为 /items/1 → 转发到 gateway /items/1，所以就能访问通："
+   },
+   "runs": {
+    "0": "*0+5*0*1+c*0+d*0*1+8*0+f*0*1+8*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OI9KdDS1ZoDI8YxfYtocHMMdnCh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库ip：通过${hm.db.host:192.168.150.88}配置了默认值为192.168.150.88，同时允许通过${hm.db.host}来覆盖默认值"
+   },
+   "runs": {
+    "0": "*0*1+5*0+3*0*1+s*0+7*0*1+e*0+7*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OIzBdQ71Soe0noxYQCwcTYvmnfe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下一步我们在nacos上发布购物车服务的配置。"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "Oxqtdt9nWoJLb2xgLJbcckGWnpb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.1. 分析"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "PsIhdAGcuowhhIxYh28cXxa2nng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "遇到这种情况我们要查看nacos，看购物车服务是否在nacos注册成功。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "YjhVdQ2E5o0X59x6hu3cpH9pnJf": {
+   "type": "image",
+   "align": "left",
+   "src": "d8989bbd7a80cb28b51595a5.webp",
+   "width": 2366,
+   "height": 890,
+   "caption": {}
+  },
+  "FXWWdEzfroKf9XxALqjcRXMHnSf": {
+   "type": "image",
+   "align": "",
+   "src": "2ee9e007c56b50538478e662.webp",
+   "width": 989,
+   "height": 685,
+   "caption": {}
+  },
+  "GAITd37OBos9HIx4GNCcEkuMnKc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1.2. 发布配置"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "JWrOdzD78o7LtPxwowjc5AE4nKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "微服务存在大量的配置文件，每个微服务会部署多个服务实例，如果配置文件要修改则需要去每个微服务实例上修改，维护成本非常高。"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "SBfsdKKsQouma1xTxJccqE1vnqh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1.1. 创建命名空间"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "UrEkdebvyo0kFRxUD2ecjHfbnOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dataId为 spring.application.name- {profile}.${file-extension:yaml}"
+   },
+   "runs": {
+    "0": "*0+8*0*1+n*0+2*0*2+w"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(222,224,227,0.8)"
+    ]
+   }
+  },
+  "WLqwd9DsNoow5ZxyLFpcszNanRb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置文件在nacos发布后下一步微服务就可以从nacos拉取配置。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "ClI6dP04poeGO4xI3sGcaq9qn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将application.yaml配置文件中的内容拷贝到下图配置内容栏，将application.yaml文件中原有内容删除。"
+   },
+   "runs": {
+    "0": "*0+1*0*1+g*0+k*0*1+g*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JX48dYubFoDXX9xQ1ZUclk18nba": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "{spring.application.name}-{profile}.yaml (如果有)"
+   },
+   "runs": {
+    "0": "*0+r*0*1+8*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "RXzvd61YJoZ72OxJre5cwcgEnQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示词："
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "BLfNd5BdRoC3PmxLFe4cGSLPnJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dataId包括三部分：服务名称、profile(可没有)、文件扩展名"
+   },
+   "runs": {
+    "0": "*0+h*0*1+7*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IfTBdAVL7oOdW4xrMRYcxKfAnjh": {
+   "type": "image",
+   "align": "",
+   "src": "b61364260ea6abcc15d2f69d.webp",
+   "width": 1792,
+   "height": 966,
+   "caption": {}
+  },
+  "MUnMdZafuoy96rxShsycL2WEn8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到目前为止我们已经解决了微服务相关的几个问题："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "W2DMde1g8o7raFxNdJJcCKrGnNc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.7. Sentinel配置"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "B0G5dDxtOoA4ikxluK1clDzinsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务的配置统一交给Nacos保存和管理，在Nacos控制台修改配置后，Nacos会将配置变更推送给相关的微服务，并且无需重启即可生效，实现配置热更新。"
+   },
+   "runs": {
+    "0": "*0+24"
+   },
+   "styles": {}
+  },
+  "I1jqdWA5uoEgPMxENlFcjKDJnSh": {
+   "type": "image",
+   "align": "",
+   "src": "29d3b7c11250e6d7bb86a137.webp",
+   "width": 898,
+   "height": 883,
+   "caption": {}
+  },
+  "NB4ud9t14oJPRFxAYFqczTq9n6c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在nacos发布配置时我们设置了namespace命名空间、group、dataid等信息，其中namespace是用作数据隔离，group是对数据进一步分组。"
+   },
+   "runs": {
+    "0": "*0+28"
+   },
+   "styles": {}
+  },
+  "OXGvdEjhMoqzaexWpZwc2Qglnnh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TtYzd0qrpoGlvixlLticx9D4nMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第二步：给AI发布任务"
+   },
+   "runs": {
+    "0": "*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "LckJdtwZfoikpdxDQ7VcRLTSn8e": {
+   "type": "image",
+   "align": "",
+   "src": "5c67731c325d70587eb575e4.webp",
+   "width": 929,
+   "height": 351,
+   "caption": {}
+  },
+  "LsbcdAOXaoIiYMxeU1RcnWrOneN": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "功能测试，查看购物车接口，正常显示："
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "SV1YdrEeuo8JQOx2BTdcx4Blngb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一配置seata，命名为shared-seata.yaml内容如下："
+   },
+   "runs": {
+    "0": "*0+d*0*1+h*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "YYhkdXAlaoFol9xdOsfce7bXn4b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "email：联系人邮箱，我们用了${hm.swagger.email:yjy@itcast.cn}，默认值是yjy@itcast.cn，同时允许用户利用${hm.swagger.email}来覆盖。"
+   },
+   "runs": {
+    "0": "*0*1+5*0+b*0*1+x*0+5*0*1+d*0+9*0*1+j*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XtjRdcbuhoPNFyx5l91cpRBznDe": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.3. 日志配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "AD3Oddus8ofq2gxwfFQcXZBYnif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是日志配置："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "DIpadSXNbonCRixiAhgcitHAnve": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Service Unavailable：说明从nacos没有找到可用的服务。"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "MJpXdVWIloLMYxx8h0AcAqWQn1d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建成功如下图："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "NE3CdAHtwoO6jsxCP5rcmqQ4nbc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6. Feign接口传递用户"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "NLFPdJvJhoBBGfxJzdVceAGjnyd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "cart-service.yaml"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "P0R7dk6oPo2oZQxsW0McyKvcnpf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos 中的一组配置集，是组织配置的维度之一。通过一个有意义的字符串（如 Buy 或 Trade ）对配置集进行分组，从而区分 Data ID 相同的配置集。比如：把数据库相关的配置划分为一个组，把一些公共配置划分为一个组。在没有明确指定 group的情况下默认使用的是 DEFAULT_GROUP（通常都采用默认分组）。"
+   },
+   "runs": {
+    "0": "*0+4j"
+   },
+   "styles": {}
+  },
+  "BVjwdfUeUou0Aux5FAuc3nCvnDc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.3. nacos数据模型"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "LOiddetpPoWFWLxoFDYcb7HRnif": {
+   "type": "callout",
+   "children": [
+    "QtWedqHk3ovgQBxp23ZcJFJWnqh",
+    "JC77dNbyUoVuEKxtNGLcDjKknnb",
+    "UrEkdebvyo0kFRxUD2ecjHfbnOd",
+    "YW5idlbAjo6qDCxBJ9EckybQnah",
+    "NnWAdEZq6olKVtxtxoycSPWbnHd",
+    "NLFPdJvJhoBBGfxJzdVceAGjnyd",
+    "QdTjdHuSPoq4lOxUepIcLrZwnGe"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "O47FdJlr0oNU4wxSGd7ch653nVf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "借助Feign中提供的一个拦截器接口：feign.RequestInterceptor可以实现Feign拦截器"
+   },
+   "runs": {
+    "0": "*0+j*0*1+o*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XDZBdH7FooHtGyxRGGwcmwU6nYd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.2. 数据库配置"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "C931dzxVRoXemixaiy9cNP4cnHc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "title：接口文档标题，我们用了${hm.swagger.title}来代替，将来可以有用户手动指定"
+   },
+   "runs": {
+    "0": "*0*1+5*0+c*0*1+j*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "CZafdQw3joO7IoxBK0ccuBEKnhc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：关于数据库链接的配置、日志的配置等在每个微服务中配置内容基本一样，如果要修改它们的内容需要修改每个微服务的配置文件，非常麻烦。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "OKJNd61BcorqK9xYcpVcQaYlnXe": {
+   "type": "image",
+   "align": "",
+   "src": "fe954dd2f5d2c824af38f327.webp",
+   "width": 1188,
+   "height": 648,
+   "caption": {}
+  },
+  "SrUQdwxDWoh1KLxLIOYcmBXVn7c": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.1. 发布配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "UrQUdJM2BoG1LzxkTjucIv3HnLu": {
+   "type": "image",
+   "align": "",
+   "src": "b465b94fedaef9ddda56fa6b.webp",
+   "width": 989,
+   "height": 685,
+   "caption": {}
+  },
+  "XN07d5Q2NorTCOxf3EvcshkZnQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在请求到网关，网关从它所在的命名空间拉取购物车服务实例，所以网关和购物车服务必须在同一个命名空间。"
+   },
+   "runs": {
+    "0": "*0+t*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "NJuudgpaXovUWdxbZsZcMAA4nub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "读取nacos中，命名空间（7bccccdc-36d8-41b3-9e7c-13cc9a7c7185）下所有配置文件内容"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "VIuTd4vPvo0W9wxeMVZcCPVKnie": {
+   "type": "image",
+   "align": "",
+   "src": "833267da6594f4a13569bb8c.webp",
+   "width": 1241,
+   "height": 574,
+   "caption": {}
+  },
+  "VYiPdlvfmoJHl7xKNIBcaIHGnxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DataId表示配置集id，一组配置项的集合称为配置集，配置项就是配置文件中的配置项目，一个配置文件通常就是一个配置集，例如，商城项目的数据库配置在mysql-config.yml中，mysql-config.yml就是一个配置集。"
+   },
+   "runs": {
+    "0": "*0+38"
+   },
+   "styles": {}
+  },
+  "WIicdH3E0oUS7BxMoYOc2pV4nGw": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "比如：商城项目的配置文件在nacos中管理，我们在nacos中创建的命名空间为：hmall_dev、hmall_pro、hmall_test，分别表示商城项目开发环境、生产环境、测试环境。"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "NvV7dFJx9otAGLxovnncOZZ0nDc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "启动购物车服务设置spring.profiles.active=dev按如下顺序加载配置文件："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "SbNUdyghvoOtCExCbpfcSpC3nph": {
+   "type": "image",
+   "align": "left",
+   "src": "d60a67181896fd6e1276dafb.png",
+   "width": 979,
+   "height": 767,
+   "caption": {}
+  },
+  "WbOIduebfofFlmxrdgVcEIvBn7c": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "@hmall-micro\\ \n所有的微服务，都使用nacos的这个命名空间：7bccccdc-36d8-41b3-9e7c-13cc9a7c7185"
+   },
+   "runs": {
+    "0": "*0|1+f*0+1n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KM32dQ0o9oAlHPx7Hi6cHHc7nth": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "微服务的配置文件全部放在配置中心管理"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "NzuUdNOJvocgb8x1hIec9JVxnYC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "到目前为止我们将商城项目使用Spring Cloud Alibaba微服务框架开发完成了以下成果："
+   },
+   "runs": {
+    "0": "*0+e*0*1+k*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OAqxdQ63GoYlHzxTqqec90L7nZg": {
+   "type": "callout",
+   "children": [
+    "OEykd1PFZoehhzxb1W0czVlfncf",
+    "NJuudgpaXovUWdxbZsZcMAA4nub"
+   ],
+   "emoji_value": "1f685",
+   "align": "left"
+  },
+  "An8PdPUQHouMGqx7Kdvcpf9en7c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "测试时报错："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "FjAZdGotCoPmMzxzvRrcwgKbnl0": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2. 拉取配置"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "TbJ9dP5q1oSOlQxCMG1cxtbmn4c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "group: 配置分组或服务分组"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EMVUdO64pogXIOxVovTcI9yUnyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "application.yaml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "FHuNdJl7doZ21Mxiby7cx10DnHe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "MhyCd5tW4ozC9LxhgftcgCQOnyh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "EUy6dinxioVJeuxbdL6c7SHnnpb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们拿配置管理来说明它的数据模型。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "NSSDdiUsCoiDyzxHoWdcdgM3nHb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "共享配置文件(如果有)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "PyK0dp2w1oWZ43xe1OSc3hxmnab": {
+   "type": "callout",
+   "children": [
+    "LuoXduIAFoWCJZxlZw2cr1lgnuh",
+    "GYNtdEaMModtDmx8vxocaaqBn6f"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "JjfOddIVxoFfd2xYnOxcnzTfnwh": {
+   "type": "image",
+   "align": "",
+   "src": "b8c7da92ae27618bc81c01f3.webp",
+   "width": 989,
+   "height": 535,
+   "caption": {}
+  },
+  "QXnZdjhdWo7TSLxRdW5c9DXon3b": {
+   "type": "image",
+   "align": "",
+   "src": "105ac4982d3dd998e47732bf.webp",
+   "width": 1001,
+   "height": 474,
+   "caption": {}
+  },
+  "UwUnd0hGLozUnhxGRhucAmKDnLg": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "knife4j:\n  enable: true\n  openapi:\n    title: ${hm.swagger.title:黑马商城接口文档}\n    description: ${hm.swagger.description:黑马商城接口文档}\n    email: ${hm.swagger.email:yjy@itcast.cn}\n    url: https://www.itcast.cn\n    version: v1.0.0\n    group:\n      default:\n        group-name: default\n        api-rule: package\n        api-rule-resources:\n          - ${hm.swagger.package}"
+   },
+   "runs": {
+    "0": "*0|d+97*0+x"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "XBnFdsZoVo7ZUBxpaKDcJSkxnsf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.5. feign配置"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Bkr0dWT2poIV8ex8b0scKSe6nPc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Nacos不仅仅是注册中心还是配置中心，nacos可以对微服务的配置文件进行统一管理。我们项目的注册中心使用的是nacos，引入其它配置中心会增加成本，所以我们使用nacos作为配置中心。"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "HwQBd0Tmfojt1Sx91Dic6CXPn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "IB57dW5QWopClXxBSA1cGew8nDe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们引入nacos之后微服务的配置文件可以在nacos上统一管理，并且也引入了bootstrap.yml文件，此时不同的配置文件它们的优先级不同，配置文件的优先级如下:"
+   },
+   "runs": {
+    "0": "*0+4*0*1+5*0+d*0*1+5*0+c*0*1+d*0+w"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JN8Bd9fcPoVjDPxzBa6c2ULrnRc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.8. AI改造项目配置"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "NjSydezFroHHJvxcIILcX4BrnJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例：cart-service-dev.yaml 、cart-service.yaml "
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "CLqDdUw2JoT002xQ5zJcudF3nsd": {
+   "type": "divider"
+  },
+  "G1STdIfElokrzExckBNc5pILnrd": {
+   "type": "callout",
+   "children": [
+    "Z96CdIW64oB6dlxELaocTvyhnNe",
+    "QaYbd9V1joSqNjxrY3Gcs7Bpnwb",
+    "QduMd5TndoTbUyxsot6cXGkMnzd",
+    "TjHjdLuRMoLOoixFmBLc7Cg6n0b",
+    "OZy2dG7mGo3WGPx1FOAciY9snwn",
+    "LVegdMeT6oi8UXxrJdDcgsntnCb"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "KL3CdN8CXoda8kxnkXgc8jHannh": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "微服务从配置中心获取最新的配置信息。"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "ZcsrdKUyDomp2vxL1Fnc7BTwnKc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "具体谁去拉取配置信息呢？由nacos-client客户端程序，在cart-service模块引入依赖："
+   },
+   "runs": {
+    "0": "*0+d*0*1+c*0+7*0*1+c*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GTHidpSlboR8ZSxgpLOcA42vnke": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库配置命名为shared-jdbc.yaml，配置内容如下："
+   },
+   "runs": {
+    "0": "*0+8*0*1+g*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JC77dNbyUoVuEKxtNGLcDjKknnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dataId 为 spring.application.name. {file-extension:yaml}"
+   },
+   "runs": {
+    "0": "*0+9*0*1+n*0+2*0*2+l"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(222,224,227,0.8)"
+    ]
+   }
+  },
+  "TXgRdOQJwokMqcxkLHwcWuQBncc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "group: 是配置文件的分组，比如：把数据库相关的配置划分为一个组，把一些公共配置划分为一个组。默认分组为DEFAULT_GROUP。"
+   },
+   "runs": {
+    "0": "*0+1w"
+   },
+   "styles": {}
+  },
+  "VdcOdeLENoKIZZxF3bfciUU2nMd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面，我们将通过AI进行修改，将所有的微服务都注册到hmallv1.0命名空间下。"
+   },
+   "runs": {
+    "0": "*0+q*0*1+9*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Cq3Od9sU7oGfiFxYLxzcooiAnYc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "任务："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "T83wdeTY4ofaLLxD2ATcO947nnf": {
+   "type": "callout",
+   "children": [
+    "Qa8BdG4DroTHdQxSTMvcaek0nug",
+    "KM32dQ0o9oAlHPx7Hi6cHHc7nth",
+    "Agb6dKRMToeKZMxcsU4cMVZ5nYf",
+    "KL3CdN8CXoda8kxnkXgc8jHannh",
+    "Ffo8dfgRYoAERFxGYDOcaOZynnN"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "T46fdK8mfoGAclxHpD0cgobbnjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI读到了："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "TbPadwZCBoG61gxulgXcGjRIn5b": {
+   "type": "callout",
+   "children": [
+    "OXGvdEjhMoqzaexWpZwc2Qglnnh",
+    "NvV7dFJx9otAGLxovnncOZZ0nDc",
+    "AcYsd29HMovXrdx6nP5cpYJsnph",
+    "EMVUdO64pogXIOxVovTcI9yUnyf",
+    "EEoudscLvo4wlCxpJSAcKcqmnNg",
+    "JIwEdx9bIoOqSoxcTMecZW3onMS"
+   ],
+   "emoji_value": "1f330",
+   "align": "left"
+  },
+  "HCtddpnXSoPHjrxnexUcZcicnuc": {
+   "type": "image",
+   "align": "",
+   "src": "f05a1e23e02389809a665f93.webp",
+   "width": 1269,
+   "height": 705,
+   "caption": {}
+  },
+  "NQYgdprosoOxhixPOH8c7CWmnqd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是统一的swagger配置，命名为shared-swagger.yaml，配置内容如下："
+   },
+   "runs": {
+    "0": "*0+6*0*1+7*0+6*0*1+j*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "R6LYdYMuRo29iWxWRjqcQkdZnLR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AI对话记录：https://opncd.ai/share/lwIA0bCt"
+   },
+   "runs": {
+    "0": "*0+7*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2FlwIA0bCt"
+    ]
+   }
+  },
+  "WEoVd1E9WoANZAxfQgrcMoDSnRy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：命名空间 id 要根据自己nacos上具体的命名空间ID去填写，不要抄讲义的。"
+   },
+   "runs": {
+    "0": "*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgb(255,233,40)"
+    ]
+   }
+  },
+  "MyKfdUKqhoJ3kuxJJhfcpCl6nCb": {
+   "type": "image",
+   "align": "",
+   "src": "4e86c8b8c32ab0df19efa0ce.webp",
+   "width": 1425,
+   "height": 891,
+   "caption": {}
+  },
+  "WCfpd5YFroBjudxz03EcOXEGnJc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "部署了网关并实现了网关路由、网关鉴权。"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "EAxTdIwiIoNuYJxItkTcikYpntf": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.6. seata配置"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "EEc6dd9apobAy9xZDZjcE1SenVe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@hmall-micro\\ \n编写一个OpenFeign拦截器，如果从UserContext能获取到用户id，就通过请求头传递到下游微服务"
+   },
+   "runs": {
+    "0": "*0|1+f*0+1i"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FzPjdy0QioiFlexHMMUcdE9rnEb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在购物车工程引入下边的依赖："
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "IwO0dwilno24fNxqNrZcNz6pngd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "网关鉴权怎么实现的？"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "L2JzdR75QoWTZmx8O9LcFneqnJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内容如下："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "LuoXduIAFoWCJZxlZw2cr1lgnuh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "为什么要在bootstrap.yaml中配置nacos的地址呢？"
+   },
+   "runs": {
+    "0": "*0+5*0*1+e*0+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GYNtdEaMModtDmx8vxocaaqBn6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "SpringCloud在初始化上下文的时候会先读取一个名为bootstrap.yaml(或者bootstrap.properties)的文件，如果我们将nacos地址配置到bootstrap.yaml中，那么在项目引导阶段就可以读取nacos中的配置了。"
+   },
+   "runs": {
+    "0": "*0*1+b*0+i*0*1+e*0+3*0*1+k*0+k*0*1+e*0+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "J2GGd3EchoSU4jxsdbRcwDwRnKb": {
+   "type": "image",
+   "align": "",
+   "src": "1a265f2e1be880753f5bb11f.webp",
+   "width": 989,
+   "height": 494,
+   "caption": {}
+  },
+  "VhT1dWZK8oYiUMx9y8mcKIPNnef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们切换到刚才创建的命名空间："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "WwQ8dDpgooP17Zxhr0Pc1kSUnwe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "实现远程调用、服务保护"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "XwWbdaOEjozu6bxjmsrcB0qbnqg": {
+   "type": "divider"
+  },
+  "FVzPd9PQ7oi2Qvx9ZPoch3JVncd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但有些业务是比较复杂的，请求到达微服务后还需要调用其它多个微服务。比如下单业务，流程如下："
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "K39YdrkEFomEJBxAKPscOE5Zn8G": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.1. 问题描述"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "NKeadzHaRo2Fq3xlf6JctYzjndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在弹出的表单中填写信息："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "SRKZdbKxXoAmwJxm5awcMjQhnhg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命名空间用于隔离不同的项目或环境（开发、测试、生产）"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "YW5idlbAjo6qDCxBJ9EckybQnah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "举例："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "GhXZd68gloP5MLxsxtOc3hlznUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意，这里的swagger相关配置我们没有写死，例如："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "HQ1qdbA2BoJlf6xz9oScwMZBnue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时购物车服务的配置文件如下："
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "Is23d7bdxo6zv2xNLq0c3I5PnWd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public interface RequestInterceptor {\n\n    /**\n   * Called for every request. \n   * Add data using methods on the supplied {@link RequestTemplate}.\n   */\n    void apply(RequestTemplate template);\n}"
+   },
+   "runs": {
+    "0": "*0|7+5g*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "JjT5dutmqoGiGpxb7Luc1Y5MnTd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "application-{profile}.yaml(如果有)"
+   },
+   "runs": {
+    "0": "*0+d*0*1+8*0+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "KTzCdLo71oKwFTxCJDOcGBucnRe": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "logging:\n  level:\n    com.hmall: debug\n  pattern:\n    dateformat: HH:mm:ss:SSS\n  file:\n    path: \"logs/${spring.application.name}\""
+   },
+   "runs": {
+    "0": "*0|6+2f*0+17"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "Aqlhdam5doHM6oxvFONca7K4nCe": {
+   "type": "image",
+   "align": "left",
+   "src": "50a474b0ab523dab8c7d4ce7.webp",
+   "width": 462,
+   "height": 627,
+   "caption": {}
+  },
+  "BtpAdLnlyoO3CtxdhE6cRXyUnad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Application 配置：(本地配置)"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "FjzcdWNo0orjhMxeVvQc3y8Rnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "dataId/service："
+   },
+   "runs": {
+    "0": "*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Qa8BdG4DroTHdQxSTMvcaek0nug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "配置中心的服务流程如下： "
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "RFUCdzk3Fop06Oxsfi4cXVixngh": {
+   "type": "image",
+   "align": "",
+   "src": "902fea9a3ef7c7f817ab9999.webp",
+   "width": 989,
+   "height": 494,
+   "caption": {}
+  },
+  "Z88ndcQd0ow1SJx98GOcAhJynle": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先创建命名空间。"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "ByJddJjkvon20oxbKOBcVRAunSe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.4. 配置文件加载顺序"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "CC6DdgRWioyt69x8tYscBl2ynLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在resources下创建一个配置文件：bootstrap.yaml，在此配置文件中配置nacos的地址，以及命名空间等信息，应用根据此配置从nacos拉取配置文件。"
+   },
+   "runs": {
+    "0": "*0+k*0*1+e*0+1d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UipldbUWroVzK7xbIMcc6iAJnjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "购物车服务将注册到7bccccdc-36d8-41b3-9e7c-13cc9a7c7185命名空间（在没有设置NACOS_NAMESPACE变量的前提下）。"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "KdB1dimFgoADGvxiUQkcwZswnhg": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 商城微服务前后端联调"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "UhlcdWAESoaYU8xAQdxc19yJnbe": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.7. 面试题"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "Uj3Idu87moBHbYxQEe9cA18Pn2b": {
+   "type": "callout",
+   "children": [
+    "GhXZd68gloP5MLxsxtOc3hlznUg",
+    "C931dzxVRoXemixaiy9cNP4cnHc",
+    "YYhkdXAlaoFol9xdOsfce7bXn4b",
+    "Qy46dWI5aozrpTxKxB5c6zAjn6f"
+   ],
+   "emoji_value": "1f435",
+   "align": "left"
+  },
+  "BBHZdhfVtoAADxx4KOXcT2zLnoh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.1. 认识配置中心"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "EB4hd1wKLoTxk7x9hqXcM3a9nch": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第一步：验证AI是否能读取到nacos的配置文件内容，如果能读取到就好操作了，如果不能，就需要手动把文件喂给AI"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "Gj57d15LmoMyl5xQVoSc12EpnZg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务登录用户信息传递"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "I1ywd7xqqoamEwx5ryScI2WsnDd": {
+   "type": "image",
+   "align": "",
+   "src": "6d63940dfb7ed4cf445644a4.png",
+   "width": 1006,
+   "height": 124,
+   "caption": {}
+  },
+  "OEykd1PFZoehhzxb1W0czVlfncf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@hmall-micro\\ "
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "Wbg0d1A1ooWmdxx2N7gcep5tnEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务请求路由、负载均衡"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "JOUzdcLiOoBhsXx29jLcvj9onff": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Bootstrap 配置：(本地配置)"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "Qd4Mde2EyoGKt0xQ7QAcElwsnhc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "spring:\n  application:\n    name: cart-service # 服务名称\n  profiles:\n    active: dev\n  cloud:\n    nacos:\n      server-addr: ${NACOS_ADDR:192.168.150.88:8848} # nacos地址\n      username: nacos # 用户名\n      password: nacos # 密码\n      discovery:  #注册中心\n        ip: 192.168.150.1 # 本服务所在机器的ip地址\n        namespace: ${NACOS_NAMESPACE:7bccccdc-36d8-41b3-9e7c-13cc9a7c7185}  #命名空间\n      config:   #配置中心\n        file-extension: yaml # 文件后缀名\n        namespace: ${NACOS_NAMESPACE:7bccccdc-36d8-41b3-9e7c-13cc9a7c7185}  #命名空间\n        group: ${GROUP_NAME:DEFAULT_GROUP}    # 配置分组"
+   },
+   "runs": {
+    "0": "*0|g+e3*0+1g"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "TE1bdp5xiopIQjxHQKCc0OVinrf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "nacos中的 cart-service-dev.yaml 也需要改造"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "MM5Td4MNNoCJlWxtRnPcoaILnOc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2.2.2. 创建bootstrap.yaml"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "PV00d1FelowVa5xHS5ocS5r2neb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "以cart-service为例，我们看看有哪些配置是重复的，可以抽取的："
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "QaYbd9V1joSqNjxrY3Gcs7Bpnwb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "spring.cloud.nacos.config: 配置中心的相关配置。"
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "En5ddqm7ooGuQcxvw4zcNwk6nse": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边启动购物车服务，启动成功，访问查询购物车接口，我们直接使用浏览器进行测试。"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "JzbudoMyfoxUEqxc0NMcSbdxnSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "然后是统一的日志配置，命名为shared-log.yaml，配置内容如下："
+   },
+   "runs": {
+    "0": "*0+e*0*1+f*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "OivKd2dwVotfxYxP0XWc3pIwnbh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.2. 快速入门"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "RrzcdUqijoXpfQxZhrHcDmJAnOc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "数据库端口：通过${hm.db.port:3306}配置了默认值为3306，同时允许通过${hm.db.port}来覆盖默认值"
+   },
+   "runs": {
+    "0": "*0*1+5*0+3*0*1+i*0+7*0*1+4*0+7*0*1+d*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "UlMKd1vy4oxtE3xadZCc62eYn3g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "把每个微服务不同的配置，都保存到nacos中，参考购物车微服务的配置"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "Z96CdIW64oB6dlxELaocTvyhnNe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "spring.cloud.nacos.discovery：配置服务注册中心相关的配置，在discovery配置的namespace表示服务注册到此命名空间下，通常服务注册的命名空间和配置文件的命名空间一致。"
+   },
+   "runs": {
+    "0": "*0+2v"
+   },
+   "styles": {}
+  },
+  "CU9Qdu0ELodcAOxmSYrckMvpnad": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "发布成功如下图："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "ITOAdp9O2oONGYx55uPc3LQQnCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "命名空间名：起一个辨识度高的名称。"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "JIwEdx9bIoOqSoxcTMecZW3onMS": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "cart-service-dev.yaml"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "NsMzd4yPDouDBWxUmB7cfWSHn7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "现在依然还有一个重要的问题需要解决，就是配置管理："
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "UdNkdInBfodkOhx2d4DcyAi8nOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "HAzkd61ELozbWZxMUSsc8Hain6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "统一配置sentinel，命名为shared-sentinel.yaml,内容如下："
+   },
+   "runs": {
+    "0": "*0+g*0*1+k*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "MzC9dYGJVoKcwqxkYQic8ge3nud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "目前我们实现了nacos注册中心、nacos配置中心，在注册中心nacos去管理各个微服务实例的信息，在配置中心nacos去管理各个微服务的配置文件，nacos是如何去管理这些数据呢？它是如何做到多用户使用且数据隔离呢？本节讲解nacos的领域模型。"
+   },
+   "runs": {
+    "0": "*0+3h"
+   },
+   "styles": {}
+  },
+  "P3htdcuYao7VrXx7GmnchXLonva": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "其他功能，同学们自行测试。"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "TjHjdLuRMoLOoixFmBLc7Cg6n0b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "namespace：配置文件存放的命名空间"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "KpX6dwLHloGsadxU1n1csAbqn9g": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2.6.2. OpenFeign拦截器"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "O0Kbdcik6otkQRxmqY0cOxrUnXg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先是jdbc相关配置："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "E8fPdjZEEoq676xynNscVHaznNc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "完成了商品服务、购物车服务、交易服务、用户服务、支付服务、网关服务的开发"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "DU21dl8qKo3IUJxqfHbcQTV3nsf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下边重启购物车服务 进行测试，测试购物车接口是否可以正常访问。"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "LmRldVxQCoL1dtxaXlRcKl8SnYe": {
+   "type": "image",
+   "align": "",
+   "src": "cb27a069d92338697bd211a1.webp",
+   "width": 1246,
+   "height": 585,
+   "caption": {}
+  },
+  "MRbVdLO2moCIFUxuhhDc1Ynbngc": {
+   "type": "image",
+   "align": "left",
+   "src": "c81b180266a6c55ff836131d.webp",
+   "width": 727,
+   "height": 470,
+   "caption": {}
+  },
+  "Uxr2deW6SoK4fwxU7GDcrkZZnKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：完成用户注册、用户登录、添加购物车、下单、支付功能的前后端联调。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+w"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "VdUZdiKAxoF7K3xWSwGcwjSnndb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "制定计划"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "CIRkdbxgwojeE7xuCSZcQb89nGc": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.2. 作业二：AI优化代码"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "DRY6dyVtyoLVUExXYplck1hSnnd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4.5.9. 测试"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "Kl1RdvjZmoLv4tx1swDcw9wgn2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "全部删除，如果有需要的，迁移到nacos中，本地只保留bootstrap.yaml"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "XfQEdNG9hoeuEIxOVBLcBTRvntf": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.1. 作业一：前后端联调"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "As2qdsyAxoTPH9xDgWvcduTDnwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "........"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "D0oYdzkprop7azxa31BczK1wn2d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完整的AI对话：https://opncd.ai/share/1kfKNT8L"
+   },
+   "runs": {
+    "0": "*0+8*0*1+v"
+   },
+   "styles": {
+    "1": [
+     "link",
+     "https%3A%2F%2Fopncd.ai%2Fshare%2F1kfKNT8L"
+    ]
+   }
+  },
+  "E8tSd1WmBoFfp5xhQSJcsBqnnKd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：Naocs是支持热更新的，基于AI进行自学如何使用热更新，将热更新应用到项目中。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "EHeAdKgtboYwTyx2NhxcDZVOnOc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 每日作业"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "RR90dkNasogreexiDaRcfpRdnJb": {
+   "type": "callout",
+   "children": [
+    "UrAVd499ioZkQKx0FBsc4VzbnTf",
+    "As2qdsyAxoTPH9xDgWvcduTDnwf",
+    "Kl1RdvjZmoLv4tx1swDcw9wgn2e"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "TOBhdto9goSRpFxhZHwcFVShnVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "第三步：删除和优化本地的application.yaml"
+   },
+   "runs": {
+    "0": "*0*1+4*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "OdGadx5qFoUR89xhlLJcKvTYnlh": {
+   "type": "image",
+   "align": "left",
+   "src": "d4ac7fc47232b00bee7196ee.webp",
+   "width": 621,
+   "height": 343,
+   "caption": {}
+  },
+  "TfBYdB3TboUWn5xRyCucg8qEnNb": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5.3. 作业三：基于AI自学Nacos的配置热更新"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "UrAVd499ioZkQKx0FBsc4VzbnTf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "微服务项目中的 application.yaml 以及 不同环境的配置，是否可以删除？"
+   },
+   "runs": {
+    "0": "*0+17"
+   },
+   "styles": {}
+  },
+  "WeKQd9hwFoFbPkxLnWdchRgGnWh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "要求：使用AI对项目进行扫描，检测代码是否存在可以优化，或者错误的地方，按照优先级排序，解决优先级最高的3个问题。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "YKeNdz7eDoDFUvx95vAcGiyhnTe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示：支付服务调用用户服务扣减余额，这里要将用户服务扣减余额接口定义为内部接口供支付服务调用。"
+   },
+   "runs": {
+    "0": "*0*1+3*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  }
+ }
+}

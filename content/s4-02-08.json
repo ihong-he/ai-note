@@ -1,0 +1,3371 @@
+{
+ "page": "FXIodf8YOo9JAfxwbVIcKY3Pn9g",
+ "blocks": {
+  "doxcnRmqBZcOheqoCZQAkzPcwwc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "高版本的mybatis,也可以将mappe接口的xml文件存放到resources/mappers文件中, 会自动支持"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnUypv5AJNQNFRfhN0MIStCe": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<foreach collection=\"要遍历的集合/数组\" item=\"每次遍历的元素变量名\" open=\"拼接的开头字符\" close=\"拼接的结尾字符\" separator=\"元素之间的分隔符\">\n    #{item}  <!-- 使用遍历出来的值 -->\n</foreach>"
+   },
+   "runs": {
+    "0": "*0|2+3q*0+a"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxVLAfpPhDErX2m0duodPsd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 投影和排序"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnyYqhZcMkrdErDX34FyA9df": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableId："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnygj8ULIttDlS7X864Yqjjd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：根据前端出入的ID集合批量删除"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPtUn9IdZKuXkX6JicFNYcd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\n\n/**\n * 用户实体类\n */\n@TableName(\"user\") // 指定当前实体对应的数据库表名\n@Data\npublic class User {\n    private Integer id;\n    private String username;\n    private String password;\n    private String name;\n    private Integer age;\n}"
+   },
+   "runs": {
+    "0": "*0|5+2w*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|1+1*0+j*0*1+h*0|8+4f*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnB0p0LIk1QN9a7zDqUQGJof": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "ASSIGN_UUID：由UUID生成的字符串类型主键"
+   },
+   "runs": {
+    "0": "*0*1+b*0+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnEVzi5UtupRyPOPPUj5ee2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义SQL实现下面需求："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnJ0xZ56wNsfsqabFUVFfupc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在resources目录下创建一个mappers目录，然后将资料中提供的UserMapper.xml文件复制到此目录"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnOr57QXtmTBL92xjRLfIoRh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "条件批量删除"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnSWotk282Xw8Yo8gcGWWZwe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableId(value=\"id\", type=IdType.AUTO)"
+   },
+   "runs": {
+    "0": "*0*1+8*0+7*0*2+4*0+e*0*3+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcngsS13SymKp84DNKJSzrlHc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "<where>：只会在有成立的if条件时，才会插入WHERE子句，而且还会自动去除第一个条件前面多余的and/or"
+   },
+   "runs": {
+    "0": "*0*1*2+7*0+1e"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnk6jRZjDkdhL7IfXT4ZA5jh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个注解用于解决实体类名和表名不一致的问题"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn3iC8RMaWGDOPD4ncWimTQm": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 测试查询年龄姓张并且年龄大于18的用户方法\n */\n@Test\npublic void testSelectByNameAndAge() {\n    List<User> list = userMapper.selectByNameAndAge(\"张\",18);\n    System.out.println(list);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+o*0|1+1*0*1+3*0|4+2z*0+b*0*1+3*0|1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapperTest3\n"
+   }
+  },
+  "doxcnv30WscFHOZ4wlXtRfPLDPe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么最终的实体类，配置形式如下："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn2BCxeaAcjSOdayaGWAe2Le": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 条件查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn2XN18on12dOCoadyL0teXb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "我们mapper接口的xml文件存放的位置,其实官方建议和我们和mapper接口在同一级目录中"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcn2eu526tSG9T2JiN0LyOUAb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnA9kmoNL8F8w5AkKRlW1W6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "private Long id;"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnHFsGCCMJdUzOMYMILSCYrb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//根据传入的User对象中不为空的属性进行查询\nList<User> selectByUser(User user);"
+   },
+   "runs": {
+    "0": "*0*1+o*0|1+1*0+z"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnOAoYjFr6jalslPmHNqsHOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在进行数据保存的时候，MP默认采用的主键生成策略是雪花算法，如果想修改可以实体类的id字段上使用@TableId注解修改"
+   },
+   "runs": {
+    "0": "*0+p*0*1+4*0+j*0*1+8*0+4"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcngMSvG1X0ECHtgnIfW6jLub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "INPUT：用户输入ID"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn0w8QrE83lOEckTi4y6kKug": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "# 配置MyBatis-Plus\nmybatis-plus:\n  configuration:\n    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl\n  mapper-locations: classpath:mappers/*.xml"
+   },
+   "runs": {
+    "0": "*0*1+g*0|4+2i*0*2+17"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnqBOPsIkZrHfuzQkKgKt9Lf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询年龄姓张并且年龄大于20的用户  select * from user where name like '张%' and age > 25"
+   },
+   "runs": {
+    "0": "*0+4*0*1+2*0+2*0*1+6*0+1l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcny9jENqbPfFMuErQWzIAzre": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "动态SQL：根据前端传入的条件不同，执行不同结构的查询条件, 需要动态组织SQL语句"
+   },
+   "runs": {
+    "0": "*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnzVxufYc0RZs0JjLi286L8k": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "XML映射文件中sql语句的idresultType必须跟接口中的方法返回值中实体类类型一致"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "doxcnq13nbJOQ3bZQdLZsVUmTgg": {
+   "type": "callout",
+   "children": [
+    "doxcny9jENqbPfFMuErQWzIAzre"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "doxcnfAuUREYUJLm1JufjLJFbZg": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnAklMVh0kYuoQ2OiDeDzPFh": {
+   "type": "heading2",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3.3 条件修改与删除"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnFzzeHQJldPYpcvViQw6rdc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "MP介绍"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncEWsaCSxkCihRgxUzqK5Gh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima;\n\nimport org.springframework.boot.SpringApplication;\nimport org.springframework.boot.autoconfigure.SpringBootApplication;\n\n@SpringBootApplication\npublic class MpApplication {\n    public static void main(String[] args) {\n        SpringApplication.run(MpApplication.class, args);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|8+6o*0+q*0*1+3*0|2+z*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndkia7DtEcDClxQRHq3WMKK": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "T selectOne(Wrapper<T> queryWrapper)：条件查询，当查询结果最多为一条记录时使用"
+   },
+   "runs": {
+    "0": "*0*1+1*0+1*0*2+9*0+1a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcniDAmvxMG2pEYAq0sI4pVIe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注解方式：适合比较简单的SQL书写"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnpJ1pcEM83l0Lz8d8FBHqtc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在MybatisPlus中使用XML映射文件方式开发，需要符合一定的规范："
+   },
+   "runs": {
+    "0": "*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn7CPVye0WMqeATMO42pzQIg": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<!-- 引入mybatis的xml方式编写sql的约束 -->\n<!DOCTYPE mapper\n        PUBLIC \"-//mybatis.org//DTD Mapper 3.0//EN\"\n        \"https://mybatis.org/dtd/mybatis-3-mapper.dtd\">\n<!--namespace=\"当前xml对应的接口全类名\"-->\n<mapper namespace=\"com.itheima.mapper.UserMapper\">\n    <!--\n        id: 对应接口中方法的名字\n        resultType: 方法的返回值类型\n        查询语句, 必须配置resultType , 这个resultType是类型的全类名\n    -->\n    <select id=\"selectByNameAndAge\" resultType=\"com.itheima.entity.User\">\n        select * from user where name like concat(#{name},'%') and age > #{age}\n    </select>\n</mapper>"
+   },
+   "runs": {
+    "0": "*0|1+14*0*1|1+x*0+g*0*1|1+1*0+1f*0*1|1+1*0+1j*0*1|1+1*0+w*0*1|1+1*0+1e*0*1|1+1*0+8*0*1|1+1*0+m*0*1|1+1*0|1+t*0+1e*0*1|1+1*0+7*0*1|1+1*0+21*0*1|1+1*0+27*0*1|1+1*0+d*0*1|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapper.xml\n"
+   }
+  },
+  "doxcnFnSXSqNtSjWRO8TaJLf6wF": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）测试类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnHIpLW73ERhMuJD7XAsgrFz": {
+   "type": "callout",
+   "children": [
+    "doxcnpJ1pcEM83l0Lz8d8FBHqtc",
+    "doxcn6mlbQGmL9wB9SYo7Zg5HIf",
+    "doxcnHbebtp5MY9AH8HlBKZLi9b",
+    "doxcnzVxufYc0RZs0JjLi286L8k"
+   ],
+   "emoji_value": "1f4da",
+   "align": "left"
+  },
+  "doxcnMTATP49fGGmm40N1ytrhAo": {
+   "type": "image",
+   "align": "left",
+   "src": "fffd7be06a78090a1696de35.webp",
+   "width": 1055,
+   "height": 235,
+   "caption": {}
+  },
+  "doxcnMXTwEtrKr0ms5CqlqYf9uc": {
+   "type": "heading4",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "2）实现分页代码"
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnS393hzsLqmkaJgbvQNkFMf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）添加配置文件"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcne2vd13FeXGifglRLGRg4pc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List<T> selectList(Wrapper<T> queryWrapper)：条件查询，当查询结果可能为多条记录时使用"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1*0*2+a*0+1a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcng7QjzMVBRUR0APPKhJbosb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus官网地址：https://baomidou.com/"
+   },
+   "runs": {
+    "0": "*0+g*0*1+l"
+   },
+   "styles": {}
+  },
+  "doxcnE9FL5FG1Nqlme3pbMbpXOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个新的maven模块day07_mybatisplus，添加如下依赖："
+   },
+   "runs": {
+    "0": "*0+d*0*1*2*3+h*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnnOdSmqMt9gC8tEfmcwZW2H": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个注解用于解决实体类主键属性和表的主键不一致的问题,以及解决主键生成策略等问题"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnwGzsJnwOPblddDBFI2hP5g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够引入Mybatis-plus相关的依赖以及配置Mybatis-plus相关的配置"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnkUMr7rYj1ly0mAkpvO0I7b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGOefKj5KoAiPAJyGTajqDf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.itheima.entity.User;\nimport com.itheima.mapper.UserMapper;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport java.util.List;\nimport java.util.Map;\n\n@SpringBootTest\npublic class UserMapperTest3 {\n\n    @Autowired\n    private UserMapper userMapper;\n\n    /**\n     * 测试保存用户方法\n     */\n    @Test\n    public void testSaveUser() {\n        // 创建用户对象\n        User user = new User();\n        user.setUsername(\"tianqi\");\n        user.setPassword(\"123456\");\n        user.setAge(25);\n        \n        // 调用保存方法\n        userMapper.saveUser(user);\n    }\n\n    /**\n     * 测试按年龄分组统计人数方法\n     */\n    @Test\n    public void testCountAge() {\n        List<Map<String, Integer>> list = userMapper.countAge();\n        System.out.println( list);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|h+b6*0+4*0*1+3*0|1+1*0*1+f*0|1+1*0*1+7*0|1+1*0*1+4*0|2+13*0+8*0*1+9*0|1+1*0*1+8*0|5+3m*0+8*0*1+9*0|1+1*0*1+8*0|3+y*0+4*0*1+3*0|1+1*0*1+k*0|1+1*0*1+7*0|1+1*0*1+4*0|3+2w*0+f*0*1+3*0|2+n*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnjMB21VQWPqZFOKvvoq9gse": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 注解方式"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnqcj28QERo4jsvjFgrQ2Grc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成员变量名与数据库字段名不一致"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnwyCnKO63q8irQfLz7vqclh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在resources下添加配置文件application.yaml，然后添加如下的配置"
+   },
+   "runs": {
+    "0": "*0+1*0*1*2+9*0+7*0*3*1*2+g*0+a"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "3": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnygnJAsiqOKzyMihDLAHdGd": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5) 注意事项:"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn7yxVJd3eMshnqqM7PWdGvg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "ASSIGN_ID：由雪花算法生成的纯数字类型主键（支持 Long/Integer 类型）"
+   },
+   "runs": {
+    "0": "*0*1+9*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnMATGc4SlGp4lr0I8eP5tSh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 基本增删改查"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnNsZu0Cisrp3G2RHG5LeBAd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "<if>：条件判断，在test属性中指定的条件成立时，才会拼接对应的SQL片段"
+   },
+   "runs": {
+    "0": "*0*1*2+4*0+z"
+   },
+   "styles": {
+    "2": [
+     "inlineCode",
+     "true"
+    ],
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPHOEVbe7VWFr4SYmneviqd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableField：用来指定表中的普通字段信息。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnS0WJX0Q8NqVWLuD7T3Skbb": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "快速入门"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnlW8KmXNJd7r8EpEk1VywZN": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserMapper.xml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnpPWtVkaGkWl56YgzUV9rAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "什么是全类名:  包名 +\".\" + 类名"
+   },
+   "runs": {
+    "0": "*0+9*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnzd1aMC4UgVSt6oDtc8DcIb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnEoE4d5NpSEbfkNMEyF8TYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而我们做为后端程序开发人员，一定要使用Java程序来操作数据库，这里面最底层、最为基础的就是JDBC"
+   },
+   "runs": {
+    "0": "*0+1e"
+   },
+   "styles": {}
+  },
+  "doxcn3bgVvvoT3yyIPhd4mx898d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus提供了Wrapper对象来封装各种条件，比如条件、分页、排序等等，然后主要的查询方法有下面两个："
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnBzYS2gQ6XpB5HAHJxD1Ooe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "Mapper接口的@Mapper注解也是可以省略的, 但是需要在启动类或者其他的配置类上通过@MapperScan(\"mapper接口所在的包\") 配置才行, 例如:"
+   },
+   "runs": {
+    "0": "*0+9*0*1+9*0+s*0*1+s*0+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnmkRpIMmPl7OiSzMY3L2M9Q": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserMapper.xml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnsK7QMginhUwBhRxUBDVPwv": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在前面我们学习MySQL数据库时，都是利用图形化客户端工具（如：idea、datagrip）来操作数据库的"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnygpOuUeio8hSZajzhOyg0f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "AUTO：自动增长"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn0OtFWF7bIN2AIbbMuu7uRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "(官方推荐在和Mapper接口同层级的文件夹中创建xml文件)"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnMM8LPU07NAzJFNQrP01O3G": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Mapper //次注解标注的接口, 框架会自动生成接口的实现类对象，并给交Spring的IOC容器管理\npublic interface UserMapper extends BaseMapper<User> {\n\n    //1. 保存用户 insert into user(username,password,age) values('tianqi','123456',25)\n    //#{username}表示获取参数对象中指定属性的值\n    @Insert(\"insert into user(username,password,age) values(#{username},#{password},#{age})\")\n    void saveUser(User user);\n\n    //2. 根据年龄分组，统计每个年龄组的人数  select age, count(1) as num from user group by age\n    @Select(\"select age, count(1) as num from user group by age\")\n    List<Map<String, Integer>> countAge();\n    \n    //查询年龄姓张并且年龄大于20的用户  select * from user where name like '张%' and age > 25\n    List<User> selectByNameAndAge(String name, Integer age);\n}"
+   },
+   "runs": {
+    "0": "*0+8*0*1+19*0|3+1l*0+4*0*1+26*0|1+1*0*1+w*0|1+1*0*1+4*0|3+3d*0+4*0*1+22*0|1+1*0*1+4*0|3+32*0*2+4*0*1*2+21*0|1+1*0*1*2+4*0*2+1k*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "UserMapper\n"
+   }
+  },
+  "doxcnO4olJr4JqnvVnaXFEVrV4g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：根据前端传入的User对象中不为空的属性进行查询"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcne7FPqrrndIbOoabNRYFYxe": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 书写格式"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmPvPqNiryeQcHWUDC2Xele": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int deleteByIds(Collection idList)：根据id集合删除记录"
+   },
+   "runs": {
+    "0": "*0*1+3*0+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnAurboOdwBeGqQn9eSmfM0F": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus提供了如下方法来设置查询条件"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcn7jGk3gtJGtlxJ7DjVQOzzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "除了设置查询条件外，MP还支持：投影、排序操作，使用下面方式实现"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcn8IJJkdF10gQWdXP59Zypee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFiG6adIKVnD9GjNuFGbrOg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mybatis全局的相关设置:"
+   },
+   "runs": {
+    "0": "*0+f"
+   },
+   "styles": {}
+  },
+  "doxcnK5PRdnXHCXOXbJq6eZU5Rd": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "    <!--父工程-->\n    <dependencies>\n        <!--mysql-->\n        <dependency>\n            <groupId>com.mysql</groupId>\n            <artifactId>mysql-connector-j</artifactId>\n            <scope>runtime</scope>\n        </dependency>\n\n        <!--mybatisplus-->\n       <dependency>\n            <groupId>com.baomidou</groupId>\n            <artifactId>mybatis-plus-spring-boot3-starter</artifactId>\n            <version>3.5.17</version>\n        </dependency>\n        <!--mybatis-plus分页插件依赖（3.5.9+版本需要单独引入）-->\n        <dependency>\n            <groupId>com.baomidou</groupId>\n            <artifactId>mybatis-plus-jsqlparser</artifactId>\n            <version>3.5.17</version>\n        </dependency>\n\n        <!--lombok-->\n        <dependency>\n            <groupId>org.projectlombok</groupId>\n            <artifactId>lombok</artifactId>\n            <version>1.18.38</version>\n        </dependency>\n\n        <!--测试-->\n        <dependency>\n            <groupId>org.springframework.boot</groupId>\n            <artifactId>spring-boot-starter-test</artifactId>\n            <scope>test</scope>\n        </dependency>\n    </dependencies>"
+   },
+   "runs": {
+    "0": "*0+e*0*1|1+1*0+i*0*1|1+1*0+6*0*2+e*0*1|1+1*0*2+k*0*1|1+1*0*2+14*0*1|1+1*0*2+1i*0*1|1+1*0*2+y*0*1|1+1*0*2+l*0*1|2+2*0+5*0*2+l*0*1|1+1*0*2+j*0|1+1*0*2+17*0|1+1*0*2+1y*0|1+1*0*2+11*0|1+1*0*2+l*0*1|1+1*0+1d*0*1|1+1*0+k*0*1|1+1*0+17*0*1|1+1*0+1o*0*1|1+1*0+11*0*1|1+1*0+l*0*1|2+2*0*2+l*0*1|1+1*0*2+k*0*1|1+1*0*2+1c*0*1|1+1*0*2+17*0*1|1+1*0*2+12*0*1|1+1*0*2+l*0*1|2+2*0+6*0*2+b*0*1|1+1*0*2+k*0*1|1+1*0*2+1j*0*1|1+1*0*2+1p*0*1|1+1*0*2+v*0*1|1+1*0*2+l*0*1|1+1*0+j"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmcuUCiq6Hj6FGf3TUXuKPf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "常见操作"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyQPizh2UuEnHWzoK98H7De": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " XML方式"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnyqunUenqacKmQxa4MdvTYb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "<foreach>标签：用于对集合 / 数组进行遍历"
+   },
+   "runs": {
+    "0": "*0*1*2+9*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5klYlgHpNNHjkKlrTXLJSd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int update(T entity,Wrapper<T> updateWrapper)：条件更新（参数1: 封装要修改的字段  参数2: 封装更新条件）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+6*0+1w"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnRSAIupvRLJBvvVd74Hiyhd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "Mybatis-plus方式"
+   },
+   "runs": {
+    "0": "*0+e"
+   },
+   "styles": {}
+  },
+  "doxcnY2z1jX5gu4y1WTcVzPGQCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "依旧需要指定数据库的连接信息，发送SQL语句，然后完成返回结果的封装"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnyEtHYpQUyQLbCGZvJJXVsd": {
+   "type": "image",
+   "align": "center",
+   "src": "c244a7ab10a2dc2bf9c2bcac.png",
+   "width": 1440,
+   "height": 682,
+   "caption": {}
+  },
+  "doxcnC2rbMWLSXrexQIZsFyqvsW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果实体类与数据库表不符合默认的规则，MybatisPlus提供了常见的如下注解来指定表、字段的信息。"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnf1LgH0XpSb8DQRY3hUIaXe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int insert(T entity) ：向数据表插入一条记录"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+6*0+m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnhTy2J0M9qR59GoPbpwF3pf": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自定义SQL"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnPLAGgU7TdSn03CjtiY3sUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": " 如果我们只是对单表进行动态条件查询, 其实mybatis-plus也是可以完成的, mybatis-plus的所有的构建条件的方法都重载了可以加入判断后再拼接条件的能力, 完成sql条件的动态拼接例如以上的效果我们可以这样实现:"
+   },
+   "runs": {
+    "0": "*0+7*0*1+b*0+2p"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnN5Qv2pqGMsqE3QY6r4NXEh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus在BaseMapper中提供了很多的方法，足以支撑对数据库单表的基本增删改查，我们来看下面几个："
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnNxeoC1leL4Z6K0jPSX6QWf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "NONE：默认值，效果相当于 INPUT + ASSIGN_ID，会先判断是否手动赋值，没赋值则自动使用雪花算法生成ID"
+   },
+   "runs": {
+    "0": "*0*1+4*0+b*0*2+h*0+s"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnaX5bp2U4EUJ0Z5Yw1jf3Qd": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.itheima.entity.User;\nimport com.itheima.mapper.UserMapper;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport java.util.List;\n\n//注意: 测试类要放在主程序包或者子包下\n@SpringBootTest //SpringBoot测试类注解\npublic class UserMapperTest {\n\n    //从IOC容器中获取UserMapper接口的实现类对象\n    @Autowired\n    private UserMapper userMapper;\n\n    //测试查询所有用户\n    @Test\n    public void testFindAll() {\n        List<User> userList = userMapper.selectList(null);\n        for (User user : userList) {\n            System.out.println(user);\n        }\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+7t*0*1+l*0|1+1*0+g*0*1+h*0|3+w*0+4*0*1+t*0|1+1*0*1+4*0|3+1b*0+4*0*1+a*0|1+1*0*1+4*0|4+3q*0+j*0*1+3*0|3+w*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnfpcEh5QDNayk3ClZxeBikc": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcno5dg4VKLrpmpRzpBFFy2Kd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "6）创建持久层接口"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnsdubiBptcfpl3eJEAxygZe": {
+   "type": "image",
+   "align": "center",
+   "src": "e291645da9dbf502ecc8fcd2.webp",
+   "width": 1548,
+   "height": 398,
+   "caption": {}
+  },
+  "doxcnDvE2Hk3mSeVR630sSAkYKg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ASSIGN_UUID：生成一个UUID"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnGBpovAmrkMT0ZMhIBerNNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果要定义的SQL比较复杂，使用XML方式更加合适一些"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnIU18SxOttORrpPv05aVYHc": {
+   "type": "image",
+   "align": "left",
+   "src": "12c671c110e462a9f1c1c25d.webp",
+   "width": 1119,
+   "height": 369,
+   "caption": {}
+  },
+  "doxcnJpx7LmZhXn5bh0QFR0qeSh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnMQ1yULmCvgq1so8v3IdAYb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）测试类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnYLxRPFHusN8kzYVb5DR8Ph": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Mybatis是一款优秀的持久层框架，用来简化JDBC的开发"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcni5T1EcE90bV1ypRDfmYs0c": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "注意事项"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnnt2YBWFfgoNNSSjIH4uKxc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "了解JDBC的概念"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcn3AmzS5jITN2GQFOatxSt4d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.config;\n\nimport com.baomidou.mybatisplus.annotation.DbType;\nimport com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor;\nimport com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor;\nimport org.springframework.context.annotation.Bean;\nimport org.springframework.context.annotation.Configuration;\n\n@Configuration\npublic class MybatisPlusConfig {\n    /**\n     * 分页插件（3.5.x 最新版写法）\n     */\n    @Bean\n    public MybatisPlusInterceptor mybatisPlusInterceptor() {\n        //1) 创建MybatisPlusInterceptor拦截器对象\n        MybatisPlusInterceptor interceptor = new MybatisPlusInterceptor();\n\n        //2) 添加分页拦截器（指定数据库类型，性能更好）\n        PaginationInnerInterceptor paginationInterceptor = new PaginationInnerInterceptor(DbType.MYSQL);\n        interceptor.addInnerInterceptor(paginationInterceptor);\n        \n        return interceptor;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+b4*0+4*0*1+3*0|1+1*0*1+o*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1v*0+8*0*1+y*0|1+1*0*1+8*0|2+1w*0+8*0*1+q*0|1+1*0*1+8*0+2h*0*1+5*0|5+32*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnpO87s2Mf1ctWcstGJ2mWkh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）配置拦截器"
+   },
+   "runs": {
+    "0": "*0*1+7"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnpRsQjGCGF61EF9xICBPjuc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 分页查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnqu3ldm1oFx0Seo2hy3EmXf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnwjpzBqZtp2TtGAjWFzWhph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之前，我们都是在图形化界面工具中连接并操作数据库中的数据，那现在要通过Java程序来操作数据库，其实对应的原理都是类似的"
+   },
+   "runs": {
+    "0": "*0+1o"
+   },
+   "styles": {}
+  },
+  "doxcnoe2A5gNyBzbX1aeyaVXlPc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus又是基于Mybatis实现的，它又简化了Mybatis的操作，可以做到对于MySQL的单表操作不再需要写SQL语句，因此我们直接学习它"
+   },
+   "runs": {
+    "0": "*0+26"
+   },
+   "styles": {}
+  },
+  "doxcnORxitKDeYLOtMs8lF82Lqb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 查询条件"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnltT7QLfIVV4wdrKSnBDQ3q": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n\n@SpringBootTest\npublic class UserMapperTest {\n    @Autowired\n    private UserMapper userMapper;\n    @Test\n    public void testSelectByCondition(){\n    \n        User user = new User();\n        user.setUsername(\"zhangsan\");\n        //user.setName(\"张三\");\n        user.setAge(18);\n        \n        LambdaQueryWrapper<Student> lqw = new LambdaQueryWrapper<>();\n        lqw\n        .eq(user.getId()!=null , User::getId, user.getId())\n        .like(user.getUsername()!=null && user.getUsername().length()>0 , User::getUsername, user.getUsername())\n        .eq(user.getPassword())!=null && user.getPassword().length()>0 , User::getPassword, user.getPassword())\n        .like(user.getName())!=null && user.getName().length()>0 , User::getName, user.getName())\n        .eq(user.getAge()!=null, User::getAge, user.getAge());\n    \n        List<User> users= userMapper.selectList(lqw);\n        for (User u: users) {\n            System.out.println(u);\n        }\n    \n    }\n }"
+   },
+   "runs": {
+    "0": "*0|b+68*0+8*0*1+l*0|1+1*0+4*0*1+4*0|3+2o*0+7*0*2+4*0|1+1*0*2+1n*0|1+1*0*2+34*0|1+1*0*2+33*0|1+1*0*2+2p*0|1+1*0*2+1q*0|4+2i*0+j*0*1+3*0|4+y*0+2"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnzR2YmWBmfRI5rNLcsw5QDb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）测试类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnAKEZaYIG0oHLcdCuh8XCPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：准备一张用户表，内置几条用户信息，使用MyabtisPlus完成数据查询，然后保存到List<User>返回"
+   },
+   "runs": {
+    "0": "*0+19*0*1+a*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnIiGuk69GTeVDrUtD13yh1l": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "MyBatisPlus会将返回结果按照字段名跟实体类中属性名的对应关系封装到List<User>中"
+   },
+   "runs": {
+    "0": "*0+12*0*1*2+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnL5de47ucJgdozy5xGEy3Ue": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableName(\"数据库表名\")："
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnuPDRfnXr1JkmRe49sshGBg": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "动态SQL"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnCIJTIVM75SSnhxHJxiw89b": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）创建实体类User"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnED5Akn1ZcbGnhRBgtIc8ne": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserMapper.xml"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnTL6qsB4SUv3Mn1VET3mNmd": {
+   "type": "callout",
+   "children": [
+    "doxcnmRR4IkJ6Ewlo2u6evD0y0b"
+   ],
+   "emoji_value": "1f3a8",
+   "align": "left"
+  },
+  "doxcnZrxNWIx2tLJp7DFbwCeDsc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "ASSIGN_ID：雪花算法生成一个ID （分布式场景下使用）"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnjNazVoZ7jvMnojMaUI4bWd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自定义SQL实现下面需求："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnyErpCaBtmupKHuNd8gIJRg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//分页查询\n//select * from tb_user where id > 1 limit 5,7\n@Test\npublic void test5() {\n    //1. 设置分页参数\n    //参数1: 当前页码   参数2: 每页条数\n    Page<User> page = new Page<>(2, 3);\n\n    //2. 设置查询条件\n    LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<>();\n    wrapper.gt(User::getId,1);\n\n    //3. 执行查询\n    page = userMapper.selectPage(page, wrapper);\n\n    //4. 获取结果\n    System.out.println(\"总条数：\" + page.getTotal());\n    System.out.println(\"总页数：\" + page.getPages());\n    System.out.println(\"当前页数据：\" + page.getRecords());\n}"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*1+1a*0|3+t*0+4*0*1+b*0|1+1*0*1+r*0|1+1*0*1+4*0|2+11*0+4*0*1+b*0|1+1*0*1+4*0|3+2n*0+4*0*1+9*0|1+1*0*1+4*0|2+1a*0+4*0*1+9*0|1+1*0*1+4*0+7*0*1+3*0|1+10*0+b*0*1+3*0|1+10*0+b*0*1+3*0|1+14*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapperTest2\n"
+   }
+  },
+  "doxcn66ncGKJgALnyeg6Ae2hXeg": {
+   "type": "bullet",
+   "children": [
+    "doxcnygpOuUeio8hSZajzhOyg0f",
+    "doxcngMSvG1X0ECHtgnIfW6jLub",
+    "doxcnZrxNWIx2tLJp7DFbwCeDsc",
+    "doxcnDvE2Hk3mSeVR630sSAkYKg"
+   ],
+   "align": "",
+   "text": {
+    "0": "IdType的常见类型： "
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnV1lKHCqGAKwsh6RUXpctlf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus内置了专门用于分页的插件，使用起来非常简单，它是基于拦截器原理实现分页的"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnlDmZMLe9uYUcfmdwouJVhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnqPCp9zWdgrGUReFKyDvE2r": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果表结构形式如下："
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "doxcnx6Hoc9sEeCUchxB7K3mzHf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 测试根据传入的User对象中不为空的属性进行查询方法\n */\n@Test\npublic void testSelectByUser() {\n    User user = new User();\n    user.setUsername(\"zhangsan\");\n    //user.setName(\"张三\");\n    user.setAge(18);\n    List<User> list = userMapper.selectByUser(user);\n    System.out.println(list);\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+t*0|1+1*0*1+3*0|5+2u*0+4*0*1+l*0|1+1*0*1+4*0|2+1y*0+b*0*1+3*0|1+g*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnHbebtp5MY9AH8HlBKZLi9b": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "XML映射文件中sql语句的id必须与Mapper接口中的方法名一致"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "M6PUdpwL5oZOkexwKBCcxBl6nih": {
+   "type": "sheet",
+   "sheet": "Kg9JsUbP0h7yagtBZcbcxd5enEG_uO2ro6"
+  },
+  "doxcn4icYwDXAkaVRqqjDynOKTd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从图中可以看到，目前最为主流的就是Mybatis，其次是MybatisPlus"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnJ8ZIOKVHfox8t9YlS89g6g": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "当我们调用userMapper.selectList(null) 时，mybatisPlus底层会发送一条SQL到数据库"
+   },
+   "runs": {
+    "0": "*0+5*0*1*2+r*0+s"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcncsoZIIot8h0odWi3JHJ6ng": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "MyBatisPlus会接受MySQL数据返回的结果集（包含字段名和值）"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnxvIMJLyN7ZHWjBOu0PJZlg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@TableName(\"tb_course\")  \npublic class Course {\n    @TableId(value=\"id\", type=IdType.AUTO)\n    private Integer id; //  课程id\n    \n    @TableField(\"subject\")\n    private Integer subject; //  课程所属学科\n    \n    @TableField(\"name\")\n    private String name; //  课程名称\n    \n    @TableField(\"price\")\n    private Integer price; //  课程价格\n    \n    @TableField(\"target\")\n    private Integer target; //  课程目标\n    \n    @TableField(\"description\")\n    private String description; //  课程描述\n    \n    @TableField(\"created\")     \n    private LocalDateTime createTime; //  创建时间\n    \n    @TableField(\"updated\")\n    private LocalDateTime updateTime; //  修改时间\n}"
+   },
+   "runs": {
+    "0": "*0*1+b*0*2+b*0*1+1*0|1+3*0*3+d*0|1+9*0+4*0*1+8*0+7*0*2+4*0+e*0*3+4*0|1+2*0+4*0*3+8*0+8*0*3+2*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+9*0*4+1*0|1+1*0*4+4*0*3+8*0+8*0*3+7*0+2*0*4+a*0|2+6*0*4+4*0*1+b*0*4+1*0*2+6*0*4+1*0|1+1*0*4+4*0*3+8*0+7*0*3+4*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+7*0*4+1*0|1+1*0*4+4*0*3+8*0+8*0*3+5*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+8*0*4+1*0|1+1*0*4+4*0*3+8*0+8*0*3+6*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+d*0*4+1*0|1+1*0*4+4*0*3+8*0+7*0*3+b*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+9*0*4+6*0|1+1*0*4+4*0*3+8*0+e*0*3+a*0+2*0*4+8*0|2+6*0*4+4*0*1+b*0*4+1*0*2+9*0*4+1*0|1+1*0*4+4*0*3+8*0+e*0*3+a*0+2*0*4+8*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(220,155,4)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "4": [
+     "textHighlight",
+     "rgb(143,149,158)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "FXIodf8YOo9JAfxwbVIcKY3Pn9g": {
+   "type": "page",
+   "children": [
+    "doxcnzd1aMC4UgVSt6oDtc8DcIb",
+    "doxcnnt2YBWFfgoNNSSjIH4uKxc",
+    "doxcnwGzsJnwOPblddDBFI2hP5g",
+    "doxcn41LCsVXvuZkpBJaXAMCN7c",
+    "doxcnaXm8A7AMwUhLpj6EKQFNhd",
+    "doxcnUhiXAfYfVYelCtp1VoDlVb",
+    "doxcn4UfAm9nxK1S0y5w1CgmKic",
+    "doxcnFzzeHQJldPYpcvViQw6rdc",
+    "doxcnsK7QMginhUwBhRxUBDVPwv",
+    "doxcnEoE4d5NpSEbfkNMEyF8TYg",
+    "doxcnMTATP49fGGmm40N1ytrhAo",
+    "doxcnBb3uIayFjoLaJ23MU2pA9c",
+    "doxcnSxfvbPtMe0Nkp8CwoCALte",
+    "doxcnw3mzNweMEHAl59NAqsgxth",
+    "doxcn4icYwDXAkaVRqqjDynOKTd",
+    "doxcnYLxRPFHusN8kzYVb5DR8Ph",
+    "doxcnoe2A5gNyBzbX1aeyaVXlPc",
+    "doxcng7QjzMVBRUR0APPKhJbosb",
+    "doxcnS0WJX0Q8NqVWLuD7T3Skbb",
+    "doxcnJpx7LmZhXn5bh0QFR0qeSh",
+    "doxcnAKEZaYIG0oHLcdCuh8XCPb",
+    "doxcnwjpzBqZtp2TtGAjWFzWhph",
+    "doxcnY2z1jX5gu4y1WTcVzPGQCh",
+    "doxcnIU18SxOttORrpPv05aVYHc",
+    "doxcnlKjQWaayKdUGMpULyANu1g",
+    "doxcnqpv7zFVJORdKpMrTaOO8Tc",
+    "doxcnPJGn6HZpVVSLg2OA4JXFub",
+    "doxcnze3D4EbmDiB15h4ywqDTwd",
+    "doxcnE9FL5FG1Nqlme3pbMbpXOc",
+    "doxcnK5PRdnXHCXOXbJq6eZU5Rd",
+    "doxcn1jO04faJ5dhsHSzWkwBA9d",
+    "doxcncEWsaCSxkCihRgxUzqK5Gh",
+    "doxcnS393hzsLqmkaJgbvQNkFMf",
+    "doxcnwyCnKO63q8irQfLz7vqclh",
+    "doxcnsUAlSnRxJfgnekjjGt9Zsc",
+    "doxcnCIJTIVM75SSnhxHJxiw89b",
+    "doxcnuBv5crD65t3HcaF4WUhyag",
+    "doxcnPtUn9IdZKuXkX6JicFNYcd",
+    "doxcno5dg4VKLrpmpRzpBFFy2Kd",
+    "doxcn7OEC7qtN5HXg9BzFgGbsLe",
+    "doxcnMBVrKIozlIFOynbz13ZoCb",
+    "doxcnTL6qsB4SUv3Mn1VET3mNmd",
+    "doxcn0um9handZE6TWANBsEd67e",
+    "doxcnoTH7m7wH3bwNtkSBMcdbBh",
+    "doxcn3787LGXasVhi1qia7P6aHg",
+    "doxcnaX5bp2U4EUJ0Z5Yw1jf3Qd",
+    "doxcn19YigltCxeGTelG2Ruxh8d",
+    "doxcnJ8ZIOKVHfox8t9YlS89g6g",
+    "doxcncsoZIIot8h0odWi3JHJ6ng",
+    "doxcnIiGuk69GTeVDrUtD13yh1l",
+    "doxcnyEtHYpQUyQLbCGZvJJXVsd",
+    "doxcnkUMr7rYj1ly0mAkpvO0I7b",
+    "doxcnmcuUCiq6Hj6FGf3TUXuKPf",
+    "doxcnMATGc4SlGp4lr0I8eP5tSh",
+    "doxcnN5Qv2pqGMsqE3QY6r4NXEh",
+    "doxcnf1LgH0XpSb8DQRY3hUIaXe",
+    "doxcnMN6F5sze8UGMtDWaQKVZ0g",
+    "doxcnG84jOYfbt3oOIjcnxPXt4f",
+    "doxcnhaVurihLx3rLDQWoomZ9Lb",
+    "doxcn9zTHETlBqbZ5Jl2bdGfDnb",
+    "doxcnmPvPqNiryeQcHWUDC2Xele",
+    "doxcntlHj29FekPJTH2GyQaIs9c",
+    "doxcnsxshwChp4XCMnjJySPKPtb",
+    "doxcn2BCxeaAcjSOdayaGWAe2Le",
+    "doxcn3bgVvvoT3yyIPhd4mx898d",
+    "doxcndkia7DtEcDClxQRHq3WMKK",
+    "doxcne2vd13FeXGifglRLGRg4pc",
+    "doxcne7FPqrrndIbOoabNRYFYxe",
+    "doxcnhUZgXerMFtLntOsCNnvpie",
+    "doxcnVbPXzaVzR9kCRgCNib8W4d",
+    "doxcnORxitKDeYLOtMs8lF82Lqb",
+    "doxcnAurboOdwBeGqQn9eSmfM0F",
+    "Af8yd3rzbofW4fxmR3BcIqn4n6c",
+    "doxcn2qF7JzpbKyyhchoFQsCXme",
+    "doxcnxVLAfpPhDErX2m0duodPsd",
+    "doxcn7jGk3gtJGtlxJ7DjVQOzzb",
+    "M6PUdpwL5oZOkexwKBCcxBl6nih",
+    "doxcnsxxBTSAxKGPkpMD7H45bVg",
+    "doxcnpRsQjGCGF61EF9xICBPjuc",
+    "doxcnV1lKHCqGAKwsh6RUXpctlf",
+    "doxcnpO87s2Mf1ctWcstGJ2mWkh",
+    "doxcn3AmzS5jITN2GQFOatxSt4d",
+    "doxcnMXTwEtrKr0ms5CqlqYf9uc",
+    "doxcnyErpCaBtmupKHuNd8gIJRg",
+    "doxcnAklMVh0kYuoQ2OiDeDzPFh",
+    "doxcnoyGv6lRH4daA2weQdsSZYf",
+    "doxcn5klYlgHpNNHjkKlrTXLJSd",
+    "doxcnPLJI4YpBLrP0Teqlk9VXOz",
+    "doxcniGRTRh5kG4OKfLwkUczJIf",
+    "doxcni5T1EcE90bV1ypRDfmYs0c",
+    "doxcnC2rbMWLSXrexQIZsFyqvsW",
+    "doxcnL5de47ucJgdozy5xGEy3Ue",
+    "doxcnk6jRZjDkdhL7IfXT4ZA5jh",
+    "doxcnyYqhZcMkrdErDX34FyA9df",
+    "doxcnnOdSmqMt9gC8tEfmcwZW2H",
+    "doxcnPHOEVbe7VWFr4SYmneviqd",
+    "doxcnIoPSR8aGcXvyJwMeB5Fopd",
+    "doxcn8IJJkdF10gQWdXP59Zypee",
+    "doxcnnKHkKlm93DAS5omUFp5oqf",
+    "doxcnqPCp9zWdgrGUReFKyDvE2r",
+    "doxcnt1nXXWh2vj5KlQQlbsHcwd",
+    "doxcnqu3ldm1oFx0Seo2hy3EmXf",
+    "doxcnv30WscFHOZ4wlXtRfPLDPe",
+    "doxcnxvIMJLyN7ZHWjBOu0PJZlg",
+    "doxcnS79EpKmCxRdNHYw8Jl6MUd",
+    "doxcnKUWDmAZL1QKo0LdzYXDzLV",
+    "doxcnFiG6adIKVnD9GjNuFGbrOg",
+    "doxcnzobRNxK3qvBMtBjRI7bAeb",
+    "doxcn68Vm0tdYOkSRMvn6dOsARh",
+    "doxcnhTy2J0M9qR59GoPbpwF3pf",
+    "doxcnDvweTCh5k1C7gZvc9YpwPg",
+    "doxcniDAmvxMG2pEYAq0sI4pVIe",
+    "doxcnnuUMty1e7oxERzWcfMaqT1",
+    "doxcnjMB21VQWPqZFOKvvoq9gse",
+    "doxcnFPgqcR1RsvtUPOKSdOEbGf",
+    "doxcnfAuUREYUJLm1JufjLJFbZg",
+    "doxcnjNazVoZ7jvMnojMaUI4bWd",
+    "doxcniBbQUeIGHFhRk2xGBKezKf",
+    "doxcns51awMwX5IQjCQ5QdpnaWc",
+    "doxcnjSd2RnYJYUBbgH1DiAx6yg",
+    "doxcnzR2YmWBmfRI5rNLcsw5QDb",
+    "doxcnGOefKj5KoAiPAJyGTajqDf",
+    "doxcnyQPizh2UuEnHWzoK98H7De",
+    "doxcnGBpovAmrkMT0ZMhIBerNNd",
+    "doxcn2eu526tSG9T2JiN0LyOUAb",
+    "doxcnEVzi5UtupRyPOPPUj5ee2e",
+    "doxcnqBOPsIkZrHfuzQkKgKt9Lf",
+    "doxcnMM8LPU07NAzJFNQrP01O3G",
+    "doxcnmkRpIMmPl7OiSzMY3L2M9Q",
+    "doxcnYFK7HmfJV5DDfjA0d93kCf",
+    "doxcnJ0xZ56wNsfsqabFUVFfupc",
+    "doxcn0OtFWF7bIN2AIbbMuu7uRd",
+    "doxcnHIpLW73ERhMuJD7XAsgrFz",
+    "doxcnIRvISCpP4DVcsMyo1ZtSOf",
+    "doxcn7CPVye0WMqeATMO42pzQIg",
+    "doxcnpPWtVkaGkWl56YgzUV9rAc",
+    "doxcnuTANSXekdmTwpHBrcCZJQb",
+    "doxcnKhuwlB4lwYt6WfdNkqYYRd",
+    "doxcn0w8QrE83lOEckTi4y6kKug",
+    "doxcnFnSXSqNtSjWRO8TaJLf6wF",
+    "doxcn3iC8RMaWGDOPD4ncWimTQm",
+    "doxcnygnJAsiqOKzyMihDLAHdGd",
+    "doxcn2XN18on12dOCoadyL0teXb",
+    "doxcnRmqBZcOheqoCZQAkzPcwwc",
+    "doxcnVZQkNvT21OyXbs0SdyiGSe",
+    "doxcnJIdp4JafEOE3HsfkykCwug",
+    "doxcnBzYS2gQ6XpB5HAHJxD1Ooe",
+    "doxcnlB6peN4jIEuA5TP9pJRLYb",
+    "doxcnuPDRfnXr1JkmRe49sshGBg",
+    "doxcnq13nbJOQ3bZQdLZsVUmTgg",
+    "doxcnsdubiBptcfpl3eJEAxygZe",
+    "doxcnZk72NI6ikBW5s9AYPDuCwb",
+    "doxcnU7kWDGRAPkwZh4Gi39jf3b",
+    "doxcnO4olJr4JqnvVnaXFEVrV4g",
+    "doxcnMkKvXGuR2AkhW6GZLiIfQf",
+    "doxcnbjlS6WMtvrFB3qGMgrWFfb",
+    "doxcnHFsGCCMJdUzOMYMILSCYrb",
+    "doxcnlW8KmXNJd7r8EpEk1VywZN",
+    "doxcnUxSALL4AVGcZCf8EIpBGhd",
+    "doxcnOLY6O05X0y61UIgpDjQR6b",
+    "doxcnx6Hoc9sEeCUchxB7K3mzHf",
+    "doxcnRSAIupvRLJBvvVd74Hiyhd",
+    "doxcnPLAGgU7TdSn03CjtiY3sUc",
+    "doxcnltT7QLfIVV4wdrKSnBDQ3q",
+    "doxcnf6TOCb7z95PEROn6XfaV5W",
+    "doxcn8AGYUlKmkrSVSxwkS2eLMf",
+    "doxcncA8E0luT5ag4lVgY9wy6vh",
+    "doxcnOr57QXtmTBL92xjRLfIoRh",
+    "doxcnygj8ULIttDlS7X864Yqjjd",
+    "doxcn2PN1YRJOc8GgeUSaiL46be",
+    "doxcn9b1cJeSpDwkLSnBjfdqts2",
+    "doxcnUypv5AJNQNFRfhN0MIStCe",
+    "doxcnfpcEh5QDNayk3ClZxeBikc",
+    "doxcndqjywtUUK3MAOoPmdZhnff",
+    "doxcnED5Akn1ZcbGnhRBgtIc8ne",
+    "doxcnx30ogkY6FabaiXc2nFyjKO",
+    "doxcnMQ1yULmCvgq1so8v3IdAYb",
+    "doxcnLTqQziYi3dmwlLCVLt8skc",
+    "doxcnlDmZMLe9uYUcfmdwouJVhh"
+   ],
+   "align": "",
+   "text": {
+    "0": "第7章-数据库操作-MybatisPlus"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn1jO04faJ5dhsHSzWkwBA9d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）创建启动类"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn7OEC7qtN5HXg9BzFgGbsLe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据MybatisPlus的要求，在com.itheima.mapper下创建实体类UserMapper"
+   },
+   "runs": {
+    "0": "*0+i*0*1*2*3+i*0+6*0*1*2*3+a"
+   },
+   "styles": {
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcn8AGYUlKmkrSVSxwkS2eLMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们经常会判断字符串是否为null或者\"\"或者\"   \"去除空格是否为\"\"等这种无效的情况我们可以采用StringUtils工具类帮我们简化对应的判断, 例如以上的代码可以简化成如下内容:"
+   },
+   "runs": {
+    "0": "*0+2m"
+   },
+   "styles": {}
+  },
+  "doxcnKUWDmAZL1QKo0LdzYXDzLV": {
+   "type": "callout",
+   "children": [
+    "doxcnlo4rkCwYmj877bRGGLIbo3",
+    "doxcnqcj28QERo4jsvjFgrQ2Grc",
+    "doxcnbiVQxE1Kxfjq8A05ama51d"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnPJGn6HZpVVSLg2OA4JXFub": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database web01; -- 创建数据库\nuse web01; -- 使用数据库\n\n-- 创建用户表\ncreate table user \n(\n    id       int unsigned primary key auto_increment comment 'ID,主键',\n    username varchar(20) comment '用户名',\n    password varchar(32) comment '密码',\n    name     varchar(10) comment '姓名',\n    age      tinyint unsigned comment '年龄'\n) comment '用户表';\n\n-- 插入数据\ninsert into user(id, username, password, name, age)\nvalues (1, 'daqiao', '123456', '大乔', 22),\n       (2, 'xiaoqiao', '123456', '小乔', 18),\n       (3, 'diaochan', '123456', '貂蝉', 24),\n       (4, 'lvbu', '123456', '吕布', 28),\n       (5, 'zhaoyun', '12345678', '赵云', 27);"
+   },
+   "runs": {
+    "0": "*0+n*0*1+8*0|1+1*0+b*0*1+8*0|2+2*0*1+8*0|a+7j*0*1+7*0|6+67*0+18"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcncA8E0luT5ag4lVgY9wy6vh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "public class UserMapperTest {\n    @Autowired\n    private UserMapper userMapper;\n    @Test\n    public void testSelectByCondition(){\n    \n        User user = new User();\n        user.setUsername(\"zhangsan\");\n        //user.setName(\"张三\");\n        user.setAge(18);\n        \n        LambdaQueryWrapper<Student> lqw = new LambdaQueryWrapper<>();\n        lqw\n        .eq(user.getId()!=null , User::getId, user.getId())\n        .like(StringUtils.isNotBlank(user.getUsername()), User::getUsername, user.getUsername())\n        .eq(StringUtils.isNotBlank(user.getPasword()) , User::getPassword, user.getPassword())\n        .like(StringUtils.isNotBlank(user.getName()) , User::getName, user.getName())\n        .eq(user.getAge()!=null, User::getAge, user.getAge());\n    \n        List<User> users= userMapper.selectList(lqw);\n        for (User u: users) {\n            System.out.println(u);\n        }\n    \n    }\n }"
+   },
+   "runs": {
+    "0": "*0|8+5q*0+8*0*1+l*0|1+1*0+4*0*1+4*0|5+4o*0+e*0*2+c*0*1*2+a*0*2+k*0|1+15*0+c*0*2+c*0*1*2+a*0*2+j*0|1+16*0+e*0*2+c*0*1*2+a*0*2+g*0|5+56*0+j*0*1+3*0|4+y*0+2"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcniBbQUeIGHFhRk2xGBKezKf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "保存用户 insert into user(username,password,age) values('tianqi','123456',25)"
+   },
+   "runs": {
+    "0": "*0+5*0*1+1w"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcn0um9handZE6TWANBsEd67e": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.mapper;\n\nimport com.baomidou.mybatisplus.core.mapper.BaseMapper;\nimport com.itheima.entity.User;\nimport org.apache.ibatis.annotations.Mapper;\n\n@Mapper //次注解标注的接口, 框架会自动生成接口的实现类对象，并给交Spring的IOC容器管理\npublic interface UserMapper extends BaseMapper<User> {\n}"
+   },
+   "runs": {
+    "0": "*0|6+4j*0+8*0*1+19*0|2+1k*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnoTH7m7wH3bwNtkSBMcdbBh": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "7）测试"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnlKjQWaayKdUGMpULyANu1g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 实现步骤"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnMN6F5sze8UGMtDWaQKVZ0g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "T selectById(Serializable id)：根据主键查询一条记录，并封装到一个指定的实体类对象中"
+   },
+   "runs": {
+    "0": "*0*1+1*0+1*0*2+a*0+18"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnOiT1Xkv2L3RxbpDQtXPs4g": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "INPUT：手动设置主键值，需要在插入数据前手动给主键字段赋值"
+   },
+   "runs": {
+    "0": "*0*1+5*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnTAyWp76FsWY7emRqXaeb52": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "动态SQL标签："
+   },
+   "runs": {
+    "0": "*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnU7kWDGRAPkwZh4Gi39jf3b": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "XML方式"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnYFK7HmfJV5DDfjA0d93kCf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnbiVQxE1Kxfjq8A05ama51d": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "成员变量不是数据库中的字段，则需要使用exist表明为false"
+   },
+   "runs": {
+    "0": "*0+j*0*1+5*0+3*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoyGv6lRH4daA2weQdsSZYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MyBatisPlus提供了下面两个方法来进行数据库的条件修改与删除"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnLTqQziYi3dmwlLCVLt8skc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 测试根据前端传入的ID集合批量删除方法\n */\n@Test\npublic void testDeleteBatchIds() {\n    List<Integer> idList = List.of(1, 2, 3, 4);\n    int result = userMapper.deleteBatchIds(idList);\n    System.out.println(\"删除结果: \" + result);\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+m*0*1|1+1*0+3*0*1|1+1*0+5*0*1|1+1*0+y*0*1|1+1*0+1b*0*1|1+1*0+1f*0*1|1+1*0+16*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6mlbQGmL9wB9SYo7Zg5HIf": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "XML映射文件中namespace的值必须跟Mapper接口全限定名一致"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnMBVrKIozlIFOynbz13ZoCb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此接口必须继承BaseMapper<实体类>，还必须添加@Mapper注解，但是不用写实现类"
+   },
+   "runs": {
+    "0": "*0+7*0*1*2*3+f*0+6*0*1*2*3+7*0+b"
+   },
+   "styles": {
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnVbPXzaVzR9kCRgCNib8W4d": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;\nimport com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;\nimport com.baomidou.mybatisplus.core.toolkit.ObjectUtils;\nimport com.baomidou.mybatisplus.core.toolkit.StringUtils;\nimport com.itheima.entity.User;\nimport com.itheima.mapper.UserMapper;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport java.util.List;\n\n\n@SpringBootTest\npublic class UserMapperTest2 {\n\n    @Autowired\n    private UserMapper userMapper;\n\n    //按照name和age查询(有值就查询,无值就不查)\n    @Test\n    public void testSelectList1() {\n        //0. 模拟传入参数\n        String name = \"张三\";\n        Integer age = null;\n\n        //1. 封装查询条件\n        QueryWrapper<User> wrapper = new QueryWrapper<>();\n        if (StringUtils.isNotEmpty(name)) {\n            wrapper.eq(\"name\", name);\n        }\n        if (ObjectUtils.isNotEmpty(age)) {\n            wrapper.eq(\"age\", age);\n        }\n\n        //2. 调用查询方法\n        List<User> userList = userMapper.selectList(wrapper);\n        System.out.println(userList);\n    }\n\n\n    //Lambda\n    //按照name和age查询(有值就查询,无值就不查)\n    @Test\n    public void testSelectList2() {\n        //0. 模拟传入参数\n        String name = \"张三\";\n        Integer age = null;\n\n        //1. 封装查询条件\n        LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<User>();\n        //只有第一个参数为true,才会拼接条件\n        wrapper.eq(StringUtils.isNotEmpty(name), User::getName, name)\n                .eq(ObjectUtils.isNotEmpty(age), User::getAge, age);\n\n        //2. 调用查询方法\n        List<User> userList = userMapper.selectList(wrapper);\n        System.out.println(userList);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|l+hr*0+4*0*1+r*0|1+1*0*1+4*0|2+16*0+8*0*1+b*0|1+1*0*1+8*0|3+1d*0+8*0*1+b*0|1+1*0*1+8*0|1+1f*0+o*0*1+a*0|3+1m*0+o*0*1+a*0|4+1k*0+8*0*1+b*0|1+1*0*1+8*0|1+1i*0+f*0*1+3*0|4+s*0+4*0*1+8*0|1+1*0*1+v*0|1+1*0*1+4*0|2+16*0+8*0*1+b*0|1+1*0*1+8*0|3+1d*0+8*0*1+b*0|1+1*0*1+8*0|1+1v*0+8*0*1+l*0|1+1*0*1+8*0+n*0*1+a*0|1+t*0+w*0*1+a*0|2+s*0+8*0*1+b*0|1+1*0*1+8*0|1+1i*0+f*0*1+3*0|2+q*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnyi6iOhrKrMNIpGOBv5WFtf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "mp支持的主键生成策略有下面几种："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcn19YigltCxeGTelG2Ruxh8d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "执行测试，发现在控制台上输出了下面内容，此内容已经揭示了MybatisPlus的工程流程"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcnOBFUioJmTyq1iPDrt8CFYe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "AUTO：数据库主键自增，依赖数据库的 auto_increment 机制"
+   },
+   "runs": {
+    "0": "*0*1+4*0+x"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnSxfvbPtMe0Nkp8CwoCALte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "因此，很多公司就又对JDBC进行了封装，这就产生了很多操作数据库的高级框架，比如：Mybatis、MybatisPlus、Hibernate、SpringDataJPA等等"
+   },
+   "runs": {
+    "0": "*0+2e"
+   },
+   "styles": {}
+  },
+  "doxcnzobRNxK3qvBMtBjRI7bAeb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "mybatis-plus:\n  configuration:\n      log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开启mp的sql的日志\n  global-config:\n    db-config:\n        #table-prefix: hm_ # 设置表名的统一前缀为hm_  这个适合我们全部表是统一前缀的时候可以这么设置\n        id-type: auto # 设置统一的id生成策略\n  map-underscore-to-camel-case: true  # 驼峰映射\n  mapper-locations: classpath*:/mjj/**/*.xml  # 设置xml方式sql语句存放的位置"
+   },
+   "runs": {
+    "0": "*0|3+2x*0*1+2*0|2+u*0+8*0*1+1n*0|1+1*0*1+8*0+9*0*1+i*0|1+1*0*1+2*0+y*0*1+8*0|1+1*0+1t"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnFPgqcR1RsvtUPOKSdOEbGf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注解方式自定义SQL需要在Mapper接口中自定义方法，然后再使用Mybatis提供注解（@Insert、@Select、@Delete、@Update）声明SQL"
+   },
+   "runs": {
+    "0": "*0+19*0*1+v*0+6"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnMkKvXGuR2AkhW6GZLiIfQf": {
+   "type": "callout",
+   "children": [
+    "doxcnTAyWp76FsWY7emRqXaeb52",
+    "doxcngsS13SymKp84DNKJSzrlHc",
+    "doxcnNsZu0Cisrp3G2RHG5LeBAd"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "doxcnhUZgXerMFtLntOsCNnvpie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "MybatisPlus支持使用多种格式组装条件，我们推荐使用Lambda格式"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnlB6peN4jIEuA5TP9pJRLYb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@SpringBootApplication\n@MapperScan(\"cn.itcast.mapper\")\npublic class App {\n    public static void main(String[] args) {\n        SpringApplication.run(App.class, args);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+3b*0+q*0*1+3*0|2+p*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnlo4rkCwYmj877bRGGLIbo3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般情况下我们并不需要给字段添加@TableField注解，一些特殊情况除外："
+   },
+   "runs": {
+    "0": "*0+g*0*1+b*0+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnmRR4IkJ6Ewlo2u6evD0y0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在Mybatis的开发规范中，持久层的命名规范为XxxxMapper（而不适用xxxDao），所以这个接口我们也称为Mapper接口"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "doxcnsUAlSnRxJfgnekjjGt9Zsc": {
+   "type": "code",
+   "children": [],
+   "language": "YAML",
+   "align": "",
+   "text": {
+    "0": "#配置数据库连接信息\nspring:\n  datasource:\n    driver-class-name: com.mysql.cj.jdbc.Driver # 数据库驱动,固定写法\n    url: jdbc:mysql://localhost:3306/web01 # MySQL连接, 格式为 jdbc:mysql://数据库服务地址:数据库端口号/数据库名称\n    username: root  # 数据库账户名\n    password: root  # 数据库密码 \n\n# 配置MyBatis-Plus\nmybatis-plus:\n  configuration:\n    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl"
+   },
+   "runs": {
+    "0": "*0*1+a*0|8+6j*0*1+g*0|3+w*0+1l"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnsxshwChp4XCMnjJySPKPtb": {
+   "type": "callout",
+   "children": [
+    "doxcnOAoYjFr6jalslPmHNqsHOe",
+    "doxcn6Y6Xo6McO2r1wIz0HAr4of",
+    "doxcnA9kmoNL8F8w5AkKRlW1W6e",
+    "doxcnyi6iOhrKrMNIpGOBv5WFtf",
+    "doxcnOBFUioJmTyq1iPDrt8CFYe",
+    "doxcnOiT1Xkv2L3RxbpDQtXPs4g",
+    "doxcn7yxVJd3eMshnqqM7PWdGvg",
+    "doxcnB0p0LIk1QN9a7zDqUQGJof",
+    "doxcnNxeoC1leL4Z6K0jPSX6QWf"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "doxcnBb3uIayFjoLaJ23MU2pA9c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "JDBC是sun公司提供的一套使用Java语言操作关系型数据库的API，但是使用起来代码非常繁琐"
+   },
+   "runs": {
+    "0": "*0*1+4*0+18"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnuBv5crD65t3HcaF4WUhyag": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在com.itheima.entity下创建实体类User，注意根据MybatisPlus的要求，实体类必须指定对应的数据表的名字"
+   },
+   "runs": {
+    "0": "*0+1*0*1*2*3+i*0+6*0*1*2*3+4*0+10"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn2PN1YRJOc8GgeUSaiL46be": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Delete from user where id in (1,3,10);"
+   },
+   "runs": {
+    "0": "*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnDvweTCh5k1C7gZvc9YpwPg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果MybatisPlus的BaseMapper中提供的方法无法满足我们的业务需求，我们也可以自定义SQL语句实现对数据库的操作，这里的SQL可以使用两种方式书写"
+   },
+   "runs": {
+    "0": "*0+29"
+   },
+   "styles": {}
+  },
+  "doxcnKhuwlB4lwYt6WfdNkqYYRd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在SpringBoot的配置文件application.yaml中配置xml文件所在的位置"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnPLJI4YpBLrP0Teqlk9VXOz": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int delete(Wrapper<T> wrapper)：条件删除"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+6*0+p"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcndqjywtUUK3MAOoPmdZhnff": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//根据前端出入的ID集合批量删除\nint deleteBatchIds(List<Integer> idList);"
+   },
+   "runs": {
+    "0": "*0+h*0*1|1+1*0+15"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnnKHkKlm93DAS5omUFp5oqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "例如:"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnuTANSXekdmTwpHBrcCZJQb": {
+   "type": "heading3",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）配置文件"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "Af8yd3rzbofW4fxmR3BcIqn4n6c": {
+   "type": "sheet",
+   "sheet": "Kg9JsUbP0h7yagtBZcbcxd5enEG_kVI83d"
+  },
+  "doxcnt1nXXWh2vj5KlQQlbsHcwd": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create table tb_course (\n    id int unsigned primary key auto_increment comment '课程id',\n    subject tinyint unsigned not null comment '课程学科',\n    name varchar(20) not null comment '课程名称',\n    price int unsigned not null comment '课程价格（元）',\n    target tinyint unsigned not null comment '适用人群',\n    description varchar(100) comment '课程介绍',\n    created datetime not null comment '创建时间',\n    updated datetime not null comment '修改时间'\n) comment '课程表';"
+   },
+   "runs": {
+    "0": "*0*1+d*0|1+c*0+4*0*1+1f*0*2+6*0|1+2*0+4*0*1+16*0*2+6*0|1+2*0+4*0*1+c*0+1*0*3+2*0+2*0*1+h*0*2+6*0|1+2*0+4*0*1+10*0*2+9*0|1+2*0+4*0*1+15*0*2+6*0|1+2*0+4*0*1+j*0+1*0*3+3*0+2*0*1+8*0*2+6*0|1+2*0+4*0*1+y*0*2+6*0|1+2*0+4*0*1+y*0*2+6*0|1+1*0+2*0*1+8*0*2+5*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlight",
+     "rgb(46,161,33)"
+    ],
+    "3": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ],
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnx30ogkY6FabaiXc2nFyjKO": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!--\n    foreach:\n        collection=\"要遍历的集合/数组\"\n        item=\"每次遍历的元素变量名\"\n        open=\"拼接的开头字符\"\n        close=\"拼接的结尾字符\"\n        separator=\"元素之间的分隔符\"\n-->\n<delete id=\"deleteBatchIds\">\n    delete from user where id in\n    <foreach collection=\"idList\" item=\"item\" separator=\",\" open=\"(\" close=\")\">\n        #{item}\n    </foreach>\n</delete>"
+   },
+   "runs": {
+    "0": "*0*1+4*0|1+1*0*1+c*0|1+1*0*1+u*0|1+1*0*1+p*0|1+1*0*1+m*0|1+1*0*1+n*0|1+1*0*1+s*0|1+1*0*1+3*0|3+1r*0+3*0*2+23*0|1+1*0*2+f*0|1+1*0*2+e*0|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbjlS6WMtvrFB3qGMgrWFfb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserMapper"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn4UfAm9nxK1S0y5w1CgmKic": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握使用Mybatis-plus完成单表的动态条件查询"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn68Vm0tdYOkSRMvn6dOsARh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn6Y6Xo6McO2r1wIz0HAr4of": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "@TableId(type = IdType.AUTO)"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnze3D4EbmDiB15h4ywqDTwd": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）创建maven项目，添加依赖"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcn41LCsVXvuZkpBJaXAMCN7c": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够利用mybatis-plus提供的功能完成对数据库的CRUD的操作"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnIoPSR8aGcXvyJwMeB5Fopd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个注解用于标注实体类普通属性和表中的普通列不一致的问题, 属性在表中不存在的问题"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnJIdp4JafEOE3HsfkykCwug": {
+   "type": "image",
+   "align": "center",
+   "src": "926553a40fd3a98349983e48.webp",
+   "width": 1813,
+   "height": 504,
+   "caption": {}
+  },
+  "doxcnVZQkNvT21OyXbs0SdyiGSe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "如果低版本mybatis的话, 如果没有按照官方建议走的话, 需要在application.yml中配置mapper所在的文件位置"
+   },
+   "runs": {
+    "0": "*0+1t"
+   },
+   "styles": {}
+  },
+  "doxcnnuUMty1e7oxERzWcfMaqT1": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "XML方式：适合比较复杂的SQL书写"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnsxxBTSAxKGPkpMD7H45bVg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//投影和排序\n//select name,age from user order by age asc\n@Test\npublic void test4() {\n    //1. 封装查询条件\n    LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<>();\n    //1-1 设置返回字段\n    wrapper.select(User::getName, User::getAge);\n    //1-2 设置排序条件\n    wrapper.orderByDesc(User::getAge);\n\n    //2. 执行查询\n    List<User> userList = userMapper.selectList(wrapper);\n    System.out.println(userList);\n}"
+   },
+   "runs": {
+    "0": "*0*1+7*0|1+1*0*1+18*0|3+t*0+4*0*1+b*0|1+1*0*1+4*0|1+1r*0+4*0*1+c*0|1+1*0*1+4*0|1+19*0+4*0*1+c*0|1+1*0*1+4*0|2+10*0+4*0*1+9*0|1+1*0*1+4*0|1+1i*0+b*0*1+3*0|1+k*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapperTest2\n"
+   }
+  },
+  "doxcnw3mzNweMEHAl59NAqsgxth": {
+   "type": "image",
+   "align": "left",
+   "src": "7df02dbed77d8a5d90698d0a.webp",
+   "width": 1541,
+   "height": 448,
+   "caption": {}
+  },
+  "doxcn9b1cJeSpDwkLSnBjfdqts2": {
+   "type": "callout",
+   "children": [
+    "doxcnyqunUenqacKmQxa4MdvTYb"
+   ],
+   "emoji_value": "1f956",
+   "align": "left"
+  },
+  "doxcnG84jOYfbt3oOIjcnxPXt4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List<T> selectByIds(Collection idList)：根据id集合查询多条记录，并封装到一个指定的实体类对象集合中"
+   },
+   "runs": {
+    "0": "*0*1+7*0+1q"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ]
+   }
+  },
+  "doxcnIRvISCpP4DVcsMyo1ZtSOf": {
+   "type": "image",
+   "align": "left",
+   "src": "241b308a2edd43b896bb78cd.png",
+   "width": 1924,
+   "height": 1055,
+   "caption": {}
+  },
+  "doxcnUxSALL4AVGcZCf8EIpBGhd": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<!-- 根据传入的User对象中不为空的属性进行查询 支持动态SQL-->\n<!--\n    <if>：条件判断，在test属性中指定的条件成立时，才会拼接对应的SQL片段\n    <where>：只会在有成立的if条件时，才会插入WHERE子句，而且还会自动去除第一个条件前面多余的and/or。\n-->\n<select id=\"selectByUser\" resultType=\"com.itheima.entity.User\">\n    select * from user\n    <where>\n        <if test=\"id != null\">\n            id = #{id}\n        </if>\n        <if test=\"username != null and username != ''\">\n            and username like concat( '%',#{username} ,'%')\n        </if>\n        <if test=\"password != null and password != ''\">\n            and password = #{password}\n        </if>\n        <if test=\"name != null and name != ''\">\n            and name like concat ('%' , #{name}, '%')\n        </if>\n        <if test=\"age != null\">\n            and age = #{age}\n        </if>\n    </where>\n</select>"
+   },
+   "runs": {
+    "0": "*0+12*0*1|1+1*0+4*0*1|1+1*0+17*0*1|1+1*0+1q*0*1|1+1*0+3*0*1|1+1*0+1r*0*1|1+1*0+m*0*1|1+1*0+b*0*1|1+1*0+u*0*1|1+1*0+m*0*1|1+1*0+d*0*1|1+1*0+1j*0*1|1+1*0+1n*0*1|1+1*0+d*0*1|1+1*0+1j*0*1|1+1*0+12*0*1|1+1*0+d*0*1|1+1*0+1b*0*1|1+1*0+1h*0*1|1+1*0+d*0*1|1+1*0+v*0*1|1+1*0+s*0*1|1+1*0+d*0*1|1+1*0+c*0*1|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnaXm8A7AMwUhLpj6EKQFNhd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握使用XML方式完成自定义sql"
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnf6TOCb7z95PEROn6XfaV5W": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "补充: StringUtils的使用"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnhaVurihLx3rLDQWoomZ9Lb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int updateById(T entity)：根据id更新一条记录"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+a*0+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnqpv7zFVJORdKpMrTaOO8Tc": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）准备一个数据库web01，并创建user表"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcn3787LGXasVhi1qia7P6aHg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在test目录下，创建一个测试类com.itheima.test.UserMapperTest来测试UserMapper接口中的方法，代码如下："
+   },
+   "runs": {
+    "0": "*0+1*0*1*2*3+4*0+b*0*1*2*3+v*0+p"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "3": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnUhiXAfYfVYelCtp1VoDlVb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握XML中常见的动态标签完成动态条件查询"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnZk72NI6ikBW5s9AYPDuCwb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 动态条件查询"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcniGRTRh5kG4OKfLwkUczJIf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//条件更新\n//update tb_user set age = 10,password = '123123' where name = '赵云'\n@Test\npublic void testUpdate() {\n    //1. 设置更新条件 where部分\n    LambdaUpdateWrapper<User> wrapper = new LambdaUpdateWrapper<>();\n    wrapper.eq(User::getName, \"赵云\");\n\n    //2. 设置更新字段 set部分\n    User user = new User();\n    user.setAge(10);\n    user.setPassword(\"123123\");\n\n    //3. 执行更新\n    userMapper.update(user, wrapper);\n}\n\n//条件删除\n//delete from tb_user where name = '赵云'\n@Test\npublic void testDelete() {\n    //1. 设置删除条件\n    LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<>();\n    wrapper.eq(User::getName, \"赵云\");\n\n    //2. 执行删除\n    userMapper.delete(wrapper);\n}"
+   },
+   "runs": {
+    "0": "*0*1+6*0|1+1*0*1+1v*0|3+y*0+4*0*1+j*0|1+1*0*1+4*0|3+2v*0+4*0*1+h*0|1+1*0*1+4*0|4+26*0+4*0*1+9*0|1+1*0*1+4*0|3+11*0*1+6*0|1+1*0*1+13*0|3+y*0+4*0*1+b*0|1+1*0*1+4*0|3+2t*0+4*0*1+9*0|1+1*0*1+4*0|1+s*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapperTest2\n"
+   }
+  },
+  "doxcnjSd2RnYJYUBbgH1DiAx6yg": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Mapper //此注解标注的接口, 框架会自动生成接口的实现类对象，并给交Spring的IOC容器管理\npublic interface UserMapper extends BaseMapper<User> {\n\n    //1. 保存用户 insert into user(username,password,age) values('tianqi','123456',25)\n    //#{username}表示获取参数对象中指定属性的值\n    @Insert(\"insert into user(username,password,age) values(#{username},#{password},#{age})\")\n    void saveUser(User user);\n\n    //2. 根据年龄分组，统计每个年龄组的人数  select age, count(1) as num from user group by age\n    @Select(\"select age, count(1) as num from user group by age\")\n    List<Map<String, Integer>> countAge();\n}"
+   },
+   "runs": {
+    "0": "*0+8*0*1+19*0|3+1l*0+4*0*1+26*0|1+1*0*1+w*0|1+1*0*1+4*0|3+3d*0+4*0*1+22*0|1+1*0*1+4*0|2+2x*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn9zTHETlBqbZ5Jl2bdGfDnb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "int deleteById(Serializable id)：根据id删除一条记录"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1*0*2+a*0+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(222,120,2)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnOLY6O05X0y61UIgpDjQR6b": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）测试类"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnS79EpKmCxRdNHYw8Jl6MUd": {
+   "type": "callout",
+   "children": [
+    "doxcnSWotk282Xw8Yo8gcGWWZwe",
+    "doxcn66ncGKJgALnyeg6Ae2hXeg"
+   ],
+   "emoji_value": "1f44d",
+   "align": "left"
+  },
+  "doxcns51awMwX5IQjCQ5QdpnaWc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "根据年龄分组，统计每个年龄组的人数  select age, count(1) as num from user group by age"
+   },
+   "runs": {
+    "0": "*0+j*0*1+1e"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcntlHj29FekPJTH2GyQaIs9c": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.test;\n\nimport com.itheima.entity.User;\nimport com.itheima.mapper.UserMapper;\nimport org.junit.jupiter.api.Test;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.boot.test.context.SpringBootTest;\n\nimport java.util.List;\n\n//注意: 测试类要放在主程序包或者子包下\n@SpringBootTest //SpringBoot测试类注解\npublic class UserMapperTest {\n\n    //从IOC容器中获取UserMapper接口的实现类对象\n    @Autowired\n    private UserMapper userMapper;\n\n    //测试查询所有用户\n    @Test\n    public void testFindAll() {\n        List<User> userList = userMapper.selectList(null);\n        for (User user : userList) {\n            System.out.println(user);\n        }\n    }\n\n    // int insert(T entity) ：向数据表插入一条记录\n    @Test\n    public void testInsert() {\n        User user = new User();\n        user.setUsername(\"zhangsan\");\n        user.setPassword(\"123456\");\n        user.setName(\"张三\");\n        user.setAge(20);\n        int result = userMapper.insert(user);\n        System.out.println(\"插入结果: \" + result);\n        System.out.println(\"生成的ID: \" + user.getId());//MyBatis会自动返回ID\n    }\n\n    // T selectById(Serializable id)：根据主键查询一条记录，并封装到一个指定的实体类对象中\n    @Test\n    public void testSelectById() {\n        User user = userMapper.selectById(1);\n        System.out.println(user);\n    }\n\n    // List<T> selectBatchIds(Collection idList)：根据id集合查询多条记录，并封装到一个指定的实体类对象集合中\n    @Test\n    public void testSelectBatchIds() {\n        List<Integer> idList = List.of(1, 2, 3);\n        List<User> userList = userMapper.selectByIds(idList);\n        for (User user : userList) {\n            System.out.println(user);\n        }\n    }\n\n    // int updateById(T entity)：根据id更新一条记录\n    @Test\n    public void testUpdateById() {\n        User user = new User();\n        user.setId(1);\n        user.setName(\"李四\");\n        user.setAge(25);\n        int result = userMapper.updateById(user);\n        System.out.println(\"更新结果: \" + result);\n    }\n\n    // int deleteById(Serializable id)：根据id删除一条记录\n    //测试根据ID删除用户\n    @Test\n    public void testDeleteById() {\n        int result = userMapper.deleteById(1);\n        System.out.println(\"删除结果: \" + result);\n    }\n\n    // int deleteBatchIds(Collection idList)：根据id集合删除记录\n    @Test\n    public void testDeleteBatchIds() {\n        List<Integer> idList = List.of(2, 3);\n        int result = userMapper.deleteByIds(idList);\n        System.out.println(\"批量删除结果: \" + result);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|a+7t*0*1+l*0|1+1*0+g*0*1+h*0|3+w*0+4*0*1+t*0|1+1*0*1+4*0|3+1b*0+4*0*1+a*0|1+1*0*1+4*0|4+3q*0+j*0*1+3*0|4+x*0+4*0*1+z*0|1+1*0*1+4*0|8+6q*0+f*0*1+3*0|1+t*0+f*0*1+3*0+z*0*1+g*0|1+1*0*1+4*0|2+3*0+4*0*1+1n*0|1+1*0*1+4*0|3+2f*0+f*0*1+3*0|3+n*0+4*0*1+23*0|1+1*0*1+4*0|2+19*0+10*0*1+2*0|3+32*0+j*0*1+3*0|4+x*0+4*0*1+12*0|1+1*0*1+4*0|7+5j*0+f*0*1+3*0|3+10*0+4*0*1+19*0|1+1*0*1+g*0|1+1*0*1+4*0|3+2g*0+f*0*1+3*0|3+10*0+4*0*1+1f*0|1+1*0*1+4*0|2+19*0+10*0*1+2*0|2+1p*0+f*0*1+3*0|2+11*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn2qF7JzpbKyyhchoFQsCXme": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "//查询条件\n@Test\npublic void testSelectList3() {\n    //1. 封装查询条件\n    LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<>();\n\n    wrapper.eq(User::getId, 1)\n            .likeLeft(User::getName, \"张三\")\n            .or()//不适用or的话 默认是and连接多个条件\n            .between(User::getAge, 10, 20);\n\n    //2. 执行查询\n    List<User> userList = userMapper.selectList(wrapper);\n    System.out.println(userList);\n}"
+   },
+   "runs": {
+    "0": "*0*1+6*0|3+13*0+4*0*1+b*0|1+1*0*1+4*0|4+3u*0+h*0*1+m*0|1+1*0*1+c*0|2+x*0+4*0*1+9*0|1+1*0*1+4*0|1+1i*0+b*0*1+3*0|1+k*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "UserMapperTest2\n"
+   }
+  }
+ }
+}

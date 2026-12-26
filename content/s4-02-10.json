@@ -1,0 +1,2723 @@
+{
+ "page": "BpB8dC42IoFVXYxRA3OcmYeGngl",
+ "blocks": {
+  "O9Q3dtvVjoLkB1xKWQEcrKRWn6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBQ6mtfvJhoNQvP8tZ8kjWe": {
+   "type": "image",
+   "align": "left",
+   "src": "6f835737ea3bd03ee393f37f.webp",
+   "width": 1333,
+   "height": 386,
+   "caption": {}
+  },
+  "doxcnBkXjc8IGJTXwOsydLEWd8g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多对多 ：需要建立一张中间表，中间表中有两个外键字段，分别关联两方的主键"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnHPblbNx6c9pw5EGqjFS1He": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 多表查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnOxkoaVlbW9syhS6d6hh1ib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4. 查询在 \"2010-05-01\" 后入职，且薪资高于 10000 的 \"教研部\" 员工信息，并根据薪资倒序排序"
+   },
+   "runs": {
+    "0": "*0*1+1m"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "BpB8dC42IoFVXYxRA3OcmYeGngl": {
+   "type": "page",
+   "children": [
+    "doxcn17vRaISWC7KV1SBAVAQhmb",
+    "doxcn1LSUJBIYxthEEkSCw1PiUb",
+    "doxcnJkLVWRinPNWplzYT0wpOAe",
+    "VGj8dFHv7oNSZlxJWZPc3KICnCT",
+    "UzCvdmgQpoXQ7Gxe1JwcgyqTnBg",
+    "O9Q3dtvVjoLkB1xKWQEcrKRWn6e",
+    "doxcnD8niQXQGr54YpEL3CFXEPT",
+    "doxcnBRznLKwXLjv6pTpqFB2h9f",
+    "doxcnR0oLKw5Yd1sGXJkPfMMFQf",
+    "doxcn1Xz02MEHCbnLWvfWTSQVOb",
+    "doxcnudWcs2d7dWaBm6UrdEmPOe",
+    "doxcnxaVxEeyoDTFn0P6k1T0vEd",
+    "doxcnEWpI6B6S2vNUuafgeCjtrd",
+    "doxcnWkgEYJ4Pv0SD3Rc46MldHg",
+    "doxcnKFTNokFqNL02yVdz31hbHb",
+    "doxcn9wccusQxIvD5gHWwimz35f",
+    "doxcnjpYMfAgBJwYzjeSVYvsuCh",
+    "doxcnETiCIlbG8gfuymke4c9fMh",
+    "doxcn6eZRfBp4GWnRugnrPNvgIe",
+    "doxcnam8m46XChsVclDP9E9OFAh",
+    "doxcnrJGipRtwFCpT2jJ77sGJSb",
+    "doxcnJhKb5jxxufAiRRraCjQnmd",
+    "doxcnUyyroGKUI83V2dmnZj2CTc",
+    "doxcnq8mBY0sq9Se7Y6f6Nlutte",
+    "doxcnUJSZOABKGX6FfpkLqy8ffb",
+    "doxcnBeS2XIWjLrrKvu1v0AQShC",
+    "doxcnf5bgvGmf6NXDgTJVRhWKeb",
+    "doxcnKWTystlHlvcjs7qtOd0rdb",
+    "doxcnBQ6mtfvJhoNQvP8tZ8kjWe",
+    "doxcncVrpF0aG4jwGqxwqwkxLJg",
+    "doxcn20XhcuphxTQCr7XFnBc7Ch",
+    "doxcnCPfUYsBdVwbTxanYmiFYl0",
+    "doxcnW3FYdBf2Nsh6QLso7yOpje",
+    "doxcnfq5ItCZWiZPXdaZhZ2GKSg",
+    "doxcn0vPcWzEhXLTspQvgJlc1Dd",
+    "doxcnowPZUWKu7E1Q314ij7f8Ab",
+    "doxcnhSi4fFyNQ7A9Ud3EdBAsEf",
+    "doxcn09nH8xzEwqBXmbrczHMkwg",
+    "doxcn4tNbfMucmkEBUSKwdgK3yb",
+    "doxcnBOUe5aDqBfKbn76wtvGdtb",
+    "doxcnrZYDf87EBZt6EhDmvIEjOr",
+    "doxcnxCnaGjVnofBwTedFInfZef",
+    "doxcnluxAnUE8F6zVe5mPIAp2dg",
+    "doxcn5V2TZWYCwsKHgQ0rP1uUJb",
+    "doxcnsmMp9mglUbP4VCXVkjN03b",
+    "doxcn3utXDTClsTMCI6POxYxphh",
+    "doxcnpsAUGWNG8MzQtoG4QaZu9d",
+    "doxcnvWYHnNl6LmyO9OdjF7CU6f",
+    "doxcnLMUl6gVUhPxWZMc4b9Diyc",
+    "doxcn8zicbIOEloHOffWuZvhq7e",
+    "doxcnFVE662BVTx6DYNfUPku49g",
+    "doxcnU5GKVW96A6XzCksWB9eeoc",
+    "doxcnLs6v7yUce9s2XIgwsUWEt9",
+    "doxcn2eCItJqmWIPVxLVj3dUnBf",
+    "doxcn3omj7i2B8iwkz8i7plypHc",
+    "doxcnhaCGYaiYoHsHVYEa9YfrIf",
+    "doxcney5gkEXmn19DwCyUxXZ8ng",
+    "doxcnLwBSBuV1aQO4HIFNT6uc2e",
+    "doxcnFzOq2Z9KBfR8KYFunBOQpg",
+    "doxcnJ7CfRnfSC6ffAzhxCrQZ5g",
+    "doxcnHeDKqjEz9XL6icHx71hHWh",
+    "doxcne5oHGNj45CSnRn6IBNwTqf",
+    "doxcnUG5QGT6O5NarYIbfes79kf",
+    "doxcn7y4jyFim80leZcMPCPfnrc",
+    "doxcnBkXjc8IGJTXwOsydLEWd8g",
+    "doxcnRcGQ7QvqrjsiXSfG8GnJPh",
+    "doxcnFJ6PYIoKagkYt5B9YhVrZf",
+    "doxcnJCwmRRCydb3drJptl7MzKR",
+    "doxcnL4q62HgBxgI3sBmPjqM0Pd",
+    "doxcnVJ8xyP7tkEejPLbqzFnxte",
+    "doxcnrbw8bYOTxBmHWz0v4sdTAb",
+    "doxcn5JxRbdmwxcVl0ZT1KStesf",
+    "doxcnUp3V0iG9dV4p4EZ8tTlhgc",
+    "doxcn649Jzr0BLBQRkT77TZNgEh",
+    "doxcnnt1kwBU5Bzn8QkTWISlpPn",
+    "doxcnv3NZbhvIDPMU7cWBhq1DEV",
+    "doxcnS3be55lgKQmoQDzLtqoJgh",
+    "doxcnbazZ6tm1HqXr4bkauOMgne",
+    "doxcnD4GE2DpH7nLP8KKTla6Rjg",
+    "doxcnBsRiJsnDk8tpTrx12zLwbd",
+    "doxcnoso0TnMksj9njN3y5ZHTLh",
+    "doxcn8tqdAINWHACWg8nrSInwJe",
+    "doxcnf4bE9YSuu8z7uj1tWbEhMf",
+    "doxcn7klyMJhgcotb1oZ2OS4jWc",
+    "doxcnHPblbNx6c9pw5EGqjFS1He",
+    "doxcnGCCBC8RkS7vYWGr1mAiXeb",
+    "doxcngwq5u9rn5Due3XQi83iXfg",
+    "doxcntKXgUr1GjleH9dYqKyzc9g",
+    "doxcnppbAfQ2niSVDLcZ0QH3Pwd",
+    "doxcncfH3Tvmy5EkaOG4aFByDif",
+    "doxcn7LiEgETuB1dFfhwPGmkVhh",
+    "doxcnLnoUhBzjlUsDTAymkrTeRh",
+    "doxcntjCxvq4AYzRNXf1xDFtj6e",
+    "doxcnTCB79KtStBXZlyvGjXJxWg",
+    "doxcngtgdO8YXQbEto379JpuHT4",
+    "doxcnIR198GgoQv7WyUY5jn5UYe",
+    "doxcnt6NBqRXAwSErds3ziWnIId",
+    "doxcnfw0QK9zcK6xOKnbUR9E30d",
+    "doxcnBeoB309PFPNETvLFln7Nmf",
+    "doxcnJpzs5l5mjbsyo4F8uc32A4",
+    "doxcnB2Y2g5nrAv9f3cXi3YXEzd",
+    "doxcnLLuBqeqq5YrT0oINACZfQe",
+    "doxcn2O748O4Zp6jCsSP0zucAVe",
+    "doxcnGl8f8SJsXqndW0LM9QaYwf",
+    "doxcnNv2hPNsYHMTDrt92lEqRoc",
+    "doxcnhdpR83MC78KyWhyTskWSib",
+    "doxcntecR8cJoUvjwimr6Wk6IAh",
+    "doxcnKMYFdGiK1PltMDQfHEDmah",
+    "doxcniv9KLnHHgDj5CtLBMyRGEe",
+    "doxcnAjuzv3Bd6LniEYH8LcYrr0",
+    "doxcnpiw4stTTX59quU2yPysJOh",
+    "doxcn6zAAFDXArvjg4Y9uPNhG9b",
+    "doxcnZDIMVDbQIjA6XjFi8RRHP4",
+    "doxcnKFxQNdPPNJWrLdtTn9O5nb",
+    "doxcnZcGPiEqgKq8LtbHfsVX6Ag",
+    "doxcndLUULEygX61TtdCUgDk0de",
+    "doxcnxesxOY0zSx9g3KkrDGFpXb",
+    "doxcnwj4iDvdMu7sE6agobcQ28d",
+    "doxcn7HpKMaYlbrKOTEQHxLlsRR",
+    "doxcnAb8N4LJEz7U5E855jRsq9e",
+    "doxcnMHHZuX4dcOFhK5IVjz0vBd",
+    "doxcnEjjMMxQRKUguwURvVCSk6d",
+    "doxcn149rBq7Soi83l8ipMzFFug",
+    "doxcnBo0SlEDrExKw4g7siU42Re",
+    "doxcntrY3DcLDI8JNLal1ICLXmg",
+    "doxcnDSx9wJYCK6XkgkYerqwx3b",
+    "doxcnIYQ5SKlWWa8DcpkpLPFhfc",
+    "doxcn2OJ066uXvN6IIMP4H8IsOh",
+    "doxcn7S944G6qtL84CgCxKZAndh",
+    "doxcnzrxMrNFxasGLomLRT8Wp7e",
+    "doxcnfSZQqOJZ1NxFt7AUO6Qo0d",
+    "doxcnjdOFWEhrvVHXUOAaiLx7Sd",
+    "doxcnTwBdBScEP4b3XIEA7rgEAb",
+    "doxcnVupWW9zWx2PGkTMEix5mGh",
+    "doxcndZW2myGIJeJNSFsjZvZ2Ye",
+    "doxcnovSRK9zOMLPVBw9JMkLqJd",
+    "doxcnOhp0Oxzn1Dyf9Vr0Uq88re",
+    "doxcn8Zpd0onTBog23b9GVbx2qm",
+    "doxcnx5mW2sy5bLPhFC4lBsUHTd",
+    "doxcnEKxQUAejQCeO2SPL4DVZnf",
+    "doxcnFQ9dOVBxd9wU7XKNM97QRe",
+    "doxcn123qWzXeFeKI29157yfksP",
+    "doxcnQ36wZItHHFXAk7LO6HOK3b",
+    "doxcnxM8wDOta9AgR8Svt3AVQ8c",
+    "doxcnb3jCMnr4ZIKwaJKATjomQh",
+    "doxcn3EUgSwbosWWN2p6LYHXicg",
+    "doxcnmK7UV8BRFWSxqwdJQxK8vc",
+    "doxcnVCezZDHTRPXUPgWzu5mIJe",
+    "doxcnOputGVddFtPQDOpBNTntMf",
+    "doxcnN9y6iVKH9XqxhT298Rn9pb",
+    "doxcnKdHXVdr09jSqAgAxAFHQwf",
+    "doxcn0c5AcfGjQojErW0ExwPAoc",
+    "doxcnOxkoaVlbW9syhS6d6hh1ib",
+    "doxcn41yW1d76HEVldyqC2mdk6b",
+    "doxcn10FVKf9LLhrwEbxfQ1SqdC",
+    "doxcn76dX7wV2BHWnvUMLYkDYpc",
+    "WLnXdZyiQoZBgIx2dNpctM3XnKh",
+    "IrZndzutfoM5WGx66OEcq7IDncg"
+   ],
+   "align": "",
+   "text": {
+    "0": "第9章-轻客管家-多表设计"
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcn41yW1d76HEVldyqC2mdk6b": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select * from tb_emp e , tb_dept d where e.dept_id = d.id and e.entry_date > '2010-05-01' and e.salary > 10000 and d.name = '教研部' order by e.salary desc;"
+   },
+   "runs": {
+    "0": "*0+7*0*1+2*0+40"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn7HpKMaYlbrKOTEQHxLlsRR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询，又称为嵌套查询，指的是SQL语句中嵌套select语句，格式如下："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnUG5QGT6O5NarYIbfes79kf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "总结一下本章节的内容，三种表关系设计原则如下："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnxesxOY0zSx9g3KkrDGFpXb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select e.name , d.name from tb_emp as e right join tb_dept as d on e.dept_id = d.id;"
+   },
+   "runs": {
+    "0": "*0+2c"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnfw0QK9zcK6xOKnbUR9E30d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用左表中的每一条数据分别去连接右表中的每一条数据, 仅仅显示出匹配成功的那部分（交集）"
+   },
+   "runs": {
+    "0": "*0+18"
+   },
+   "styles": {}
+  },
+  "doxcn4tNbfMucmkEBUSKwdgK3yb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 创建表的时候添加\ncreate table 表名(\n    列名  列类型,\n    [constraint 约束名: 外键列_fk]  foreign key (列名)  references  主表(主键)\n)\n-- 创建表之后单独添加\nalter table 表名 add [constraint 约束名]  foreign key (列名)  references 主表(主键)"
+   },
+   "runs": {
+    "0": "*0|6+3g*0+20"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn7S944G6qtL84CgCxKZAndh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常用格式：select 字段列表 from 表 where 字段名 = (子查询)"
+   },
+   "runs": {
+    "0": "*0+5*0*1+10"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnETiCIlbG8gfuymke4c9fMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "项目开发中，在进行数据库表结构设计时，会根据业务需求及业务模块之间的关系，分析并设计表结构"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcnOwD3fX9M2Tkoz2pdRU4pKb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "select  字段列表   from   表1  "
+   },
+   "runs": {
+    "0": "*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnUyyroGKUI83V2dmnZj2CTc": {
+   "type": "image",
+   "align": "left",
+   "src": "0eef7d645e5605a7b37ef098.webp",
+   "width": 1411,
+   "height": 219,
+   "caption": {}
+  },
+  "doxcn0vPcWzEhXLTspQvgJlc1Dd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以看到开发部下有员工张三，那如果此时要对开发部执行删除操作，会发生什么呢？"
+   },
+   "runs": {
+    "0": "*0+6*0*1+3*0+4*0*1+3*0+o"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnCPfUYsBdVwbTxanYmiFYl0": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 外键约束(了解)"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnEWpI6B6S2vNUuafgeCjtrd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多表关系：学习如何分析表与表之间的关联关系以及确定到底是哪种关系"
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnVCezZDHTRPXUPgWzu5mIJe": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select e.* from tb_emp as e , tb_dept as d where e.dept_id = d.id and d.name = '教研部' and e.gender = 1 and e.entry_date > '2011-05-01';"
+   },
+   "runs": {
+    "0": "*0+3q"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnhaCGYaiYoHsHVYEa9YfrIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一对一关系表在实际开发中应用起来比较简单，通常是用来做单表的拆分，也就是将一张大表拆分成两张小表"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcn649Jzr0BLBQRkT77TZNgEh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "角色管理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnHeDKqjEz9XL6icHx71hHWh": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database db3;\nuse db3;\n\n-- 创建用户表\ncreate table tb_user (\n    id     int unsigned primary key auto_increment comment 'ID',\n    name   varchar(10)      not null comment '姓名',\n    gender tinyint unsigned not null comment '性别, 1 男  2 女',\n    phone  char(11) comment '手机号',\n    degree varchar(10) comment '学历'\n) comment '用户基本信息表';\n\n-- 用户身份信息表\ncreate table tb_user_card (\n    id           int unsigned primary key auto_increment comment 'ID',\n    nationality  varchar(10)  not null comment '民族',\n    birthday     date         not null comment '生日',\n    idcard       char(18)     not null comment '身份证号',\n    issued       varchar(20)  not null comment '签发机关',\n    expire_begin date         not null comment '有效期限-开始',\n    expire_end   date comment '有效期限-结束',\n    user_id      int unsigned not null unique comment '用户ID' -- 外键,指向用户表主键, 必须有唯一约束,才能保证1对1\n) comment '用户身份信息表';"
+   },
+   "runs": {
+    "0": "*0|3+v*0*1+8*0|9+86*0*1+a*0|9+bj*0+1p*0*1+u*0|1+1*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnv8cBu3NEU8gMK2xv0plluy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "left [outer] join 表2 on 连接条件"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnzrxMrNFxasGLomLRT8Wp7e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1：查询 最早入职 的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnoso0TnMksj9njN3y5ZHTLh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每一个员工是归属于某一个部门的，而一个部门下可以有多个员工，所以部门与员工之间的关系是一对多的关系，也就是需要在员工表添加一个部门id外键执行部门表主键"
+   },
+   "runs": {
+    "0": "*0+w*0*1+18"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn1LSUJBIYxthEEkSCw1PiUb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "掌握表和表之间的三种关系以及建表原则"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcn3omj7i2B8iwkz8i7plypHc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 一对一"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn7y4jyFim80leZcMPCPfnrc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一对多：在数据库表中多的一方，添加字段，来关联一的一方的主键"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnAjuzv3Bd6LniEYH8LcYrr0": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "右外连接：首先要显示出右表的全部，然后使用连接条件匹配左表，能匹配中的就显示，匹配不中的显示为null"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnN9y6iVKH9XqxhT298Rn9pb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select e.* from tb_emp as e , tb_dept as d where e.dept_id = d.id and e.salary < (select avg(salary) from tb_emp) and e.gender = 1;"
+   },
+   "runs": {
+    "0": "*0+3n"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn8tqdAINWHACWg8nrSInwJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每一个员工是关联了某一个角色的，而一个角色可以关联多个员工，所以角色和员工之间的关系也是一对多的关系，也就是需要在员工表添加一个角色id外键执行角色表主键"
+   },
+   "runs": {
+    "0": "*0+w*0*1+19"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcnNv2hPNsYHMTDrt92lEqRoc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 外连接"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncBzoplLScK46F9rIjzNGpc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "where 其他条件 "
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcncVrpF0aG4jwGqxwqwkxLJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "建表SQL如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnnt1kwBU5Bzn8QkTWISlpPn": {
+   "type": "image",
+   "align": "left",
+   "src": "fefeb19200f3110f0ee96816.webp",
+   "width": 2189,
+   "height": 1222,
+   "caption": {}
+  },
+  "doxcnovSRK9zOMLPVBw9JMkLqJd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1：查询 \"教研部\" 和 \"咨询部\" 的所有员工信息"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "WLnXdZyiQoZBgIx2dNpctM3XnKh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn2OJ066uXvN6IIMP4H8IsOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询返回的结果是单个值（数字、字符串、日期等），常用的操作符：=  >  < 等"
+   },
+   "runs": {
+    "0": "*0+w*0*1+7*0*2+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcn2eCItJqmWIPVxLVj3dUnBf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database db2;\nuse db2;\n\n-- 创建学生表\ncreate table student (\n    id   int primary key comment '学号',\n    name varchar(30) comment '姓名'\n) comment '学生表';\n\n-- 创建课程表\ncreate table course (\n    id   int primary key comment '课程编号',\n    name varchar(30) comment '课程名称'\n) comment '课程表';\n\n-- 建立中间表\ncreate table student_course (\n    id         int primary key auto_increment comment 'id',\n    student_id int comment '学号',\n    course_id  int comment '课程编号'\n) comment '学生课程中间表';"
+   },
+   "runs": {
+    "0": "*0|3+v*0*1+8*0|6+37*0*1+8*0|6+3a*0*1+8*0|5+4e*0+k"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn35pX2ygeOGc233mOfFZRIe": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "确定使用哪几张表，然后确定表之间的连接点，写出连接查询语句"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "doxcnUp3V0iG9dV4p4EZ8tTlhgc": {
+   "type": "image",
+   "align": "left",
+   "src": "7f53c1ba88b25ca714d2c56e.webp",
+   "width": 2104,
+   "height": 1111,
+   "caption": {}
+  },
+  "doxcnvWYHnNl6LmyO9OdjF7CU6f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "使用学生和课程的关系来演示多对多，设计原则如下："
+   },
+   "runs": {
+    "0": "*0+2*0*1+2*0+1*0*1+2*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnBeoB309PFPNETvLFln7Nmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "内连接从语法上可以分为："
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcnam8m46XChsVclDP9E9OFAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一对多（多对一）    场景：部门和员工（一个部门对应多个员工，一个部门只能对应一个员工）"
+   },
+   "runs": {
+    "0": "*0*1+8*0+11"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbazZ6tm1HqXr4bkauOMgne": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "上述在用户列表查询的页面原型，当我们点击 \"+新增用户\" 按钮时，会弹出一个新增用户的表单，表单展示形式如下："
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcn0c5AcfGjQojErW0ExwPAoc": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select d.name , count(*) from tb_emp as e , tb_dept as d where e.dept_id = d.id group by d.name having count(*) > 10;"
+   },
+   "runs": {
+    "0": "*0+39"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn17vRaISWC7KV1SBAVAQhmb": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnLs6v7yUce9s2XIgwsUWEt9": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "建表SQL如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnrbw8bYOTxBmHWz0v4sdTAb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "涉及到的模块有："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcn8Zpd0onTBog23b9GVbx2qm": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 案例1：查询 \"教研部\" 和 \"咨询部\" 的所有员工信息\n-- 1. 查询 \"教研部\" 和 \"咨询部\" 的部门ID\nselect id from tb_dept where name = '教研部' or name = '咨询部'; -- 结果: 3,2\n\n-- 2. 根据上面查询出来的部门ID, 查询员工信息\nselect * from tb_emp where dept_id in(3,2);\n\n-- 3. 合并SQL为一条SQL语句\nselect * from tb_emp where dept_id in (select id from tb_dept where name = '教研部' or name = '咨询部');\n\n-- 案例2：查询与 \"李忠\" 的薪资 及 职位都相同的员工信息\n-- 1. 查询 \"李忠\" 的薪资和职位\nselect salary , job from tb_emp where name = '李忠'; -- 结果: 5000, 5\n\n-- 2. 根据上述查询到的薪资和职位 , 查询对应员工的信息\nselect * from tb_emp where (salary, job) = (5000,5);\n\n-- 3. 将两条SQL合并为一条SQL\nselect * from tb_emp where (salary, job) = (select salary , job from tb_emp where name = '李忠');"
+   },
+   "runs": {
+    "0": "*0+3*0*1+s*0|a+86*0+3*0*1+t*0|8+5g*0+2n"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnKWTystlHlvcjs7qtOd0rdb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新建的这一列称为外键列，它的作用是为了建立当前表和其他表的关联关系，一张表中，允许有多个外键列"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnsmMp9mglUbP4VCXVkjN03b": {
+   "type": "image",
+   "align": "center",
+   "src": "7620f3945db85e288e6727d3.webp",
+   "width": 1690,
+   "height": 522,
+   "caption": {}
+  },
+  "doxcnOhp0Oxzn1Dyf9Vr0Uq88re": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2：查询与 \"李忠\" 的薪资 及 职位都相同的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnTwBdBScEP4b3XIEA7rgEAb": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 列/行子查询"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnUJSZOABKGX6FfpkLqy8ffb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们使用部门和员工的关系来演示一对多，设计原则如下："
+   },
+   "runs": {
+    "0": "*0+4*0*1+2*0+1*0*1+2*0+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "IrZndzutfoM5WGx66OEcq7IDncg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnAb8N4LJEz7U5E855jRsq9e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "select  *  from   t1   where  column1 =  ( select  column1  from  t2  … )"
+   },
+   "runs": {
+    "0": "*0*1+21"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnBsRiJsnDk8tpTrx12zLwbd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在上述的页面原型中，我们可以看到："
+   },
+   "runs": {
+    "0": "*0+h"
+   },
+   "styles": {}
+  },
+  "doxcnDOwfoiZGUXurMlgRMghUof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnFJ6PYIoKagkYt5B9YhVrZf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "下面通过一个综合案例加深对于多表关系的理解，并掌握多表设计的流程。"
+   },
+   "runs": {
+    "0": "*0+x"
+   },
+   "styles": {}
+  },
+  "doxcncfH3Tvmy5EkaOG4aFByDif": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database db5;\nuse db5;\n\n-- 部门管理\ncreate table tb_dept(\n        id int unsigned primary key auto_increment comment 'ID, 主键',\n        name varchar(10) not null unique comment '部门名称',\n        create_time datetime comment '创建时间',\n        update_time datetime comment '修改时间'\n) comment '部门表';\ninsert into tb_dept (id, name, create_time, update_time) values\n         (1,'学工部',now(),now()),\n         (2,'教研部',now(),now()),\n         (3,'咨询部',now(),now()),\n         (4,'就业部',now(),now()),\n         (5,'人事部',now(),now());\n\n-- 员工管理\ncreate table tb_emp(\n       id int unsigned primary key auto_increment comment 'ID,主键',\n       username varchar(20) not null unique comment '用户名',\n       password varchar(32) not null comment '密码',\n       name varchar(10) not null comment '姓名',\n       gender tinyint unsigned not null comment '性别, 1:男, 2:女',\n       phone char(11) not null unique comment '手机号',\n       job tinyint unsigned comment '职位, 1:班主任,2:讲师,3:学工主管,4:教研主管,5:咨询师',\n       salary int unsigned comment '薪资',\n       image varchar(255) comment '头像',\n       entry_date date comment '入职日期',\n       dept_id int unsigned COMMENT '关联的部门ID',\n       create_time datetime comment '创建时间',\n       update_time datetime comment '修改时间'\n) comment '员工表';\n\n-- 准备测试数据\nINSERT INTO tb_emp VALUES (1,'shinaian','123456','施耐庵',1,'13309090001',4,15000,'01.png','2000-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:35:35'),\n                          (2,'songjiang','123456','宋江',1,'13309090002',2,8600,'01.png','2015-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:35:37'),\n                          (3,'lujunyi','123456','卢俊义',1,'13309090003',2,8900,'01.png','2008-05-01',2,'2025-05-27 16:35:33','2025-05-27 16:35:39'),\n                          (4,'wuyong','123456','吴用',1,'13309090004',2,9200,'01.png','2007-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:35:41'),\n                          (5,'gongsunsheng','123456','公孙胜',1,'13309090005',2,9500,'01.png','2012-12-05',2,'2025-05-27 16:35:33','2025-05-27 16:35:43'),\n                          (6,'huosanniang','123456','扈三娘',2,'13309090006',3,6500,'01.png','2013-09-05',1,'2025-05-27 16:35:33','2025-05-27 16:35:45'),\n                          (7,'chaijin','123456','柴进',1,'13309090007',1,4700,'01.png','2005-08-01',1,'2025-05-27 16:35:33','2025-05-27 16:35:47'),\n                          (8,'likui','123456','李逵',1,'13309090008',1,4800,'01.png','2014-11-09',1,'2025-05-27 16:35:33','2025-05-27 16:35:49'),\n                          (9,'wusong','123456','武松',1,'13309090009',1,4900,'01.png','2011-03-11',1,'2025-05-27 16:35:33','2025-05-27 16:35:51'),\n                          (10,'lichong','123456','林冲',1,'13309090010',1,5000,'01.png','2013-09-05',1,'2025-05-27 16:35:33','2025-05-27 16:35:53'),\n                          (11,'huyanzhuo','123456','呼延灼',1,'13309090011',2,9700,'01.png','2007-02-01',2,'2025-05-27 16:35:33','2025-05-27 16:35:55'),\n                          (12,'xiaoliguang','123456','小李广',1,'13309090012',2,10000,'01.png','2008-08-18',2,'2025-05-27 16:35:33','2025-05-27 16:35:57'),\n                          (13,'yangzhi','123456','杨志',1,'13309090013',1,5300,'01.png','2012-11-01',1,'2025-05-27 16:35:33','2025-05-27 16:35:59'),\n                          (14,'shijin','123456','史进',1,'13309090014',2,10600,'01.png','2002-08-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:01'),\n                          (15,'sunerniang','123456','孙二娘',2,'13309090015',2,10900,'01.png','2011-05-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:03'),\n                          (16,'luzhishen','123456','鲁智深',1,'13309090016',2,9600,'01.png','2010-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:05'),\n                          (17,'liying','12345678','李应',1,'13309090017',1,5800,'01.png','2015-03-21',1,'2025-05-27 16:35:33','2025-05-27 16:36:07'),\n                          (18,'shiqian','123456','时迁',1,'13309090018',2,10200,'01.png','2015-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:09'),\n                          (19,'gudasao','123456','顾大嫂',2,'13309090019',2,10500,'01.png','2008-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:11'),\n                          (20,'ruanxiaoer','123456','阮小二',1,'13309090020',2,10800,'01.png','2018-01-01',2,'2025-05-27 16:35:33','2025-05-27 16:36:13'),\n                          (21,'ruanxiaowu','123456','阮小五',1,'13309090021',5,5200,'01.png','2015-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:15'),\n                          (22,'ruanxiaoqi','123456','阮小七',1,'13309090022',5,5500,'01.png','2016-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:17'),\n                          (23,'ruanji','123456','阮籍',1,'13309090023',5,5800,'01.png','2012-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:19'),\n                          (24,'tongwei','123456','童威',1,'13309090024',5,5000,'01.png','2006-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:21'),\n                          (25,'tongmeng','123456','童猛',1,'13309090025',5,4800,'01.png','2002-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:23'),\n                          (26,'yanshun','123456','燕顺',1,'13309090026',5,5400,'01.png','2011-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:25'),\n                          (27,'lijun','123456','李俊',1,'13309090027',5,6600,'01.png','2004-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:27'),\n                          (28,'lizhong','123456','李忠',1,'13309090028',5,5000,'01.png','2007-01-01',3,'2025-05-27 16:35:33','2025-05-27 16:36:29'),\n                          (29,'songqing','123456','宋清',1,'13309090029',NULL,5100,'01.png','2020-01-01',NULL,'2025-05-27 16:35:33','2025-05-27 16:36:31'),\n                          (30,'liyun','123456','李云',1,'13309090030',NULL,NULL,'01.png','2020-03-01',NULL,'2025-05-27 16:35:33','2025-05-27 16:36:31');"
+   },
+   "runs": {
+    "0": "*0|3+v*0*1+7*0|8+8v*0+i*0*1+3*0+3*0*1+3*0|1+5*0+i*0*1+3*0+3*0*1+3*0|1+5*0+i*0*1+3*0+3*0*1+3*0|1+5*0+i*0*1+3*0+3*0*1+3*0|1+5*0+i*0*1+3*0+3*0*1+3*0|2+6*0*1+7*0|h+jp*0*1+9*0|u+3bn*0+46"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmK7UV8BRFWSxqwdJQxK8vc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1. 查询 \"教研部\" 性别为 男，且在 \"2011-05-01\" 之后入职的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnppbAfQ2niSVDLcZ0QH3Pwd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建数据库，执行如下SQL脚本："
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnBRznLKwXLjv6pTpqFB2h9f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnD8niQXQGr54YpEL3CFXEPT": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "多表关系"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnMHHZuX4dcOFhK5IVjz0vBd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询外部的语句可以是insert / update / delete / select 的任何一个，最常见的是 select"
+   },
+   "runs": {
+    "0": "*0+1r"
+   },
+   "styles": {}
+  },
+  "doxcndLUULEygX61TtdCUgDk0de": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2：查询部门表 所有 部门的名称, 和对应的员工名称 (右外连接)"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcniv9KLnHHgDj5CtLBMyRGEe": {
+   "type": "text",
+   "children": [
+    "doxcnv8cBu3NEU8gMK2xv0plluy",
+    "doxcnseGCp2MtUTO6F5XmGVoeLf",
+    "doxcnoA7s6PmbRRxYMajuL2tFtb",
+    "doxcncBzoplLScK46F9rIjzNGpc"
+   ],
+   "align": "",
+   "text": {
+    "0": "select * from 表1 "
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "UzCvdmgQpoXQ7Gxe1JwcgyqTnBg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握Mybatis-plus完成对字段的自动填充, 并且知晓三种填充方式的区别"
+   },
+   "runs": {
+    "0": "*0+15"
+   },
+   "styles": {}
+  },
+  "doxcnKMYFdGiK1PltMDQfHEDmah": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnfSZQqOJZ1NxFt7AUO6Qo0d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例2：查询在 阮小五 入职之后入职的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+n"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnrJGipRtwFCpT2jJ77sGJSb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多对多                   场景：学生和课程（一个学生对应多个课程，一个课程对应多个学生）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1e"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnBo0SlEDrExKw4g7siU42Re": {
+   "type": "ordered",
+   "children": [],
+   "seq": "2",
+   "align": "",
+   "text": {
+    "0": "列/行子查询：子查询返回的结果是多个值"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnFVE662BVTx6DYNfUPku49g": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多对多一个关系本质上是由两个一对多拼接而成"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcnb3jCMnr4ZIKwaJKATjomQh": {
+   "type": "callout",
+   "children": [
+    "doxcnvQe68oojw3TdFtw4n0OJee",
+    "doxcn35pX2ygeOGc233mOfFZRIe",
+    "doxcnu6tc96VKnlMSvDpZ9MNfYd",
+    "doxcn3I0R48K5xt4U8hAC8woVwb"
+   ],
+   "emoji_value": "270f-fe0f",
+   "align": "left"
+  },
+  "doxcnvQe68oojw3TdFtw4n0OJee": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多表查询的一般步骤"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnS3be55lgKQmoQDzLtqoJgh": {
+   "type": "image",
+   "align": "left",
+   "src": "3ebe13b111d2f6022a7ab4ac.webp",
+   "width": 2284,
+   "height": 1264,
+   "caption": {}
+  },
+  "doxcnZDIMVDbQIjA6XjFi8RRHP4": {
+   "type": "callout",
+   "children": [
+    "doxcn1niMIcprVhqxiGCNskPFLf"
+   ],
+   "emoji_value": "1f389",
+   "align": "left"
+  },
+  "doxcnkVjqz1tt6esQYkMFLVqlSJ": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcn149rBq7Soi83l8ipMzFFug": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "标量子查询：子查询返回的结果是单个值（数字、字符串、日期等）"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcn2O748O4Zp6jCsSP0zucAVe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：查询所有员工的ID，姓名，及所属的部门名称"
+   },
+   "runs": {
+    "0": "*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnEjjMMxQRKUguwURvVCSk6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据子查询结果的不同分为："
+   },
+   "runs": {
+    "0": "*0+d"
+   },
+   "styles": {}
+  },
+  "doxcnIR198GgoQv7WyUY5jn5UYe": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select * from  tb_emp, tb_dept;"
+   },
+   "runs": {
+    "0": "*0+7*0*1+2*0+m"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnJ7CfRnfSC6ffAzhxCrQZ5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "建表SQL如下："
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnxM8wDOta9AgR8Svt3AVQ8c": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 案例(学员自己练习)"
+   },
+   "runs": {
+    "0": "*0+b"
+   },
+   "styles": {}
+  },
+  "doxcnGwsfBaJ9MriOtrVX8p4WFd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "where 其他条件 "
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnRcGQ7QvqrjsiXSfG8GnJPh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一对一 ：在任意一方加入外键，关联另外一方的主键，并且设置外键为唯一的"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnluxAnUE8F6zVe5mPIAp2dg": {
+   "type": "image",
+   "align": "center",
+   "src": "b989383f1fa1b1a7e3993419.png",
+   "width": 1630,
+   "height": 53,
+   "caption": {}
+  },
+  "doxcnVJ8xyP7tkEejPLbqzFnxte": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "分析"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngwq5u9rn5Due3XQi83iXfg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所谓的多表联合查询就是使用一条SQL语句将多张表的数据一起查询展示出来"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcnpsAUGWNG8MzQtoG4QaZu9d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 多对多"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn9jbRrHlH0oqjU4Xu0Ikbkf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在现在的企业开发中，很少会使用物理外键，都是使用逻辑外键。 甚至在一些数据库开发规范中，会明确指出禁止使用物理外键 foreign key "
+   },
+   "runs": {
+    "0": "*0*1+1y"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnEKxQUAejQCeO2SPL4DVZnf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询返回的结果是多行多列，常用的操作符：as 临时表"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnLLuBqeqq5YrT0oINACZfQe": {
+   "type": "image",
+   "align": "center",
+   "src": "18176c2884c66de7503441bb.webp",
+   "width": 2275,
+   "height": 482,
+   "caption": {}
+  },
+  "doxcnR0oLKw5Yd1sGXJkPfMMFQf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现了部门管理、课程管理、活动管理的功能之后，接下来我们再来实现用户管理的功能"
+   },
+   "runs": {
+    "0": "*0+13"
+   },
+   "styles": {}
+  },
+  "doxcnTCB79KtStBXZlyvGjXJxWg": {
+   "type": "image",
+   "align": "center",
+   "src": "5768957a35a02db0fcc0700a.webp",
+   "width": 2220,
+   "height": 527,
+   "caption": {}
+  },
+  "doxcntKXgUr1GjleH9dYqKyzc9g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 数据准备"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnx5mW2sy5bLPhFC4lBsUHTd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 表子查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn5V2TZWYCwsKHgQ0rP1uUJb": {
+   "type": "callout",
+   "children": [
+    "doxcnNQRcBes5FSPtnzWIdKCL2d"
+   ],
+   "emoji_value": "1f52c",
+   "align": "left"
+  },
+  "doxcn6zAAFDXArvjg4Y9uPNhG9b": {
+   "type": "text",
+   "children": [
+    "doxcnLJ8InkAtytXK4zmyXG5MCd",
+    "doxcnQpHYfw9q9mhbOyRtOeERlb",
+    "doxcnkVjqz1tt6esQYkMFLVqlSJ",
+    "doxcnn0krzAEbitUjZVHmNTzZHH"
+   ],
+   "align": "",
+   "text": {
+    "0": "select * from 表1 "
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnQ36wZItHHFXAk7LO6HOK3b": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- a. 获取每个部门的最高薪资\nselect dept_id, max(salary) from tb_emp group by dept_id;\n\n-- b. 查询每个部门中薪资最高的员工信息\nselect * from tb_emp e , (select dept_id, max(salary) max_sal from tb_emp group by dept_id) a\n    where e.dept_id = a.dept_id and e.salary = a.max_sal;"
+   },
+   "runs": {
+    "0": "*0*1+h*0|1+1*0+g*0*1+3*0|2+14*0*1+m*0|1+1*0+7*0*1+2*0+x*0*1+3*0|1+1d*0+1l"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnZcGPiEqgKq8LtbHfsVX6Ag": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "select e.name , d.name  from tb_emp as e left join tb_dept as d on e.dept_id = d.id ;"
+   },
+   "runs": {
+    "0": "*0+2d"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn6eZRfBp4GWnRugnrPNvgIe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于业务之间相互关联，所以各个表结构之间也存在着各种联系，基本上分为三种："
+   },
+   "runs": {
+    "0": "*0+11"
+   },
+   "styles": {}
+  },
+  "doxcnB2Y2g5nrAv9f3cXi3YXEzd": {
+   "type": "bullet",
+   "children": [
+    "doxcnOwD3fX9M2Tkoz2pdRU4pKb",
+    "doxcnUaS04MrKFmtbEzRrq0ML9b",
+    "doxcnthGBOK3uCd8Hbwh3d5tG8g",
+    "doxcnDOwfoiZGUXurMlgRMghUof",
+    "doxcnGwsfBaJ9MriOtrVX8p4WFd"
+   ],
+   "align": "",
+   "text": {
+    "0": "显示内连接："
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnBeS2XIWjLrrKvu1v0AQShC": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在表设计时，我们把一的一方称为主表(父表)，多的一方称为从表(子表)"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcnhdpR83MC78KyWhyTskWSib": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "外连接分为两种：左外连接 和 右外连接"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnpiw4stTTX59quU2yPysJOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法："
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnv3NZbhvIDPMU7cWBhq1DEV": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户管理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnIYQ5SKlWWa8DcpkpLPFhfc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 标量子查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnJhKb5jxxufAiRRraCjQnmd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一对一                   场景：丈夫和妻子（一个丈夫只有一个妻子，一个妻子也只有一个丈夫）"
+   },
+   "runs": {
+    "0": "*0*1+3*0+1f"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnKFxQNdPPNJWrLdtTn9O5nb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例1：查询员工表 所有 员工的姓名, 和对应的部门名称 (左外连接)"
+   },
+   "runs": {
+    "0": "*0*1+z"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnOputGVddFtPQDOpBNTntMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2. 查询工资 低于公司平均工资的 且 性别为男 的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnhSi4fFyNQ7A9Ud3EdBAsEf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "之所以出现这种情况的原因，是因为上述的两张表，在数据库层面并未建立关联，所以是无法保证数据的一致性和完整性的 "
+   },
+   "runs": {
+    "0": "*0+1j"
+   },
+   "styles": {}
+  },
+  "doxcnFQ9dOVBxd9wU7XKNM97QRe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常用格式：select 字段列表 from (子查询) as 临时表 join 表 on 条件"
+   },
+   "runs": {
+    "0": "*0+5*0*1+16"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcndZW2myGIJeJNSFsjZvZ2Ye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "常用格式：select 字段列表 from 表 where 字段名 in (子查询)"
+   },
+   "runs": {
+    "0": "*0+5*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnf4bE9YSuu8z7uj1tWbEhMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那么，这里总共会涉及三张表，分别是：部门表 dept、角色表 role、员工表 user，具体的表结构如下："
+   },
+   "runs": {
+    "0": "*0+1i"
+   },
+   "styles": {}
+  },
+  "doxcnxCnaGjVnofBwTedFInfZef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：当我们添加外键约束时，必须保证当前数据库表中的数据是完整的。 所以，我们需要将之前删除掉的数据再添加回来"
+   },
+   "runs": {
+    "0": "*0*1+1j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn10FVKf9LLhrwEbxfQ1SqdC": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5. 查询工资 低于本部门平均工资的员工信息【难】"
+   },
+   "runs": {
+    "0": "*0*1+p"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcn1Xz02MEHCbnLWvfWTSQVOb": {
+   "type": "image",
+   "align": "left",
+   "src": "c12f6edee07df75202c773b4.webp",
+   "width": 2532,
+   "height": 1361,
+   "caption": {}
+  },
+  "doxcnjdOFWEhrvVHXUOAaiLx7Sd": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 案例1：查询 最早入职 的员工信息\n-- 1. 查询最早的入职时间\nselect min(entry_date) from tb_emp;  -- 结果: 2000-01-01\n\n-- 2. 查询入职时间 = 最早入职时间的员工信息\nselect * from tb_emp where entry_date = '2000-01-01';\n\n-- 3. 合并为一条SQL\nselect * from tb_emp where entry_date = (select min(entry_date) from tb_emp);\n\n-- 案例2：查询在 阮小五 入职之后入职的员工信息\n-- 1. 查询 \"阮小五\" 的入职日期\nselect entry_date from tb_emp where name = '阮小五'; -- 结果: 2015-01-01\n\n-- 2. 根据上述查询到的这个入职日期, 查询在该日期之后入职的员工信息\nselect * from tb_emp where entry_date > '2015-01-01';\n\n-- 3. 合并SQL为一条SQL\nselect * from tb_emp where entry_date > (select entry_date from tb_emp where name = '阮小五');"
+   },
+   "runs": {
+    "0": "*0+3*0*1+h*0|a+6x*0+3*0*1+n*0|8+5m*0+2j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnn0krzAEbitUjZVHmNTzZHH": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "where 其他条件 "
+   },
+   "runs": {
+    "0": "*0*1+a*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnowPZUWKu7E1Q314ij7f8Ab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那就是：1号开发部被删除了，但张三的部门id依旧是1，而此时已经没有1号部门了，也就是说此时：就出现数据的不完整、不一致了 "
+   },
+   "runs": {
+    "0": "*0+1b*0*1+f"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcn8zicbIOEloHOffWuZvhq7e": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在中间表中创建两个外键，分别指向两张主表的主键"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnJCwmRRCydb3drJptl7MzKR": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求：根据参考资料中提供的《轻客管家》页面原型，设计用户管理模块涉及到的表结构"
+   },
+   "runs": {
+    "0": "*0*1+3*0+10"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnLnoUhBzjlUsDTAymkrTeRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "交叉连接（又称为笛卡尔积），使用左表中的每一条数据分别去连接右表中的每一条数据，将所有的连接结果都展示出来"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnseGCp2MtUTO6F5XmGVoeLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "left [outer] join 表3 on 连接条件"
+   },
+   "runs": {
+    "0": "*0*1+s"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnq8mBY0sq9Se7Y6f6Nlutte": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 一对多"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnKFTNokFqNL02yVdz31hbHb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户管理-列表查询：使用多表查询来完成用户列表查询操作"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnLwBSBuV1aQO4HIFNT6uc2e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "实现方式就是：在任意一方加入外键，关联另外一方的主键，并且设置外键为唯一的（UNIQUE）"
+   },
+   "runs": {
+    "0": "*0+7*0*1+12"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcne5oHGNj45CSnRn6IBNwTqf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 案例"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnfq5ItCZWiZPXdaZhZ2GKSg": {
+   "type": "image",
+   "align": "left",
+   "src": "0b68ec455866f3f9db9ef47c.webp",
+   "width": 1380,
+   "height": 299,
+   "caption": {}
+  },
+  "doxcnoA7s6PmbRRxYMajuL2tFtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "..."
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnL4q62HgBxgI3sBmPjqM0Pd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "步骤：阅读页面原型及需求文档，分析各个模块涉及到的表结构，及表结构之间的关系"
+   },
+   "runs": {
+    "0": "*0*1+3*0+z"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnLJ8InkAtytXK4zmyXG5MCd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "right [outer] join 表2 on 连接条件"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnf5bgvGmf6NXDgTJVRhWKeb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在从表中添加一列指向主表的主键列，新加列名字一般是（主表名_主键名）"
+   },
+   "runs": {
+    "0": "*0+y"
+   },
+   "styles": {}
+  },
+  "doxcngtgdO8YXQbEto379JpuHT4": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：查询用户表和部门表中的数据"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcntecR8cJoUvjwimr6Wk6IAh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "左外连接：首先要显示出左表的全部，然后使用连接条件匹配右表，能匹配中的就显示，匹配不中的显示为null"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcno68rTgXtxX0RNuXxn9Sg4B": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询的要点是，先对需求做拆分，明确具体的步骤，然后再逐条编写SQL语句。 最终将多条SQL语句合并为一条"
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcnwj4iDvdMu7sE6agobcQ28d": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 子查询"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn20XhcuphxTQCr7XFnBc7Ch": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database db1;-- 建库\nuse db1;-- 切换库;\n\n-- 创建部门表\ncreate table dept(\n    id   int primary key comment '部门id',\n    name varchar(30) comment '部门名称'\n) comment '部门表';\n\n-- 创建员工表\ncreate table user (\n    id      int primary key comment '员工id',\n    name    varchar(30) comment '员工姓名',\n    dept_id int comment '部门id'\n) comment '员工表';\n\n-- 插入数据\ninsert into dept values (1, '开发部'),(2, '测试部');\ninsert into user values (1, '张三', 1),(2, '李四', 2),(3, '王五', 2);"
+   },
+   "runs": {
+    "0": "*0+k*0*1+5*0|1+1*0+8*0*1+7*0|2+2*0*1+8*0|6+37*0*1+8*0|7+4a*0*1+7*0|2+1c*0+1r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnD4GE2DpH7nLP8KKTla6Rjg": {
+   "type": "image",
+   "align": "left",
+   "src": "906fbd9b5c6915c2f21e83f9.webp",
+   "width": 798,
+   "height": 611,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnNQRcBes5FSPtnzWIdKCL2d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "物理外键与逻辑外键"
+   },
+   "runs": {
+    "0": "*0*1+9"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnW3FYdBf2Nsh6QLso7yOpje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表结构创建完毕后，我们看到两张表的数据分别为："
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcney5gkEXmn19DwCyUxXZ8ng": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "将大表中的一些基础字段放在一张表当中，将其他的字段放在另外一张表当中，以此来提高数据的操作效率"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnxaVxEeyoDTFn0P6k1T0vEd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "此时就需要从多张表中查询数据（员工表、部门表、角色表），这就会涉及到多表联合查询，所以今天的课程内容如下："
+   },
+   "runs": {
+    "0": "*0+1h"
+   },
+   "styles": {}
+  },
+  "doxcn5JxRbdmwxcVl0ZT1KStesf": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "部门管理"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn9wccusQxIvD5gHWwimz35f": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBOUe5aDqBfKbn76wtvGdtb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那接下来，我们就为员工表的dept_id建立外键约束，来关联部门表的主键"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnJkLVWRinPNWplzYT0wpOAe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够通过内连接, 外连接, 子查询完成多表查询"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnJpzs5l5mjbsyo4F8uc32A4": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "隐式内连接：select  字段列表   from   表名列表   where   条件 ..."
+   },
+   "runs": {
+    "0": "*0+6*0*1+17"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnu6tc96VKnlMSvDpZ9MNfYd": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确定业务条件，添加where部分"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnudWcs2d7dWaBm6UrdEmPOe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从页面原型中，我们可以看到，在查询用户信息的时候，除了要展示 姓名、用户名、头像、职位、入职日期这些基本信息外，还要展示出所属部门以及角色"
+   },
+   "runs": {
+    "0": "*0+1k*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   }
+  },
+  "doxcn09nH8xzEwqBXmbrczHMkwg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "想解决上述的问题，可以通过数据库中的外键约束来解决，外键约束可以让两张表的数据建立连接，保证数据的一致性和完整性，语法如下："
+   },
+   "runs": {
+    "0": "*0+i*0*1+4*0+4*0*1+v*0+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn3I0R48K5xt4U8hAC8woVwb": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "确定显示字段，修改select * 部分"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn76dX7wV2BHWnvUMLYkDYpc": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 5.1 查询每个部门的平均工资\nselect dept_id, avg(salary) avg_sal from tb_emp group by dept_id;\n\n-- 5.2 查询工资 低于本部门平均工资 的员工信息 。\nselect e.* from tb_emp e , (select dept_id, avg(salary) avg_sal from tb_emp group by dept_id) as a\n          where e.dept_id = a.dept_id and e.salary < a.avg_sal;"
+   },
+   "runs": {
+    "0": "*0*1+i*0|1+1*0+g*0*1+3*0|2+1c*0*1+t*0|1+1*0+18*0*1+3*0|1+1g*0+1r"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn7LiEgETuB1dFfhwPGmkVhh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 交叉连接"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnFzOq2Z9KBfR8KYFunBOQpg": {
+   "type": "image",
+   "align": "left",
+   "src": "bb2fa05d6ba4e03c4b5fad53.webp",
+   "width": 2321,
+   "height": 912,
+   "caption": {}
+  },
+  "doxcnQpHYfw9q9mhbOyRtOeERlb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "right [outer] join 表3 on 连接条件"
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnU5GKVW96A6XzCksWB9eeoc": {
+   "type": "image",
+   "align": "left",
+   "src": "c8014d20c802742593b8a992.webp",
+   "width": 1954,
+   "height": 582,
+   "caption": {}
+  },
+  "doxcnUaS04MrKFmtbEzRrq0ML9b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "[ inner ]  join 表2  on  连接条件  "
+   },
+   "runs": {
+    "0": "*0*1+u"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "VGj8dFHv7oNSZlxJWZPc3KICnCT": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "能够掌握Mybatis-plus对业务层增强常见的方法"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcn123qWzXeFeKI29157yfksP": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "案例：获取每个部门中薪资最高的员工信息"
+   },
+   "runs": {
+    "0": "*0*1+j"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcn7klyMJhgcotb1oZ2OS4jWc": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "create database db4;\nuse db4;\n\n-- 部门表\ncreate table dept (\n    id int unsigned primary key auto_increment comment '部门id，主键',\n    name varchar(10) not null unique comment '部门名称',\n    status tinyint unsigned not null default 1 comment '状态：0-停用，1-正常',\n    create_time datetime not null comment '创建时间',\n    update_time datetime not null comment '修改时间'\n)comment '部门信息表';\n\n-- 角色表\ncreate table role (\n    id int unsigned not null primary key auto_increment comment '角色id, 主键',\n    name varchar(10) not null unique comment '角色名称',\n    label varchar(20) not null unique comment '角色标识',\n    remark varchar(50) comment '备注',\n    create_time datetime not null comment '创建时间',\n    update_time datetime not null comment '修改时间'\n) comment '角色表';\n\n-- 用户表\ncreate table user (\n  id int unsigned not null primary key auto_increment comment 'id, 主键',\n  username varchar(20) not null unique comment '用户名，唯一',\n  password varchar(64) not null comment '密码',\n  name varchar(20) not null comment '姓名',\n  phone char(11) not null unique comment '手机号，唯一',\n  email varchar(50) not null unique comment '邮箱，唯一',\n  gender tinyint unsigned not null comment '性别，1: 男，2: 女',\n  status tinyint unsigned not null comment '状态，1: 正常，0: 停用',\n  dept_id int unsigned comment '部门id，关联部门表主键',\n  role_id int unsigned comment '角色id，关联角色表主键',\n  image varchar(255) comment '头像url',\n  remark varchar(50) comment '备注，50字以内',\n  create_time datetime not null comment '创建时间',\n  update_time datetime not null comment '修改时间'\n) comment '用户表';"
+   },
+   "runs": {
+    "0": "*0|c+a6*0*1+6*0|7+83*0+x*0*1+1*0|3+x*0*1+6*0|f+iz*0+v*0*1+1*0|1+f*0+g"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnDSx9wJYCK6XkgkYerqwx3b": {
+   "type": "callout",
+   "children": [
+    "doxcno68rTgXtxX0RNuXxn9Sg4B"
+   ],
+   "emoji_value": "1f4cd",
+   "align": "left"
+  },
+  "doxcnLMUl6gVUhPxWZMc4b9Diyc": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新建一张中间表，作为两张主表的从表存在"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnt6NBqRXAwSErds3ziWnIId": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 内连接"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnthGBOK3uCd8Hbwh3d5tG8g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "[ inner ]  join 表2  on  连接条件 "
+   },
+   "runs": {
+    "0": "*0*1+t"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcntjCxvq4AYzRNXf1xDFtj6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "语法: select  字段列表  from 左表,右表"
+   },
+   "runs": {
+    "0": "*0+4*0*1+o"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcn3EUgSwbosWWN2p6LYHXicg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据需求，完成多表查询的SQL语句的编写。"
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn3utXDTClsTMCI6POxYxphh": {
+   "type": "callout",
+   "children": [
+    "doxcn9jbRrHlH0oqjU4Xu0Ikbkf"
+   ],
+   "emoji_value": "26f1-fe0f",
+   "align": "left"
+  },
+  "doxcnGCCBC8RkS7vYWGr1mAiXeb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在企业开发中，我们一个业务需要的数据往往是来自多张表的，所以这时候就需要多表联合查询"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnGl8f8SJsXqndW0LM9QaYwf": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 隐式内连接\nselect tb_emp.id, tb_emp.name, tb_dept.name from tb_emp , tb_dept where tb_emp.dept_id = tb_dept.id;\nselect e.id, e.name, d.name from tb_emp e , tb_dept d where e.dept_id = d.id;\n\n-- 显式内连接\nselect e.id, e.name, d.name from tb_emp e inner join tb_dept d on e.dept_id = d.id;"
+   },
+   "runs": {
+    "0": "*0|4+59*0*1+8*0|1+1*0+2b"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnjpYMfAgBJwYzjeSVYvsuCh": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 表关系介绍"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcntrY3DcLDI8JNLal1ICLXmg": {
+   "type": "ordered",
+   "children": [],
+   "seq": "3",
+   "align": "",
+   "text": {
+    "0": "表子查询：子查询返回的结果是多行多列"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcn1niMIcprVhqxiGCNskPFLf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：左外连接和右外连接是可以相互替换的，只需要调整连接查询时SQL语句中表的先后顺序就可以了。而我们在日常开发使用时，更偏向于左外连接"
+   },
+   "runs": {
+    "0": "*0*1*2+3*0*2+1t"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "doxcnKdHXVdr09jSqAgAxAFHQwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3. 查询部门人数超过 10 人的部门名称"
+   },
+   "runs": {
+    "0": "*0*1+l"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(36,91,219)"
+    ]
+   }
+  },
+  "doxcnVupWW9zWx2PGkTMEix5mGh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "子查询返回的结果是多个值，常用的操作符：in  、not in等"
+   },
+   "runs": {
+    "0": "*0+k*0*1+b*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnWkgEYJ4Pv0SD3Rc46MldHg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "多表查询：学习如何根据业务需要编写符合要求的多表查询SQL语句"
+   },
+   "runs": {
+    "0": "*0+v"
+   },
+   "styles": {}
+  },
+  "doxcnrZYDf87EBZt6EhDmvIEjOr": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 添加外键约束\nalter table `user` add constraint dept_id_fk foreign key(dept_id) references dept(id);"
+   },
+   "runs": {
+    "0": "*0|1+a*0+2e"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  }
+ }
+}

@@ -1,0 +1,1766 @@
+{
+ "page": "YvYzdQYcMoObbBxnNUAcyPrInYg",
+ "blocks": {
+  "SC38dMFSYovTYuxgTQacRZcCnYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "DKuHdBwDrozX42xcptacDo2angg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "saveOrUpdateBatch是批量的新增或修改"
+   },
+   "runs": {
+    "0": "*0*1+h*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JdhAdGaEpobHVexnVracMLfwnIh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "saveBatch是批量新增"
+   },
+   "runs": {
+    "0": "*0*1+9*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "LWISdyuV6owitWxqSjacLRRTnbh": {
+   "type": "image",
+   "align": "left",
+   "src": "731efe1b5d21720a39a04146.webp",
+   "width": 758,
+   "height": 773,
+   "caption": {}
+  },
+  "QObJdB8LToYjcixDMnccFsYFnLd": {
+   "type": "callout",
+   "children": [
+    "UF7mdLNJRoXPRgx8SvYc84nTn3f",
+    "ShpddUiiRoyU7MxEHdeccSRynCg",
+    "IqvBd92adol4pwx7g4PcZmgZnLh"
+   ],
+   "emoji_value": "1f3b9",
+   "align": "left"
+  },
+  "BnqDdcKFnopOYmxdiuXcYcpZn7f": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "list()：查询所有"
+   },
+   "runs": {
+    "0": "*0*1+6*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G160dluMrov5S4xzmN6cmZg2nug": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们先来看下基本的CRUD接口，"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "IqvBd92adol4pwx7g4PcZmgZnLh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "而对于一些业务相对复杂一点的功能，我们还是建议，要将业务代码定义在自己编写Service层的接口及实现类中。比如上述的分页查询操作。"
+   },
+   "runs": {
+    "0": "*0+1u"
+   },
+   "styles": {}
+  },
+  "S0dGdd8bSobNl4xz3TvcxRJRnYf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "在实体类中，你需要使用 @TableField 注解来标记哪些字段需要自动填充，并指定填充的策略。"
+   },
+   "runs": {
+    "0": "*0+c*0*1+b*0+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XLk9dym1EoosxkxgjOgcsZpKnof": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "A2W7dVYJxoGVouxBOwxcNrCQnOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Mybatis-Plus不仅提供了BaseMapper，还提供了通用的Service接口及默认实现，封装了一些常用的service模板方法。 通用接口为IService，默认实现为ServiceImpl，其中封装的方法可以分为以下几类："
+   },
+   "runs": {
+    "0": "*0+24*0*1+8*0+6*0*1+b*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HpJsdyeoBoSOpexKq3AclaTHnZc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "getBaseMapper：获取Service内的BaseMapper实现，某些时候需要直接调用Mapper内的自定义SQL时可以用这个方法获取到Mapper"
+   },
+   "runs": {
+    "0": "*0*1+d*0+3*0*1+7*0+2*0*1+a*0+d*0*1+6*0+5*0*1+3*0+b*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I88EdB0efoMUBmxpgc0cN9Aunbh": {
+   "type": "code",
+   "children": [],
+   "language": "Plain Text",
+   "align": "",
+   "text": {
+    "0": "public class User {\n    @TableField(fill = FieldFill.INSERT)\n    private String createTime;\n\n    @TableField(fill = FieldFill.UPDATE)\n    private String updateTime;\n\n    // 其他字段...\n}"
+   },
+   "runs": {
+    "0": "*0|8+51*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "KfzMdgGzdoyitvxPn0rcX3tFnzb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "首先我们需要给我们的Role的实体类需要填充的字段添加注解"
+   },
+   "runs": {
+    "0": "*0+t"
+   },
+   "styles": {}
+  },
+  "NG6Zd4aUPoy13MxrQIwcZjwBnnb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这样，就搞定了哦，接下来，重启程序，打开页面测试一下部门管理的增删改查是不是都还完全正确吧~"
+   },
+   "runs": {
+    "0": "*0+1a"
+   },
+   "styles": {}
+  },
+  "EFlDdXppAoNdqsxlJk1cRT2GnIc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Data\n@NoArgsConstructor\n@AllArgsConstructor\npublic class Role {\n\n    private Integer id; //部门编号\n    private String name; //部门名称\n    private String label; //部门标签\n    private String remark; //部门描述\n    private LocalDateTime createTime; //创建时间\n    private LocalDateTime updateTime; //更新时间\n}"
+   },
+   "runs": {
+    "0": "*0|5+1u*0+o*0*1+6*0|1+1*0*1+4*0+l*0*1+6*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+4*0+y*0*1+6*0|1+1*0*1+4*0+y*0*1+6*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "EqAPd8qmco3gfbxeRChcYApsnic": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "删除："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "If0SdIAwqodM15xjP7tcmeWNnqc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "updateById：根据id修改"
+   },
+   "runs": {
+    "0": "*0*1+a*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VhTmdd4v0ostPzxvMuEc2Wfcndf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "get：查询单个结果"
+   },
+   "runs": {
+    "0": "*0*1+3*0+3*0*2+2*0+2"
+   },
+   "styles": {
+    "2": [
+     "bold",
+     "true"
+    ],
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GTQjd51ZKog3HkxqBi2cwkKunef": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "update(T，Wrapper<T>)：按照T内的数据修改与Wrapper匹配到的数据"
+   },
+   "runs": {
+    "0": "*0*1+k*0+3*0*1+1*0+7*0*1+7*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NYgddhUqpoOw9pxzUQ4c4cMvnfh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "count()：统计所有数量"
+   },
+   "runs": {
+    "0": "*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "V7YFdA3lwomZAhx0QdMcG9Nhn4f": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "removeById：根据id删除"
+   },
+   "runs": {
+    "0": "*0*1+a*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "PMc8dgU1eoZkBzx8XHYcXxPMnv2": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3) 案例"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "UmQUdOCoRo3e4pxZ9TtcFCGqn7g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Data\n@NoArgsConstructor\n@AllArgsConstructor\npublic class Role {\n\n    private Integer id; //部门编号\n    private String name; //部门名称\n    private String label; //部门标签\n    private String remark; //部门描述\n    @TableField(fill =  FieldFill.INSERT)\n    @JsonFormat(pattern = \"yyyy-MM-dd HH:mm:ss\")\n    private LocalDateTime createTime; //创建时间\n    @TableField(fill = FieldFill.INSERT_UPDATE)\n    private LocalDateTime updateTime; //更新时间\n}"
+   },
+   "runs": {
+    "0": "*0|5+1u*0+o*0*1+6*0|1+1*0*1+4*0+l*0*1+6*0|1+1*0*1+4*0+m*0*1+6*0|1+1*0*1+4*0+n*0*1+6*0|1+1*0*1+3*0*1*2+1*0*2+u*0*1*2+6*0*2+1*0|2+1e*0+12*0*1+6*0|1+1*0*1+3*0*1*2+1*0*2+t*0*1*2+d*0*2+1*0|1+1*0+12*0*1+6*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "E1h2dafhzoHSuFxUXYfcVErPnVE": {
+   "type": "image",
+   "align": "center",
+   "src": "a0127c052c4db4c4dadf0329.webp",
+   "width": 1156,
+   "height": 412,
+   "caption": {}
+  },
+  "MSzVdwOxVomQQfxhzBZc5napnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们的RoleController层就可以去掉一下填充字段的相关业务操作"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "PFi6dIwhvoKQyZxZFv7cBECanng": {
+   "type": "image",
+   "align": "left",
+   "src": "7cac163c60783e8b1d23fa0c.webp",
+   "width": 919,
+   "height": 375,
+   "caption": {}
+  },
+  "NQ8Idzys1obyAmxurbacrqSZn1b": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "saveOrUpdate是根据id判断，如果数据存在就更新，不存在则新增"
+   },
+   "runs": {
+    "0": "*0*1+c*0+o"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "T0WydJKrNoYvtTxGCh1cx37Lnug": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1) 定义实体类"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "YupNdNEGSoAoEwxMRKIczYx9nad": {
+   "type": "heading3",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "原理概述"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "PVZnd2Vyso37YvxIU72cnetYnAd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Count："
+   },
+   "runs": {
+    "0": "*0*1+5*0+1"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "CbmZdHIGTo7GOwx1HbocCpbznPb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "推荐使用第三种: 第三种的源码如下, 他是先判断有该属性才会填充, 底层调用依然是第二种, 在第二种方式的基础上加了健壮性的判断"
+   },
+   "runs": {
+    "0": "*0+1s"
+   },
+   "styles": {}
+  },
+  "ErjFdr6kYok0b1xVW9bcVrCJnJg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "GnERdnWtJoUW7Kx4EbFcLnOTnQc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本的增删改查"
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "HvpYdXgbDotDBXxCtMuc71orncb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "IService接口"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "VhzgdfFAMormhExl18RcXlqWnFc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "count：计数"
+   },
+   "runs": {
+    "0": "*0*1+5*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "IbYidQpofoDZezxhkMXcF4gbnvb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "Ip5tddOA1o8IQ3xOiJWcxiWGnVc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "J29YdiJT7o2ePKxLy03cmMzAnMc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "save：新增"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "JcXFduZI3o3uZFxFetEcfeiUnge": {
+   "type": "image",
+   "align": "left",
+   "src": "00ab4ba47a1ed4f1539ead6c.webp",
+   "width": 931,
+   "height": 444,
+   "caption": {}
+  },
+  "LdTgdK7UxoALuwxFv26c5R94nuc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "同时，让自定义的Service实现类继承ServiceImpl，这样就不用自己实现IService中的接口了。怎么样？听上去是不是很厉害？那接下来咱们就通过一个入门程序来感受一下是不是如此吧。"
+   },
+   "runs": {
+    "0": "*0+8*0*1+a*0+2*0*1+b*0+a*0*1+8*0+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AIiMdVIkcozvM6xOizhcz1mjnyh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "removeByIds：根据id批量删除"
+   },
+   "runs": {
+    "0": "*0*1+b*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "AlKXdwzKOoBuNfxLgjPcsOcnnkh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n\n/**\n * 角色管理Mapper接口\n */\n@Mapper\npublic interface RoleMapper extends BaseMapper<Role> {\n}"
+   },
+   "runs": {
+    "0": "*0|2+2*0*1+3*0|1+1*0*1+f*0|1+1*0*1+3*0|3+1s*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "CNH6dorMooey8dxcBfScOmfvnpe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到RoleService接口，让它继承IService接口，并在泛型上指定实体类的类型："
+   },
+   "runs": {
+    "0": "*0+2*0*1+b*0+7*0*1+8*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NEyYdkvTgof3m6x3fubcgU1qnKg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2). 改造RoleService接口 "
+   },
+   "runs": {
+    "0": "*0+6*0*1+b*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ST92dWNOboqLtTxogIpc0RLynJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3).  改造RoleServiceImpl接口 "
+   },
+   "runs": {
+    "0": "*0+7*0*1+f*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XdBldq7X8oucaRxQQPXclbV6nbx": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "update：更新"
+   },
+   "runs": {
+    "0": "*0*1+6*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Jc6wdA692oKn4Ax5LzmcWj8gnOd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "KKC9dumEtoCiffxgX3ZcoiYanFh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以对之前的Role表的操作进行优化, 首先需要定义MetaObjectHandler 编写填充逻辑"
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "Mf1LdNShKoywWvxAeBic9vdxnfh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "自动填充功能通过实现 com.baomidou.mybatisplus.core.handlers.MetaObjectHandler 接口来实现。你需要创建一个类来实现这个接口，并在其中定义插入和更新时的填充逻辑。"
+   },
+   "runs": {
+    "0": "*0+b*0*1+1k*0+15"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Q8AwdcB3mo47TXxJ4ZucaJxanOh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "YvYzdQYcMoObbBxnNUAcyPrInYg": {
+   "type": "page",
+   "children": [
+    "HvpYdXgbDotDBXxCtMuc71orncb",
+    "A2W7dVYJxoGVouxBOwxcNrCQnOc",
+    "LWISdyuV6owitWxqSjacLRRTnbh",
+    "VhTmdd4v0ostPzxvMuEc2Wfcndf",
+    "TtjXdMaFMo60XDxwpaAcGYRJnPg",
+    "VhzgdfFAMormhExl18RcXlqWnFc",
+    "SHWldKhgpolS0uxjwHFcd9srnBb",
+    "VFjsd9GtyoB3ilxix8eccm3onKf",
+    "ZpDgdmDmso2AfBx9qWQcWCxhnPd",
+    "J29YdiJT7o2ePKxLy03cmMzAnMc",
+    "JENddvIZcoQxdwxM6n0cIABSntX",
+    "XdBldq7X8oucaRxQQPXclbV6nbx",
+    "XI7sdNMJqo5Lmex1IkxcUorNnJb",
+    "GnERdnWtJoUW7Kx4EbFcLnOTnQc",
+    "G160dluMrov5S4xzmN6cmZg2nug",
+    "RVLsdbpOYoMM4KxcCaIcTpv1nDh",
+    "K53udw0MVotSkDx2FMjcYPQun1d",
+    "B6WudEjUvoCY7qxhDfqc2rAVnWh",
+    "JdhAdGaEpobHVexnVracMLfwnIh",
+    "NQ8Idzys1obyAmxurbacrqSZn1b",
+    "DKuHdBwDrozX42xcptacDo2angg",
+    "G10XdsppooZg8Txxmf6cy2OYn6d",
+    "EqAPd8qmco3gfbxeRChcYApsnic",
+    "UpV5dHLCLo2rddxgRnKc617OnLM",
+    "V7YFdA3lwomZAhx0QdMcG9Nhn4f",
+    "AIiMdVIkcozvM6xOizhcz1mjnyh",
+    "M9iZdB2qYounLZx6LuJcoMCunLf",
+    "CHNCdBfV3oQdm4xoQVOcYVK8nzg",
+    "N7j3d2etOod7sFxNccuc2IKRnPf",
+    "ErjFdr6kYok0b1xVW9bcVrCJnJg",
+    "Dc55dPZTtovRvXxOOV4coaSxnrc",
+    "JcXFduZI3o3uZFxFetEcfeiUnge",
+    "If0SdIAwqodM15xjP7tcmeWNnqc",
+    "ZWhHdbtUSoo4pxxsMYLcioJgnJg",
+    "GTQjd51ZKog3HkxqBi2cwkKunef",
+    "ZCPXdK2zYoxeWMxUQTecF67hnWh",
+    "Ip5tddOA1o8IQ3xOiJWcxiWGnVc",
+    "SlG3dsIUYo71C9xCjWacZG0znAc",
+    "I1M5dIrjNocY6jxwngdcxr14nOd",
+    "KDv9dLxYHorbKpxgIiicWCdMnb4",
+    "NMSydimIuozMoJxV0ITc06dQn9e",
+    "HpJsdyeoBoSOpexKq3AclaTHnZc",
+    "Jc6wdA692oKn4Ax5LzmcWj8gnOd",
+    "AQ7qdQfACox0Cjx9MQBcW2yhnQe",
+    "PFi6dIwhvoKQyZxZFv7cBECanng",
+    "HDd8dbgt7opYIDxQa5Tc19XLnzf",
+    "XkhSdV1qtolHZfxcfOPc47TMnLg",
+    "BnqDdcKFnopOYmxdiuXcYcpZn7f",
+    "TawmdtQ7po7uSDxCuc3cSrgmn0b",
+    "PVZnd2Vyso37YvxIU72cnetYnAd",
+    "XCkKdxCbXo2eLLxUsm3cDmmUn3t",
+    "NYgddhUqpoOw9pxzUQ4c4cMvnfh",
+    "AwzPdKInHo3t1exQJxucQCEVnRe",
+    "XLk9dym1EoosxkxgjOgcsZpKnof",
+    "EabGdXXipoHCBaxuDxrcAs6Znfd",
+    "E1h2dafhzoHSuFxUXYfcVErPnVE",
+    "TalEd7QAooiumIxHByPcn24inFe",
+    "LdTgdK7UxoALuwxFv26c5R94nuc",
+    "Q8AwdcB3mo47TXxJ4ZucaJxanOh",
+    "JoR6dWhrVouamjxmeV3cBlXInjf",
+    "X7fGddxJbojtYCxOTKIcXyzQnbb",
+    "SfGwdmOaRouCdGx0jxKccf8Rnnh",
+    "NdBpd82kOoU6GbxqebEc1hj1nOe",
+    "XzjvdnninoOHxaxjoF8cHSUqnXb",
+    "IufEdqxEfohEcjxvN4gcJ8knnec",
+    "QgPMdX6WFoPQlcxJk6acjlGlnVh",
+    "B6Rxd8menolZEZx9FYscOPqlnMf",
+    "EFlDdXppAoNdqsxlJk1cRT2GnIc",
+    "AlKXdwzKOoBuNfxLgjPcsOcnnkh",
+    "SC38dMFSYovTYuxgTQacRZcCnYg",
+    "NEyYdkvTgof3m6x3fubcgU1qnKg",
+    "CNH6dorMooey8dxcBfScOmfvnpe",
+    "DYL7dVziFo74mZx2siPchUUPnye",
+    "W8jIdxdLooxwsbxTHEzcAOkaneb",
+    "ST92dWNOboqLtTxogIpc0RLynJb",
+    "Ykv1dVt3HoXv3RxJSRjc8kIKnnh",
+    "Pok2dt4WpoBIQmxmC83cdqXSn1e",
+    "NMpudSLX2oCgvCxq7Uqc3uXOnRh",
+    "LsEWdhmtwovKLkxPJjGcFfKwnAb",
+    "NG6Zd4aUPoy13MxrQIwcZjwBnnb",
+    "IbYidQpofoDZezxhkMXcF4gbnvb",
+    "QObJdB8LToYjcixDMnccFsYFnLd",
+    "NrYxduf0CoOWlixfO5Dc3V33nX8",
+    "IMiQdR0CEozmHSxkmvMcIp9lntd",
+    "G8ZDdzfBUoyFDpxnOf7cvNHNnxh",
+    "YupNdNEGSoAoEwxMRKIczYx9nad",
+    "Mf1LdNShKoywWvxAeBic9vdxnfh",
+    "AmmHdIAq8oS1BvxB4Jbcf2WGnlc",
+    "T0WydJKrNoYvtTxGCh1cx37Lnug",
+    "S0dGdd8bSobNl4xz3TvcxRJRnYf",
+    "I88EdB0efoMUBmxpgc0cN9Aunbh",
+    "VriZdVTHEoF565xybvmcnjZZnkf",
+    "ANjHduYHLoj8U9xOR1fcDDcwn8b",
+    "SFQld8b8kocnU4xgeNLcvDoanZf",
+    "GAwhdRejJoUjqoxmDAicbIqAnmg",
+    "CbmZdHIGTo7GOwx1HbocCpbznPb",
+    "RiPtdybTFohY8ZxGKXxccPSbnOW",
+    "PMc8dgU1eoZkBzx8XHYcXxPMnv2",
+    "KfzMdgGzdoyitvxPn0rcX3tFnzb",
+    "UmQUdOCoRo3e4pxZ9TtcFCGqn7g",
+    "KKC9dumEtoCiffxgX3ZcoiYanFh",
+    "Grd2dnh5IopdHVxbO7xcNLy3nnh",
+    "MSzVdwOxVomQQfxhzBZc5napnJb",
+    "SGbLdHlU7oK1bsxTb8ycdXpmn8F",
+    "OMO8dccpro035XxcN3KcFssXnwb"
+   ],
+   "align": "",
+   "text": {
+    "0": "Mybatis-plus对业务层的增强"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "AQ7qdQfACox0Cjx9MQBcW2yhnQe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "List："
+   },
+   "runs": {
+    "0": "*0*1+5"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "AwzPdKInHo3t1exQJxucQCEVnRe": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "count(Wrapper<T>)：统计符合Wrapper条件的数据数量"
+   },
+   "runs": {
+    "0": "*0*1+h*0+5*0*1+7*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "DYL7dVziFo74mZx2siPchUUPnye": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\npublic interface RoleService extends IService<Role> {\n    /**\n     * 条件分页查询角色,剩余简单的功能都可以使用IService提供的功能即可\n     */\n    PageBean<Role> findByPageAndCondition(RoleDTO roleDTO);\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0+11*0*1+e*0|1+3*0+4*0*2+3*0|1+1*0*2+17*0|1+1*0*2+7*0|1+1*0*2+4*0|1+1k*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "K53udw0MVotSkDx2FMjcYPQun1d": {
+   "type": "image",
+   "align": "left",
+   "src": "762abad0448deca680574af4.webp",
+   "width": 796,
+   "height": 241,
+   "caption": {}
+  },
+  "N7j3d2etOod7sFxNccuc2IKRnPf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "~~removeBatchByIds~~：暂不支持"
+   },
+   "runs": {
+    "0": "*0*1+k*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Ykv1dVt3HoXv3RxJSRjc8kIKnnh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n\n@Service\npublic class RoleServiceImpl extends ServiceImpl<RoleMapper, Role> implements RoleService  {\n\n\n\n    @Override\n    public PageBean findByPageAndCondition(RoleDTO roleDTO) { //\"张\"\n        // 1.单表的我们要习惯使用mp完成\n        Page<Role> page = new Page(roleDTO.getPage(), roleDTO.getPageSize());\n        //2.创建mp的条件构建器\n        LambdaQueryWrapper<Role> queryWrapper = new LambdaQueryWrapper<>();\n        // \"\" , null ,\"    \"\n        queryWrapper.like(StringUtils.isNotBlank(roleDTO.getName()), Role::getName, roleDTO.getName())\n                .eq(StringUtils.isNotBlank(roleDTO.getLabel()), Role::getLabel, roleDTO.getLabel());\n       // getBaseMapper().selectPage(page, queryWrapper);\n        page(page,queryWrapper);\n        //3.将查询的结果封装成接口文档要的格式\n        PageBean pb = new PageBean(page.getTotal(), page.getRecords());\n\n        return pb;\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|3+b*0+11*0*1+t*0|5+18*0+1q*0*2+5*0|1+1*0*2+r*0|1+1*0*2+8*0|1+1y*0+8*0*2+e*0|1+1*0*2+8*0|1+1w*0+8*0*2+k*0|1+1*0*2+8*0+u*0*2+a*0|1+1j*0+w*0*2+a*0|1+1n*0+7*0*2+1e*0|1+1*0*2+8*0|1+p*0+8*0*2+l*0|1+1*0*2+8*0|4+2i*0+1"
+   },
+   "styles": {
+    "1": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "AmmHdIAq8oS1BvxB4Jbcf2WGnlc": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "使用步骤"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "CHNCdBfV3oQdm4xoQVOcYVK8nzg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "remove(Wrapper<T>)：根据Wrapper条件删除"
+   },
+   "runs": {
+    "0": "*0*1+i*0+e"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "HDd8dbgt7opYIDxQa5Tc19XLnzf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "listByIds：根据id批量查询"
+   },
+   "runs": {
+    "0": "*0*1+9*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Dc55dPZTtovRvXxOOV4coaSxnrc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "IMiQdR0CEozmHSxkmvMcIp9lntd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们发现使用IService确实简化我们的业务层代码的编写, 但是有些逻辑却堆积到Controller层中"
+   },
+   "runs": {
+    "0": "*0+6*0*1+8*0+13"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "ShpddUiiRoyU7MxEHdeccSRynCg": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "如果我们使用了MybatisPlus中提供的IService接口，那么对于一些简单的增删改查操作，我们就可以直接使用IService接口中提供的方法就可以了，就无需在我们自己的Service接口及实现类中定义对应的业务方法了。"
+   },
+   "runs": {
+    "0": "*0+35"
+   },
+   "styles": {}
+  },
+  "XCkKdxCbXo2eLLxUsm3cDmmUn3t": {
+   "type": "image",
+   "align": "left",
+   "src": "5306566d9c6191e1191741d2.png",
+   "width": 775,
+   "height": 134,
+   "caption": {}
+  },
+  "ZCPXdK2zYoxeWMxUQTecF67hnWh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "updateBatchById：根据id批量修改"
+   },
+   "runs": {
+    "0": "*0*1+f*0+9"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G8ZDdzfBUoyFDpxnOf7cvNHNnxh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "这个违背我们三层架构每一层的职责, 比如对更新时间和创建时间的填充逻辑, 那怎么解决呢? mybatis-plus已经帮我们设置了自动填充的方式, 我们可以通过官网来查看它的使用方式"
+   },
+   "runs": {
+    "0": "*0+2j"
+   },
+   "styles": {}
+  },
+  "NMpudSLX2oCgvCxq7Uqc3uXOnRh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4). 最后，修改RoleController中报错的代码，改一下方法调用就可以啦。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+e*0+j"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NdBpd82kOoU6GbxqebEc1hj1nOe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据id更新角色信息"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "NrYxduf0CoOWlixfO5Dc3V33nX8": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "自动填充"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "SGbLdHlU7oK1bsxTb8ycdXpmn8F": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@RestController\n@RequestMapping(\"/roles\")\npublic class RoleController {\n\n    //注入业务层\n    @Autowired\n    private RoleService roleService;\n\n    /**\n     * 分页条件查询\n     * @param roleDTO\n     * @return\n     */\n    @GetMapping\n    public Result findByPageAndCondition(RoleDTO roleDTO) {\n        //1.接受前端参数\n        //2.参数复杂要学会封装参数\n        //3.调用service查询\n        PageBean pb = roleService.findByPageAndCondition(roleDTO);\n        //4.统一结果集然后再返回前端\n        return pb != null ? Result.ok(pb) : Result.error(\"没有查询到部门信息\");\n    }\n\n\n    /**\n     * 根据id删除\n     * @param id\n     * @return\n     */\n    @DeleteMapping(\"/{id}\")\n    public Result deleteById(@PathVariable Integer id) {\n        boolean flag = roleService.removeById(id);\n        return flag ? Result.ok(\"删除成功\") : Result.error(\"删除失败\");\n    }\n\n    /**\n     * 添加角色\n     * @param role\n     * @return\n     */\n    @PostMapping\n    public Result add(@RequestBody Role role) {\n       // role.setCreateTime(LocalDateTime.now());\n       // role.setUpdateTime(LocalDateTime.now());\n            //调用service处理数据\n        return roleService.saveOrUpdate(role) ? Result.ok(\"添加成功\") : Result.error(\"添加失败\");\n    }\n\n    /**\n     * 根据id查询\n     * @param id\n     * @return\n     */\n    @GetMapping(\"/{id}\")\n    public Result findById(@PathVariable Integer id){\n        //调用service层完成工作即可\n       Role role = roleService.getById(id);\n       return  role == null ? Result.error(\"没有查询到部门信息\") : Result.ok(role);\n\n    }\n\n    /**\n     * 修改角色\n     * @param role\n     * @return\n     */\n    @PutMapping\n    public Result update(@RequestBody Role role){\n       // role.setUpdateTime(LocalDateTime.now());\n        //调用service层完成工作即可\n        boolean flag = roleService.saveOrUpdate(role);\n        return flag ? Result.ok(\"修改成功\") : Result.error(\"修改失败\");\n\n    }\n\n    /**\n     * 查询所有\n     * @return\n     */\n\n    @GetMapping(\"/list\")\n    public Result findAll(){\n       List<Role> list =  roleService.list();\n       return Result.ok(list);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|4+21*0+4*0*1+7*0|1+1*0*1+4*0|3+1d*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+l*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+20*0+8*0*1+a*0|1+1*0*1+n*0|1+1*0*1+n*0|1+1*0*1+8*0|1+1n*0+8*0*1+g*0|1+1*0*1+8*0+r*0*1+2*0+e*0*1+5*0|4+n*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|3+3o*0+t*0*1+2*0+i*0*1+5*0|3+h*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+i*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1p*0+7*0*1*2+17*0|1+1*0*1*2+1e*0|1+1*0*1+r*0|1+1*0*1+8*0+1b*0*1+2*0+i*0*1+5*0|3+h*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+23*0+8*0*1+i*0|1+1*0*1+7*0|1+11*0+11*0*1+5*0+n*0*1+2*0|4+g*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+i*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1q*0+6*0*2+1*0*1*2+17*0|1+1*0*1+q*0|1+1*0*1+8*0|1+1b*0+t*0*1+2*0+i*0*1+5*0|4+i*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+e*0|1+1*0*1+7*0|2+2*0*1+4*0|3+2o*0+l*0*1+2*0|2+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "W8jIdxdLooxwsbxTHEzcAOkaneb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "JENddvIZcoQxdwxM6n0cIABSntX": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "remove：删除"
+   },
+   "runs": {
+    "0": "*0*1+6*0+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "NMSydimIuozMoJxV0ITc06dQn9e": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "getOne(Wrapper<T>)：根据Wrapper查询1条数据"
+   },
+   "runs": {
+    "0": "*0*1+i*0+3*0*1+7*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "SHWldKhgpolS0uxjwHFcd9srnBb": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "page：分页查询"
+   },
+   "runs": {
+    "0": "*0*1+4*0+5"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "VFjsd9GtyoB3ilxix8eccm3onKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZWhHdbtUSoo4pxxsMYLcioJgnJg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "update(Wrapper<T>)：根据UpdateWrapper修改，Wrapper中包含set和where部分"
+   },
+   "runs": {
+    "0": "*0*1+i*0+3*0*1+d*0+3*0*1+7*0+3*0*1+3*0+1*0*1+5*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "G10XdsppooZg8Txxmf6cy2OYn6d": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RiPtdybTFohY8ZxGKXxccPSbnOW": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "default MetaObjectHandler setFieldValByName(String fieldName, Object fieldVal, MetaObject metaObject) {\n    if (Objects.nonNull(fieldVal) && metaObject.hasSetter(fieldName)) {\n        metaObject.setValue(fieldName, fieldVal);\n    }\n    return this;\n}"
+   },
+   "runs": {
+    "0": "*0|1+2w*0+g*0*1+7*0|4+3e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "UpV5dHLCLo2rddxgRnKc617OnLM": {
+   "type": "image",
+   "align": "left",
+   "src": "310e4465b17f243e02940f5d.webp",
+   "width": 795,
+   "height": 342,
+   "caption": {}
+  },
+  "SFQld8b8kocnU4xgeNLcvDoanZf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "// java example\n@Slf4j\n@Component\npublic class MyMetaObjectHandler implements MetaObjectHandler {\n\n    @Override\n    public void insertFill(MetaObject metaObject) {\n        log.info(\"开始插入填充...\");\n        // 第一种填充方式 ===> 如果目标属性有值不会填充\n        this.strictInsertFill(metaObject, \"createUserId\", Long.class, 123456L)\n        this.strictInsertFill(metaObject, \"createTime\", LocalDateTime.class, LocalDateTime.now());\n        // 第二种填充方式 ===> 目标不管该属性是否有值, 都会被填充\n        metaObject.setValue(\"createTime\", LocalDateTime.now());\n        // 第三种填充方式 ===> 在填充前会判断是否有这个属性, 如果有才会填充\n        this.setFieldValByName(\"createTime\", LocalDateTime.now(), metaObject);\n        \n    }\n\n    @Override\n    public void updateFill(MetaObject metaObject) {\n        log.info(\"开始更新填充...\");\n        this.strictInsertFill(metaObject, \"updateUserId\", Long.class, 123456L)\n        this.strictUpdateFill(metaObject, \"updateTime\", LocalDateTime.class, LocalDateTime.now());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|7+4l*0+8*0*1+8*0|5+7l*0+1k*0*2+3*0|2+1h*0+1n*0*2+3*0|6+2r*0+8*0*3+8*0|4+5j*0+1"
+   },
+   "styles": {
+    "2": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "SfGwdmOaRouCdGx0jxKccf8Rnnh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据id查询角色信息"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "UF7mdLNJRoXPRgx8SvYc84nTn3f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "提示："
+   },
+   "runs": {
+    "0": "*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "ANjHduYHLoj8U9xOR1fcDDcwn8b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "创建一个类来实现 MetaObjectHandler 接口，并重写 insertFill 和 updateFill 方法。"
+   },
+   "runs": {
+    "0": "*0+9*0*1+h*0+8*0*1+a*0+3*0*1+a*0+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "I1M5dIrjNocY6jxwngdcxr14nOd": {
+   "type": "image",
+   "align": "left",
+   "src": "0d4613b75e96f05d8631b68e.webp",
+   "width": 897,
+   "height": 287,
+   "caption": {}
+  },
+  "OMO8dccpro035XxcN3KcFssXnwb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "LsEWdhmtwovKLkxPJjGcFfKwnAb": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n@RestController\n@RequestMapping(\"/roles\")\npublic class RoleController {\n\n    //注入业务层\n    @Autowired\n    private RoleService roleService;\n\n    /**\n     * 分页条件查询\n     * @param roleDTO\n     * @return\n     */\n    @GetMapping\n    public Result findByPageAndCondition(RoleDTO roleDTO) {\n        //1.接受前端参数\n        //2.参数复杂要学会封装参数\n        //3.调用service查询\n        PageBean pb = roleService.findByPageAndCondition(roleDTO);\n        //4.统一结果集然后再返回前端\n        return pb != null ? Result.ok(pb) : Result.error(\"没有查询到部门信息\");\n    }\n\n\n    /**\n     * 根据id删除\n     * @param id\n     * @return\n     */\n    @DeleteMapping(\"/{id}\")\n    public Result deleteById(@PathVariable Integer id) {\n        boolean flag = roleService.removeById(id);\n        return flag ? Result.ok(\"删除成功\") : Result.error(\"删除失败\");\n    }\n\n    /**\n     * 添加角色\n     * @param role\n     * @return\n     */\n    @PostMapping\n    public Result add(@RequestBody Role role) {\n        role.setCreateTime(LocalDateTime.now());\n        role.setUpdateTime(LocalDateTime.now());\n            //调用service处理数据\n        return roleService.saveOrUpdate(role) ? Result.ok(\"添加成功\") : Result.error(\"添加失败\");\n    }\n\n    /**\n     * 根据id查询\n     * @param id\n     * @return\n     */\n    @GetMapping(\"/{id}\")\n    public Result findById(@PathVariable Integer id){\n\n        //调用service层完成工作即可\n       Role role = roleService.getById(id);\n       return  role == null ? Result.error(\"没有查询到部门信息\") : Result.ok(role);\n\n    }\n\n    /**\n     * 修改角色\n     * @param role\n     * @return\n     */\n    @PutMapping\n    public Result update(@RequestBody Role role){\n        role.setUpdateTime(LocalDateTime.now());\n        //调用service层完成工作即可\n        boolean flag = roleService.saveOrUpdate(role);\n        return flag ? Result.ok(\"修改成功\") : Result.error(\"修改失败\");\n\n    }\n\n    /**\n     * 查询所有\n     * @return\n     */\n\n    @GetMapping(\"/list\")\n    public Result findAll(){\n       List<Role> list =  roleService.list();\n       return Result.ok(list);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|5+22*0+4*0*1+7*0|1+1*0*1+4*0|3+1d*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+l*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+20*0+8*0*1+a*0|1+1*0*1+n*0|1+1*0*1+n*0|1+1*0*1+8*0|1+1n*0+8*0*1+g*0|1+1*0*1+8*0+r*0*1+2*0+e*0*1+5*0|4+n*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|3+3o*0+t*0*1+2*0+i*0*1+5*0|3+h*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+i*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1p*0+15*0*1+3*0|1+5*0+15*0*1+3*0|1+5*0+c*0*1+f*0|1+1*0*1+8*0+1b*0*1+2*0+i*0*1+5*0|3+h*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+g*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|3+24*0+8*0*1+i*0|1+1*0*1+7*0|1+11*0+11*0*1+5*0+n*0*1+2*0|4+g*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+i*0|1+1*0*1+e*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1q*0+15*0*1+3*0|1+5*0+8*0*1+i*0|1+1*0*1+8*0|1+1b*0+t*0*1+2*0+i*0*1+5*0|4+i*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+e*0|1+1*0*1+7*0|2+2*0*1+4*0|3+2o*0+l*0*1+2*0|2+e*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "B6WudEjUvoCY7qxhDfqc2rAVnWh": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "save是新增单个元素"
+   },
+   "runs": {
+    "0": "*0*1+4*0+7"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "GAwhdRejJoUjqoxmDAicbIqAnmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "填充有三种方式, 注意三种方式的区别"
+   },
+   "runs": {
+    "0": "*0*1*2+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(216,57,49)"
+    ]
+   }
+  },
+  "IufEdqxEfohEcjxvN4gcJ8knnec": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "TawmdtQ7po7uSDxCuc3cSrgmn0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "ZpDgdmDmso2AfBx9qWQcWCxhnPd": {
+   "type": "image",
+   "align": "left",
+   "src": "38ea2bb20f984b3145b70e07.webp",
+   "width": 620,
+   "height": 615,
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "B6Rxd8menolZEZx9FYscOPqlnMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "找到RoleMapper接口，让它继承BaseMapper接口，并在泛型上指定实体类的类型："
+   },
+   "runs": {
+    "0": "*0+2*0*1+a*0+7*0*1+a*0+h"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "Pok2dt4WpoBIQmxmC83cdqXSn1e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "RVLsdbpOYoMM4KxcCaIcTpv1nDh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增"
+   },
+   "runs": {
+    "0": "*0*1+2"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TalEd7QAooiumIxHByPcn24inFe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "由于Service中经常需要定义与业务有关的自定义方法，因此我们不能直接使用IService，而是自定义Service接口，然后继承IService以拓展方法。"
+   },
+   "runs": {
+    "0": "*0+2*0*1+7*0+t*0*1+8*0+6*0*1+7*0+7*0*1+8*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "XzjvdnninoOHxaxjoF8cHSUqnXb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据id删除角色信息"
+   },
+   "runs": {
+    "0": "*0+a"
+   },
+   "styles": {}
+  },
+  "Grd2dnh5IopdHVxbO7xcNLy3nnh": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Slf4j\n@Component\npublic class MyMetaObjectHandler implements MetaObjectHandler {\n\n    @Override\n    public void insertFill(MetaObject metaObject) {\n        log.info(\"开始插入填充...\");\n       // 第三种方式, 不管前端对该属性设置值, 这个自动填充一定会覆盖它的值, 比较常用,而且还会做了健壮性判断\n      \n        this.setFieldValByName(\"createTime\", LocalDateTime.now(), metaObject);\n        this.setFieldValByName(\"updateTime\", LocalDateTime.now(), metaObject);\n       \n\n    }\n\n    @Override\n    public void updateFill(MetaObject metaObject) {\n        log.info(\"开始更新填充...\");\n        //this.strictUpdateFill(metaObject, \"updateTime\", LocalDateTime.class, LocalDateTime.now());\n         this.setFieldValByName(\"updateTime\", LocalDateTime.now(), metaObject);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|6+45*0+8*0*1+3*0|1+k*0*1+1q*0|1+1*0*1+6*0|1+1*0+6*0*2+1h*0*1*2+3*0*2+g*0|1+1*0*2+1n*0*1*2+3*0*2+g*0|7+2b*0+8*0*1+3*0|1+k*0+8*0*1+2k*0|1+1*0*1+7*0*1*2+20*0|2+7*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "VriZdVTHEoF565xybvmcnjZZnkf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2) 实现 MetaObjectHandler"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "X7fGddxJbojtYCxOTKIcXyzQnbb": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增角色功能"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "JoR6dWhrVouamjxmeV3cBlXInjf": {
+   "type": "text",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "需求：基于Mybatis-Plus的 Iservice 接口，实现轻客管家项目角色管理页面的所有功能："
+   },
+   "runs": {
+    "0": "*0*1+2*0+1d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "XI7sdNMJqo5Lmex1IkxcUorNnJb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "SlG3dsIUYo71C9xCjWacZG0znAc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Get："
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "TtjXdMaFMo60XDxwpaAcGYRJnPg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "list：查询集合结果"
+   },
+   "runs": {
+    "0": "*0*1+4*0+3*0*2+2*0+2"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "QgPMdX6WFoPQlcxJk6acjlGlnVh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1). 改造RoleMapper接口 "
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "XkhSdV1qtolHZfxcfOPc47TMnLg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "list(Wrapper<T>)：根据Wrapper条件查询多条数据"
+   },
+   "runs": {
+    "0": "*0*1+g*0+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "EabGdXXipoHCBaxuDxrcAs6Znfd": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本用法与快速入门"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "KDv9dLxYHorbKpxgIiicWCdMnb4": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "getById：根据id查询1条数据"
+   },
+   "runs": {
+    "0": "*0*1+7*0+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "M9iZdB2qYounLZx6LuJcoMCunLf": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "removeByMap：根据Map中的键值对条件删除"
+   },
+   "runs": {
+    "0": "*0*1+b*0+f"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  }
+ }
+}

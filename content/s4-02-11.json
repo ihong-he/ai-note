@@ -1,0 +1,1758 @@
+{
+ "page": "CaKMd1zd4ophIcxhBOVcu4Z4nTd",
+ "blocks": {
+  "doxcnlOBDvLIZYA0PxyV32UQOAe": {
+   "type": "callout",
+   "children": [
+    "doxcnnR1iPaXYzHP7AJBUb1RZVb",
+    "doxcnxOTMNbPfr7EQk7b4vpsCef"
+   ],
+   "emoji_value": "26bd",
+   "align": "left"
+  },
+  "doxcnQf5NwPSxhKGy2MySS2hjJe": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "表格的上方，有一个批量删除按钮，我们勾选复选框，就可以一次性删除多条记录（批量删除）/users/2,3,4"
+   },
+   "runs": {
+    "0": "*0+16*0*1*2+c"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnhuKqW1SQfXOTObyIt8BKZc": {
+   "type": "image",
+   "align": "center",
+   "src": "9ab935f4d30a894b3d118e17.webp",
+   "width": 2543,
+   "height": 1494,
+   "caption": {}
+  },
+  "doxcnapsvh6W1LJjuh0SjcyxHdb": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic void addUser(User user) {\n    // 设置创建时间和更新时间为当前时间\n    //user.setPassword(user.getUsername() + \"123\"); //默认密码\n    user.setPassword(DigestUtil.md5Hex(user.getUsername() + \"123\"));\n    userMapper.insert(user);\n}"
+   },
+   "runs": {
+    "0": "*0|2+17*0+4*0*1+j*0|1+1*0+4*0*1+1i*0|1+1*0+4*0*2+s*0*1*2+6*0*2+u*0|2+u*0+1"
+   },
+   "styles": {
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ],
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnn0o1EaSFM67qPzEP6Cie8f": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnScKOVGezXXtba8837INEhh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "新增用户时，要录入用户的用户名、姓名、手机号、邮箱等这些用户的基本信息，还需要上传员工的头像（而头像会涉及到文件上传）"
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcnXhjQrKOkapGD7SoVoHHyJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "DTO：（Data Transfer Object）数据传输对象， 用于前端与服务端之间的数据传输对象。"
+   },
+   "runs": {
+    "0": "*0*1+4*0+1c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPvq1pk1BKbNdydV2ZW9Akh": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "查询回显：根据ID查询用户信息，回显展示在页面中。"
+   },
+   "runs": {
+    "0": "*0+p"
+   },
+   "styles": {}
+  },
+  "doxcnvt8WE6zHJdSYfhgnQULx7q": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "从页面原型中，我们就能够看出来。用户管理的功能中，包含了用户的增删改查"
+   },
+   "runs": {
+    "0": "*0+z"
+   },
+   "styles": {}
+  },
+  "doxcn2aFVRY52388UPwlEoaXz6b": {
+   "type": "image",
+   "align": "left",
+   "src": "d4e847d3cd82498530a87070.png",
+   "width": 1245,
+   "height": 235,
+   "caption": {}
+  },
+  "doxcn31ztdAIPrtarqkusY7nf8d": {
+   "type": "callout",
+   "children": [
+    "doxcnZtGLDXJZeQmwL4houfDgLc",
+    "doxcndLZqrs9LoqijcdLjaEhnJc",
+    "doxcnsScX26PX6Uw2Sqme8mkscc",
+    "doxcnyMaeG3rJeICroc4cAgqbxb"
+   ],
+   "emoji_value": "2764-fe0f",
+   "align": "left"
+  },
+  "doxcnH1GQCSj1SAZc1NIffiA1lc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 新增用户"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcno297W4lCXBHYhoaw0uZR6H": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存放模块 qk-management，存放位置 resources/mapper。代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+6*0*1+g*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcngw9dSad22cqMVxfO1jWb1g": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "/**\n * 新增用户\n *\n * @param user 用户信息\n * @return 统一响应结果\n */\n@PostMapping\npublic Result addUser(@RequestBody User user) {\n    log.info(\"新增用户: {}\", user);\n    userService.addUser(user);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+7*0*1|1+1*0+2*0*1|1+1*0+j*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+c*0*1|1+1*0+1b*0*1|1+1*0+v*0*1|1+1*0+u*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnwHBRMOWRndxDqjxb9p4blh": {
+   "type": "code",
+   "children": [],
+   "language": "XML",
+   "align": "",
+   "text": {
+    "0": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<!DOCTYPE mapper PUBLIC \"-//mybatis.org//DTD Mapper 3.0//EN\" \"http://mybatis.org/dtd/mybatis-3-mapper.dtd\">\n\n<mapper namespace=\"com.itheima.mapper.UserMapper\">\n\n    <!-- 动态条件分页查询 -->\n    <select id=\"getUsers\" resultType=\"com.itheima.entity.User\">\n        select u.*, d.name as dept_name, r.name as role_name\n        from user u\n        left join dept d on u.dept_id = d.id\n        left join role r on u.role_id = r.id\n        <where>\n            <if test=\"userDto.name != null and userDto.name != ''\">\n                and u.name like concat('%', #{userDto.name}, '%')\n            </if>\n            <if test=\"userDto.status != null\">\n                and u.status = #{userDto.status}\n            </if>\n            <if test=\"userDto.phone != null and userDto.phone != ''\">\n                and u.phone like concat('%', #{userDto.phone}, '%')\n            </if>\n            <if test=\"userDto.deptId != null\">\n                and u.dept_id = #{userDto.deptId}\n            </if>\n        </where>\n        order by u.create_time desc\n    </select>\n</mapper>"
+   },
+   "runs": {
+    "0": "*0+13*0*1|1+1*0+2z*0*1|2+2*0+1e*0*1|2+2*0+l*0*1|1+1*0+1r*0*1|1+1*0+1o*0*1|1+1*0+j*0*1|1+1*0+18*0*1|1+1*0+18*0*1|1+1*0+f*0*1|1+1*0+m*0*2+8*0+h*0*2+8*0+c*0*1|1+1*0+k*0*2+2*0+o*0*2+8*0+b*0*1|1+1*0+h*0*1|1+1*0+m*0*2+8*0+g*0*1|1+1*0+k*0*2+2*0+a*0*2+9*0+7*0*1|1+1*0+h*0*1|1+1*0+m*0*2+8*0+i*0*2+8*0+d*0*1|1+1*0+k*0*2+2*0+p*0*2+8*0+c*0*1|1+1*0+h*0*1|1+1*0+m*0*2+8*0+g*0*1|1+1*0+k*0*2+2*0+c*0*2+8*0+7*0*1|1+1*0+h*0*1|1+1*0+g*0*1|1+1*0+z*0*1|1+1*0+d*0*1|1+1*0+9"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVMKpZ8n67QeN5ebcQez7zk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们仅仅只需要将Page这个对象以参数的形式传入给Mapper中的方法, 并且将Page类型返回, 那么mybatis-plus就会在我们自定义sql语句加上分页的逻辑, 并且按照我们自定义sql的条件查询数据的total然后将当前页的分页数据和total存放到Page对象, 我们只需要从Page中取对应的内容即可"
+   },
+   "runs": {
+    "0": "*0+4e"
+   },
+   "styles": {}
+  },
+  "doxcnagO5VNmuyCvkwlfPELf9Uf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbNAHAjGVg4hf8RdC5XSnIg": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "定长输出：无论原始内容长短，最终结果固定为32位十六进制字符串"
+   },
+   "runs": {
+    "0": "*0*1+5*0+q"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnFNAroSSFWRzoY7ako986Mb": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "-- 查询所有的用户信息, 及其所属部门的部门名称, 关联角色的角色名称 ;\nselect\n    u.*,\n    d.name as dept_name,\n    r.name as role_name\nfrom user u\n    left join dept d on u.dept_id = d.id\n    left join role r on u.role_id = r.id\nwhere\n    u.name like '%张%' and u.phone like '%138%' and u.status = 1 and u.dept_id = 2;"
+   },
+   "runs": {
+    "0": "*0*1|1+13*0+6*0*1|1+1*0+8*0*1|1+1*0+e*0*2+a*0*1|1+1*0+e*0*2+9*0*1|1+1*0+b*0*1|1+1*0+14*0*1|1+1*0+14*0*1|1+1*0+5*0*1|1+1*0+2a"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnMUHhpDIQvUXG3r4X01OLQg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "定义实体类，封装前端传递的多个请求参数。在 qk-entity 模块的 com.itheima.dto 包下创建实体类 UserDto，具体代码如下："
+   },
+   "runs": {
+    "0": "*0+m*0*1+9*0+5*0*1+f*0+9*0*1+7*0+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnXEwRdFULZTPI4zIMUCRGJB": {
+   "type": "image",
+   "align": "center",
+   "src": "9c02046fef4357abecf2b696.webp",
+   "width": 2556,
+   "height": 1351,
+   "caption": {}
+  },
+  "doxcnlQRe7LBADontpIJkkdUtqg": {
+   "type": "code",
+   "children": [],
+   "language": "SQL",
+   "align": "",
+   "text": {
+    "0": "use qk;\n\n-- 角色表\nCREATE TABLE `role`\n(\n    `id`          int unsigned primary key AUTO_INCREMENT COMMENT '角色id, 主键',\n    `name`        varchar(10)  NOT NULL unique COMMENT '角色名称',\n    `label`       varchar(20)  NOT NULL unique COMMENT '角色标识',\n    `remark`      varchar(50) DEFAULT NULL COMMENT '备注',\n    `create_time` datetime     NOT NULL COMMENT '创建时间',\n    `update_time` datetime     NOT NULL COMMENT '修改时间'\n) COMMENT ='角色表';\nINSERT INTO `role` (`id`, `name`, `label`, `remark`, `create_time`, `update_time`)\nVALUES (1, '管理员', 'admin', '管理员, 用于管理整个系统数据', '2025-05-09 19:47:28', '2025-05-09 19:47:28'),\n       (2, '线索专员', 'clue_operator', '线索专员', '2025-05-09 19:48:00', '2025-05-09 19:48:00'),\n       (3, '商机专员', 'business_operator', '商机专员', '2025-05-09 20:03:04', '2025-05-09 20:03:04'),\n       (4, '普通用户', 'common_user', '普通公司员工', '2025-06-21 15:25:30', '2025-08-06 21:36:23'),\n       (9, '测试角色', 'role_test', '测试角色', '2025-08-06 21:35:30', '2025-08-06 21:35:41');\n\n-- 用户表\ncreate table user\n(\n    id          int unsigned primary key auto_increment comment 'id, 主键',\n    username    varchar(20)      not null unique comment '用户名，唯一',\n    password    varchar(64)      not null comment '密码',\n    name        varchar(20)      not null comment '姓名',\n    phone       char(11)         not null unique comment '手机号，唯一',\n    email       varchar(50)      not null unique comment '邮箱，唯一',\n    gender      tinyint unsigned not null comment '性别，1: 男，2: 女',\n    status      tinyint unsigned not null comment '状态，1: 正常，0: 停用',\n    dept_id     int unsigned comment '部门id，关联部门表主键',\n    role_id     int unsigned comment '角色id，关联角色表主键',\n    image       varchar(255) comment '头像url',\n    remark      varchar(50) comment '备注，50字以内',\n    create_time datetime         not null comment '创建时间',\n    update_time datetime         not null comment '修改时间'\n) comment '用户表';\n\nINSERT INTO user (id, username, password, name, phone, email, gender, status, dept_id, role_id, image, remark,\n                  create_time, update_time)\nVALUES (1, 'zhangsan', '4e7bdb88640b376ac6646b8f1ecfb558', '张三', '13800138001', 'admin@example.com', 1, 1, 6, 1,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/ee089310-479b-4672-a74a-dc680fa6a18a.png', '系统管理员',\n        '2025-05-12 11:39:03', '2025-06-21 15:25:55'),\n       (2, 'lisi', 'c3cb6d12c40908943b64bc0681af47db', '李四', '13800138002', 'editor1@example.com', 1, 1, 4, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/62fcb582-074c-489a-8ea8-721bc8bba042.png', '内容编辑',\n        '2025-05-12 11:39:03', '2025-06-21 15:26:00'),\n       (3, 'sunwuji', '368a7fccd730d807f41e2161798e13ca', '孙无忌', '18809091111', 'sunwuji@163.com', 1, 1, 5, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/e65781f3-c87d-46e2-9d53-cf4329ce64e6.png',\n        '孙无忌刚入职，先在销售部磨炼磨炼', '2025-05-12 16:46:21', '2025-07-14 18:13:45'),\n       (4, 'songjiang', 'a91b1cfe31e6b534537ab992e06380f8', '宋江', '13800000001', 'songjiang@example.com', 1, 1, 5, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/0bdd90db-17e1-407c-b922-27d987c9cc45.png', 'Remark 1',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (5, 'lujunyi', 'ef73dd11149e096116f755a171eb3fec', '卢俊义', '13800000002', 'lujunyi@example.com', 1, 1, 3, 7,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/1564f4d9-7d07-4ea4-9e23-ecebe39d3520.png', 'Remark 2',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (6, 'wuyong', 'd74bcf7b7f805922e4ad42315f3a8cde', '吴用', '13800000003', 'wuyong@example.com', 1, 0, 7, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/cb074a33-4f30-4b3e-b9f1-bf8bf9d0f4ff.png', 'Remark 3',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (7, 'gongsunsheng', 'ee3a229f2f3d2bd7c9dd3eeb4eda02b3', '公孙胜', '13800000004', 'gongsunsheng@example.com', 1,\n        1, 5, 2, 'https://web2025-test.oss-cn-beijing.aliyuncs.com/284efce8-0b0c-4076-bbf6-3e104446ce70.png',\n        'Remark 4', '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (8, 'linchong', '786271307576f1ee762341173a2caa48', '林冲', '13800000006', 'linchong@example.com', 1, 1, 4, 3,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/d2fbc991-c6de-4871-bd91-4a7d186b1f90.png', 'Remark 6',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (9, 'qinming', '23b9c4ea1f4d1844acd20a5314da8553', '秦明', '13800000007', 'qinming@example.com', 1, 1, 5, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/d87de2cc-79a4-4a56-af9c-eb6aca52db66.png', 'Remark 7',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (10, 'huarong', '19d59a4e1e63552228b73b2cb2b5fcdd', '花荣', '13800000008', 'huayong@example.com', 1, 1, 6, 1,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/4775c1a5-4944-4aec-9753-9fa622dbbe75.png', 'Remark 8',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (11, 'huyan', 'fbb39f3019cc4f5444dbd6b623f71a1a', '呼延灼', '13800000009', 'huyan@example.com', 1, 0, 8, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/446aa6db-85b0-451f-bc11-92a52a518192.png', 'Remark 9',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (12, 'huaqian', '1007f13423a57bc0390d9510f96d0322', '花千朵', '13800000010', 'huaqian@example.com', 2, 1, 10, 3,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/63137d09-0734-4910-9502-b9b8d063b132.png', 'Remark 10',\n        '2025-05-14 15:49:31', '2025-07-14 18:13:45'),\n       (13, 'shaqianmo', '29d6fb85ac49d6d82b9b6dfd5f62939a', '杀阡陌', '13509091456', 'shaqianmo@163.com', 0, 1, 5, 2,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/ff8646a3-629b-4124-a2cb-f0365f9075c2.png', '',\n        '2025-06-19 17:48:39', '2025-07-14 18:13:45'),\n       (14, 'baizihua', 'f1659bd8a56022d817d6bd124c6181e8', '白子画', '13609091206', 'baizihua@163.com', 1, 1, 3, 7,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/421c0945-6f25-405c-b439-9b8b997338aa.png', '系统研发',\n        '2025-06-22 14:33:49', '2025-07-14 18:13:45'),\n       (15, 'huaqiangu', 'be6485aab12634baf922b3dbe407fcda', '花千骨', '15809092819', 'huaqiangu@163.com', 0, 1, 6, 7,\n        'https://web2025-test.oss-cn-beijing.aliyuncs.com/735320dc-ac08-4b73-bdd7-7f0cf054274f.png',\n        '花千骨是一个普通用户', '2025-06-24 10:40:20', '2025-07-14 18:13:45'),\n       (16, 'kuangyetian', '5e3c47c0d266439d7ce704972c92086a', '旷野天', '13689281921', 'kuangyetian@163.com', 1, 1, 9,\n        7, 'https://web2025-test.oss-cn-beijing.aliyuncs.com/5d1f8e0f-2227-4469-8c90-7a02867fbe70.png',\n        '新入职的技术员旷野天', '2025-06-27 19:38:34', '2025-07-14 18:13:45');"
+   },
+   "runs": {
+    "0": "*0|i+qw*0*1|1+1*0+6*0*1|1+1*0+h*0*1|1+1*0+1*0*1|1+1*0+21*0*1|1+1*0+1u*0*1|1+1*0+1j*0*1|1+1*0+1j*0*1|1+1*0+1u*0*1|1+1*0+1t*0*1|1+1*0+1t*0*1|1+1*0+1v*0*1|1+1*0+1g*0*1|1+1*0+1g*0*1|1+1*0+19*0*1|1+1*0+1b*0*1|1+1*0+1l*0*1|1+1*0+1k*0*1|1+1*0+g*0*1|2+2*0+32*0*1|1+1*0+17*0*1|1+1*0+34*0*1|1+1*0+31*0*1|1+1*0+1i*0*1|1+1*0+32*0*1|1+1*0+30*0*1|1+1*0+1i*0*1|1+1*0+32*0*1|1+1*0+2s*0*1|1+1*0+22*0*1|1+1*0+39*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+36*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+33*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+37*0*1|1+1*0+31*0*1|1+1*0+1u*0*1|1+1*0+37*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+35*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+36*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+33*0*1|1+1*0+34*0*1|1+1*0+1i*0*1|1+1*0+38*0*1|1+1*0+35*0*1|1+1*0+1i*0*1|1+1*0+37*0*1|1+1*0+2w*0*1|1+1*0+1i*0*1|1+1*0+35*0*1|1+1*0+30*0*1|1+1*0+1i*0*1|1+1*0+37*0*1|1+1*0+2s*0*1|1+1*0+1w*0*1|1+1*0+38*0*1|1+1*0+2v*0*1|1+1*0+1w"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnIUy1vIoseQ2cZopBQZopnc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 根据ID查询用户信息\n *\n * @param id 用户ID\n * @return 统一响应结果\n */\n@GetMapping(\"/{id}\")\npublic Result getUserById(@PathVariable(\"id\") Integer id) {\n    log.info(\"根据ID查询用户: {}\", id);\n    User user =  userService.getById(id);\n    return Result.success(user);\n}\n\n/**\n * 修改用户信息\n *\n * @param user 用户信息\n * @return 统一响应结果\n */\n@PutMapping\npublic Result updateUser(@RequestBody User user) {\n    log.info(\"修改用户: {}\", user);\n    userService.saveOrUpdate(user);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0+3*0*1|1+1*0+d*0*1|1+1*0+2*0*1|1+1*0+h*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+k*0*1|1+1*0+1n*0*1|1+1*0+x*0*1|1+1*0+15*0*1|1+1*0+w*0*1|1+1*0+1*0*1|2+2*0+3*0*1|1+1*0+9*0*1|1+1*0+2*0*1|1+1*0+j*0*1|1+1*0+h*0*1|1+1*0+3*0*1|1+1*0+b*0*1|1+1*0+1e*0*1|1+1*0+v*0*1|1+1*0+z*0*1|1+1*0+s*0*1|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnSXx1sJpJs1XsYMw6gZ0xad": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 删除用户"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnKcUOAkxP52XaaOQ4jpChkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存放模块 qk-management，存放包 com.itheima.controller。代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+5*0*1+m*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnoyAoS04iPeCwmSokJFfwg2": {
+   "type": "image",
+   "align": "left",
+   "src": "8e34ea5107e6262564d9b158.png",
+   "width": 2132,
+   "height": 782,
+   "caption": {}
+  },
+  "doxcn0qIN5XcVTC7Vj3lAZkiHxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今天，我们先来完成用户信息的条件分页查询功能。 下面是准备好数据表，我们把它导入到qk数据库中"
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnGWeqUSn22HeFmiwm566uqg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "还要展示用户所属部门的部门名称、用户关联角色的角色名称等信息"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcn9qjOHzokOhjWi4qC4s8dxe": {
+   "type": "image",
+   "align": "center",
+   "src": "313c69edce9d6f503c57f95b.webp",
+   "width": 2557,
+   "height": 1348,
+   "caption": {}
+  },
+  "doxcnOjlSbebS7x5O41zTQeD7jb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "4）UserMapper"
+   },
+   "runs": {
+    "0": "*0*1+c"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnPGpSESUNBZF8bYed2c68Ye": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）代码完成后，重新启动服务，测试一下。"
+   },
+   "runs": {
+    "0": "*0*1+2*0+i"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnhN8aBXgbwMuohnUdd91wob": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserDto"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnnkpgGCnh5H4YFzzBmPgu3f": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnoUSBRyx5NlkKNS6jlXz6Uc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcny6pNxELYY8s5Vd4CPZIxMd": {
+   "type": "code",
+   "children": [],
+   "language": "TypeScript",
+   "align": "",
+   "text": {
+    "0": "\n/**\n * 用户管理控制器\n */\n@Slf4j\n@RestController\n@RequestMapping(\"/users\") //提取所有方法的公共路径\npublic class UserController {\n\n    @Autowired\n    private UserService userService;\n\n    /**\n     * 条件分页查询用户列表\n     *\n     * @param userDto 查询参数\n     * @return 查询结果\n     */\n    @GetMapping\n    public Result getUsers(UserDto userDto) {\n        PageResult<User> userPage = userService.getUsers(userDto);\n        return Result.success(userPage);\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+3*0|1+1*0*1+a*0|1+1*0*1+3*0|3+o*0+q*0*1+d*0|6+2d*0+4*0*1+3*0|1+1*0*1+h*0|1+1*0*1+6*0|1+1*0*1+q*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|3+3h*0+m*0*1+7*0|2+i*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcn53eVoQFaNhj8o8aQMJ5JKb": {
+   "type": "image",
+   "align": "left",
+   "src": "4061060f871173d19c3ec106.webp",
+   "width": 1313,
+   "height": 700,
+   "caption": {}
+  },
+  "doxcn7ttxJovrM94OBUu3AEnr6g": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 密码加密"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnwYmnC72yzQmMxiwBNk8jLb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 分析"
+   },
+   "runs": {
+    "0": "*0+3"
+   },
+   "styles": {}
+  },
+  "doxcnxQChTB2Gm0Akm3eJz4f3Xb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "但是我们可以看到，用户的访问密码在数据库表中是以明文的形式存储的，这是非常不安全的，存在数据泄露的风险"
+   },
+   "runs": {
+    "0": "*0+1f"
+   },
+   "styles": {}
+  },
+  "doxcnEDoHUgbDh24SRrKSQMHDdh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过刚才的测试，我们可以看到用户的数据可以正常的添加，并录入到数据库中。"
+   },
+   "runs": {
+    "0": "*0+10"
+   },
+   "styles": {}
+  },
+  "doxcnxOTMNbPfr7EQk7b4vpsCef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请同学们自己对之前部门的删除和角色的删除进行修正让其变的更加合理, 逻辑完整"
+   },
+   "runs": {
+    "0": "*0+12"
+   },
+   "styles": {}
+  },
+  "doxcnzRRVleIwJzE6YcZYG77ybc": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求分析"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnKQgeLJuKHun3dJKqcDRgC2": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzGP2VpyO2j6bFmSMJkZEtc": {
+   "type": "image",
+   "align": "center",
+   "src": "6fc15ed7b96e948a006288cc.webp",
+   "width": 2548,
+   "height": 1375,
+   "caption": {}
+  },
+  "doxcnQ9R44aw88t4s4SnLWV6rUf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接下来，我们就来完善新增用户的代码，在保存用户信息到数据库之前，对密码进行MD5加密，具体代码完善如下："
+   },
+   "runs": {
+    "0": "*0+1g"
+   },
+   "styles": {}
+  },
+  "doxcnwpk5kPCVwQdswjkksm4Wab": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注: 文件上传在下次课讲课"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn5WeYWtjDiizHvUySWL2L6b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "根据数据库表user，定义对应的实体类 User，实体类存放模块 qk-entity，存放包 com.itheima.entity"
+   },
+   "runs": {
+    "0": "*0+6*0*1+4*0+a*0*1+4*0+9*0*1+9*0+5*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOu3n6jJGZZBLwQi1FOdT3e": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在往数据库保存用户信息的时候，要对明文的密码进行MD5加密，将加密后的密文存储再数据库表中"
+   },
+   "runs": {
+    "0": "*0+19"
+   },
+   "styles": {}
+  },
+  "doxcndTHXjQSc3kYZIW44BGkRpe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n/**\n * 用户数据访问接口\n */\n@Mapper\npublic interface UserMapper extends BaseMapper<User> {\n\n    /**\n     * 动态条件分页查询用户列表\n     *\n     * @param page    分页参数\n     * @param userDto 查询参数\n     * @return 查询结果\n     */\n    IPage<User> getUsers(Page<User> page, UserDto userDto);\n\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+3*0|1+1*0*1+b*0|1+1*0*1+3*0|4+1t*0+4*0*1+3*0|1+1*0*1+j*0|1+1*0*1+6*0|1+1*0*1+q*0|1+1*0*1+q*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0*2+b*0+a*0*2+f*0|2+l*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnKavxB8cQo4Hwo5ocI3IQlf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnZScI32CWMwHA96fz5UwIke": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n/**\n * 用户管理Service接口\n */\npublic interface UserService extends IService<User>{\n\n    /**\n     * 条件分页查询用户列表\n     *\n     * @param userDto 查询参数\n     * @return 查询结果\n     */\n    PageResult<User> getUsers(UserDto userDto);\n}    "
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+3*0|1+1*0*1+g*0|1+1*0*1+3*0|3+1j*0+4*0*1+3*0|1+1*0*1+h*0|1+1*0*1+6*0|1+1*0*1+q*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|1+18*0+5"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnvQ8yloS0JerOOAg64Jel8d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）代码完成后，重新启动服务，测试一下，我们可以看到，用户信息可以正常查询回显展示了"
+   },
+   "runs": {
+    "0": "*0*1+2*0+14"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnyfTAp1uh4YHK8ennUo73Mc": {
+   "type": "bullet",
+   "children": [],
+   "align": "left",
+   "text": {
+    "0": "雪崩效应：原文微小改动，MD5 值会发生完全变化，差异极大"
+   },
+   "runs": {
+    "0": "*0*1+5*0+o"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcn7tFPxZf9Al9218oSsz03zf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnf9ClJNdRrdjj1nUSyHTSUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过页面原型，我们可以看到删除用户有两个入口，分别是："
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnzk2PtHtZEZZAQs8IzqPGBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "好的，那么到此呢，关于轻客管家项目的用户管理模块的所有功能，我们已经全部搞定了。"
+   },
+   "runs": {
+    "0": "*0+14"
+   },
+   "styles": {}
+  },
+  "doxcnUh8tWzMsH2BaIfQkd576Pg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "通过页面原型，我们可以看到，在用户信息列表查询展示时，不仅要展示 姓名、用户名、头像、手机号、状态这些用户的基本信息"
+   },
+   "runs": {
+    "0": "*0+1m"
+   },
+   "styles": {}
+  },
+  "doxcnbO5kQ4BiGlOjDeospZCute": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口测试通过之后，我们就可以打开前端页面进行前后端联调测试了"
+   },
+   "runs": {
+    "0": "*0+u"
+   },
+   "styles": {}
+  },
+  "doxcnyMaeG3rJeICroc4cAgqbxb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "Ambiguous...相关的错误, 这个错误的意思是多张表出现相同的字段, 模棱两可了, 不知道指的是那张表的这个字段了"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcncZNtyib8TpUGl59Xw1MNdd": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "每条用户信息后面，有一个删除按钮，点击删除就可以删除当前这个用户信息（删除单个）/users/1"
+   },
+   "runs": {
+    "0": "*0+14*0*1*2+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ],
+    "2": [
+     "textHighlight",
+     "rgb(100,37,208)"
+    ]
+   }
+  },
+  "doxcnlUDyORWkqKms7zGCTaWMDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "对于修改用户的功能来说，也需要分两步实现："
+   },
+   "runs": {
+    "0": "*0+l"
+   },
+   "styles": {}
+  },
+  "doxcn8v7dmGI7T1iArfrW4SBWJf": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 列表查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnsScX26PX6Uw2Sqme8mkscc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "当多表查询的时候, 写条件的时候如果条件涉及的列在多张表中存在, 需要加上表名的限制, 否则会报"
+   },
+   "runs": {
+    "0": "*0+1c"
+   },
+   "styles": {}
+  },
+  "doxcn3CQuNxhLm1b8TXDjXbn97d": {
+   "type": "image",
+   "align": "left",
+   "src": "c870a9b1d01ad728e3c08abd.webp",
+   "width": 1260,
+   "height": 647,
+   "caption": {}
+  },
+  "doxcn6RGhlRa6k4dGuHaEBDIUDd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "功能完成之后，我们就可以打开前端页面进行测试了"
+   },
+   "runs": {
+    "0": "*0+n"
+   },
+   "styles": {}
+  },
+  "doxcnKA247Cfi1Aww1ToXWIjrQb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存放模块 qk-management，存放包 com.itheima.mapper。代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+5*0*1+i*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnOB4vdq2iEpU3tt8pDfxQBg": {
+   "type": "image",
+   "align": "left",
+   "src": "6d18daf0ca6c249395eed494.webp",
+   "width": 1911,
+   "height": 1153,
+   "caption": {}
+  },
+  "doxcneVBbe7r2rUNMcW8c5KW8Vb": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）User"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcngOSE54jcuU8DgbxSNW2Y1g": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.dto;\n\nimport lombok.Data;\n\n/**\n * /users?name=张&status=1&phone=13309091111&deptId=5&page=1&pageSize=5\n * 封装查询参数\n */\n@Data\npublic class UserDto {\n    private String name; // 姓名\n    private Integer status; // 状态\n    private String phone; // 手机\n    private Integer deptId; // 部门\n    private Integer page = 1; // 页码\n    private Integer pageSize = 10; // 每页条数\n}"
+   },
+   "runs": {
+    "0": "*0|4+1b*0*1+3*0|1+1*0*1+1y*0|1+1*0*1+9*0|1+1*0*1+3*0|3+u*0+p*0*1+5*0|1+1*0*1+4*0+o*0*1+5*0|1+1*0*1+4*0+m*0*1+5*0|1+1*0*1+4*0+o*0*1+5*0|1+1*0*1+4*0+q*0*1+5*0|1+1*0*1+4*0+v*0*1+7*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnriXkCQUaickKR221BiLJUy": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "密码加密的方式有很多，使用最为广泛的当属MD5，它是一种信息摘要算法，他可以根据我们提供的明文产生一个密文，特点如下："
+   },
+   "runs": {
+    "0": "*0+1n"
+   },
+   "styles": {}
+  },
+  "doxcn4BfF40kgf0d6K68M2hQmBh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "需求分析完毕，并且完成了基本的准备工作之后，接下来，我们就可以来完成具体的功能实现。代码如下："
+   },
+   "runs": {
+    "0": "*0+1b"
+   },
+   "styles": {}
+  },
+  "doxcnB9YyqLU15bvzOSpFwmIODc": {
+   "type": "image",
+   "align": "center",
+   "src": "daaafea4b9dac992553672da.webp",
+   "width": 2556,
+   "height": 1384,
+   "caption": {}
+  },
+  "doxcnG44cFexzTFPLfKTaAs9w1e": {
+   "type": "image",
+   "align": "center",
+   "src": "20f60c4992b570ffcfed35de.webp",
+   "width": 1461,
+   "height": 777,
+   "caption": {}
+  },
+  "doxcnOjh80r1MW4VJCmWkTfEe0d": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "1）UserController"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngdEPEXt92EgaTsB8iH4ZTg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意：在上述实体类中，增加了两个扩展字段，分别是 deptName，roleName 用来封装查询返回的部门名称以及角色名称"
+   },
+   "runs": {
+    "0": "*0+p*0*1+8*0+1*0*1+8*0+k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnh4Usqd97msH54SSLrcKEmg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnn9Pu12WO0vL7Eek304i3rg": {
+   "type": "heading2",
+   "children": [],
+   "seq": "1",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 需求说明"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn1v2kmQJVm6X2qnmOqINiVb": {
+   "type": "callout",
+   "children": [
+    "doxcngdEPEXt92EgaTsB8iH4ZTg",
+    "doxcnePDWEIih5J9zzRCcarRFXd"
+   ],
+   "emoji_value": "1f34f",
+   "align": "left"
+  },
+  "doxcn4pqRypu6LPn8UgmFceQJJe": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）UserServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnHqLiZZ158bVxjRIqI2XHuA": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: 现在由于是多表查询,而mybatis-plus仅仅适合的单表的相关操作, 所以我们必须手动编写多表的sql语句, 但是分页还是希望mybatis-plus帮我们来实现, 如何实现呢? "
+   },
+   "runs": {
+    "0": "*0+2o"
+   },
+   "styles": {}
+  },
+  "doxcnOvnRJDjnIiaviNYm9eYHlb": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 功能实现"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnhxwPokq9qC0CX99DkwknSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存放模块 qk-management，存放包 com.itheima.service.impl。代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+5*0*1+o*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnIUyh8IAps2tUdxFjo8Uc5b": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "package com.itheima.entity;\n\nimport com.baomidou.mybatisplus.annotation.FieldFill;\nimport com.baomidou.mybatisplus.annotation.TableField;\nimport com.baomidou.mybatisplus.annotation.TableId;\nimport com.baomidou.mybatisplus.annotation.TableName;\nimport lombok.Data;\nimport java.time.LocalDateTime;\n\n/**\n * 用户实体类\n */\n@Data\n@TableName(\"user\")\npublic class User {\n    /**\n     * id, 主键\n     */\n    @TableId\n    private Integer id;\n\n    /**\n     * 用户名，唯一\n     */\n    private String username;\n\n    /**\n     * 密码\n     */\n    @JsonIgnore \n    private String password;\n\n    /**\n     * 姓名\n     */\n    private String name;\n\n    /**\n     * 手机号，唯一\n     */\n    private String phone;\n\n    /**\n     * 邮箱，唯一\n     */\n    private String email;\n\n    /**\n     * 性别，1: 男，2: 女\n     */\n    private Integer gender;\n\n    /**\n     * 状态，1: 正常，0: 停用\n     */\n    private Integer status;\n\n    /**\n     * 部门id，关联部门表主键\n     */\n    private Integer deptId;\n\n    /**\n     * 角色id，关联角色表主键\n     */\n    private Integer roleId;\n\n    /**\n     * 头像url\n     */\n    private String image;\n\n    /**\n     * 备注，50字以内\n     */\n    private String remark;\n\n    /**\n     * 创建时间\n     */\n    @TableField(fill = FieldFill.INSERT) \n    private LocalDateTime createTime;\n\n    /**\n     * 修改时间\n     */\n    @TableField(fill = FieldFill.INSERT_UPDATE) \n    private LocalDateTime updateTime;\n    \n    //扩展属性\n    @TableField(exist = false)//表示这个字段在数据库中不存在\n    private String deptName; //部门名称\n    @TableField(exist = false)//表示这个字段在数据库中不存在\n    private String roleName; //角色名称\n}"
+   },
+   "runs": {
+    "0": "*0|9+89*0*1+3*0|1+1*0*1+8*0|1+1*0*1+3*0|4+1a*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+7*0|1+1*0*1+4*0|3+y*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+7*0|1+1*0*1+4*0|2+q*0+4*0*1+3*0|1+1*0*1+9*0|1+1*0*1+7*0|2+i*0*1+4*0|2+q*0+4*0*1+3*0|1+1*0*1+9*0|1+1*0*1+7*0|1+1*0*1+4*0|2+m*0+4*0*1+3*0|1+1*0*1+d*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+c*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+l*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+j*0|1+1*0*1+7*0|1+1*0*1+4*0|2+p*0+4*0*1+3*0|1+1*0*1+c*0|1+1*0*1+7*0|1+1*0*1+4*0|2+n*0+4*0*1+3*0|1+1*0*1+f*0|1+1*0*1+7*0|1+1*0*1+4*0|2+o*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0+x*0*1+6*0|3+16*0+4*0*1+3*0|1+1*0*1+b*0|1+1*0*1+7*0|1+1*0+x*0*1+d*0|3+1a*0+4*0*1+6*0|1+1*0*1+4*0+q*0*1+g*0|1+1*0*1+4*0+p*0*1+6*0|1+1*0*1+4*0+q*0*1+g*0|1+1*0*1+4*0+p*0*1+6*0|1+1*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUSGOud0j7cGu1r27r5pM9B": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 批量删除用户\n *\n * @param ids 用户ID数组\n * @return 统一响应结果\n */\n@DeleteMapping(\"/{ids}\")\npublic Result deleteUsers(@PathVariable(\"ids\") List<Integer> ids) {\n    log.info(\"批量删除用户: {}\", ids);\n    userService.removeBatchByIds(ids);\n    return Result.success();\n}"
+   },
+   "runs": {
+    "0": "*0*1+3*0|1+1*0*1+9*0|1+1*0*1+2*0|1+1*0*1+k*0|1+1*0*1+h*0|1+1*0*1+3*0|3+2m*0+4*0*1+3*0|2+1t*0+i*0*1+7*0|1+4*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnmauou3mTQYt4m21FEQqBXb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "存放模块 qk-management，存放包 com.itheima.service。代码如下："
+   },
+   "runs": {
+    "0": "*0+5*0*1+d*0+5*0*1+j*0+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn397C8EwoGAXE2SlYPCXOrc": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 用户查询"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnJgjSV02HIlKEANZ1BsVk4K": {
+   "type": "heading2",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 代码准备"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "CaKMd1zd4ophIcxhBOVcu4Z4nTd": {
+   "type": "page",
+   "children": [
+    "doxcnrZuGxqx39AwOQVB1lG9LGc",
+    "doxcnVgUcGEgy6Bb5U7IoGu1kub",
+    "doxcn397C8EwoGAXE2SlYPCXOrc",
+    "doxcnwYmnC72yzQmMxiwBNk8jLb",
+    "doxcnvt8WE6zHJdSYfhgnQULx7q",
+    "doxcngtAtmdu9IdqppLHwBGaNte",
+    "doxcn0qIN5XcVTC7Vj3lAZkiHxd",
+    "doxcnlQRe7LBADontpIJkkdUtqg",
+    "doxcnUh8tWzMsH2BaIfQkd576Pg",
+    "doxcnGWeqUSn22HeFmiwm566uqg",
+    "doxcnGaNnXheXUOEZsvZiVEjapk",
+    "doxcnOB4vdq2iEpU3tt8pDfxQBg",
+    "doxcn4mko7S9wG5L6zBRWhmYX0e",
+    "doxcnFNAroSSFWRzoY7ako986Mb",
+    "doxcnJgjSV02HIlKEANZ1BsVk4K",
+    "doxcn5WeYWtjDiizHvUySWL2L6b",
+    "doxcneVBbe7r2rUNMcW8c5KW8Vb",
+    "doxcnIUyh8IAps2tUdxFjo8Uc5b",
+    "doxcn1v2kmQJVm6X2qnmOqINiVb",
+    "doxcnhN8aBXgbwMuohnUdd91wob",
+    "doxcnMUHhpDIQvUXG3r4X01OLQg",
+    "doxcngOSE54jcuU8DgbxSNW2Y1g",
+    "doxcnbDkdQ19y9dJGgVuLS9gUwd",
+    "doxcn8v7dmGI7T1iArfrW4SBWJf",
+    "doxcn4BfF40kgf0d6K68M2hQmBh",
+    "doxcnOjh80r1MW4VJCmWkTfEe0d",
+    "doxcnKcUOAkxP52XaaOQ4jpChkc",
+    "doxcny6pNxELYY8s5Vd4CPZIxMd",
+    "doxcnzoyGtAMbaeFTTYbPdf7ZAf",
+    "doxcnmauou3mTQYt4m21FEQqBXb",
+    "doxcnkVeVJYBjHAN112IRheqY6g",
+    "doxcnZScI32CWMwHA96fz5UwIke",
+    "doxcn4pqRypu6LPn8UgmFceQJJe",
+    "doxcnhxwPokq9qC0CX99DkwknSh",
+    "doxcnMoVNh6KjuWrottd2SK8qsc",
+    "doxcnOjlSbebS7x5O41zTQeD7jb",
+    "doxcnKA247Cfi1Aww1ToXWIjrQb",
+    "doxcndTHXjQSc3kYZIW44BGkRpe",
+    "doxcnWLostEY0R2l3PEfZyjD7xg",
+    "doxcno297W4lCXBHYhoaw0uZR6H",
+    "doxcn31ztdAIPrtarqkusY7nf8d",
+    "doxcnwHBRMOWRndxDqjxb9p4blh",
+    "doxcnbO5kQ4BiGlOjDeospZCute",
+    "doxcnlLYYLjmvrdkDee5LLqqigg",
+    "doxcntGQRf6MgHp2AkC3BJnCFKg",
+    "doxcnH1GQCSj1SAZc1NIffiA1lc",
+    "doxcnzRRVleIwJzE6YcZYG77ybc",
+    "doxcnScKOVGezXXtba8837INEhh",
+    "doxcn53eVoQFaNhj8o8aQMJ5JKb",
+    "doxcnOvnRJDjnIiaviNYm9eYHlb",
+    "doxcnnkpgGCnh5H4YFzzBmPgu3f",
+    "doxcngw9dSad22cqMVxfO1jWb1g",
+    "doxcnRriTp0TbraizjTQTJm9gdf",
+    "doxcn6168dQyabmcPPi2QxvheRe",
+    "doxcn602cgRtgxYkWXGJrPA7rag",
+    "doxcnVnM3niqGOyyW10jXntctMf",
+    "doxcn6RGhlRa6k4dGuHaEBDIUDd",
+    "doxcnXEwRdFULZTPI4zIMUCRGJB",
+    "doxcnB9YyqLU15bvzOSpFwmIODc",
+    "doxcnwpk5kPCVwQdswjkksm4Wab",
+    "doxcn7ttxJovrM94OBUu3AEnr6g",
+    "doxcnEDoHUgbDh24SRrKSQMHDdh",
+    "doxcnoyAoS04iPeCwmSokJFfwg2",
+    "doxcnxQChTB2Gm0Akm3eJz4f3Xb",
+    "doxcnqXo81ChhB79ppfnyebqMtd",
+    "doxcnriXkCQUaickKR221BiLJUy",
+    "doxcnbNAHAjGVg4hf8RdC5XSnIg",
+    "doxcnm4pQaNmDiOw47p0kpVXKae",
+    "doxcnyfTAp1uh4YHK8ennUo73Mc",
+    "doxcnCsguL9NfWNIapuQQ909sUg",
+    "doxcnOu3n6jJGZZBLwQi1FOdT3e",
+    "doxcnfWwmkw41HzkUdWxBWN4Yg4",
+    "doxcn2aFVRY52388UPwlEoaXz6b",
+    "doxcnQ9R44aw88t4s4SnLWV6rUf",
+    "doxcnapsvh6W1LJjuh0SjcyxHdb",
+    "doxcnKQgeLJuKHun3dJKqcDRgC2",
+    "doxcnSXx1sJpJs1XsYMw6gZ0xad",
+    "doxcnoUSBRyx5NlkKNS6jlXz6Uc",
+    "doxcn3CQuNxhLm1b8TXDjXbn97d",
+    "doxcnf9ClJNdRrdjj1nUSyHTSUg",
+    "doxcncZNtyib8TpUGl59Xw1MNdd",
+    "doxcnQf5NwPSxhKGy2MySS2hjJe",
+    "doxcnn0o1EaSFM67qPzEP6Cie8f",
+    "doxcnagO5VNmuyCvkwlfPELf9Uf",
+    "doxcnUSGOud0j7cGu1r27r5pM9B",
+    "doxcnPGpSESUNBZF8bYed2c68Ye",
+    "doxcnVPXVxU4JHK115TjmBiqACv",
+    "doxcnzk2PtHtZEZZAQs8IzqPGBg",
+    "doxcnhuKqW1SQfXOTObyIt8BKZc",
+    "doxcnU5kts5QShkChxxJTyF25Og",
+    "doxcnlOBDvLIZYA0PxyV32UQOAe",
+    "doxcnngDHCj5snJjCZifhV9r34e",
+    "doxcnn9Pu12WO0vL7Eek304i3rg",
+    "doxcnG44cFexzTFPLfKTaAs9w1e",
+    "doxcnlUDyORWkqKms7zGCTaWMDd",
+    "doxcnPvq1pk1BKbNdydV2ZW9Akh",
+    "doxcnfURdSEahj9LoE4jucvkc5b",
+    "doxcnKavxB8cQo4Hwo5ocI3IQlf",
+    "doxcn7tFPxZf9Al9218oSsz03zf",
+    "doxcnIUy1vIoseQ2cZopBQZopnc",
+    "doxcnvQ8yloS0JerOOAg64Jel8d",
+    "doxcn9qjOHzokOhjWi4qC4s8dxe",
+    "doxcnzGP2VpyO2j6bFmSMJkZEtc",
+    "doxcnh4Usqd97msH54SSLrcKEmg"
+   ],
+   "align": "",
+   "text": {
+    "0": "第10章-轻客管家-用户管理、文件上传"
+   },
+   "runs": {
+    "0": "*0+j"
+   },
+   "styles": {}
+  },
+  "doxcnVPXVxU4JHK115TjmBiqACv": {
+   "type": "image",
+   "align": "center",
+   "src": "aa12cb191f17e5c778654ad0.webp",
+   "width": 2550,
+   "height": 1392,
+   "caption": {}
+  },
+  "doxcndLZqrs9LoqijcdLjaEhnJc": {
+   "type": "ordered",
+   "children": [],
+   "seq": "1",
+   "align": "",
+   "text": {
+    "0": "在编写sql的时候,由于参数是两个对象, 我们在获取参数的时候, 必须通过标注对象名"
+   },
+   "runs": {
+    "0": "*0+16"
+   },
+   "styles": {}
+  },
+  "doxcnMoVNh6KjuWrottd2SK8qsc": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "\n/**\n * 用户服务实现类\n */\n@Service\npublic class UserServiceImpl extends ServiceImpl<UserMapper,User> implements UserService {\n\n    @Autowired\n    private UserMapper userMapper;\n\n    /**\n     * 条件分页查询用户列表\n     *\n     * @param userDto 查询参数\n     * @return 分页查询结果\n     */\n    @Override\n    public PageResult<User> getUsers(UserDto userDto) {\n        // 1.设置分页条件\n        Page<User> p = new Page<>(userDto.getPage(), userDto.getPageSize());\n\n        // 2. 执行分页查询\n        IPage<User> userPage = userMapper.getUsers(p, userDto);\n\n        // 3. 封装返回结果\n        return new PageResult<>(userPage.getTotal(), userPage.getRecords());\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|1+1*0*1+3*0|1+1*0*1+a*0|1+1*0*1+3*0|7+49*0+4*0*1+3*0|1+1*0*1+h*0|1+1*0*1+6*0|1+1*0*1+q*0|1+1*0*1+l*0|1+1*0*1+7*0|1+1*0*1+4*0|2+1u*0+8*0*1+b*0|1+1*0*1+7*0*1*2+1*0*2+1w*0|2+2*0+8*0*1+c*0|1+1*0*1+8*0*2+b*0+w*0*2+1*0|2+d*0+8*0*1+c*0|1+1*0*1+8*0+7*0*2+1o*0|2+8*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ],
+    "2": [
+     "textHighlightBackground",
+     "rgba(255,246,122,0.8)"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnRriTp0TbraizjTQTJm9gdf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnVgUcGEgy6Bb5U7IoGu1kub": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "完成独立完成用户表相关的所有接口"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnWLostEY0R2l3PEfZyjD7xg": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "5）UserMapper.xml"
+   },
+   "runs": {
+    "0": "*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnbDkdQ19y9dJGgVuLS9gUwd": {
+   "type": "callout",
+   "children": [
+    "doxcnXhjQrKOkapGD7SoVoHHyJc"
+   ],
+   "emoji_value": "1f370",
+   "align": "left"
+  },
+  "doxcnfURdSEahj9LoE4jucvkc5b": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "修改数据：修改ID修改用户信息，修改数据库中的数据。"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnlLYYLjmvrdkDee5LLqqigg": {
+   "type": "image",
+   "align": "center",
+   "src": "43818de5c224adef7f0d2616.webp",
+   "width": 2551,
+   "height": 1391,
+   "caption": {}
+  },
+  "doxcn602cgRtgxYkWXGJrPA7rag": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "3）UserServiceImpl"
+   },
+   "runs": {
+    "0": "*0*1+h"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnU5kts5QShkChxxJTyF25Og": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "思考: "
+   },
+   "runs": {
+    "0": "*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcngtAtmdu9IdqppLHwBGaNte": {
+   "type": "image",
+   "align": "left",
+   "src": "77fb43b521478267978d7c8d.webp",
+   "width": 1321,
+   "height": 704,
+   "caption": {}
+  },
+  "doxcnkVeVJYBjHAN112IRheqY6g": {
+   "type": "callout",
+   "children": [
+    "doxcnHqLiZZ158bVxjRIqI2XHuA",
+    "doxcnVMKpZ8n67QeN5ebcQez7zk"
+   ],
+   "emoji_value": "1f3c6",
+   "align": "left"
+  },
+  "doxcnqXo81ChhB79ppfnyebqMtd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "所以在项目开发中，数据库中的密码通常我们都会以密文（对明文进行加密）的形式进行存储的，确保数据的安全性，访问密码泄露的风险"
+   },
+   "runs": {
+    "0": "*0+1p"
+   },
+   "styles": {}
+  },
+  "doxcnCsguL9NfWNIapuQQ909sUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "一般使用流程如下："
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnZtGLDXJZeQmwL4houfDgLc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "注意: "
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnzoyGtAMbaeFTTYbPdf7ZAf": {
+   "type": "heading4",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "2）UserService"
+   },
+   "runs": {
+    "0": "*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnm4pQaNmDiOw47p0kpVXKae": {
+   "type": "bullet",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "单向不可逆：只能将原文生成密文，无法从密文还原出原始数据"
+   },
+   "runs": {
+    "0": "*0*1+6*0+m"
+   },
+   "styles": {
+    "1": [
+     "bold",
+     "true"
+    ]
+   }
+  },
+  "doxcnrZuGxqx39AwOQVB1lG9LGc": {
+   "type": "heading1",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "今日目标"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn6168dQyabmcPPi2QxvheRe": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "/**\n * 新增用户\n * @param user 用户信息\n */\nvoid addUser(User user);"
+   },
+   "runs": {
+    "0": "*0|4+10*0+o"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnVnM3niqGOyyW10jXntctMf": {
+   "type": "code",
+   "children": [],
+   "language": "Java",
+   "align": "",
+   "text": {
+    "0": "@Override\npublic void addUser(User user) {\n    // 设置创建时间和更新时间为当前时间\n    user.setPassword(user.getUsername() + \"123\"); //默认密码\n   \n    userMapper.insert(user);\n}"
+   },
+   "runs": {
+    "0": "*0|2+17*0+4*0*1+j*0|1+1*0*1+4*0+1a*0*1+6*0|1+1*0*1+3*0|2+u*0+1"
+   },
+   "styles": {
+    "1": [
+     "italic",
+     "true"
+    ]
+   },
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnePDWEIih5J9zzRCcarRFXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "扩展属性的名字取决于接口文档中定义的前后端交互的规范"
+   },
+   "runs": {
+    "0": "*0+q"
+   },
+   "styles": {}
+  },
+  "doxcnfWwmkw41HzkUdWxBWN4Yg4": {
+   "type": "ordered",
+   "children": [],
+   "seq": "auto",
+   "align": "",
+   "text": {
+    "0": "在用户登录的时候，前端输入的是明文密码，那么此时我们要将明文进行MD5加密，然后再跟数据库中查询出来的密文进行对比"
+   },
+   "runs": {
+    "0": "*0+1l"
+   },
+   "styles": {}
+  },
+  "doxcnnR1iPaXYzHP7AJBUb1RZVb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "用户删除很简单, 因为用户表目前没有发现有其他表关联用户表, 但是我们之前写的部门和角色表的删除真的简单吗? 不需要考虑其关联的子表吗 ? "
+   },
+   "runs": {
+    "0": "*0+1y"
+   },
+   "styles": {}
+  },
+  "doxcnngDHCj5snJjCZifhV9r34e": {
+   "type": "heading1",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": " 修改用户"
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcntGQRf6MgHp2AkC3BJnCFKg": {
+   "type": "image",
+   "align": "center",
+   "src": "308b2293285b926ed731c7ac.webp",
+   "width": 2553,
+   "height": 1378,
+   "caption": {}
+  },
+  "doxcn4mko7S9wG5L6zBRWhmYX0e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "我们可以先一起来完成SQL语句的编写 （不考虑对应的查询条件）："
+   },
+   "runs": {
+    "0": "*0+w"
+   },
+   "styles": {}
+  },
+  "doxcnGaNnXheXUOEZsvZiVEjapk": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "那这里要展示的用户基本信息数据来源于用户表 user，部门名称数据来源于部门表 dept，角色名称数据来源于角色表 role，所以这里会涉及到三张表的连接查询"
+   },
+   "runs": {
+    "0": "*0+27"
+   },
+   "styles": {}
+  }
+ }
+}

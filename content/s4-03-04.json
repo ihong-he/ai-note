@@ -1,0 +1,2191 @@
+{
+ "page": "HSGOdsNDAo7YyvxxJVRc7xtWnzg",
+ "blocks": {
+  "doxcnTVdlu8zW9NaLKpsR5LUuMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnUowryTX8oBix6qXgT5wXnd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcntECWV0aKqxFotTBrnYQ48c": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：POST"
+   },
+   "runs": {
+    "0": "*0+5*0*1+4"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvL8oEZOH0ibXyYle39IUsg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses/subject/{subject}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+q"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnRd1ABSMzl4BkN1hqDyRGMh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnVTyWXaRhojbHy3YogJWHig": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnkYwEPz8bpzrTuPq1lQajTe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnqjsTamKwc4vHLL6PbJnJRe": {
+   "type": "code",
+   "children": [],
+   "language": "json",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"subject\": 1,\n            \"name\": \"Java基础入门\",\n            \"price\": 599,\n            \"target\": 1,\n            \"description\": \"适合零基础学员，掌握Java基础语法\",\n            \"createTime\": \"2025-03-24 11:16:34\",\n            \"updateTime\": \"2025-03-24 11:16:34\"\n        },\n        {\n            \"id\": 2,\n            \"subject\": 1,\n            \"name\": \"Java高级编程\",\n            \"price\": 1999,\n            \"target\": 2,\n            \"description\": \"深入Java高级特性，适合中级程序员\",\n            \"createTime\": \"2025-03-24 11:16:34\",\n            \"updateTime\": \"2025-03-24 11:16:34\"\n        }\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|p+i5*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnbaepauQRwPf3w4jHavWq9W": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn5N5r1AxKjibCsWv6aRDdSh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnCRCw4BW7QPAqXBtwsU4gSd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnR9xqlSJUunbCpriE1VllCh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnbGrL72vGcoZnMvXg0RVXib": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_2oR4RV"
+  },
+  "doxcnBGruQNBZUwjDZLYBaIr4Pc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMHyI2y7X2upSR8Ub6lc3Id": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnpZDiPyHez0kjrWDk5xNKSb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnLiv6GFMa03JOICNJsXODdf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "删除课程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnZDX7pBzzrVeC97msz37wZb": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcndy0EvAf59OyIJww8v85uqf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses?name=Java&subject=1&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+1b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcng4vF4PtUh0fBYYFBbdEuIb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnP5FyUh2NSSjunshWfujjLb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnRl1U583Fh4B77xb4MoQQif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnph5uk7ISqBE8AE1Vmcq0dg": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_DsVaCL"
+  },
+  "doxcnrXI5X4LHpBQmi57y1Tt1th": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn3nAYdyvgw92XhRsdnpaSje": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses?page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+r"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBtR6cdNRBXsw5sLNeSd7Ub": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnDWOklUnSSe5vSOe23qNSwf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnGMhGuY2uZRBJdvoIEQUPx9": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyg3Wpo0SfjVl0InA26WBKW": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于课程列表数据查询"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcn4ynKKyeqyrx2SOvLf1hzoh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnX6jkLQ0mRoOj66wpPYkuid": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnq2jFjichacrQ1jBvMHwjKf": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_R7FFs1"
+  },
+  "doxcn47qb6vOq2HuAWh0eWGkRBb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnFSzmIHxv85364fGqVXZ9hd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnQnnCIU6pqbSr7N9USU3aIe": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_li8vMO"
+  },
+  "doxcnZAvTsgyWjPeyMBSJVeTgeb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses?name=Java&subject=1&target=1&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+1k"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnfr45x5qpsvcRGMCysMhJPh": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_C37hBp"
+  },
+  "doxcnfx4xdj3DNfUt4EioOAY3pc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnnsrD6ub39HRGJLcHjfnzTe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcn4XhcFxY53M5dwCrvytLuXd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnISYI9UA7TYaB3weQ05JV0g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnLiOWEvWH6ub6HApNExX0Je": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"total\": 2,\n        \"rows\": [\n            {\n                \"id\": 1,\n                \"subject\": 1,\n                \"name\": \"Java基础入门\",\n                \"price\": 599,\n                \"target\": 1,\n                \"description\": \"适合零基础学员，掌握Java基础语法\",\n                \"createTime\": \"2025-03-24 11:16:34\",\n                \"updateTime\": \"2025-03-24 11:16:34\"\n            },\n            {\n                \"id\": 2,\n                \"subject\": 1,\n                \"name\": \"Java高级编程\",\n                \"price\": 1999,\n                \"target\": 2,\n                \"description\": \"深入Java高级特性，适合中级程序员\",\n                \"createTime\": \"2025-03-24 11:16:34\",\n                \"updateTime\": \"2025-03-24 11:16:34\"\n            }\n        ]\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|s+lp*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnYp3szzmHQBdNSq9vNEbqng": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "查询所有课程"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnr2b2fcCzuzvWG1H50XBBB3": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcns0CBwU0DwD2tWj5IfSI8Se": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnmdOD8AaPUO2hjquXblRXFF": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxmmoUsrIb4dTL5NSApcEef": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn6fTR5pPSj5mNvSM5yslIWd": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_KJ2P70"
+  },
+  "doxcn6yqVMeGXDi03opegisAocd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn9aruAY7eXaqe5TYwyD7Ypg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnUR0gS3bSLJWkqb8IlTQlAe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3NRpdrvoqNDGQ71icnWFJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn7gNsYYtCCF7UHoRLtjW3Yc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnz8d76qN85BF7QL0SDVS9bb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnjeTo27ZsgN9ZCsZ8KtT1Lb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/1"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnr8YsQSH1yLGHIWSfIbimHb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnKfgm4CbIU7klaPECqHHzud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnT1J35i9PeVhnuE8lTe00Mb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcncScNU0epFV6tusgjZEmZ7c": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "响应数据"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcniJiEoH6CmjZbaPCHmqKZue": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn7FVFlYH5HH08WFZ0mB1Q3g": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnAC7G97wmmOj05pr7PEsYCe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "格式：application/json"
+   },
+   "runs": {
+    "0": "*0+3*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnMjBAGLfVWECzjRIQ34f3ae": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/1"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvgfIZuIxAYlTBSwGtj8FHf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses/list"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnhDd6J0hiyLPH7IUbhhOZ8c": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"id\": 20,\n    \"subject\": 1,\n    \"name\": \"SpringAI入门到精通\",\n    \"price\": 299,\n    \"target\": 2,\n    \"description\": \"SpringAI入门到精通\",\n    \"createTime\": \"2025-05-09 16:11:24\",\n    \"updateTime\": \"2025-05-09 16:11:24\"\n}"
+   },
+   "runs": {
+    "0": "*0|9+5z*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnxEAmPTcHIT5OvoJWG19RUg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnOTInND782oVE2sMydRREBg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnUMzHif6BFNGz4G6yCCXjv8": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/2"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYiGZVj6GqB3UAibWk8dBAf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnb5RvZBtXgO2Kw1Qg6kr3kg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcn2Xzn2Y5ss4Mnet8cz2BiZb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于根据ID查询课程数据"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcn6hxaKwkS9EdOOgqEsdpcNd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnCeU5ZasEXgcV90LbsQGl3b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDwXdtvGlXKAN5nTUPKC0ie": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnnlKZDrOM4WA7xum4FLMowc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnYwcHt1iC4O5hhrvbRz1k0b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkYRHvhRD0mCmIlSXEYucme": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_jT5vrc"
+  },
+  "doxcnuUL5oRBMqVndCyyV0t2p6g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnunQlImE3kdfnfEDv1T77Ih": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnyiSsYaEQ2tCt3ejc3TbkKf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnzMSM9od4O4HDonjuFEeRCg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBR3ySWlU5mnqMqQzkJBYjh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnSEFPRdzriZIx5qZxi7e4eg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：PUT"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnToFv3yxEkH0UxlS2QZ5v7f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcniTxZ8CZP7o4u1B0v1CgbJc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnxGoYPQoME2OfnYyntcVrJf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnDGt77EGzlOMOVAqHlRvLxg": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_dYi1eI"
+  },
+  "doxcnXGG08Z1E8RAM7bjjnK6gMf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnkYhXI9PT58SXbiHSxKOLye": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnmWlQ6vUhFrs2XjtuGo1IGf": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnhaPxgeYO7DnYPQ7W1YhDUc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnlqW409smdbMwlfRQa2Xkif": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnwtaS7yqY8YqAhaNRsjJtKe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于添加课程数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcneitixk4AlxRPUreC787TZe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnfxn4UefU0t8DCCQt1XzJBe": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcngEyf0SSLxIDk6Op1QzID1b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于根据ID删除课程数据"
+   },
+   "runs": {
+    "0": "*0+k"
+   },
+   "styles": {}
+  },
+  "doxcnv4IU8JDQUfThcgwhmU2nbf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn1vYHRW4r1MJP3I2s9u1y3e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：queryString"
+   },
+   "runs": {
+    "0": "*0+5*0*1+b"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnBYXHH1ogw53Ms2aeNIeUU6": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnMLKGACaOVFthouSUYNrNyf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于查询所有课程数据"
+   },
+   "runs": {
+    "0": "*0+i"
+   },
+   "styles": {}
+  },
+  "doxcnWhzpc6S5TepZCFQ406EY0f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnyrtj5EFy5gC1cKTbv0Gk2b": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses?name=Java&page=1&pageSize=10"
+   },
+   "runs": {
+    "0": "*0*1+11"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnw5NkkoRnLvEqmufnhkTsJh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn3iqxOuO1PYZhWSMook2uBf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn5pR08KWm3TglRInKNeGaYg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnEmuHMfhQwx3LasmVu8Fagw": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnTnvOVhRfXx5jQhj15s5D1f": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "修改课程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnkMwXfUXDDo9mLYZcmyTkrh": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnvivBPYEGEdrKApFXzjacFz": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses/{id}"
+   },
+   "runs": {
+    "0": "*0+5*0*1+d"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcn2NPejcR5v9ks2Gi0wnG6Fd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnMYjEl6PMIlslmdxTEyzHbe": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_WkAhxY"
+  },
+  "doxcnVFRG0S2ufwKFS8jNRBHnOb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnWLjhWeWW9RaBRGarVPgREc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnsWufSBlX1jn7XGanynDLRf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnEdd7u51Qjy8Kx26IppO9uM": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：DELETE"
+   },
+   "runs": {
+    "0": "*0+5*0*1+6"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnV2yPgo5UflXsU9wSc4TZJe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnd4in5eQMFop6JaU2cppafd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnpgH6RNMiJqqm0pA3n4qvjf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnqIQAsCQA5bVTCqD7wctLoh": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"subject\": 1,\n    \"name\": \"SpringAI入门\",\n    \"price\": 199,\n    \"target\": 2,\n    \"description\": \"SpringAI入门\"\n}"
+   },
+   "runs": {
+    "0": "*0|6+35*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcns9M5E2R9BQUbnheN8mGr0i": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/subject/2"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnHfVC3mk2YiEP7Dvut5DQad": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": {\n        \"id\": 20,\n        \"subject\": 1,\n        \"name\": \"SpringAI入门\",\n        \"price\": 199,\n        \"target\": 2,\n        \"description\": \"SpringAI入门\",\n        \"createTime\": \"2025-05-09 16:11:24\",\n        \"updateTime\": \"2025-05-09 16:11:24\"\n    }\n}"
+   },
+   "runs": {
+    "0": "*0|d+8a*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnINjOKnfpvIkDzohuLv823f": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：路径参数"
+   },
+   "runs": {
+    "0": "*0+9"
+   },
+   "styles": {}
+  },
+  "doxcnWc0crn4c5CLR6jwunnFg0g": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_w7ykQ8"
+  },
+  "doxcnhieusU2uQoqh9ust51rC6e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn0grquu00mmO5uAGX5bdumc": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_jedqYe"
+  },
+  "doxcnQiZUoJgpOGkM8e6MNyjYzb": {
+   "type": "code",
+   "children": [],
+   "language": "json",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\": 1,\n    \"msg\": \"success\",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"subject\": 1,\n            \"name\": \"Java基础入门\",\n            \"price\": 599,\n            \"target\": 1,\n            \"description\": \"适合零基础学员，掌握Java基础语法\",\n            \"createTime\": \"2025-03-24 11:16:34\",\n            \"updateTime\": \"2025-03-24 11:16:34\"\n        },\n        {\n            \"id\": 2,\n            \"subject\": 1,\n            \"name\": \"Java高级编程\",\n            \"price\": 1999,\n            \"target\": 2,\n            \"description\": \"深入Java高级特性，适合中级程序员\",\n            \"createTime\": \"2025-03-24 11:16:34\",\n            \"updateTime\": \"2025-03-24 11:16:34\"\n        },\n        {\n            \"id\": 20,\n            \"subject\": 1,\n            \"name\": \"SpringAI入门\",\n            \"price\": 199,\n            \"target\": 2,\n            \"description\": \"SpringAI入门\",\n            \"createTime\": \"2025-05-09 16:11:24\",\n            \"updateTime\": \"2025-05-09 16:11:24\"\n        }\n    ]\n}"
+   },
+   "runs": {
+    "0": "*0|z+q9*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnUpDUPRHaiqbYoQpDESVIxd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnrYh4Vjk0JjbRfKHE8fpTph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求方式：GET"
+   },
+   "runs": {
+    "0": "*0+5*0*1+3"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnJJx3Up1lLHaKJkBARv2WOc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/subject/1"
+   },
+   "runs": {
+    "0": "*0*1+i"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnf0sUnJMM17aaobY2S9SjIc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求路径：/courses"
+   },
+   "runs": {
+    "0": "*0+5*0*1+8"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnkWsUOls1rHedrkl9BdAFYn": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于根据学科查询对应学科的所有课程数据"
+   },
+   "runs": {
+    "0": "*0+r"
+   },
+   "styles": {}
+  },
+  "doxcnMXfPBnec65h12BfUPZDK8e": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数格式：application/json"
+   },
+   "runs": {
+    "0": "*0+5*0*1+g"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnVlcsHgulPPYzaU9Yh3Nbkc": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcnYFkPfyh6OJvueDSmjl83fd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnfgMpYQYsAujHbhXSz5jftf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "添加课程"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnh3qc5Ng5slN74bq86m9Kod": {
+   "type": "code",
+   "children": [],
+   "language": "JSON",
+   "align": "",
+   "text": {
+    "0": "{\n    \"code\":1,\n    \"msg\":\"success\",\n    \"data\":null\n}"
+   },
+   "runs": {
+    "0": "*0|4+1h*0+1"
+   },
+   "styles": {},
+   "caption": {
+    "0": "\n"
+   }
+  },
+  "doxcnswtLhP1kjsUGnzu8Lr38Jg": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnxaM68ruwGtDP8wL7V42qQd": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnydACzVP9F6Ezj9fbMDSncb": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "请求参数"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "HSGOdsNDAo7YyvxxJVRc7xtWnzg": {
+   "type": "page",
+   "children": [
+    "doxcnukJgK56n5RbX8Bo8naRuOf",
+    "doxcneitixk4AlxRPUreC787TZe",
+    "doxcnf0sUnJMM17aaobY2S9SjIc",
+    "doxcnv4IU8JDQUfThcgwhmU2nbf",
+    "doxcnyg3Wpo0SfjVl0InA26WBKW",
+    "doxcnxaM68ruwGtDP8wL7V42qQd",
+    "doxcnGMhGuY2uZRBJdvoIEQUPx9",
+    "doxcn1vYHRW4r1MJP3I2s9u1y3e",
+    "doxcnWhzpc6S5TepZCFQ406EY0f",
+    "doxcnQnnCIU6pqbSr7N9USU3aIe",
+    "doxcnXGG08Z1E8RAM7bjjnK6gMf",
+    "doxcn3nAYdyvgw92XhRsdnpaSje",
+    "doxcnyrtj5EFy5gC1cKTbv0Gk2b",
+    "doxcndy0EvAf59OyIJww8v85uqf",
+    "doxcnZAvTsgyWjPeyMBSJVeTgeb",
+    "doxcn02xVl7NnP3AfhgXfTSnk5g",
+    "doxcnrXI5X4LHpBQmi57y1Tt1th",
+    "doxcnMXfPBnec65h12BfUPZDK8e",
+    "doxcnVFRG0S2ufwKFS8jNRBHnOb",
+    "doxcn0grquu00mmO5uAGX5bdumc",
+    "doxcnw5NkkoRnLvEqmufnhkTsJh",
+    "doxcnOTInND782oVE2sMydRREBg",
+    "doxcnLiOWEvWH6ub6HApNExX0Je",
+    "doxcnmdOD8AaPUO2hjquXblRXFF",
+    "doxcnP5FyUh2NSSjunshWfujjLb",
+    "doxcnLiv6GFMa03JOICNJsXODdf",
+    "doxcnGFOCJn7OzwlO1g4RzcFAmg",
+    "doxcnvivBPYEGEdrKApFXzjacFz",
+    "doxcnEdd7u51Qjy8Kx26IppO9uM",
+    "doxcngEyf0SSLxIDk6Op1QzID1b",
+    "doxcnRthEmMhovXt6sgunzaGtIf",
+    "doxcnmWlQ6vUhFrs2XjtuGo1IGf",
+    "doxcn7gNsYYtCCF7UHoRLtjW3Yc",
+    "doxcnBtR6cdNRBXsw5sLNeSd7Ub",
+    "doxcnbGrL72vGcoZnMvXg0RVXib",
+    "doxcnd4in5eQMFop6JaU2cppafd",
+    "doxcnjeTo27ZsgN9ZCsZ8KtT1Lb",
+    "doxcnUMzHif6BFNGz4G6yCCXjv8",
+    "doxcnCeU5ZasEXgcV90LbsQGl3b",
+    "doxcnT1J35i9PeVhnuE8lTe00Mb",
+    "doxcnBGruQNBZUwjDZLYBaIr4Pc",
+    "doxcnpgH6RNMiJqqm0pA3n4qvjf",
+    "doxcnkYRHvhRD0mCmIlSXEYucme",
+    "doxcng4vF4PtUh0fBYYFBbdEuIb",
+    "doxcnh3qc5Ng5slN74bq86m9Kod",
+    "doxcnUpDUPRHaiqbYoQpDESVIxd",
+    "doxcnDWOklUnSSe5vSOe23qNSwf",
+    "doxcnfgMpYQYsAujHbhXSz5jftf",
+    "doxcnkYwEPz8bpzrTuPq1lQajTe",
+    "doxcnsWufSBlX1jn7XGanynDLRf",
+    "doxcntECWV0aKqxFotTBrnYQ48c",
+    "doxcnwtaS7yqY8YqAhaNRsjJtKe",
+    "doxcnKfgm4CbIU7klaPECqHHzud",
+    "doxcnr8YsQSH1yLGHIWSfIbimHb",
+    "doxcnAC7G97wmmOj05pr7PEsYCe",
+    "doxcn6hxaKwkS9EdOOgqEsdpcNd",
+    "doxcnq2jFjichacrQ1jBvMHwjKf",
+    "doxcnfx4xdj3DNfUt4EioOAY3pc",
+    "doxcnqIQAsCQA5bVTCqD7wctLoh",
+    "doxcnxGoYPQoME2OfnYyntcVrJf",
+    "doxcnnsrD6ub39HRGJLcHjfnzTe",
+    "doxcn9aruAY7eXaqe5TYwyD7Ypg",
+    "doxcnVlcsHgulPPYzaU9Yh3Nbkc",
+    "doxcnMYjEl6PMIlslmdxTEyzHbe",
+    "doxcnhqLIMu3XbUPkYZmwzeajTb",
+    "doxcn7FVFlYH5HH08WFZ0mB1Q3g",
+    "doxcn2NPejcR5v9ks2Gi0wnG6Fd",
+    "doxcnYiGZVj6GqB3UAibWk8dBAf",
+    "doxcnFWMWJXu8aW4PwgotYuqBKP",
+    "doxcnz8d76qN85BF7QL0SDVS9bb",
+    "doxcn3iqxOuO1PYZhWSMook2uBf",
+    "doxcniJiEoH6CmjZbaPCHmqKZue",
+    "doxcn2Xzn2Y5ss4Mnet8cz2BiZb",
+    "doxcn5DvVQiiIVqhhP7t5HTOAmf",
+    "doxcnfxn4UefU0t8DCCQt1XzJBe",
+    "doxcnR9xqlSJUunbCpriE1VllCh",
+    "doxcniTxZ8CZP7o4u1B0v1CgbJc",
+    "doxcnfr45x5qpsvcRGMCysMhJPh",
+    "doxcnlqW409smdbMwlfRQa2Xkif",
+    "doxcnMjBAGLfVWECzjRIQ34f3ae",
+    "doxcnpVBgN1UFJZYOv6jAorRmge",
+    "doxcn5pR08KWm3TglRInKNeGaYg",
+    "doxcnX6jkLQ0mRoOj66wpPYkuid",
+    "doxcnToFv3yxEkH0UxlS2QZ5v7f",
+    "doxcnNWpYntIBxuiSDpOcguEKud",
+    "doxcn6fTR5pPSj5mNvSM5yslIWd",
+    "doxcn5N5r1AxKjibCsWv6aRDdSh",
+    "doxcnHfVC3mk2YiEP7Dvut5DQad",
+    "doxcnr2b2fcCzuzvWG1H50XBBB3",
+    "doxcnxEAmPTcHIT5OvoJWG19RUg",
+    "doxcnTnvOVhRfXx5jQhj15s5D1f",
+    "doxcnEmuHMfhQwx3LasmVu8Fagw",
+    "doxcnxmmoUsrIb4dTL5NSApcEef",
+    "doxcnSEFPRdzriZIx5qZxi7e4eg",
+    "doxcn5K8zoDdS7mKj27PYWoz7Ph",
+    "doxcnFSzmIHxv85364fGqVXZ9hd",
+    "doxcnBYXHH1ogw53Ms2aeNIeUU6",
+    "doxcnRl1U583Fh4B77xb4MoQQif",
+    "doxcnkYhXI9PT58SXbiHSxKOLye",
+    "doxcnNUjia4vUD3aRZfK7fDsCld",
+    "doxcnCRCw4BW7QPAqXBtwsU4gSd",
+    "doxcnhDd6J0hiyLPH7IUbhhOZ8c",
+    "doxcnV2yPgo5UflXsU9wSc4TZJe",
+    "doxcncScNU0epFV6tusgjZEmZ7c",
+    "doxcnnlKZDrOM4WA7xum4FLMowc",
+    "doxcnpZDiPyHez0kjrWDk5xNKSb",
+    "doxcnwQvC8KiOo5LmU8vMJ2Cevf",
+    "doxcn4ynKKyeqyrx2SOvLf1hzoh",
+    "doxcnZDX7pBzzrVeC97msz37wZb",
+    "doxcnBR3ySWlU5mnqMqQzkJBYjh",
+    "doxcnISYI9UA7TYaB3weQ05JV0g",
+    "doxcnswtLhP1kjsUGnzu8Lr38Jg",
+    "doxcn47qb6vOq2HuAWh0eWGkRBb",
+    "doxcnYp3szzmHQBdNSq9vNEbqng",
+    "doxcnl0KGc81kdrJnEOhtLKzFOd",
+    "doxcnvgfIZuIxAYlTBSwGtj8FHf",
+    "doxcnrYh4Vjk0JjbRfKHE8fpTph",
+    "doxcnMLKGACaOVFthouSUYNrNyf",
+    "doxcnuUL5oRBMqVndCyyV0t2p6g",
+    "doxcnydACzVP9F6Ezj9fbMDSncb",
+    "doxcn4uLMkOiAqBEorc5uuHnFH0",
+    "doxcnUR0gS3bSLJWkqb8IlTQlAe",
+    "doxcns0CBwU0DwD2tWj5IfSI8Se",
+    "doxcnDwXdtvGlXKAN5nTUPKC0ie",
+    "doxcnRd1ABSMzl4BkN1hqDyRGMh",
+    "doxcnph5uk7ISqBE8AE1Vmcq0dg",
+    "doxcn3NRpdrvoqNDGQ71icnWFJe",
+    "doxcnUowryTX8oBix6qXgT5wXnd",
+    "doxcnqjsTamKwc4vHLL6PbJnJRe",
+    "doxcnWLjhWeWW9RaBRGarVPgREc",
+    "doxcnVTyWXaRhojbHy3YogJWHig",
+    "doxcnhaPxgeYO7DnYPQ7W1YhDUc",
+    "doxcnYFkPfyh6OJvueDSmjl83fd",
+    "doxcnBNUa6U9hqDj54P57meBcih",
+    "doxcnunQlImE3kdfnfEDv1T77Ih",
+    "doxcnvL8oEZOH0ibXyYle39IUsg",
+    "doxcnYwcHt1iC4O5hhrvbRz1k0b",
+    "doxcnkWsUOls1rHedrkl9BdAFYn",
+    "doxcnzMSM9od4O4HDonjuFEeRCg",
+    "doxcnbaepauQRwPf3w4jHavWq9W",
+    "doxcnINjOKnfpvIkDzohuLv823f",
+    "doxcn6yqVMeGXDi03opegisAocd",
+    "doxcnWc0crn4c5CLR6jwunnFg0g",
+    "doxcn3IukQRC8bZfvntmlnGD0qe",
+    "doxcnJJx3Up1lLHaKJkBARv2WOc",
+    "doxcns9M5E2R9BQUbnheN8mGr0i",
+    "doxcnhieusU2uQoqh9ust51rC6e",
+    "doxcnMHyI2y7X2upSR8Ub6lc3Id",
+    "doxcnkMwXfUXDDo9mLYZcmyTkrh",
+    "doxcnTVdlu8zW9NaLKpsR5LUuMh",
+    "doxcnDGt77EGzlOMOVAqHlRvLxg",
+    "doxcnyiSsYaEQ2tCt3ejc3TbkKf",
+    "doxcnb5RvZBtXgO2Kw1Qg6kr3kg",
+    "doxcnQiZUoJgpOGkM8e6MNyjYzb",
+    "doxcn4XhcFxY53M5dwCrvytLuXd"
+   ],
+   "align": "",
+   "text": {
+    "0": "4. 接口文档-课程管理"
+   },
+   "runs": {
+    "0": "*0+c"
+   },
+   "styles": {}
+  },
+  "doxcn3IukQRC8bZfvntmlnGD0qe": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "请求参数样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnFWMWJXu8aW4PwgotYuqBKP": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "根据ID查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcnNUjia4vUD3aRZfK7fDsCld": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_tlMaeo"
+  },
+  "doxcn5DvVQiiIVqhhP7t5HTOAmf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcn5K8zoDdS7mKj27PYWoz7Ph": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "接口描述：该接口用于修改课程数据"
+   },
+   "runs": {
+    "0": "*0+g"
+   },
+   "styles": {}
+  },
+  "doxcnhqLIMu3XbUPkYZmwzeajTb": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "响应数据样例："
+   },
+   "runs": {
+    "0": "*0+7"
+   },
+   "styles": {}
+  },
+  "doxcnwQvC8KiOo5LmU8vMJ2Cevf": {
+   "type": "sheet",
+   "sheet": "ExvNsF8srhvJhQt1JPlctmmdnSd_nITEyj"
+  },
+  "doxcnpVBgN1UFJZYOv6jAorRmge": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "/courses/3"
+   },
+   "runs": {
+    "0": "*0*1+a"
+   },
+   "styles": {
+    "1": [
+     "inlineCode",
+     "true"
+    ]
+   }
+  },
+  "doxcnukJgK56n5RbX8Bo8naRuOf": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "课程列表查询"
+   },
+   "runs": {
+    "0": "*0+6"
+   },
+   "styles": {}
+  },
+  "doxcn02xVl7NnP3AfhgXfTSnk5g": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnBNUa6U9hqDj54P57meBcih": {
+   "type": "heading3",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "根据学科查询课程"
+   },
+   "runs": {
+    "0": "*0+8"
+   },
+   "styles": {}
+  },
+  "doxcnGFOCJn7OzwlO1g4RzcFAmg": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  },
+  "doxcnNWpYntIBxuiSDpOcguEKud": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "参数说明："
+   },
+   "runs": {
+    "0": "*0+5"
+   },
+   "styles": {}
+  },
+  "doxcn4uLMkOiAqBEorc5uuHnFH0": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": "无"
+   },
+   "runs": {
+    "0": "*0+1"
+   },
+   "styles": {}
+  },
+  "doxcnRthEmMhovXt6sgunzaGtIf": {
+   "type": "text",
+   "children": [],
+   "align": "",
+   "text": {
+    "0": ""
+   },
+   "runs": {
+    "0": ""
+   },
+   "styles": {}
+  },
+  "doxcnl0KGc81kdrJnEOhtLKzFOd": {
+   "type": "heading4",
+   "children": [],
+   "seq": "auto",
+   "seq_level": "auto",
+   "align": "",
+   "text": {
+    "0": "基本信息"
+   },
+   "runs": {
+    "0": "*0+4"
+   },
+   "styles": {}
+  }
+ }
+}
