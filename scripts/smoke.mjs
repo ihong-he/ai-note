@@ -4,11 +4,13 @@ import {setTimeout as delay} from 'node:timers/promises'
 
 const site=new URL(process.env.PAGE_URL)
 const index=JSON.parse(readFileSync('content/index.json','utf8'))
-async function check(path, type, pattern) {
+async function check(path, type, pattern, verify) {
   const url=new URL(path,site)
   assert.equal(url.origin,site.origin)
-  url.searchParams.set('revision',process.env.GITHUB_SHA)
-  for(let attempt=1;attempt<=6;attempt++){
+  const revision=[process.env.GITHUB_SHA,process.env.GITHUB_RUN_ID,process.env.GITHUB_RUN_ATTEMPT].join('-')
+  const attempts=verify?15:6
+  for(let attempt=1;attempt<=attempts;attempt++){
+    url.searchParams.set('revision',revision+'-'+attempt)
     try {
       const r=await fetch(url,{signal:AbortSignal.timeout(15000)})
       assert.equal(r.status,200)
@@ -16,6 +18,7 @@ async function check(path, type, pattern) {
       if(type==='text/html'){
         const html=await r.text()
         assert.match(html,pattern)
+        verify?.(html)
         console.log(r.status,url.pathname)
         return html
       }
@@ -24,16 +27,21 @@ async function check(path, type, pattern) {
       console.log(r.status,url.pathname,data.byteLength)
       return
     } catch(e) {
-      if(attempt===6)throw e
+      if(attempt===attempts)throw e
       await delay(5000)
     }
   }
 }
-const home=await check('./','text/html',/id="catalog"/)
 // Read the public configuration from the deployed HTML, without executing its scripts.
-const serialized=home.match(/window\.__VP_SITE_DATA__=.*?JSON\.parse\(("(?:[^"\\]|\\.)*")\)/)?.[1]
-assert(serialized,'Missing VitePress site data')
-const {provider,options}=JSON.parse(JSON.parse(serialized)).themeConfig.search
+function searchConfig(html){
+  const serialized=html.match(/window\.__VP_SITE_DATA__=.*?JSON\.parse\(("(?:[^"\\]|\\.)*")\)/)?.[1]
+  assert(serialized,'Missing VitePress site data')
+  return JSON.parse(JSON.parse(serialized)).themeConfig.search
+}
+const home=await check('./','text/html',/id="catalog"/,html=>{
+  if(process.env.EXPECTED_SEARCH)assert.equal(searchConfig(html).provider,process.env.EXPECTED_SEARCH,'Stale search provider')
+})
+const {provider,options}=searchConfig(home)
 console.log('Published search provider:',provider)
 if(provider==='algolia'){
   const {appId,indexName,apiKey}=options

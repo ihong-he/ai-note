@@ -69,7 +69,8 @@ jobs:
             content
       - uses: actions/deploy-pages@v4
         id: publish
-      - name: Check the published homepage, lectures and sample images
+      - name: Check published search, section links, lectures and sample images
         env:
           PAGE_URL: ${{ steps.publish.outputs.page_url }}
+          EXPECTED_SEARCH: ${{ secrets.ALGOLIA_SEARCH_API_KEY != '' && 'algolia' || 'local' }}
         run: node scripts/smoke.mjs
