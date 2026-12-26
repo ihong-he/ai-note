@@ -32,6 +32,10 @@ const streak = computed(() => {
   const active = complete.value || next === todayKey.value
   return { current: active ? run : 0, best }
 })
+const nextStreak = computed(() => {
+  const current = streak.value.current
+  return [3, 7, 14, 30, 60, 100].find(days => days > current) || (Math.floor(current / 30) + 1) * 30
+})
 const total = computed(() => Object.values(days.value).reduce((sum, day) => sum + dayTotal(day), 0))
 const weekdays = ['一','二','三','四','五','六','日']
 
@@ -83,6 +87,10 @@ const trend = computed(() => Array.from({length:range.value}, (_,i) =>
   summary(shifted(today.value, i+1-range.value))))
 const peak = computed(() => Math.max(60000, ...trend.value.map(d => d.ms)))
 const periodTotal = computed(() => trend.value.reduce((sum, d) => sum+d.ms, 0))
+const periodReads = computed(() => trend.value.reduce((sum, d) => {
+  const entries = Object.values(days.value[d.key]?.articles || {})
+  return sum + entries.reduce((count, article) => count + article.reads, 0)
+}, 0))
 const preview = computed(() => trend.value.find(d => d.key === (hovered.value || selected.value)))
 const rows = computed(() => {
   const counts = new Map()
@@ -121,7 +129,7 @@ function resume(page) {
         </div>
         <div class="goal-text">
           <h2>{{complete?'今天已打卡':'今日已读 '+duration(elapsed)}}</h2>
-          <p v-if="complete">已读 {{duration(elapsed)}} · {{data.goal!==target?'新目标明天生效':'连续打卡 '+streak.current+' 天'}}</p>
+          <p v-if="complete">已读 {{duration(elapsed)}} · {{data.goal!==target?'新目标明天生效':'再坚持 '+(nextStreak-streak.current)+' 天，达成连续 '+nextStreak+' 天'}}</p>
           <p v-else>再读 {{remaining}} 分钟，完成今日打卡</p>
           <a :href="resume(start)" class="activity-start">{{latest?'继续阅读':'开始阅读'}}<Icon name="arrow" :size="16"/></a>
         </div>
@@ -155,7 +163,7 @@ function resume(page) {
               <button v-for="n in [7,30]" :key="n" :aria-pressed="range===n" @click="range=n">近 {{n}} 天</button>
             </div>
           </header>
-          <p>{{preview ? preview.label : '近 '+range+' 天共阅读 '+duration(periodTotal)}}</p>
+          <p>{{preview ? preview.label : '近 '+range+' 天阅读 '+duration(periodTotal)+' · '+periodReads+' 次'}}</p>
           <div class="trend-plot" :class="{dense:range===30}" @mouseleave="hovered=''">
             <button v-for="(d,i) in trend" :key="d.key" :aria-label="d.label" :aria-pressed="selected===d.key"
               @click="choose(d.key)" @mouseenter="hovered=d.key" @focus="hovered=d.key" @blur="hovered=''">
