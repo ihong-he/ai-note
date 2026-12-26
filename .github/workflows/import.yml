@@ -1,0 +1,30 @@
+name: Import public lectures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/import.py', '.github/workflows/import.yml']
+permissions:
+  contents: write
+concurrency:
+  group: import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v5
+      - name: Read the public wiki and download illustrations
+        run: |
+          python3 -m pip install --quiet Pillow
+          python3 -u scripts/import.py
+      - name: Save a verified snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content docs/public/media
+          git diff --cached --quiet && exit 0
+          git commit -m 'Sync public Feishu lecture content and illustrations'
+          git pull --rebase origin main
+          git push origin HEAD:main
