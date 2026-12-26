@@ -25,7 +25,7 @@ def get(path,**params):
     for attempt in range(10):
         with lock:
             when=max(time.monotonic(),next_request.get(kind,0))
-            next_request[kind]=when+{'tree':2.4,'page':0.45,'asset':0.12}[kind]
+            next_request[kind]=when+{'tree':2.4,'page':0.45,'asset':0.105}[kind]
         time.sleep(max(0,when-time.monotonic()))
         try:
             r=session.get(base+path,params=params,timeout=(15,75))
@@ -142,11 +142,32 @@ def convert(b,doc,files):
             except ValueError: pass
         if 'file' not in out:print('Original attachment:',f['name'],flush=True)
     return out
+def redact_credentials(name,value):
+    # Only change visible content. Block IDs, style offsets and media paths aren't credentials.
+    if 'blocks' not in value:return
+    masked=set()
+    for b in value['blocks'].values():
+        for field in ('text','caption'):
+            for v in b.get(field,{}).values():
+                masked.update(re.findall(r'LTAI[A-Za-z0-9]{12,28}',v))
+                if name=='s4-02-12' or re.search('access.?key.?secret|LTAI',v,re.I):
+                    masked.update(re.findall(r'(?<![A-Za-z0-9])[A-Za-z0-9]{30}(?![A-Za-z0-9])',v))
+                    masked.update(re.findall(r'''(?i)access[_-]?key[_-]?secret\s*["']?\s*[:=]\s*["']?([A-Za-z0-9/+_.=-]{20,64})''',v))
+    if masked:
+        print('Removing cloud credentials',name,len(masked))
+        for b in value['blocks'].values():
+            for field in ('text','caption'):
+                for key,v in b.get(field,{}).items():
+                    for secret in masked:
+                        v=v.replace(secret,'*'*len(secret))
+                    b[field][key]=v
+
 def write(name,value):
+    redact_credentials(name,value)
     s=json.dumps(value,ensure_ascii=False,indent=1)
-    if re.search(r'(?<![\w-])(?:sk-(?:proj-|ant-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{30,}|AKIA[A-Z0-9]{16})',s):
+    if re.search(r'(?<![\w-])(?:sk-(?:proj-|ant-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{30,}|AKIA[A-Z0-9]{16}|LTAI[A-Za-z0-9]{12,28})',s):
         print('Redacting potential key in',name)
-        s=re.sub(r'(?<![\w-])(?:sk-(?:proj-|ant-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{30,}|AKIA[A-Z0-9]{16})','[密钥已隐藏]',s)
+        s=re.sub(r'(?<![\w-])(?:sk-(?:proj-|ant-)?[a-zA-Z0-9_-]{24,}|gh[pousr]_[a-zA-Z0-9]{30,}|AKIA[A-Z0-9]{16}|LTAI[A-Za-z0-9]{12,28})','[密钥已隐藏]',s)
     (content/(name+'.json')).write_text(s+'\n',encoding='utf-8')
 
 
@@ -172,7 +193,7 @@ def main():
                     if token not in images:
                         images[token]=assets.submit(picture,token,record[3]['obj_token'],record[2]['id'])
         return m,page
-    with ThreadPoolExecutor(6) as assets, ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(9) as assets, ThreadPoolExecutor(4) as pool:
         pending=[]
         for stage in course['stages']:
             n=stage['id']
