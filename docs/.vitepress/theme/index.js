@@ -1,7 +1,7 @@
 import { tokenize } from '../tokenize.js'
 import { useData, withBase } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
-import { h, defineComponent } from 'vue'
+import { h, defineComponent, onMounted } from 'vue'
 import Viewer from './Viewer.vue'
 import Reader from './Reader.vue'
 import Icon from './Icon.vue'
@@ -10,13 +10,26 @@ import './style.css'
 import './home.css'
 import './reader.css'
 
+// The router starts accepting clicks before Vue mounts the initial document.
+// Defer subsequent navigations so hydration and the first reading entry finish.
+let markReady
 export default {
   extends: DefaultTheme,
+  enhanceApp({router}){
+    if(typeof window==='undefined')return
+    const ready=new Promise(resolve=>{markReady=resolve})
+    let first=true
+    router.onBeforeRouteChange=()=>{
+      if(first){first=false;return}
+      return ready
+    }
+  },
   setup() {
     const { theme } = useData()
     const search = theme.value.search
     if (search?.provider === 'local') search.options.miniSearch.options.tokenize = tokenize
     setupReading()
+    onMounted(()=>markReady?.())
   },
   Layout: defineComponent({
     setup(){

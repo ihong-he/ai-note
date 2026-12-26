@@ -14,8 +14,8 @@ async function test(width, height, dark=false) {
     colorScheme:dark?'dark':'light', locale:'zh-CN'
   })
   page.setDefaultTimeout(9000)
-  page.on('pageerror', e=>errors.push(e.message))
-  page.on('console', e=>{if(/hydration/i.test(e.text()))errors.push(e.text())})
+  page.on('pageerror', e=>errors.push(page.url()+' '+e.message))
+  page.on('console', e=>{if(/hydration/i.test(e.text()))errors.push(page.url()+' '+e.text())})
   const find = selector=>page.locator(selector).first()
   const click = selector=>find(selector).click()
   const capture = async name=>{
@@ -114,6 +114,7 @@ async function test(width, height, dark=false) {
     await click(historyLink)
     await page.waitForSelector('.record-row')
     assert.equal(await page.locator('.record-row').count(),2)
+    await capture(name+'-two-records')
     await click('.remove-record')
     assert.equal(await page.locator('.record-row').count(),1)
     await click('.clear-records')
@@ -121,6 +122,7 @@ async function test(width, height, dark=false) {
     assert.equal(await page.locator('.record-row').count(),1)
     await click('.clear-records')
     await click('.clear-dialog .danger')
+    await page.waitForSelector('.records-empty')
     await page.reload()
     await page.waitForSelector('.records-empty')
     await click('.record-tabs a[href$="#saved"]')
@@ -139,7 +141,7 @@ async function test(width, height, dark=false) {
     console.log('Passed',width,'stage selection, filtering, bookmarks, reading, preview, history')
   } catch(e){
     await page.screenshot({path:'screens/'+name+'-error.png'})
-    errors.push(e.message)
+    errors.push(page.url()+' '+e.stack)
   } finally {
     await page.close()
   }
