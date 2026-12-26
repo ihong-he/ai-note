@@ -1,0 +1,82 @@
+name: Render README homepage preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/readme-preview.yml']
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: macos-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm ci && npm run build
+      - name: Convert the self-contained static homepage to PNG
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import path from 'node:path'
+          const dist='docs/.vitepress/dist'
+          let html=fs.readFileSync(dist+'/index.html','utf8')
+          function embed(file) {
+            const type=file.endsWith('.svg')?'image/svg+xml':'font/woff2'
+            return 'data:'+type+';base64,'+fs.readFileSync(path.join(dist,file)).toString('base64')
+          }
+          html=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'')
+           .replace(/<link [^>]*href="\/ai-note\/([^"]+\.css)"[^>]*>/g,(_,f)=>{
+             const css=fs.readFileSync(path.join(dist,f),'utf8').replace(/url\(["']?\/ai-note\/([^"')]+)["']?\)/g,(_,file)=>'url('+embed(file)+')')
+             return '<style>'+css+'</style>'
+           }).replace(/<link [^>]*>/g,'')
+           .replaceAll('src="/ai-note/mark.svg"','src="'+embed('mark.svg')+'"')
+           .replace('<html lang=', '<html class="mac" lang=')
+           .replace('</head>','<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src data:; font-src data:"></head>')
+          fs.writeFileSync('/tmp/ainote-static.html',html)
+          NODE
+          cat > /tmp/render.swift <<'SWIFT'
+          import AppKit
+          import WebKit
+          let application = NSApplication.shared
+          application.setActivationPolicy(.prohibited)
+          let markup = try String(contentsOfFile:"/tmp/ainote-static.html", encoding:.utf8)
+          let cfg = WKWebViewConfiguration()
+          cfg.defaultWebpagePreferences.allowsContentJavaScript=false
+          cfg.websiteDataStore = .nonPersistent()
+          let bounds = CGRect(x:0,y:0,width:1280,height:CGFloat(Int(CommandLine.arguments[1])!))
+          let renderer = WKWebView(frame:bounds, configuration:cfg)
+          renderer.appearance = NSAppearance(named: .aqua)
+          let canvas = NSWindow(contentRect:bounds,styleMask:.borderless,backing:.buffered,defer:false)
+          canvas.contentView = renderer
+          renderer.loadHTMLString(markup, baseURL:nil)
+          DispatchQueue.main.asyncAfter(deadline:.now()+4) {
+              let raster = WKSnapshotConfiguration()
+              raster.rect=bounds
+              raster.snapshotWidth=1280
+              renderer.takeSnapshot(with:raster) { result, err in
+                  guard let data=result?.tiffRepresentation,let img=NSBitmapImageRep(data:data),let bytes=img.representation(using:.png,properties:[:]) else {
+                      print("Failed",String(describing:err)); exit(1)
+                  }
+                  try! bytes.write(to:URL(fileURLWithPath:"/tmp/ainote-preview.png"))
+                  print(img.pixelsWide,img.pixelsHigh,bytes.count)
+                  exit(0)
+              }
+          }
+          DispatchQueue.main.asyncAfter(deadline:.now()+13) { exit(2) }
+          RunLoop.main.run()
+          SWIFT
+          swift /tmp/render.swift 1040
+          mkdir -p assets
+          test "$(stat -f%z /tmp/ainote-preview.png)" -gt 55000
+          cp /tmp/ainote-preview.png assets/homepage.png
+      - name: Save the preview in the repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/homepage.png
+          git diff --cached --quiet && exit 0
+          git commit -m 'Render the VitePress homepage for the README'
+          git push origin HEAD:main
