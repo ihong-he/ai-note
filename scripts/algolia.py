@@ -210,7 +210,7 @@ def sync(rows):
 
 if __name__ == '__main__':
     data = records()
-    if APP or SEARCH or WRITE:
+    if SEARCH or WRITE:
         sync(data)
     else:
         print('No Algolia credentials. Local search retained.')

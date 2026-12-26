@@ -5,9 +5,9 @@ const appId = process.env.ALGOLIA_APP_ID?.trim()
 const apiKey = process.env.ALGOLIA_SEARCH_API_KEY?.trim()
 const indexName = process.env.ALGOLIA_INDEX_NAME?.trim() || 'ai-note'
 
-if (Boolean(appId) !== Boolean(apiKey)) throw Error('Incomplete Algolia search configuration')
+if (apiKey && !appId) throw Error('Incomplete Algolia search configuration')
 
-export const search = appId ? {
+export const search = appId && apiKey ? {
   provider: 'algolia',
   options: {
     appId, apiKey, indexName,

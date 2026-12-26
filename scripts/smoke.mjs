@@ -30,6 +30,34 @@ async function check(path, type, pattern) {
   }
 }
 const home=await check('./','text/html',/id="catalog"/)
+// Read the public configuration from the deployed HTML, without executing its scripts.
+const serialized=home.match(/window\.__VP_SITE_DATA__=.*?JSON\.parse\(("(?:[^"\\]|\\.)*")\)/)?.[1]
+assert(serialized,'Missing VitePress site data')
+const {provider,options}=JSON.parse(JSON.parse(serialized)).themeConfig.search
+console.log('Published search provider:',provider)
+if(provider==='algolia'){
+  const {appId,indexName,apiKey}=options
+  assert(/^[a-zA-Z0-9]+$/.test(appId) && apiKey && indexName)
+  const response=await fetch('https://'+appId+'-dsn.algolia.net/1/indexes/*/queries',{
+    method:'POST',signal:AbortSignal.timeout(20000),
+    headers:{'Content-Type':'application/json','X-Algolia-Application-Id':appId,
+             'X-Algolia-API-Key':apiKey,Referer:site.href},
+    body:JSON.stringify({requests:['工作流','RAG','微服务'].map(query=>({indexName,
+      params:new URLSearchParams({query,facetFilters:'["lang:zh-CN"]',hitsPerPage:'10',
+        distinct:'1',analytics:'false'}).toString()}))})
+  })
+  assert.equal(response.status,200)
+  const {results}=await response.json()
+  assert.equal(results.length,3)
+  for(const result of results){
+    const hit=result.hits.find(h=>h.url.startsWith(site.href+'lectures/') && h.url.includes('#'))
+    assert(hit,'Missing lecture result')
+    const link=new URL(hit.url)
+    const page=await check(link.pathname,'text/html',/class="origin"/)
+    assert(page.includes('id="'+decodeURIComponent(link.hash.slice(1))+'"'),'Missing heading')
+  }
+  console.log('Verified Algolia queries and live section links')
+}
 const course=JSON.parse(readFileSync('course/catalog.json','utf8'))
 for(const stage of course.stages){
   const path='stages/'+stage.id+'.html'

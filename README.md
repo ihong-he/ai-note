@@ -46,7 +46,7 @@ npm run preview
 | `ALGOLIA_SEARCH_API_KEY` | 前端可见，仅允许搜索本站索引。请勿填入管理或写入密钥 |
 | `ALGOLIA_WRITE_API_KEY` | 仅在同步步骤使用，限制到本站索引，允许 search、browse、addObject、deleteObject、settings 和 editSettings |
 
-首次配置或更换密钥后，运行 [Publish VitePress](https://github.com/ihong-he/ai-note/actions/workflows/pages.yml)。后续构建只写入新增或变化的记录，验证五个阶段的示例查询后再移除失效记录。若配置不完整或验证失败，发布会停止，线上保留上一版。未设置任何凭据时使用本地搜索。
+首次配置或更换密钥后，运行 [Publish VitePress](https://github.com/ihong-he/ai-note/actions/workflows/pages.yml)。后续构建只写入新增或变化的记录，验证五个阶段的示例查询后再移除失效记录。两把密钥都未设置时保留本地搜索。只填一把密钥或验证失败时，发布会停止，线上保留上一版。
 
 ## 内容与维护
 
