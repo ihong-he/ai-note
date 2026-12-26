@@ -1,5 +1,58 @@
 """Read public Feishu lectures. No user login, private cookies or app keys."""
-undefined
+import re, json, http.cookiejar, urllib.request as req, urllib.parse as parse, time
+root = 'Xr79wuytmiTfPGkUSVNcTxwMnid'
+sid = '7682627759461371087'
+base = 'https://ncnras7pzxy3.feishu.cn'
+session=req.build_opener(req.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+session.addheaders=[('User-Agent','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'),('Accept-Language','zh-CN,zh;q=0.9'),('Referer',base+'/wiki/'+root)]
+def get(path, **params):
+    for n in range(5):
+        try: return fetch(path, **params)
+        except Exception:
+            if n == 4: raise
+            time.sleep(2**n)
+def fetch(path, **params):
+    url=base+path+('?'+parse.urlencode(params) if params else '')
+    with session.open(url,timeout=50) as r: return r.read()
+def children(w):
+    data=json.loads(get('/space/api/wiki/v2/tree/get_node_child/',wiki_token=w,space_id=sid))['data'][w]
+    return data
+get('/wiki/'+root)
+nodes=children(root)
+from collections import Counter
+def read_doc(x):
+    w=x['wiki_token']
+    doc=x['obj_token']
+    m={}
+    cursor=''
+    for i in range(100):
+        params=dict(id=doc,mode=7,limit=239,wiki_space_id=sid,container_type='wiki2.0',container_id=w)
+        if cursor: params['cursor']=cursor
+        j=json.loads(get('/space/api/docx/pages/client_vars',**params))
+        if j['code']: raise ValueError(j['code'])
+        d=j['data']
+        before=len(m)
+        m.update({k:v['data'] for k,v in d['block_map'].items()})
+        if not d.get('has_more'): break
+        if len(m)==before or not d.get('cursor'): raise ValueError('cursor stalled')
+        cursor=d['cursor']
+    else: raise ValueError('pagination')
+    page=next(k for k,b in m.items() if b['type']=='page')
+    seen=set()
+    def visit(k):
+        if k in seen: return
+        seen.add(k)
+        for child in m[k].get('children',[]): visit(child)
+    visit(page)
+    blocks={k:v for k,v in m.items() if k in seen}
+    print(x['title'],i+1,len(m),len(blocks),Counter(b['type'] for b in blocks.values()),sum(b.get('image',{}).get('size',0) or 0 for b in blocks.values()),flush=True)
+    return m,page
+def outline(nodes,p='chap'):
+    for i,x in enumerate(nodes,1):
+        slug=p+str(i).zfill(2)
+        yield slug,x
+        if x.get('has_child'): yield from outline(children(x['wiki_token']),slug+'-')
+
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from io import BytesIO
@@ -14,6 +67,10 @@ def picture(item):
     tok,doc=item
     if not re.fullmatch(r'[a-zA-Z0-9]+',tok): raise ValueError('Invalid image id')
     buf=get('/space/api/box/stream/download/all/'+tok+'/',mount_point='docx_image',mount_node_token=doc)
+    for retry in range(3):
+        if buf.startswith((b'\x89PNG',b'\xff\xd8',b'RIFF',b'GIF')): break
+        time.sleep(3+retry*4)
+        buf=get('/space/api/box/stream/download/all/'+tok+'/',mount_point='docx_image',mount_node_token=doc)
     with Image.open(BytesIO(buf)) as src:
         src.load()
         ext=src.format.lower()
@@ -51,7 +108,7 @@ def convert(b,doc):
         im=b['image']
         out.update(src=files[im['token']],width=im.get('width'),height=im.get('height'))
     cap=b.get('caption') or b.get('image',{}).get('caption')
-    if cap and isinstance(cap,dict): out['caption']=rich(cap.get('text'))['text']
+    if isinstance(cap,dict) and isinstance(cap.get('text'),dict): out['caption']=rich(cap.get('text'))['text']
     if b['type']=='sheet': out['sheet']=b['token']
     if b['type']=='file':
         f=b['file']
@@ -80,3 +137,4 @@ for (slug,x),(m,page) in zip(lectures,docs):
     index.append(dict(slug=slug,title=x['title'],parent=slug.rpartition('-')[0],url=base+'/wiki/'+x['wiki_token'],
                       blocks=len(blocks),images=sum(b['type']=='image' for b in m.values())))
 write('index',index)
+
