@@ -2,11 +2,11 @@
 from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, unquote
 from hashlib import sha256
 from io import BytesIO
 from threading import local
-import re, json, time
+import json, time, runpy, os
 import requests
 from bs4 import BeautifulSoup
 from PIL import Image,ImageSequence
@@ -16,11 +16,9 @@ localstate=local()
 def get(url):
     if not url.startswith(base): raise ValueError('Outside Pages')
     if not hasattr(localstate,'session'): localstate.session=requests.Session()
-    r=localstate.session.get(url,timeout=40,allow_redirects=False)
+    r=localstate.session.get(url,timeout=(15,120 if url.endswith('.mp4') else 40),allow_redirects=False)
     if r.status_code!=200: raise ValueError('HTTP '+str(r.status_code))
     return r
-def norm(s):
-    return re.sub(r'[\s\u200b\ufeff]','',s)
 def load(name):
     return json.loads(Path('content',name+'.json').read_text('utf-8'))
 def check(url):
@@ -47,36 +45,46 @@ def check(url):
             if attempt==2:return 'failed'
             time.sleep(2**attempt)
 
-home=get(base).text
+verify=runpy.run_path('scripts/verify-text.py')['verify']
+out=Path('docs/.vitepress/dist/lectures')
+out.mkdir(exist_ok=True,parents=True)
+revision='?audit='+os.getenv('GITHUB_SHA','manual')
+home=get(base+revision).text
 files=set()
-problems=[]
+expected=set(load('attachments').values())
 refs=0
+links=0
 for entry in load('index'):
     slug=entry['slug']
     url=base+'lectures/'+slug+'.html'
-    if url[len('https://ihong-he.github.io'):] not in home: problems.append((slug,'home'))
-    doc=BeautifulSoup(get(url).content,'html.parser',from_encoding='utf-8').select_one('.vp-doc')
-    text=norm(doc.get_text())
+    assert url[len('https://ihong-he.github.io'):] in home
+    body=get(url+revision).content
+    (out/(slug+'.html')).write_bytes(body)
+    verify(slug)
+    parsed=BeautifulSoup(body,'html.parser',from_encoding='utf-8')
+    doc=parsed.select_one('.vp-doc')
+    ids=Counter(e['id'] for e in parsed.select('[id]'))
+    for a in parsed.select('a[href^="#"]'):
+        target=unquote(a['href'][1:])
+        if target: assert ids[target]==1, (slug,target)
     blocks=load(slug)['blocks']
-    images=[urljoin(url,img.get('src','')) for img in doc.select('img')]
+    images=doc.select('img.lecture-image')
     refs+=len(images)
-    expected=[base+'media/'+b['src'] for b in blocks.values() if b['type']=='image']
-    if Counter(images)!=Counter(expected):problems.append((slug,'images'))
-    files.update(images)
-    for el in doc.select('video[src],a[href*="/ai-note/media/"]'):
+    links+=len(doc.select('p a[href^="http"]'))
+    for b in blocks.values():
+        if b.get('src') or b.get('file'):
+            expected.add(b.get('src') or b['file'])
+    for el in doc.select('img.lecture-image, video[src], a[href*="/ai-note/media/"]'):
         files.add(urljoin(url,el.get('src') or el['href']))
-    for key,b in blocks.items():
-        if b['type']=='page': continue
-        for field in ('text','caption'):
-            s=norm(''.join(b.get(field,{}).values()))
-            if s and s not in text: problems.append((slug,field,key))
+    for video in doc.select('video'):
+        assert video.get('preload')=='none'
+        assert doc.find('a',href=video['src'],download=True)
     counts=Counter(b['type'] for b in blocks.values())
-    if len(doc.select('table'))!=counts['table'] or len(doc.select('pre code'))!=counts['code']:problems.append((slug,'table or code'))
-    print(slug,len(blocks),'blocks,',len(images),'images,',counts['code'],'code blocks,',counts['table'],'tables')
-print('Content differences',problems[:20],len(problems))
-print('Image references',refs,'unique media',len(files))
+    assert len(doc.select('pre code'))==counts['code']
+    assert all(img.get('role')=='button' and img.get('tabindex')=='0' for img in images)
+print('Inline links',links,'image references',refs,'unique media',len(files))
+assert files=={base+'media/'+name for name in expected}
 with ThreadPoolExecutor(6) as pool:
     results=Counter(pool.map(check,sorted(files)))
 print('Verified media',results)
-assert not problems and not results['failed']
-assert len(files)==len(set(b['src'] for e in load('index') for b in load(e['slug'])['blocks'].values() if b.get('src')))+len(load('attachments'))+1
+assert not results['failed']
