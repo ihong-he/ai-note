@@ -1,5 +1,6 @@
 <script setup>
 import { useReading, stages } from './reading'
+import ArticleExport from './ArticleExport.vue'
 import Icon from './Icon.vue'
 import { withBase } from 'vitepress'
 import { useActivity } from './activity'
@@ -21,6 +22,7 @@ const {item,saved,toggle,focus,size,progress}=useReading()
       <button aria-label="增大字号" title="增大字号" :disabled="size>=21" @click="size++">A+</button>
       <i/>
       <button class="bookmark" aria-label="收藏本篇" :aria-pressed="saved.includes(item.slug)" :title="saved.includes(item.slug)?'取消收藏':'收藏本篇'" @click="toggle(item.slug)"><Icon name="save"/></button>
+      <ArticleExport :key="item.slug" :item="item"/>
       <button class="focus-toggle" aria-label="专注阅读" :aria-pressed="focus" :title="focus?'退出专注阅读':'专注阅读'" @click="focus=!focus"><Icon :name="focus?'leave':'focus'"/></button>
     </div>
     <div class="read-dock">

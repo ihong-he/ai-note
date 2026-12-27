@@ -20,6 +20,7 @@ export default defineConfig({
   base: '/ai-note/',
   description: '博学谷 AI 应用与智能体开发 · VibeCoding、Python 全栈、RAG、Java 工程化与微服务讲义',
   buildConcurrency: 3,
+  srcExclude: ['public/exports/**'],
   vite: { build:{ reportCompressedSize:false } },
   head: [['link',{rel:'icon',href:'/ai-note/mark.svg'}]],
   markdown: { image:{lazyLoading:true}, lineNumbers:true },

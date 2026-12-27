@@ -48,6 +48,12 @@ async function test(width, height, dark=false) {
       await click('.start')
       await page.waitForSelector('.reading-tools')
       await capture(name+'-reader')
+      await click('.export-trigger')
+      await capture(name+'-export')
+      const rect=await find('.export-panel').boundingBox()
+      assert(rect.x>=0 && rect.x+rect.width<=width+1)
+      await click('.reading-tools .stage-tag')
+      assert.equal(await page.locator('.export-panel').count(),0)
       await click(historyLink)
       await page.waitForSelector('.resume-link')
       await capture(name+'-records')
@@ -78,6 +84,12 @@ async function test(width, height, dark=false) {
     await click('.record-link')
     await page.waitForSelector('.reading-tools')
     await capture(name+'-reader')
+    await click('.export-trigger')
+    await capture(name+'-export')
+    const rect=await find('.export-panel').boundingBox()
+    assert(rect.x>=0 && rect.x+rect.width<=width+1)
+    await click('.reading-tools .stage-tag')
+    assert.equal(await page.locator('.export-panel').count(),0)
     await click('[aria-label="增大字号"]')
     assert.equal(await find('.vp-doc').evaluate(el=>getComputedStyle(el).fontSize),'18px')
     await click('.focus-toggle')
@@ -311,7 +323,66 @@ async function checkBackup() {
   }
 }
 
+async function checkExport(){
+  const page=await browser.newPage({locale:'zh-CN',viewport:{width:1280,height:900}})
+  page.on('pageerror',e=>errors.push(e.message))
+  try{
+    await page.goto(home+'lectures/chap01.html')
+    await page.waitForSelector('.export-trigger')
+    await page.evaluate(()=>document.fonts.ready)
+    const trigger=page.locator('.export-trigger')
+    await trigger.click()
+    await page.waitForSelector('[data-export=md]')
+    await page.screenshot({path:'screens/export-menu.png'})
+    await page.keyboard.press('Escape')
+    assert.equal(await trigger.getAttribute('aria-expanded'),'false')
+    for(const type of ['md','zip']){
+      await trigger.click()
+      const event=page.waitForEvent('download',{timeout:90000})
+      await page.click('[data-export='+type+']')
+      const file=await event
+      assert(file.suggestedFilename().endsWith('.'+type))
+      const data=readFileSync(await file.path())
+      if(type==='md'){
+        assert(data.equals(readFileSync('docs/public/exports/chap01.md')))
+      }else{
+        const {createRequire}=await import('node:module')
+        const JSZip=createRequire(process.cwd()+'/package.json')('jszip')
+        const zip=await JSZip.loadAsync(data,{checkCRC32:true})
+        const md=await zip.file(/\.md$/)[0].async('string')
+        const refs=Array.from(md.matchAll(/\((images\/image-\d+\.\w+)\)/g),m=>m[1])
+        assert.equal(refs.length,await page.locator('.vp-doc img.lecture-image').count())
+        for(const path of refs)assert(zip.file(path))
+      }
+    }
+    await page.evaluate(()=>{
+      window.print=()=>{
+        const copy=document.querySelector('#lecture-print').cloneNode(true)
+        copy.id='print-test'
+        copy.hidden=true
+        document.body.append(copy)
+      }
+    })
+    await trigger.click()
+    await page.click('[data-export=pdf]')
+    await page.waitForSelector('#print-test',{state:'attached',timeout:70000})
+    await page.evaluate(()=>{
+      const paper=document.querySelector('#print-test')
+      paper.id='lecture-print'
+      paper.hidden=false
+    })
+    await page.emulateMedia({media:'print'})
+    assert(await page.locator('#lecture-print h1').first().isVisible())
+    assert.equal(await page.locator('.reading-tools:visible,.VPNav:visible,#lecture-print button').count(),0)
+    assert.equal(await page.locator('#lecture-print img').count(),await page.locator('.vp-doc img.lecture-image').count())
+    const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true})
+    assert(pdf.length>100000)
+    console.log('Passed Markdown download, offline ZIP and PDF layout',pdf.length)
+  }finally{await page.close()}
+}
+
 try{
+  await checkExport()
   await checkBackup()
   await checkActivity()
   await test(1440,1080)

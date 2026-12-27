@@ -1,3 +1,4 @@
+import { exportMarkdown } from './export-markdown.mjs'
 import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 
 import {tree,label} from '../course/navigation.mjs'
@@ -95,7 +96,13 @@ for(const item of index){
     }
     return result.filter(Boolean).join('\n\n')
   }
+  const fragments=new Map()
   function render(id){
+    const output=renderBlock(id)
+    if(['table','file','sheet','iframe','whiteboard','bookmark','reference','code'].includes(blocks[id].type)) fragments.set(id,output)
+    return output
+  }
+  function renderBlock(id){
     const b=blocks[id]
     if(!b) throw Error('Unknown block '+id)
     seen.add(id)
@@ -187,5 +194,6 @@ for(const item of index){
   const crumbs=[parentLink,stageLink(stage),...parents,'<a href="'+safe(item.url)+'" target="_blank" rel="noopener">飞书原文 ↗</a>']
   const header='# '+titleText(label(item))+'\n\n<div class="origin">'+crumbs.join(' / ')+'</div>'
   writeFileSync(output+item.slug+'.md',header+'\n\n'+links+'\n\n'+result+'\n')
+  exportMarkdown({item,stage,blocks,page,children,offset,fragments,inline})
   console.log(item.slug,seen.size,'blocks,',imageNo,'images')
 }

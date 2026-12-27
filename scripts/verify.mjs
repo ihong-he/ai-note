@@ -1,3 +1,4 @@
+import {createMarkdownRenderer} from 'vitepress'
 import {readFileSync,statSync} from 'node:fs'
 import assert from 'node:assert/strict'
 const dist='docs/.vitepress/dist/'
@@ -27,6 +28,7 @@ for(const stage of course.stages){
 }
 const media=new Set()
 const videos=JSON.parse(readFileSync('content/attachments.json','utf8'))
+const parser=await createMarkdownRenderer(process.cwd())
 let count=0
 for(const item of catalog){
   const path='lectures/'+item.slug+'.html'
@@ -40,6 +42,13 @@ for(const item of catalog){
   if(item.parent)assert(catalog.some(i=>i.stage===item.stage && i.slug===item.parent))
   const all=Object.values(blocks)
   const expected=t=>all.filter(b=>b.type===t).length
+  const md=readFileSync(dist+'exports/'+item.slug+'.md','utf8')
+  assert(md.startsWith('# ') && md.includes(item.url),path+' missing export title or source')
+  const tokens=parser.parse(md,{})
+  const images=tokens.flatMap(t=>t.children||[]).filter(t=>t.type==='image').map(t=>t.attrGet('src'))
+  const code=tokens.filter(t=>t.type==='fence').map(t=>t.content)
+  assert.deepEqual(images.sort(),all.filter(b=>b.type==='image').map(b=>'https://ihong-he.github.io/ai-note/media/'+b.src).sort(),path+' exported images')
+  assert.deepEqual(code.sort(),all.filter(b=>b.type==='code').map(b=>Object.values(b.text).join('').replace(/\r\n?/g,'\n')+'\n').sort(),path+' exported code')
   assert.equal(all.length,item.blocks)
   assert.equal((html.match(/<table>/g)||[]).length,expected('table'))
   assert.equal((html.match(/<div class="language-/g)||[]).length,expected('code'))
