@@ -1,13 +1,14 @@
 import { computed, inject, onBeforeUnmount, onMounted, provide, ref, watch } from 'vue'
 
 const key = Symbol('reading activity')
-const storageKey = 'ai-note.activity.v1'
-const goals = [5, 10, 15, 20, 30]
+export const storageKey = 'ai-note.activity.v1'
+const goals = [15, 20, 30, 45, 60, 75, 90, 105, 120]
+export const normalizeGoal = goal => goals.includes(goal) ? goal : 30
 const minute = 60_000
 const readThreshold = 30_000
 const idleLimit = 2 * minute
 const interval = 5_000
-const empty = () => ({ goal:10, days:{} })
+const empty = () => ({ goal:30, days:{} })
 
 export const useActivity = () => inject(key)
 export { goals }
@@ -37,7 +38,7 @@ export function setupActivity({item,notify}){
   function load(){
     try{
       const previous=JSON.parse(localStorage.getItem(storageKey))
-      const goal=goals.includes(previous?.goal)?previous.goal:10
+      const goal=normalizeGoal(previous?.goal)
       return {goal,days:previous?.days || {}}
     }catch{
       return data.value

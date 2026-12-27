@@ -3,6 +3,7 @@ import { ref, computed, watch } from 'vue'
 import { dayKey, shifted, dayTotal, goals, useActivity } from './activity'
 import { bySlug, contextLabel, href, stages, useReading } from './reading'
 import Icon from './Icon.vue'
+import DataTransfer from './DataTransfer.vue'
 import './activity.css'
 
 const { data, today, todayKey, stored, elapsed, target, complete, setGoal } = useActivity()
@@ -120,6 +121,7 @@ function resume(page) {
           <option v-for="g in goals" :key="g" :value="g">{{g}} 分钟</option>
         </select><Icon name="down" :size="14"/>
       </label>
+      <DataTransfer @imported="selected=''; month=today; limit=pageSize"/>
     </header>
     <p v-if="!stored" role="alert">当前浏览器无法保存统计数据，请检查网站存储权限。</p>
     <template v-if="today">

@@ -1,5 +1,5 @@
 import { chromium } from 'playwright-core'
-import { mkdirSync } from 'node:fs'
+import { mkdirSync, readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
 mkdirSync('screens', {recursive:true})
@@ -37,6 +37,7 @@ async function test(width, height, dark=false) {
     await click(activityLink)
     await page.waitForSelector('.goal-dial')
     await capture(name+'-activity')
+    assert.equal(await page.inputValue('.goal-setting select'),'30')
     await click(historyLink)
     await page.waitForSelector('.records-empty')
     await page.waitForSelector('.record-tabs a[aria-current]')
@@ -158,10 +159,10 @@ async function checkActivity() {
   const clock = page.clock
   const link = '.VPNavBarMenu a[href$="activity.html"]'
   try {
-    await clock.install({time:new Date('2026-12-25T23:52:00+08:00')})
+    await clock.install({time:new Date('2026-12-25T23:42:00+08:00')})
     await page.goto(home+'activity.html')
     await page.waitForSelector('.goal-dial')
-    await page.selectOption('.goal-setting select','5')
+    await page.selectOption('.goal-setting select','15')
     await page.click('.activity-start')
     await page.waitForSelector('.daily-link')
     await clock.runFor(20000)
@@ -173,19 +174,19 @@ async function checkActivity() {
     assert(paused.ms>=120000 && paused.ms<125000)
     await clock.runFor(15000)
     assert.equal((await read()).days[first].articles.chap01.ms,paused.ms)
-    for(let i=0; i<3; i++){
+    for(let i=0; i<13; i++){
       await page.keyboard.press('Shift')
       await clock.runFor(65000)
     }
-    assert.equal((await read()).days[first].goal,5)
+    assert.equal((await read()).days[first].goal,15)
     await page.click(link)
     await page.waitForSelector('.goal-dial svg')
-    await page.selectOption('.goal-setting select','10')
-    assert.equal((await read()).days[first].goal,5)
-    await page.selectOption('.goal-setting select','5')
+    await page.selectOption('.goal-setting select','120')
+    assert.equal((await read()).days[first].goal,15)
+    await page.selectOption('.goal-setting select','15')
     await page.click('.activity-start')
     await page.waitForSelector('.daily-link')
-    for(let i=0; i<8; i++){
+    for(let i=0; i<17; i++){
       await page.keyboard.press('Shift')
       await clock.runFor(65000)
     }
@@ -193,7 +194,7 @@ async function checkActivity() {
     await page.waitForSelector('.goal-dial svg')
     const stats = await read()
     assert.equal(stats.days[first].articles.chap01.reads,2)
-    assert.equal(stats.days['2026-12-26'].goal,5)
+    assert.equal(stats.days['2026-12-26'].goal,15)
     assert.equal(await page.locator('.activity-grid .done').count(),2)
     assert.match(await page.locator('.activity-summary dd').first().innerText(),/2/)
     await page.screenshot({path:'screens/activity-populated.png'})
@@ -215,7 +216,104 @@ async function checkActivity() {
   }
 }
 
+async function checkBackup() {
+  const source = await browser.newPage()
+  const target = await browser.newPage({viewport:{width:390,height:844},isMobile:true})
+  const url = home+'activity.html'
+  const storageKey = 'ai-note.activity.v1'
+  const read = page => page.evaluate(() => [
+    'ai-note.history','ai-note.bookmarks','ai-note.activity.v1','ai-note.last'
+  ].map(key=>localStorage.getItem(key)))
+  const importFile = file => target.locator('.transfer-actions input').setInputFiles(file)
+  const preview = target.locator('.transfer-dialog[open]')
+  for (const page of [source,target]) {
+    page.setDefaultTimeout(8000)
+    page.on('pageerror', e=>errors.push(e.message))
+  }
+  try {
+    await source.goto(url)
+    await source.waitForSelector('.goal-dial')
+    await source.evaluate(key=>{
+      localStorage.setItem(key, JSON.stringify({goal:10,days:{
+        '2026-10-01':{goal:5,articles:{chap01:{ms:400000,reads:2}}}
+      }}))
+      localStorage.setItem('ai-note.bookmarks','["chap01"]')
+      localStorage.setItem('ai-note.history',JSON.stringify([{slug:'chap01',percent:34,id:'目标',visitedAt:1777000000000}]))
+    },storageKey)
+    await source.reload()
+    await source.waitForSelector('.goal-dial')
+    assert.equal(await source.inputValue('.goal-setting select'),'30')
+    const options = await source.locator('.goal-setting option').evaluateAll(nodes=>nodes.map(n=>Number(n.value)))
+    assert.equal(Math.min(...options),15)
+    assert.equal(Math.max(...options),120)
+    await source.selectOption('.goal-setting select','120')
+    const download = source.waitForEvent('download')
+    await source.click('.export-data')
+    const backup = await download
+    assert.match(backup.suggestedFilename(),/ai-note-.*\.json$/)
+    const path = await backup.path()
+    const file = {name:'ai-note.json',mimeType:'application/json',buffer:readFileSync(path)}
+    await target.goto(url)
+    await target.waitForSelector('.goal-dial')
+    const before = await read(target)
+    await importFile({...file,buffer:Buffer.from('{"format":"other"}')})
+    await target.waitForSelector('.transfer-notice.warning')
+    assert.deepEqual(await read(target),before)
+    await importFile(file)
+    await preview.waitFor()
+    await target.keyboard.press('Escape')
+    await preview.waitFor({state:'hidden'})
+    assert.deepEqual(await read(target),before)
+    await importFile(file)
+    await preview.locator('.confirm-import').click()
+    await target.reload()
+    await target.waitForSelector('.goal-dial')
+    const first = await read(target)
+    assert.equal(JSON.parse(first[0])[0].percent,34)
+    assert.deepEqual(JSON.parse(first[1]),['chap01'])
+    assert.equal(JSON.parse(first[2]).days['2026-10-01'].goal,5)
+    assert.equal(first[3],'chap01')
+    assert.equal(await target.inputValue('.goal-setting select'),'120')
+    assert.match(await target.getAttribute('.activity-start','href'),/chap01.html#/)
+    await importFile(file)
+    await preview.locator('.confirm-import').click()
+    assert.deepEqual(await read(target),first)
+    await target.evaluate(()=>{
+      localStorage.setItem('ai-note.bookmarks','["chap02"]')
+      localStorage.setItem('ai-note.activity.v1',JSON.stringify({goal:20,days:{
+        '2026-10-01':{articles:{chap01:{ms:450000,reads:1},chap02:{ms:50000,reads:1}}}
+      }}))
+    })
+    await target.reload()
+    await target.waitForSelector('.goal-dial')
+    await importFile(file)
+    await preview.waitFor()
+    await target.screenshot({path:'screens/backup-preview.png'})
+    await preview.locator('.confirm-import').click()
+    const merged = await read(target)
+    assert.deepEqual(JSON.parse(merged[1]),['chap02','chap01'])
+    const day = JSON.parse(merged[2]).days['2026-10-01']
+    assert.deepEqual(day.articles.chap01,{ms:450000,reads:2})
+    assert.equal(day.articles.chap02.reads,1)
+    await importFile(file)
+    await preview.locator('input[value="replace"]').check()
+    await preview.locator('.confirm-import').click()
+    assert.deepEqual(await read(target),first)
+    await target.goto(home+'history.html#saved')
+    await target.waitForSelector('.record-row')
+    assert.equal(await target.locator('.record-row').count(),1)
+    console.log('Passed legacy goal, JSON export, empty device restore, cancellation, invalid input, repeat merge and replacement')
+  } catch (e) {
+    await target.screenshot({path:'screens/backup-error.png'})
+    errors.push(e.stack)
+  } finally {
+    await source.close()
+    await target.close()
+  }
+}
+
 try{
+  await checkBackup()
   await checkActivity()
   await test(1440,1080)
   await test(390,844)
