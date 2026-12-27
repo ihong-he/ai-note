@@ -2,16 +2,15 @@ import { computed, inject, onBeforeUnmount, onMounted, provide, ref, watch } fro
 
 const key = Symbol('reading activity')
 export const storageKey = 'ai-note.activity.v1'
-const goals = [15, 20, 30, 45, 60, 75, 90, 105, 120]
-export const normalizeGoal = goal => goals.includes(goal) ? goal : 30
+export const goals = [15, 30, 45, 60, 120]
+const defaultGoal = 30
 const minute = 60_000
 const readThreshold = 30_000
 const idleLimit = 2 * minute
 const interval = 5_000
-const empty = () => ({ goal:30, days:{} })
+const empty = () => ({ goal:defaultGoal, days:{} })
 
 export const useActivity = () => inject(key)
-export { goals }
 
 export function dayKey(date){
   const pad = n => String(n).padStart(2,'0')
@@ -38,7 +37,7 @@ export function setupActivity({item,notify}){
   function load(){
     try{
       const previous=JSON.parse(localStorage.getItem(storageKey))
-      const goal=normalizeGoal(previous?.goal)
+      const goal=goals.includes(previous?.goal)?previous.goal:defaultGoal
       return {goal,days:previous?.days || {}}
     }catch{
       return data.value

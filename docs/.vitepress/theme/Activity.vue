@@ -118,7 +118,7 @@ function resume(page) {
       <h1>打卡与统计</h1>
       <label class="goal-setting">每日目标
         <select :value="data.goal" @change="setGoal(Number($event.target.value))">
-          <option v-for="g in goals" :key="g" :value="g">{{g}} 分钟</option>
+          <option v-for="g in goals" :key="g" :value="g">{{g < 60 ? g + ' 分钟' : g / 60 + ' 小时'}}</option>
         </select><Icon name="down" :size="14"/>
       </label>
       <DataTransfer @imported="selected=''; month=today; limit=pageSize"/>

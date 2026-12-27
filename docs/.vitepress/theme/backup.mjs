@@ -1,8 +1,7 @@
-import { goals, normalizeGoal, storageKey } from './activity.js'
+import { goals, storageKey } from './activity.js'
 
 const format = 'ai-note'
 const version = 1
-const legacyGoals = [5, 10]
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value)
 const count = n => Number.isSafeInteger(n) && n >= 0
 
@@ -27,8 +26,7 @@ function parseHistory(history, pages) {
 
 function parseActivity(activity, pages) {
   requireValid(object(activity) && object(activity.days))
-  const allowed = goal => goals.includes(goal) || legacyGoals.includes(goal)
-  requireValid(allowed(activity.goal), '每日目标格式有误。')
+  requireValid(goals.includes(activity.goal), '每日目标格式有误。')
   const days = {}
   for (const [date, entry] of Object.entries(activity.days)) {
     const time = Date.parse(date + 'T00:00:00Z')
@@ -43,10 +41,11 @@ function parseActivity(activity, pages) {
       articles[slug] = {ms:article.ms, reads:article.reads}
     }
     // A past check-in keeps the threshold the reader met on that day.
-    requireValid(entry.goal === undefined || allowed(entry.goal), '打卡目标有误。')
+    requireValid(entry.goal === undefined ||
+      (Number.isInteger(entry.goal) && entry.goal > 0 && entry.goal <= 120), '打卡目标有误。')
     days[date] = {articles, goal:entry.goal}
   }
-  return {goal:normalizeGoal(activity.goal), days}
+  return {goal:activity.goal, days}
 }
 
 export function makeBackup(snapshot) {
