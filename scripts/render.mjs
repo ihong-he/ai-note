@@ -1,9 +1,14 @@
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 
 import {tree,label} from '../course/navigation.mjs'
 
 const load = name => JSON.parse(readFileSync('content/'+name+'.json','utf8'))
 const index = load('index')
+// Keep the imported snapshot intact. Each revision stores the original text,
+// edited text and its rich-text runs (lengths use base 36 and UTF-16 units).
+const revisions = Object.assign({}, ...readdirSync('scripts/prose')
+  .filter(name=>name.endsWith('.json'))
+  .map(name=>JSON.parse(readFileSync('scripts/prose/'+name,'utf8'))))
 const course=JSON.parse(readFileSync('course/catalog.json','utf8'))
 let videos={}
 try { videos=load('attachments') } catch(e){ if(e.code!=='ENOENT')throw e }
@@ -63,6 +68,16 @@ for(const stage of course.stages){
 }
 for(const item of index){
   const {blocks,page}=load(item.slug)
+  for (const [id,[original,edited,runs]] of Object.entries(revisions[item.slug] || {})) {
+    const block=blocks[id]
+    if (!block || !['text','bullet','ordered'].includes(block.type) ||
+        block.text?.[0]!==original || Object.keys(block.text).length!==1) {
+      console.warn('Skipping outdated revision',item.slug,id)
+      continue
+    }
+    block.text[0]=edited
+    block.runs[0]=runs
+  }
   const offset=Object.values(blocks).some(n=>n.type==='heading1')?1:0
   const seen=new Set()
   let imageNo=0, videoNo=0, heading=''

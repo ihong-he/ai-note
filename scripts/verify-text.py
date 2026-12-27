@@ -4,6 +4,22 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
+revisions = {}
+for path in Path('scripts/prose').glob('*.json'):
+    revisions.update(json.loads(path.read_text(encoding='utf-8')))
+
+def protected_runs(block, value, runs):
+    # The snapshot uses JavaScript string offsets, including for emoji.
+    data = value.encode('utf-16-le')
+    offset = 0
+    for attrs, size in re.findall(r'((?:\*[a-z0-9]+)*)(?:\|[a-z0-9]+)?\+([a-z0-9]+)', runs):
+        end = offset + 2 * int(size, 36)
+        styles = [block.get('styles', {}).get(str(int(i, 36)), []) for i in attrs.split('*')[1:]]
+        if any(style and style[0] in ('inlineCode', 'link') for style in styles):
+            yield data[offset:end]
+        offset = end
+    assert offset == len(data), 'Invalid rich-text length'
+
 def normalize(value):
     return re.sub(r'[\s\u200b\ufeff]', '', value)
 
@@ -56,6 +72,11 @@ def verify(slug):
         b = blocks[key]
         kind = b['type']
         value = ''.join(b.get('text',{}).values())
+        edit = revisions.get(slug, {}).get(key)
+        if edit and kind in ('text','bullet','ordered') and b.get('text') == {'0': edit[0]}:
+            value = edit[1]
+            before = list(protected_runs(b, edit[0], b['runs']['0']))
+            assert before == list(protected_runs(b, value, edit[2])), key
         if kind != 'page':
             for field in (value, ''.join(b.get('caption',{}).values())):
                 phrase = normalize(field)
