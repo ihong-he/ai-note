@@ -17,6 +17,28 @@
 
 站内收录正文、代码、普通表格和插图。阶段二的「总结」、飞书电子表格、画板、嵌入网页及未归档附件保留原文链接。示例中的疑似密钥已遮盖。原讲义与素材的权利归原作者所有。
 
+## 讲义如何从 JSON 生成 Markdown
+
+仓库用 JSON 保存飞书讲义快照，便于保留内容块的顺序、嵌套关系、行内格式和合并单元格等信息。启动开发服务器或构建站点时，项目先运行 [scripts/render.mjs](scripts/render.mjs) 生成 Markdown，再由 VitePress 读取这些文件。日常构建直接使用仓库中的快照，无需访问飞书。
+
+以第一章 `chap01` 为例，转换过程分为三步。
+
+1. **读取讲义**。脚本按 [content/index.json](content/index.json) 中的目录顺序和父子关系组织页面，根据文章标识 `slug` 找到 [content/chap01.json](content/chap01.json)。
+2. **应用润色**。脚本按文章标识和内容块 ID 查找 [scripts/prose/](scripts/prose/) 中的修订。只有原文仍然匹配时，才在内存中替换对应的段落或列表项。重新导入后若原文已变，脚本会跳过该条修订并输出警告，快照保持不变。
+3. **生成页面**。脚本递归遍历内容块，将标题和代码块转换成 Markdown，用内嵌 HTML 保留富文本、嵌套列表和合并表格等格式，并检查内容块是否遗漏。第一章写入 `docs/lectures/chap01.md`，各阶段的目录页则生成在 `docs/stages/` 下。
+
+### 如何查看和修改讲义
+
+| 命令 | 执行过程 |
+| --- | --- |
+| `npm run prepare:docs` | 单独执行 `node scripts/render.mjs`，生成 Markdown，方便检查转换结果 |
+| `npm run dev` | npm 先通过 `predev` 生成 Markdown，再启动 VitePress 开发服务器 |
+| `npm run build` | npm 先通过 `prebuild` 生成 Markdown，再构建静态站点并运行校验 |
+
+**请勿直接修改生成的 Markdown。** [Git 忽略规则](.gitignore) 已排除 `docs/lectures/` 和 `docs/stages/`，因此在 GitHub 上看不到这些文件，下次生成时也会覆盖本地修改。
+
+润色正文时，修改 `scripts/prose/` 中对应的修订记录，并同步更新行内格式范围。调整内容块的转换方式时，修改 `scripts/render.mjs`。开发服务器运行期间改动了这些文件，可以在另一个终端执行 `npm run prepare:docs` 重新生成页面。
+
 ## 本地开发
 
 使用 Node.js 22。首次运行请完整克隆仓库，以便一起取得图片和视频。
@@ -51,8 +73,7 @@ npm run preview
 ## 内容与维护
 
 - course/catalog.json 定义课程总入口、五个阶段及各自的飞书目录。course/navigation.mjs 为首页、侧边栏和阶段页提供统一的目录结构。
-- content/index.json 决定目录顺序、父子关系和原文地址。每篇讲义的 JSON 保留原始内容块之间的关系。attachments.json 记录视频映射。
-- scripts/render.mjs 在启动和构建前把内容块转成 Markdown，并检查块的覆盖情况。docs/lectures 和 docs/stages 为自动生成目录，直接改这里的文件会在下次构建时被覆盖。
+- [content/index.json](content/index.json) 记录讲义顺序、父子关系和飞书原文地址。[content/attachments.json](content/attachments.json) 记录视频与本地文件的对应关系。
 - docs/public/media 保存按内容去重的媒体文件。阶段二至五的部分静态插图按原尺寸转成 WebP，动图保留原格式。docs/.vitepress 包含导航、搜索和图片预览。点击或聚焦图片后按 Enter 打开预览，方向键切换，Esc 关闭。
 - 向 main 推送文档、内容、脚本、依赖或发布配置的修改，会触发 Publish VitePress。构建时核对文字、表格、代码块及媒体，发布后访问首页、五个阶段目录、全部讲义和抽样图片。
 - 常规发布只读取已提交的快照。按需运行 Import public lectures 可从公开知识库重新导入，并向 main 写入快照。导入依赖飞书网页公开数据结构，若格式或访问权限改变需重新核验。由 GitHub Actions 默认令牌创建的提交不会触发另一个 push 工作流，导入完成后可手动运行 Publish VitePress 发布新快照。
